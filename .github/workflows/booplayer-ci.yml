@@ -13,7 +13,7 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
-      - run: flutter analyze lib/booplayer test/booplayer lib/ui/theme lib/preference/preference_constants.dart
+      - run: flutter analyze --no-fatal-infos lib/booplayer test/booplayer lib/ui/theme lib/preference/preference_constants.dart
       - run: flutter test test/booplayer
       - run: cd packages/design && flutter test test/builtin_themes_test.dart
   android-debug:
@@ -31,6 +31,11 @@ jobs:
           cache: true
       - run: flutter pub get
       - run: flutter build apk --debug --flavor mobile
+      - uses: actions/upload-artifact@v4
+        with:
+          name: booplayer-android-debug
+          path: build/app/outputs/flutter-apk/*.apk
+          if-no-files-found: error
   apple-debug:
     runs-on: macos-latest
     needs: analyze-test

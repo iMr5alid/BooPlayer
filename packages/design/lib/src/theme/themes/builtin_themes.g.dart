@@ -92,9 +92,10 @@ const Map<String, String> builtInThemeJson = {
       "#FF00838F"
     ]
   },
-  "description": "GHOST cinematic Arabic-first theme"
-}
-''',
+  "description": "GHOST cinematic Arabic-first theme",
+  "fontFamily": "Lenos",
+  "bodyFontFamily": "Lenos"
+}''',
   'moonfin': r'''
 {
   "schemaVersion": 2,
