@@ -1,0 +1,43 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+
+/// BooPlayer icon set: Phosphor Icons (MIT, see
+/// assets/icons/phosphor/PHOSPHOR-LICENSE.txt).
+/// Duotone for inactive, Fill for active/selected states.
+abstract final class BooIcons {
+  static const _base = 'assets/icons/phosphor';
+  static const search = '$_base/magnifying-glass-duotone.svg';
+  static const home = '$_base/house-duotone.svg';
+  static const homeFill = '$_base/house-fill.svg';
+  static const layers = '$_base/stack-duotone.svg';
+  static const tv = '$_base/television-duotone.svg';
+  static const heart = '$_base/heart-duotone.svg';
+  static const heartFill = '$_base/heart-fill.svg';
+  static const download = '$_base/download-simple-duotone.svg';
+  static const play = '$_base/play-fill.svg';
+  static const info = '$_base/info-duotone.svg';
+  static const bookmark = '$_base/bookmark-simple-duotone.svg';
+  static const shuffle = '$_base/shuffle-duotone.svg';
+  static const library = '$_base/squares-four-duotone.svg';
+  static const settings = '$_base/gear-six-duotone.svg';
+  static const star = '$_base/star-fill.svg';
+  static const ghost = '$_base/ghost-duotone.svg';
+}
+
+class BooIcon extends StatelessWidget {
+  const BooIcon(this.asset, {super.key, this.size = 24, this.color});
+  final String asset;
+  final double size;
+  final Color? color;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = color ?? IconTheme.of(context).color ?? Colors.white;
+    return SvgPicture.asset(
+      asset,
+      width: size,
+      height: size,
+      colorFilter: ColorFilter.mode(c, BlendMode.srcIn),
+    );
+  }
+}

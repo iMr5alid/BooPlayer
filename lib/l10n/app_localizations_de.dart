@@ -10,7 +10,7 @@ class AppLocalizationsDe extends AppLocalizations {
   AppLocalizationsDe([String locale = 'de']) : super(locale);
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'BooPlayer';
 
   @override
   String get animeMarkerFiller => 'Filler-Folge';
@@ -20823,7 +20823,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get displayRewatchRowSubtitle =>
-      'Zeile „Noch einmal ansehen“ in den Startseitenbereichen anzeigen';
+      'Zeile „Noch einmal ansehen“ in den Startseitenbereichen anzeigen.';
 
   @override
   String get rewatchSortDescription =>

@@ -30,7 +30,7 @@ val hasReleaseKeystore = rootProject.file("app/release.keystore").exists() &&
     (keystoreProperties.getProperty("keyAlias")?.isNotBlank() == true)
 
 android {
-    namespace = "org.moonfin.androidtv"
+    namespace = "app.ghostmedia.booplayer"
     compileSdk = 36
     ndkVersion = "28.2.13676358"
 
@@ -49,8 +49,8 @@ android {
 
     flavorDimensions += "device"
     productFlavors {
-        val baseAppId = "org.moonfin.androidtv"
-        val baseAppName = "Moonfin"
+        val baseAppId = "app.ghostmedia.booplayer"
+        val baseAppName = "BooPlayer"
         // Optional application-id suffix for on-device testing, set through the
         // environment so an unset build is byte-identical to before:
         //   MOONFIN_TEST_ID_SUFFIX=.hwtest flutter build apk --flavor mobile --debug

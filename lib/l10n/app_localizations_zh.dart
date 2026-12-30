@@ -10,7 +10,7 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'BooPlayer';
 
   @override
   String get animeMarkerFiller => '原创剧情';
@@ -19633,7 +19633,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   AppLocalizationsZhHant() : super('zh_Hant');
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'BooPlayer';
 
   @override
   String get animeMarkerFiller => '填充';
@@ -37609,6 +37609,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get settingsLivePreview => '即時預覽';
+
+  @override
+  String get settingsHide => '隱藏設定';
+
+  @override
+  String get settingsShow => '顯示設定';
 
   @override
   String settingsPreviewShowsOn(String screen) {

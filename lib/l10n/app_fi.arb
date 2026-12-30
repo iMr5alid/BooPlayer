@@ -1,6 +1,6 @@
 {
     "@@locale": "fi",
-    "appTitle": "Moonfin",
+    "appTitle": "BooPlayer",
     "@appTitle": {
         "description": "The application title"
     },

@@ -10,7 +10,7 @@ class AppLocalizationsSv extends AppLocalizations {
   AppLocalizationsSv([String locale = 'sv']) : super(locale);
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'BooPlayer';
 
   @override
   String get animeMarkerFiller => 'Utfyllnadsavsnitt';
@@ -18969,10 +18969,10 @@ class AppLocalizationsSv extends AppLocalizations {
   String get settingsLivePreview => 'Förhandsgranskning i realtid';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'Dölj inställningar';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'Visa inställningar';
 
   @override
   String settingsPreviewShowsOn(String screen) {

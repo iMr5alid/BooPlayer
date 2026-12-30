@@ -7165,7 +7165,7 @@
     "whenFullscreen": "En pantalla completa",
     "transcodingLimits": "Límites de transcodificación",
     "settingsSupportMoonfinSubtitle": "Invitale un café al desarrollador",
-    "appTitle": "Moonfin",
+    "appTitle": "BooPlayer",
     "@appTitle": {
         "description": "The application title"
     },

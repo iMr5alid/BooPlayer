@@ -399,6 +399,7 @@ enum AppTheme {
 }
 
 enum VisualThemeId {
+  booplayer,
   moonfin,
   neonPulse,
   glass,

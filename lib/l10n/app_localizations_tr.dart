@@ -10,7 +10,7 @@ class AppLocalizationsTr extends AppLocalizations {
   AppLocalizationsTr([String locale = 'tr']) : super(locale);
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'BooPlayer';
 
   @override
   String get animeMarkerFiller => 'Filtre';
@@ -18869,10 +18869,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get settingsLivePreview => 'Canlı önizleme';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'Ayarları gizle';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'Ayarları göster';
 
   @override
   String settingsPreviewShowsOn(String screen) {

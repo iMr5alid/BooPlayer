@@ -3,6 +3,98 @@
 
 /// The built-in themes as JSON, keyed by their reserved ids.
 const Map<String, String> builtInThemeJson = {
+  'booplayer': r'''
+{
+  "schemaVersion": 2,
+  "id": "booplayer",
+  "displayName": "BooPlayer",
+  "colors": {
+    "background": "#FF07060B",
+    "onBackground": "#FFFFFFFF",
+    "surface": "#FF14101F",
+    "onSurface": "#FFFFFFFF",
+    "surfaceVariant": "#FF1E1830",
+    "scrim": "#CC000000",
+    "accent": "#FF7C3AED",
+    "onAccent": "#FFFFFFFF",
+    "buttonNormal": "#FF241C3A",
+    "buttonFocused": "#FFFFFFFF",
+    "buttonDisabled": "#FF1E1E1E",
+    "buttonActive": "#FF7C3AED",
+    "onButtonNormal": "#FFFFFFFF",
+    "onButtonFocused": "#FF07060B",
+    "onButtonDisabled": "#FF666666",
+    "inputBackground": "#FF14101F",
+    "inputFocused": "#FF1E1830",
+    "inputBorder": "#FF352B52",
+    "inputBorderFocused": "#FFC6F135",
+    "rangeTrack": "#FF352B52",
+    "rangeProgress": "#FFC6F135",
+    "rangeThumb": "#FFC6F135",
+    "seekbarBuffered": "#CC404040",
+    "badgeBackground": "#FFC6F135",
+    "onBadge": "#FF07060B",
+    "badgeUnplayed": "#FF7C3AED",
+    "badgeWatched": "#FF4CAF50",
+    "recordingActive": "#FFF44336",
+    "recordingScheduled": "#FFFF9800",
+    "accentSecondary": "#FFC6F135"
+  },
+  "borders": {
+    "cardBorder": {
+      "color": "#00000000",
+      "width": 1.0
+    },
+    "chipBorder": {
+      "color": "#557C3AED",
+      "width": 1.0
+    },
+    "focusBorder": {
+      "color": "#FFC6F135",
+      "width": 2.0
+    },
+    "cardRadius": 12.0,
+    "chipRadius": 999.0,
+    "chipBackground": "#1F7C3AED",
+    "focusGlow": []
+  },
+  "semantic": {
+    "statusAvailable": "#FF22C55E",
+    "statusRequested": "#FF9333EA",
+    "statusPending": "#FFEAB308",
+    "statusDownloading": "#FF6366F1",
+    "statusError": "#FFEF4444",
+    "mediaTypeBadgeMovie": "#FF3B82F6",
+    "mediaTypeBadgeShow": "#FF8B5CF6"
+  },
+  "book": {
+    "background": "#FF0F182A",
+    "accent": "#FF32B9E8",
+    "mutedText": "#FF9EDBFF",
+    "primaryText": "#FFDCEFFF",
+    "sectionTitle": "#FFFFE6C3",
+    "divider": "#223E5F82",
+    "placeholder": "#FF2C77B7",
+    "shadow": "#24000000",
+    "gradientTop": "#FF18263D",
+    "gradientBottom": "#FF0B1424",
+    "inactiveChip": "#556388A8",
+    "placeholderPalette": [
+      "#FF1A5C9A",
+      "#FF2E7D32",
+      "#FF6A1B9A",
+      "#FF00695C",
+      "#FFC62828",
+      "#FF4527A0",
+      "#FF558B2F",
+      "#FF283593",
+      "#FF4E342E",
+      "#FF00838F"
+    ]
+  },
+  "description": "GHOST cinematic Arabic-first theme"
+}
+''',
   'moonfin': r'''
 {
   "schemaVersion": 2,

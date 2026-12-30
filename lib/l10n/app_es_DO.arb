@@ -11777,7 +11777,7 @@
     "@siloSectionRecommendedForYou": {
         "description": "Title of a row a Silo server offers for Home"
     },
-    "appTitle": "Moonfin",
+    "appTitle": "BooPlayer",
     "@appTitle": {
         "description": "The application title"
     },

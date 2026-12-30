@@ -10,7 +10,7 @@ class AppLocalizationsYue extends AppLocalizations {
   AppLocalizationsYue([String locale = 'yue']) : super(locale);
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'BooPlayer';
 
   @override
   String get animeMarkerFiller => '填充集';
@@ -17983,10 +17983,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsLivePreview => '即時預覽';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => '隱藏設定';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => '顯示設定';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -19647,7 +19647,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   AppLocalizationsYueCn() : super('yue_CN');
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'BooPlayer';
 
   @override
   String get animeMarkerFiller => '填充集';
@@ -39290,7 +39290,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   AppLocalizationsYueHk() : super('yue_HK');
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'BooPlayer';
 
   @override
   String get animeMarkerFiller => '填充集';
@@ -57212,6 +57212,12 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get settingsLivePreview => '即時預覽';
+
+  @override
+  String get settingsHide => '隱藏設定';
+
+  @override
+  String get settingsShow => '顯示設定';
 
   @override
   String settingsPreviewShowsOn(String screen) {

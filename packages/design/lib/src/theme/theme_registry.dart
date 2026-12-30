@@ -10,6 +10,7 @@ import 'themes/builtin_themes.g.dart';
 class ThemeRegistry {
   const ThemeRegistry._();
 
+  static const String booplayerId = 'booplayer';
   static const String moonfinId = 'moonfin';
   static const String neonPulseId = 'neon_pulse';
   static const String glassId = 'glass';
@@ -17,6 +18,7 @@ class ThemeRegistry {
 
   /// IDs that are bundled with the app and cannot be removed.
   static const Set<String> builtInIds = {
+    booplayerId,
     moonfinId,
     neonPulseId,
     glassId,
@@ -29,7 +31,7 @@ class ThemeRegistry {
       key: ThemeSpec.fromJson(jsonDecode(value) as Map<String, dynamic>),
   };
 
-  static ThemeSpec get _moonfin => _builtIns[moonfinId]!;
+  static ThemeSpec get _moonfin => _builtIns[booplayerId]!;
 
   static final Map<String, ThemeSpec> _custom = {};
 

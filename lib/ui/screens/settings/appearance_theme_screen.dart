@@ -183,11 +183,12 @@ class _AppearanceThemeScreenState extends State<AppearanceThemeScreen> {
   }
 
   static int _themeSortRank(String id) {
-    if (id == ThemeRegistry.moonfinId) return 0;
-    if (id == ThemeRegistry.neonPulseId) return 1;
-    if (id == ThemeRegistry.glassId) return 2;
-    if (id == ThemeRegistry.eightbitHeroId) return 3;
-    return 4;
+    if (id == ThemeRegistry.booplayerId) return 0;
+    if (id == ThemeRegistry.moonfinId) return 1;
+    if (id == ThemeRegistry.neonPulseId) return 2;
+    if (id == ThemeRegistry.glassId) return 3;
+    if (id == ThemeRegistry.eightbitHeroId) return 4;
+    return 5;
   }
 }
 

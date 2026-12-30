@@ -10,7 +10,7 @@ class AppLocalizationsFr extends AppLocalizations {
   AppLocalizationsFr([String locale = 'fr']) : super(locale);
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'BooPlayer';
 
   @override
   String get animeMarkerFiller => 'Filler';
@@ -109,8 +109,8 @@ class AppLocalizationsFr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       minutes,
       locale: localeName,
-      other: 'Back in $minutes minutes',
-      one: 'Back in 1 minute',
+      other: 'De retour dans $minutes minutes',
+      one: 'De retour dans $minutes minute',
     );
     return '$_temp0';
   }
@@ -208,7 +208,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get avatarPickerSubtitle =>
-      'This becomes your profile picture on this server.';
+      'Il deviendra votre photo de profil sur ce serveur.';
 
   @override
   String get avatarPickerPeople => 'Personnes';
@@ -223,7 +223,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get avatarPickerUpdated => 'Photo de profil mise à jour';
 
   @override
-  String get avatarPickerUploadPhoto => 'Upload a photo';
+  String get avatarPickerUploadPhoto => 'Importer une photo';
 
   @override
   String get avatarPickerNow => 'Maintenant';
@@ -314,7 +314,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
-    return 'Used for music, books and playlists while $themeName\'s layout is on';
+    return 'Utilisé pour la musique, les livres et les playlists lorsque la disposition de $themeName est activée';
   }
 
   @override
@@ -620,47 +620,47 @@ class AppLocalizationsFr extends AppLocalizations {
       'Automatique s\'adapte à votre appareil. Choisissez Apple ou Material pour forcer une apparence.';
 
   @override
-  String get appIcon => 'App Icon';
+  String get appIcon => 'Icône de l\'application';
 
   @override
   String get appIconClassic => 'Classique';
 
   @override
-  String get appIconDeepSea => 'Deep Sea';
+  String get appIconDeepSea => 'Abysses';
 
   @override
-  String get appIconPearl => 'Pearl';
+  String get appIconPearl => 'Perle';
 
   @override
   String get appIconAurora => 'Aurora';
 
   @override
-  String get appIconDusk => 'Dusk';
+  String get appIconDusk => 'Crépuscule';
 
   @override
-  String get appIconEmber => 'Ember';
+  String get appIconEmber => 'Braise';
 
   @override
-  String get appIconLagoon => 'Lagoon';
+  String get appIconLagoon => 'Lagon';
 
   @override
-  String get appIconGilded => 'Gilded';
+  String get appIconGilded => 'Doré';
 
   @override
-  String get appIconNeon => 'Neon';
+  String get appIconNeon => 'Néon';
 
   @override
   String get appIconGraphite => 'Graphite';
 
   @override
-  String get appIconBlossom => 'Blossom';
+  String get appIconBlossom => 'Floraison';
 
   @override
-  String get appIconStarlight => 'Starlight';
+  String get appIconStarlight => 'Nuit étoilée';
 
   @override
   String get appIconAndroidCloses =>
-      'Moonfin will close to change its icon. Open it again from the new icon.';
+      'Moonfin va se fermer pour changer d\'icône. Rouvrez-le depuis la nouvelle icône.';
 
   @override
   String get interfaceStyleAutomatic => 'Automatique';
@@ -1908,13 +1908,13 @@ class AppLocalizationsFr extends AppLocalizations {
   String get downloadQuality => 'Qualité du téléchargement';
 
   @override
-  String get downloadQualityHigh => 'High';
+  String get downloadQualityHigh => 'Élevée';
 
   @override
   String get downloadQualityMedium => 'Moyen';
 
   @override
-  String get downloadQualityLow => 'Low';
+  String get downloadQualityLow => 'Faible';
 
   @override
   String get downloadQualityMobile => 'Mobile';
@@ -2135,10 +2135,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get carServerUnreachable => 'Impossible de joindre votre serveur';
 
   @override
-  String get carListenNow => 'Listen Now';
+  String get carListenNow => 'Écouter';
 
   @override
-  String get carRecentlyPlayed => 'Recently Played';
+  String get carRecentlyPlayed => 'Écoutés récemment';
 
   @override
   String get carInstantMix => 'Mix instantané';
@@ -2265,10 +2265,11 @@ class AppLocalizationsFr extends AppLocalizations {
   String get playerQueue => 'File d\'attente de lecture';
 
   @override
-  String get playerPreviousQueueItem => 'Previous queue item';
+  String get playerPreviousQueueItem =>
+      'Élément précédent de la file d\'attente';
 
   @override
-  String get playerNextQueueItem => 'Next queue item';
+  String get playerNextQueueItem => 'Élément suivant de la file d\'attente';
 
   @override
   String get queueIsEmpty => 'La file d\'attente est vide';
@@ -2316,7 +2317,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String bitrateValueKbps(int kbps) {
-    return '$kbps kbps';
+    return '$kbps kbit/s';
   }
 
   @override
@@ -2342,7 +2343,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get unknown => 'Inconnu';
 
   @override
-  String get unknownSize => 'Unknown Size';
+  String get unknownSize => 'Taille inconnue';
 
   @override
   String get unknownCodec => 'Codec inconnu';
@@ -2369,7 +2370,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get playbackStatsBufferHealth => 'État du tampon';
 
   @override
-  String get playbackStatsBufferMemory => 'Buffer Memory';
+  String get playbackStatsBufferMemory => 'Mémoire du tampon';
 
   @override
   String get playbackStatsRebuffers => 'Mises en mémoire tampon';
@@ -3173,7 +3174,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String seasonEpisodeRangeLabel(int season, int first, int last) {
-    return 'S$season:E$first-$last';
+    return 'S$season E$first-$last';
   }
 
   @override
@@ -3183,7 +3184,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String episodeRangeLabel(int first, int last) {
-    return 'Episode $first-$last';
+    return 'Épisodes $first-$last';
   }
 
   @override
@@ -3826,14 +3827,14 @@ class AppLocalizationsFr extends AppLocalizations {
   String get playerRecroppingBlackBars => 'Nouveau rognage des bandes noires';
 
   @override
-  String get playerBlackBarsCropped => 'Black bars cropped';
+  String get playerBlackBarsCropped => 'Bandes noires rognées';
 
   @override
-  String get playerNoBlackBarsFound => 'No black bars found';
+  String get playerNoBlackBarsFound => 'Aucune bande noire trouvée';
 
   @override
   String get playerBlackBarsNotDetected =>
-      'Couldn\'t detect black bars. Try again in a brighter scene';
+      'Impossible de détecter les bandes noires. Réessayez pendant une scène plus lumineuse';
 
   @override
   String get stretch => 'Étirer';
@@ -3927,11 +3928,11 @@ class AppLocalizationsFr extends AppLocalizations {
       'Glissez vers le haut ou le bas sur le lecteur : à gauche pour la luminosité, à droite pour le volume';
 
   @override
-  String get playerSwipeSeek => 'Swipe to Seek';
+  String get playerSwipeSeek => 'Balayer pour avancer ou reculer';
 
   @override
   String get playerSwipeSeekDescription =>
-      'Slide left or right on the player to go back or ahead while the controls are hidden';
+      'Balayez vers la gauche ou la droite sur le lecteur pour reculer ou avancer lorsque les commandes sont masquées';
 
   @override
   String get invertGestureIndicators => 'Inverser les indicateurs de geste';
@@ -3977,7 +3978,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get actionButtonsOnScreenCappedDescription =>
-      'Stage shows at most 5 buttons, Quick Look 6, and Frost 5 or 6 depending on the screen. The rest are under More.';
+      'Scène affiche 5 boutons au maximum, Coup d\'œil 6, et Givre 5 ou 6 selon l\'écran. Les autres se trouvent sous Plus.';
 
   @override
   String get actionButtonsOnScreenAuto => 'Auto (thème par défaut)';
@@ -4167,7 +4168,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get detailSectionMinimalistFallbackSubtitle =>
-      'Shown on pages Minimalist hands to Spotlight';
+      'Affichée sur les pages que Minimaliste confie à Spotlight';
 
   @override
   String get detailSectionGuestAppearances => 'Apparitions d\'invités';
@@ -16843,12 +16844,12 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String seerrReleasedDecade(int year) {
-    return '${year}s';
+    return 'Années $year';
   }
 
   @override
   String seerrReleasedBefore(int year) {
-    return 'Before $year';
+    return 'Avant $year';
   }
 
   @override
@@ -16858,17 +16859,17 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String seerrRuntimeUnder(String duration) {
-    return 'Under $duration';
+    return 'Moins de $duration';
   }
 
   @override
   String seerrRuntimeBetween(String from, String to) {
-    return '$from to $to';
+    return 'De $from à $to';
   }
 
   @override
   String seerrRuntimeOver(String duration) {
-    return 'Over $duration';
+    return 'Plus de $duration';
   }
 
   @override
@@ -19101,10 +19102,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get settingsLivePreview => 'Aperçu en direct';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'Masquer les paramètres';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'Afficher les paramètres';
 
   @override
   String settingsPreviewShowsOn(String screen) {

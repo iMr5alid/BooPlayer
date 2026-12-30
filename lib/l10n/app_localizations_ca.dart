@@ -10,7 +10,7 @@ class AppLocalizationsCa extends AppLocalizations {
   AppLocalizationsCa([String locale = 'ca']) : super(locale);
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'BooPlayer';
 
   @override
   String get animeMarkerFiller => 'Filler';
@@ -16886,12 +16886,12 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String seerrReleasedDecade(int year) {
-    return '${year}s';
+    return 'Anys $year';
   }
 
   @override
   String seerrReleasedBefore(int year) {
-    return 'Before $year';
+    return 'Abans del $year';
   }
 
   @override
@@ -16901,17 +16901,17 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String seerrRuntimeUnder(String duration) {
-    return 'Under $duration';
+    return 'Menys de $duration';
   }
 
   @override
   String seerrRuntimeBetween(String from, String to) {
-    return '$from to $to';
+    return 'De $from a $to';
   }
 
   @override
   String seerrRuntimeOver(String duration) {
-    return 'Over $duration';
+    return 'Més de $duration';
   }
 
   @override
@@ -19144,10 +19144,10 @@ class AppLocalizationsCa extends AppLocalizations {
   String get settingsLivePreview => 'Vista prèvia en directe';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'Amaga la configuració';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'Mostra la configuració';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -20859,7 +20859,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get displayRewatchRowSubtitle =>
-      'Mostra la fila de tornar a veure a les seccions d\'inici';
+      'Mostra la fila de tornar a veure a les seccions d\'inici.';
 
   @override
   String get rewatchSortDescription =>
