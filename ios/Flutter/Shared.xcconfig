@@ -2,6 +2,6 @@ MOONFIN_BUNDLE_IDENTIFIER = app.ghostmedia.booplayer
 MOONFIN_BUNDLE_DISPLAY_NAME = BooPlayer
 MOONFIN_DEVELOPMENT_TEAM = CCBYLPUSVH
 MOONFIN_WIDGET_APP_GROUP = group.app.ghostmedia.booplayer
-MOONFIN_WIDGET_ENTITLEMENTS = BooPlayerWidgets/MoonfinWidgets.entitlements
+MOONFIN_WIDGET_ENTITLEMENTS = MoonfinWidgets/MoonfinWidgets.entitlements
 
 #include? "Local.xcconfig"
