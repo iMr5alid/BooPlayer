@@ -53,6 +53,7 @@ import '../../../util/app_distribution.dart';
 import '../../../util/pin_code_util.dart';
 import '../../../util/personal_rating_intervals.dart';
 import '../../../util/signed_in_server_features.dart';
+import '../../widgets/app_brand.dart';
 import '../../widgets/pin_entry_dialog.dart';
 import '../../widgets/scroll_gutter.dart';
 import '../../widgets/kids_ask_dialog.dart';

@@ -8,6 +8,7 @@ import '../../preview/preview_mode.dart';
 import '../../util/platform_detection.dart';
 import '../../util/overlay_color_palette.dart';
 import 'bottom_nav/bottom_navbar.dart';
+import 'amber/amber_surface.dart';
 import 'download_progress_bar.dart';
 import 'left_sidebar.dart';
 import 'nav_styles/nav_button_style.dart';
@@ -16,6 +17,7 @@ import 'top_toolbar.dart';
 import 'dart:async';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:playback_core/playback_core.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 import '../navigation/destinations.dart';
 import '../navigation/route_lifecycle_observer.dart';
 
@@ -31,7 +33,9 @@ class NavigationLayout extends StatefulWidget {
 
   static bool get allowBottomNavbar =>
       PlatformDetection.useMobileUi &&
-      (!PlatformDetection.isWeb || PreviewMode.active);
+      (!PlatformDetection.isWeb ||
+          PreviewMode.active ||
+          AppScope.current.ownInterface);
 
   static List<NavbarPosition> get availableNavbarPositions => <NavbarPosition>[
     NavbarPosition.top,
@@ -383,13 +387,28 @@ class _NavigationLayoutState extends State<NavigationLayout>
           ),
         ),
         if (widget.showBackButton)
-          Positioned(
-            top: 16,
-            left: 16,
-            child: SafeArea(
-              child: _buildFloatingBackButton(),
+          // On the side the page is read from, so on the right in Arabic.
+          if (AppScope.current.ownInterface)
+            PositionedDirectional(
+              top: 8,
+              start: 16,
+              child: SafeArea(
+                child: AmberIconButton(
+                  icon: Icons.arrow_back_rounded,
+                  tooltip: MaterialLocalizations.of(context).backButtonTooltip,
+                  overArt: true,
+                  onPressed: () => context.popOrHome(),
+                ),
+              ),
+            )
+          else
+            Positioned(
+              top: 16,
+              left: 16,
+              child: SafeArea(
+                child: _buildFloatingBackButton(),
+              ),
             ),
-          ),
       ],
     );
   }

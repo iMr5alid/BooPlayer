@@ -101,6 +101,7 @@ class PluginSyncService extends ChangeNotifier {
   bool _seerrEnabled = false;
   bool get seerrEnabled => _seerrEnabled;
   bool get seerrAvailable =>
+      AppScope.current.requests &&
       (_siloRequestsAvailable || (_pluginAvailable && _seerrEnabled)) &&
       _prefs.get(UserPreferences.seerrEnabled);
 
@@ -117,7 +118,8 @@ class PluginSyncService extends ChangeNotifier {
   /// Whether the nav shows the Seerr entry: requests, or Silo's issues alone.
   bool get seerrEntryAvailable => seerrAvailable || seerrIssuesOnly;
   bool _seerrInfoAvailable = false;
-  bool get seerrInfoAvailable => _seerrInfoAvailable;
+  bool get seerrInfoAvailable =>
+      AppScope.current.requests && _seerrInfoAvailable;
 
   bool _mdblistAvailable = false;
   bool get mdblistAvailable => _mdblistAvailable;

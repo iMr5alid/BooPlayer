@@ -314,12 +314,24 @@ fun ExtractorsFactory.withMoonfinMkvSupport(
 
 /**
  * Treats a file with only stray bytes left after its Segment as finished. The
- * stock reader takes them for another element and fails.
+ * stock reader takes them for another element and fails. It also has the
+ * file's ALAC packets timed one by one, see [MatroskaAlacTrackOutput].
  */
 @UnstableApi
 private class TrailingDataTolerantExtractor(
     private val delegate: MoonfinMatroskaExtractor,
 ) : ForwardingExtractor(delegate) {
+    private var alacOutput: MatroskaAlacExtractorOutput? = null
+
+    override fun init(output: ExtractorOutput) {
+        super.init(MatroskaAlacExtractorOutput(output).also { alacOutput = it })
+    }
+
+    override fun seek(position: Long, timeUs: Long) {
+        super.seek(position, timeUs)
+        alacOutput?.onSeek()
+    }
+
     override fun read(input: ExtractorInput, seekPosition: PositionHolder): Int = try {
         super.read(input, seekPosition)
     } catch (e: Exception) {

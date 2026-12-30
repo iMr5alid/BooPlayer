@@ -18,6 +18,7 @@ const _stage = DetailScreenStyle.stage;
 const _premiere = DetailScreenStyle.premiere;
 const _frost = DetailScreenStyle.frost;
 const _marquee = DetailScreenStyle.marquee;
+const _amber = DetailScreenStyle.amber;
 
 const _allPageStyles = {
   _classic,
@@ -27,6 +28,7 @@ const _allPageStyles = {
   _minimalist,
   _stage,
   _premiere,
+  _amber,
   _frost,
   _marquee,
 };
@@ -50,6 +52,7 @@ enum DetailSection {
     _minimalist,
     _stage,
     _premiere,
+    _amber,
     _marquee,
   }),
   tagline(
@@ -77,6 +80,7 @@ enum DetailSection {
     _nouveau,
     _stage,
     _premiere,
+    _amber,
     _frost,
     _marquee,
   }),
@@ -87,6 +91,7 @@ enum DetailSection {
     _nouveau,
     _stage,
     _premiere,
+    _amber,
     _frost,
     _marquee,
   }),
@@ -97,6 +102,7 @@ enum DetailSection {
     _nouveau,
     _stage,
     _premiere,
+    _amber,
     _frost,
     _marquee,
   }),
@@ -107,6 +113,7 @@ enum DetailSection {
     _nouveau,
     _stage,
     _premiere,
+    _amber,
     _frost,
     _marquee,
   }),
@@ -133,6 +140,7 @@ enum DetailSection {
       _nouveau,
       _stage,
       _premiere,
+      _amber,
       _frost,
       _marquee,
     },
@@ -147,7 +155,16 @@ enum DetailSection {
     'moreEpisodes',
     Icons.view_list_outlined,
     DetailSectionGroup.sections,
-    {_classic, _modern, _spotlight, _minimalist, _stage, _premiere, _frost},
+    {
+      _classic,
+      _modern,
+      _spotlight,
+      _minimalist,
+      _stage,
+      _premiere,
+      _amber,
+      _frost,
+    },
   ),
   mediaInfo('mediaInfo', Icons.info_outline, DetailSectionGroup.sections, {
     _modern,
@@ -167,6 +184,7 @@ enum DetailSection {
       _nouveau,
       _stage,
       _premiere,
+      _amber,
       _frost,
       _marquee,
     },
@@ -178,6 +196,7 @@ enum DetailSection {
     _nouveau,
     _stage,
     _premiere,
+    _amber,
     _frost,
     _marquee,
   }),
@@ -192,6 +211,7 @@ enum DetailSection {
       _nouveau,
       _stage,
       _premiere,
+      _amber,
       _frost,
       _marquee,
     },
@@ -207,6 +227,7 @@ enum DetailSection {
       _nouveau,
       _stage,
       _premiere,
+      _amber,
       _frost,
       _marquee,
     },
@@ -222,6 +243,7 @@ enum DetailSection {
       _nouveau,
       _stage,
       _premiere,
+      _amber,
       _frost,
       _marquee,
     },
@@ -312,7 +334,7 @@ enum DetailSection {
             this != playlistOrder &&
             this != reviews &&
             (group != DetailSectionGroup.seerr || isPersonSection),
-      _stage || _premiere || _frost =>
+      _stage || _premiere || _amber || _frost =>
         styles.contains(_modern) &&
             (isPersonSection || this == mediaInfo || this == logo),
       DetailScreenStyle.quickLook => styles.contains(_modern),

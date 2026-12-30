@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get_it/get_it.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../../data/repositories/multi_server_repository.dart';
 import '../../../data/services/incomplete_recordings_service.dart';
@@ -152,6 +153,7 @@ enum DetailButton {
   }
 
   static bool get _syncPlayAvailable {
+    if (!AppScope.current.watchParties) return false;
     try {
       if (GetIt.instance.isRegistered<SyncPlayManager>()) {
         final syncPlay = GetIt.instance<SyncPlayManager>();

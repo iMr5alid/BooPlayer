@@ -19266,6 +19266,10 @@
     "@readOnTmdb": {
         "description": "Button in an opened review that opens the review on the TMDB website"
     },
+    "embyOnlyAddServerSubtitle": "بحسابك في Emby Connect، أو عبر العنوان",
+    "embyOnlyAddressChoice": "خادم Emby على شبكتك أو عبر الإنترنت",
+    "embyOnlyDetectNote": "يعمل مع خوادم Emby.",
+    "embyOnlyServerError": "هذا خادم {product}، والتطبيق يتصل بخوادم Emby فقط.",
     "addServerButtonSubtitle": "عبر العنوان، أو باستخدام حساب Plex أو Emby Connect",
     "@addServerButtonSubtitle": {
         "description": "Second line of the Add Server button on the server screen"
@@ -21753,5 +21757,78 @@
     "settingsShow": "إظهار الإعدادات",
     "@settingsShow": {
         "description": "Button that brings the settings back over the live preview"
+    },
+    "detailScreenStyleAmber": "عنبر",
+    "@detailScreenStyleAmber": {
+        "description": "Name of the details page style that is this app's own"
+    },
+    "setupDetailAmberHint": "الملصق يملأ أعلى الصفحة ويذوب في ألوانه، وتحته زر التشغيل وأزرار زجاجية",
+    "@setupDetailAmberHint": {
+        "description": "Describes the Amber details page style in the setup wizard"
+    },
+    "themeAmber": "عنبر",
+    "@themeAmber": {
+        "description": "Name of this app's own theme"
+    },
+    "themeAmberSubtitle": "أسود صافٍ وزجاج داكن ولمسة عنبرية",
+    "@themeAmberSubtitle": {
+        "description": "Describes the Amber theme"
+    },
+    "continueWatchingAction": "متابعة",
+    "@continueWatchingAction": {
+        "description": "Play button label for a title that was left partway"
+    },
+    "exploreTitle": "استكشاف",
+    "@exploreTitle": {
+        "description": "Title of the screen for browsing and searching the library"
+    },
+    "exploreAll": "الكل",
+    "@exploreAll": {
+        "description": "Chip that shows every genre"
+    },
+    "exploreEmpty": "ما فيه شي يطابق اختيارك",
+    "@exploreEmpty": {
+        "description": "Shown when the picked chips and search leave no titles"
+    },
+    "exploreSortRecentlyAdded": "المضاف حديثًا",
+    "@exploreSortRecentlyAdded": {
+        "description": "Sort option"
+    },
+    "exploreSortName": "الاسم",
+    "@exploreSortName": {
+        "description": "Sort option"
+    },
+    "exploreSortReleaseDate": "تاريخ الإصدار",
+    "@exploreSortReleaseDate": {
+        "description": "Sort option"
+    },
+    "exploreSortRating": "التقييم",
+    "@exploreSortRating": {
+        "description": "Sort option"
+    },
+    "exploreUnwatchedOnly": "غير المشاهد فقط",
+    "@exploreUnwatchedOnly": {
+        "description": "Filter that hides watched titles"
+    },
+    "exploreFavoritesOnly": "المفضلة فقط",
+    "@exploreFavoritesOnly": {
+        "description": "Filter that keeps only favorites"
+    },
+    "exploreSurpriseMe": "اختر لي",
+    "@exploreSurpriseMe": {
+        "description": "Button that opens a random title from the ones shown"
+    },
+    "playbackFromTime": "من {time}",
+    "@playbackFromTime": {
+        "description": "Under the Continue button, the time playback picks up from, like 6:12",
+        "placeholders": {
+            "time": {
+                "type": "String"
+            }
+        }
+    },
+    "exploreSearchEverything": "ابحث بكل شي، مع الأشخاص والحلقات",
+    "@exploreSearchEverything": {
+        "description": "Button on the Explore screen that opens the full search with what was typed"
     }
 }

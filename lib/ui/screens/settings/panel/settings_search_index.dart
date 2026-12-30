@@ -1435,12 +1435,14 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
         'duplicates',
       ],
     ),
+    if (AppScope.current.books)
     libraries.leaf(
       'pref_show_book_discover_tab',
       l10n.showBookDiscoverTab,
       subtitle: l10n.showBookDiscoverTabDescription,
       keywords: ['books', 'audiobooks', 'open library', 'librivox'],
     ),
+    if (AppScope.current.books)
     libraries.leaf(
       'pref_book_folders_as_series',
       l10n.bookFoldersAsSeries,
@@ -1454,6 +1456,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
       'header',
       'toolbar',
     ]),
+    if (AppScope.current.books)
     libraries.leaf('pref_book_library_style', l10n.bookLibraryStyle, keywords: [
       'books',
       'audiobooks',
@@ -2451,7 +2454,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
         subtitle: l10n.useNativeEmulatorSubtitle,
         keywords: ['games', 'retroarch'],
       ),
-    if (usesOnScreenControls)
+    if (AppScope.current.retroGames && usesOnScreenControls)
       playback.leaf(
         'pref_game_playback_orientation',
         l10n.gameOrientation,
@@ -2460,9 +2463,10 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
       ),
     if (supportsCoreDownloads && usesNativeGameBackend && gamesOnAnyServer)
       emulatorCores.screen(keywords: ['retroarch', 'games', 'systems']),
-    if (usesNativeGameBackend)
+    if (AppScope.current.retroGames && usesNativeGameBackend)
       downloadedGames.screen(keywords: ['roms', 'storage']),
 
+    if (AppScope.current.watchParties) ...[
     syncplay.screen(
       keywords: ['watch together', 'watch party', 'syncplay', 'group', 'sync'],
     ),
@@ -2489,6 +2493,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
       subtitle: l10n.watchPartyAlertsSubtitle,
       keywords: ['notifications', 'banner'],
     ),
+    ],
 
     if (PlatformDetection.isAndroid ||
         (!PlatformDetection.isTV &&

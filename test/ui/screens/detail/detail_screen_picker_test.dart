@@ -24,6 +24,7 @@ void main() {
         (DetailScreenStyle.premiere, DetailScreen.premiere),
         (DetailScreenStyle.frost, DetailScreen.frost),
         (DetailScreenStyle.marquee, DetailScreen.marquee),
+        (DetailScreenStyle.amber, DetailScreen.amber),
         (DetailScreenStyle.quickLook, DetailScreen.modern),
       ])
         (type: type, style: style, tree: false, expected: screen),
@@ -31,6 +32,7 @@ void main() {
       ('Person', DetailScreenStyle.classic, DetailScreen.classic),
       ('Person', DetailScreenStyle.minimalist, DetailScreen.spotlight),
       ('Person', DetailScreenStyle.stage, DetailScreen.modern),
+      ('Person', DetailScreenStyle.amber, DetailScreen.modern),
       ('Person', DetailScreenStyle.marquee, DetailScreen.marquee),
       ('MusicAlbum', DetailScreenStyle.nouveau, DetailScreen.modern),
       ('MusicArtist', DetailScreenStyle.nouveau, DetailScreen.modern),

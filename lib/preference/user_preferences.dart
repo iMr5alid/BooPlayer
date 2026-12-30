@@ -2199,7 +2199,9 @@ class UserPreferences extends ChangeNotifier {
 
   static final visualTheme = EnumPreference(
     key: 'app_theme_id',
-    defaultValue: PlatformDetection.isApple || PlatformDetection.isAppleTV
+    defaultValue: AppScope.current.ownInterface
+        ? VisualThemeId.amber
+        : PlatformDetection.isApple || PlatformDetection.isAppleTV
         ? VisualThemeId.glass
         : VisualThemeId.moonfin,
     values: VisualThemeId.values,
@@ -2320,7 +2322,9 @@ class UserPreferences extends ChangeNotifier {
   /// because it syncs to that server's profile.
   static final detailScreenStyle = EnumPreference(
     key: 'pref_detail_screen_style',
-    defaultValue: PlatformDetection.useMobileUi
+    defaultValue: AppScope.current.ownInterface
+        ? DetailScreenStyle.amber
+        : PlatformDetection.useMobileUi
         ? DetailScreenStyle.modern
         : DetailScreenStyle.frost,
     values: DetailScreenStyle.values,
@@ -2697,7 +2701,9 @@ class UserPreferences extends ChangeNotifier {
     key: 'pref_navbar_position',
     defaultValue:
         PlatformDetection.useMobileUi &&
-            (!PlatformDetection.isWeb || PreviewMode.active)
+            (!PlatformDetection.isWeb ||
+                PreviewMode.active ||
+                AppScope.current.ownInterface)
         ? NavbarPosition.bottom
         : NavbarPosition.top,
     values: NavbarPosition.values,
@@ -3736,7 +3742,15 @@ class UserPreferences extends ChangeNotifier {
   );
   static final detailButtonOrderMobile = Preference(
     key: 'detailButtonOrderMobile',
-    defaultValue: '',
+    // This app's own details page has room for four before its More button.
+    // Every button is named, since one that isn't goes ahead of these.
+    defaultValue: AppScope.current.ownInterface
+        ? 'watched,favorite,playlist,download,personalRating,restart,trailer,'
+              'audio,subtitles,version,server,shuffle,cast,deleteFiles,'
+              'goToSeries,watchWithGroup,seerrRequest,seerrRequest4k,'
+              'seerrWatchlist,seerrReportIssue,seerrManage,keepAsComplete,'
+              'addToMyRecordings,admin'
+        : '',
   );
   static final detailButtonOrderDesktop = Preference(
     key: 'detailButtonOrderDesktop',

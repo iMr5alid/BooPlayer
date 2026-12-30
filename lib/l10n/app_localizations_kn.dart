@@ -16767,12 +16767,12 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String seerrReleasedDecade(int year) {
-    return '${year}s';
+    return '$yearರ ದಶಕ';
   }
 
   @override
   String seerrReleasedBefore(int year) {
-    return 'Before $year';
+    return '$yearಕ್ಕಿಂತ ಮೊದಲು';
   }
 
   @override
@@ -16782,17 +16782,17 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String seerrRuntimeUnder(String duration) {
-    return 'Under $duration';
+    return '$duration ಕ್ಕಿಂತ ಕಡಿಮೆ';
   }
 
   @override
   String seerrRuntimeBetween(String from, String to) {
-    return '$from to $to';
+    return '$from ರಿಂದ $to ವರೆಗೆ';
   }
 
   @override
   String seerrRuntimeOver(String duration) {
-    return 'Over $duration';
+    return '$duration ಕ್ಕಿಂತ ಹೆಚ್ಚು';
   }
 
   @override
@@ -18814,6 +18814,22 @@ class AppLocalizationsKn extends AppLocalizations {
   String get readOnTmdb => 'TMDB ನಲ್ಲಿ ಓದಿ';
 
   @override
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
+
+  @override
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
+
+  @override
+  String get embyOnlyDetectNote => 'Works with Emby servers.';
+
+  @override
+  String embyOnlyServerError(String product) {
+    return 'That\'s a $product server. This app connects to Emby servers only.';
+  }
+
+  @override
   String get addServerButtonSubtitle =>
       'ವಿಳಾಸ, ಅಥವಾ Plex ಅಥವಾ Emby Connect ಖಾತೆಯ ಮೂಲಕ';
 
@@ -19010,10 +19026,10 @@ class AppLocalizationsKn extends AppLocalizations {
   String get settingsLivePreview => 'ಲೈವ್ ಪೂರ್ವವೀಕ್ಷಣೆ';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮರೆಮಾಡಿ';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೋರಿಸಿ';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -20784,4 +20800,59 @@ class AppLocalizationsKn extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'ಆಡಿಯೋ ಪತ್ತೆಯನ್ನು ಮತ್ತೆ ನಡೆಸಿ, ಶಿಫಾರಸು ಮಾಡಿದ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಮರುಹೊಂದಿಸಿ.';
+
+  @override
+  String get detailScreenStyleAmber => 'Amber';
+
+  @override
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+
+  @override
+  String get themeAmber => 'Amber';
+
+  @override
+  String get themeAmberSubtitle => 'Pure black, dark glass and an amber accent';
+
+  @override
+  String get continueWatchingAction => 'Continue';
+
+  @override
+  String get exploreTitle => 'Explore';
+
+  @override
+  String get exploreAll => 'All';
+
+  @override
+  String get exploreEmpty => 'Nothing here matches';
+
+  @override
+  String get exploreSortRecentlyAdded => 'Recently added';
+
+  @override
+  String get exploreSortName => 'Name';
+
+  @override
+  String get exploreSortReleaseDate => 'Release date';
+
+  @override
+  String get exploreSortRating => 'Rating';
+
+  @override
+  String get exploreUnwatchedOnly => 'Unwatched only';
+
+  @override
+  String get exploreFavoritesOnly => 'Favorites only';
+
+  @override
+  String get exploreSurpriseMe => 'Surprise me';
+
+  @override
+  String playbackFromTime(String time) {
+    return 'from $time';
+  }
+
+  @override
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 }

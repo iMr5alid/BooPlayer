@@ -17797,6 +17797,22 @@ class AppLocalizationsYue extends AppLocalizations {
   String get readOnTmdb => '在 TMDB 閱讀';
 
   @override
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
+
+  @override
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
+
+  @override
+  String get embyOnlyDetectNote => 'Works with Emby servers.';
+
+  @override
+  String embyOnlyServerError(String product) {
+    return 'That\'s a $product server. This app connects to Emby servers only.';
+  }
+
+  @override
   String get addServerButtonSubtitle => '透過位址，或使用 Plex 或 Emby Connect 帳戶';
 
   @override
@@ -17983,10 +17999,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsLivePreview => '即時預覽';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => '隱藏設定';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => '顯示設定';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -19640,6 +19656,61 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get audioRedetectSubtitle => '重新執行音訊偵測，並重設為建議設定。';
+
+  @override
+  String get detailScreenStyleAmber => 'Amber';
+
+  @override
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+
+  @override
+  String get themeAmber => 'Amber';
+
+  @override
+  String get themeAmberSubtitle => 'Pure black, dark glass and an amber accent';
+
+  @override
+  String get continueWatchingAction => 'Continue';
+
+  @override
+  String get exploreTitle => 'Explore';
+
+  @override
+  String get exploreAll => 'All';
+
+  @override
+  String get exploreEmpty => 'Nothing here matches';
+
+  @override
+  String get exploreSortRecentlyAdded => 'Recently added';
+
+  @override
+  String get exploreSortName => 'Name';
+
+  @override
+  String get exploreSortReleaseDate => 'Release date';
+
+  @override
+  String get exploreSortRating => 'Rating';
+
+  @override
+  String get exploreUnwatchedOnly => 'Unwatched only';
+
+  @override
+  String get exploreFavoritesOnly => 'Favorites only';
+
+  @override
+  String get exploreSurpriseMe => 'Surprise me';
+
+  @override
+  String playbackFromTime(String time) {
+    return 'from $time';
+  }
+
+  @override
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 }
 
 /// The translations for Yue Chinese Cantonese, as used in China (`yue_CN`).
@@ -35572,6 +35643,36 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get seerrStatusPilot => '试播集';
 
   @override
+  String seerrReleasedDecade(int year) {
+    return '$year 年代';
+  }
+
+  @override
+  String seerrReleasedBefore(int year) {
+    return '早于 $year 年';
+  }
+
+  @override
+  String seerrMinimumValue(int value) {
+    return '$value+';
+  }
+
+  @override
+  String seerrRuntimeUnder(String duration) {
+    return '少于 $duration';
+  }
+
+  @override
+  String seerrRuntimeBetween(String from, String to) {
+    return '$from 至 $to';
+  }
+
+  @override
+  String seerrRuntimeOver(String duration) {
+    return '超过 $duration';
+  }
+
+  @override
   String get subtitleHdrSeparate => '独立 HDR 样式';
 
   @override
@@ -37627,6 +37728,12 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get settingsLivePreview => '实时预览';
+
+  @override
+  String get settingsHide => '隐藏设置';
+
+  @override
+  String get settingsShow => '显示设置';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -57212,6 +57319,12 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get settingsLivePreview => '即時預覽';
+
+  @override
+  String get settingsHide => '隱藏設定';
+
+  @override
+  String get settingsShow => '顯示設定';
 
   @override
   String settingsPreviewShowsOn(String screen) {

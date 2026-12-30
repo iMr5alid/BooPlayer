@@ -8,6 +8,9 @@ FeatureDetector _for(ServerType type) =>
     FeatureDetector(serverType: type, serverVersion: '');
 
 void main() {
+  // What a server can do, whatever this app then leaves out.
+  setUpAll(() => AppScope.current = const AppScope.everything());
+
   group('supportsQuickConnectWebLink', () {
     test('is on from Jellyfin 10.9', () {
       expect(_detector(ServerType.jellyfin, '10.9.0').supportsQuickConnectWebLink, isTrue);

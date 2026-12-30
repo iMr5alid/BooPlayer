@@ -164,6 +164,14 @@ class ServerRepository {
             throw SiloApiUnsupported(apiMajor: apiMajor.toInt());
           }
         }
+        if (!AppScope.current.supportsServer(serverType)) {
+          // Found, and not a server for this app. Trying the other schemes and
+          // ports would only find it again.
+          lastCandidate = candidate;
+          lastErrorType = unsupportedServerErrorType;
+          lastErrorMessage = serverType.productName;
+          break;
+        }
         final serverAddress = resolvedUrl.isNotEmpty ? resolvedUrl : candidate;
 
         final existingIndex = _servers.indexWhere(

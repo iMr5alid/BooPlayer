@@ -32001,6 +32001,30 @@ abstract class AppLocalizations {
   /// **'Read on TMDB'**
   String get readOnTmdb;
 
+  /// Second line of the Add Server button when Emby is the only kind of server the app connects to
+  ///
+  /// In en, this message translates to:
+  /// **'With your Emby Connect account, or by address'**
+  String get embyOnlyAddServerSubtitle;
+
+  /// Add Server dialog: what the Server Address option is for when the app connects to Emby alone
+  ///
+  /// In en, this message translates to:
+  /// **'An Emby server on your network or online'**
+  String get embyOnlyAddressChoice;
+
+  /// Add Server dialog: note under the address field when the app connects to Emby alone
+  ///
+  /// In en, this message translates to:
+  /// **'Works with Emby servers.'**
+  String get embyOnlyDetectNote;
+
+  /// Shown when an address typed into the Add Server dialog answers, but is a Jellyfin, Plex or Silo server
+  ///
+  /// In en, this message translates to:
+  /// **'That\'s a {product} server. This app connects to Emby servers only.'**
+  String embyOnlyServerError(String product);
+
   /// Second line of the Add Server button on the server screen
   ///
   /// In en, this message translates to:
@@ -35230,6 +35254,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Re-run audio detection and reset to the recommended settings.'**
   String get audioRedetectSubtitle;
+
+  /// Name of the details page style that is this app's own
+  ///
+  /// In en, this message translates to:
+  /// **'Amber'**
+  String get detailScreenStyleAmber;
+
+  /// Describes the Amber details page style in the setup wizard
+  ///
+  /// In en, this message translates to:
+  /// **'The poster fills the top and melts into its own colors, with Play and glass buttons under it'**
+  String get setupDetailAmberHint;
+
+  /// Name of this app's own theme
+  ///
+  /// In en, this message translates to:
+  /// **'Amber'**
+  String get themeAmber;
+
+  /// Describes the Amber theme
+  ///
+  /// In en, this message translates to:
+  /// **'Pure black, dark glass and an amber accent'**
+  String get themeAmberSubtitle;
+
+  /// Play button label for a title that was left partway
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get continueWatchingAction;
+
+  /// Title of the screen for browsing and searching the library
+  ///
+  /// In en, this message translates to:
+  /// **'Explore'**
+  String get exploreTitle;
+
+  /// Chip that shows every genre
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get exploreAll;
+
+  /// Shown when the picked chips and search leave no titles
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing here matches'**
+  String get exploreEmpty;
+
+  /// Sort option
+  ///
+  /// In en, this message translates to:
+  /// **'Recently added'**
+  String get exploreSortRecentlyAdded;
+
+  /// Sort option
+  ///
+  /// In en, this message translates to:
+  /// **'Name'**
+  String get exploreSortName;
+
+  /// Sort option
+  ///
+  /// In en, this message translates to:
+  /// **'Release date'**
+  String get exploreSortReleaseDate;
+
+  /// Sort option
+  ///
+  /// In en, this message translates to:
+  /// **'Rating'**
+  String get exploreSortRating;
+
+  /// Filter that hides watched titles
+  ///
+  /// In en, this message translates to:
+  /// **'Unwatched only'**
+  String get exploreUnwatchedOnly;
+
+  /// Filter that keeps only favorites
+  ///
+  /// In en, this message translates to:
+  /// **'Favorites only'**
+  String get exploreFavoritesOnly;
+
+  /// Button that opens a random title from the ones shown
+  ///
+  /// In en, this message translates to:
+  /// **'Surprise me'**
+  String get exploreSurpriseMe;
+
+  /// Under the Continue button, the time playback picks up from, like 6:12
+  ///
+  /// In en, this message translates to:
+  /// **'from {time}'**
+  String playbackFromTime(String time);
+
+  /// Button on the Explore screen that opens the full search with what was typed
+  ///
+  /// In en, this message translates to:
+  /// **'Search everything, with people and episodes'**
+  String get exploreSearchEverything;
 }
 
 class _AppLocalizationsDelegate

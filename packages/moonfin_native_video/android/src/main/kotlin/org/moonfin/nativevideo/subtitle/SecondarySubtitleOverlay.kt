@@ -165,6 +165,7 @@ internal class SecondarySubtitleOverlay(
                 .setText(keepSubtitleEmphasis(requireNotNull(cue.text)))
                 .clearWindowColor()
                 .build()
+                .withArabicFace(ArabicSubtitleFace.get(view.context))
                 .withEdges(edgeSpan)
         }
         if (secondaryCues == null) return

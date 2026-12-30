@@ -16850,12 +16850,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String seerrReleasedDecade(int year) {
-    return '${year}s';
+    return '$year-і';
   }
 
   @override
   String seerrReleasedBefore(int year) {
-    return 'Before $year';
+    return 'До $year';
   }
 
   @override
@@ -16865,17 +16865,17 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String seerrRuntimeUnder(String duration) {
-    return 'Under $duration';
+    return 'Менш ніж $duration';
   }
 
   @override
   String seerrRuntimeBetween(String from, String to) {
-    return '$from to $to';
+    return 'Від $from до $to';
   }
 
   @override
   String seerrRuntimeOver(String duration) {
-    return 'Over $duration';
+    return 'Понад $duration';
   }
 
   @override
@@ -18936,6 +18936,22 @@ class AppLocalizationsUk extends AppLocalizations {
   String get readOnTmdb => 'Читати на TMDB';
 
   @override
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
+
+  @override
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
+
+  @override
+  String get embyOnlyDetectNote => 'Works with Emby servers.';
+
+  @override
+  String embyOnlyServerError(String product) {
+    return 'That\'s a $product server. This app connects to Emby servers only.';
+  }
+
+  @override
   String get addServerButtonSubtitle =>
       'За адресою або через обліковий запис Plex чи Emby Connect';
 
@@ -19140,10 +19156,10 @@ class AppLocalizationsUk extends AppLocalizations {
   String get settingsLivePreview => 'Перегляд наживо';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'Приховати налаштування';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'Показати налаштування';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -20935,4 +20951,59 @@ class AppLocalizationsUk extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'Повторно визначити параметри звуку та скинути налаштування до рекомендованих.';
+
+  @override
+  String get detailScreenStyleAmber => 'Amber';
+
+  @override
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+
+  @override
+  String get themeAmber => 'Amber';
+
+  @override
+  String get themeAmberSubtitle => 'Pure black, dark glass and an amber accent';
+
+  @override
+  String get continueWatchingAction => 'Continue';
+
+  @override
+  String get exploreTitle => 'Explore';
+
+  @override
+  String get exploreAll => 'All';
+
+  @override
+  String get exploreEmpty => 'Nothing here matches';
+
+  @override
+  String get exploreSortRecentlyAdded => 'Recently added';
+
+  @override
+  String get exploreSortName => 'Name';
+
+  @override
+  String get exploreSortReleaseDate => 'Release date';
+
+  @override
+  String get exploreSortRating => 'Rating';
+
+  @override
+  String get exploreUnwatchedOnly => 'Unwatched only';
+
+  @override
+  String get exploreFavoritesOnly => 'Favorites only';
+
+  @override
+  String get exploreSurpriseMe => 'Surprise me';
+
+  @override
+  String playbackFromTime(String time) {
+    return 'from $time';
+  }
+
+  @override
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 }

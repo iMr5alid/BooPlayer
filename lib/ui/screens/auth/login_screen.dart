@@ -11,6 +11,7 @@ import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../widgets/app_brand.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../util/error_message.dart';
 import '../../../auth/models/login_state.dart';
@@ -920,7 +921,7 @@ class _LoginScreenState extends State<LoginScreen> {
         maxWidth: _quickConnectQrBeside ? 900 : 600,
         header: Padding(
           padding: const EdgeInsets.only(bottom: 24),
-          child: Image.asset('assets/images/logo_and_text.png', height: 64),
+          child: AppBrand(height: 64),
         ),
         footer: AnimatedContainer(
           duration: const Duration(milliseconds: 180),

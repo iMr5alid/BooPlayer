@@ -62,6 +62,8 @@ import 'nouveau/nouveau_detail_content.dart';
 import 'nouveau/hero/nouveau_action_buttons.dart';
 import 'modern/modern_detail_content.dart';
 import 'spotlight/spotlight_detail_content.dart';
+import 'amber/amber_button_face.dart';
+import 'amber/amber_detail_content.dart';
 import 'frost/frost_detail_content.dart';
 import 'layout/detail_layout.dart';
 import 'layout/layout_detail_content.dart';
@@ -1132,6 +1134,19 @@ Widget buildDetailContent(DetailScreen screen, DetailContentArgs a) =>
         onPlayFromChapter: a.onPlayFromChapter,
       ),
       DetailScreen.premiere => PremiereDetailContent(
+        viewModel: a.viewModel,
+        prefs: a.prefs,
+        backdropUrl: a.backdropUrl,
+        selectedMediaSourceId: a.selectedMediaSourceId,
+        initialFocusNode: a.initialFocusNode,
+        onSelectedMediaSourceChanged: a.onSelectedMediaSourceChanged,
+        autoPlay: a.autoPlay,
+        actionsExpanded: a.actionsExpanded,
+        onActionsExpandedChanged: a.onActionsExpandedChanged,
+        onToggleNavbar: a.onToggleNavbar,
+        onPlayFromChapter: a.onPlayFromChapter,
+      ),
+      DetailScreen.amber => AmberDetailContent(
         viewModel: a.viewModel,
         prefs: a.prefs,
         backdropUrl: a.backdropUrl,

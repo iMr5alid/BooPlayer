@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart';
 
+import '../../widgets/app_brand.dart';
 import '../../../auth/repositories/emby_connect_repository.dart';
 import '../../../data/services/emby_connect_service.dart';
 import '../../../l10n/app_localizations.dart';
@@ -214,7 +215,7 @@ class _EmbyConnectScreenState extends State<EmbyConnectScreen> {
       maxWidth: 700,
       header: Padding(
         padding: const EdgeInsets.only(bottom: 24),
-        child: Image.asset('assets/images/logo_and_text.png', height: 80),
+        child: AppBrand(height: 80),
       ),
       footer: AnimatedContainer(
         duration: const Duration(milliseconds: 180),

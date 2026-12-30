@@ -18720,6 +18720,27 @@
     "@readOnTmdb": {
         "description": "Button in an opened review that opens the review on the TMDB website"
     },
+    "embyOnlyAddServerSubtitle": "With your Emby Connect account, or by address",
+    "@embyOnlyAddServerSubtitle": {
+        "description": "Second line of the Add Server button when Emby is the only kind of server the app connects to"
+    },
+    "embyOnlyAddressChoice": "An Emby server on your network or online",
+    "@embyOnlyAddressChoice": {
+        "description": "Add Server dialog: what the Server Address option is for when the app connects to Emby alone"
+    },
+    "embyOnlyDetectNote": "Works with Emby servers.",
+    "@embyOnlyDetectNote": {
+        "description": "Add Server dialog: note under the address field when the app connects to Emby alone"
+    },
+    "embyOnlyServerError": "That's a {product} server. This app connects to Emby servers only.",
+    "@embyOnlyServerError": {
+        "description": "Shown when an address typed into the Add Server dialog answers, but is a Jellyfin, Plex or Silo server",
+        "placeholders": {
+            "product": {
+                "type": "String"
+            }
+        }
+    },
     "addServerButtonSubtitle": "By address, or with a Plex or Emby Connect account",
     "@addServerButtonSubtitle": {
         "description": "Second line of the Add Server button on the server screen"
@@ -21198,5 +21219,78 @@
     "audioRedetectSubtitle": "Re-run audio detection and reset to the recommended settings.",
     "@audioRedetectSubtitle": {
         "description": "Audio settings: subtitle of the re-detect tile"
+    },
+    "detailScreenStyleAmber": "Amber",
+    "@detailScreenStyleAmber": {
+        "description": "Name of the details page style that is this app's own"
+    },
+    "setupDetailAmberHint": "The poster fills the top and melts into its own colors, with Play and glass buttons under it",
+    "@setupDetailAmberHint": {
+        "description": "Describes the Amber details page style in the setup wizard"
+    },
+    "themeAmber": "Amber",
+    "@themeAmber": {
+        "description": "Name of this app's own theme"
+    },
+    "themeAmberSubtitle": "Pure black, dark glass and an amber accent",
+    "@themeAmberSubtitle": {
+        "description": "Describes the Amber theme"
+    },
+    "continueWatchingAction": "Continue",
+    "@continueWatchingAction": {
+        "description": "Play button label for a title that was left partway"
+    },
+    "exploreTitle": "Explore",
+    "@exploreTitle": {
+        "description": "Title of the screen for browsing and searching the library"
+    },
+    "exploreAll": "All",
+    "@exploreAll": {
+        "description": "Chip that shows every genre"
+    },
+    "exploreEmpty": "Nothing here matches",
+    "@exploreEmpty": {
+        "description": "Shown when the picked chips and search leave no titles"
+    },
+    "exploreSortRecentlyAdded": "Recently added",
+    "@exploreSortRecentlyAdded": {
+        "description": "Sort option"
+    },
+    "exploreSortName": "Name",
+    "@exploreSortName": {
+        "description": "Sort option"
+    },
+    "exploreSortReleaseDate": "Release date",
+    "@exploreSortReleaseDate": {
+        "description": "Sort option"
+    },
+    "exploreSortRating": "Rating",
+    "@exploreSortRating": {
+        "description": "Sort option"
+    },
+    "exploreUnwatchedOnly": "Unwatched only",
+    "@exploreUnwatchedOnly": {
+        "description": "Filter that hides watched titles"
+    },
+    "exploreFavoritesOnly": "Favorites only",
+    "@exploreFavoritesOnly": {
+        "description": "Filter that keeps only favorites"
+    },
+    "exploreSurpriseMe": "Surprise me",
+    "@exploreSurpriseMe": {
+        "description": "Button that opens a random title from the ones shown"
+    },
+    "playbackFromTime": "from {time}",
+    "@playbackFromTime": {
+        "description": "Under the Continue button, the time playback picks up from, like 6:12",
+        "placeholders": {
+            "time": {
+                "type": "String"
+            }
+        }
+    },
+    "exploreSearchEverything": "Search everything, with people and episodes",
+    "@exploreSearchEverything": {
+        "description": "Button on the Explore screen that opens the full search with what was typed"
     }
 }

@@ -16740,12 +16740,12 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String seerrReleasedDecade(int year) {
-    return '${year}s';
+    return 'عقد $year';
   }
 
   @override
   String seerrReleasedBefore(int year) {
-    return 'Before $year';
+    return 'قبل $year';
   }
 
   @override
@@ -16755,17 +16755,17 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String seerrRuntimeUnder(String duration) {
-    return 'Under $duration';
+    return 'أقل من $duration';
   }
 
   @override
   String seerrRuntimeBetween(String from, String to) {
-    return '$from to $to';
+    return 'من $from إلى $to';
   }
 
   @override
   String seerrRuntimeOver(String duration) {
-    return 'Over $duration';
+    return 'أكثر من $duration';
   }
 
   @override
@@ -18825,6 +18825,21 @@ class AppLocalizationsAr extends AppLocalizations {
   String get readOnTmdb => 'قراءة على TMDB';
 
   @override
+  String get embyOnlyAddServerSubtitle =>
+      'بحسابك في Emby Connect، أو عبر العنوان';
+
+  @override
+  String get embyOnlyAddressChoice => 'خادم Emby على شبكتك أو عبر الإنترنت';
+
+  @override
+  String get embyOnlyDetectNote => 'يعمل مع خوادم Emby.';
+
+  @override
+  String embyOnlyServerError(String product) {
+    return 'هذا خادم $product، والتطبيق يتصل بخوادم Emby فقط.';
+  }
+
+  @override
   String get addServerButtonSubtitle =>
       'عبر العنوان، أو باستخدام حساب Plex أو Emby Connect';
 
@@ -19035,10 +19050,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get settingsLivePreview => 'معاينة مباشرة';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'إخفاء الإعدادات';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'إظهار الإعدادات';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -20833,4 +20848,58 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'إعادة كشف الصوت واستعادة الإعدادات الموصى بها.';
+
+  @override
+  String get detailScreenStyleAmber => 'عنبر';
+
+  @override
+  String get setupDetailAmberHint =>
+      'الملصق يملأ أعلى الصفحة ويذوب في ألوانه، وتحته زر التشغيل وأزرار زجاجية';
+
+  @override
+  String get themeAmber => 'عنبر';
+
+  @override
+  String get themeAmberSubtitle => 'أسود صافٍ وزجاج داكن ولمسة عنبرية';
+
+  @override
+  String get continueWatchingAction => 'متابعة';
+
+  @override
+  String get exploreTitle => 'استكشاف';
+
+  @override
+  String get exploreAll => 'الكل';
+
+  @override
+  String get exploreEmpty => 'ما فيه شي يطابق اختيارك';
+
+  @override
+  String get exploreSortRecentlyAdded => 'المضاف حديثًا';
+
+  @override
+  String get exploreSortName => 'الاسم';
+
+  @override
+  String get exploreSortReleaseDate => 'تاريخ الإصدار';
+
+  @override
+  String get exploreSortRating => 'التقييم';
+
+  @override
+  String get exploreUnwatchedOnly => 'غير المشاهد فقط';
+
+  @override
+  String get exploreFavoritesOnly => 'المفضلة فقط';
+
+  @override
+  String get exploreSurpriseMe => 'اختر لي';
+
+  @override
+  String playbackFromTime(String time) {
+    return 'من $time';
+  }
+
+  @override
+  String get exploreSearchEverything => 'ابحث بكل شي، مع الأشخاص والحلقات';
 }

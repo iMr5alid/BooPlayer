@@ -104,6 +104,7 @@ import '../../widgets/bounded_network_image.dart';
 import '../../navigation/route_lifecycle_observer.dart';
 import '../../screensaver/screensaver_controller.dart';
 import '../../util/home_row_title_localizer.dart';
+import '../amber/amber_home.dart';
 import '../../../util/game_library.dart';
 import '../../../util/overview_text.dart';
 import '../../../util/tmdb_thumb.dart';
@@ -173,11 +174,11 @@ class HomeScreen extends StatelessWidget {
   static bool showsCalendarSeeAll(HomeRow row, UserPreferences prefs) =>
       HomeRowListState._showsCalendarSeeAll(row, prefs);
 
-  @visibleForTesting
+  /// Whether [row] only shows the start of something with a page of its own.
   static bool showsSeeAll(HomeRow row, UserPreferences prefs) =>
       HomeRowListState._showsSeeAll(row, prefs);
 
-  @visibleForTesting
+  /// The page that holds everything [row] shows the start of.
   static Future<String?> seeAllRoute(HomeRow row) =>
       HomeRowListState._seeAllRoute(row);
 
@@ -218,6 +219,7 @@ class _HomeShellState extends State<_HomeShell>
   );
   final GlobalKey<HomeRowListState> _contentRowsKey =
       GlobalKey<HomeRowListState>();
+  final _amberKey = GlobalKey<AmberHomeState>();
   Timer? _hoverPauseTimer;
   final ValueNotifier<bool> _isHoverPausedNotifier = ValueNotifier(false);
   final ValueNotifier<bool> _isScrolledToTopNotifier = ValueNotifier(true);
@@ -623,6 +625,9 @@ class _HomeShellState extends State<_HomeShell>
       _userPrefs.get(UserPreferences.seasonalSurprise),
     );
     final seasonalFollower = _userPrefs.get(UserPreferences.seasonalFollower);
+    // A remote needs the rows that were built around its focus.
+    final amber =
+        AppScope.current.ownInterface && PlatformDetection.useMobileUi;
 
     return PopScope(
       canPop: false,
@@ -642,11 +647,14 @@ class _HomeShellState extends State<_HomeShell>
             activeRoute: Destinations.home,
             child: QuickReturnWrapper(
               isAtStart: _isScrolledToTopNotifier,
-              onReturn: () => _contentRowsKey.currentState?.returnToTop(),
+              onReturn: () => amber
+                  ? _amberKey.currentState?.returnToTop()
+                  : _contentRowsKey.currentState?.returnToTop(),
               child: Stack(
                 fit: StackFit.expand,
                 children: [
-                  if (backdropStyle != UserPreferences.homeBackdropOff)
+                  if (!amber &&
+                      backdropStyle != UserPreferences.homeBackdropOff)
                     ValueListenableBuilder<String?>(
                       valueListenable: _selection.backdropUrl,
                       builder: (context, url, _) {
@@ -659,11 +667,18 @@ class _HomeShellState extends State<_HomeShell>
                         );
                       },
                     ),
-                  const HomeGradientScrim(),
+                  if (!amber) const HomeGradientScrim(),
                   Positioned.fill(
                     child: RouteListener(
                       listener: this,
-                      child: HomeRowList(
+                      child: amber
+                          ? AmberHome(
+                              key: _amberKey,
+                              source: _viewModel,
+                              prefs: _userPrefs,
+                              isScrolledToTop: _isScrolledToTopNotifier,
+                            )
+                          : HomeRowList(
                         key: _contentRowsKey,
                         viewModel: _viewModel,
                         mediaBarViewModel: _viewModel.mediaBarViewModel,

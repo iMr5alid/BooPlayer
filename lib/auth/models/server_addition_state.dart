@@ -1,5 +1,9 @@
 import 'package:server_core/server_core.dart';
 
+/// [ServerUnableToConnect.lastErrorType] for a server that answered but is of a
+/// kind this app doesn't cover. Its product name is in the message.
+const unsupportedServerErrorType = 'unsupported_server';
+
 sealed class ServerAdditionState {
   const ServerAdditionState();
 }

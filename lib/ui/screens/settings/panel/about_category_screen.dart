@@ -12,9 +12,7 @@ class _AboutCategoryScreen extends StatelessWidget {
       body: ListView(
         children: [
           const SizedBox(height: 24),
-          Center(
-            child: Image.asset('assets/images/logo_and_text.png', height: 72),
-          ),
+          const Center(child: AppBrand(height: 72)),
           const SizedBox(height: 8),
           Center(
             child: Text(

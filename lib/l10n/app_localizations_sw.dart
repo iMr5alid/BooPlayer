@@ -16779,12 +16779,12 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String seerrReleasedDecade(int year) {
-    return '${year}s';
+    return 'Miaka ya $year';
   }
 
   @override
   String seerrReleasedBefore(int year) {
-    return 'Before $year';
+    return 'Kabla ya $year';
   }
 
   @override
@@ -16794,17 +16794,17 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String seerrRuntimeUnder(String duration) {
-    return 'Under $duration';
+    return 'Chini ya $duration';
   }
 
   @override
   String seerrRuntimeBetween(String from, String to) {
-    return '$from to $to';
+    return '$from hadi $to';
   }
 
   @override
   String seerrRuntimeOver(String duration) {
-    return 'Over $duration';
+    return 'Zaidi ya $duration';
   }
 
   @override
@@ -18828,6 +18828,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String get readOnTmdb => 'Soma kwenye TMDB';
 
   @override
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
+
+  @override
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
+
+  @override
+  String get embyOnlyDetectNote => 'Works with Emby servers.';
+
+  @override
+  String embyOnlyServerError(String product) {
+    return 'That\'s a $product server. This app connects to Emby servers only.';
+  }
+
+  @override
   String get addServerButtonSubtitle =>
       'Kwa anwani, au kwa akaunti ya Plex au Emby Connect';
 
@@ -19020,10 +19036,10 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsLivePreview => 'Onyesho la Awali la Moja kwa Moja';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'Ficha mipangilio';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'Onyesha mipangilio';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -20795,4 +20811,59 @@ class AppLocalizationsSw extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'Endesha tena utambuzi wa sauti na urejeshe mipangilio inayopendekezwa.';
+
+  @override
+  String get detailScreenStyleAmber => 'Amber';
+
+  @override
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+
+  @override
+  String get themeAmber => 'Amber';
+
+  @override
+  String get themeAmberSubtitle => 'Pure black, dark glass and an amber accent';
+
+  @override
+  String get continueWatchingAction => 'Continue';
+
+  @override
+  String get exploreTitle => 'Explore';
+
+  @override
+  String get exploreAll => 'All';
+
+  @override
+  String get exploreEmpty => 'Nothing here matches';
+
+  @override
+  String get exploreSortRecentlyAdded => 'Recently added';
+
+  @override
+  String get exploreSortName => 'Name';
+
+  @override
+  String get exploreSortReleaseDate => 'Release date';
+
+  @override
+  String get exploreSortRating => 'Rating';
+
+  @override
+  String get exploreUnwatchedOnly => 'Unwatched only';
+
+  @override
+  String get exploreFavoritesOnly => 'Favorites only';
+
+  @override
+  String get exploreSurpriseMe => 'Surprise me';
+
+  @override
+  String playbackFromTime(String time) {
+    return 'from $time';
+  }
+
+  @override
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 }

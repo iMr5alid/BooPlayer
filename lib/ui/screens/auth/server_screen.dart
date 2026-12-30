@@ -5,6 +5,7 @@ import 'package:moonfin_design/moonfin_design.dart';
 import 'package:jellyfin_preference/jellyfin_preference.dart';
 import 'package:server_core/server_core.dart';
 
+import '../../widgets/app_brand.dart';
 import '../../../auth/models/login_state.dart';
 import '../../../auth/models/server.dart';
 import '../../../auth/repositories/auth_repository.dart';
@@ -525,7 +526,7 @@ class _ServerScreenState extends State<ServerScreen> {
     final color = AppColorScheme.onSurface.withValues(alpha: 0.65);
     return Row(
       children: [
-        Image.asset('assets/images/logo_and_text.png', height: logoHeight),
+        AppBrand(height: logoHeight),
         const SizedBox(width: 16),
         Expanded(
           child: Row(

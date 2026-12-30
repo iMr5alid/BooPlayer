@@ -16835,12 +16835,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String seerrReleasedDecade(int year) {
-    return '${year}s';
+    return 'Años $year';
   }
 
   @override
   String seerrReleasedBefore(int year) {
-    return 'Before $year';
+    return 'Antes de $year';
   }
 
   @override
@@ -16850,17 +16850,17 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String seerrRuntimeUnder(String duration) {
-    return 'Under $duration';
+    return 'Menos de $duration';
   }
 
   @override
   String seerrRuntimeBetween(String from, String to) {
-    return '$from to $to';
+    return 'De $from a $to';
   }
 
   @override
   String seerrRuntimeOver(String duration) {
-    return 'Over $duration';
+    return 'Más de $duration';
   }
 
   @override
@@ -18890,6 +18890,22 @@ class AppLocalizationsEs extends AppLocalizations {
   String get readOnTmdb => 'Leer en TMDB';
 
   @override
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
+
+  @override
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
+
+  @override
+  String get embyOnlyDetectNote => 'Works with Emby servers.';
+
+  @override
+  String embyOnlyServerError(String product) {
+    return 'That\'s a $product server. This app connects to Emby servers only.';
+  }
+
+  @override
   String get addServerButtonSubtitle =>
       'Por dirección postal o con una cuenta de Plex o Emby Connect';
 
@@ -19084,10 +19100,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get settingsLivePreview => 'Vista previa en directo';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'Ocultar ajustes';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'Mostrar ajustes';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -20862,6 +20878,61 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'Vuelve a ejecutar la detección de audio y restablece los ajustes recomendados.';
+
+  @override
+  String get detailScreenStyleAmber => 'Amber';
+
+  @override
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+
+  @override
+  String get themeAmber => 'Amber';
+
+  @override
+  String get themeAmberSubtitle => 'Pure black, dark glass and an amber accent';
+
+  @override
+  String get continueWatchingAction => 'Continue';
+
+  @override
+  String get exploreTitle => 'Explore';
+
+  @override
+  String get exploreAll => 'All';
+
+  @override
+  String get exploreEmpty => 'Nothing here matches';
+
+  @override
+  String get exploreSortRecentlyAdded => 'Recently added';
+
+  @override
+  String get exploreSortName => 'Name';
+
+  @override
+  String get exploreSortReleaseDate => 'Release date';
+
+  @override
+  String get exploreSortRating => 'Rating';
+
+  @override
+  String get exploreUnwatchedOnly => 'Unwatched only';
+
+  @override
+  String get exploreFavoritesOnly => 'Favorites only';
+
+  @override
+  String get exploreSurpriseMe => 'Surprise me';
+
+  @override
+  String playbackFromTime(String time) {
+    return 'from $time';
+  }
+
+  @override
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).
@@ -32657,6 +32728,36 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
   String get seerrStatusPilot => 'Piloto';
 
   @override
+  String seerrReleasedDecade(int year) {
+    return 'Años $year';
+  }
+
+  @override
+  String seerrReleasedBefore(int year) {
+    return 'Antes de $year';
+  }
+
+  @override
+  String seerrMinimumValue(int value) {
+    return '$value+';
+  }
+
+  @override
+  String seerrRuntimeUnder(String duration) {
+    return 'Menos de $duration';
+  }
+
+  @override
+  String seerrRuntimeBetween(String from, String to) {
+    return 'De $from a $to';
+  }
+
+  @override
+  String seerrRuntimeOver(String duration) {
+    return 'Más de $duration';
+  }
+
+  @override
   String get subtitleHdrSeparate => 'Estilo de HDR independiente';
 
   @override
@@ -33931,6 +34032,12 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
   @override
   String get bookReaderControlsStayVisible =>
       'Los controles permanecen visibles';
+
+  @override
+  String get settingsHide => 'Ocultar configuración';
+
+  @override
+  String get settingsShow => 'Mostrar configuración';
 
   @override
   String settingsPreviewCollectionsOffInHomeRows(
@@ -52128,6 +52235,36 @@ class AppLocalizationsEsAr extends AppLocalizationsEs {
   String get seerrStatusPilot => 'Piloto';
 
   @override
+  String seerrReleasedDecade(int year) {
+    return 'Años $year';
+  }
+
+  @override
+  String seerrReleasedBefore(int year) {
+    return 'Antes de $year';
+  }
+
+  @override
+  String seerrMinimumValue(int value) {
+    return '$value+';
+  }
+
+  @override
+  String seerrRuntimeUnder(String duration) {
+    return 'Menos de $duration';
+  }
+
+  @override
+  String seerrRuntimeBetween(String from, String to) {
+    return 'De $from a $to';
+  }
+
+  @override
+  String seerrRuntimeOver(String duration) {
+    return 'Más de $duration';
+  }
+
+  @override
   String get subtitleHdrSeparate => 'Estilo separado para HDR';
 
   @override
@@ -54341,6 +54478,12 @@ class AppLocalizationsEsAr extends AppLocalizationsEs {
   String get settingsLivePreview => 'Vista previa en vivo';
 
   @override
+  String get settingsHide => 'Ocultar ajustes';
+
+  @override
+  String get settingsShow => 'Mostrar ajustes';
+
+  @override
   String settingsPreviewShowsOn(String screen) {
     return 'Se ve en la vista previa de $screen';
   }
@@ -56048,7 +56191,7 @@ class AppLocalizationsEsAr extends AppLocalizationsEs {
 
   @override
   String get displayRewatchRowSubtitle =>
-      'Muestra la fila Volver a ver en las secciones de Inicio';
+      'Muestra la fila Volver a ver en las secciones de Inicio.';
 
   @override
   String get rewatchSortDescription =>
@@ -67796,6 +67939,36 @@ class AppLocalizationsEsDo extends AppLocalizationsEs {
   String get seerrStatusPilot => 'Piloto';
 
   @override
+  String seerrReleasedDecade(int year) {
+    return 'Años $year';
+  }
+
+  @override
+  String seerrReleasedBefore(int year) {
+    return 'Antes de $year';
+  }
+
+  @override
+  String seerrMinimumValue(int value) {
+    return '$value+';
+  }
+
+  @override
+  String seerrRuntimeUnder(String duration) {
+    return 'Menos de $duration';
+  }
+
+  @override
+  String seerrRuntimeBetween(String from, String to) {
+    return 'De $from a $to';
+  }
+
+  @override
+  String seerrRuntimeOver(String duration) {
+    return 'Más de $duration';
+  }
+
+  @override
   String get subtitleHdrSeparate => 'Estilo HDR independiente';
 
   @override
@@ -69066,6 +69239,12 @@ class AppLocalizationsEsDo extends AppLocalizationsEs {
   @override
   String get bookReaderControlsStayVisible =>
       'Los controles permanecen visibles';
+
+  @override
+  String get settingsHide => 'Ocultar configuración';
+
+  @override
+  String get settingsShow => 'Mostrar configuración';
 
   @override
   String settingsPreviewCollectionsOffInHomeRows(
@@ -87281,6 +87460,36 @@ class AppLocalizationsEsMx extends AppLocalizationsEs {
   String get seerrStatusPilot => 'Piloto';
 
   @override
+  String seerrReleasedDecade(int year) {
+    return 'Años $year';
+  }
+
+  @override
+  String seerrReleasedBefore(int year) {
+    return 'Antes de $year';
+  }
+
+  @override
+  String seerrMinimumValue(int value) {
+    return '$value+';
+  }
+
+  @override
+  String seerrRuntimeUnder(String duration) {
+    return 'Menos de $duration';
+  }
+
+  @override
+  String seerrRuntimeBetween(String from, String to) {
+    return 'De $from a $to';
+  }
+
+  @override
+  String seerrRuntimeOver(String duration) {
+    return 'Más de $duration';
+  }
+
+  @override
   String get subtitleHdrSeparate => 'Estilo independiente para HDR';
 
   @override
@@ -89502,6 +89711,12 @@ class AppLocalizationsEsMx extends AppLocalizationsEs {
 
   @override
   String get settingsLivePreview => 'Vista previa en vivo';
+
+  @override
+  String get settingsHide => 'Ocultar configuración';
+
+  @override
+  String get settingsShow => 'Mostrar configuración';
 
   @override
   String settingsPreviewShowsOn(String screen) {

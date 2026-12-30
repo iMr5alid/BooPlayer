@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get_it/get_it.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_symbols_icons/symbols.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../../l10n/app_localizations.dart';
 import '../../../preference/bottom_nav_tabs.dart';
@@ -21,7 +22,8 @@ import 'bottom_nav_tab.dart';
 
 String bottomNavTabLabel(AppLocalizations l10n, BottomNavTab tab) =>
     switch (tab) {
-      BottomNavTab.search => l10n.search,
+      BottomNavTab.search =>
+        AppScope.current.ownInterface ? l10n.exploreTitle : l10n.search,
       BottomNavTab.libraries => l10n.libraries,
       BottomNavTab.favorites => l10n.favorites,
       BottomNavTab.genres => l10n.genres,
@@ -87,7 +89,9 @@ Widget bottomNavTabIconWidget(
 
   return switch (tab) {
     BottomNavTab.search =>
-      adaptive(Icons.search_rounded, Icons.search_rounded),
+      AppScope.current.ownInterface
+          ? adaptive(Icons.explore_rounded, Icons.explore_outlined)
+          : adaptive(Icons.search_rounded, Icons.search_rounded),
     BottomNavTab.libraries =>
       adaptive(Icons.video_library_rounded, Icons.video_library_outlined),
     BottomNavTab.favorites =>
