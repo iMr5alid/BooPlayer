@@ -19003,7 +19003,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Энэ хаяг нь {serverName} серверийн Jellyfin-тэй нийцтэй үйлчилгээ байна. BooPlayer нь {address} хаягаар Silo-д шууд холбогдож, Silo-ийн өөрийн боломжуудыг ашиглаж болно.",
+    "siloNativeOfferMessage": "Энэ хаяг нь {serverName} серверийн Jellyfin-тэй нийцтэй үйлчилгээ байна. Moonfin нь {address} хаягаар Silo-д шууд холбогдож, Silo-ийн өөрийн боломжуудыг ашиглаж болно.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19023,11 +19023,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Энэ Silo серверт BooPlayer-ий илүү шинэ хувилбар шаардлагатай. Ашиглахын тулд BooPlayer-ийг шинэчилнэ үү.",
+    "siloAppUpdateRequired": "Энэ Silo серверт Moonfin-ий илүү шинэ хувилбар шаардлагатай. Ашиглахын тулд Moonfin-ийг шинэчилнэ үү.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Энэ Silo сервер BooPlayer-ий энэ хувилбарт хэт хуучирсан байна. Ашиглахын тулд Silo-г шинэчилнэ үү.",
+    "siloServerUpdateRequired": "Энэ Silo сервер Moonfin-ий энэ хувилбарт хэт хуучирсан байна. Ашиглахын тулд Silo-г шинэчилнэ үү.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19079,7 +19079,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Тоглуулахын тулд энэ Silo серверт BooPlayer-ий илүү шинэ хувилбар шаардлагатай.",
+    "siloPlaybackUpdateRequired": "Тоглуулахын тулд энэ Silo серверт Moonfin-ий илүү шинэ хувилбар шаардлагатай.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },

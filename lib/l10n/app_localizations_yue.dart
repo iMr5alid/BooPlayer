@@ -17609,7 +17609,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return '呢個位址係 $serverName 嘅 Jellyfin 相容服務。BooPlayer 可以直接經 $address 連接 Silo，使用 Silo 原生功能。';
+    return '呢個位址係 $serverName 嘅 Jellyfin 相容服務。Moonfin 可以直接經 $address 連接 Silo，使用 Silo 原生功能。';
   }
 
   @override
@@ -17620,11 +17620,11 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      '呢個 Silo 伺服器需要較新版本嘅 BooPlayer。請更新 BooPlayer 後再使用。';
+      '呢個 Silo 伺服器需要較新版本嘅 Moonfin。請更新 Moonfin 後再使用。';
 
   @override
   String get siloServerUpdateRequired =>
-      '呢個 Silo 伺服器版本太舊，唔相容目前嘅 BooPlayer。請更新 Silo 後再使用。';
+      '呢個 Silo 伺服器版本太舊，唔相容目前嘅 Moonfin。請更新 Silo 後再使用。';
 
   @override
   String get siloTooManyAttempts => '嘗試次數過多。請稍後再試。';
@@ -17668,8 +17668,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get siloPlaybackUnavailable => '呢個 Silo 伺服器目前唔提供播放功能。';
 
   @override
-  String get siloPlaybackUpdateRequired =>
-      '呢個 Silo 伺服器需要較新版本嘅 BooPlayer 先可以播放。';
+  String get siloPlaybackUpdateRequired => '呢個 Silo 伺服器需要較新版本嘅 Moonfin 先可以播放。';
 
   @override
   String get siloPlaybackEndedOnServer => 'Silo 伺服器已經結束呢次播放。';
@@ -19674,6 +19673,30 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get continueWatchingAction => 'Continue';
+
+  @override
+  String get playerCaptionSpeed => 'Speed';
+
+  @override
+  String get playerCaptionZoom => 'Zoom';
+
+  @override
+  String get playerCaptionRotation => 'Rotation';
+
+  @override
+  String get playerCaptionCrew => 'Cast';
+
+  @override
+  String get playerCaptionInfo => 'Info';
+
+  @override
+  String get playerCaptionQueue => 'Queue';
+
+  @override
+  String get playerCaptionWindow => 'Window';
+
+  @override
+  String get playerCaptionLock => 'Lock controls';
 
   @override
   String get exploreTitle => 'Explore';
@@ -37359,7 +37382,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return '此地址是 $serverName 的 Jellyfin 兼容服务。BooPlayer 可通过 $address 直接连接到 Silo，并使用 Silo 的原生功能。';
+    return '此地址是 $serverName 的 Jellyfin 兼容服务。Moonfin 可通过 $address 直接连接到 Silo，并使用 Silo 的原生功能。';
   }
 
   @override
@@ -37370,11 +37393,11 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get siloAppUpdateRequired =>
-      '此 Silo 服务器需要更新版本的 BooPlayer。请更新 BooPlayer 后使用。';
+      '此 Silo 服务器需要更新版本的 Moonfin。请更新 Moonfin 后使用。';
 
   @override
   String get siloServerUpdateRequired =>
-      '此 Silo 服务器版本过旧，无法与此版本的 BooPlayer 兼容。请更新 Silo 后使用。';
+      '此 Silo 服务器版本过旧，无法与此版本的 Moonfin 兼容。请更新 Silo 后使用。';
 
   @override
   String get siloTooManyAttempts => '尝试次数过多。请稍后重试。';
@@ -37418,7 +37441,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get siloPlaybackUnavailable => '此 Silo 服务器未启用播放功能。';
 
   @override
-  String get siloPlaybackUpdateRequired => '此 Silo 服务器需要更新版本的 BooPlayer 才能播放。';
+  String get siloPlaybackUpdateRequired => '此 Silo 服务器需要更新版本的 Moonfin 才能播放。';
 
   @override
   String get siloPlaybackEndedOnServer => '播放已在 Silo 服务器端结束。';
@@ -56963,7 +56986,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return '此位址為 $serverName 的 Jellyfin 相容服務。BooPlayer 可直接透過 $address 連接 Silo，並使用 Silo 的專屬功能。';
+    return '此位址為 $serverName 的 Jellyfin 相容服務。Moonfin 可直接透過 $address 連接 Silo，並使用 Silo 的專屬功能。';
   }
 
   @override
@@ -56974,11 +56997,11 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get siloAppUpdateRequired =>
-      '此 Silo 伺服器需要較新版本的 BooPlayer。請更新 BooPlayer 以繼續使用。';
+      '此 Silo 伺服器需要較新版本的 Moonfin。請更新 Moonfin 以繼續使用。';
 
   @override
   String get siloServerUpdateRequired =>
-      '此 Silo 伺服器版本過舊，與目前版本的 BooPlayer 不相容。請更新 Silo 以繼續使用。';
+      '此 Silo 伺服器版本過舊，與目前版本的 Moonfin 不相容。請更新 Silo 以繼續使用。';
 
   @override
   String get siloTooManyAttempts => '嘗試次數過多。請稍後再試。';
@@ -57020,7 +57043,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get siloPlaybackUnavailable => '此 Silo 伺服器無法使用播放功能。';
 
   @override
-  String get siloPlaybackUpdateRequired => '此 Silo 伺服器需要較新版本的 BooPlayer 才能播放。';
+  String get siloPlaybackUpdateRequired => '此 Silo 伺服器需要較新版本的 Moonfin 才能播放。';
 
   @override
   String get siloPlaybackEndedOnServer => 'Silo 伺服器已結束播放。';

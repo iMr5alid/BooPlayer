@@ -18691,7 +18691,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return 'Este enderezo é o servizo compatible con Jellyfin de $serverName. BooPlayer pode conectarse directamente a Silo en $address, coas funcións propias de Silo.';
+    return 'Este enderezo é o servizo compatible con Jellyfin de $serverName. Moonfin pode conectarse directamente a Silo en $address, coas funcións propias de Silo.';
   }
 
   @override
@@ -18702,11 +18702,11 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      'Este servidor de Silo necesita unha versión máis recente de BooPlayer. Actualiza BooPlayer para usalo.';
+      'Este servidor de Silo necesita unha versión máis recente de Moonfin. Actualiza Moonfin para usalo.';
 
   @override
   String get siloServerUpdateRequired =>
-      'Este servidor de Silo é demasiado antigo para esta versión de BooPlayer. Actualiza Silo para usalo.';
+      'Este servidor de Silo é demasiado antigo para esta versión de Moonfin. Actualiza Silo para usalo.';
 
   @override
   String get siloTooManyAttempts => 'Demasiados intentos. Téntao máis tarde.';
@@ -18753,7 +18753,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      'Este servidor de Silo necesita unha versión máis recente de BooPlayer para reproducir.';
+      'Este servidor de Silo necesita unha versión máis recente de Moonfin para reproducir.';
 
   @override
   String get siloPlaybackEndedOnServer =>
@@ -20887,6 +20887,30 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get continueWatchingAction => 'Continue';
+
+  @override
+  String get playerCaptionSpeed => 'Speed';
+
+  @override
+  String get playerCaptionZoom => 'Zoom';
+
+  @override
+  String get playerCaptionRotation => 'Rotation';
+
+  @override
+  String get playerCaptionCrew => 'Cast';
+
+  @override
+  String get playerCaptionInfo => 'Info';
+
+  @override
+  String get playerCaptionQueue => 'Queue';
+
+  @override
+  String get playerCaptionWindow => 'Window';
+
+  @override
+  String get playerCaptionLock => 'Lock controls';
 
   @override
   String get exploreTitle => 'Explore';

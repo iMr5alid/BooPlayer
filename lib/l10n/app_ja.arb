@@ -19003,7 +19003,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "このアドレスは {serverName} の Jellyfin 互換サービスです。BooPlayer は {address} から Silo に直接接続して、Silo 独自の機能を利用できます。",
+    "siloNativeOfferMessage": "このアドレスは {serverName} の Jellyfin 互換サービスです。Moonfin は {address} から Silo に直接接続して、Silo 独自の機能を利用できます。",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19023,11 +19023,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "この Silo サーバーを使用するには、新しいバージョンの BooPlayer が必要です。BooPlayer をアップデートしてください。",
+    "siloAppUpdateRequired": "この Silo サーバーを使用するには、新しいバージョンの Moonfin が必要です。Moonfin をアップデートしてください。",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "この Silo サーバーは、このバージョンの BooPlayer には古すぎます。Silo をアップデートしてください。",
+    "siloServerUpdateRequired": "この Silo サーバーは、このバージョンの Moonfin には古すぎます。Silo をアップデートしてください。",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19079,7 +19079,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "この Silo サーバーで再生するには、新しいバージョンの BooPlayer が必要です。",
+    "siloPlaybackUpdateRequired": "この Silo サーバーで再生するには、新しいバージョンの Moonfin が必要です。",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },

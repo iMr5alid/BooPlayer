@@ -324,7 +324,7 @@ void main() {
       await toLastStep(tester);
 
       // Down the themes, past the playback languages, onto the Moonbase row.
-      for (var i = 0; i < 5; i++) {
+      for (var i = 0; i < 7; i++) {
         await press(tester, LogicalKeyboardKey.arrowDown);
       }
       await press(tester, LogicalKeyboardKey.enter);

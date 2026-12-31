@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get_it/get_it.dart';
 import 'package:moonfin_design/moonfin_design.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../l10n/app_localizations.dart';
 import '../../preference/user_preferences.dart';
@@ -74,14 +75,14 @@ Future<T?> showStyledPlayerDialog<T>(
                 Padding(
                   padding: EdgeInsets.fromLTRB(24, 0, 24, subtitle != null ? 4 : 12),
                   child: Align(
-                    alignment: Alignment.centerLeft,
+                    alignment: AlignmentDirectional.centerStart,
                     child: titleImage == null
                         ? titleText
                         : Image(
                             image: titleImage,
                             height: 44,
                             fit: BoxFit.contain,
-                            alignment: Alignment.centerLeft,
+                            alignment: AlignmentDirectional.centerStart,
                             errorBuilder: (_, _, _) => titleText,
                           ),
                   ),
@@ -90,7 +91,7 @@ Future<T?> showStyledPlayerDialog<T>(
                   Padding(
                     padding: const EdgeInsets.fromLTRB(24, 0, 24, 12),
                     child: Align(
-                      alignment: Alignment.centerLeft,
+                      alignment: AlignmentDirectional.centerStart,
                       child: Text(
                         subtitle,
                         style: TextStyle(
@@ -341,17 +342,18 @@ class _TrackRowState extends State<_TrackRow> {
             children: [
               if (widget.option.icon case final icon?)
                 Padding(
-                  padding: const EdgeInsets.only(right: 12),
+                  padding: const EdgeInsetsDirectional.only(end: 12),
                   child: Icon(icon, color: Colors.white70, size: 20),
                 )
               else if (widget.isSelected)
                 Padding(
-                  padding: const EdgeInsets.only(right: 12),
+                  padding: const EdgeInsetsDirectional.only(end: 12),
                   child: Icon(Icons.check_circle, color: AppColorScheme.accent, size: 20),
                 )
-              else
+              // Cancel closes the list and isn't one of its choices.
+              else if (!widget.dimmed || !AppScope.current.ownInterface)
                 const Padding(
-                  padding: EdgeInsets.only(right: 12),
+                  padding: EdgeInsetsDirectional.only(end: 12),
                   child: Icon(Icons.radio_button_unchecked, color: Colors.white38, size: 20),
                 ),
               Expanded(

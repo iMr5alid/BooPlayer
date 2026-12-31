@@ -13499,11 +13499,11 @@
     "@unableToRequestLaterShowing": {
         "description": "Snackbar when the recording started but asking for a future showing failed"
     },
-    "siloAppUpdateRequired": "Este servidor Silo necesita una versión más reciente de BooPlayer. Actualice BooPlayer para usarlo.",
+    "siloAppUpdateRequired": "Este servidor Silo necesita una versión más reciente de Moonfin. Actualice Moonfin para usarlo.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Este servidor Silo es demasiado antiguo para esta versión de BooPlayer. Actualice Silo para usarlo.",
+    "siloServerUpdateRequired": "Este servidor Silo es demasiado antiguo para esta versión de Moonfin. Actualice Silo para usarlo.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -13533,7 +13533,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Este servidor Silo necesita una versión más reciente de BooPlayer para reproducir.",
+    "siloPlaybackUpdateRequired": "Este servidor Silo necesita una versión más reciente de Moonfin para reproducir.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },

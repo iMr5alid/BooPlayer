@@ -18897,7 +18897,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Ova je adresa usluga poslužitelja {serverName} kompatibilna sa sustavom Jellyfin. BooPlayer se može izravno povezati s poslužiteljem Silo na adresi {address}, uz vlastite značajke poslužitelja Silo.",
+    "siloNativeOfferMessage": "Ova je adresa usluga poslužitelja {serverName} kompatibilna sa sustavom Jellyfin. Moonfin se može izravno povezati s poslužiteljem Silo na adresi {address}, uz vlastite značajke poslužitelja Silo.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -18917,11 +18917,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Ovaj poslužitelj Silo zahtijeva noviju verziju aplikacije BooPlayer. Ažurirajte BooPlayer kako biste ga koristili.",
+    "siloAppUpdateRequired": "Ovaj poslužitelj Silo zahtijeva noviju verziju aplikacije Moonfin. Ažurirajte Moonfin kako biste ga koristili.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Ovaj poslužitelj Silo prestar je za ovu verziju aplikacije BooPlayer. Ažurirajte Silo kako biste ga koristili.",
+    "siloServerUpdateRequired": "Ovaj poslužitelj Silo prestar je za ovu verziju aplikacije Moonfin. Ažurirajte Silo kako biste ga koristili.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -18973,7 +18973,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Za reprodukciju na ovom poslužitelju Silo potrebna je novija verzija aplikacije BooPlayer.",
+    "siloPlaybackUpdateRequired": "Za reprodukciju na ovom poslužitelju Silo potrebna je novija verzija aplikacije Moonfin.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },

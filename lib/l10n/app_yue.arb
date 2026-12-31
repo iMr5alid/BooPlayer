@@ -19003,7 +19003,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "呢個位址係 {serverName} 嘅 Jellyfin 相容服務。BooPlayer 可以直接經 {address} 連接 Silo，使用 Silo 原生功能。",
+    "siloNativeOfferMessage": "呢個位址係 {serverName} 嘅 Jellyfin 相容服務。Moonfin 可以直接經 {address} 連接 Silo，使用 Silo 原生功能。",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19023,11 +19023,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "呢個 Silo 伺服器需要較新版本嘅 BooPlayer。請更新 BooPlayer 後再使用。",
+    "siloAppUpdateRequired": "呢個 Silo 伺服器需要較新版本嘅 Moonfin。請更新 Moonfin 後再使用。",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "呢個 Silo 伺服器版本太舊，唔相容目前嘅 BooPlayer。請更新 Silo 後再使用。",
+    "siloServerUpdateRequired": "呢個 Silo 伺服器版本太舊，唔相容目前嘅 Moonfin。請更新 Silo 後再使用。",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19079,7 +19079,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "呢個 Silo 伺服器需要較新版本嘅 BooPlayer 先可以播放。",
+    "siloPlaybackUpdateRequired": "呢個 Silo 伺服器需要較新版本嘅 Moonfin 先可以播放。",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },

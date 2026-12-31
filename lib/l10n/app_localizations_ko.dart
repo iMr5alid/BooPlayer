@@ -17856,7 +17856,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return '이 주소는 $serverName의 Jellyfin 호환 서비스입니다. BooPlayer은 $address에서 Silo에 직접 연결해 Silo 고유 기능을 사용할 수 있습니다.';
+    return '이 주소는 $serverName의 Jellyfin 호환 서비스입니다. Moonfin은 $address에서 Silo에 직접 연결해 Silo 고유 기능을 사용할 수 있습니다.';
   }
 
   @override
@@ -17867,11 +17867,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      '이 Silo 서버를 사용하려면 최신 버전의 BooPlayer이 필요합니다. BooPlayer을 업데이트하세요.';
+      '이 Silo 서버를 사용하려면 최신 버전의 Moonfin이 필요합니다. Moonfin을 업데이트하세요.';
 
   @override
   String get siloServerUpdateRequired =>
-      '이 Silo 서버는 이 버전의 BooPlayer에서 사용하기에 너무 오래되었습니다. Silo를 업데이트하세요.';
+      '이 Silo 서버는 이 버전의 Moonfin에서 사용하기에 너무 오래되었습니다. Silo를 업데이트하세요.';
 
   @override
   String get siloTooManyAttempts => '시도 횟수가 너무 많습니다. 나중에 다시 시도하세요.';
@@ -17916,7 +17916,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      '이 Silo 서버에서 재생하려면 최신 버전의 BooPlayer이 필요합니다.';
+      '이 Silo 서버에서 재생하려면 최신 버전의 Moonfin이 필요합니다.';
 
   @override
   String get siloPlaybackEndedOnServer => 'Silo 서버에서 재생이 종료되었습니다.';
@@ -19943,6 +19943,30 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get continueWatchingAction => 'Continue';
+
+  @override
+  String get playerCaptionSpeed => 'Speed';
+
+  @override
+  String get playerCaptionZoom => 'Zoom';
+
+  @override
+  String get playerCaptionRotation => 'Rotation';
+
+  @override
+  String get playerCaptionCrew => 'Cast';
+
+  @override
+  String get playerCaptionInfo => 'Info';
+
+  @override
+  String get playerCaptionQueue => 'Queue';
+
+  @override
+  String get playerCaptionWindow => 'Window';
+
+  @override
+  String get playerCaptionLock => 'Lock controls';
 
   @override
   String get exploreTitle => 'Explore';

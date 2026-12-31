@@ -13414,11 +13414,11 @@
     "@subtitleSyncStillRunning": {
         "description": "Silo subtitle sync: Moonfin stopped following a job that was still running"
     },
-    "siloPlaybackUpdateRequired": "Šiam Silo serveriui leisti reikalinga naujesnė BooPlayer versija.",
+    "siloPlaybackUpdateRequired": "Šiam Silo serveriui leisti reikalinga naujesnė Moonfin versija.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
-    "siloAppUpdateRequired": "Šiam Silo serveriui reikalinga naujesnė BooPlayer versija. Atnaujinkite BooPlayer, kad galėtumėte juo naudotis.",
+    "siloAppUpdateRequired": "Šiam Silo serveriui reikalinga naujesnė Moonfin versija. Atnaujinkite Moonfin, kad galėtumėte juo naudotis.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
@@ -19962,7 +19962,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Šis adresas yra su Jellyfin suderinama {serverName} paslauga. BooPlayer gali prisijungti prie Silo tiesiogiai adresu {address} ir naudoti Silo funkcijas.",
+    "siloNativeOfferMessage": "Šis adresas yra su Jellyfin suderinama {serverName} paslauga. Moonfin gali prisijungti prie Silo tiesiogiai adresu {address} ir naudoti Silo funkcijas.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19982,7 +19982,7 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloServerUpdateRequired": "Šis Silo serveris per senas šiai BooPlayer versijai. Atnaujinkite Silo, kad galėtumėte juo naudotis.",
+    "siloServerUpdateRequired": "Šis Silo serveris per senas šiai Moonfin versijai. Atnaujinkite Silo, kad galėtumėte juo naudotis.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },

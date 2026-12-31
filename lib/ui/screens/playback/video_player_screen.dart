@@ -27,6 +27,7 @@ import '../../../playback/subtitle_view_config.dart';
 import '../../../playback/system_volume.dart';
 import '../../../util/fullscreen_helper.dart';
 import '../../../util/scroll_sensitivity_binding.dart';
+import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/horizontal_scroll_section.dart';
 import '../../widgets/image_source.dart';
 import '../../widgets/marquee_text.dart';
@@ -118,6 +119,7 @@ import 'playback_takeover.dart';
 import 'episode_browser.dart';
 import 'episode_browser_panel.dart';
 import 'kids_player_controls.dart';
+import 'amber_osd.dart';
 import 'osd_buttons.dart';
 import 'playback_ended_by_server.dart';
 import 'trickplay_housing_inset.dart';
@@ -5271,7 +5273,9 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
       child: Container(
         key: _topOverlayKey,
         padding: EdgeInsets.only(
-          top: padding.top + AppSpacing.spaceSm,
+          top:
+              padding.top +
+              (amberOsd ? AppSpacing.spaceMd : AppSpacing.spaceSm),
           left: math.max(AppSpacing.spaceLg, sides.left),
           right: math.max(AppSpacing.spaceLg, sides.right),
           bottom: AppSpacing.spaceMd,
@@ -5285,7 +5289,15 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
         ),
         child: Row(
           children: [
-            if (!PlatformDetection.useLeanbackUi && !PlatformDetection.isTV)
+            if (amberOsd)
+              AmberIconButton(
+                icon: Icons.arrow_back_rounded,
+                tooltip: l10n.back,
+                onPressed: _exitPlayback,
+                overArt: true,
+              )
+            else if (!PlatformDetection.useLeanbackUi &&
+                !PlatformDetection.isTV)
               IconButton(
                 onPressed: _exitPlayback,
                 tooltip: PlatformDetection.useDesktopUi
@@ -5297,9 +5309,18 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
                   size: 24 * _osdButtonScale,
                 ),
               ),
-            const SizedBox(width: AppSpacing.spaceSm),
+            SizedBox(
+              width: amberOsd ? AppSpacing.spaceMd : AppSpacing.spaceSm,
+            ),
             Expanded(child: _buildTitleInfo()),
-            if (_canMinimize)
+            if (_canMinimize && amberOsd)
+              AmberIconButton(
+                icon: Icons.picture_in_picture_alt_rounded,
+                tooltip: l10n.playerTooltipMinimize,
+                onPressed: _minimizePlayer,
+                overArt: true,
+              )
+            else if (_canMinimize)
               IconButton(
                 onPressed: _minimizePlayer,
                 tooltip: l10n.playerTooltipMinimize,
@@ -5311,14 +5332,17 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
               ),
             if (PlatformDetection.useMobileUi &&
                 _prefs.get(UserPreferences.osdLockEnabled))
+              if (amberOsd) ...[
+                const SizedBox(width: AppSpacing.spaceSm),
+                AmberIconButton(
+                  icon: Icons.lock_open_rounded,
+                  tooltip: l10n.playerCaptionLock,
+                  onPressed: _lockOsd,
+                  overArt: true,
+                ),
+              ] else
               IconButton(
-                onPressed: () {
-                  _hideTimer?.cancel();
-                  setState(() {
-                    _controlsVisible = false;
-                    _isOsdLocked = true;
-                  });
-                },
+                onPressed: _lockOsd,
                 icon: const AdaptiveIcon(
                   Icons.lock_outline,
                   color: Colors.white,
@@ -5329,6 +5353,14 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
         ),
       ),
     );
+  }
+
+  void _lockOsd() {
+    _hideTimer?.cancel();
+    setState(() {
+      _controlsVisible = false;
+      _isOsdLocked = true;
+    });
   }
 
   Widget _buildTitleInfo() {
@@ -5374,6 +5406,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
               logoUrl,
               headers: serverImageHeaders,
             ),
+            maxHeight: amberOsd ? 36 : null,
             errorBuilder: (_, _, _) => Text(
               seriesName ?? titleText,
               style: const TextStyle(
@@ -6323,8 +6356,10 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
             MediaQuery.of(context).orientation == Orientation.landscape;
         final scale = _osdButtonScale;
         final rowSize = osdRowButtonSize(landscape: isLandscape);
-        final secondaryIconSize = rowSize.icon * scale;
-        final secondaryExtent = rowSize.extent * scale;
+        final secondaryIconSize = amberOsd ? 24.0 : rowSize.icon * scale;
+        final secondaryExtent = amberOsd
+            ? AmberOsdRow.extent
+            : rowSize.extent * scale;
         final secondaryTextSize = isLandscape
             ? AppTypography.fontSizeMd
             : AppTypography.fontSizeSm;
@@ -6553,6 +6588,21 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
                   : _tooltipMessage(l10n.playerTooltipFloatOnTop),
             ),
         };
+
+        if (amberOsd) {
+          return AmberOsdRow(
+            onInteract: _showControls,
+            entries: [
+              for (final button in osdButtonLayout.ordered(
+                amberOsdOrder,
+                (button) => button.id,
+                _prefs,
+              ))
+                if (byButton[button] case final child?)
+                  (button: button, child: child),
+            ],
+          );
+        }
 
         final secondaryButtons = _wireTvSecondaryEnds([
           for (final button in osdButtonLayout.ordered(
@@ -7530,6 +7580,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
       builder: (context, snap) {
         final l10n = AppLocalizations.of(context);
         final isPlaying = _isPlayingShown;
+        if (amberOsd) return _buildAmberTransport(isPlaying);
 
         return osdCenterTransport(
           _osdButtonScale,
@@ -7585,6 +7636,66 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
           },
         );
       },
+    );
+  }
+
+  /// The transport in this app's own look: the white disc between the seeks,
+  /// and the skips only where there's something to skip to.
+  Widget _buildAmberTransport(bool isPlaying) {
+    final l10n = AppLocalizations.of(context);
+    final landscape =
+        MediaQuery.orientationOf(context) == Orientation.landscape;
+    final skips = _queue.items.length > 1 || _chapters.isNotEmpty;
+    final gap = SizedBox(width: landscape ? 30 : 14);
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        if (skips) ...[
+          _controlButton(
+            Icons.skip_previous_rounded,
+            onPressed: _manager.previous,
+            size: 32,
+            extent: 52,
+            tooltip: l10n.playerTooltipPrevious,
+          ),
+          gap,
+        ],
+        _controlButton(
+          seekBackIcon(_prefs.get(UserPreferences.skipBackLength)),
+          onPressed: () =>
+              _seekRelative(-_prefs.get(UserPreferences.skipBackLength)),
+          size: 36,
+          extent: 56,
+          tooltip: l10n.playerTooltipSeekBack,
+        ),
+        gap,
+        AmberPlayButton(
+          playing: isPlaying,
+          focusNode: _primaryPlayFocus,
+          onPressed: () => _handleControlButtonPress(
+            () => isPlaying ? _manager.pause() : _resumeWithConfiguredRewind(),
+          ),
+        ),
+        gap,
+        _controlButton(
+          seekForwardIcon(_prefs.get(UserPreferences.skipForwardLength)),
+          onPressed: () =>
+              _seekRelative(_prefs.get(UserPreferences.skipForwardLength)),
+          size: 36,
+          extent: 56,
+          tooltip: l10n.playerTooltipSeekForward,
+        ),
+        if (skips) ...[
+          gap,
+          _controlButton(
+            Icons.skip_next_rounded,
+            onPressed: _manager.next,
+            size: 32,
+            extent: 52,
+            tooltip: l10n.next,
+          ),
+        ],
+      ],
     );
   }
 

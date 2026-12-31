@@ -3192,7 +3192,9 @@ class UserPreferences extends ChangeNotifier {
 
   static final playbackTimeAboveRight = EnumPreference(
     key: 'playback_time_above_right',
-    defaultValue: PlaybackTimeSlot.endsAt,
+    defaultValue: AppScope.current.ownInterface
+        ? PlaybackTimeSlot.none
+        : PlaybackTimeSlot.endsAt,
     values: PlaybackTimeSlot.values,
   );
 
@@ -3204,7 +3206,9 @@ class UserPreferences extends ChangeNotifier {
 
   static final playbackTimeBelowCenter = EnumPreference(
     key: 'playback_time_below_center',
-    defaultValue: PlaybackTimeSlot.none,
+    defaultValue: AppScope.current.ownInterface
+        ? PlaybackTimeSlot.endsAt
+        : PlaybackTimeSlot.none,
     values: PlaybackTimeSlot.values,
   );
 
@@ -3382,7 +3386,11 @@ class UserPreferences extends ChangeNotifier {
   /// the device rather than the account, so it isn't synced.
   static final applePlayerUi = EnumPreference(
     key: 'pref_apple_player_ui',
-    defaultValue: ApplePlayerUi.native,
+    // An iPhone opens in this app's own controls. Apple TV keeps the system's,
+    // which its remote is made for.
+    defaultValue: AppScope.current.ownInterface && PlatformDetection.isIOS
+        ? ApplePlayerUi.flutter
+        : ApplePlayerUi.native,
     values: ApplePlayerUi.values,
   );
 

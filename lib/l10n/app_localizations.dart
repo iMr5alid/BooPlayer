@@ -31728,7 +31728,7 @@ abstract class AppLocalizations {
   /// Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service
   ///
   /// In en, this message translates to:
-  /// **'This address is the Jellyfin-compatible service of {serverName}. BooPlayer can connect to Silo directly at {address}, with Silo\'s own features.'**
+  /// **'This address is the Jellyfin-compatible service of {serverName}. Moonfin can connect to Silo directly at {address}, with Silo\'s own features.'**
   String siloNativeOfferMessage(String serverName, String address);
 
   /// Button: add the Silo server through its native API
@@ -31746,13 +31746,13 @@ abstract class AppLocalizations {
   /// Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)
   ///
   /// In en, this message translates to:
-  /// **'This Silo server needs a newer version of BooPlayer. Update BooPlayer to use it.'**
+  /// **'This Silo server needs a newer version of Moonfin. Update Moonfin to use it.'**
   String get siloAppUpdateRequired;
 
   /// Shown when a Silo server's API is older than the one this version of Moonfin uses
   ///
   /// In en, this message translates to:
-  /// **'This Silo server is too old for this version of BooPlayer. Update Silo to use it.'**
+  /// **'This Silo server is too old for this version of Moonfin. Update Silo to use it.'**
   String get siloServerUpdateRequired;
 
   /// Shown when Silo refuses a request because of too many attempts (HTTP 429) without saying how long to wait
@@ -31800,7 +31800,7 @@ abstract class AppLocalizations {
   /// Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses
   ///
   /// In en, this message translates to:
-  /// **'This Silo server needs a newer version of BooPlayer to play.'**
+  /// **'This Silo server needs a newer version of Moonfin to play.'**
   String get siloPlaybackUpdateRequired;
 
   /// Player message: an administrator ended this playback session on the Silo server
@@ -35284,6 +35284,54 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Continue'**
   String get continueWatchingAction;
+
+  /// Speed button in the player, a word short enough to stand under it
+  ///
+  /// In en, this message translates to:
+  /// **'Speed'**
+  String get playerCaptionSpeed;
+
+  /// Zoom button in the player, a word short enough to stand under it
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom'**
+  String get playerCaptionZoom;
+
+  /// Rotation lock button in the player, a word short enough to stand under it
+  ///
+  /// In en, this message translates to:
+  /// **'Rotation'**
+  String get playerCaptionRotation;
+
+  /// Cast and crew button in the player, meaning the people, a word short enough to stand under it
+  ///
+  /// In en, this message translates to:
+  /// **'Cast'**
+  String get playerCaptionCrew;
+
+  /// Stream information button in the player, a word short enough to stand under it
+  ///
+  /// In en, this message translates to:
+  /// **'Info'**
+  String get playerCaptionInfo;
+
+  /// Playback queue button in the player, a word short enough to stand under it
+  ///
+  /// In en, this message translates to:
+  /// **'Queue'**
+  String get playerCaptionQueue;
+
+  /// Picture in picture button in the player, a word short enough to stand under it
+  ///
+  /// In en, this message translates to:
+  /// **'Window'**
+  String get playerCaptionWindow;
+
+  /// Button that locks the player controls against touches
+  ///
+  /// In en, this message translates to:
+  /// **'Lock controls'**
+  String get playerCaptionLock;
 
   /// Title of the screen for browsing and searching the library
   ///

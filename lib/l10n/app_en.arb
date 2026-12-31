@@ -18473,7 +18473,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "This address is the Jellyfin-compatible service of {serverName}. BooPlayer can connect to Silo directly at {address}, with Silo's own features.",
+    "siloNativeOfferMessage": "This address is the Jellyfin-compatible service of {serverName}. Moonfin can connect to Silo directly at {address}, with Silo's own features.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -18493,11 +18493,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "This Silo server needs a newer version of BooPlayer. Update BooPlayer to use it.",
+    "siloAppUpdateRequired": "This Silo server needs a newer version of Moonfin. Update Moonfin to use it.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "This Silo server is too old for this version of BooPlayer. Update Silo to use it.",
+    "siloServerUpdateRequired": "This Silo server is too old for this version of Moonfin. Update Silo to use it.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -18549,7 +18549,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "This Silo server needs a newer version of BooPlayer to play.",
+    "siloPlaybackUpdateRequired": "This Silo server needs a newer version of Moonfin to play.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -21239,6 +21239,38 @@
     "continueWatchingAction": "Continue",
     "@continueWatchingAction": {
         "description": "Play button label for a title that was left partway"
+    },
+    "playerCaptionSpeed": "Speed",
+    "@playerCaptionSpeed": {
+        "description": "Speed button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionZoom": "Zoom",
+    "@playerCaptionZoom": {
+        "description": "Zoom button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionRotation": "Rotation",
+    "@playerCaptionRotation": {
+        "description": "Rotation lock button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionCrew": "Cast",
+    "@playerCaptionCrew": {
+        "description": "Cast and crew button in the player, meaning the people, a word short enough to stand under it"
+    },
+    "playerCaptionInfo": "Info",
+    "@playerCaptionInfo": {
+        "description": "Stream information button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionQueue": "Queue",
+    "@playerCaptionQueue": {
+        "description": "Playback queue button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionWindow": "Window",
+    "@playerCaptionWindow": {
+        "description": "Picture in picture button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionLock": "Lock controls",
+    "@playerCaptionLock": {
+        "description": "Button that locks the player controls against touches"
     },
     "exploreTitle": "Explore",
     "@exploreTitle": {

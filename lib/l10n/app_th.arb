@@ -19003,7 +19003,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "ที่อยู่นี้เป็นบริการที่รองรับ Jellyfin ของ {serverName} โดย BooPlayer สามารถเชื่อมต่อกับ Silo โดยตรงได้ที่ {address} พร้อมฟีเจอร์เฉพาะของ Silo.",
+    "siloNativeOfferMessage": "ที่อยู่นี้เป็นบริการที่รองรับ Jellyfin ของ {serverName} โดย Moonfin สามารถเชื่อมต่อกับ Silo โดยตรงได้ที่ {address} พร้อมฟีเจอร์เฉพาะของ Silo.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19023,11 +19023,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "เซิร์ฟเวอร์ Silo นี้ต้องใช้ BooPlayer เวอร์ชันใหม่กว่า. อัปเดต BooPlayer เพื่อใช้งาน.",
+    "siloAppUpdateRequired": "เซิร์ฟเวอร์ Silo นี้ต้องใช้ Moonfin เวอร์ชันใหม่กว่า. อัปเดต Moonfin เพื่อใช้งาน.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "เซิร์ฟเวอร์ Silo นี้เก่าเกินไปสำหรับ BooPlayer เวอร์ชันนี้. อัปเดต Silo เพื่อใช้งาน.",
+    "siloServerUpdateRequired": "เซิร์ฟเวอร์ Silo นี้เก่าเกินไปสำหรับ Moonfin เวอร์ชันนี้. อัปเดต Silo เพื่อใช้งาน.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19079,7 +19079,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "เซิร์ฟเวอร์ Silo นี้ต้องใช้ BooPlayer เวอร์ชันใหม่กว่าจึงจะเล่นได้.",
+    "siloPlaybackUpdateRequired": "เซิร์ฟเวอร์ Silo นี้ต้องใช้ Moonfin เวอร์ชันใหม่กว่าจึงจะเล่นได้.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },

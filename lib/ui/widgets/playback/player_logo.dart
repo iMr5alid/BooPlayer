@@ -14,17 +14,29 @@ const double _maxWidthFraction = 0.34;
 double playerLogoHeight({
   required double? aspectRatio,
   required double screenWidth,
+  double normalHeight = _normalHeight,
 }) {
-  if (aspectRatio == null) return _normalHeight;
+  if (aspectRatio == null) return normalHeight;
   final maxWidth = screenWidth * _maxWidthFraction;
-  return (maxWidth / aspectRatio).clamp(_minHeight, _normalHeight);
+  return (maxWidth / aspectRatio).clamp(
+    normalHeight < _minHeight ? normalHeight : _minHeight,
+    normalHeight,
+  );
 }
 
 /// The item's logo in the player's top bar, sized by [playerLogoHeight].
 class PlayerLogo extends StatefulWidget {
-  const PlayerLogo({super.key, required this.image, this.errorBuilder});
+  const PlayerLogo({
+    super.key,
+    required this.image,
+    this.errorBuilder,
+    this.maxHeight,
+  });
 
   final ImageProvider image;
+
+  /// Replaces the height a logo starts at.
+  final double? maxHeight;
   final ImageErrorWidgetBuilder? errorBuilder;
 
   @override
@@ -80,9 +92,12 @@ class _PlayerLogoState extends State<PlayerLogo> {
       height: playerLogoHeight(
         aspectRatio: _aspectRatio,
         screenWidth: MediaQuery.sizeOf(context).width,
+        normalHeight: widget.maxHeight ?? _normalHeight,
       ),
       fit: BoxFit.contain,
-      alignment: Alignment.centerLeft,
+      alignment: widget.maxHeight == null
+          ? Alignment.centerLeft
+          : AlignmentDirectional.centerStart,
       errorBuilder: widget.errorBuilder,
     );
   }

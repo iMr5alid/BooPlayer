@@ -19035,7 +19035,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Denne adressen er den Jellyfin-kompatible tjenesten til {serverName}. BooPlayer kan koble direkte til Silo på {address}, med Silos egne funksjoner.",
+    "siloNativeOfferMessage": "Denne adressen er den Jellyfin-kompatible tjenesten til {serverName}. Moonfin kan koble direkte til Silo på {address}, med Silos egne funksjoner.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19055,11 +19055,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Denne Silo-serveren krever en nyere versjon av BooPlayer. Oppdater BooPlayer for å bruke den.",
+    "siloAppUpdateRequired": "Denne Silo-serveren krever en nyere versjon av Moonfin. Oppdater Moonfin for å bruke den.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Denne Silo-serveren er for gammel for denne versjonen av BooPlayer. Oppdater Silo for å bruke den.",
+    "siloServerUpdateRequired": "Denne Silo-serveren er for gammel for denne versjonen av Moonfin. Oppdater Silo for å bruke den.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19111,7 +19111,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Denne Silo-serveren krever en nyere versjon av BooPlayer for å spille av.",
+    "siloPlaybackUpdateRequired": "Denne Silo-serveren krever en nyere versjon av Moonfin for å spille av.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },

@@ -239,6 +239,7 @@ void main() {
       DetailScreenStyle.premiere,
       DetailScreenStyle.frost,
       DetailScreenStyle.marquee,
+      DetailScreenStyle.amber,
     },
     InterfaceLayout.phone: {
       DetailScreenStyle.classic,
@@ -247,6 +248,7 @@ void main() {
       DetailScreenStyle.nouveau,
       DetailScreenStyle.stage,
       DetailScreenStyle.marquee,
+      DetailScreenStyle.amber,
     },
   };
 

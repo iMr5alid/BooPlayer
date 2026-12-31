@@ -14831,11 +14831,11 @@
     "@unableToRequestLaterShowing": {
         "description": "Snackbar when the recording started but asking for a future showing failed"
     },
-    "siloAppUpdateRequired": "שרת Silo זה דורש גרסה חדשה יותר של BooPlayer. עדכן את BooPlayer כדי להשתמש בו.",
+    "siloAppUpdateRequired": "שרת Silo זה דורש גרסה חדשה יותר של Moonfin. עדכן את Moonfin כדי להשתמש בו.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "שרת Silo זה ישן מדי עבור גרסה זו של BooPlayer. עדכן את Silo כדי להשתמש בו.",
+    "siloServerUpdateRequired": "שרת Silo זה ישן מדי עבור גרסה זו של Moonfin. עדכן את Silo כדי להשתמש בו.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -14865,7 +14865,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "שרת Silo זה דורש גרסה חדשה יותר של BooPlayer כדי לנגן.",
+    "siloPlaybackUpdateRequired": "שרת Silo זה דורש גרסה חדשה יותר של Moonfin כדי לנגן.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -20726,7 +20726,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "כתובת זו היא השירות תואם-Jellyfin של {serverName}. BooPlayer יכול להתחבר ישירות ל-Silo בכתובת {address}, עם התכונות הייחודיות של Silo.",
+    "siloNativeOfferMessage": "כתובת זו היא השירות תואם-Jellyfin של {serverName}. Moonfin יכול להתחבר ישירות ל-Silo בכתובת {address}, עם התכונות הייחודיות של Silo.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {

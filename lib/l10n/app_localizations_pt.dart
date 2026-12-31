@@ -18616,7 +18616,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return 'Este endereço é o serviço compatível com Jellyfin de $serverName. O BooPlayer pode se conectar diretamente ao Silo em $address, com os recursos próprios do Silo.';
+    return 'Este endereço é o serviço compatível com Jellyfin de $serverName. O Moonfin pode se conectar diretamente ao Silo em $address, com os recursos próprios do Silo.';
   }
 
   @override
@@ -18627,11 +18627,11 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      'Este servidor Silo precisa de uma versão mais recente do BooPlayer. Atualize o BooPlayer para usá-lo.';
+      'Este servidor Silo precisa de uma versão mais recente do Moonfin. Atualize o Moonfin para usá-lo.';
 
   @override
   String get siloServerUpdateRequired =>
-      'Este servidor Silo é antigo demais para esta versão do BooPlayer. Atualize o Silo para usá-lo.';
+      'Este servidor Silo é antigo demais para esta versão do Moonfin. Atualize o Silo para usá-lo.';
 
   @override
   String get siloTooManyAttempts =>
@@ -18679,7 +18679,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      'Este servidor Silo precisa de uma versão mais recente do BooPlayer para reproduzir.';
+      'Este servidor Silo precisa de uma versão mais recente do Moonfin para reproduzir.';
 
   @override
   String get siloPlaybackEndedOnServer =>
@@ -20813,6 +20813,30 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get continueWatchingAction => 'Continue';
+
+  @override
+  String get playerCaptionSpeed => 'Speed';
+
+  @override
+  String get playerCaptionZoom => 'Zoom';
+
+  @override
+  String get playerCaptionRotation => 'Rotation';
+
+  @override
+  String get playerCaptionCrew => 'Cast';
+
+  @override
+  String get playerCaptionInfo => 'Info';
+
+  @override
+  String get playerCaptionQueue => 'Queue';
+
+  @override
+  String get playerCaptionWindow => 'Window';
+
+  @override
+  String get playerCaptionLock => 'Lock controls';
 
   @override
   String get exploreTitle => 'Explore';
@@ -39422,7 +39446,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return 'Este endereço é o serviço compatível com Jellyfin de $serverName. O BooPlayer pode se conectar diretamente ao Silo em $address, com os recursos nativos do Silo.';
+    return 'Este endereço é o serviço compatível com Jellyfin de $serverName. O Moonfin pode se conectar diretamente ao Silo em $address, com os recursos nativos do Silo.';
   }
 
   @override
@@ -39433,11 +39457,11 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get siloAppUpdateRequired =>
-      'Este servidor Silo precisa de uma versão mais recente do BooPlayer. Atualize o BooPlayer para usá-lo.';
+      'Este servidor Silo precisa de uma versão mais recente do Moonfin. Atualize o Moonfin para usá-lo.';
 
   @override
   String get siloServerUpdateRequired =>
-      'Este servidor Silo é antigo demais para esta versão do BooPlayer. Atualize o Silo para usá-lo.';
+      'Este servidor Silo é antigo demais para esta versão do Moonfin. Atualize o Silo para usá-lo.';
 
   @override
   String get siloTooManyAttempts =>
@@ -39485,7 +39509,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      'Este servidor Silo precisa de uma versão mais recente do BooPlayer para reproduzir.';
+      'Este servidor Silo precisa de uma versão mais recente do Moonfin para reproduzir.';
 
   @override
   String get siloPlaybackEndedOnServer =>
@@ -60239,7 +60263,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return 'Este endereço corresponde ao serviço compatível com Jellyfin de $serverName. O BooPlayer pode ligar-se diretamente ao Silo em $address, com as funcionalidades próprias do Silo.';
+    return 'Este endereço corresponde ao serviço compatível com Jellyfin de $serverName. O Moonfin pode ligar-se diretamente ao Silo em $address, com as funcionalidades próprias do Silo.';
   }
 
   @override
@@ -60250,11 +60274,11 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get siloAppUpdateRequired =>
-      'Este servidor Silo requer uma versão mais recente do BooPlayer. Atualize o BooPlayer para o utilizar.';
+      'Este servidor Silo requer uma versão mais recente do Moonfin. Atualize o Moonfin para o utilizar.';
 
   @override
   String get siloServerUpdateRequired =>
-      'Este servidor Silo é demasiado antigo para esta versão do BooPlayer. Atualize o Silo para o utilizar.';
+      'Este servidor Silo é demasiado antigo para esta versão do Moonfin. Atualize o Silo para o utilizar.';
 
   @override
   String get siloTooManyAttempts =>
@@ -60302,7 +60326,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      'Este servidor Silo precisa de uma versão mais recente do BooPlayer para reproduzir.';
+      'Este servidor Silo precisa de uma versão mais recente do Moonfin para reproduzir.';
 
   @override
   String get siloPlaybackEndedOnServer =>

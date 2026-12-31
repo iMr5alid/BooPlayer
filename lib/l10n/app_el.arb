@@ -19031,7 +19031,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Αυτή η διεύθυνση είναι η υπηρεσία του {serverName} συμβατή με Jellyfin. Το BooPlayer μπορεί να συνδεθεί απευθείας στο Silo στη διεύθυνση {address}, με τις λειτουργίες του ίδιου του Silo.",
+    "siloNativeOfferMessage": "Αυτή η διεύθυνση είναι η υπηρεσία του {serverName} συμβατή με Jellyfin. Το Moonfin μπορεί να συνδεθεί απευθείας στο Silo στη διεύθυνση {address}, με τις λειτουργίες του ίδιου του Silo.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19051,11 +19051,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Αυτός ο διακομιστής Silo απαιτεί νεότερη έκδοση του BooPlayer. Ενημερώστε το BooPlayer για να τον χρησιμοποιήσετε.",
+    "siloAppUpdateRequired": "Αυτός ο διακομιστής Silo απαιτεί νεότερη έκδοση του Moonfin. Ενημερώστε το Moonfin για να τον χρησιμοποιήσετε.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Αυτός ο διακομιστής Silo είναι πολύ παλιός για αυτή την έκδοση του BooPlayer. Ενημερώστε το Silo για να τον χρησιμοποιήσετε.",
+    "siloServerUpdateRequired": "Αυτός ο διακομιστής Silo είναι πολύ παλιός για αυτή την έκδοση του Moonfin. Ενημερώστε το Silo για να τον χρησιμοποιήσετε.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19107,7 +19107,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Αυτός ο διακομιστής Silo χρειάζεται νεότερη έκδοση του BooPlayer για αναπαραγωγή.",
+    "siloPlaybackUpdateRequired": "Αυτός ο διακομιστής Silo χρειάζεται νεότερη έκδοση του Moonfin για αναπαραγωγή.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },

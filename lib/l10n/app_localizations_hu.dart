@@ -18617,7 +18617,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return 'Ez a cím a következő szerver Jellyfin-kompatibilis szolgáltatása: $serverName. A BooPlayer közvetlenül is csatlakozhat a Silo-szerverhez ezen a címen ($address), a Silo saját funkcióival.';
+    return 'Ez a cím a következő szerver Jellyfin-kompatibilis szolgáltatása: $serverName. A Moonfin közvetlenül is csatlakozhat a Silo-szerverhez ezen a címen ($address), a Silo saját funkcióival.';
   }
 
   @override
@@ -18628,11 +18628,11 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      'Ehhez a Silo-szerverhez a BooPlayer újabb verziója szükséges. A használathoz frissítsd a BooPlayer alkalmazást.';
+      'Ehhez a Silo-szerverhez a Moonfin újabb verziója szükséges. A használathoz frissítsd a Moonfin alkalmazást.';
 
   @override
   String get siloServerUpdateRequired =>
-      'Ez a Silo-szerver túl régi a BooPlayer jelenlegi verziójához. A használathoz frissítsd a Silo-szervert.';
+      'Ez a Silo-szerver túl régi a Moonfin jelenlegi verziójához. A használathoz frissítsd a Silo-szervert.';
 
   @override
   String get siloTooManyAttempts => 'Túl sok próbálkozás. Próbáld újra később.';
@@ -18679,7 +18679,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      'A lejátszáshoz ezen a Silo-szerveren a BooPlayer újabb verziója szükséges.';
+      'A lejátszáshoz ezen a Silo-szerveren a Moonfin újabb verziója szükséges.';
 
   @override
   String get siloPlaybackEndedOnServer =>
@@ -20804,6 +20804,30 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get continueWatchingAction => 'Continue';
+
+  @override
+  String get playerCaptionSpeed => 'Speed';
+
+  @override
+  String get playerCaptionZoom => 'Zoom';
+
+  @override
+  String get playerCaptionRotation => 'Rotation';
+
+  @override
+  String get playerCaptionCrew => 'Cast';
+
+  @override
+  String get playerCaptionInfo => 'Info';
+
+  @override
+  String get playerCaptionQueue => 'Queue';
+
+  @override
+  String get playerCaptionWindow => 'Window';
+
+  @override
+  String get playerCaptionLock => 'Lock controls';
 
   @override
   String get exploreTitle => 'Explore';

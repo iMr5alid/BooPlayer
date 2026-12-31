@@ -19003,7 +19003,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Y cyfeiriad hwn yw gwasanaeth {serverName} sy'n gydnaws â Jellyfin. Gall BooPlayer gysylltu â Silo yn uniongyrchol yn {address}, gyda nodweddion Silo ei hun.",
+    "siloNativeOfferMessage": "Y cyfeiriad hwn yw gwasanaeth {serverName} sy'n gydnaws â Jellyfin. Gall Moonfin gysylltu â Silo yn uniongyrchol yn {address}, gyda nodweddion Silo ei hun.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19023,11 +19023,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Mae angen fersiwn diweddarach o BooPlayer ar y gweinydd Silo hwn. Diweddarwch BooPlayer i'w ddefnyddio.",
+    "siloAppUpdateRequired": "Mae angen fersiwn diweddarach o Moonfin ar y gweinydd Silo hwn. Diweddarwch Moonfin i'w ddefnyddio.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Mae'r gweinydd Silo hwn yn rhy hen ar gyfer y fersiwn hwn o BooPlayer. Diweddarwch Silo i'w ddefnyddio.",
+    "siloServerUpdateRequired": "Mae'r gweinydd Silo hwn yn rhy hen ar gyfer y fersiwn hwn o Moonfin. Diweddarwch Silo i'w ddefnyddio.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19079,7 +19079,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Mae angen fersiwn diweddarach o BooPlayer ar y gweinydd Silo hwn i chwarae.",
+    "siloPlaybackUpdateRequired": "Mae angen fersiwn diweddarach o Moonfin ar y gweinydd Silo hwn i chwarae.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },

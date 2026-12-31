@@ -1,4 +1,5 @@
 import 'package:flutter/widgets.dart';
+import 'package:intl/intl.dart' show Bidi;
 
 import '../l10n/app_localizations.dart';
 import '../preference/preference_constants.dart';
@@ -52,7 +53,11 @@ String formatPlaybackEndsAt(
     DateTime.now().add(remainingWall),
     use24Hour: use24Hour,
   );
-  return AppLocalizations.of(context).endsAt(time);
+  final l10n = AppLocalizations.of(context);
+  if (!Bidi.isRtlLanguage(l10n.localeName)) return l10n.endsAt(time);
+  // The bar this stands in runs left to right, which would pull the words and
+  // the time apart. The marks keep the line whole and the time in one piece.
+  return '\u2067${l10n.endsAt('\u2066$time\u2069')}\u2069';
 }
 
 /// Formats a [PlaybackTimeSlot] into its label.

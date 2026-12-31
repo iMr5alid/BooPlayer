@@ -19019,7 +19019,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "يمثّل هذا العنوان الخدمة المتوافقة مع Jellyfin لخادم {serverName}. يمكن لـ BooPlayer الاتصال بـ Silo مباشرة عبر {address} للاستفادة من ميزات Silo الأصلية.",
+    "siloNativeOfferMessage": "يمثّل هذا العنوان الخدمة المتوافقة مع Jellyfin لخادم {serverName}. يمكن لـ Moonfin الاتصال بـ Silo مباشرة عبر {address} للاستفادة من ميزات Silo الأصلية.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19039,11 +19039,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "يتطلب خادم Silo هذا إصدارًا أحدث من BooPlayer. حدّث BooPlayer لاستخدامه.",
+    "siloAppUpdateRequired": "يتطلب خادم Silo هذا إصدارًا أحدث من Moonfin. حدّث Moonfin لاستخدامه.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "خادم Silo هذا أقدم من أن يتوافق مع هذا الإصدار من BooPlayer. حدّث Silo لاستخدامه.",
+    "siloServerUpdateRequired": "خادم Silo هذا أقدم من أن يتوافق مع هذا الإصدار من Moonfin. حدّث Silo لاستخدامه.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19095,7 +19095,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "يتطلب خادم Silo هذا إصدارًا أحدث من BooPlayer للتشغيل.",
+    "siloPlaybackUpdateRequired": "يتطلب خادم Silo هذا إصدارًا أحدث من Moonfin للتشغيل.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -21777,6 +21777,38 @@
     "continueWatchingAction": "متابعة",
     "@continueWatchingAction": {
         "description": "Play button label for a title that was left partway"
+    },
+    "playerCaptionSpeed": "السرعة",
+    "@playerCaptionSpeed": {
+        "description": "Speed button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionZoom": "الحجم",
+    "@playerCaptionZoom": {
+        "description": "Zoom button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionRotation": "التدوير",
+    "@playerCaptionRotation": {
+        "description": "Rotation lock button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionCrew": "الممثلون",
+    "@playerCaptionCrew": {
+        "description": "Cast and crew button in the player, meaning the people, a word short enough to stand under it"
+    },
+    "playerCaptionInfo": "معلومات",
+    "@playerCaptionInfo": {
+        "description": "Stream information button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionQueue": "القائمة",
+    "@playerCaptionQueue": {
+        "description": "Playback queue button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionWindow": "نافذة",
+    "@playerCaptionWindow": {
+        "description": "Picture in picture button in the player, a word short enough to stand under it"
+    },
+    "playerCaptionLock": "قفل الأزرار",
+    "@playerCaptionLock": {
+        "description": "Button that locks the player controls against touches"
     },
     "exploreTitle": "استكشاف",
     "@exploreTitle": {

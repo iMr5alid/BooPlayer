@@ -18193,7 +18193,7 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return 'כתובת זו היא השירות תואם-Jellyfin של $serverName. BooPlayer יכול להתחבר ישירות ל-Silo בכתובת $address, עם התכונות הייחודיות של Silo.';
+    return 'כתובת זו היא השירות תואם-Jellyfin של $serverName. Moonfin יכול להתחבר ישירות ל-Silo בכתובת $address, עם התכונות הייחודיות של Silo.';
   }
 
   @override
@@ -18204,11 +18204,11 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      'שרת Silo זה דורש גרסה חדשה יותר של BooPlayer. עדכן את BooPlayer כדי להשתמש בו.';
+      'שרת Silo זה דורש גרסה חדשה יותר של Moonfin. עדכן את Moonfin כדי להשתמש בו.';
 
   @override
   String get siloServerUpdateRequired =>
-      'שרת Silo זה ישן מדי עבור גרסה זו של BooPlayer. עדכן את Silo כדי להשתמש בו.';
+      'שרת Silo זה ישן מדי עבור גרסה זו של Moonfin. עדכן את Silo כדי להשתמש בו.';
 
   @override
   String get siloTooManyAttempts => 'יותר מדי ניסיונות. נסה שוב מאוחר יותר.';
@@ -18253,7 +18253,7 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      'שרת Silo זה דורש גרסה חדשה יותר של BooPlayer כדי לנגן.';
+      'שרת Silo זה דורש גרסה חדשה יותר של Moonfin כדי לנגן.';
 
   @override
   String get siloPlaybackEndedOnServer => 'הניגון הסתיים בשרת Silo.';
@@ -20332,6 +20332,30 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get continueWatchingAction => 'Continue';
+
+  @override
+  String get playerCaptionSpeed => 'Speed';
+
+  @override
+  String get playerCaptionZoom => 'Zoom';
+
+  @override
+  String get playerCaptionRotation => 'Rotation';
+
+  @override
+  String get playerCaptionCrew => 'Cast';
+
+  @override
+  String get playerCaptionInfo => 'Info';
+
+  @override
+  String get playerCaptionQueue => 'Queue';
+
+  @override
+  String get playerCaptionWindow => 'Window';
+
+  @override
+  String get playerCaptionLock => 'Lock controls';
 
   @override
   String get exploreTitle => 'Explore';

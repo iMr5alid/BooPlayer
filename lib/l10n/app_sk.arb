@@ -18983,7 +18983,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Táto adresa je služba kompatibilná s Jellyfinom pre server {serverName}. BooPlayer sa môže pripojiť k Silo priamo na adrese {address} s vlastnými funkciami Silo.",
+    "siloNativeOfferMessage": "Táto adresa je služba kompatibilná s Jellyfinom pre server {serverName}. Moonfin sa môže pripojiť k Silo priamo na adrese {address} s vlastnými funkciami Silo.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19003,11 +19003,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Tento server Silo vyžaduje novšiu verziu aplikácie BooPlayer. Ak ho chcete používať, aktualizujte BooPlayer.",
+    "siloAppUpdateRequired": "Tento server Silo vyžaduje novšiu verziu aplikácie Moonfin. Ak ho chcete používať, aktualizujte Moonfin.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Tento server Silo je pre túto verziu aplikácie BooPlayer príliš starý. Ak ho chcete používať, aktualizujte Silo.",
+    "siloServerUpdateRequired": "Tento server Silo je pre túto verziu aplikácie Moonfin príliš starý. Ak ho chcete používať, aktualizujte Silo.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19059,7 +19059,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Tento server Silo vyžaduje na prehrávanie novšiu verziu aplikácie BooPlayer.",
+    "siloPlaybackUpdateRequired": "Tento server Silo vyžaduje na prehrávanie novšiu verziu aplikácie Moonfin.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
