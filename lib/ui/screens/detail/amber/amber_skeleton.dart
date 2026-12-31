@@ -42,12 +42,24 @@ class AmberSkeleton extends StatelessWidget {
           )
         else ...[
           box(double.infinity, 58, 29),
-          const SizedBox(height: 12),
+          const SizedBox(height: 14),
+          // The icons under Play, each with its word.
           Row(
-            spacing: 10,
             children: [
               for (var i = 0; i < 5; i++)
-                Expanded(child: box(double.infinity, 54, 16)),
+                Expanded(
+                  child: SizedBox(
+                    height: 58,
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        box(26, 26, 13),
+                        const SizedBox(height: 8),
+                        box(38, 9, 5),
+                      ],
+                    ),
+                  ),
+                ),
             ],
           ),
         ],

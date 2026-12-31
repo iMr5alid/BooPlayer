@@ -501,11 +501,12 @@ class _RemoteControlSheetState extends State<_RemoteControlSheet>
               session['DeviceName']?.toString() ??
               session['Client']?.toString() ??
               '',
-          // Moonfin's receivers replace the phrase. Others may insert text,
+          // Moonfin's receivers, this app's included, replace the phrase.
+          // Others may insert text,
           // so leave their SendString as an explicit one-shot send.
           liveUpdates: (session['Client']?.toString() ?? '')
               .toLowerCase()
-              .contains('moonfin'),
+              .contains(RegExp('moonfin|booplayer')),
           connected: _searchConnected,
         ),
       );

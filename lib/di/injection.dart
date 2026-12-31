@@ -23,6 +23,7 @@ import '../data/services/storage_path_service.dart';
 import '../platform/web_runtime_config.dart';
 import '../preference/preference_constants.dart';
 import '../preference/user_preferences.dart';
+import '../ui/widgets/app_brand.dart' show appBrandName;
 import '../util/app_beta.dart';
 import '../util/http_overrides_stub.dart'
     if (dart.library.io) '../util/http_overrides_io.dart';
@@ -46,7 +47,15 @@ bool _legacyStereoAacFallbackDefaultForPlatform() {
   return !PlatformDetection.isAndroid || PlatformDetection.isTV;
 }
 
+/// The name the server lists this device under.
 String _clientName() {
+  final name = _moonfinClientName();
+  return AppScope.current.ownInterface
+      ? name.replaceFirst('Moonfin', appBrandName)
+      : name;
+}
+
+String _moonfinClientName() {
   if (PlatformDetection.isAppleTV) return 'Moonfin for tvOS';
   if (PlatformDetection.isAndroid && PlatformDetection.isTV) {
     return 'Moonfin for Android TV';

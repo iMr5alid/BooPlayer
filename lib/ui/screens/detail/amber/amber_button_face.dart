@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
+import '../../../../l10n/app_localizations.dart';
 import '../../../widgets/adaptive/sf_symbol.dart';
 import '../../../widgets/amber/amber_surface.dart';
 
@@ -9,7 +10,7 @@ import '../../../widgets/amber/amber_surface.dart';
 typedef AmberPlayProgress = ({double fraction, String? caption});
 
 /// What the buttons of one row share: the progress behind Play, and how wide
-/// each glass button is where they split the row between them.
+/// each of the rest is where they split the row between them.
 class AmberActionsScope extends InheritedWidget {
   final AmberPlayProgress? progress;
   final double? tileWidth;
@@ -29,15 +30,15 @@ class AmberActionsScope extends InheritedWidget {
       progress != oldWidget.progress || tileWidth != oldWidget.tileWidth;
 }
 
-/// Lays the row out on a phone: Play across the width, and the rest under it
-/// as equal boxes that end flush with its edges.
+/// Lays the row out on a phone: Play across the width, and the rest spread
+/// evenly under it.
 class AmberActionRow extends StatelessWidget {
   final Widget? primary;
   final List<Widget> tiles;
 
   const AmberActionRow({super.key, required this.primary, required this.tiles});
 
-  static const double gap = 10;
+  static const double gap = 4;
 
   /// Fewer buttons than this keep the size they'd have in a full row.
   static const int minColumns = 4;
@@ -57,7 +58,7 @@ class AmberActionRow extends StatelessWidget {
             children: [
               if (primary != null) SizedBox(width: double.infinity, child: primary),
               if (primary != null && tiles.isNotEmpty)
-                const SizedBox(height: 12),
+                const SizedBox(height: 14),
               if (tiles.isNotEmpty)
                 Wrap(
                   spacing: gap,
@@ -74,8 +75,8 @@ class AmberActionRow extends StatelessWidget {
 }
 
 /// One button of a details page in this app's own look. Play is a white pill
-/// that fills up as the title is watched, and the rest are glass boxes, or
-/// circles beside Play where there's width for one line.
+/// that fills up as the title is watched. The rest are bare icons over a word
+/// on a phone, and glass circles beside Play where there's width for one line.
 class AmberButtonFace extends StatelessWidget {
   final String label;
   final IconData? icon;
@@ -85,7 +86,7 @@ class AmberButtonFace extends StatelessWidget {
   final Color? activeColor;
   final bool focused;
 
-  /// A phone's row: Play spans it and the boxes share the line under it.
+  /// A phone's row: Play spans it and the rest share the line under it.
   final bool compact;
   final double scale;
 
@@ -103,7 +104,7 @@ class AmberButtonFace extends StatelessWidget {
   });
 
   static const double _playHeight = 58;
-  static const double _tileHeight = 54;
+  static const double _tileHeight = 58;
 
   Color get _idleColor => isActive
       ? (activeColor ?? AppColorScheme.accent)
@@ -221,12 +222,36 @@ class AmberButtonFace extends StatelessWidget {
     );
   }
 
+  /// The same mark drawn in outline until it's on, so an idle row stays light.
+  IconData get _lineIcon => switch (icon) {
+    Icons.favorite when !isActive => Icons.favorite_border_rounded,
+    Icons.favorite => Icons.favorite_rounded,
+    Icons.check_circle_outline => Icons.check_circle_outline_rounded,
+    Icons.check_circle => Icons.check_circle_rounded,
+    Icons.playlist_add => Icons.add_rounded,
+    Icons.download_for_offline => Icons.file_download_outlined,
+    Icons.more_horiz || null => Icons.more_horiz_rounded,
+    final other => other,
+  };
+
+  /// A word short enough to stand under an icon. The full label is read out
+  /// and shown on a long press.
+  String _caption(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return switch (icon) {
+      Icons.favorite => l10n.favorites,
+      Icons.check_circle || Icons.check_circle_outline => l10n.watched,
+      Icons.playlist_add => l10n.playlist,
+      _ => label,
+    };
+  }
+
   Widget _secondary(BuildContext context) {
     final color = focused ? AppColorScheme.background : _idleColor;
-    final size = 24.0 * scale;
+    final size = (compact ? 27.0 : 24.0) * scale;
     final mark =
-        iconBuilder?.call(size * 1.4, color) ??
-        AdaptiveIcon(icon ?? Icons.more_horiz, color: color, size: size);
+        iconBuilder?.call(size * (compact ? 1.2 : 1.4), color) ??
+        AdaptiveIcon(_lineIcon, color: color, size: size);
     final on = AppColorScheme.onBackground;
 
     if (compact) {
@@ -238,15 +263,37 @@ class AmberButtonFace extends StatelessWidget {
           child: SizedBox(
             width: AmberActionsScope.maybeOf(context)?.tileWidth ?? 60,
             height: _tileHeight,
-            child: focused
-                ? DecoratedBox(
-                    decoration: BoxDecoration(
-                      color: on,
-                      borderRadius: BorderRadius.circular(16),
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                color: focused ? on : null,
+                borderRadius: BorderRadius.circular(16),
+              ),
+              child: ExcludeSemantics(
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    SizedBox(height: 32, child: Center(child: mark)),
+                    const SizedBox(height: 3),
+                    Text(
+                      _caption(context),
+                      maxLines: 1,
+                      softWrap: false,
+                      overflow: TextOverflow.fade,
+                      textScaler: MediaQuery.textScalerOf(
+                        context,
+                      ).clamp(maxScaleFactor: 1.15),
+                      style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                        color: focused ? color : on.withValues(alpha: 0.68),
+                        fontWeight: FontWeight.w500,
+                        fontSize: 11.5,
+                        letterSpacing: 0,
+                        height: 1.3,
+                      ),
                     ),
-                    child: Center(child: mark),
-                  )
-                : AmberGlass(radius: 16, child: Center(child: mark)),
+                  ],
+                ),
+              ),
+            ),
           ),
         ),
       );

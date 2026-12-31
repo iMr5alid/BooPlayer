@@ -547,7 +547,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
   Widget _actions(AggregatedItem item, AppLocalizations l10n, bool landscape) {
     final kidsMode = widget.prefs.get(UserPreferences.kidsModeEnabled);
     final auto = widget.prefs.get(UserPreferences.detailButtonsMaxVisible) == 0;
-    // A phone fits four boxes and the menu under Play, and a wide screen
+    // A phone fits four buttons and the menu under Play, and a wide screen
     // keeps the line about as long as the text over it.
     final maxVisible = detailIsCompact(context) ? 5 : 6;
     return AmberActionsScope(
@@ -795,12 +795,12 @@ class AmberStarRating extends StatelessWidget {
                     : null,
                 child: Padding(
                   padding: const EdgeInsets.symmetric(
-                    horizontal: 8,
-                    vertical: 6,
+                    horizontal: 5,
+                    vertical: 8,
                   ),
                   child: Icon(
                     star <= filled ? Icons.star_rounded : Icons.star_border_rounded,
-                    size: 26,
+                    size: 21,
                     color: star <= filled ? AppColorScheme.accent : idle,
                   ),
                 ),
