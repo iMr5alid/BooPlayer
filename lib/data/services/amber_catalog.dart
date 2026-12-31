@@ -22,7 +22,7 @@ class AmberCatalog {
 
   static const fields =
       'Genres,ProductionYear,ProviderIds,OfficialRating,RecursiveItemCount,'
-      'RunTimeTicks,UserData,Overview,OriginalTitle';
+      'RunTimeTicks,UserData,Overview,OriginalTitle,CommunityRating';
 
   ImageApi get imageApi => _client.imageApi;
 

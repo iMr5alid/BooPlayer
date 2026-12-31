@@ -8,6 +8,9 @@ import 'package:shared_preferences/shared_preferences.dart';
 enum TrendingList {
   movies('movie', 'top'),
   series('series', 'top'),
+
+  /// Titles that are out now, which the source calls its rating lists. They
+  /// hold unrated ones too and come in no order of rating.
   bestMovies('movie', 'imdbRating'),
   bestSeries('series', 'imdbRating');
 

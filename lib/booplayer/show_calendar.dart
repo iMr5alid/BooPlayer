@@ -314,7 +314,7 @@ class ShowCalendar extends ChangeNotifier {
         season,
         episode,
         airs.millisecondsSinceEpoch,
-        (video['name'] ?? video['title'])?.toString(),
+        _name(video['name'] ?? video['title']),
       ]);
     }
     return {
@@ -322,6 +322,14 @@ class ShowCalendar extends ChangeNotifier {
       'eps': episodes,
       if (last > lastDated) 'next': last,
     };
+  }
+
+  /// The source writes TBA for an episode that hasn't been named yet.
+  static String? _name(Object? value) {
+    final name = '${value ?? ''}'.trim();
+    return name.isEmpty || const {'TBA', 'TBD'}.contains(name.toUpperCase())
+        ? null
+        : name;
   }
 
   /// A show whose hour isn't known is listed at midnight UTC. That's a day

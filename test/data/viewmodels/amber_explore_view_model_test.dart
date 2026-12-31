@@ -5,13 +5,19 @@ import 'package:moonfin/booplayer/trending_titles.dart';
 import 'package:moonfin/data/viewmodels/amber_explore_view_model.dart';
 import 'package:server_core/server_core.dart';
 
-Map<String, dynamic> _title(String id, {bool played = false, String? imdb}) => {
+Map<String, dynamic> _title(
+  String id, {
+  bool played = false,
+  String? imdb,
+  double? rating,
+}) => {
   'Id': id,
   'Name': id,
   'ServerId': 's',
   'Type': id.startsWith('s') ? 'Series' : 'Movie',
   'BackdropImageTags': ['b'],
   if (imdb != null) 'ProviderIds': {'Imdb': imdb},
+  'CommunityRating': ?rating,
   'UserData': {'Played': played},
 };
 
@@ -20,6 +26,7 @@ Map<String, dynamic> _title(String id, {bool played = false, String? imdb}) => {
 class _Items extends Fake implements ItemsApi {
   final List<Map<Symbol, dynamic>> asked = [];
   int library = 40;
+  Map<String, double> ratings = {'m9': 7.4, 'm7': 9.1, 's8': 8.2};
   int matches = 40;
   bool fails = false;
   String? watched;
@@ -55,7 +62,11 @@ class _Items extends Fake implements ItemsApi {
           'Items': [
             for (var i = library; i > 0; i--)
               if (wanted.contains('tt${base + i}'))
-                _title('$letter$i', imdb: 'tt${base + i}'),
+                _title(
+                  '$letter$i',
+                  imdb: 'tt${base + i}',
+                  rating: ratings['$letter$i'],
+                ),
           ],
         };
       }
@@ -144,9 +155,19 @@ void main() {
     expect(ids(ExploreShelfKind.best), isNull);
   });
 
-  test('the best row keeps its order and skips what is missing', () async {
+  test('the best row goes by rating and skips what is missing', () async {
     await vm.load();
-    expect(ids(ExploreShelfKind.best), ['m9', 's8', 'm7']);
+    expect(ids(ExploreShelfKind.best), ['m7', 's8', 'm9']);
+  });
+
+  test('the best row leaves out what is unrated or not that good', () async {
+    // The source lists both, so its own order can't be trusted.
+    trending.lists[TrendingList.bestMovies] = [
+      for (var i = 1; i <= 30; i++) 'tt${1000 + i}',
+    ];
+    api.ratings = {...api.ratings, 'm1': 5.8, 'm30': 9.4};
+    await vm.load();
+    expect(ids(ExploreShelfKind.best), ['m30', 'm7', 's8', 'm9']);
   });
 
   test('a row grows around the last title watched, without seen ones', () async {

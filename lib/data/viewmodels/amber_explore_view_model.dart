@@ -55,6 +55,12 @@ class AmberExploreViewModel extends ChangeNotifier {
   static const _shelfSize = 20;
   static const _trendingSize = 10;
 
+  /// More than a list holds, for a row that's put in order here.
+  static const _all = 1000;
+
+  /// What a title has to be rated to stand in the best row.
+  static const _good = 7.0;
+
   /// A row with fewer than this says nothing.
   static const _fewest = 3;
 
@@ -178,13 +184,26 @@ class AmberExploreViewModel extends ChangeNotifier {
 
   Future<List<ExploreShelf>> _best(bool refresh) async {
     final (movies, series) = await (
-      _catalog.trending(TrendingList.bestMovies, refresh: refresh),
-      _catalog.trending(TrendingList.bestSeries, refresh: refresh),
+      _catalog.trending(
+        TrendingList.bestMovies,
+        refresh: refresh,
+        enough: _all,
+      ),
+      _catalog.trending(
+        TrendingList.bestSeries,
+        refresh: refresh,
+        enough: _all,
+      ),
     ).wait;
+    double rating(AggregatedItem item) => item.communityRating ?? 0;
+    List<AggregatedItem> best(Iterable<AggregatedItem> items) =>
+        items.where((item) => rating(item) >= _good).toList()
+          ..sort((a, b) => rating(b).compareTo(rating(a)));
+    // Cut to size with both kinds in, then the best of them first.
     return [
       ExploreShelf(
         ExploreShelfKind.best,
-        takingTurns([movies, series]).take(_shelfSize).toList(),
+        best(takingTurns([best(movies), best(series)]).take(_shelfSize)),
       ),
     ];
   }

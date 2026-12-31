@@ -225,6 +225,16 @@ void main() {
     expect(catalog.asked, isEmpty);
   });
 
+  test('an episode that has no name yet shows none', () async {
+    catalog.videos['tt1'] = [
+      {..._video(2, 1, now.add(const Duration(days: 1))), 'name': 'TBA'},
+      _video(2, 2, now.add(const Duration(days: 8))),
+    ];
+    final page = calendar();
+    await page.load();
+    expect([for (final date in page.dates) date.name], [null, 'S2 E2']);
+  });
+
   test('a day without an hour stays that day', () async {
     catalog.videos['tt1'] = [
       {'season': 1, 'episode': 1, 'released': '2027-01-07T00:00:00.000Z'},
