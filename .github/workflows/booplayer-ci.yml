@@ -52,9 +52,18 @@ jobs:
       - name: Select Xcode 27.2
         run: sudo xcode-select -s /Applications/Xcode_27.2.app/Contents/Developer
       - run: flutter pub get
+      # The first start of a simulator takes minutes, so it goes on beside the
+      # build.
+      - name: Start the simulators
+        run: |
+          for DEVICE in "iPhone 18 Pro" "iPad Pro 11-inch (M5)"; do
+            xcrun simctl boot "$DEVICE" || true
+          done
       - run: flutter build ios --simulator --debug
       - name: Take pictures
+        timeout-minutes: 20
         run: |
+          set -x
           APP=build/ios/iphonesimulator/Runner.app
           ID=$(plutil -extract CFBundleIdentifier raw "$APP/Info.plist")
           mkdir -p pictures
@@ -80,6 +89,21 @@ jobs:
           name: booplayer-apple-pictures
           path: pictures/*.png
           if-no-files-found: error
+
+  # On its own, so the file doesn't wait on the pictures.
+  ios-file:
+    runs-on: xcode-27
+    needs: analyze-test
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.4'
+          cache: true
+      - name: Select Xcode 27.2
+        run: sudo xcode-select -s /Applications/Xcode_27.2.app/Contents/Developer
+      - run: flutter pub get
       - name: Build the unsigned app file
         run: |
           flutter build ipa --release --no-codesign
