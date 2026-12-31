@@ -664,7 +664,8 @@ class _FavoritesScreenState extends State<FavoritesScreen>
       playItem: item,
       cardFocusExpansion: focusExpansion,
       isPlayed: item.isPlayed,
-      isFavorite: item.isFavorite,
+      // All of them are, so the heart says nothing here.
+      isFavorite: item.isFavorite && !amberTouch,
       unplayedCount: item.unplayedItemCount,
       playedPercentage: item.playedPercentage,
       watchedBehavior: watchedBehavior,
@@ -799,7 +800,8 @@ class _FavoritesScreenState extends State<FavoritesScreen>
                     playItem: item,
                     cardFocusExpansion: focusExpansion,
                     isPlayed: item.isPlayed,
-                    isFavorite: item.isFavorite,
+                    // All of them are, so the heart says nothing here.
+                    isFavorite: item.isFavorite && !amberTouch,
                     unplayedCount: item.unplayedItemCount,
                     playedPercentage: item.playedPercentage,
                     watchedBehavior: watchedBehavior,

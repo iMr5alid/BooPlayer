@@ -1,9 +1,11 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:moonfin/preference/preference_constants.dart';
 import 'package:moonfin/ui/theme/app_theme_controller.dart';
 import 'package:moonfin/ui/widgets/media_badge.dart';
 import 'package:moonfin_design/moonfin_design.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 void main() {
   Widget wrap(Widget child) {
@@ -13,6 +15,41 @@ void main() {
       ),
     );
   }
+
+  testWidgets('this app\'s own look draws bare icons in its accent', (
+    tester,
+  ) async {
+    AppScope.current = const AppScope.embyPlayer();
+    debugDefaultTargetPlatformOverride = TargetPlatform.android;
+    try {
+      await tester.pumpWidget(
+        wrap(
+          const Column(
+            children: [
+              MediaWatchedBadge(size: 22),
+              MediaFavoriteBadge(size: 22),
+              MediaUnplayedBadge(count: 7),
+            ],
+          ),
+        ),
+      );
+      for (final icon in [Icons.check_rounded, Icons.favorite_rounded]) {
+        expect(
+          tester.widget<Icon>(find.byIcon(icon)).color,
+          AppColorScheme.accent,
+        );
+      }
+      expect(tester.getSize(find.byType(MediaWatchedBadge)), const Size(22, 22));
+      // Only the count stands on something, and without an outline.
+      final box = tester.widget<Container>(find.byType(Container));
+      final look = box.decoration! as BoxDecoration;
+      expect(look.color, AppColorScheme.accent);
+      expect(look.border, isNull);
+    } finally {
+      debugDefaultTargetPlatformOverride = null;
+      AppScope.current = const AppScope.everything();
+    }
+  });
 
   group('MediaWatchedBadge', () {
     testWidgets('renders check_rounded icon with border and drop shadow', (

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
 import '../theme/app_theme_controller.dart';
+import 'amber/amber_surface.dart' show amberTouch;
 
 /// Common drop shadow applied to card-corner badges to guarantee contrast
 /// separation across arbitrary light, dark, or saturated poster artwork.
@@ -20,6 +21,30 @@ const List<BoxShadow> kMediaBadgeShadow = [
 /// this a badge keeps its old colours until something else rebuilds it.
 void _watchTheme(BuildContext context) {
   context.dependOnInheritedWidgetOfExactType<AppThemeScope>();
+}
+
+/// How a mark looks in this app's own interface: the icon alone in the accent
+/// color, dark enough around the edge to be seen on any poster.
+class _BareMark extends StatelessWidget {
+  final IconData icon;
+  final double size;
+  final Color? color;
+
+  const _BareMark(this.icon, {required this.size, this.color});
+
+  @override
+  Widget build(BuildContext context) => SizedBox.square(
+    dimension: size,
+    child: Icon(
+      icon,
+      size: size * 0.9,
+      color: color ?? AppColorScheme.accent,
+      shadows: const [
+        Shadow(color: Color(0xCC000000), blurRadius: 5),
+        Shadow(color: Color(0x99000000), blurRadius: 1.5),
+      ],
+    ),
+  );
 }
 
 /// The circular checkmark badge indicating an item has been watched/finished.
@@ -41,6 +66,10 @@ class MediaWatchedBadge extends StatelessWidget {
     final bg = color ?? AppColorScheme.badgeWatched;
     final fg = iconColor ?? AppColorScheme.onBadge;
     final iconSize = (size * 0.62).clamp(12.0, 24.0);
+
+    if (amberTouch) {
+      return _BareMark(Icons.check_rounded, size: size, color: color);
+    }
 
     return Container(
       width: size,
@@ -85,25 +114,23 @@ class MediaUnplayedBadge extends StatelessWidget {
     final bg = color ?? AppColorScheme.badgeUnplayed;
     final fg = textColor ?? AppColorScheme.onBadge;
     final text = count > 99 ? '99+' : '$count';
+    final bare = amberTouch;
 
     return Container(
       constraints: BoxConstraints(minWidth: height, minHeight: height),
       padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
       alignment: Alignment.center,
       decoration: BoxDecoration(
-        color: bg,
+        color: bare ? color ?? AppColorScheme.accent : bg,
         // Through AppRadius so the pixel theme keeps its square corners.
         borderRadius: AppRadius.circular(height / 2),
-        border: Border.all(
-          color: fg,
-          width: 1.5,
-        ),
-        boxShadow: kMediaBadgeShadow,
+        border: bare ? null : Border.all(color: fg, width: 1.5),
+        boxShadow: bare ? null : kMediaBadgeShadow,
       ),
       child: Text(
         text,
         style: TextStyle(
-          color: fg,
+          color: bare ? textColor ?? AppColorScheme.onAccent : fg,
           fontSize: 11.5,
           fontWeight: FontWeight.bold,
           height: 1.2,
@@ -133,6 +160,10 @@ class MediaFavoriteBadge extends StatelessWidget {
     final bg = color ?? AppColorScheme.recordingActive;
     final fg = heartColor ?? Colors.white;
     final iconSize = (size * 0.58).clamp(12.0, 22.0);
+
+    if (amberTouch) {
+      return _BareMark(Icons.favorite_rounded, size: size, color: color);
+    }
 
     return Container(
       width: size,
