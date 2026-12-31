@@ -36,14 +36,60 @@ jobs:
           name: booplayer-android-debug
           path: build/app/outputs/flutter-apk/*.apk
           if-no-files-found: error
-  apple-debug:
-    runs-on: macos-latest
+  # What the iPhone and iPad app looks like, without an Apple account: pictures
+  # from Apple's simulator, and an unsigned app file to install with a free
+  # Apple ID. The player engine needs Xcode 27, which macos-latest doesn't have.
+  apple-preview:
+    runs-on: xcode-27
     needs: analyze-test
+    timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: subosito/flutter-action@v2
         with:
-          channel: stable
+          flutter-version: '3.50.4'
           cache: true
+      - name: Select Xcode 27.2
+        run: sudo xcode-select -s /Applications/Xcode_27.2.app/Contents/Developer
       - run: flutter pub get
-      - run: flutter build ios --debug --no-codesign
+      - run: flutter build ios --simulator --debug
+      - name: Take pictures
+        run: |
+          APP=build/ios/iphonesimulator/Runner.app
+          ID=$(plutil -extract CFBundleIdentifier raw "$APP/Info.plist")
+          mkdir -p pictures
+          for DEVICE in "iPhone 18 Pro" "iPad Pro 11-inch (M5)"; do
+            UDID=$(xcrun simctl list devices available -j | DEVICE="$DEVICE" python3 -c '
+          import json, os, sys
+          found = [d["udid"] for ds in json.load(sys.stdin)["devices"].values() for d in ds if d["name"] == os.environ["DEVICE"]]
+          print(found[-1] if found else "")')
+            [ -n "$UDID" ] || { echo "::error::no simulator named $DEVICE"; exit 1; }
+            xcrun simctl bootstatus "$UDID" -b
+            xcrun simctl install "$UDID" "$APP"
+            xcrun simctl launch "$UDID" "$ID" -AppleLanguages "(ar)" -AppleLocale ar_SA
+            NAME=$(echo "$DEVICE" | tr -cd 'A-Za-z0-9')
+            for SECONDS_IN in 10 40; do
+              sleep "$([ "$SECONDS_IN" = 10 ] && echo 10 || echo 30)"
+              xcrun simctl io "$UDID" screenshot "pictures/$NAME-$SECONDS_IN.png"
+            done
+            xcrun simctl shutdown "$UDID"
+          done
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: booplayer-apple-pictures
+          path: pictures/*.png
+          if-no-files-found: error
+      - name: Build the unsigned app file
+        run: |
+          flutter build ipa --release --no-codesign
+          APP=$(find build/ios/archive -type d -path '*/Products/Applications/*.app' | head -1)
+          [ -n "$APP" ] || { echo "::error::no app in the archive"; exit 1; }
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$APP" "$RUNNER_TEMP/ipa/Payload/"
+          (cd "$RUNNER_TEMP/ipa" && zip -qry "$GITHUB_WORKSPACE/BooPlayer_iOS_unsigned.ipa" Payload)
+      - uses: actions/upload-artifact@v6
+        with:
+          name: booplayer-ios-unsigned
+          path: BooPlayer_iOS_unsigned.ipa
+          if-no-files-found: error
