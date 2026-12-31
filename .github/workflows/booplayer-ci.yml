@@ -39,9 +39,11 @@ jobs:
   # What the iPhone and iPad app looks like, without an Apple account: pictures
   # from Apple's simulator, and an unsigned app file to install with a free
   # Apple ID. The player engine needs Xcode 27, which macos-latest doesn't have.
+  # Only one Xcode 27 machine runs at a time, and the file goes first.
   apple-preview:
     runs-on: xcode-27
-    needs: analyze-test
+    needs: [analyze-test, ios-file]
+    if: ${{ !cancelled() && needs.analyze-test.result == 'success' }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
@@ -93,7 +95,6 @@ jobs:
   # On its own, so the file doesn't wait on the pictures.
   ios-file:
     runs-on: xcode-27
-    needs: analyze-test
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5

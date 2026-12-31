@@ -246,7 +246,11 @@ class _StartupScreenState extends State<StartupScreen>
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                AppBrand(height: _isLargeScreen ? 80 : 56),
+                AppBrand(
+                  height:
+                      (_isLargeScreen ? 80 : 56) *
+                      (AppScope.current.ownInterface ? 1.5 : 1),
+                ),
                 const SizedBox(height: 32),
                 SizedBox(
                   height: 24,
