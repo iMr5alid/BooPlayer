@@ -20833,9 +20833,6 @@ class AppLocalizationsHu extends AppLocalizations {
   String get exploreTitle => 'Explore';
 
   @override
-  String get exploreSurpriseMe => 'Surprise me';
-
-  @override
   String playbackFromTime(String time) {
     return 'from $time';
   }
@@ -21169,4 +21166,49 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get arabicTitlesNote =>
       'Shows them by their Arabic names when there is one. Library names stay as they are.';
+
+  @override
+  String get orbitTitle => 'Orbit';
+
+  @override
+  String get orbitHint => 'Drag to spin, tap any poster';
+
+  @override
+  String get orbitPickForMe => 'Spin';
+
+  @override
+  String get orbitEveryColor => 'Every color';
+
+  @override
+  String get orbitStop => 'Hold still';
+
+  @override
+  String get orbitGo => 'Keep turning';
+
+  @override
+  String get orbitEmpty => 'Nothing here to spin yet';
+
+  @override
+  String get orbitColorRed => 'Red';
+
+  @override
+  String get orbitColorAmber => 'Gold';
+
+  @override
+  String get orbitColorGreen => 'Green';
+
+  @override
+  String get orbitColorBlue => 'Blue';
+
+  @override
+  String get orbitColorViolet => 'Violet';
+
+  @override
+  String get orbitPrevious => 'Previous title';
+
+  @override
+  String get orbitNext => 'Next title';
+
+  @override
+  String get orbitColorGrey => 'Black and white';
 }

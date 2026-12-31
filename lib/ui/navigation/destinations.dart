@@ -88,6 +88,9 @@ class Destinations {
 
   /// The viewer's own page: what they watched, liked and are waiting for.
   static const me = '/me';
+
+  /// The library's posters turning around a picked one.
+  static const orbit = '/orbit';
   static const calendarMonth = '/calendar/month';
 
   /// The notification history. A quiet hours summary push opens it.

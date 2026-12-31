@@ -17,6 +17,9 @@ import '../../../util/safe_side_padding.dart';
 import '../../../util/focus/grid_focus_node_mixin.dart';
 import '../../../util/focus/dpad_keys.dart';
 import '../../navigation/destinations.dart';
+import '../../widgets/amber/amber_choices.dart';
+import '../../widgets/amber/amber_page_header.dart';
+import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/focus/context_menu_sheet.dart';
 import '../../widgets/focus/focusable_toolbar_button.dart';
 import '../../widgets/focus/request_initial_focus.dart';
@@ -421,42 +424,49 @@ class _FavoritesScreenState extends State<FavoritesScreen>
   Widget _buildContent(BuildContext context) {
     final isMobile = _isCompact(context);
     final hideBackdrops = _prefs.get(UserPreferences.hideBackdropsInLibraries);
+    final page = Stack(
+      children: [
+        Positioned.fill(
+          child: BrowseBackdrop(
+            url: _backdrop,
+            enabled: !isMobile && !hideBackdrops,
+          ),
+        ),
+        Column(
+          children: [
+            _FavoritesHeader(
+              totalCount: _vm.totalCount,
+              hud: ValueListenableBuilder(
+                valueListenable: _vm.focused,
+                builder: (context, focused, _) => _FocusedItemHud(
+                  item: focused.item,
+                  ratings: focused.ratings,
+                  enableAdditionalRatings: _prefs.get(
+                    UserPreferences.enableAdditionalRatings,
+                  ),
+                  enabledRatings: _prefs.get(UserPreferences.enabledRatings),
+                  showLabels: _prefs.get(UserPreferences.showRatingLabels),
+                  showBadges: _prefs.get(UserPreferences.showRatingBadges),
+                ),
+              ),
+              onHome: () => context.go(Destinations.home),
+              onSort: () => _showSortDialog(context),
+              onSettings: () => _showSettingsDialog(context),
+            ),
+            Expanded(child: _buildBody()),
+          ],
+        ),
+      ],
+    );
     return Scaffold(
       backgroundColor: _navyBackground,
-      body: Stack(
-        children: [
-          Positioned.fill(
-            child: BrowseBackdrop(
-              url: _backdrop,
-              enabled: !isMobile && !hideBackdrops,
-            ),
-          ),
-          Column(
-            children: [
-              _FavoritesHeader(
-                totalCount: _vm.totalCount,
-                hud: ValueListenableBuilder(
-                  valueListenable: _vm.focused,
-                  builder: (context, focused, _) => _FocusedItemHud(
-                    item: focused.item,
-                    ratings: focused.ratings,
-                    enableAdditionalRatings: _prefs.get(
-                      UserPreferences.enableAdditionalRatings,
-                    ),
-                    enabledRatings: _prefs.get(UserPreferences.enabledRatings),
-                    showLabels: _prefs.get(UserPreferences.showRatingLabels),
-                    showBadges: _prefs.get(UserPreferences.showRatingBadges),
-                  ),
-                ),
-                onHome: () => context.go(Destinations.home),
-                onSort: () => _showSortDialog(context),
-                onSettings: () => _showSettingsDialog(context),
-              ),
-              Expanded(child: _buildBody()),
-            ],
-          ),
-        ],
-      ),
+      // It's one of the tabs here, so the tabs stay in reach.
+      body: amberTouch
+          ? NavigationLayout(
+              activeRoute: Destinations.allFavorites,
+              child: page,
+            )
+          : page,
     );
   }
 
@@ -578,7 +588,7 @@ class _FavoritesScreenState extends State<FavoritesScreen>
           (item) => (_cardSubtitle(item)?.isNotEmpty ?? false),
         );
         final desktopTextScale = MediaQuery.textScalerOf(context).scale(1.0);
-        final textHeight = (hasSubtitles ? 42.0 : 24.0) * desktopTextScale;
+        final textHeight = (hasSubtitles ? 50.0 : 26.0) * desktopTextScale;
         final imageHeight = cellWidth / ar;
         final upwardGrowth = focusExpansion && !isMobile
             ? (imageHeight * (MediaCard.focusScale - 1))
@@ -591,7 +601,12 @@ class _FavoritesScreenState extends State<FavoritesScreen>
 
         return GridView.builder(
           controller: _scrollController,
-          padding: EdgeInsets.fromLTRB(sides.left, topPadding, sides.right, 32),
+          padding: EdgeInsets.fromLTRB(
+            sides.left,
+            topPadding,
+            sides.right,
+            32 + MediaQuery.paddingOf(context).bottom,
+          ),
           gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
             crossAxisCount: columns,
             mainAxisSpacing: rowSpacing,
@@ -735,7 +750,7 @@ class _FavoritesScreenState extends State<FavoritesScreen>
           (item) => (_cardSubtitle(item)?.isNotEmpty ?? false),
         );
         final desktopTextScale = MediaQuery.textScalerOf(context).scale(1.0);
-        final textHeight = (hasSubtitles ? 42.0 : 24.0) * desktopTextScale;
+        final textHeight = (hasSubtitles ? 50.0 : 26.0) * desktopTextScale;
         final imageHeight = cellWidth / ar;
         final focusColor = Color(
           _prefs.get(UserPreferences.focusColor).colorValue,
@@ -885,6 +900,7 @@ class _FavoritesScreenState extends State<FavoritesScreen>
   void _showSortDialog(BuildContext context) {
     showFocusRestoringDialog(
       context: context,
+      useSafeArea: !amberTouch,
       builder: (_) => _SortDialog(vm: _vm),
     );
   }
@@ -892,6 +908,7 @@ class _FavoritesScreenState extends State<FavoritesScreen>
   void _showSettingsDialog(BuildContext context) {
     showFocusRestoringDialog(
       context: context,
+      useSafeArea: !amberTouch,
       builder: (_) => _DisplaySettingsDialog(vm: _vm),
     );
   }
@@ -915,6 +932,20 @@ class _FavoritesHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isMobile = _isCompact(context);
+    if (amberTouch && isMobile) {
+      final l10n = AppLocalizations.of(context);
+      return AmberPageHeader(
+        title: l10n.favorites,
+        note: totalCount > 0 ? l10n.totalCountItems(totalCount) : null,
+        actions: [
+          AmberIconButton(
+            icon: Icons.sort_rounded,
+            tooltip: l10n.sortBy,
+            onPressed: onSort,
+          ),
+        ],
+      );
+    }
     final topPad = isMobile ? MediaQuery.of(context).padding.top + 8 : 12.0;
     final hPad = isMobile ? 16.0 : _horizontalPadding;
 
@@ -1239,7 +1270,7 @@ class _SortDialogState extends State<_SortDialog> {
       280.0,
       380.0,
     );
-    return Dialog(
+    return AmberChoices(
       backgroundColor: AppColorScheme.surface.withValues(alpha: 0.9),
       shape: RoundedRectangleBorder(
         borderRadius: AppRadius.circular(20),
@@ -1363,7 +1394,7 @@ class _DisplaySettingsDialogState extends State<_DisplaySettingsDialog> {
       280.0,
       340.0,
     );
-    return Dialog(
+    return AmberChoices(
       backgroundColor: AppColorScheme.surface.withValues(alpha: 0.9),
       shape: RoundedRectangleBorder(
         borderRadius: AppRadius.circular(20),

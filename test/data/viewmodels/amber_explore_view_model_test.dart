@@ -216,11 +216,4 @@ void main() {
     expect(vm.results, isEmpty);
     expect(vm.isSearching, isFalse);
   });
-
-  test('surprise picks something that was not watched', () async {
-    expect((await vm.surprise())!.id, 'm-new-0');
-    expect(api.asked.last[#filters], ['IsUnplayed']);
-    api.fails = true;
-    expect(await vm.surprise(), isNull);
-  });
 }

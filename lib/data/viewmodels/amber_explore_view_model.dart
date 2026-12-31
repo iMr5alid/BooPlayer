@@ -223,21 +223,6 @@ class AmberExploreViewModel extends ChangeNotifier {
     ),
   ];
 
-  /// Something not watched yet, for someone who can't decide.
-  Future<AggregatedItem?> surprise() async {
-    try {
-      final found = await _catalog.ask(
-          sortBy: 'Random',
-        filters: const ['IsUnplayed'],
-        limit: 5,
-      );
-      return found.firstOrNull;
-    } catch (error) {
-      debugPrint('[Explore] Nothing to surprise with: $error');
-      return null;
-    }
-  }
-
   void setQuery(String text, {bool now = false}) {
     final query = text.trim();
     _typing?.cancel();

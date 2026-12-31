@@ -7,6 +7,7 @@ import '../../../preference/preference_constants.dart';
 import '../../../util/game_library.dart';
 import '../../navigation/destinations.dart';
 import '../adaptive/sf_symbol.dart';
+import '../amber/amber_menu.dart';
 import '../amber/amber_surface.dart';
 import 'bottom_nav_controller.dart';
 import 'bottom_nav_sheet.dart';
@@ -21,6 +22,28 @@ Future<void> showBottomNavLibrariesSheet({
   required BottomNavbarStyle style,
   required double barHeight,
 }) {
+  void open(AggregatedLibrary lib) {
+    if (!context.mounted) return;
+    context.navigateTopLevel(
+      libraryRoute(
+        lib.id,
+        lib.collectionType,
+        lib.name,
+        serverId: lib.serverId,
+      ),
+    );
+  }
+
+  if (amberTouch) {
+    return showAmberMenu(context, [
+      for (final lib in controller.navLibraries)
+        AmberMenuRow(
+          label: lib.name,
+          icon: _libraryIcon(lib.collectionType),
+          onTap: () => open(lib),
+        ),
+    ]);
+  }
   return showBottomNavSheet(
     context: context,
     theme: theme,
@@ -31,15 +54,7 @@ Future<void> showBottomNavLibrariesSheet({
       theme: theme,
       onOpen: (lib) {
         Navigator.of(sheetContext).pop();
-        if (!context.mounted) return;
-        context.navigateTopLevel(
-          libraryRoute(
-            lib.id,
-            lib.collectionType,
-            lib.name,
-            serverId: lib.serverId,
-          ),
-        );
+        open(lib);
       },
     ),
   );
@@ -98,34 +113,25 @@ class _LibrariesSheet extends StatelessWidget {
                   shape: RoundedRectangleBorder(
                     borderRadius: AppRadius.circular(16),
                   ),
-                  leading: amberTouch
-                      ? AdaptiveIcon(
-                          _libraryIcon(lib.collectionType),
-                          size: 24,
-                          color: theme.activeColor(0),
-                        )
-                      : Container(
-                          width: 36,
-                          height: 36,
-                          alignment: Alignment.center,
-                          decoration: BoxDecoration(
-                            color: theme.accent.withValues(alpha: 0.16),
-                            borderRadius: AppRadius.circular(12),
-                          ),
-                          child: AdaptiveIcon(
-                            _libraryIcon(lib.collectionType),
-                            size: 20,
-                            color: theme.activeColor(0),
-                          ),
-                        ),
+                  leading: Container(
+                    width: 36,
+                    height: 36,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      color: theme.accent.withValues(alpha: 0.16),
+                      borderRadius: AppRadius.circular(12),
+                    ),
+                    child: AdaptiveIcon(
+                      _libraryIcon(lib.collectionType),
+                      size: 20,
+                      color: theme.activeColor(0),
+                    ),
+                  ),
                   title: Text(
                     lib.name,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: TextStyle(
-                      color: onBar,
-                      fontWeight: FontWeight.w600,
-                    ),
+                    style: TextStyle(color: onBar, fontWeight: FontWeight.w600),
                   ),
                   onTap: () => onOpen(lib),
                 ),

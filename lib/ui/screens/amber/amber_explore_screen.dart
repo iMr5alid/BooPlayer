@@ -13,12 +13,14 @@ import '../../../data/viewmodels/amber_explore_view_model.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../navigation/destinations.dart';
 import '../../widgets/amber/amber_cards.dart';
+import '../../widgets/amber/amber_marks.dart';
 import '../../widgets/bidi_text.dart';
 import '../../widgets/bottom_nav/bottom_navbar.dart';
 import '../../widgets/logo_view.dart';
 import '../../widgets/navigation_layout.dart';
 import '../../widgets/offline_aware_image.dart';
 import '../../widgets/skeleton/skeleton_shimmer.dart';
+import 'amber_orbit.dart';
 
 /// This app's own page for finding something to watch: what people are
 /// watching now, ready to go, and a search over the whole server.
@@ -36,8 +38,6 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
   late final AmberExploreViewModel _vm;
   final _search = TextEditingController();
   final _searchFocus = FocusNode();
-  bool _surprising = false;
-
   static const double _side = 20;
   static const double _gap = 12;
 
@@ -70,15 +70,6 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
         ).toString(),
       ),
     );
-  }
-
-  Future<void> _surpriseMe() async {
-    if (_surprising) return;
-    setState(() => _surprising = true);
-    final item = await _vm.surprise();
-    if (!mounted) return;
-    setState(() => _surprising = false);
-    if (item != null) openAmberItem(context, item);
   }
 
   @override
@@ -149,13 +140,8 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
                   ),
                 ),
               ),
-              TextButton.icon(
-                onPressed: _surprising ? null : () => unawaited(_surpriseMe()),
-                style: TextButton.styleFrom(
-                  foregroundColor: AppColorScheme.accent,
-                ),
-                icon: const Icon(Icons.shuffle_rounded, size: 20),
-                label: Text(l10n.exploreSurpriseMe),
+              _OrbitButton(
+                onTap: () => unawaited(context.push(Destinations.orbit)),
               ),
             ],
           ),
@@ -581,10 +567,7 @@ class _SearchField extends StatelessWidget {
         hintStyle: style?.copyWith(color: on.withValues(alpha: 0.5)),
         prefixIcon: Padding(
           padding: const EdgeInsetsDirectional.only(end: 10),
-          child: Icon(
-            Icons.search_rounded,
-            color: on.withValues(alpha: 0.6),
-          ),
+          child: Icon(Icons.search_rounded, color: on.withValues(alpha: 0.6)),
         ),
         prefixIconConstraints: const BoxConstraints(minHeight: 48),
         suffixIcon: ValueListenableBuilder<TextEditingValue>(
@@ -642,6 +625,67 @@ class _Nothing extends StatelessWidget {
         if (action case final label?)
           TextButton(onPressed: onAction, child: Text(label)),
       ],
+    ),
+  );
+}
+
+/// The way into Orbit: its rings, slowly turning, beside its name.
+class _OrbitButton extends StatefulWidget {
+  final VoidCallback onTap;
+
+  const _OrbitButton({required this.onTap});
+
+  @override
+  State<_OrbitButton> createState() => _OrbitButtonState();
+}
+
+class _OrbitButtonState extends State<_OrbitButton>
+    with SingleTickerProviderStateMixin {
+  late final _turn = AnimationController(
+    vsync: this,
+    duration: const Duration(seconds: 9),
+  );
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _turn.stop();
+    } else if (!_turn.isAnimating) {
+      unawaited(_turn.repeat());
+    }
+  }
+
+  @override
+  void dispose() {
+    _turn.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => AmberPressable(
+    child: InkWell(
+      onTap: widget.onTap,
+      borderRadius: BorderRadius.circular(999),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          spacing: 8,
+          children: [
+            RepaintBoundary(
+              child: RotationTransition(turns: _turn, child: const OrbitMark()),
+            ),
+            Text(
+              AppLocalizations.of(context).orbitTitle,
+              style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                color: AppColorScheme.onBackground,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ],
+        ),
+      ),
     ),
   );
 }

@@ -212,7 +212,9 @@ class AppTheme {
       dialogTheme: DialogThemeData(
         backgroundColor: spec.isGlass ? const Color(0xD90E1117) : c.surface,
         surfaceTintColor: spec.isGlass ? Colors.transparent : null,
-        shape: spec.isGlass
+        shape: amberTouch
+            ? RoundedRectangleBorder(borderRadius: BorderRadius.circular(26))
+            : spec.isGlass
             ? RoundedRectangleBorder(
                 borderRadius: AppRadius.circular(20),
                 side: const BorderSide(color: Color(0x33FFFFFF), width: 1),

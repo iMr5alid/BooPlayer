@@ -32,6 +32,10 @@ import '../../../util/safe_side_padding.dart';
 import '../../../util/wheel_scroll_controller.dart';
 import '../../navigation/destinations.dart';
 import '../../navigation/route_lifecycle_observer.dart';
+import '../../widgets/amber/amber_choices.dart';
+import '../../widgets/amber/amber_menu.dart';
+import '../../widgets/amber/amber_page_header.dart';
+import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/alphabet_scrub_rail.dart';
 import '../../widgets/bottom_nav/bottom_navbar.dart';
 import '../../widgets/focus/context_menu_sheet.dart';
@@ -1408,6 +1412,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
     showFocusRestoringDialog(
       context: context,
       useRootNavigator: false,
+      useSafeArea: !amberTouch,
       builder: (_) => _GroupByDialog(vm: _vm),
     ).whenComplete(_restoreGridFocusAfterDialog);
   }
@@ -2356,6 +2361,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
     showFocusRestoringDialog(
       context: context,
       useRootNavigator: false,
+      useSafeArea: !amberTouch,
       builder: (_) =>
           _FilterSortDialog(vm: _vm, initialSection: initialSection),
     ).whenComplete(_restoreGridFocusAfterDialog);
@@ -2365,6 +2371,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
     showFocusRestoringDialog(
       context: context,
       useRootNavigator: false,
+      useSafeArea: !amberTouch,
       builder: (_) => _SettingsDialog(vm: _vm),
     ).whenComplete(_restoreGridFocusAfterDialog);
   }
@@ -2425,6 +2432,7 @@ class _LibraryHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isMobile = _isCompact(context);
+    if (amberTouch && isMobile) return _buildAmber(context);
     final desktopScale = _desktopUiScaleFactor();
     final prefs = GetIt.instance<UserPreferences>();
     final showAlpha =
@@ -2531,6 +2539,55 @@ class _LibraryHeader extends StatelessWidget {
   }
 
   void _focusSearch() => searchFocusNode?.requestFocus();
+
+  Widget _buildAmber(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final more = [
+      if (canGroup && onGroupBy != null)
+        AmberMenuRow(
+          label: l10n.groupByTitle,
+          icon: Icons.category_outlined,
+          onTap: onGroupBy!,
+        ),
+      if (onShuffle != null)
+        AmberMenuRow(
+          label: l10n.shuffle,
+          icon: Icons.shuffle_rounded,
+          onTap: onShuffle!,
+        ),
+      if (!isMusicBrowse)
+        AmberMenuRow(
+          label: l10n.displaySettings,
+          icon: Icons.tune_rounded,
+          onTap: onSettings,
+        ),
+    ];
+    return AmberPageHeader(
+      title: libraryName,
+      note: totalCount > 0 ? l10n.itemCountLabel(totalCount) : null,
+      onBack: onBack,
+      actions: [
+        AmberIconButton(
+          icon: Icons.sort_rounded,
+          tooltip: l10n.sortAndFilter,
+          onPressed: onSort,
+        ),
+        if (more.isNotEmpty)
+          AmberIconButton(
+            icon: Icons.more_horiz_rounded,
+            tooltip: l10n.more,
+            onPressed: () => showAmberMenu(context, more),
+          ),
+      ],
+      below: searchController == null || searchFocusNode == null
+          ? null
+          : LocalSearchField(
+              controller: searchController!,
+              focusNode: searchFocusNode!,
+              onChanged: onSearchChanged,
+            ),
+    );
+  }
 
   Widget _buildTitleAndSearch(
     BuildContext context, {
@@ -2985,7 +3042,7 @@ class _FilterSortDialogState extends State<_FilterSortDialog> {
       );
     }
 
-    return Dialog(
+    return AmberChoices(
       backgroundColor: surfaceColor,
       shape: RoundedRectangleBorder(
         borderRadius: AppRadius.circular(20),
@@ -3689,7 +3746,7 @@ class _SettingsDialogState extends State<_SettingsDialog> {
       280.0,
       340.0,
     );
-    return Dialog(
+    return AmberChoices(
       backgroundColor: surfaceColor,
       shape: RoundedRectangleBorder(
         borderRadius: AppRadius.circular(20),
@@ -3924,7 +3981,7 @@ class _GroupByDialogState extends State<_GroupByDialog> {
       LibraryGroupBy.studio,
     ];
 
-    return Dialog(
+    return AmberChoices(
       backgroundColor: surfaceColor,
       shape: RoundedRectangleBorder(
         borderRadius: AppRadius.circular(20),

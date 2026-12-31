@@ -21814,10 +21814,6 @@
     "@exploreTitle": {
         "description": "Title of the screen for browsing and searching the library"
     },
-    "exploreSurpriseMe": "اختر لي",
-    "@exploreSurpriseMe": {
-        "description": "Button that opens a random title the viewer has not watched"
-    },
     "playbackFromTime": "من {time}",
     "@playbackFromTime": {
         "description": "Under the Continue button, the time playback picks up from, like 6:12",
@@ -22262,5 +22258,65 @@
     "arabicTitlesNote": "تظهر الأفلام والمسلسلات بأسمائها العربية إذا لها اسم عربي. أسماء المكتبات ما تتغير.",
     "@arabicTitlesNote": {
         "description": "Under the switch for Arabic titles"
+    },
+    "orbitTitle": "أوربت",
+    "@orbitTitle": {
+        "description": "Name of the page with posters turning around the picked one"
+    },
+    "orbitHint": "اسحب ودوّر، واضغط أي بوستر",
+    "@orbitHint": {
+        "description": "Under the name of the page"
+    },
+    "orbitPickForMe": "دوّر لي",
+    "@orbitPickForMe": {
+        "description": "Spins the page and stops on a title"
+    },
+    "orbitEveryColor": "كل الألوان",
+    "@orbitEveryColor": {
+        "description": "Clears the picked color"
+    },
+    "orbitStop": "وقّف الدوران",
+    "@orbitStop": {
+        "description": "Stops the turning"
+    },
+    "orbitGo": "كمّل الدوران",
+    "@orbitGo": {
+        "description": "Starts the turning again"
+    },
+    "orbitEmpty": "ما فيه أعمال ندوّرها للحين",
+    "@orbitEmpty": {
+        "description": "The library has no titles with posters"
+    },
+    "orbitColorRed": "أحمر",
+    "@orbitColorRed": {
+        "description": "A poster color"
+    },
+    "orbitColorAmber": "ذهبي",
+    "@orbitColorAmber": {
+        "description": "A poster color"
+    },
+    "orbitColorGreen": "أخضر",
+    "@orbitColorGreen": {
+        "description": "A poster color"
+    },
+    "orbitColorBlue": "أزرق",
+    "@orbitColorBlue": {
+        "description": "A poster color"
+    },
+    "orbitColorViolet": "بنفسجي",
+    "@orbitColorViolet": {
+        "description": "A poster color"
+    },
+    "orbitPrevious": "العمل السابق",
+    "@orbitPrevious": {
+        "description": "Brings the title before to the middle"
+    },
+    "orbitNext": "العمل التالي",
+    "@orbitNext": {
+        "description": "Brings the next title to the middle"
+    },
+    "orbitColorGrey": "أبيض وأسود",
+    "@orbitColorGrey": {
+        "description": "Posters without a color"
     }
 }

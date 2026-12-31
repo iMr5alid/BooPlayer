@@ -20893,9 +20893,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get exploreTitle => 'استكشاف';
 
   @override
-  String get exploreSurpriseMe => 'اختر لي';
-
-  @override
   String playbackFromTime(String time) {
     return 'من $time';
   }
@@ -21237,4 +21234,49 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get arabicTitlesNote =>
       'تظهر الأفلام والمسلسلات بأسمائها العربية إذا لها اسم عربي. أسماء المكتبات ما تتغير.';
+
+  @override
+  String get orbitTitle => 'أوربت';
+
+  @override
+  String get orbitHint => 'اسحب ودوّر، واضغط أي بوستر';
+
+  @override
+  String get orbitPickForMe => 'دوّر لي';
+
+  @override
+  String get orbitEveryColor => 'كل الألوان';
+
+  @override
+  String get orbitStop => 'وقّف الدوران';
+
+  @override
+  String get orbitGo => 'كمّل الدوران';
+
+  @override
+  String get orbitEmpty => 'ما فيه أعمال ندوّرها للحين';
+
+  @override
+  String get orbitColorRed => 'أحمر';
+
+  @override
+  String get orbitColorAmber => 'ذهبي';
+
+  @override
+  String get orbitColorGreen => 'أخضر';
+
+  @override
+  String get orbitColorBlue => 'أزرق';
+
+  @override
+  String get orbitColorViolet => 'بنفسجي';
+
+  @override
+  String get orbitPrevious => 'العمل السابق';
+
+  @override
+  String get orbitNext => 'العمل التالي';
+
+  @override
+  String get orbitColorGrey => 'أبيض وأسود';
 }

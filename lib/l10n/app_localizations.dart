@@ -35339,12 +35339,6 @@ abstract class AppLocalizations {
   /// **'Explore'**
   String get exploreTitle;
 
-  /// Button that opens a random title the viewer has not watched
-  ///
-  /// In en, this message translates to:
-  /// **'Surprise me'**
-  String get exploreSurpriseMe;
-
   /// Under the Continue button, the time playback picks up from, like 6:12
   ///
   /// In en, this message translates to:
@@ -35896,6 +35890,96 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Shows them by their Arabic names when there is one. Library names stay as they are.'**
   String get arabicTitlesNote;
+
+  /// Name of the page with posters turning around the picked one
+  ///
+  /// In en, this message translates to:
+  /// **'Orbit'**
+  String get orbitTitle;
+
+  /// Under the name of the page
+  ///
+  /// In en, this message translates to:
+  /// **'Drag to spin, tap any poster'**
+  String get orbitHint;
+
+  /// Spins the page and stops on a title
+  ///
+  /// In en, this message translates to:
+  /// **'Spin'**
+  String get orbitPickForMe;
+
+  /// Clears the picked color
+  ///
+  /// In en, this message translates to:
+  /// **'Every color'**
+  String get orbitEveryColor;
+
+  /// Stops the turning
+  ///
+  /// In en, this message translates to:
+  /// **'Hold still'**
+  String get orbitStop;
+
+  /// Starts the turning again
+  ///
+  /// In en, this message translates to:
+  /// **'Keep turning'**
+  String get orbitGo;
+
+  /// The library has no titles with posters
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing here to spin yet'**
+  String get orbitEmpty;
+
+  /// A poster color
+  ///
+  /// In en, this message translates to:
+  /// **'Red'**
+  String get orbitColorRed;
+
+  /// A poster color
+  ///
+  /// In en, this message translates to:
+  /// **'Gold'**
+  String get orbitColorAmber;
+
+  /// A poster color
+  ///
+  /// In en, this message translates to:
+  /// **'Green'**
+  String get orbitColorGreen;
+
+  /// A poster color
+  ///
+  /// In en, this message translates to:
+  /// **'Blue'**
+  String get orbitColorBlue;
+
+  /// A poster color
+  ///
+  /// In en, this message translates to:
+  /// **'Violet'**
+  String get orbitColorViolet;
+
+  /// Brings the title before to the middle
+  ///
+  /// In en, this message translates to:
+  /// **'Previous title'**
+  String get orbitPrevious;
+
+  /// Brings the next title to the middle
+  ///
+  /// In en, this message translates to:
+  /// **'Next title'**
+  String get orbitNext;
+
+  /// Posters without a color
+  ///
+  /// In en, this message translates to:
+  /// **'Black and white'**
+  String get orbitColorGrey;
 }
 
 class _AppLocalizationsDelegate
