@@ -13,6 +13,7 @@ import '../../util/focus/key_event_utils.dart';
 import '../../util/home_refresh_helper.dart';
 import '../../util/image_mime.dart';
 import '../../util/platform_detection.dart';
+import '../../util/signed_in_server_features.dart';
 import '../../auth/repositories/user_repository.dart';
 import '../../auth/repositories/session_repository.dart';
 import 'package:dio/dio.dart';
@@ -539,7 +540,7 @@ class _ChangeArtworkDialogState extends State<ChangeArtworkDialog> {
 
     final client = GetIt.instance<MediaServerClient>();
     final token = client.accessToken;
-    if (token == null) return;
+    if (token == null || !serverHasMoonfinPlugin(client)) return;
 
     final dio = Dio();
     configureServerDio(dio);

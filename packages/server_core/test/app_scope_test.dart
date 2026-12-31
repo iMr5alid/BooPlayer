@@ -56,7 +56,11 @@ void main() {
       expect(features.supportsRetroGames, isFalse, reason: '$type');
       expect(features.supportsJellyseerr, isFalse, reason: '$type');
       expect(features.supportsSyncPlay, isFalse, reason: '$type');
+      expect(features.supportsMoonfinPlugin, isFalse, reason: '$type');
+      expect(features.supportsFullMoonfinPlugin, isFalse, reason: '$type');
     }
+    // Emby keeps no likes of its own, and Moonbase kept them for it.
+    expect(ServerType.emby.features.supportsPersonalRatings, isFalse);
     expect(ServerType.emby.features.supportsMusic, isTrue);
     expect(ServerType.emby.features.supportsSkipSegments, isTrue);
   });

@@ -74,11 +74,9 @@ class TimesUpGate extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final watched = service ?? GetIt.instance<AccessScheduleService>();
-    return ListenableBuilder(
-      listenable: Listenable.merge([
-        watched,
-        routeChanges ?? appRouter.routerDelegate,
-      ]),
+    return _BlockedRouteBuilder(
+      service: watched,
+      routeChanges: routeChanges,
       builder: (context, _) {
         if (!isShowing(service: watched, currentPath: currentPath)) {
           return const SizedBox.shrink();
@@ -116,6 +114,41 @@ class TimesUpGate extends StatelessWidget {
   }
 }
 
+/// Builds again when the schedule changes and, while it is closed, on every
+/// route change.
+///
+/// An open schedule shows the same on any route. The router also announces its
+/// first route in the middle of the first build, when nothing may be marked
+/// for another one.
+class _BlockedRouteBuilder extends StatelessWidget {
+  final AccessScheduleService service;
+  final Listenable? routeChanges;
+  final TransitionBuilder builder;
+  final Widget? child;
+
+  const _BlockedRouteBuilder({
+    required this.service,
+    required this.routeChanges,
+    required this.builder,
+    this.child,
+  });
+
+  static final _none = Listenable.merge(const []);
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: service,
+    child: child,
+    builder: (context, child) => ListenableBuilder(
+      listenable: service.isBlocked
+          ? routeChanges ?? appRouter.routerDelegate
+          : _none,
+      builder: builder,
+      child: child,
+    ),
+  );
+}
+
 /// Keeps the app under [TimesUpGate] from holding or taking the focus while the
 /// screen is up.
 ///
@@ -143,11 +176,9 @@ class TimesUpFocusGuard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final watched = service ?? GetIt.instance<AccessScheduleService>();
-    return ListenableBuilder(
-      listenable: Listenable.merge([
-        watched,
-        routeChanges ?? appRouter.routerDelegate,
-      ]),
+    return _BlockedRouteBuilder(
+      service: watched,
+      routeChanges: routeChanges,
       builder: (context, child) => ExcludeFocus(
         excluding: TimesUpGate.isShowing(
           service: watched,

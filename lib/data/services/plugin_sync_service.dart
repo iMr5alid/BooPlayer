@@ -609,11 +609,13 @@ class PluginSyncService extends ChangeNotifier {
   bool isPluginKnownMissingForServer(
     MediaServerClient client, {
     String? serverId,
-  }) => _prefs.get(
-    UserPreferences.pluginMissingOnServer(
-      _serverSyncKey(client, serverId: serverId),
-    ),
-  );
+  }) =>
+      !AppScope.current.moonbase ||
+      _prefs.get(
+        UserPreferences.pluginMissingOnServer(
+          _serverSyncKey(client, serverId: serverId),
+        ),
+      );
 
   /// A ping that got no answer at all says nothing either way, so it leaves
   /// the mark as it was.
@@ -667,8 +669,16 @@ class PluginSyncService extends ChangeNotifier {
   }
 
   Future<void> syncOnLogin(MediaServerClient client, {String? serverId}) async {
-    _readingProfileOnSignIn = true;
     final userKey = _userSyncKey(client, serverId: serverId);
+    if (!AppScope.current.moonbase) {
+      // Only clears what a server with Moonbase may have left behind. The home
+      // rows stay as this device has them.
+      await _refreshAvailabilityStatus(client);
+      await _carryTvDownloadOptIn(client);
+      _signInSettingsRead.add(userKey);
+      return;
+    }
+    _readingProfileOnSignIn = true;
     _signInSettingsRead.remove(userKey);
     var retrying = false;
     try {

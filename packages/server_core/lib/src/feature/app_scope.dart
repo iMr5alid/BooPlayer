@@ -28,6 +28,10 @@ class AppScope {
   /// Watching together, over Moonbase or SyncPlay.
   final bool watchParties;
 
+  /// Moonbase, the plugin that keeps settings in step between devices and
+  /// passes on what other services know. Nothing is asked of it when off.
+  final bool moonbase;
+
   /// Whether the app opens in its own look and screens, rather than the ones
   /// the code it is built from came with.
   final bool ownInterface;
@@ -40,6 +44,7 @@ class AppScope {
     required this.admin,
     required this.requests,
     required this.watchParties,
+    required this.moonbase,
     required this.ownInterface,
   });
 
@@ -53,6 +58,7 @@ class AppScope {
         admin: false,
         requests: false,
         watchParties: false,
+        moonbase: false,
         ownInterface: true,
       );
 
@@ -72,6 +78,7 @@ class AppScope {
         admin: true,
         requests: true,
         watchParties: true,
+        moonbase: true,
         ownInterface: false,
       );
 

@@ -27,6 +27,7 @@ import '../../util/download_utils.dart';
 import '../../util/mp4_duration.dart';
 import '../../util/platform_detection.dart';
 import '../../util/server_url.dart';
+import '../../util/signed_in_server_features.dart';
 import '../database/offline_database.dart';
 import '../models/aggregated_item.dart';
 import '../models/download_quality.dart';
@@ -1790,6 +1791,7 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
   /// indeterminate label.
   void _startTranscodeStatusPolling(String itemId, String playSessionId) {
     _transcodeStatusTimers.remove(itemId)?.cancel();
+    if (!serverHasMoonfinPlugin(_client)) return;
     _transcodeStatusTimers[itemId] = Timer.periodic(
       const Duration(seconds: 4),
       (timer) async {

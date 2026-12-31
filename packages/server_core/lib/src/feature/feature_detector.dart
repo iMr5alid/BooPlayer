@@ -90,12 +90,14 @@ class FeatureDetector {
   /// which can't run plugins, through a companion service. Those two only have
   /// part of it, see [supportsFullMoonfinPlugin].
   bool get supportsMoonfinPlugin =>
-      _isJellyfin || _isEmby || _isSilo || _isPlex;
+      AppScope.current.moonbase &&
+      (_isJellyfin || _isEmby || _isSilo || _isPlex);
 
   /// The rest of the Moonfin plugin's routes (`/Moonfin/*` at the server
   /// root: bookmarks, personal ratings...), which only the Jellyfin and Emby
   /// plugins have.
-  bool get supportsFullMoonfinPlugin => _isJellyfin || _isEmby;
+  bool get supportsFullMoonfinPlugin =>
+      AppScope.current.moonbase && (_isJellyfin || _isEmby);
 
   /// Moonbase's retro games, which Moonbase for Plex serves too.
   bool get supportsRetroGames =>
@@ -114,7 +116,11 @@ class FeatureDetector {
 
   /// Personal likes and dislikes. Plex has none, and its own rating already
   /// stands in for favorites.
-  bool get supportsPersonalRatings => !_isPlex;
+  ///
+  /// Emby takes a rating and keeps nothing, so there it is Moonbase that saves
+  /// them.
+  bool get supportsPersonalRatings =>
+      !_isPlex && (!_isEmby || AppScope.current.moonbase);
 
   /// Personal ratings finer than one point out of ten. Silo saves whole
   /// ratings only.
@@ -194,7 +200,7 @@ class FeatureDetector {
   bool get supportsPushNotifications => _isJellyfin || _isEmby || _isPlex;
 
   /// Installing Moonbase from the app, through the admin plugins API.
-  bool get supportsMoonbaseInstall => _isJellyfin;
+  bool get supportsMoonbaseInstall => AppScope.current.moonbase && _isJellyfin;
 
   /// Viewers report problems with titles to the server itself (Silo's
   /// issues). Elsewhere Report issue goes to Seerr.

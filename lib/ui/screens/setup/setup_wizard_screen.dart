@@ -148,6 +148,7 @@ class _SetupWizardScreenState extends State<SetupWizardScreen> {
       _answeredStyles = _gate.answeredNavbarStyles();
       _ready = true;
       _offerMoonbase =
+          AppScope.current.moonbase &&
           GetIt.instance.isRegistered<PluginSyncService>() &&
           !GetIt.instance<PluginSyncService>().pluginAvailable;
     });

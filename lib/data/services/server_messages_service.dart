@@ -154,6 +154,8 @@ class ServerMessagesService extends ChangeNotifier {
 
   /// Loads the cached list, then asks the server for a fresh one.
   Future<void> refresh(MediaServerClient client, {String? serverId}) async {
+    // They come through Moonbase, and the ones kept from before go with it.
+    if (!AppScope.current.moonbase) return;
     _scopeKey = _scopeKeyFor(client, serverId: serverId);
     _readIds = _loadReadIds();
 
