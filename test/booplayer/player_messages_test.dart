@@ -170,6 +170,14 @@ void main() {
       size: const Size(360, 780),
     );
     expect(tester.takeException(), isNull);
+    // The words line up with the text above them.
+    final l10n = await AppLocalizations.delegate.load(const Locale('ar'));
+    expect(
+      tester
+          .getTopRight(find.textContaining(l10n.bitrateValueMbps(60)))
+          .dx,
+      tester.getTopRight(find.text(l10n.playerStallTitle)).dx,
+    );
   });
 
   testWidgets('a video that fails leaves a reason and ways on', (

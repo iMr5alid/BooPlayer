@@ -45,9 +45,9 @@ class StallOfferStrip extends StatelessWidget {
         ),
         child: Padding(
           padding: EdgeInsets.fromLTRB(
-            padding.left + 24,
+            padding.left + 24 - _Word.side,
             44,
-            padding.right + 24,
+            padding.right + 24 - _Word.side,
             14,
           ),
           child: Wrap(
@@ -56,22 +56,26 @@ class StallOfferStrip extends StatelessWidget {
             spacing: 24,
             runSpacing: 4,
             children: [
-              Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    l10n.playerStallTitle,
-                    style: text.titleMedium?.copyWith(color: AppColors.white),
-                  ),
-                  if (current != null)
+              // In line with the words below, which stand in from their edges.
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: _Word.side),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
                     Text(
-                      l10n.playerStallBody(l10n.bitrateValueMbps(current)),
-                      style: text.bodySmall?.copyWith(
-                        color: AppColors.white.withValues(alpha: 0.75),
-                      ),
+                      l10n.playerStallTitle,
+                      style: text.titleMedium?.copyWith(color: AppColors.white),
                     ),
-                ],
+                    if (current != null)
+                      Text(
+                        l10n.playerStallBody(l10n.bitrateValueMbps(current)),
+                        style: text.bodySmall?.copyWith(
+                          color: AppColors.white.withValues(alpha: 0.75),
+                        ),
+                      ),
+                  ],
+                ),
               ),
               Wrap(
                 spacing: 6,
@@ -205,6 +209,8 @@ class PlaybackTroubleView extends StatelessWidget {
 
 /// A word that does something, with room for a thumb and nothing around it.
 class _Word extends StatelessWidget {
+  static const side = 14.0;
+
   final String label;
   final Color color;
   final VoidCallback onTap;
@@ -219,7 +225,7 @@ class _Word extends StatelessWidget {
         borderRadius: BorderRadius.circular(12),
         onTap: onTap,
         child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+          padding: const EdgeInsets.symmetric(horizontal: side, vertical: 12),
           child: Text(
             label,
             style: Theme.of(
