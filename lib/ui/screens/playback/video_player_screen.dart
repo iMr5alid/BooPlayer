@@ -17,28 +17,31 @@ import 'package:screen_brightness_platform_interface/screen_brightness_platform_
 import 'package:volume_controller/volume_controller.dart';
 import 'package:window_manager/window_manager.dart';
 
+import '../../../booplayer/stall_offer.dart';
 import '../../../data/utils/chapter_markers.dart';
 import '../../../data/utils/episode_cast_utils.dart';
 import '../../../data/utils/server_trickplay.dart';
 import '../../../data/utils/trickplay_headers.dart';
 import '../../../playback/now_playing_artwork.dart';
+import '../../../playback/sleep_timer_controller.dart';
 import '../../../playback/subtitle_style.dart';
 import '../../../playback/subtitle_view_config.dart';
 import '../../../playback/system_volume.dart';
 import '../../../util/fullscreen_helper.dart';
 import '../../../util/scroll_sensitivity_binding.dart';
-import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/horizontal_scroll_section.dart';
 import '../../widgets/image_source.dart';
 import '../../widgets/marquee_text.dart';
 import '../../widgets/player_volume_control.dart';
 import '../../widgets/playback/playback_stats_overlay.dart';
+import '../../widgets/playback/playback_trouble.dart';
 import '../../widgets/playback/playback_time_row.dart';
 import '../../widgets/playback/player_logo.dart';
 import '../../widgets/playback/seek_icons.dart';
 import '../../widgets/playback/track_picker.dart';
 import '../../widgets/playback/trickplay.dart';
 import '../../widgets/playback/trickplay_tile_image.dart';
+import '../../widgets/playback/stream_badge.dart';
 
 import '../../../playback/html_video_backend.dart';
 import '../../../playback/aether_backend.dart';
@@ -218,6 +221,19 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
   final _pipService = GetIt.instance<PipService>();
   final _lifecycleHandler = GetIt.instance<PlaybackLifecycleHandler>();
   final _themeMusicService = GetIt.instance<ThemeMusicService>();
+
+  /// Only this app's own controls offer it.
+  final _sleepTimer =
+      amberOsd && GetIt.instance.isRegistered<SleepTimerController>()
+      ? GetIt.instance<SleepTimerController>()
+      : null;
+  late SleepTimerMode _sleepTimerMode =
+      _sleepTimer?.mode ?? SleepTimerMode.off;
+  StreamSubscription<void>? _sleepTimerExpiredSub;
+
+  /// Counts the waiting, for the offer of a slightly lower quality.
+  final _stallOffer = StallOffer();
+  Timer? _stallTicker;
   final _screensaverController = GetIt.instance<ScreensaverController>();
   final SiloWatchPartyManager? _watchParty =
       GetIt.instance.isRegistered<SiloWatchPartyManager>()
@@ -970,6 +986,10 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
       }
       _syncCinemaSkip();
     });
+    _sleepTimer?.addListener(_onSleepTimerChanged);
+    _sleepTimerExpiredSub = _sleepTimer?.onExpired.listen(
+      (_) => _onSleepTimerExpired(),
+    );
     _syncPlayManager?.addListener(_onSyncPlayChanged);
     _followingWatchParty = _watchParty?.controlsPlayback == true;
     _partyHoldsStart = _partyHolding;
@@ -980,6 +1000,12 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     _applySubtitleStyle();
     _scheduleHide();
     _startEndsAtTicker();
+    if (amberOsd) {
+      _stallTicker = Timer.periodic(
+        const Duration(seconds: 1),
+        (_) => _countWaiting(),
+      );
+    }
     setImmersive(true);
     if (PlatformDetection.isMobile) {
       // In a Moonbase party a phone held upright shows the chat under the
@@ -1079,6 +1105,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
       // A quick seek's target belongs to the item it started on.
       _directSeekSettle?.cancel();
       _directSeekTarget = null;
+      _stallOffer.reset();
       _closeEpisodeBrowser();
       if (!_queueButtonEligible) _closeQueuePanel();
       _loadSegmentsForCurrentItem();
@@ -1192,6 +1219,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
   void dispose() {
     if (kIsWeb) unawaited(BrowserContextMenu.enableContextMenu());
     _closeQueuePanel();
+    _stallTicker?.cancel();
     _cancelPopAfterBackKeyUp?.call();
     _trickplayLoadGeneration++;
     _hdrStatus?.removeListener(_onHdrStatusChanged);
@@ -1220,6 +1248,10 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     // A minimized video keeps the autoplay setting this screen applied; the
     // mini player resets it when it ends.
     if (!_isMinimizing) _manager.autoAdvanceEnabled = true;
+    _sleepTimer?.removeListener(_onSleepTimerChanged);
+    unawaited(_sleepTimerExpiredSub?.cancel());
+    // Playback ends with the screen, and the timer was for this one.
+    if (!_isMinimizing) _sleepTimer?.cancel();
     WidgetsBinding.instance.removeObserver(this);
     if (PlatformDetection.isDesktop) {
       windowManager.removeListener(this);
@@ -1435,8 +1467,142 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
   }
 
   void _showBringupFailureIfAny(PlaybackBringupState state) {
+    // It takes the picture's place instead, see _buildTroubleView.
+    if (amberOsd && !_castOwnsTransport) return;
     final message = playbackFailureText(context, state);
     if (message != null) _showThrottledPlaybackError(message);
+  }
+
+  /// What the file itself needs, in bits per second.
+  int? get _fileRateBps {
+    final item = _queue.currentItem;
+    return _manager.currentResolution?.sourceBitrate ??
+        (item is AggregatedItem
+            ? (item.mediaSources.firstOrNull?['Bitrate'] as num?)?.toInt()
+            : null);
+  }
+
+  /// What the stream needs, in bits per second: the limit on it when there is
+  /// one, otherwise the whole file.
+  int? get _streamRateBps {
+    if (_manager.maxBitrateOverrideMbps case final limit?) {
+      return limit * 1000000;
+    }
+    final resolution = _manager.currentResolution;
+    final converted = resolution?.playMethod == StreamPlayMethod.transcode
+        ? transcodeTargetBitrate(resolution?.streamUrl)
+        : null;
+    final file = _fileRateBps;
+    if (converted != null && (file == null || converted < file)) {
+      return converted;
+    }
+    return file;
+  }
+
+  /// Whether the viewer is waiting for a stream the server could send lighter.
+  bool get _waitingForStream {
+    if (_castOwnsTransport ||
+        _manager.isOfflinePlayback ||
+        _manager.viewerPaused ||
+        (_manager.currentResolution?.isLocalMedia ?? false)) {
+      return false;
+    }
+    return switch (_bringupState.phase) {
+      PlaybackBringupPhase.opening ||
+      PlaybackBringupPhase.waitingForReady ||
+      PlaybackBringupPhase.seekingResume => true,
+      PlaybackBringupPhase.ready => _state.isBuffering,
+      _ => false,
+    };
+  }
+
+  void _countWaiting() {
+    if (!mounted) return;
+    final changed = _stallOffer.tick(
+      waiting: _waitingForStream,
+      rateBps: _streamRateBps,
+    );
+    if (changed) setState(() {});
+  }
+
+  void _reopen({int? limitMbps, bool dropLimit = false}) {
+    setState(_stallOffer.reset);
+    // A failure comes back as a bringup state, which the screen shows.
+    unawaited(
+      _manager
+          .reopenCurrent(limitMbps: limitMbps, dropLimit: dropLimit)
+          .then((_) => _pushMedia3UiMetadata())
+          .catchError((_) {}),
+    );
+  }
+
+  Widget? _buildStallOffer() {
+    final mbps = _stallOffer.offerMbps;
+    if (mbps == null || _isOsdLocked || _isInPiP) return null;
+    final rate = _streamRateBps;
+    return Positioned(
+      left: 0,
+      right: 0,
+      bottom: _controlsVisible ? _bottomOverlayHeight ?? 0 : 0,
+      child: StallOfferStrip(
+        mbps: mbps,
+        currentMbps: rate == null ? null : (rate / 1000000).round(),
+        onLower: () => _reopen(limitMbps: mbps),
+        onKeep: () => setState(_stallOffer.decline),
+      ),
+    );
+  }
+
+  /// Stands where the picture would, once it's clear it isn't coming.
+  Widget? _buildTroubleView() {
+    if (!amberOsd ||
+        _bringupState.phase != PlaybackBringupPhase.failed ||
+        _castOwnsTransport ||
+        _state.isPlaying) {
+      return null;
+    }
+    final l10n = AppLocalizations.of(context);
+    final trouble = playbackTrouble(context, _bringupState);
+    final limited = _manager.maxBitrateOverrideMbps != null;
+    final lower = gentleStepDown(_streamRateBps);
+    return Positioned.fill(
+      child: PlaybackTroubleView(
+        reason: trouble.reason,
+        detail: trouble.detail,
+        onRetry: _reopen,
+        onBack: () => unawaited(_exitPlayback()),
+        other: _manager.isOfflinePlayback
+            ? null
+            : limited
+            ? (
+                label: l10n.playerTroubleOriginal,
+                onTap: () => _reopen(dropLimit: true),
+              )
+            : lower == null
+            ? null
+            : (
+                label: l10n.playerTroubleLower(l10n.bitrateValueMbps(lower)),
+                onTap: () => _reopen(limitMbps: lower),
+              ),
+      ),
+    );
+  }
+
+  /// How the stream plays, for the line under the title.
+  Widget? _buildStreamBadge(AppLocalizations l10n) {
+    if (!amberOsd ||
+        _castOwnsTransport ||
+        _isCurrentPreroll ||
+        _bringupState.phase != PlaybackBringupPhase.ready) {
+      return null;
+    }
+    final info = StreamBadgeInfo.fromSections(
+      _buildMedia3StreamInfoSections(),
+      l10n,
+    );
+    return info == null
+        ? null
+        : StreamBadge(info: info, onTap: _showStreamInfo);
   }
 
   Future<void> _refreshRemoteVolume() async {
@@ -2463,8 +2629,27 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
   }
 
   void _syncMediaQueuingPreference() {
-    _manager.autoAdvanceEnabled = _prefs.get(
-      UserPreferences.autoplayNextEpisode,
+    _manager.autoAdvanceEnabled =
+        _prefs.get(UserPreferences.autoplayNextEpisode) && !_sleepsAtEnd;
+  }
+
+  /// Whether the sleep timer stops the player once this video is over.
+  bool get _sleepsAtEnd => _sleepTimer?.mode == SleepTimerMode.endOfVideo;
+
+  void _onSleepTimerChanged() {
+    if (!mounted) return;
+    final mode = _sleepTimer?.mode ?? SleepTimerMode.off;
+    if (mode == _sleepTimerMode) return;
+    setState(() => _sleepTimerMode = mode);
+    _syncMediaQueuingPreference();
+  }
+
+  void _onSleepTimerExpired() {
+    if (!mounted) return;
+    ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+      SnackBar(
+        content: Text(AppLocalizations.of(context).sleepTimerStopped),
+      ),
     );
   }
 
@@ -2657,6 +2842,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     if (_areSeekPromptsSuppressed() ||
         nextUpBehavior == NextUpBehavior.disabled ||
         _nextUpDismissed ||
+        _sleepsAtEnd ||
         _showNextUp) {
       return false;
     }
@@ -4560,6 +4746,8 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
                               : 0,
                         ),
                       _buildBufferingIndicator(),
+                      ?_buildStallOffer(),
+                      ?_buildTroubleView(),
                       _buildVolumeOverlay(),
                       if (PlatformDetection.useMobileUi)
                         _buildBrightnessOverlay(),
@@ -5261,7 +5449,128 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     );
   }
 
+  /// What's at the top in this app's own look: close, what the stream is, and
+  /// a capsule for taking the picture elsewhere.
+  Widget _buildAmberTopOverlay(BuildContext context) {
+    _scheduleOverlayMeasurement();
+    final l10n = AppLocalizations.of(context);
+    final padding = MediaQuery.paddingOf(context);
+    final hidden = osdButtonLayout.hidden(_prefs);
+    final casting = _castService.activeKind;
+    final html = _activeHtmlVideoBackend;
+    final elsewhere = [
+      if (!_castOwnsTransport &&
+          (html?.supportsPictureInPicture ?? false) &&
+          !hidden.contains(OsdButton.pictureInPicture.id))
+        _controlButton(
+          _isInBrowserPiP
+              ? Icons.picture_in_picture_rounded
+              : Icons.picture_in_picture_alt_rounded,
+          onPressed: _toggleBrowserPiP,
+          extent: AmberOsdBar.extent,
+          tooltip: l10n.playerTooltipPictureInPicture,
+        )
+      else if (_canMinimize)
+        _controlButton(
+          Icons.picture_in_picture_alt_rounded,
+          onPressed: _minimizePlayer,
+          extent: AmberOsdBar.extent,
+          tooltip: l10n.playerTooltipMinimize,
+        ),
+      if (!hidden.contains(OsdButton.cast.id))
+        _controlButton(
+          switch (casting) {
+            CastTargetKind.googleCast => Icons.cast_connected,
+            CastTargetKind.airPlay => Icons.airplay_rounded,
+            null when PlatformDetection.isIOS => Icons.airplay_rounded,
+            null => Icons.cast_rounded,
+            _ => Icons.router,
+          },
+          onPressed: casting == null ? _castToDevice : _showCastControls,
+          extent: AmberOsdBar.extent,
+          tooltip: casting == null ? l10n.cast : l10n.playerTooltipCastControls,
+          iconColor: casting == null ? Colors.white : AppColorScheme.accent,
+        ),
+      if (_prefs.get(UserPreferences.osdLockEnabled))
+        _controlButton(
+          Icons.lock_open_rounded,
+          onPressed: _lockOsd,
+          extent: AmberOsdBar.extent,
+          tooltip: l10n.playerCaptionLock,
+        ),
+    ];
+    return Positioned(
+      top: 0,
+      left: 0,
+      right: 0,
+      child: Container(
+        key: _topOverlayKey,
+        padding: EdgeInsets.only(
+          top: padding.top + AppSpacing.spaceMd,
+          left: _amberSide(padding.left) + ChapterMarkerTrack.trackInset,
+          right: _amberSide(padding.right) + ChapterMarkerTrack.trackInset,
+          bottom: AppSpacing.spaceMd,
+        ),
+        decoration: const BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: [Colors.black87, Colors.transparent],
+          ),
+        ),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            AmberOsdDisc(
+              icon: Icons.keyboard_arrow_down_rounded,
+              label: l10n.back,
+              size: AmberOsdCapsule.height,
+              iconSize: 34,
+              onPressed: _exitPlayback,
+            ),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Align(
+                alignment: Alignment.centerLeft,
+                heightFactor: 1,
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(
+                    minHeight: AmberOsdCapsule.height,
+                  ),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [?_buildStreamBadge(l10n)],
+                  ),
+                ),
+              ),
+            ),
+            if (elsewhere.isNotEmpty) ...[
+              const SizedBox(width: 10),
+              AmberOsdCapsule(
+                child: SizedBox(
+                  height: AmberOsdCapsule.height,
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    spacing: 4,
+                    children: elsewhere,
+                  ),
+                ),
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+
+  /// The seek bar holds its own track in from the edge, and everything else
+  /// lines up with the track.
+  static double _amberSide(double inset) => math.max(6, inset);
+
   Widget _buildTopOverlay(BuildContext context) {
+    if (amberOsd) return _leftToRight(_buildAmberTopOverlay(context));
     _scheduleOverlayMeasurement();
     final l10n = AppLocalizations.of(context);
     final padding = MediaQuery.of(context).padding;
@@ -5277,7 +5586,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
         padding: EdgeInsets.only(
           top:
               padding.top +
-              (amberOsd ? AppSpacing.spaceMd : AppSpacing.spaceSm),
+              AppSpacing.spaceSm,
           left: math.max(AppSpacing.spaceLg, sides.left),
           right: math.max(AppSpacing.spaceLg, sides.right),
           bottom: AppSpacing.spaceMd,
@@ -5291,15 +5600,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
         ),
         child: Row(
           children: [
-            if (amberOsd)
-              AmberIconButton(
-                icon: Icons.arrow_back_rounded,
-                tooltip: l10n.back,
-                onPressed: _exitPlayback,
-                overArt: true,
-              )
-            else if (!PlatformDetection.useLeanbackUi &&
-                !PlatformDetection.isTV)
+            if (!PlatformDetection.useLeanbackUi && !PlatformDetection.isTV)
               IconButton(
                 onPressed: _exitPlayback,
                 tooltip: PlatformDetection.useDesktopUi
@@ -5311,18 +5612,9 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
                   size: 24 * _osdButtonScale,
                 ),
               ),
-            SizedBox(
-              width: amberOsd ? AppSpacing.spaceMd : AppSpacing.spaceSm,
-            ),
+            const SizedBox(width: AppSpacing.spaceSm),
             Expanded(child: _buildTitleInfo()),
-            if (_canMinimize && amberOsd)
-              AmberIconButton(
-                icon: Icons.picture_in_picture_alt_rounded,
-                tooltip: l10n.playerTooltipMinimize,
-                onPressed: _minimizePlayer,
-                overArt: true,
-              )
-            else if (_canMinimize)
+            if (_canMinimize)
               IconButton(
                 onPressed: _minimizePlayer,
                 tooltip: l10n.playerTooltipMinimize,
@@ -5334,15 +5626,6 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
               ),
             if (PlatformDetection.useMobileUi &&
                 _prefs.get(UserPreferences.osdLockEnabled))
-              if (amberOsd) ...[
-                const SizedBox(width: AppSpacing.spaceSm),
-                AmberIconButton(
-                  icon: Icons.lock_open_rounded,
-                  tooltip: l10n.playerCaptionLock,
-                  onPressed: _lockOsd,
-                  overArt: true,
-                ),
-              ] else
               IconButton(
                 onPressed: _lockOsd,
                 icon: const AdaptiveIcon(
@@ -5398,6 +5681,25 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     ].where((s) => s.isNotEmpty).join(' - ');
     final logoUrl = _logoUrlForQueueItem(item);
 
+    if (amberOsd) {
+      return AmberOsdTitle(
+        logo: logoUrl == null
+            ? null
+            : PlayerLogo(
+                image: offlineAwareImageProvider(
+                  logoUrl,
+                  headers: serverImageHeaders,
+                ),
+                maxHeight: 44,
+                errorBuilder: (_, _, _) =>
+                    AmberOsdTitle(logo: null, title: seriesName ?? title),
+              ),
+        title: seriesName ?? title,
+        episode: episodeInfo,
+        episodeName: seriesName == null ? null : title,
+      );
+    }
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisSize: MainAxisSize.min,
@@ -5408,7 +5710,6 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
               logoUrl,
               headers: serverImageHeaders,
             ),
-            maxHeight: amberOsd ? 36 : null,
             errorBuilder: (_, _, _) => Text(
               seriesName ?? titleText,
               style: const TextStyle(
@@ -5483,12 +5784,17 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     bool bold = false,
   }) {
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: AppSpacing.spaceLg),
+      padding: EdgeInsets.symmetric(
+        horizontal: amberOsd
+            ? ChapterMarkerTrack.trackInset
+            : AppSpacing.spaceLg,
+      ),
       child: PlaybackTimeRow(
         left: left,
         center: center,
         right: right,
         bold: bold,
+        large: amberOsd,
       ),
     );
   }
@@ -5563,10 +5869,15 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
 
   Widget _buildStandardBottomOverlay(BuildContext context) {
     final padding = MediaQuery.of(context).padding;
-    final sidePadding = EdgeInsets.only(
-      left: math.max(AppSpacing.spaceLg, padding.left),
-      right: math.max(AppSpacing.spaceLg, padding.right),
-    );
+    final sidePadding = amberOsd
+        ? EdgeInsets.only(
+            left: _amberSide(padding.left),
+            right: _amberSide(padding.right),
+          )
+        : EdgeInsets.only(
+            left: math.max(AppSpacing.spaceLg, padding.left),
+            right: math.max(AppSpacing.spaceLg, padding.right),
+          );
     return Positioned(
       bottom: 0,
       left: 0,
@@ -5591,9 +5902,20 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
+                if (amberOsd) ...[
+                  Padding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: ChapterMarkerTrack.trackInset,
+                    ),
+                    child: _buildSecondaryControlsRow(),
+                  ),
+                  const SizedBox(height: AppSpacing.spaceSm),
+                ],
                 _buildSeekbar(),
                 const SizedBox(height: AppSpacing.spaceXs),
-                if (_transportDocked)
+                if (amberOsd)
+                  const SizedBox(height: AppSpacing.spaceXs)
+                else if (_transportDocked)
                   _buildDockedControlsRow()
                 else
                   _buildSecondaryControlsRow(),
@@ -5868,7 +6190,9 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     required double bufferMs,
   }) {
     return SliderTheme(
-      data: osdSeekBarTheme(thumbFocused: _seekbarFocused),
+      data: amberOsd
+          ? amberSeekBarTheme(osdSeekBarTheme(thumbFocused: _seekbarFocused))
+          : osdSeekBarTheme(thumbFocused: _seekbarFocused),
       child: Slider(
         value: positionMs.clamp(0.0, durationMs),
         secondaryTrackValue: bufferMs.clamp(
@@ -6168,6 +6492,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
 
   bool get _transportDocked =>
       !PlatformDetection.isTV &&
+      !amberOsd &&
       _prefs.get(UserPreferences.playerTransportPosition) ==
           PlayerTransportPosition.docked;
 
@@ -6352,7 +6677,9 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
             _hasSubtitleStreams &&
             _prefs.get(UserPreferences.quickSubtitleToggle);
         final subtitleButtonIcon = _hasSubtitleStreams
-            ? Icons.subtitles_outlined
+            ? (amberOsd
+                  ? amberOsdIcon(OsdButton.subtitles)
+                  : Icons.subtitles_outlined)
             : Icons.download_rounded;
         final hidden = osdButtonLayout.hidden(_prefs);
         bool shows(OsdButton button) => !hidden.contains(button.id);
@@ -6363,7 +6690,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
         final rowSize = osdRowButtonSize(landscape: isLandscape);
         final secondaryIconSize = amberOsd ? 24.0 : rowSize.icon * scale;
         final secondaryExtent = amberOsd
-            ? AmberOsdRow.extent
+            ? AmberOsdBar.extent
             : rowSize.extent * scale;
         final secondaryTextSize = isLandscape
             ? AppTypography.fontSizeMd
@@ -6462,7 +6789,9 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
             ),
           if (shows(OsdButton.audio))
             OsdButton.audio: _controlButton(
-              Icons.audiotrack_outlined,
+              amberOsd
+                  ? amberOsdIcon(OsdButton.audio)
+                  : Icons.audiotrack_outlined,
               onPressed: () => _showTrackSelector(audio: true),
               size: secondaryIconSize,
               extent: secondaryExtent,
@@ -6579,6 +6908,13 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
                       shortcut: 'F11',
                     ),
             ),
+          if (_sleepTimer != null &&
+              !_castOwnsTransport &&
+              shows(OsdButton.sleepTimer))
+            OsdButton.sleepTimer: _buildSleepTimerButton(
+              extent: secondaryExtent,
+              iconSize: secondaryIconSize,
+            ),
           if (PlatformDetection.useDesktopUi &&
               !PlatformDetection.isWeb &&
               !_isDesktopFullscreen &&
@@ -6595,7 +6931,9 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
         };
 
         if (amberOsd) {
-          return AmberOsdRow(
+          final skips = _queue.items.length > 1 || _chapters.isNotEmpty;
+          return AmberOsdBar(
+            title: _buildTitleInfo(),
             onInteract: _showControls,
             entries: [
               for (final button in osdButtonLayout.ordered(
@@ -6603,8 +6941,27 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
                 (button) => button.id,
                 _prefs,
               ))
-                if (byButton[button] case final child?)
-                  (button: button, child: child),
+                if (!amberOsdTop.contains(button))
+                  if (byButton[button] case final child?)
+                    (caption: amberOsdCaption(l10n, button), child: child),
+              if (skips) ...[
+                (
+                  caption: l10n.playerTooltipPrevious,
+                  child: _controlButton(
+                    Icons.skip_previous_rounded,
+                    onPressed: _manager.previous,
+                    extent: secondaryExtent,
+                  ),
+                ),
+                (
+                  caption: l10n.next,
+                  child: _controlButton(
+                    Icons.skip_next_rounded,
+                    onPressed: _manager.next,
+                    extent: secondaryExtent,
+                  ),
+                ),
+              ],
             ],
           );
         }
@@ -7644,62 +8001,44 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     );
   }
 
-  /// The transport in this app's own look: the white disc between the seeks,
-  /// and the skips only where there's something to skip to.
+  /// The transport in this app's own look: play in the middle and a skip on
+  /// each side. The previous and next title wait behind More.
   Widget _buildAmberTransport(bool isPlaying) {
     final l10n = AppLocalizations.of(context);
     final landscape =
         MediaQuery.orientationOf(context) == Orientation.landscape;
-    final skips = _queue.items.length > 1 || _chapters.isNotEmpty;
-    final gap = SizedBox(width: landscape ? 30 : 14);
+    final gap = SizedBox(width: landscape ? 48 : 26);
+    final back = _prefs.get(UserPreferences.skipBackLength);
+    final forward = _prefs.get(UserPreferences.skipForwardLength);
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        if (skips) ...[
-          _controlButton(
-            Icons.skip_previous_rounded,
-            onPressed: _manager.previous,
-            size: 32,
-            extent: 52,
-            tooltip: l10n.playerTooltipPrevious,
-          ),
-          gap,
-        ],
-        _controlButton(
-          seekBackIcon(_prefs.get(UserPreferences.skipBackLength)),
+        AmberOsdDisc(
+          icon: amberSkipIcon(back, forward: false),
+          label: l10n.playerTooltipSeekBack,
+          spin: -0.11,
           onPressed: () =>
-              _seekRelative(-_prefs.get(UserPreferences.skipBackLength)),
-          size: 36,
-          extent: 56,
-          tooltip: l10n.playerTooltipSeekBack,
+              _handleControlButtonPress(() => _seekRelative(-back)),
         ),
         gap,
-        AmberPlayButton(
-          playing: isPlaying,
+        AmberOsdDisc(
+          icon: isPlaying ? Icons.pause_rounded : Icons.play_arrow_rounded,
+          label: isPlaying ? l10n.pause : l10n.play,
+          size: 86,
+          iconSize: 54,
           focusNode: _primaryPlayFocus,
           onPressed: () => _handleControlButtonPress(
             () => isPlaying ? _manager.pause() : _resumeWithConfiguredRewind(),
           ),
         ),
         gap,
-        _controlButton(
-          seekForwardIcon(_prefs.get(UserPreferences.skipForwardLength)),
+        AmberOsdDisc(
+          icon: amberSkipIcon(forward, forward: true),
+          label: l10n.playerTooltipSeekForward,
+          spin: 0.11,
           onPressed: () =>
-              _seekRelative(_prefs.get(UserPreferences.skipForwardLength)),
-          size: 36,
-          extent: 56,
-          tooltip: l10n.playerTooltipSeekForward,
+              _handleControlButtonPress(() => _seekRelative(forward)),
         ),
-        if (skips) ...[
-          gap,
-          _controlButton(
-            Icons.skip_next_rounded,
-            onPressed: _manager.next,
-            size: 32,
-            extent: 52,
-            tooltip: l10n.next,
-          ),
-        ],
       ],
     );
   }
@@ -8158,12 +8497,108 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     _showControls();
   }
 
+  Widget _buildSleepTimerButton({
+    required double extent,
+    required double iconSize,
+  }) {
+    final l10n = AppLocalizations.of(context);
+    final timer = _sleepTimer!;
+    return ListenableBuilder(
+      listenable: timer,
+      builder: (context, _) => timer.mode == SleepTimerMode.duration
+          ? InkWell(
+              borderRadius: AppRadius.circular(extent / 2),
+              onTap: () => _handleControlButtonPress(_showSleepTimerSelector),
+              child: SizedBox.square(
+                dimension: extent,
+                child: Center(
+                  child: Text(
+                    _sleepTimerClock(timer.remaining),
+                    textDirection: TextDirection.ltr,
+                    textScaler: TextScaler.noScaling,
+                    style: TextStyle(
+                      color: AppColorScheme.accent,
+                      fontSize: AppTypography.fontSizeSm,
+                      fontWeight: FontWeight.w700,
+                      fontFeatures: const [FontFeature.tabularFigures()],
+                    ),
+                  ),
+                ),
+              ),
+            )
+          : _controlButton(
+              timer.isActive ? Icons.bedtime_rounded : Icons.bedtime_outlined,
+              onPressed: _showSleepTimerSelector,
+              size: iconSize,
+              extent: extent,
+              tooltip: l10n.audiobookSleepTimer,
+              iconColor: timer.isActive ? AppColorScheme.accent : Colors.white,
+            ),
+    );
+  }
+
+  static String _sleepTimerClock(Duration left) {
+    final minutes = left.inMinutes;
+    final seconds = (left.inSeconds % 60).toString().padLeft(2, '0');
+    return '$minutes:$seconds';
+  }
+
+  static const _sleepTimerMinutes = [15, 30, 45, 60, 90];
+
+  void _showSleepTimerSelector() {
+    final timer = _sleepTimer;
+    if (timer == null) return;
+    final l10n = AppLocalizations.of(context);
+    final item = _queue.currentItem;
+    final isEpisode = item is AggregatedItem && item.type == 'Episode';
+    final options = [
+      TrackOption(label: l10n.audiobookSleepOff),
+      TrackOption(
+        label: isEpisode ? l10n.sleepEndOfEpisode : l10n.sleepEndOfVideo,
+      ),
+      for (final minutes in _sleepTimerMinutes)
+        TrackOption(label: l10n.audiobookSleepMinutes(minutes)),
+    ];
+    final selected = switch (timer.mode) {
+      SleepTimerMode.endOfVideo => 1,
+      SleepTimerMode.duration => switch (_sleepTimerMinutes.indexOf(
+        timer.totalRequested.inMinutes,
+      )) {
+        -1 => null,
+        final index => index + 2,
+      },
+      _ => 0,
+    };
+    unawaited(() async {
+      final result = await TrackSelectorDialog.show(
+        context,
+        title: l10n.audiobookSleepTimer,
+        options: options,
+        selectedIndex: selected,
+      );
+      if (result == null || !mounted) return;
+      switch (result) {
+        case 0:
+          timer.cancel();
+        case 1:
+          timer.startEndOfVideo();
+        default:
+          timer.startDuration(
+            Duration(minutes: _sleepTimerMinutes[result - 2]),
+          );
+      }
+    }());
+    _showControls();
+  }
+
   void _showBitrateSelector() {
     final l10n = AppLocalizations.of(context);
     final options = <int?>[
       null,
-      if (amberOsd) ...const [80, 60],
-      ...const [40, 20, 12, 8, 4, 2],
+      if (amberOsd)
+        for (final mbps in qualityLadderMbps)
+          if (mbps * 1000000 < (_fileRateBps ?? 100000000)) mbps,
+      if (!amberOsd) ...const [40, 20, 12, 8, 4, 2],
     ];
     final current = _manager.maxBitrateOverrideMbps;
 
@@ -8204,7 +8639,9 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
   }) {
     final current = _manager.maxBitrateOverrideMbps;
     return _controlButton(
-      Icons.video_settings_outlined,
+      amberOsd
+          ? amberOsdIcon(OsdButton.quality)
+          : Icons.video_settings_outlined,
       onPressed: _showBitrateSelector,
       size: iconSize,
       extent: extent,

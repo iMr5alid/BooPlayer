@@ -10,10 +10,16 @@ import 'package:media_kit/media_kit.dart';
 import 'package:moonfin_design/moonfin_design.dart' show LiquidGlassWidgets, ThemeRegistry;
 import 'package:path_provider/path_provider.dart';
 import 'package:playback_core/playback_core.dart';
+import 'package:server_core/server_core.dart' show AppScope;
+import 'package:server_emby/server_emby.dart' show EmbyItemsApi;
 import 'package:screen_retriever/screen_retriever.dart';
 import 'package:window_manager/window_manager.dart';
 
 import 'app.dart';
+import 'booplayer/artwork_choices.dart';
+import 'booplayer/home_layout.dart';
+import 'booplayer/work_titles.dart';
+import 'booplayer/brand_font.dart';
 import 'data/models/aggregated_item.dart';
 import 'background/watch_next_background.dart' as watch_next_bg;
 import 'data/services/carplay_service.dart';
@@ -1030,6 +1036,29 @@ void main() async {
       }
     }
   });
+
+  await BrandFont.load();
+  await ArtworkChoices.instance.load();
+  await HomeLayout.instance.load();
+  if (AppScope.current.ownInterface) {
+    await WorkTitles.instance.load();
+    WorkTitles.instance
+      ..active = true
+      ..readShows = (serverId, ids) async {
+        final client = GetIt.instance<MediaServerClientFactory>()
+            .clientForServerOrActive(serverId);
+        final found = await client.itemsApi.getItems(
+          ids: ids,
+          enableTotalRecordCount: false,
+        );
+        return [
+          for (final show in found['Items'] as List? ?? const [])
+            if (show is Map) Map<String, dynamic>.from(show),
+        ];
+      };
+    // What a title is recognized by, which screens don't always ask for.
+    EmbyItemsApi.alsoAskFor = const {'ProviderIds', 'OriginalTitle'};
+  }
 
   // Register Theme Store themes before the active theme is resolved so a
   // store-saved theme applies on launch.

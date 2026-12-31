@@ -61,7 +61,23 @@ class _MetadataChipState extends State<_MetadataChip> with FocusStateMixin {
         },
         child: GestureDetector(
           onTap: widget.item.onTap,
-          child: Container(
+          behavior: HitTestBehavior.opaque,
+          child: amberTouch
+              ? Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 6,
+                    vertical: 7,
+                  ),
+                  child: Text(
+                    widget.item.name,
+                    style: theme.textTheme.bodyMedium?.copyWith(
+                      color: AppColorScheme.onBackground.withValues(
+                        alpha: 0.9,
+                      ),
+                    ),
+                  ),
+                )
+              : Container(
             padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
             decoration: BoxDecoration(
               color: showFocusBorder

@@ -20893,30 +20893,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get exploreTitle => 'استكشاف';
 
   @override
-  String get exploreAll => 'الكل';
-
-  @override
-  String get exploreEmpty => 'ما فيه شي يطابق اختيارك';
-
-  @override
-  String get exploreSortRecentlyAdded => 'المضاف حديثًا';
-
-  @override
-  String get exploreSortName => 'الاسم';
-
-  @override
-  String get exploreSortReleaseDate => 'تاريخ الإصدار';
-
-  @override
-  String get exploreSortRating => 'التقييم';
-
-  @override
-  String get exploreUnwatchedOnly => 'غير المشاهد فقط';
-
-  @override
-  String get exploreFavoritesOnly => 'المفضلة فقط';
-
-  @override
   String get exploreSurpriseMe => 'اختر لي';
 
   @override
@@ -20926,4 +20902,339 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get exploreSearchEverything => 'ابحث بكل شي، مع الأشخاص والحلقات';
+
+  @override
+  String get playerCaptionSleep => 'النوم';
+
+  @override
+  String get sleepEndOfEpisode => 'بعد نهاية الحلقة';
+
+  @override
+  String get sleepEndOfVideo => 'بعد النهاية';
+
+  @override
+  String get sleepTimerStopped => 'أوقف مؤقت النوم التشغيل';
+
+  @override
+  String get subtitleFontPlayerTitle => 'خط الترجمة';
+
+  @override
+  String get subtitleFontArabicGroup => 'عربية';
+
+  @override
+  String get subtitleFontLatinGroup => 'للأحرف الإنجليزية فقط';
+
+  @override
+  String get playerStallTitle => 'التحميل أبطأ من الفيديو';
+
+  @override
+  String playerStallBody(String rate) {
+    return 'الملف يحتاج $rate. ننزّلها قليلًا ويكمل من نفس المكان.';
+  }
+
+  @override
+  String playerStallLower(String rate) {
+    return 'نزّلها إلى $rate';
+  }
+
+  @override
+  String get playerStallKeep => 'اتركها كما هي';
+
+  @override
+  String get playerTroubleTitle => 'تعذّر تشغيل الفيديو';
+
+  @override
+  String get playerTroubleGeneric => 'المشغّل لم يستطع فتح هذا الملف.';
+
+  @override
+  String get playerTroubleNothingCame =>
+      'لم يصل شيء من السيرفر في الوقت المناسب. ربما هو مشغول أو الاتصال بطيء.';
+
+  @override
+  String get playerTroubleServerRefused => 'السيرفر رفض إرسال هذا الملف.';
+
+  @override
+  String playerTroubleLower(String rate) {
+    return 'شغّله بجودة $rate';
+  }
+
+  @override
+  String get playerTroubleOriginal => 'ارجع للجودة الأصلية';
+
+  @override
+  String get exploreTrending => 'ترند هالأيام';
+
+  @override
+  String get exploreTrendingNote => 'يتحدث كل يومين';
+
+  @override
+  String get exploreMovies => 'أفلام الناس تشوفها';
+
+  @override
+  String get exploreSeries => 'مسلسلات الناس عليها';
+
+  @override
+  String exploreBecause(String title) {
+    return 'لأنك شفت $title';
+  }
+
+  @override
+  String get exploreBest => 'أعلى تقييم';
+
+  @override
+  String get exploreNewHere => 'وصل حديثًا';
+
+  @override
+  String get exploreNothingFound => 'ما فيه شي يطابق بحثك';
+
+  @override
+  String get likeTitle => 'أعجبني';
+
+  @override
+  String get artworkChange => 'تغيير البوستر';
+
+  @override
+  String get artworkOnlyHere => 'التغيير يظهر عندك أنت بس';
+
+  @override
+  String get artworkPoster => 'البوستر';
+
+  @override
+  String get artworkBackdrop => 'الخلفية';
+
+  @override
+  String get artworkOriginal => 'الأصلي';
+
+  @override
+  String get artworkLoadFailed => 'ما قدرنا نجيب الصور';
+
+  @override
+  String get artworkForEveryone => 'خلّها للجميع';
+
+  @override
+  String get artworkForEveryoneNote =>
+      'بتتغير الصورة في السيرفر نفسه عند كل المستخدمين.';
+
+  @override
+  String get artworkShared => 'انحفظت الصورة في السيرفر';
+
+  @override
+  String get artworkShareFailed => 'السيرفر ما قبل الصورة';
+
+  @override
+  String get homeKindSeries => 'مسلسل';
+
+  @override
+  String get homeForYou => 'مختارات لك';
+
+  @override
+  String get homeEveryDay => 'يتغيّر كل يوم';
+
+  @override
+  String get homeAdded => 'أُضيف حديثًا';
+
+  @override
+  String get homeTopMovies => 'أفلام هذا الأسبوع';
+
+  @override
+  String get homeTopSeries => 'مسلسلات هذا الأسبوع';
+
+  @override
+  String get homePlatforms => 'المنصات';
+
+  @override
+  String get homeCollections => 'السلاسل';
+
+  @override
+  String get homeGenreToday => 'تصنيف اليوم';
+
+  @override
+  String get homePlatformToday => 'منصة اليوم';
+
+  @override
+  String get homeLibraryRows => 'صف لكل مكتبة';
+
+  @override
+  String homeLike(String title) {
+    return 'مثل $title';
+  }
+
+  @override
+  String homeTitles(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count عنوان',
+      many: '$count عنوانًا',
+      few: '$count عناوين',
+      two: 'عنوانان',
+      one: 'عنوان واحد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get homeCustomize => 'تخصيص الرئيسية';
+
+  @override
+  String get homeCustomizeNote => 'اضغط على الصف واسحبه عشان تغيّر مكانه';
+
+  @override
+  String get homeCustomizeReset => 'رجّعها مثل أول';
+
+  @override
+  String get homeMyList => 'قائمتي';
+
+  @override
+  String get homeSwitch => 'انتقل لمكتبة';
+
+  @override
+  String get calendarToday => 'اليوم';
+
+  @override
+  String get calendarTomorrow => 'بكرة';
+
+  @override
+  String get calendarOutNow => 'حلقات نزلت وما شفتها';
+
+  @override
+  String get calendarNewSeason => 'موسم جديد';
+
+  @override
+  String get calendarReady => 'جاهزة للتشغيل';
+
+  @override
+  String get calendarNotHere => 'ما وصلت المكتبة للحين';
+
+  @override
+  String get calendarNothingThatDay => 'ما فيه شي هاليوم';
+
+  @override
+  String get calendarAllDays => 'اعرض كل الأيام';
+
+  @override
+  String get calendarCaughtUp => 'ما فاتك شي';
+
+  @override
+  String get calendarFollowNothing =>
+      'المسلسلات اللي تشوفها أو تضيفها لقائمتك تطلع هنا مع مواعيد حلقاتها';
+
+  @override
+  String get calendarFindShow => 'ابحث عن عنوان';
+
+  @override
+  String get calendarComingSeasons => 'مواسم قادمة';
+
+  @override
+  String get calendarNoDate => 'بلا موعد';
+
+  @override
+  String runtimeHours(int hours) {
+    return '$hours س';
+  }
+
+  @override
+  String runtimeMinutes(int minutes) {
+    return '$minutes د';
+  }
+
+  @override
+  String get meTime => 'وقت المشاهدة';
+
+  @override
+  String get meWatched => 'ما شاهدته';
+
+  @override
+  String get meTitles => 'عنوان';
+
+  @override
+  String meYear(String year) {
+    return 'عامك $year';
+  }
+
+  @override
+  String get meWatchYear => 'شاهد عامك';
+
+  @override
+  String get meTaste => 'ذوقك';
+
+  @override
+  String get meComing => 'قادم قريبًا';
+
+  @override
+  String get meRecent => 'شوهد مؤخرًا';
+
+  @override
+  String get meLiked => 'أعجبني';
+
+  @override
+  String get meLikedHint => 'اضغط «أعجبني» في صفحة أي عمل ويطلع لك هنا';
+
+  @override
+  String get yearTimeNote => 'قضيتها قدّام الشاشة';
+
+  @override
+  String get yearWatched => 'شفت هالسنة';
+
+  @override
+  String yearSplit(int movies, int episodes) {
+    String _temp0 = intl.Intl.pluralLogic(
+      movies,
+      locale: localeName,
+      other: '$movies فيلم',
+      few: '$movies أفلام',
+      two: 'فيلمين',
+      one: 'فيلم واحد',
+      zero: 'بدون أفلام',
+    );
+    String _temp1 = intl.Intl.pluralLogic(
+      episodes,
+      locale: localeName,
+      other: '$episodes حلقة',
+      few: '$episodes حلقات',
+      two: 'حلقتين',
+      one: 'حلقة وحدة',
+      zero: 'بدون حلقات',
+    );
+    return '$_temp0 · $_temp1';
+  }
+
+  @override
+  String get yearTopShow => 'مسلسلك هالسنة';
+
+  @override
+  String yearEpisodes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count حلقة',
+      few: '$count حلقات',
+      two: 'حلقتين',
+      one: 'حلقة وحدة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get yearTopGenre => 'ميولك هالسنة';
+
+  @override
+  String yearShare(int percent) {
+    return '$percent٪ من مشاهداتك';
+  }
+
+  @override
+  String get yearLongestDay => 'أطول يوم مشاهدة';
+
+  @override
+  String yearBusiestMonth(String month) {
+    return 'وأكثر شهر شفت فيه: $month';
+  }
+
+  @override
+  String get arabicTitles => 'عناوين عربية للأعمال';
+
+  @override
+  String get arabicTitlesNote =>
+      'تظهر الأفلام والمسلسلات بأسمائها العربية إذا لها اسم عربي. أسماء المكتبات ما تتغير.';
 }

@@ -11,6 +11,8 @@ import '../../../preference/bottom_nav_tabs.dart';
 import '../../../preference/preference_constants.dart';
 import '../../../preference/user_preferences.dart';
 import '../../navigation/destinations.dart';
+import '../amber/amber_surface.dart';
+import '../quick_return_wrapper.dart';
 import 'bottom_mini_player.dart';
 import 'bottom_nav_controller.dart';
 import 'bottom_nav_destinations.dart';
@@ -190,6 +192,8 @@ class _BottomNavbarState extends State<BottomNavbar> {
           );
         } else if (!bottomNavTabMatchesRoute(tab, route)) {
           openBottomNavTab(context, tab);
+        } else if (amberTouch) {
+          QuickReturnWrapper.returnCurrent();
         }
       case BottomNavItemKind.you:
         showBottomNavbarHub(

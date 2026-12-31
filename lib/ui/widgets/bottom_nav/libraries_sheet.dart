@@ -7,6 +7,7 @@ import '../../../preference/preference_constants.dart';
 import '../../../util/game_library.dart';
 import '../../navigation/destinations.dart';
 import '../adaptive/sf_symbol.dart';
+import '../amber/amber_surface.dart';
 import 'bottom_nav_controller.dart';
 import 'bottom_nav_sheet.dart';
 import 'bottom_nav_theme.dart';
@@ -97,20 +98,26 @@ class _LibrariesSheet extends StatelessWidget {
                   shape: RoundedRectangleBorder(
                     borderRadius: AppRadius.circular(16),
                   ),
-                  leading: Container(
-                    width: 36,
-                    height: 36,
-                    alignment: Alignment.center,
-                    decoration: BoxDecoration(
-                      color: theme.accent.withValues(alpha: 0.16),
-                      borderRadius: AppRadius.circular(12),
-                    ),
-                    child: AdaptiveIcon(
-                      _libraryIcon(lib.collectionType),
-                      size: 20,
-                      color: theme.activeColor(0),
-                    ),
-                  ),
+                  leading: amberTouch
+                      ? AdaptiveIcon(
+                          _libraryIcon(lib.collectionType),
+                          size: 24,
+                          color: theme.activeColor(0),
+                        )
+                      : Container(
+                          width: 36,
+                          height: 36,
+                          alignment: Alignment.center,
+                          decoration: BoxDecoration(
+                            color: theme.accent.withValues(alpha: 0.16),
+                            borderRadius: AppRadius.circular(12),
+                          ),
+                          child: AdaptiveIcon(
+                            _libraryIcon(lib.collectionType),
+                            size: 20,
+                            color: theme.activeColor(0),
+                          ),
+                        ),
                   title: Text(
                     lib.name,
                     maxLines: 1,

@@ -6,16 +6,34 @@ import 'package:flutter/services.dart';
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
+import '../booplayer/brand_font.dart';
 import '../preference/user_preferences.dart';
 
-/// A subtitle font. None ship with the app, picking one downloads its regular
-/// and bold files from Google Fonts.
+/// A subtitle font. All but the app's own are downloaded when picked, their
+/// regular and bold files from Google Fonts.
 class SubtitleFont {
   final String family;
   final String regularUrl;
   final String boldUrl;
 
-  const SubtitleFont(this.family, this.regularUrl, this.boldUrl);
+  /// Whether it draws Arabic too. The others only change a line's Latin
+  /// letters, and leave its Arabic to the player's own face.
+  final bool arabic;
+
+  /// The file inside the app, for a font that isn't downloaded.
+  final String? asset;
+
+  const SubtitleFont(
+    this.family,
+    this.regularUrl,
+    this.boldUrl, {
+    this.arabic = false,
+  }) : asset = null;
+
+  /// A font the app carries, in the one weight it has.
+  const SubtitleFont.bundled(this.family, String this.asset, {this.arabic = false})
+    : regularUrl = '',
+      boldUrl = '';
 
   String url({required bool bold}) => bold ? boldUrl : regularUrl;
 }
@@ -24,7 +42,85 @@ const _gstatic = 'https://fonts.gstatic.com/s';
 
 /// Static instances, since libass and Android pick the bold face by file and
 /// a variable font only offers its default one.
-const subtitleFonts = [
+const _downloadableFonts = [
+  SubtitleFont(
+    'Cairo',
+    '$_gstatic/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-W1Q.ttf',
+    '$_gstatic/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hAc5W1Q.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'Tajawal',
+    '$_gstatic/tajawal/v12/Iura6YBj_oCad4k1rzY.ttf',
+    '$_gstatic/tajawal/v12/Iurf6YBj_oCad4k1l4qkLrY.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'Almarai',
+    '$_gstatic/almarai/v19/tsstApxBaigK_hnnc1o.ttf',
+    '$_gstatic/almarai/v19/tssoApxBaigK_hnnS-aghng.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'IBM Plex Sans Arabic',
+    '$_gstatic/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6bs6.ttf',
+    '$_gstatic/ibmplexsansarabic/v15/Qw3NZRtWPQCuHme67tEYUIx3Kh0PHR9N6YOG-dCT.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'Readex Pro',
+    '$_gstatic/readexpro/v27/SLXnc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2KY8TL0kGZN6blTC4USmgg.ttf',
+    '$_gstatic/readexpro/v27/SLXnc1bJ7HE5YDoGPuzj_dh8uc7wUy8ZQQyX2KY8TL0kGZN6blTCBkOmgg.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'Alexandria',
+    '$_gstatic/alexandria/v6/UMBCrPdDqW66y0Y2usFeQCH18mulUxBvI9r7TqbH.ttf',
+    '$_gstatic/alexandria/v6/UMBCrPdDqW66y0Y2usFeQCH18mulUxBvI9ocSabH.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'Rubik',
+    '$_gstatic/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-B4i1UA.ttf',
+    '$_gstatic/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-4I-1UA.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'Noto Kufi Arabic',
+    '$_gstatic/notokufiarabic/v27/CSRp4ydQnPyaDxEXLFF6LZVLKrodhu8t57o1kDc5Wh5v34bP.ttf',
+    '$_gstatic/notokufiarabic/v27/CSRp4ydQnPyaDxEXLFF6LZVLKrodhu8t57o1kDc5Wh6I2IbP.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'Baloo Bhaijaan 2',
+    '$_gstatic/baloobhaijaan2/v21/zYXwKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyRSqP4.ttf',
+    '$_gstatic/baloobhaijaan2/v21/zYXwKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8Tx2TaP4.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'Changa',
+    '$_gstatic/changa/v29/2-c79JNi2YuVOUcOarRPgnNGooxCZ62xQjA.ttf',
+    '$_gstatic/changa/v29/2-c79JNi2YuVOUcOarRPgnNGooxCZ0q2QjA.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'El Messiri',
+    '$_gstatic/elmessiri/v25/K2FhfZBRmr9vQ1pHEey6GIGo8_pv3myYjuXwe65g.ttf',
+    '$_gstatic/elmessiri/v25/K2FhfZBRmr9vQ1pHEey6GIGo8_pv3myYjuUXfK5g.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'Noto Naskh Arabic',
+    '$_gstatic/notonaskharabic/v44/RrQ5bpV-9Dd1b1OAGA6M9PkyDuVBePeKNaxcsss0Y7bwvc5krA.ttf',
+    '$_gstatic/notonaskharabic/v44/RrQ5bpV-9Dd1b1OAGA6M9PkyDuVBePeKNaxcsss0Y7bwWslkrA.ttf',
+    arabic: true,
+  ),
+  SubtitleFont(
+    'Amiri',
+    '$_gstatic/amiri/v30/J7aRnpd8CGxBHqUp.ttf',
+    '$_gstatic/amiri/v30/J7acnpd8CGxBHp2VkZY4.ttf',
+    arabic: true,
+  ),
   SubtitleFont(
     'Arimo',
     '$_gstatic/arimo/v36/P5sfzZCDf9_T_3cV7NCUECyoxNk37cxsBw.ttf',
@@ -75,6 +171,18 @@ const subtitleFonts = [
     '$_gstatic/ubuntu/v21/4iCs6KVjbNBYlgo6eA.ttf',
     '$_gstatic/ubuntu/v21/4iCv6KVjbNBYlgoCxCvTtw.ttf',
   ),
+];
+
+const _brandFont = SubtitleFont.bundled(
+  BrandFont.family,
+  BrandFont.asset,
+  arabic: true,
+);
+
+/// The fonts to pick from, led by the app's own when this build has it.
+List<SubtitleFont> get subtitleFonts => [
+  if (BrandFont.bundled) _brandFont,
+  ..._downloadableFonts,
 ];
 
 SubtitleFont? subtitleFontNamed(String family) =>
@@ -192,6 +300,11 @@ class SubtitleFonts {
         ? null
         : File('${dir.path}/${_fileName(font.family, bold)}');
     if (target != null && await target.exists()) return target.readAsBytes();
+    if (font.asset case final asset?) {
+      final bytes = (await rootBundle.load(asset)).buffer.asUint8List();
+      if (target != null) await target.writeAsBytes(bytes, flush: true);
+      return bytes;
+    }
     final uri = Uri.parse(font.url(bold: bold));
     final response = await (_client?.get(uri) ?? http.get(uri));
     final bytes = response.bodyBytes;
@@ -222,8 +335,15 @@ class SubtitleFonts {
 /// Where a native player opens [family] from. Null leaves the player's font
 /// alone, and an empty path puts its own font back, which is also what a
 /// font that isn't downloaded yet gets.
-Future<Map<String, String>> subtitleFontPaths(String? family) async {
+///
+/// `fontCoversArabic` tells the player to draw Arabic with it as well.
+Future<Map<String, Object>> subtitleFontPaths(String? family) async {
   if (family == null) return const {};
   final files = await SubtitleFonts.instance.files(family);
-  return {'fontPath': files?.regular ?? '', 'boldFontPath': files?.bold ?? ''};
+  return {
+    'fontPath': files?.regular ?? '',
+    'boldFontPath': files?.bold ?? '',
+    'fontCoversArabic':
+        files != null && (subtitleFontNamed(family)?.arabic ?? false),
+  };
 }

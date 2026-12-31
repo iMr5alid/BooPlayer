@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:server_core/server_core.dart';
 
+import '../../booplayer/work_titles.dart';
 import '../../l10n/app_localizations.dart';
 import '../../l10n/current_app_localizations.dart';
 import '../database/offline_database.dart';
@@ -26,7 +27,11 @@ class AggregatedItem {
     );
   }
 
-  String get name => rawData['Name'] as String? ?? '';
+  /// The name to show, in the language the viewer wants titles in.
+  String get name => WorkTitles.instance.nameOf(rawData) ?? serverName;
+
+  /// The name as the server has it, for anything that has to stay the same.
+  String get serverName => rawData['Name'] as String? ?? '';
   String? get originalTitle => rawData['OriginalTitle'] as String?;
   String? get sortName => rawData['SortName'] as String?;
   String? get type => rawData['Type'] as String?;
@@ -46,7 +51,9 @@ class AggregatedItem {
       rawData['IsFolder'] == true || (childCount ?? 0) > 0;
 
   bool get canDelete => rawData['CanDelete'] as bool? ?? false;
-  String? get seriesName => rawData['SeriesName'] as String?;
+  String? get seriesName =>
+      WorkTitles.instance.showNameOf(rawData, serverId) ?? serverSeriesName;
+  String? get serverSeriesName => rawData['SeriesName'] as String?;
   String? get originalLanguage => rawData['OriginalLanguage'] as String?;
   int? get productionYear => _toInt(rawData['ProductionYear']);
   double? get communityRating =>

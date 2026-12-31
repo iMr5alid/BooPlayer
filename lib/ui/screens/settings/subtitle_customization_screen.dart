@@ -11,6 +11,8 @@ import '../../../preference/user_preferences.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../util/idiom/app_ui_idiom.dart';
 import '../../../util/platform_detection.dart';
+import '../../widgets/amber/amber_surface.dart';
+import '../../widgets/playback/subtitle_font_strip.dart';
 import '../../widgets/settings/clean_settings_typography.dart';
 import '../../widgets/settings/preference_binding.dart';
 import '../../widgets/settings/preference_tiles.dart';
@@ -777,6 +779,11 @@ class _FontTileState extends State<_FontTile> {
   Future<void> _pick(BuildContext context, String current) async {
     if (_pickerOpen || _downloading != null) return;
     _pickerOpen = true;
+    if (amberTouch) {
+      await showSubtitleFontSheet(context);
+      _pickerOpen = false;
+      return;
+    }
     final l10n = AppLocalizations.of(context);
     final messenger = ScaffoldMessenger.maybeOf(context);
     final fonts = SubtitleFonts.instance;

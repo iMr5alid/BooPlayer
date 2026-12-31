@@ -1,59 +1,76 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:moonfin/booplayer/trending_titles.dart';
 import 'package:moonfin/data/viewmodels/amber_explore_view_model.dart';
 import 'package:server_core/server_core.dart';
 
-typedef _Query = ({
-  List<String>? types,
-  String? search,
-  List<String>? genres,
-  List<String>? filters,
-  String? sortBy,
-  int? start,
-});
+Map<String, dynamic> _title(String id, {bool played = false, String? imdb}) => {
+  'Id': id,
+  'Name': id,
+  'ServerId': 's',
+  'Type': id.startsWith('s') ? 'Series' : 'Movie',
+  'BackdropImageTags': ['b'],
+  if (imdb != null) 'ProviderIds': {'Imdb': imdb},
+  'UserData': {'Played': played},
+};
 
+/// A server with films m1, m2… and shows s1, s2…, known by the IMDb ids
+/// tt1001, tt1002… and tt2001, tt2002….
 class _Items extends Fake implements ItemsApi {
-  final List<_Query> queries = [];
-  int total = 3;
+  final List<Map<Symbol, dynamic>> asked = [];
+  int library = 40;
+  int matches = 40;
   bool fails = false;
+  String? watched;
   Completer<void>? hold;
 
   @override
   dynamic noSuchMethod(Invocation invocation) {
     final args = invocation.namedArguments;
-    if (invocation.memberName == #getGenres) {
-      final type = (args[#includeItemTypes] as List<String>).single;
+    if (invocation.memberName == #getSimilarItems) {
       return Future.value(<String, dynamic>{
         'Items': [
-          {'Name': type == 'Movie' ? 'Action' : 'Drama'},
-          {'Name': ''},
+          _title(watched!),
+          _title('m30', played: true),
+          for (var i = 31; i < 36; i++) _title('m$i'),
         ],
       });
     }
     if (invocation.memberName != #getItems) {
       return super.noSuchMethod(invocation);
     }
-    final start = args[#startIndex] as int? ?? 0;
-    final search = args[#searchTerm] as String?;
-    queries.add((
-      types: args[#includeItemTypes] as List<String>?,
-      search: search,
-      genres: args[#genres] as List<String>?,
-      filters: args[#filters] as List<String>?,
-      sortBy: args[#sortBy] as String?,
-      start: start,
-    ));
+    asked.add(args);
     final gate = hold?.future;
     return () async {
       await gate;
       if (fails) throw Exception('offline');
-      final end = (start + (args[#limit] as int)).clamp(0, total);
+      final ids = args[#anyProviderIdEquals] as String?;
+      if (ids != null) {
+        final wanted = ids.split(',').map((id) => id.split('.').last).toSet();
+        final type = (args[#includeItemTypes] as List<String>).single;
+        final (letter, base) = type == 'Movie' ? ('m', 1000) : ('s', 2000);
+        return <String, dynamic>{
+          // Backwards, to show whose order the row keeps.
+          'Items': [
+            for (var i = library; i > 0; i--)
+              if (wanted.contains('tt${base + i}'))
+                _title('$letter$i', imdb: 'tt${base + i}'),
+          ],
+        };
+      }
+      if (args[#sortBy] == 'DatePlayed') {
+        return <String, dynamic>{
+          'Items': [if (watched != null) _title(watched!, played: true)],
+        };
+      }
+      final start = args[#startIndex] as int? ?? 0;
+      final end = (start + (args[#limit] as int)).clamp(0, matches);
+      final search = args[#searchTerm] as String?;
       return <String, dynamic>{
-        'TotalRecordCount': total,
+        'TotalRecordCount': matches,
         'Items': [
-          for (var i = start; i < end; i++)
-            {'Id': '${search ?? 'title'}-$i', 'ServerId': 's', 'Type': 'Movie'},
+          for (var i = start; i < end; i++) _title('${search ?? 'm-new'}-$i'),
         ],
       };
     }();
@@ -67,94 +84,143 @@ class _Client extends Fake implements MediaServerClient {
   final ItemsApi itemsApi;
 }
 
+class _Trending extends Fake implements TrendingTitles {
+  Map<TrendingList, List<String>> lists = {
+    TrendingList.movies: [for (var i = 1; i <= 30; i++) 'tt${1000 + i}'],
+    TrendingList.series: [for (var i = 1; i <= 30; i++) 'tt${2000 + i}'],
+    TrendingList.bestMovies: ['tt1009', 'tt9999', 'tt1007'],
+    TrendingList.bestSeries: ['tt2008'],
+  };
+  final refreshed = <TrendingList>[];
+
+  @override
+  Future<List<String>> load(TrendingList list, {bool refresh = false}) async {
+    if (refresh) refreshed.add(list);
+    return lists[list] ?? const [];
+  }
+}
+
 void main() {
   late _Items api;
+  late _Trending trending;
   late AmberExploreViewModel vm;
 
   setUp(() {
     api = _Items();
-    vm = AmberExploreViewModel(_Client(api), searchDelay: Duration.zero);
+    trending = _Trending();
+    vm = AmberExploreViewModel(
+      _Client(api),
+      trending: trending,
+      searchDelay: Duration.zero,
+    );
   });
   tearDown(() => vm.dispose());
 
-  test('opens on every film, newest first, with the genres films have', () async {
-    await vm.load();
-    expect(api.queries.single.types, ['Movie']);
-    expect(api.queries.single.genres, isNull);
-    expect(api.queries.single.sortBy, startsWith('DateCreated'));
-    expect(vm.items, hasLength(3));
-    expect(vm.hasMore, isFalse);
-    expect(vm.genres, ['Action']);
-  });
+  List<String>? ids(ExploreShelfKind kind) => vm.shelves
+      .where((shelf) => shelf.kind == kind)
+      .firstOrNull
+      ?.items
+      .map((item) => item.id)
+      .toList();
 
-  test('switching to shows drops a genre only films were picked by', () async {
+  test('opens on ready rows in the order of the outside list', () async {
     await vm.load();
-    vm.setGenre('Action');
-    await pumpEventQueue();
-    expect(api.queries.last.genres, ['Action']);
-    vm.setKind(ExploreKind.series);
-    await pumpEventQueue();
-    expect(api.queries.last.types, ['Series']);
-    expect(api.queries.last.genres, isNull);
-    expect(vm.genres, ['Drama']);
-  });
-
-  test('filters and sorting reach the server', () async {
-    await vm.load();
-    vm.setFilters(unwatchedOnly: true, favoritesOnly: true);
-    vm.setSort(ExploreSort.rating);
-    await pumpEventQueue();
-    expect(api.queries.last.filters, ['IsUnplayed', 'IsFavorite']);
-    expect(api.queries.last.sortBy, startsWith('CommunityRating'));
-  });
-
-  test('pages on from where the last one stopped, and then stops', () async {
-    api.total = AmberExploreViewModel.pageSize + 5;
-    await vm.load();
-    expect(vm.items, hasLength(AmberExploreViewModel.pageSize));
-    expect(vm.hasMore, isTrue);
-    await vm.loadMore();
-    expect(api.queries.last.start, AmberExploreViewModel.pageSize);
-    expect(vm.items, hasLength(api.total));
-    final asked = api.queries.length;
-    await vm.loadMore();
-    expect(api.queries, hasLength(asked));
-  });
-
-  test('a late answer to the last search never lands on the new one', () async {
-    await vm.load();
-    final slow = api.hold = Completer<void>();
-    vm.setQuery('old', now: true);
-    api.hold = null;
-    vm.setQuery('new', now: true);
-    await pumpEventQueue();
-    expect(vm.items.first.id, startsWith('new'));
-    slow.complete();
-    await pumpEventQueue();
-    expect(vm.items.first.id, startsWith('new'));
+    expect(ids(ExploreShelfKind.trending), [
+      'm1', 's1', 'm2', 's2', 'm3', 's3', 'm4', 's4', 'm5', 's5', //
+    ]);
+    expect(ids(ExploreShelfKind.movies)!.first, 'm6');
+    expect(ids(ExploreShelfKind.series)!.first, 's6');
+    expect(vm.lead!.id, 'm1');
     expect(vm.isLoading, isFalse);
   });
 
-  test('typing asks once it pauses, not on every letter', () async {
+  test('a title the server does not have is left out', () async {
+    api.library = 2;
     await vm.load();
-    vm.setQuery('a');
-    vm.setQuery('ab');
-    vm.setQuery('abc ');
-    await Future<void>.delayed(const Duration(milliseconds: 5));
-    expect(
-      [for (final q in api.queries) ?q.search],
-      ['abc'],
-    );
+    expect(ids(ExploreShelfKind.trending), ['m1', 's1', 'm2', 's2']);
+    // Nothing left past the numbered row.
+    expect(ids(ExploreShelfKind.movies), isNull);
+    // One match out of four isn't a row.
+    expect(ids(ExploreShelfKind.best), isNull);
   });
 
-  test('a load that fails says so, and a refresh gets past it', () async {
+  test('the best row keeps its order and skips what is missing', () async {
+    await vm.load();
+    expect(ids(ExploreShelfKind.best), ['m9', 's8', 'm7']);
+  });
+
+  test('a row grows around the last title watched, without seen ones', () async {
+    api.watched = 'm3';
+    await vm.load();
+    final shelf = vm.shelves.firstWhere(
+      (shelf) => shelf.kind == ExploreShelfKind.becauseYouWatched,
+    );
+    expect(shelf.subject!.id, 'm3');
+    expect(shelf.items.map((i) => i.id), ['m31', 'm32', 'm33', 'm34', 'm35']);
+  });
+
+  test('without the outside lists the server still fills the page', () async {
+    trending.lists = {};
+    await vm.load();
+    expect(vm.shelves.map((shelf) => shelf.kind), [ExploreShelfKind.newHere]);
+    expect(vm.failed, isFalse);
+  });
+
+  test('nothing getting through says so, and a retry recovers', () async {
     api.fails = true;
     await vm.load();
     expect(vm.failed, isTrue);
-    expect(vm.isLoading, isFalse);
+    expect(vm.shelves, isEmpty);
     api.fails = false;
     await vm.refresh();
     expect(vm.failed, isFalse);
-    expect(vm.items, hasLength(3));
+    expect(vm.shelves, isNotEmpty);
+    expect(trending.refreshed.toSet(), TrendingList.values.toSet());
+  });
+
+  test('a failed refresh keeps what is on the screen', () async {
+    await vm.load();
+    api.fails = true;
+    await vm.refresh();
+    expect(vm.failed, isFalse);
+    expect(ids(ExploreShelfKind.trending), hasLength(10));
+  });
+
+  test('search pages on from where the last one stopped, then stops', () async {
+    api.matches = AmberExploreViewModel.pageSize + 5;
+    vm.setQuery('dune');
+    await pumpEventQueue();
+    expect(vm.results, hasLength(AmberExploreViewModel.pageSize));
+    expect(vm.hasMore, isTrue);
+    await vm.loadMore();
+    expect(api.asked.last[#startIndex], AmberExploreViewModel.pageSize);
+    expect(vm.results, hasLength(api.matches));
+    expect(vm.hasMore, isFalse);
+    final asked = api.asked.length;
+    await vm.loadMore();
+    expect(api.asked, hasLength(asked));
+  });
+
+  test('an old answer never lands on a newer search', () async {
+    api.hold = Completer();
+    vm.setQuery('old', now: true);
+    final slow = api.hold!;
+    api.hold = null;
+    vm.setQuery('new', now: true);
+    await pumpEventQueue();
+    slow.complete();
+    await pumpEventQueue();
+    expect(vm.results.first.id, 'new-0');
+    vm.setQuery('');
+    await pumpEventQueue();
+    expect(vm.results, isEmpty);
+    expect(vm.isSearching, isFalse);
+  });
+
+  test('surprise picks something that was not watched', () async {
+    expect((await vm.surprise())!.id, 'm-new-0');
+    expect(api.asked.last[#filters], ['IsUnplayed']);
+    api.fails = true;
+    expect(await vm.surprise(), isNull);
   });
 }

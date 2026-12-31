@@ -32,6 +32,7 @@ export 'src/api/server_home_sections_api.dart';
 export 'src/api/user_data_refresh_scope.dart';
 export 'src/api/playback_api.dart';
 export 'src/api/image_api.dart';
+export 'src/api/picture_choice.dart';
 export 'src/api/trickplay_api.dart';
 export 'src/api/series_track_preferences_api.dart';
 export 'src/api/offline_progress_sync_api.dart';

@@ -12,18 +12,20 @@ class PlaybackTimeRow extends StatelessWidget {
     required this.center,
     required this.right,
     this.bold = false,
+    this.large = false,
   });
 
   final String left;
   final String center;
   final String right;
   final bool bold;
+  final bool large;
 
   @override
   Widget build(BuildContext context) {
     final style = TextStyle(
       color: Colors.white70,
-      fontSize: AppTypography.fontSizeXs,
+      fontSize: large ? AppTypography.fontSizeSm : AppTypography.fontSizeXs,
       fontWeight: bold ? FontWeight.w600 : null,
     );
     Widget cell(String text, TextAlign align) => Expanded(

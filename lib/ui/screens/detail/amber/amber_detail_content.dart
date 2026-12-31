@@ -4,7 +4,10 @@ import 'dart:math' as math;
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
+import 'package:server_core/server_core.dart' show PictureChoice;
 
+import '../../../../booplayer/artwork_choices.dart';
+import '../../../../booplayer/personal_marks.dart';
 import '../../../../data/models/aggregated_item.dart';
 import '../../../../data/viewmodels/item_detail_view_model.dart';
 import '../../../../l10n/app_localizations.dart';
@@ -16,6 +19,8 @@ import '../../../../util/overview_text.dart';
 import '../../../../util/platform_detection.dart';
 import '../../../../util/playback_time_label.dart';
 import '../../../widgets/amber/amber_cards.dart' show amberLogoUrl;
+import '../../../widgets/amber/amber_cards.dart' show amberRuntime;
+import '../../../widgets/amber/amber_marks.dart';
 import '../../../widgets/amber/amber_surface.dart';
 import '../../../widgets/bidi_text.dart';
 import '../../../widgets/bottom_nav/bottom_navbar.dart';
@@ -83,6 +88,9 @@ class _AmberDetailContentState extends State<AmberDetailContent>
 
   ItemDetailViewModel get _vm => widget.viewModel;
 
+  /// What gets a row of stars.
+  static const _rated = {'Movie', 'Series', 'Season', 'Episode'};
+
   @override
   ItemDetailViewModel get pageViewModel => widget.viewModel;
 
@@ -147,8 +155,14 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     }
   }
 
+  // A poster or a background picked over the page shows right behind the sheet.
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: ArtworkChoices.instance,
+    builder: (context, _) => _page(context),
+  );
+
+  Widget _page(BuildContext context) {
     final item = _vm.item;
     if (item == null) return const SizedBox.shrink();
 
@@ -284,7 +298,11 @@ class _AmberDetailContentState extends State<AmberDetailContent>
         : ValueListenableBuilder<String?>(
             valueListenable: widget.backdropUrl,
             builder: (context, value, _) => DetailBackdropImage(
-              url: value ?? backdrop,
+              // The page's own picture is only looked up as it opens.
+              url:
+                  PictureChoice.of(item.id, 'Backdrop', 1920) ??
+                  value ??
+                  backdrop,
               prefs: widget.prefs,
               fit: false,
             ),
@@ -344,6 +362,9 @@ class _AmberDetailContentState extends State<AmberDetailContent>
       return api.getPrimaryImageUrl(showId, maxWidth: width, tag: showTag);
     }
     if (item.type == 'Episode' || item.type == 'Video') return null;
+    if (PictureChoice.of(item.id, 'Primary', width) case final picked?) {
+      return picked;
+    }
     final tag = item.primaryImageTag;
     if (tag == null) return null;
     return api.getPrimaryImageUrl(item.id, maxWidth: width, tag: tag);
@@ -391,12 +412,20 @@ class _AmberDetailContentState extends State<AmberDetailContent>
             ),
           ),
         if (ratings != null) ...[const SizedBox(height: 12), ratings],
-        if (_vm.supportsPersonalRating && _vm.supportsNumericUserRatings) ...[
-          const SizedBox(height: 12),
-          AmberStarRating(
-            rating: item.personalRating,
-            onRate: _rate,
-            label: l10n.rate,
+        if (_rated.contains(item.type)) ...[
+          const SizedBox(height: 10),
+          ListenableBuilder(
+            listenable: PersonalMarks.instance,
+            builder: (context, _) => AmberStars(
+              stars: PersonalMarks.instance.starsOf(item),
+              // A remote has no use for a row that small.
+              onRate: PlatformDetection.isTV
+                  ? null
+                  : (stars) => unawaited(
+                      PersonalMarks.instance.setStars(item, stars),
+                    ),
+              label: l10n.rate,
+            ),
           ),
         ],
         if (landscape && overview != null) ...[
@@ -442,7 +471,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
       if (item.productionYear != null) '${item.productionYear}',
       if (seasons != null && seasons > 0) l10n.seasonCount(seasons),
       if (runtime != null && runtime > Duration.zero)
-        formatRuntimeShort(runtime),
+        amberRuntime(l10n, runtime),
       ?item.officialRating,
     ].join(' · ');
   }
@@ -456,7 +485,16 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     Size size,
   ) {
     final partOfShow = item.type == 'Episode' || item.type == 'Season';
-    final logo = detailLogoRef(item, sections);
+    final logoRef = detailLogoRef(item, sections);
+    final logo = logoRef != null
+        ? _vm.imageApi.getLogoImageUrl(
+            logoRef.id,
+            maxWidth: 800,
+            tag: logoRef.tag,
+          )
+        : sections.shows(DetailSection.logo)
+        ? PictureChoice.of(item.id, 'Logo', 800)
+        : null;
     final showName = partOfShow ? (item.seriesName ?? item.name) : item.name;
     final subtitle = detailOriginalTitleLine(
       widget.prefs,
@@ -478,11 +516,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
                   ? AlignmentDirectional.bottomStart
                   : Alignment.bottomCenter,
               child: LogoView(
-                imageUrl: _vm.imageApi.getLogoImageUrl(
-                  logo.id,
-                  maxWidth: 800,
-                  tag: logo.tag,
-                ),
+                imageUrl: logo,
                 maxWidth: landscape ? 420 : 300,
                 maxHeight: landscape ? 120 : 92,
               ),
@@ -616,19 +650,6 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     );
   }
 
-  Future<void> _rate(double? rating) async {
-    try {
-      if (rating == null) {
-        await _vm.clearRating();
-      } else {
-        await _vm.setNumericRating(rating);
-      }
-    } catch (_) {
-      // The view model has put the old rating back, which says it didn't
-      // take, so a message would only repeat it.
-    }
-  }
-
   /// Everything under the first screen, in reading order.
   List<DetailPageSection> _sections(
     AggregatedItem item,
@@ -756,58 +777,6 @@ class _AmberOverviewState extends State<AmberOverview> {
           ),
         );
       },
-    );
-  }
-}
-
-/// Five stars to rate a title by, two points each on the server's scale of
-/// ten. Pressing the rating it already has takes it away.
-class AmberStarRating extends StatelessWidget {
-  final double? rating;
-  final ValueChanged<double?> onRate;
-  final String label;
-
-  const AmberStarRating({
-    super.key,
-    required this.rating,
-    required this.onRate,
-    required this.label,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final filled = ((rating ?? 0) / 2).round();
-    final idle = AppColorScheme.onBackground.withValues(alpha: 0.45);
-    // A remote rates from the menu, where the row can't get in its way.
-    final interactive = !PlatformDetection.isTV;
-    return Semantics(
-      label: label,
-      value: rating == null ? null : '$filled / 5',
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          for (var star = 1; star <= 5; star++)
-            ExcludeFocus(
-              child: InkResponse(
-                radius: 22,
-                onTap: interactive
-                    ? () => onRate(star == filled ? null : star * 2.0)
-                    : null,
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 5,
-                    vertical: 8,
-                  ),
-                  child: Icon(
-                    star <= filled ? Icons.star_rounded : Icons.star_border_rounded,
-                    size: 21,
-                    color: star <= filled ? AppColorScheme.accent : idle,
-                  ),
-                ),
-              ),
-            ),
-        ],
-      ),
     );
   }
 }

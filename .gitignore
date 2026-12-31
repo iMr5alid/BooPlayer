@@ -146,3 +146,6 @@ tizen/obj/
 
 # Test bundles written by scripts/ci/bundle_tests.py
 /test/_bundles/
+
+# A font that only goes into builds. See assets/brand_fonts/README.md.
+/assets/brand_fonts/*.ttf

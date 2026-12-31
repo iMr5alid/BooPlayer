@@ -224,6 +224,7 @@ class AppTheme {
                   )
                 : JellyfinTokens.shapes.largeShape,
       ),
+      snackBarTheme: amberTouch ? _ownSnackBarTheme(c, spec) : null,
       switchTheme: amberTouch
           ? _ownSwitchTheme(c)
           : SwitchThemeData(
@@ -236,6 +237,25 @@ class AppTheme {
             ),
     );
   }
+
+  /// A dark message that floats over the page, not Material's white bar.
+  static SnackBarThemeData _ownSnackBarTheme(
+    ThemeColorTokens c,
+    ThemeSpec spec,
+  ) => SnackBarThemeData(
+    behavior: SnackBarBehavior.floating,
+    backgroundColor: Color.alphaBlend(c.surfaceVariant, c.surface),
+    contentTextStyle: TextStyle(
+      color: c.onSurface,
+      fontFamily: spec.fontFamily,
+      fontSize: 14.5,
+      height: 1.4,
+    ),
+    actionTextColor: c.accent,
+    closeIconColor: c.onSurface,
+    elevation: 0,
+    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+  );
 
   /// A switch with no outline, whose thumb is one size on and off.
   static SwitchThemeData _ownSwitchTheme(ThemeColorTokens c) {

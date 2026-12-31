@@ -5,8 +5,8 @@ import 'package:server_core/server_core.dart' show AppScope;
 import '../../../util/platform_detection.dart';
 import '../bounded_network_image.dart';
 
-/// The pieces this app's own screens are built from: dark glass pills and
-/// boxes, chips that turn amber when picked, and a page colored by its art.
+/// The pieces this app's own screens are built from: words and icons that
+/// stand bare on the page, and a page colored by its art.
 
 /// Whether this device wears the app's own look. A TV and a desktop keep the
 /// screens made for a remote and a mouse.
@@ -95,14 +95,17 @@ class AmberIconButton extends StatelessWidget {
   }
 }
 
-/// A pill to pick something by. The picked one fills with the accent and
-/// glows a little.
+/// A word to pick something by, with nothing drawn around it. The picked one
+/// takes the accent and a short line under it.
 class AmberChip extends StatelessWidget {
   final String label;
   final IconData? icon;
   final Color? iconColor;
   final bool selected;
   final VoidCallback onTap;
+
+  /// Larger and always bright, for a row of places to go rather than choices.
+  final bool prominent;
 
   const AmberChip({
     super.key,
@@ -111,58 +114,66 @@ class AmberChip extends StatelessWidget {
     this.iconColor,
     required this.selected,
     required this.onTap,
+    this.prominent = false,
   });
 
-  static const double height = 40;
+  static const double height = 44;
+
+  /// The room either side of the word, which is part of what can be tapped.
+  static const double sidePadding = 11;
 
   @override
   Widget build(BuildContext context) {
     final on = AppColorScheme.onBackground;
     final accent = AppColorScheme.accent;
+    final text = Theme.of(context).textTheme;
     final fg = selected
-        ? AppColorScheme.onAccent
-        : on.withValues(alpha: 0.82);
+        ? accent
+        : on.withValues(alpha: prominent ? 0.95 : 0.62);
     return Semantics(
       button: true,
       selected: selected,
-      child: AnimatedContainer(
-        duration: const Duration(milliseconds: 180),
-        height: height,
-        decoration: BoxDecoration(
-          color: selected ? accent : on.withValues(alpha: 0.11),
-          borderRadius: BorderRadius.circular(999),
-          border: Border.all(
-            color: selected ? accent : on.withValues(alpha: 0.1),
-          ),
-          boxShadow: [
-            if (selected)
-              BoxShadow(color: accent.withValues(alpha: 0.35), blurRadius: 14),
-          ],
-        ),
-        child: Material(
-          type: MaterialType.transparency,
-          borderRadius: BorderRadius.circular(999),
-          clipBehavior: Clip.antiAlias,
-          child: InkWell(
-            onTap: onTap,
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
+      child: InkResponse(
+        onTap: onTap,
+        containedInkWell: true,
+        highlightShape: BoxShape.rectangle,
+        borderRadius: BorderRadius.circular(12),
+        child: SizedBox(
+          height: height,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: sidePadding),
+            child: IntrinsicWidth(
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  if (icon != null) ...[
-                    Icon(icon, size: 18, color: selected ? fg : iconColor ?? fg),
-                    const SizedBox(width: 8),
-                  ],
-                  Text(
-                    label,
-                    maxLines: 1,
-                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                      color: fg,
-                      fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
-                      height: 1.2,
-                    ),
+                  const SizedBox(height: AmberUnderline.gap),
+                  Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      if (icon != null) ...[
+                        Icon(
+                          icon,
+                          size: prominent ? 20 : 18,
+                          color: selected ? fg : iconColor ?? fg,
+                        ),
+                        SizedBox(width: prominent ? 8 : 7),
+                      ],
+                      Text(
+                        label,
+                        maxLines: 1,
+                        style: (prominent ? text.titleMedium : text.bodyLarge)
+                            ?.copyWith(
+                              color: fg,
+                              fontWeight: selected || prominent
+                                  ? FontWeight.w600
+                                  : FontWeight.w500,
+                              height: 1.2,
+                            ),
+                      ),
+                    ],
                   ),
+                  AmberUnderline(shown: selected),
                 ],
               ),
             ),
@@ -171,6 +182,36 @@ class AmberChip extends StatelessWidget {
       ),
     );
   }
+}
+
+/// The short line under the picked word of a row.
+class AmberUnderline extends StatelessWidget {
+  final bool shown;
+
+  const AmberUnderline({super.key, required this.shown});
+
+  static const double _thickness = 2.5;
+  static const double _space = 4;
+
+  /// Everything the line takes under a word.
+  static const double gap = _thickness + _space;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(top: _space),
+    child: Center(
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 180),
+        curve: Curves.easeOut,
+        height: _thickness,
+        width: shown ? 18 : 0,
+        decoration: BoxDecoration(
+          color: AppColorScheme.accent,
+          borderRadius: BorderRadius.circular(_thickness),
+        ),
+      ),
+    ),
+  );
 }
 
 /// A page's background: its own art blurred until only the colors are left,

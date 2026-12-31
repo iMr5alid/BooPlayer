@@ -23,6 +23,8 @@ class EmbyImageApi implements ImageApi {
     int? maxHeight,
     String? tag,
   }) {
+    final picked = PictureChoice.of(itemId, 'Primary', maxWidth);
+    if (picked != null) return picked;
     final query = _buildQuery({
       if (maxWidth != null) 'maxWidth': maxWidth.toString(),
       if (maxHeight != null) 'maxHeight': maxHeight.toString(),
@@ -40,6 +42,11 @@ class EmbyImageApi implements ImageApi {
     String? tag,
   }) {
     final idx = index ?? 0;
+    // Only the first one is drawn on its own. The rest are a gallery.
+    final picked = idx == 0
+        ? PictureChoice.of(itemId, 'Backdrop', maxWidth)
+        : null;
+    if (picked != null) return picked;
     final query = _buildQuery({
       if (maxWidth != null) 'maxWidth': maxWidth.toString(),
       'quality': _artworkQuality,
@@ -54,6 +61,8 @@ class EmbyImageApi implements ImageApi {
     int? maxWidth,
     String? tag,
   }) {
+    final picked = PictureChoice.of(itemId, 'Logo', maxWidth);
+    if (picked != null) return picked;
     final query = _buildQuery({
       if (maxWidth != null) 'maxWidth': maxWidth.toString(),
       'tag': ?tag,

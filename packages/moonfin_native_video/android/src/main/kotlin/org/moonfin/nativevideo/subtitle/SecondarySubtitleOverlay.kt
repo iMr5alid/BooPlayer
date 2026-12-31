@@ -93,6 +93,9 @@ internal class SecondarySubtitleOverlay(
     private var disposed = false
     private var secondaryCues: List<Cue>? = null
     private var retainedSecondaryCues: List<Cue> = emptyList()
+
+    /** The secondary cues as they came, to dress again when the style changes. */
+    private var sourceSecondaryCues: List<Cue> = emptyList()
     private var baseTextColor = Color.WHITE
     private var baseBackgroundColor = Color.TRANSPARENT
     private var baseStrokeColor = Color.TRANSPARENT
@@ -100,6 +103,7 @@ internal class SecondarySubtitleOverlay(
     private var baseFontWeight = 400
     private var baseTypeface: Typeface? = null
     private var edgeSpan: SubtitleEdgeSpan? = null
+    private var arabicFace: Typeface? = ArabicSubtitleFace.get(view.context)
     private var embeddedStylesEnabled = true
     private var embeddedFontSizesEnabled = true
     private val measurementPaint = TextPaint(Paint.ANTI_ALIAS_FLAG or Paint.SUBPIXEL_TEXT_FLAG)
@@ -152,6 +156,7 @@ internal class SecondarySubtitleOverlay(
 
     /** Remove an old secondary cue before retiming without disturbing primary placement. */
     fun clearSecondaryCues() {
+        sourceSecondaryCues = emptyList()
         retainedSecondaryCues = emptyList()
         if (secondaryCues == null) return
         secondaryCues = emptyList()
@@ -160,17 +165,22 @@ internal class SecondarySubtitleOverlay(
 
     fun updateCues(cues: List<Cue>) {
         if (disposed) return
-        retainedSecondaryCues = cues.filter { it.text != null }.map { cue ->
+        sourceSecondaryCues = cues
+        dressSecondaryCues()
+        if (secondaryCues == null) return
+        secondaryCues = retainedSecondaryCues
+        renderCues()
+    }
+
+    private fun dressSecondaryCues() {
+        retainedSecondaryCues = sourceSecondaryCues.filter { it.text != null }.map { cue ->
             cue.buildUpon()
                 .setText(keepSubtitleEmphasis(requireNotNull(cue.text)))
                 .clearWindowColor()
                 .build()
-                .withArabicFace(ArabicSubtitleFace.get(view.context))
+                .withArabicFace(arabicFace)
                 .withEdges(edgeSpan)
         }
-        if (secondaryCues == null) return
-        secondaryCues = retainedSecondaryCues
-        renderCues()
     }
 
     fun configureBaseStyle(
@@ -184,6 +194,7 @@ internal class SecondarySubtitleOverlay(
         embeddedFontSizesEnabled: Boolean = true,
         typeface: Typeface? = null,
         edgeSpan: SubtitleEdgeSpan? = null,
+        arabicFace: Typeface? = ArabicSubtitleFace.get(view.context),
     ) {
         view.setApplyEmbeddedStyles(embeddedStylesEnabled)
         this.embeddedStylesEnabled = embeddedStylesEnabled
@@ -195,6 +206,12 @@ internal class SecondarySubtitleOverlay(
         baseFontWeight = fontWeight
         baseTypeface = typeface
         this.edgeSpan = edgeSpan
+        if (this.arabicFace !== arabicFace) {
+            this.arabicFace = arabicFace
+            dressSecondaryCues()
+            // A track that's hidden for now keeps showing nothing.
+            if (!secondaryCues.isNullOrEmpty()) secondaryCues = retainedSecondaryCues
+        }
         if (verticalOffset != null) {
             primaryBottomPaddingFraction = verticalOffset.coerceIn(0f, 0.95f)
         }
@@ -212,6 +229,7 @@ internal class SecondarySubtitleOverlay(
         lastPrimaryCueGroup = emptyList()
         resolvedPrimaryReference = null
         if (clearSecondary) {
+            sourceSecondaryCues = emptyList()
             retainedSecondaryCues = emptyList()
             if (secondaryCues != null) secondaryCues = emptyList()
         }
@@ -699,6 +717,7 @@ internal class SecondarySubtitleOverlay(
         lastPrimaryCue = null
         lastPrimaryCueGroup = emptyList()
         resolvedPrimaryReference = null
+        sourceSecondaryCues = emptyList()
         retainedSecondaryCues = emptyList()
         primaryView.setCues(emptyList())
         select(false)

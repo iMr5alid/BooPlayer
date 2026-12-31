@@ -40,3 +40,35 @@ String? playbackFailureText(BuildContext context, PlaybackBringupState state) {
     _ => error,
   };
 }
+
+/// The same failure for the page that stands in for the picture: always a
+/// reason in plain words, with what the player reported beside it when that
+/// says more.
+({String reason, String? detail}) playbackTrouble(
+  BuildContext context,
+  PlaybackBringupState state,
+) {
+  final l10n = AppLocalizations.of(context);
+  // An address can carry the sign-in token, and this may end up in a picture
+  // sent to someone.
+  final error = (state.error ?? '')
+      .replaceAll(RegExp(r'\w+://\S+'), '…')
+      .trim();
+  final known = playbackFailureText(context, state);
+  if (known != null && known != state.error?.trim()) {
+    return (reason: known, detail: null);
+  }
+  final lower = error.toLowerCase();
+  if (error == 'mediaNotReady' || lower.contains('timeout')) {
+    return (reason: l10n.playerTroubleNothingCame, detail: null);
+  }
+  final refused = RegExp(
+    r'\b(401|403)\b|forbidden|unauthorized|not allowed',
+  ).hasMatch(lower);
+  return (
+    reason: refused
+        ? l10n.playerTroubleServerRefused
+        : l10n.playerTroubleGeneric,
+    detail: error.isEmpty || error == 'Playback failed.' ? null : error,
+  );
+}

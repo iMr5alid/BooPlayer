@@ -68,8 +68,8 @@
   },
   "semantic": {
     "statusAvailable": "#FF34C759",
-    "statusRequested": "#FFBF5AF2",
-    "statusPending": "#FFFFD60A",
+    "statusRequested": "#FFE8705F",
+    "statusPending": "#FFB9925A",
     "statusDownloading": "#FFE0B25C",
     "statusError": "#FFFF453A",
     "mediaTypeBadgeMovie": "#FFE0B25C",

@@ -1268,6 +1268,9 @@ class Media3VideoView(
     private var subtitleEmbeddedStylesEnabled = true
     private var subtitleEmbeddedFontSizesEnabled = true
     private var subtitleEdgeSpan: SubtitleEdgeSpan? = null
+
+    /** Whether the font the viewer picked draws Arabic itself, so the bundled Arabic face steps aside. */
+    private var subtitleFontCoversArabic = false
     private val subtitleTypefaces = HashMap<String, Typeface?>()
     private var assFallbackFontBytes: ByteArray? = null
     private var isDisposed = false
@@ -1411,7 +1414,7 @@ class Media3VideoView(
             val stacked = joinStackedCues(cueGroup.cues.map {
                 primaryCueWithoutDefaultMargin(it, format)
             }).map {
-                it.withArabicFace(ArabicSubtitleFace.get(context)).withEdges(subtitleEdgeSpan)
+                it.withArabicFace(arabicSubtitleFace()).withEdges(subtitleEdgeSpan)
             }
             if (::secondarySubtitleOverlay.isInitialized) {
                 secondarySubtitleOverlay.updatePrimaryCues(stacked)
@@ -5554,6 +5557,9 @@ class Media3VideoView(
         } else {
             baseTypeface
         }
+        val coversArabic = args?.get("fontCoversArabic") == true && subtitleTypeface(fontPath) != null
+        val arabicFaceChanged = coversArabic != subtitleFontCoversArabic
+        subtitleFontCoversArabic = coversArabic
         subtitleEdgeSpan = SubtitleEdgeSpan.of(
             strokeScale,
             edgeType == CaptionStyleCompat.EDGE_TYPE_OUTLINE,
@@ -5594,8 +5600,16 @@ class Media3VideoView(
             embeddedFontSizesEnabled = subtitleEmbeddedFontSizesEnabled,
             typeface = resolvedTypeface,
             edgeSpan = subtitleEdgeSpan,
+            arabicFace = arabicSubtitleFace(),
         )
+        // The face is part of a line's text, so the one on screen is drawn again
+        // rather than keeping the old face until the next line.
+        if (arabicFaceChanged && !isPlayerReleased) listener.onCues(player.currentCues)
     }
+
+    /** What draws Arabic letters, or null when the picked font does. */
+    private fun arabicSubtitleFace(): Typeface? =
+        if (subtitleFontCoversArabic) null else ArabicSubtitleFace.get(context)
 
     private fun subtitleTypeface(path: String?): Typeface? {
         if (path.isNullOrEmpty()) return null

@@ -6,6 +6,7 @@ import '../../../preference/bottom_nav_tabs.dart';
 import '../../../preference/preference_constants.dart';
 import '../../screens/settings/settings_side_panel.dart';
 import '../adaptive/sf_symbol.dart';
+import '../amber/amber_surface.dart';
 import '../friends_nav_slot.dart';
 import '../server_messages_dialog.dart';
 import '../settings/settings_panel.dart';
@@ -161,7 +162,9 @@ class _BottomNavbarHub extends StatelessWidget {
                 label: Text(l10n.account),
                 style: OutlinedButton.styleFrom(
                   foregroundColor: onBar,
-                  side: BorderSide(color: onBar.withValues(alpha: 0.16)),
+                  side: amberTouch
+                      ? BorderSide.none
+                      : BorderSide(color: onBar.withValues(alpha: 0.16)),
                   shape: RoundedRectangleBorder(
                     borderRadius: AppRadius.circular(18),
                   ),
@@ -197,7 +200,9 @@ class _BottomNavbarHub extends StatelessWidget {
           ],
           const SizedBox(height: 16),
           Material(
-            color: onBar.withValues(alpha: 0.05),
+            color: amberTouch
+                ? Colors.transparent
+                : onBar.withValues(alpha: 0.05),
             borderRadius: AppRadius.circular(18),
             clipBehavior: Clip.antiAlias,
             child: Column(
@@ -318,11 +323,13 @@ class _HubTile extends StatelessWidget {
           child: ConstrainedBox(
             constraints: const BoxConstraints(minHeight: _minHeight),
             child: Ink(
-              decoration: BoxDecoration(
-                color: onBar.withValues(alpha: 0.06),
-                borderRadius: AppRadius.circular(18),
-                border: Border.all(color: onBar.withValues(alpha: 0.06)),
-              ),
+              decoration: amberTouch
+                  ? const BoxDecoration()
+                  : BoxDecoration(
+                      color: onBar.withValues(alpha: 0.06),
+                      borderRadius: AppRadius.circular(18),
+                      border: Border.all(color: onBar.withValues(alpha: 0.06)),
+                    ),
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,

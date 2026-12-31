@@ -25,6 +25,7 @@ import '../../util/game_cores.dart';
 import '../../data/offline/connectivity_aware_media_server_client.dart'
     show shouldUseOfflineCatalog;
 import '../../util/platform_detection.dart';
+import '../screens/amber/amber_me_screen.dart';
 import '../screens/admin/admin_nav.dart';
 import '../screens/admin/admin_routes.dart';
 import '../../util/signed_in_server_features.dart';
@@ -463,6 +464,10 @@ final appRouter = GoRouter(
           builder: (context, state) => const CalendarMonthScreen(),
         ),
       ],
+    ),
+    GoRoute(
+      path: Destinations.me,
+      builder: (context, state) => const AmberMeScreen(),
     ),
     GoRoute(
       path: Destinations.allFavorites,

@@ -16,6 +16,7 @@ import 'package:go_router/go_router.dart';
 import 'package:playback_core/playback_core.dart';
 import 'package:window_manager/window_manager.dart';
 
+import 'booplayer/work_titles.dart';
 import 'auth/repositories/session_repository.dart';
 import 'data/models/achievement_models.dart';
 import 'data/models/aggregated_item.dart';
@@ -111,6 +112,7 @@ class _MoonfinAppState extends State<MoonfinApp> {
     _lastResolvedLocale = _resolveLocale();
     AppUiIdiomResolver.setOverride(_prefs.get(UserPreferences.interfaceStyle));
     GlassCapability.apply(_prefs.get(UserPreferences.glassQuality));
+    WorkTitles.instance.addListener(_redrawEverything);
     _prefs.addListener(_syncThemeFromPrefs);
     ThemeRegistry.changes.addListener(_syncThemeFromPrefs);
     _prefs.addListener(_syncLocaleFromPrefs);
@@ -271,8 +273,24 @@ class _MoonfinAppState extends State<MoonfinApp> {
     return null;
   }
 
+  /// Titles are read all over the app as it draws, so once their names change
+  /// every part draws again where it stands.
+  void _redrawEverything() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      void redraw(Element element) {
+        element.markNeedsBuild();
+        element.visitChildren(redraw);
+      }
+
+      (context as Element).visitChildren(redraw);
+    });
+    WidgetsBinding.instance.ensureVisualUpdate();
+  }
+
   @override
   void dispose() {
+    WorkTitles.instance.removeListener(_redrawEverything);
     _prefs.removeListener(_syncThemeFromPrefs);
     ThemeRegistry.changes.removeListener(_syncThemeFromPrefs);
     _prefs.removeListener(_syncLocaleFromPrefs);

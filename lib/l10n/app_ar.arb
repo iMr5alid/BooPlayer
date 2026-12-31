@@ -21814,41 +21814,9 @@
     "@exploreTitle": {
         "description": "Title of the screen for browsing and searching the library"
     },
-    "exploreAll": "الكل",
-    "@exploreAll": {
-        "description": "Chip that shows every genre"
-    },
-    "exploreEmpty": "ما فيه شي يطابق اختيارك",
-    "@exploreEmpty": {
-        "description": "Shown when the picked chips and search leave no titles"
-    },
-    "exploreSortRecentlyAdded": "المضاف حديثًا",
-    "@exploreSortRecentlyAdded": {
-        "description": "Sort option"
-    },
-    "exploreSortName": "الاسم",
-    "@exploreSortName": {
-        "description": "Sort option"
-    },
-    "exploreSortReleaseDate": "تاريخ الإصدار",
-    "@exploreSortReleaseDate": {
-        "description": "Sort option"
-    },
-    "exploreSortRating": "التقييم",
-    "@exploreSortRating": {
-        "description": "Sort option"
-    },
-    "exploreUnwatchedOnly": "غير المشاهد فقط",
-    "@exploreUnwatchedOnly": {
-        "description": "Filter that hides watched titles"
-    },
-    "exploreFavoritesOnly": "المفضلة فقط",
-    "@exploreFavoritesOnly": {
-        "description": "Filter that keeps only favorites"
-    },
     "exploreSurpriseMe": "اختر لي",
     "@exploreSurpriseMe": {
-        "description": "Button that opens a random title from the ones shown"
+        "description": "Button that opens a random title the viewer has not watched"
     },
     "playbackFromTime": "من {time}",
     "@playbackFromTime": {
@@ -21862,5 +21830,437 @@
     "exploreSearchEverything": "ابحث بكل شي، مع الأشخاص والحلقات",
     "@exploreSearchEverything": {
         "description": "Button on the Explore screen that opens the full search with what was typed"
+    },
+    "playerCaptionSleep": "النوم",
+    "@playerCaptionSleep": {
+        "description": "Sleep timer button in the player, a word short enough to stand under it"
+    },
+    "sleepEndOfEpisode": "بعد نهاية الحلقة",
+    "@sleepEndOfEpisode": {
+        "description": "Sleep timer choice in the video player that stops playback once the current episode is over"
+    },
+    "sleepEndOfVideo": "بعد النهاية",
+    "@sleepEndOfVideo": {
+        "description": "Sleep timer choice in the video player that stops playback once the current film or video is over"
+    },
+    "sleepTimerStopped": "أوقف مؤقت النوم التشغيل",
+    "@sleepTimerStopped": {
+        "description": "Short message in the video player after the sleep timer ran out and paused the video"
+    },
+    "subtitleFontPlayerTitle": "خط الترجمة",
+    "@subtitleFontPlayerTitle": {
+        "description": "Row in the player's subtitle menu, and title of the strip it opens, for choosing the font subtitles are drawn in"
+    },
+    "subtitleFontArabicGroup": "عربية",
+    "@subtitleFontArabicGroup": {
+        "description": "Heading over the subtitle fonts that draw Arabic letters"
+    },
+    "subtitleFontLatinGroup": "للأحرف الإنجليزية فقط",
+    "@subtitleFontLatinGroup": {
+        "description": "Heading over the subtitle fonts that only change Latin letters and leave Arabic as it is"
+    },
+    "playerStallTitle": "التحميل أبطأ من الفيديو",
+    "@playerStallTitle": {
+        "description": "Shown over a video that has kept the viewer waiting for half a minute, above the offer of a slightly lower quality"
+    },
+    "playerStallBody": "الملف يحتاج {rate}. ننزّلها قليلًا ويكمل من نفس المكان.",
+    "@playerStallBody": {
+        "description": "Under playerStallTitle",
+        "placeholders": {
+            "rate": {
+                "type": "String",
+                "example": "84 Mbps"
+            }
+        }
+    },
+    "playerStallLower": "نزّلها إلى {rate}",
+    "@playerStallLower": {
+        "description": "Accepts the slightly lower quality offered under playerStallTitle",
+        "placeholders": {
+            "rate": {
+                "type": "String",
+                "example": "60 Mbps"
+            }
+        }
+    },
+    "playerStallKeep": "اتركها كما هي",
+    "@playerStallKeep": {
+        "description": "Declines the lower quality offered under playerStallTitle"
+    },
+    "playerTroubleTitle": "تعذّر تشغيل الفيديو",
+    "@playerTroubleTitle": {
+        "description": "Title of what the player shows when a video can't be opened"
+    },
+    "playerTroubleGeneric": "المشغّل لم يستطع فتح هذا الملف.",
+    "@playerTroubleGeneric": {
+        "description": "Reason under playerTroubleTitle when nothing better is known"
+    },
+    "playerTroubleNothingCame": "لم يصل شيء من السيرفر في الوقت المناسب. ربما هو مشغول أو الاتصال بطيء.",
+    "@playerTroubleNothingCame": {
+        "description": "Reason under playerTroubleTitle when the stream opened but no picture came"
+    },
+    "playerTroubleServerRefused": "السيرفر رفض إرسال هذا الملف.",
+    "@playerTroubleServerRefused": {
+        "description": "Reason under playerTroubleTitle when the server refused the stream"
+    },
+    "playerTroubleLower": "شغّله بجودة {rate}",
+    "@playerTroubleLower": {
+        "description": "Opens the video that didn't play at a slightly lower quality, converted by the server",
+        "placeholders": {
+            "rate": {
+                "type": "String",
+                "example": "60 Mbps"
+            }
+        }
+    },
+    "playerTroubleOriginal": "ارجع للجودة الأصلية",
+    "@playerTroubleOriginal": {
+        "description": "Opens the video that didn't play with no quality limit"
+    },
+    "exploreTrending": "ترند هالأيام",
+    "@exploreTrending": {
+        "description": "Explore row: the ten most watched titles everywhere that this server has, numbered"
+    },
+    "exploreTrendingNote": "يتحدث كل يومين",
+    "@exploreTrendingNote": {
+        "description": "Under exploreTrending"
+    },
+    "exploreMovies": "أفلام الناس تشوفها",
+    "@exploreMovies": {
+        "description": "Explore row of popular movies"
+    },
+    "exploreSeries": "مسلسلات الناس عليها",
+    "@exploreSeries": {
+        "description": "Explore row of popular shows"
+    },
+    "exploreBecause": "لأنك شفت {title}",
+    "@exploreBecause": {
+        "description": "Explore row of titles close to one the viewer watched",
+        "placeholders": {
+            "title": {
+                "type": "String",
+                "example": "Dune"
+            }
+        }
+    },
+    "exploreBest": "أعلى تقييم",
+    "@exploreBest": {
+        "description": "Explore row of the best rated titles"
+    },
+    "exploreNewHere": "وصل حديثًا",
+    "@exploreNewHere": {
+        "description": "Explore row of the newest titles on the server"
+    },
+    "exploreNothingFound": "ما فيه شي يطابق بحثك",
+    "@exploreNothingFound": {
+        "description": "Shown when a search on the Explore screen finds nothing"
+    },
+    "likeTitle": "أعجبني",
+    "@likeTitle": {
+        "description": "Button that marks a title as liked"
+    },
+    "artworkChange": "تغيير البوستر",
+    "@artworkChange": {
+        "description": "Title of the sheet that lists other pictures for a title"
+    },
+    "artworkOnlyHere": "التغيير يظهر عندك أنت بس",
+    "@artworkOnlyHere": {
+        "description": "Note under the title of the picture picker"
+    },
+    "artworkPoster": "البوستر",
+    "@artworkPoster": {
+        "description": "Tab with upright posters"
+    },
+    "artworkBackdrop": "الخلفية",
+    "@artworkBackdrop": {
+        "description": "Tab with wide backgrounds"
+    },
+    "artworkOriginal": "الأصلي",
+    "@artworkOriginal": {
+        "description": "The picture the server has, first in the picker"
+    },
+    "artworkLoadFailed": "ما قدرنا نجيب الصور",
+    "@artworkLoadFailed": {
+        "description": "Shown when the picture sources can't be reached"
+    },
+    "artworkForEveryone": "خلّها للجميع",
+    "@artworkForEveryone": {
+        "description": "Administrator button that puts the picture on the server"
+    },
+    "artworkForEveryoneNote": "بتتغير الصورة في السيرفر نفسه عند كل المستخدمين.",
+    "@artworkForEveryoneNote": {
+        "description": "Question before a picture is put on the server"
+    },
+    "artworkShared": "انحفظت الصورة في السيرفر",
+    "@artworkShared": {
+        "description": "Shown once the picture was put on the server"
+    },
+    "artworkShareFailed": "السيرفر ما قبل الصورة",
+    "@artworkShareFailed": {
+        "description": "Shown when the picture couldn't be put on the server"
+    },
+    "homeKindSeries": "مسلسل",
+    "@homeKindSeries": {
+        "description": "What a single title is, beside its year"
+    },
+    "homeForYou": "مختارات لك",
+    "@homeForYou": {
+        "description": "Home row"
+    },
+    "homeEveryDay": "يتغيّر كل يوم",
+    "@homeEveryDay": {
+        "description": "Small note beside the title of a row"
+    },
+    "homeAdded": "أُضيف حديثًا",
+    "@homeAdded": {
+        "description": "Home row"
+    },
+    "homeTopMovies": "أفلام هذا الأسبوع",
+    "@homeTopMovies": {
+        "description": "Home row, numbered"
+    },
+    "homeTopSeries": "مسلسلات هذا الأسبوع",
+    "@homeTopSeries": {
+        "description": "Home row, numbered"
+    },
+    "homePlatforms": "المنصات",
+    "@homePlatforms": {
+        "description": "Home row of streaming platforms"
+    },
+    "homeCollections": "السلاسل",
+    "@homeCollections": {
+        "description": "Home row of film series"
+    },
+    "homeGenreToday": "تصنيف اليوم",
+    "@homeGenreToday": {
+        "description": "Name of a Home row in the list to arrange them"
+    },
+    "homePlatformToday": "منصة اليوم",
+    "@homePlatformToday": {
+        "description": "Name of a Home row in the list to arrange them"
+    },
+    "homeLibraryRows": "صف لكل مكتبة",
+    "@homeLibraryRows": {
+        "description": "Name of Home rows in the list to arrange them"
+    },
+    "homeLike": "مثل {title}",
+    "@homeLike": {
+        "description": "Why a title was picked",
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "homeTitles": "{count, plural, =1{عنوان واحد} =2{عنوانان} few{{count} عناوين} many{{count} عنوانًا} other{{count} عنوان}}",
+    "@homeTitles": {
+        "description": "How many titles are behind a card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "homeCustomize": "تخصيص الرئيسية",
+    "@homeCustomize": {
+        "description": "Button that arranges the rows of Home"
+    },
+    "homeCustomizeNote": "اضغط على الصف واسحبه عشان تغيّر مكانه",
+    "@homeCustomizeNote": {
+        "description": "Under the title of the list of Home rows"
+    },
+    "homeCustomizeReset": "رجّعها مثل أول",
+    "@homeCustomizeReset": {
+        "description": "Puts the rows of Home back as they came"
+    },
+    "homeMyList": "قائمتي",
+    "@homeMyList": {
+        "description": "Button that opens the titles the viewer saved"
+    },
+    "homeSwitch": "انتقل لمكتبة",
+    "@homeSwitch": {
+        "description": "Arrow beside the logo that lists the libraries"
+    },
+    "calendarToday": "اليوم",
+    "@calendarToday": {
+        "description": "Name of today in the calendar"
+    },
+    "calendarTomorrow": "بكرة",
+    "@calendarTomorrow": {
+        "description": "Name of tomorrow in the calendar"
+    },
+    "calendarOutNow": "حلقات نزلت وما شفتها",
+    "@calendarOutNow": {
+        "description": "Group of episodes that are out"
+    },
+    "calendarNewSeason": "موسم جديد",
+    "@calendarNewSeason": {
+        "description": "Beside the first episode of a season"
+    },
+    "calendarReady": "جاهزة للتشغيل",
+    "@calendarReady": {
+        "description": "The episode is on the server"
+    },
+    "calendarNotHere": "ما وصلت المكتبة للحين",
+    "@calendarNotHere": {
+        "description": "The episode is out but the server doesn't have it"
+    },
+    "calendarNothingThatDay": "ما فيه شي هاليوم",
+    "@calendarNothingThatDay": {
+        "description": "A day without episodes"
+    },
+    "calendarAllDays": "اعرض كل الأيام",
+    "@calendarAllDays": {
+        "description": "Goes back from one day to all of them"
+    },
+    "calendarCaughtUp": "ما فاتك شي",
+    "@calendarCaughtUp": {
+        "description": "Nothing new and nothing coming"
+    },
+    "calendarFollowNothing": "المسلسلات اللي تشوفها أو تضيفها لقائمتك تطلع هنا مع مواعيد حلقاتها",
+    "@calendarFollowNothing": {
+        "description": "Empty calendar"
+    },
+    "calendarFindShow": "ابحث عن عنوان",
+    "@calendarFindShow": {
+        "description": "Opens the search from the calendar"
+    },
+    "calendarComingSeasons": "مواسم قادمة",
+    "@calendarComingSeasons": {
+        "description": "Shows with a season that has no date yet"
+    },
+    "calendarNoDate": "بلا موعد",
+    "@calendarNoDate": {
+        "description": "A season without a date"
+    },
+    "runtimeHours": "{hours} س",
+    "@runtimeHours": {
+        "description": "Hours, shortened",
+        "placeholders": {
+            "hours": {
+                "type": "int"
+            }
+        }
+    },
+    "runtimeMinutes": "{minutes} د",
+    "@runtimeMinutes": {
+        "description": "Minutes, shortened",
+        "placeholders": {
+            "minutes": {
+                "type": "int"
+            }
+        }
+    },
+    "meTime": "وقت المشاهدة",
+    "@meTime": {
+        "description": "Under the total time"
+    },
+    "meWatched": "ما شاهدته",
+    "@meWatched": {
+        "description": "Under the number of films and episodes watched"
+    },
+    "meTitles": "عنوان",
+    "@meTitles": {
+        "description": "Under the number of titles watched"
+    },
+    "meYear": "عامك {year}",
+    "@meYear": {
+        "description": "Card with the summary of a year",
+        "placeholders": {
+            "year": {
+                "type": "String"
+            }
+        }
+    },
+    "meWatchYear": "شاهد عامك",
+    "@meWatchYear": {
+        "description": "Opens the summary of the year"
+    },
+    "meTaste": "ذوقك",
+    "@meTaste": {
+        "description": "Genres by how much they were watched"
+    },
+    "meComing": "قادم قريبًا",
+    "@meComing": {
+        "description": "Next episodes of followed shows"
+    },
+    "meRecent": "شوهد مؤخرًا",
+    "@meRecent": {
+        "description": "The last titles watched"
+    },
+    "meLiked": "أعجبني",
+    "@meLiked": {
+        "description": "Titles the viewer liked"
+    },
+    "meLikedHint": "اضغط «أعجبني» في صفحة أي عمل ويطلع لك هنا",
+    "@meLikedHint": {
+        "description": "Nothing liked yet"
+    },
+    "yearTimeNote": "قضيتها قدّام الشاشة",
+    "@yearTimeNote": {
+        "description": "Under the hours of the year"
+    },
+    "yearWatched": "شفت هالسنة",
+    "@yearWatched": {
+        "description": "Over the number of titles"
+    },
+    "yearSplit": "{movies, plural, =0{بدون أفلام} =1{فيلم واحد} =2{فيلمين} few{{movies} أفلام} other{{movies} فيلم}} · {episodes, plural, =0{بدون حلقات} =1{حلقة وحدة} =2{حلقتين} few{{episodes} حلقات} other{{episodes} حلقة}}",
+    "@yearSplit": {
+        "description": "Films and episodes of the year",
+        "placeholders": {
+            "movies": {
+                "type": "int"
+            },
+            "episodes": {
+                "type": "int"
+            }
+        }
+    },
+    "yearTopShow": "مسلسلك هالسنة",
+    "@yearTopShow": {
+        "description": "Over the most watched show"
+    },
+    "yearEpisodes": "{count, plural, =1{حلقة وحدة} =2{حلقتين} few{{count} حلقات} other{{count} حلقة}}",
+    "@yearEpisodes": {
+        "description": "Episodes of the most watched show",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "yearTopGenre": "ميولك هالسنة",
+    "@yearTopGenre": {
+        "description": "Over the most watched genre"
+    },
+    "yearShare": "{percent}٪ من مشاهداتك",
+    "@yearShare": {
+        "description": "Share of the most watched genre",
+        "placeholders": {
+            "percent": {
+                "type": "int"
+            }
+        }
+    },
+    "yearLongestDay": "أطول يوم مشاهدة",
+    "@yearLongestDay": {
+        "description": "Over the day with the most watching"
+    },
+    "yearBusiestMonth": "وأكثر شهر شفت فيه: {month}",
+    "@yearBusiestMonth": {
+        "description": "The month with the most watching",
+        "placeholders": {
+            "month": {
+                "type": "String"
+            }
+        }
+    },
+    "arabicTitles": "عناوين عربية للأعمال",
+    "@arabicTitles": {
+        "description": "Switch in the appearance settings"
+    },
+    "arabicTitlesNote": "تظهر الأفلام والمسلسلات بأسمائها العربية إذا لها اسم عربي. أسماء المكتبات ما تتغير.",
+    "@arabicTitlesNote": {
+        "description": "Under the switch for Arabic titles"
     }
 }

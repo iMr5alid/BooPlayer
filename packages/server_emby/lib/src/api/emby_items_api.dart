@@ -13,10 +13,12 @@ class EmbyItemsApi implements ItemsApi {
   /// already come back on Emby's items by name results.
   static const _unknownToEmbyFields = <String>{'ItemCounts'};
 
+  /// Fields to ask for with every list, on top of the ones a screen wants.
+  static Set<String> alsoAskFor = const {};
+
   static String? _knownFields(String? fields) {
-    if (fields == null) return null;
-    final kept = fields
-        .split(',')
+    if (fields == null && alsoAskFor.isEmpty) return null;
+    final kept = {...?fields?.split(','), ...alsoAskFor}
         .map((field) => field.trim())
         .where(
           (field) => field.isNotEmpty && !_unknownToEmbyFields.contains(field),

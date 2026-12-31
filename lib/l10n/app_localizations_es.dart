@@ -20923,30 +20923,6 @@ class AppLocalizationsEs extends AppLocalizations {
   String get exploreTitle => 'Explore';
 
   @override
-  String get exploreAll => 'All';
-
-  @override
-  String get exploreEmpty => 'Nothing here matches';
-
-  @override
-  String get exploreSortRecentlyAdded => 'Recently added';
-
-  @override
-  String get exploreSortName => 'Name';
-
-  @override
-  String get exploreSortReleaseDate => 'Release date';
-
-  @override
-  String get exploreSortRating => 'Rating';
-
-  @override
-  String get exploreUnwatchedOnly => 'Unwatched only';
-
-  @override
-  String get exploreFavoritesOnly => 'Favorites only';
-
-  @override
   String get exploreSurpriseMe => 'Surprise me';
 
   @override
@@ -20957,6 +20933,332 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get exploreSearchEverything =>
       'Search everything, with people and episodes';
+
+  @override
+  String get playerCaptionSleep => 'Sleep';
+
+  @override
+  String get sleepEndOfEpisode => 'When this episode ends';
+
+  @override
+  String get sleepEndOfVideo => 'When it ends';
+
+  @override
+  String get sleepTimerStopped => 'The sleep timer paused playback';
+
+  @override
+  String get subtitleFontPlayerTitle => 'Subtitle font';
+
+  @override
+  String get subtitleFontArabicGroup => 'Arabic';
+
+  @override
+  String get subtitleFontLatinGroup => 'Latin letters only';
+
+  @override
+  String get playerStallTitle => 'This is loading slower than it plays';
+
+  @override
+  String playerStallBody(String rate) {
+    return 'The file needs $rate. A little less, and it carries on from the same spot.';
+  }
+
+  @override
+  String playerStallLower(String rate) {
+    return 'Lower to $rate';
+  }
+
+  @override
+  String get playerStallKeep => 'Keep as is';
+
+  @override
+  String get playerTroubleTitle => 'The video didn\'t play';
+
+  @override
+  String get playerTroubleGeneric => 'The player couldn\'t open this file.';
+
+  @override
+  String get playerTroubleNothingCame =>
+      'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
+
+  @override
+  String get playerTroubleServerRefused =>
+      'The server wouldn\'t send this file.';
+
+  @override
+  String playerTroubleLower(String rate) {
+    return 'Play it at $rate';
+  }
+
+  @override
+  String get playerTroubleOriginal => 'Back to the original quality';
+
+  @override
+  String get exploreTrending => 'Trending now';
+
+  @override
+  String get exploreTrendingNote => 'Updated every two days';
+
+  @override
+  String get exploreMovies => 'Movies people are watching';
+
+  @override
+  String get exploreSeries => 'Shows people are watching';
+
+  @override
+  String exploreBecause(String title) {
+    return 'Because you watched $title';
+  }
+
+  @override
+  String get exploreBest => 'Highest rated';
+
+  @override
+  String get exploreNewHere => 'Just added';
+
+  @override
+  String get exploreNothingFound => 'Nothing matches your search';
+
+  @override
+  String get likeTitle => 'Like';
+
+  @override
+  String get artworkChange => 'Change poster';
+
+  @override
+  String get artworkOnlyHere => 'Only you will see the change';
+
+  @override
+  String get artworkPoster => 'Poster';
+
+  @override
+  String get artworkBackdrop => 'Background';
+
+  @override
+  String get artworkOriginal => 'Original';
+
+  @override
+  String get artworkLoadFailed => 'The pictures couldn\'t be loaded';
+
+  @override
+  String get artworkForEveryone => 'Use for everyone';
+
+  @override
+  String get artworkForEveryoneNote =>
+      'This replaces the picture on the server for everyone who uses it.';
+
+  @override
+  String get artworkShared => 'The picture is on the server now';
+
+  @override
+  String get artworkShareFailed => 'The server didn\'t take the picture';
+
+  @override
+  String get homeKindSeries => 'Show';
+
+  @override
+  String get homeForYou => 'Picked for you';
+
+  @override
+  String get homeEveryDay => 'Changes every day';
+
+  @override
+  String get homeAdded => 'Recently added';
+
+  @override
+  String get homeTopMovies => 'Movies this week';
+
+  @override
+  String get homeTopSeries => 'Shows this week';
+
+  @override
+  String get homePlatforms => 'Platforms';
+
+  @override
+  String get homeCollections => 'Collections';
+
+  @override
+  String get homeGenreToday => 'Genre of the day';
+
+  @override
+  String get homePlatformToday => 'Platform of the day';
+
+  @override
+  String get homeLibraryRows => 'A row for each library';
+
+  @override
+  String homeLike(String title) {
+    return 'Like $title';
+  }
+
+  @override
+  String homeTitles(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count titles',
+      one: '1 title',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get homeCustomize => 'Customize Home';
+
+  @override
+  String get homeCustomizeNote => 'Hold a row and drag it to move it';
+
+  @override
+  String get homeCustomizeReset => 'Start over';
+
+  @override
+  String get homeMyList => 'My list';
+
+  @override
+  String get homeSwitch => 'Go to a library';
+
+  @override
+  String get calendarToday => 'Today';
+
+  @override
+  String get calendarTomorrow => 'Tomorrow';
+
+  @override
+  String get calendarOutNow => 'New episodes you haven\'t seen';
+
+  @override
+  String get calendarNewSeason => 'New season';
+
+  @override
+  String get calendarReady => 'Ready to play';
+
+  @override
+  String get calendarNotHere => 'Not in the library yet';
+
+  @override
+  String get calendarNothingThatDay => 'Nothing on this day';
+
+  @override
+  String get calendarAllDays => 'Show every day';
+
+  @override
+  String get calendarCaughtUp => 'You haven\'t missed a thing';
+
+  @override
+  String get calendarFollowNothing =>
+      'Shows you watch or add to your list turn up here with the dates of their next episodes';
+
+  @override
+  String get calendarFindShow => 'Find a title';
+
+  @override
+  String get calendarComingSeasons => 'Coming seasons';
+
+  @override
+  String get calendarNoDate => 'no date yet';
+
+  @override
+  String runtimeHours(int hours) {
+    return '${hours}h';
+  }
+
+  @override
+  String runtimeMinutes(int minutes) {
+    return '${minutes}m';
+  }
+
+  @override
+  String get meTime => 'Watch time';
+
+  @override
+  String get meWatched => 'Watched';
+
+  @override
+  String get meTitles => 'Titles';
+
+  @override
+  String meYear(String year) {
+    return 'Your $year';
+  }
+
+  @override
+  String get meWatchYear => 'Watch your year';
+
+  @override
+  String get meTaste => 'Your taste';
+
+  @override
+  String get meComing => 'Coming soon';
+
+  @override
+  String get meRecent => 'Watched lately';
+
+  @override
+  String get meLiked => 'Liked';
+
+  @override
+  String get meLikedHint =>
+      'Press Like on any title\'s page and it shows up here';
+
+  @override
+  String get yearTimeNote => 'in front of the screen';
+
+  @override
+  String get yearWatched => 'You watched';
+
+  @override
+  String yearSplit(int movies, int episodes) {
+    String _temp0 = intl.Intl.pluralLogic(
+      movies,
+      locale: localeName,
+      other: '$movies movies',
+      one: '1 movie',
+    );
+    String _temp1 = intl.Intl.pluralLogic(
+      episodes,
+      locale: localeName,
+      other: '$episodes episodes',
+      one: '1 episode',
+    );
+    return '$_temp0 · $_temp1';
+  }
+
+  @override
+  String get yearTopShow => 'Your show of the year';
+
+  @override
+  String yearEpisodes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count episodes',
+      one: '1 episode',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get yearTopGenre => 'You lean toward';
+
+  @override
+  String yearShare(int percent) {
+    return '$percent% of what you watched';
+  }
+
+  @override
+  String get yearLongestDay => 'Your longest day';
+
+  @override
+  String yearBusiestMonth(String month) {
+    return 'Your busiest month was $month';
+  }
+
+  @override
+  String get arabicTitles => 'Arabic titles for movies and shows';
+
+  @override
+  String get arabicTitlesNote =>
+      'Shows them by their Arabic names when there is one. Library names stay as they are.';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).

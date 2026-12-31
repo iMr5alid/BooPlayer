@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
+import '../amber/amber_surface.dart';
 import 'bottom_nav_metrics.dart';
 
 /// Places [child] over cell [index] of a row of [count] equal cells and
@@ -79,6 +80,8 @@ class BottomNavPillIndicator extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // The color of the word and its icon is enough in this app's own look.
+    if (amberTouch) return const SizedBox.shrink();
     final fill = color.withValues(alpha: 0.16);
     // A gradient replaces the fill colour when both are given, so the top
     // highlight is blended into the fill here.

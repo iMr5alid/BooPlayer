@@ -5,23 +5,28 @@ import 'package:flutter/material.dart';
 import 'package:get_it/get_it.dart';
 import 'package:go_router/go_router.dart';
 import 'package:moonfin_design/moonfin_design.dart';
-import 'package:server_core/server_core.dart' show MediaServerClient;
+import 'package:server_core/server_core.dart' show ImageApi, MediaServerClient;
 
+import '../../../booplayer/artwork_choices.dart';
+import '../../../data/models/aggregated_item.dart';
 import '../../../data/viewmodels/amber_explore_view_model.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../navigation/destinations.dart';
 import '../../widgets/amber/amber_cards.dart';
-import '../../widgets/amber/amber_surface.dart';
+import '../../widgets/bidi_text.dart';
 import '../../widgets/bottom_nav/bottom_navbar.dart';
+import '../../widgets/logo_view.dart';
 import '../../widgets/navigation_layout.dart';
-import '../../widgets/overlay_sheet.dart';
+import '../../widgets/offline_aware_image.dart';
 import '../../widgets/skeleton/skeleton_shimmer.dart';
-import 'amber_genre_look.dart';
 
-/// This app's own page for finding something to watch: search, films or
-/// shows, a genre, and a wall of posters.
+/// This app's own page for finding something to watch: what people are
+/// watching now, ready to go, and a search over the whole server.
 class AmberExploreScreen extends StatefulWidget {
-  const AmberExploreScreen({super.key});
+  /// Only given by tests.
+  final AmberExploreViewModel? viewModel;
+
+  const AmberExploreScreen({super.key, this.viewModel});
 
   @override
   State<AmberExploreScreen> createState() => _AmberExploreScreenState();
@@ -31,19 +36,23 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
   late final AmberExploreViewModel _vm;
   final _search = TextEditingController();
   final _searchFocus = FocusNode();
+  bool _surprising = false;
 
   static const double _side = 20;
+  static const double _gap = 12;
 
   @override
   void initState() {
     super.initState();
-    _vm = AmberExploreViewModel(GetIt.instance<MediaServerClient>());
+    _vm =
+        widget.viewModel ??
+        AmberExploreViewModel(GetIt.instance<MediaServerClient>());
     unawaited(_vm.load());
   }
 
   @override
   void dispose() {
-    _vm.dispose();
+    if (widget.viewModel == null) _vm.dispose();
     _search.dispose();
     _searchFocus.dispose();
     super.dispose();
@@ -63,82 +72,13 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
     );
   }
 
-  void _surpriseMe() {
-    final items = _vm.items;
-    if (items.isEmpty) return;
-    openAmberItem(context, items[math.Random().nextInt(items.length)]);
-  }
-
-  static String _sortLabel(ExploreSort sort, AppLocalizations l10n) =>
-      switch (sort) {
-        ExploreSort.recentlyAdded => l10n.exploreSortRecentlyAdded,
-        ExploreSort.name => l10n.exploreSortName,
-        ExploreSort.releaseDate => l10n.exploreSortReleaseDate,
-        ExploreSort.rating => l10n.exploreSortRating,
-      };
-
-  void _pickSort() {
-    final l10n = AppLocalizations.of(context);
-    unawaited(
-      showFocusRestoringModalBottomSheet<void>(
-        context: context,
-        backgroundColor: AppColorScheme.surface,
-        showDragHandle: true,
-        useSafeArea: true,
-        isScrollControlled: true,
-        builder: (sheet) => _Sheet(
-          title: l10n.sortBy,
-          children: [
-            for (final sort in ExploreSort.values)
-              _SheetTile(
-                label: _sortLabel(sort, l10n),
-                selected: sort == _vm.sort,
-                onTap: () {
-                  _vm.setSort(sort);
-                  Navigator.of(sheet).pop();
-                },
-              ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  void _pickFilters() {
-    final l10n = AppLocalizations.of(context);
-    unawaited(
-      showFocusRestoringModalBottomSheet<void>(
-        context: context,
-        backgroundColor: AppColorScheme.surface,
-        showDragHandle: true,
-        useSafeArea: true,
-        isScrollControlled: true,
-        builder: (_) => ListenableBuilder(
-          listenable: _vm,
-          builder: (context, _) => _Sheet(
-            title: l10n.filters,
-            children: [
-              _SheetTile(
-                label: l10n.exploreUnwatchedOnly,
-                selected: _vm.unwatchedOnly,
-                onTap: () => _vm.setFilters(
-                  unwatchedOnly: !_vm.unwatchedOnly,
-                  favoritesOnly: _vm.favoritesOnly,
-                ),
-              ),
-              _SheetTile(
-                label: l10n.exploreFavoritesOnly,
-                selected: _vm.favoritesOnly,
-                onTap: () => _vm.setFilters(
-                  unwatchedOnly: _vm.unwatchedOnly,
-                  favoritesOnly: !_vm.favoritesOnly,
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
+  Future<void> _surpriseMe() async {
+    if (_surprising) return;
+    setState(() => _surprising = true);
+    final item = await _vm.surprise();
+    if (!mounted) return;
+    setState(() => _surprising = false);
+    if (item != null) openAmberItem(context, item);
   }
 
   @override
@@ -156,7 +96,8 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
           child: NotificationListener<ScrollUpdateNotification>(
             onNotification: (notification) {
               final metrics = notification.metrics;
-              if (metrics.axis == Axis.vertical &&
+              if (_vm.query.isNotEmpty &&
+                  metrics.axis == Axis.vertical &&
                   metrics.extentAfter < metrics.viewportDimension * 1.5) {
                 unawaited(_vm.loadMore());
               }
@@ -167,7 +108,10 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
               physics: const AlwaysScrollableScrollPhysics(),
               slivers: [
                 SliverToBoxAdapter(child: _header(context)),
-                ..._results(context),
+                if (_vm.query.isNotEmpty)
+                  ..._results(context)
+                else
+                  ..._shelves(context),
                 SliverToBoxAdapter(
                   child: SizedBox(height: bottomNavContentPadding(context, 32)),
                 ),
@@ -181,111 +125,53 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
 
   Widget _header(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final text = Theme.of(context).textTheme;
-    final on = AppColorScheme.onBackground;
-    final genres = _vm.genres;
     return Padding(
-      padding: EdgeInsets.only(top: MediaQuery.paddingOf(context).top + 14),
+      padding: EdgeInsets.fromLTRB(
+        _side,
+        MediaQuery.paddingOf(context).top + 14,
+        _side,
+        0,
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: _side),
-            child: Row(
-              children: [
-                Expanded(
-                  child: Text(
-                    l10n.exploreTitle,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: text.headlineLarge?.copyWith(
-                      color: on,
-                      fontSize: 32,
-                      fontWeight: FontWeight.w700,
-                    ),
+          Row(
+            children: [
+              Expanded(
+                child: Text(
+                  l10n.exploreTitle,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: Theme.of(context).textTheme.headlineLarge?.copyWith(
+                    color: AppColorScheme.onBackground,
+                    fontSize: 32,
+                    fontWeight: FontWeight.w700,
                   ),
                 ),
-                AmberGlass(
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      _ToolbarButton(
-                        icon: Icons.tune_rounded,
-                        tooltip: l10n.filters,
-                        lit: _vm.filtered,
-                        onPressed: _pickFilters,
-                      ),
-                      _ToolbarButton(
-                        icon: Icons.swap_vert_rounded,
-                        tooltip: l10n.sortBy,
-                        lit: _vm.sort != ExploreSort.recentlyAdded,
-                        onPressed: _pickSort,
-                      ),
-                      _ToolbarButton(
-                        icon: Icons.shuffle_rounded,
-                        tooltip: l10n.exploreSurpriseMe,
-                        onPressed: _vm.items.isEmpty ? null : _surpriseMe,
-                      ),
-                    ],
-                  ),
+              ),
+              TextButton.icon(
+                onPressed: _surprising ? null : () => unawaited(_surpriseMe()),
+                style: TextButton.styleFrom(
+                  foregroundColor: AppColorScheme.accent,
                 ),
-              ],
-            ),
+                icon: const Icon(Icons.shuffle_rounded, size: 20),
+                label: Text(l10n.exploreSurpriseMe),
+              ),
+            ],
           ),
-          const SizedBox(height: 16),
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: _side),
-            child: _SearchField(
-              controller: _search,
-              focusNode: _searchFocus,
-              hint: l10n.searchYourLibrary,
-              onChanged: _vm.setQuery,
-              onSubmitted: (value) => _vm.setQuery(value, now: true),
-            ),
+          const SizedBox(height: 8),
+          _SearchField(
+            controller: _search,
+            focusNode: _searchFocus,
+            hint: l10n.searchYourLibrary,
+            onChanged: _vm.setQuery,
+            onSubmitted: (value) => _vm.setQuery(value, now: true),
           ),
-          const SizedBox(height: 16),
-          _chips([
-            for (final kind in ExploreKind.values)
-              AmberChip(
-                label: switch (kind) {
-                  ExploreKind.movies => l10n.movies,
-                  ExploreKind.series => l10n.series,
-                },
-                selected: kind == _vm.kind,
-                onTap: () => _vm.setKind(kind),
-              ),
-          ]),
-          if (genres.isNotEmpty) ...[
-            const SizedBox(height: 12),
-            _chips([
-              AmberChip(
-                label: l10n.exploreAll,
-                icon: Icons.apps_rounded,
-                selected: _vm.genre == null,
-                onTap: () => _vm.setGenre(null),
-              ),
-              for (final genre in genres)
-                AmberChip(
-                  label: genre,
-                  icon: genreLook(genre)?.icon,
-                  iconColor: genreLook(genre)?.color,
-                  selected: genre == _vm.genre,
-                  onTap: () =>
-                      _vm.setGenre(genre == _vm.genre ? null : genre),
-                ),
-            ]),
-          ],
-          if (_search.text.trim().isNotEmpty)
-            Padding(
-              padding: const EdgeInsetsDirectional.only(
-                start: _side - 8,
-                top: 8,
-              ),
-              child: TextButton.icon(
-                onPressed: _searchEverything,
-                icon: const Icon(Icons.travel_explore_rounded, size: 20),
-                label: Text(l10n.exploreSearchEverything),
-              ),
+          if (_vm.query.isNotEmpty)
+            TextButton.icon(
+              onPressed: _searchEverything,
+              icon: const Icon(Icons.travel_explore_rounded, size: 20),
+              label: Text(l10n.exploreSearchEverything),
             ),
           const SizedBox(height: 18),
         ],
@@ -293,77 +179,150 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
     );
   }
 
-  Widget _chips(List<Widget> chips) => SizedBox(
-    height: AmberChip.height,
-    child: ListView.separated(
-      scrollDirection: Axis.horizontal,
-      // The selected chip's glow reaches past the row.
-      clipBehavior: Clip.none,
-      padding: const EdgeInsets.symmetric(horizontal: _side),
-      itemCount: chips.length,
-      separatorBuilder: (_, _) => const SizedBox(width: 10),
-      itemBuilder: (_, index) => chips[index],
-    ),
-  );
-
-  List<Widget> _results(BuildContext context) {
+  List<Widget> _shelves(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final items = _vm.items;
-    final width = MediaQuery.sizeOf(context).width;
-    // Three across a phone, and as many as fit at a comfortable size on
-    // anything wider.
-    final columns = math.max(3, ((width - _side * 2) / 160).floor());
-    const gap = 12.0;
-    final card = (width - _side * 2 - gap * (columns - 1)) / columns;
-    final caption =
-        MediaQuery.textScalerOf(context).scale(AmberPosterCard.captionHeight) +
-        2;
-    final grid = SliverGridDelegateWithFixedCrossAxisCount(
-      crossAxisCount: columns,
-      crossAxisSpacing: gap,
-      mainAxisSpacing: 14,
-      mainAxisExtent: card * 1.5 + caption,
-    );
-
-    if (items.isEmpty && !_vm.isLoading) {
+    final shelves = _vm.shelves;
+    if (shelves.isEmpty && !_vm.isLoading) {
       return [
         SliverToBoxAdapter(
           child: _Nothing(
             icon: _vm.failed
                 ? Icons.cloud_off_rounded
-                : Icons.search_off_rounded,
-            message: _vm.failed ? l10n.failedToLoad : l10n.exploreEmpty,
-            action: _vm.failed ? l10n.retry : null,
+                : Icons.movie_filter_outlined,
+            message: _vm.failed ? l10n.failedToLoad : l10n.noItemsFound,
+            action: l10n.retry,
             onAction: () => unawaited(_vm.refresh()),
           ),
         ),
       ];
     }
+    if (shelves.isEmpty) {
+      return [
+        for (var i = 0; i < 2; i++)
+          SliverToBoxAdapter(child: _SkeletonShelf(width: _posterWidth)),
+      ];
+    }
+    final lead = _vm.lead;
     return [
-      if (items.isEmpty)
-        SliverPadding(
-          padding: const EdgeInsets.symmetric(horizontal: _side),
-          sliver: SliverGrid.builder(
-            gridDelegate: grid,
-            itemCount: columns * 3,
-            itemBuilder: (_, _) => SkeletonShimmer(
-              child: Column(
-                children: [
-                  SkeletonBox(
-                    width: card,
-                    height: card * 1.5,
-                    borderRadius: ThemeRegistry.active.borders.cardRadius,
-                  ),
-                ],
+      if (lead != null)
+        SliverToBoxAdapter(
+          child: _Lead(item: lead, imageApi: _vm.imageApi),
+        ),
+      for (final shelf in shelves)
+        SliverToBoxAdapter(
+          key: ValueKey(shelf.kind),
+          child: _shelf(context, shelf),
+        ),
+    ];
+  }
+
+  /// About three posters and a bit across a phone.
+  double get _posterWidth {
+    final width = MediaQuery.sizeOf(context).width;
+    return width >= 600 ? 150.0 : (width - _side - _gap * 2) / 3.2;
+  }
+
+  Widget _shelf(BuildContext context, ExploreShelf shelf) {
+    final l10n = AppLocalizations.of(context);
+    final text = Theme.of(context).textTheme;
+    final on = AppColorScheme.onBackground;
+    final numbered = shelf.kind == ExploreShelfKind.trending;
+    final poster = _posterWidth * (numbered ? 1.15 : 1);
+    final caption =
+        MediaQuery.textScalerOf(context).scale(AmberPosterCard.captionHeight) +
+        4;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 26),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: _side),
+            child: BidiText(
+              switch (shelf.kind) {
+                ExploreShelfKind.trending => l10n.exploreTrending,
+                ExploreShelfKind.movies => l10n.exploreMovies,
+                ExploreShelfKind.series => l10n.exploreSeries,
+                ExploreShelfKind.becauseYouWatched => l10n.exploreBecause(
+                  shelf.subject?.name ?? '',
+                ),
+                ExploreShelfKind.best => l10n.exploreBest,
+                ExploreShelfKind.newHere => l10n.exploreNewHere,
+              },
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: text.titleLarge?.copyWith(
+                color: on,
+                fontSize: 20,
+                fontWeight: FontWeight.w700,
               ),
             ),
+          ),
+          if (numbered)
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: _side),
+              child: Text(
+                l10n.exploreTrendingNote,
+                style: text.bodySmall?.copyWith(
+                  color: on.withValues(alpha: 0.55),
+                ),
+              ),
+            ),
+          const SizedBox(height: 12),
+          SizedBox(
+            height: poster * 1.5 + caption,
+            child: ListView.separated(
+              scrollDirection: Axis.horizontal,
+              padding: const EdgeInsets.symmetric(horizontal: _side),
+              itemCount: shelf.items.length,
+              separatorBuilder: (_, _) => const SizedBox(width: _gap),
+              itemBuilder: (_, index) {
+                final item = shelf.items[index];
+                final card = SizedBox(
+                  key: ValueKey(item.id),
+                  width: poster,
+                  child: AmberPosterCard(item: item, imageApi: _vm.imageApi),
+                );
+                return numbered
+                    ? _Ranked(rank: index + 1, poster: poster, child: card)
+                    : card;
+              },
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  List<Widget> _results(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final items = _vm.results;
+    final width = MediaQuery.sizeOf(context).width;
+    // Three across a phone, and as many as fit at a comfortable size on
+    // anything wider.
+    final columns = math.max(3, ((width - _side * 2) / 160).floor());
+    final card = (width - _side * 2 - _gap * (columns - 1)) / columns;
+    final caption =
+        MediaQuery.textScalerOf(context).scale(AmberPosterCard.captionHeight) +
+        2;
+    return [
+      if (items.isEmpty && !_vm.isSearching)
+        SliverToBoxAdapter(
+          child: _Nothing(
+            icon: Icons.search_off_rounded,
+            message: l10n.exploreNothingFound,
           ),
         )
       else
         SliverPadding(
           padding: const EdgeInsets.symmetric(horizontal: _side),
           sliver: SliverGrid.builder(
-            gridDelegate: grid,
+            gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+              crossAxisCount: columns,
+              crossAxisSpacing: _gap,
+              mainAxisSpacing: 14,
+              mainAxisExtent: card * 1.5 + caption,
+            ),
             itemCount: items.length,
             itemBuilder: (_, index) => AmberPosterCard(
               key: ValueKey(items[index].id),
@@ -372,7 +331,7 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
             ),
           ),
         ),
-      if (items.isNotEmpty && _vm.isLoading)
+      if (_vm.isSearching)
         SliverToBoxAdapter(
           child: Padding(
             padding: const EdgeInsets.all(20),
@@ -391,28 +350,193 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
   }
 }
 
-class _ToolbarButton extends StatelessWidget {
-  final IconData icon;
-  final String tooltip;
-  final bool lit;
-  final VoidCallback? onPressed;
+/// The most watched title, wide across the page and fading into it.
+class _Lead extends StatelessWidget {
+  final AggregatedItem item;
+  final ImageApi imageApi;
 
-  const _ToolbarButton({
-    required this.icon,
-    required this.tooltip,
-    required this.onPressed,
-    this.lit = false,
+  const _Lead({required this.item, required this.imageApi});
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: ArtworkChoices.instance,
+    builder: (context, _) => _page(context),
+  );
+
+  Widget _page(BuildContext context) {
+    final text = Theme.of(context).textTheme;
+    final on = AppColorScheme.onBackground;
+    final width = MediaQuery.sizeOf(context).width;
+    final backdrop = amberBackdropUrl(item, imageApi, width: 1280);
+    final logo = amberLogoUrl(item, imageApi);
+    final facts = [
+      ...item.genres.take(2),
+      if (item.productionYear != null) '${item.productionYear}',
+    ].join(' · ');
+    final name = BidiText(
+      item.name,
+      maxLines: 2,
+      overflow: TextOverflow.ellipsis,
+      style: text.headlineSmall?.copyWith(
+        color: on,
+        fontWeight: FontWeight.w700,
+      ),
+    );
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 22),
+      child: SizedBox(
+        height: math.min(width * 0.62, 380),
+        child: Stack(
+          fit: StackFit.expand,
+          children: [
+            if (backdrop != null)
+              ShaderMask(
+                blendMode: BlendMode.dstIn,
+                shaderCallback: (bounds) => const LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [
+                    Color(0x00FFFFFF),
+                    Color(0xE6FFFFFF),
+                    Color(0xE6FFFFFF),
+                    Color(0x00FFFFFF),
+                  ],
+                  stops: [0, 0.16, 0.5, 1],
+                ).createShader(bounds),
+                child: OfflineAwareImage(
+                  imageUrl: backdrop,
+                  fit: BoxFit.cover,
+                  sourceAspectRatio: 16 / 9,
+                  errorWidget: (_, _, _) => const SizedBox.shrink(),
+                ),
+              ),
+            PositionedDirectional(
+              start: 20,
+              end: 20,
+              bottom: 6,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  if (logo != null)
+                    LogoView(imageUrl: logo, maxWidth: 210, maxHeight: 78)
+                  else
+                    name,
+                  if (facts.isNotEmpty) ...[
+                    const SizedBox(height: 6),
+                    Text(
+                      facts,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: text.bodyMedium?.copyWith(
+                        color: on.withValues(alpha: 0.75),
+                      ),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+            Material(
+              type: MaterialType.transparency,
+              child: InkWell(onTap: () => openAmberItem(context, item)),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// A poster standing in front of its place in the list.
+class _Ranked extends StatelessWidget {
+  final int rank;
+  final double poster;
+  final Widget child;
+
+  const _Ranked({
+    required this.rank,
+    required this.poster,
+    required this.child,
   });
 
   @override
-  Widget build(BuildContext context) => IconButton(
-    tooltip: tooltip,
-    onPressed: onPressed,
-    iconSize: 22,
-    constraints: const BoxConstraints.tightFor(width: 48, height: 48),
-    color: lit ? AppColorScheme.accent : AppColorScheme.onBackground,
-    disabledColor: AppColorScheme.onBackground.withValues(alpha: 0.35),
-    icon: Icon(icon),
+  Widget build(BuildContext context) {
+    final size = poster * 1.02;
+    // Two digits need more of the number out in the open.
+    final room = poster * (rank > 9 ? 0.72 : 0.4);
+    TextStyle style({Color? color, Paint? paint}) => TextStyle(
+      fontFamily: Theme.of(context).textTheme.titleLarge?.fontFamily,
+      fontSize: size,
+      height: 1,
+      fontWeight: FontWeight.w700,
+      letterSpacing: rank > 9 ? -size * 0.08 : 0,
+      color: color,
+      foreground: paint,
+    );
+    Text number(TextStyle style) =>
+        Text('$rank', textScaler: TextScaler.noScaling, style: style);
+    return SizedBox(
+      width: room + poster,
+      child: Stack(
+        children: [
+          PositionedDirectional(
+            start: 0,
+            top: poster * 1.5 - size * 1.02,
+            child: ExcludeSemantics(
+              child: Stack(
+                children: [
+                  number(
+                    style(
+                      paint: Paint()
+                        ..style = PaintingStyle.stroke
+                        ..strokeWidth = 3
+                        ..color = AppColorScheme.accent.withValues(alpha: 0.75),
+                    ),
+                  ),
+                  number(style(color: AppColorScheme.background)),
+                ],
+              ),
+            ),
+          ),
+          PositionedDirectional(top: 0, bottom: 0, end: 0, child: child),
+        ],
+      ),
+    );
+  }
+}
+
+class _SkeletonShelf extends StatelessWidget {
+  final double width;
+
+  const _SkeletonShelf({required this.width});
+
+  @override
+  Widget build(BuildContext context) => SkeletonShimmer(
+    child: Padding(
+      padding: const EdgeInsetsDirectional.only(start: 20, bottom: 30),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const SkeletonBox(width: 150, height: 20),
+          const SizedBox(height: 14),
+          SingleChildScrollView(
+            scrollDirection: Axis.horizontal,
+            physics: const NeverScrollableScrollPhysics(),
+            child: Row(
+              spacing: 12,
+              children: [
+                for (var i = 0; i < 6; i++)
+                  SkeletonBox(
+                    width: width,
+                    height: width * 1.5,
+                    borderRadius: ThemeRegistry.active.borders.cardRadius,
+                  ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    ),
   );
 }
 
@@ -435,125 +559,66 @@ class _SearchField extends StatelessWidget {
   Widget build(BuildContext context) {
     final on = AppColorScheme.onBackground;
     final style = Theme.of(context).textTheme.bodyLarge?.copyWith(color: on);
-    const none = OutlineInputBorder(borderSide: BorderSide.none);
-    return AmberGlass(
-      child: TextField(
-        controller: controller,
-        focusNode: focusNode,
-        onChanged: onChanged,
-        onSubmitted: onSubmitted,
-        textInputAction: TextInputAction.search,
-        autocorrect: false,
-        style: style,
-        cursorColor: AppColorScheme.accent,
-        decoration: InputDecoration(
-          filled: false,
-          border: none,
-          enabledBorder: none,
-          focusedBorder: none,
-          contentPadding: const EdgeInsets.symmetric(vertical: 14),
-          hintText: hint,
-          hintStyle: style?.copyWith(color: on.withValues(alpha: 0.5)),
-          prefixIcon: Icon(
+    UnderlineInputBorder line(Color color) =>
+        UnderlineInputBorder(borderSide: BorderSide(color: color));
+    final idle = line(on.withValues(alpha: 0.18));
+    return TextField(
+      controller: controller,
+      focusNode: focusNode,
+      onChanged: onChanged,
+      onSubmitted: onSubmitted,
+      textInputAction: TextInputAction.search,
+      autocorrect: false,
+      style: style,
+      cursorColor: AppColorScheme.accent,
+      decoration: InputDecoration(
+        filled: false,
+        border: idle,
+        enabledBorder: idle,
+        focusedBorder: line(AppColorScheme.accent),
+        contentPadding: const EdgeInsets.symmetric(vertical: 13),
+        hintText: hint,
+        hintStyle: style?.copyWith(color: on.withValues(alpha: 0.5)),
+        prefixIcon: Padding(
+          padding: const EdgeInsetsDirectional.only(end: 10),
+          child: Icon(
             Icons.search_rounded,
             color: on.withValues(alpha: 0.6),
           ),
-          suffixIcon: ValueListenableBuilder<TextEditingValue>(
-            valueListenable: controller,
-            builder: (context, value, _) => value.text.isEmpty
-                ? const SizedBox.shrink()
-                : IconButton(
-                    tooltip: AppLocalizations.of(context).clear,
-                    icon: Icon(
-                      Icons.close_rounded,
-                      color: on.withValues(alpha: 0.6),
-                    ),
-                    onPressed: () {
-                      controller.clear();
-                      onChanged('');
-                    },
+        ),
+        prefixIconConstraints: const BoxConstraints(minHeight: 48),
+        suffixIcon: ValueListenableBuilder<TextEditingValue>(
+          valueListenable: controller,
+          builder: (context, value, _) => value.text.isEmpty
+              ? const SizedBox.shrink()
+              : IconButton(
+                  tooltip: AppLocalizations.of(context).clear,
+                  icon: Icon(
+                    Icons.close_rounded,
+                    color: on.withValues(alpha: 0.6),
                   ),
-          ),
+                  onPressed: () {
+                    controller.clear();
+                    onChanged('');
+                  },
+                ),
         ),
       ),
     );
   }
 }
 
-class _Sheet extends StatelessWidget {
-  final String title;
-  final List<Widget> children;
-
-  const _Sheet({required this.title, required this.children});
-
-  @override
-  Widget build(BuildContext context) => SafeArea(
-    top: false,
-    child: SingleChildScrollView(
-      padding: const EdgeInsets.only(bottom: 12),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(24, 0, 24, 8),
-            child: Text(
-              title,
-              style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                color: AppColorScheme.onSurface,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-          ),
-          ...children,
-        ],
-      ),
-    ),
-  );
-}
-
-class _SheetTile extends StatelessWidget {
-  final String label;
-  final bool selected;
-  final VoidCallback onTap;
-
-  const _SheetTile({
-    required this.label,
-    required this.selected,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) => Semantics(
-    selected: selected,
-    child: ListTile(
-      contentPadding: const EdgeInsets.symmetric(horizontal: 24),
-      onTap: onTap,
-      title: Text(
-        label,
-        style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-          color: selected ? AppColorScheme.accent : AppColorScheme.onSurface,
-          fontWeight: selected ? FontWeight.w600 : FontWeight.w400,
-        ),
-      ),
-      trailing: selected
-          ? Icon(Icons.check_rounded, color: AppColorScheme.accent)
-          : null,
-    ),
-  );
-}
-
 class _Nothing extends StatelessWidget {
   final IconData icon;
   final String message;
   final String? action;
-  final VoidCallback onAction;
+  final VoidCallback? onAction;
 
   const _Nothing({
     required this.icon,
     required this.message,
-    required this.action,
-    required this.onAction,
+    this.action,
+    this.onAction,
   });
 
   @override

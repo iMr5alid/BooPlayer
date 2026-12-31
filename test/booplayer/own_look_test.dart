@@ -1,9 +1,14 @@
+import 'dart:io';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:get_it/get_it.dart';
 import 'package:jellyfin_preference/jellyfin_preference.dart';
+import 'package:moonfin/booplayer/brand_font.dart';
 import 'package:moonfin/l10n/app_localizations.dart';
+import 'package:moonfin/playback/subtitle_fonts.dart';
 import 'package:moonfin/preference/preference_constants.dart' hide AppTheme;
 import 'package:moonfin/preference/user_preferences.dart';
 import 'package:moonfin/ui/theme/app_theme.dart';
@@ -166,4 +171,21 @@ void main() {
       );
     });
   });
+
+  test('Layali is a subtitle font only in a build that has it', () async {
+    expect(subtitleFontNamed(BrandFont.family), isNull);
+    await BrandFont.load(_OneFont());
+    expect(BrandFont.bundled, isTrue);
+    // Ahead of the ones to download.
+    expect(subtitleFonts.first.family, BrandFont.family);
+    expect(subtitleFonts.first.arabic, isTrue);
+  });
+}
+
+/// Hands over some font as the brand one, which the repository doesn't have.
+class _OneFont extends CachingAssetBundle {
+  @override
+  Future<ByteData> load(String key) async => ByteData.sublistView(
+    File('assets/fonts/Lenos-Bold.ttf').readAsBytesSync(),
+  );
 }

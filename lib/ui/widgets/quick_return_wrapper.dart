@@ -1,11 +1,11 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
-import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../l10n/app_localizations.dart';
 import '../../util/platform_detection.dart';
 import '../navigation/route_lifecycle_observer.dart';
+import 'amber/amber_surface.dart';
 import 'bottom_nav/bottom_navbar.dart';
 import 'overlay_sheet.dart';
 
@@ -57,6 +57,18 @@ class QuickReturnWrapper extends StatefulWidget {
   /// moving the offset.
   final VoidCallback? onReturn;
 
+  /// Takes the screen on top back to its start, for a second tap on the tab
+  /// it belongs to. False when there's nothing to go back up from.
+  static bool returnCurrent() {
+    for (final state in _QuickReturnWrapperState._mounted.reversed) {
+      if (!state._routeIsOnTop) continue;
+      if (!state._isScrolledAway) return false;
+      state._returnToStart();
+      return true;
+    }
+    return false;
+  }
+
   /// Hides the screen's navbar once it leaves its start and shows it again
   /// when it is back. Never called on TV, where focus could still land on
   /// the hidden navbar.
@@ -68,6 +80,8 @@ class QuickReturnWrapper extends StatefulWidget {
 
 class _QuickReturnWrapperState extends State<QuickReturnWrapper>
     with RouteAware, WidgetsBindingObserver {
+  static final _mounted = <_QuickReturnWrapperState>[];
+
   bool _isScrolledAway = false;
   bool _interceptorRegistered = false;
   bool _routeIsOnTop = true;
@@ -76,6 +90,7 @@ class _QuickReturnWrapperState extends State<QuickReturnWrapper>
   @override
   void initState() {
     super.initState();
+    _mounted.add(this);
     WidgetsBinding.instance.addObserver(this);
     widget.scrollController?.addListener(_updateScrollState);
     widget.isAtStart?.addListener(_updateScrollState);
@@ -114,6 +129,7 @@ class _QuickReturnWrapperState extends State<QuickReturnWrapper>
 
   @override
   void dispose() {
+    _mounted.remove(this);
     WidgetsBinding.instance.removeObserver(this);
     _unregisterInterceptor();
     if (_observedRoute != null) routeLifecycleObserver.unsubscribe(this);
@@ -208,25 +224,21 @@ class _QuickReturnWrapperState extends State<QuickReturnWrapper>
 
   @override
   Widget build(BuildContext context) {
-    if (PlatformDetection.isTV) return widget.child;
+    // This app's own screens keep the corner clear. A second tap on the tab
+    // or a tap on the status bar goes back up.
+    if (PlatformDetection.isTV || amberTouch) return widget.child;
 
     // Only screens that really show the bottom navbar have the scope, and its
     // height already counts the system inset.
     final barInset =
         widget.hideNavbar ? null : BottomNavInsetScope.maybeOf(context);
 
-    // Lines start at the right in Arabic, where the button would cover the
-    // headings.
-    final atLeft = AppScope.current.ownInterface &&
-        Directionality.of(context) == TextDirection.rtl;
-
     return Stack(
       fit: StackFit.expand,
       children: [
         widget.child,
         Positioned(
-          left: atLeft ? 24 : null,
-          right: atLeft ? null : 24,
+          right: 24,
           bottom: barInset != null ? barInset + 12 : 24,
           child: SafeArea(
             bottom: barInset == null,

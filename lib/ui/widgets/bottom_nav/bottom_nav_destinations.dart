@@ -13,6 +13,8 @@ import '../../navigation/home_refresh_bus.dart';
 import '../../screens/downloads/downloads_panel.dart';
 import '../../screens/watch_party/watch_together_route.dart';
 import '../adaptive/sf_symbol.dart';
+import '../amber/amber_surface.dart';
+import '../quick_return_wrapper.dart';
 import '../remote_control_dialog.dart';
 import '../seerr_icons.dart';
 import '../shuffle_overlay.dart';
@@ -171,6 +173,7 @@ void openBottomNavTab(BuildContext context, BottomNavTab tab) {
 /// arrival otherwise.
 void openBottomNavHome(BuildContext context, {required bool alreadyHome}) {
   if (alreadyHome) {
+    if (amberTouch && QuickReturnWrapper.returnCurrent()) return;
     homeRefreshBus.request(newMediaBar: true);
     return;
   }

@@ -11,9 +11,8 @@ Widget withCleanSettingsTypography(BuildContext context, Widget child) {
   final apple = AppUiIdiomResolver.isApple && !amberTouch;
   // The app's own theme reads as well here as anywhere, so it keeps its font.
   final spec = ThemeRegistry.active;
-  final family = amberTouch && spec.id == ThemeRegistry.amberId
-      ? spec.fontFamily ?? kCleanSettingsFontFamily
-      : kCleanSettingsFontFamily;
+  if (amberTouch && spec.id == ThemeRegistry.amberId) return child;
+  const family = kCleanSettingsFontFamily;
   final cleanTextTheme = theme.textTheme.apply(
     fontFamily: family,
   );

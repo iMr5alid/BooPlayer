@@ -1107,13 +1107,13 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
   // An unmatched movie is named after its folder, year included.
   bool _nameEndsWithYear(AggregatedItem item) =>
       item.productionYear != null &&
-      _sanitizePath(item.name).endsWith('(${item.productionYear})');
+      _sanitizePath(item.serverName).endsWith('(${item.productionYear})');
 
   String _buildSubFolder(AggregatedItem item) {
     switch (item.type) {
       case 'Movie':
         final year = item.productionYear;
-        final title = _sanitizePath(item.name);
+        final title = _sanitizePath(item.serverName);
         return year == null || _nameEndsWithYear(item)
             ? 'Movies/$title'
             : 'Movies/$title ($year)';
@@ -1131,14 +1131,14 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
           item.albumArtist ??
               (item.artists.isNotEmpty ? item.artists.first : 'Unknown Author'),
         );
-        final collection = _sanitizePath(item.album ?? item.name);
+        final collection = _sanitizePath(item.album ?? item.serverName);
         return 'Audiobooks/$author/$collection';
 
       case 'Book':
-        return 'Books/${_sanitizePath(item.name)}';
+        return 'Books/${_sanitizePath(item.serverName)}';
 
       case 'Episode':
-        final series = _sanitizePath(item.seriesName ?? 'Unknown Series');
+        final series = _sanitizePath(item.serverSeriesName ?? 'Unknown Series');
         final season = item.parentIndexNumber;
         final seasonFolder = season != null
             ? 'Season ${season.toString().padLeft(2, '0')}'
@@ -1151,10 +1151,10 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
             (item.artists.isNotEmpty ? item.artists.first : null);
         return artist != null
             ? 'Music Videos/${_sanitizePath(artist)}'
-            : 'Music Videos/${_sanitizePath(item.name)}';
+            : 'Music Videos/${_sanitizePath(item.serverName)}';
 
       default:
-        return 'Other/${_sanitizePath(item.name)}';
+        return 'Other/${_sanitizePath(item.serverName)}';
     }
   }
 
@@ -1167,7 +1167,7 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
         final prefix = index != null
             ? '${index.toString().padLeft(2, '0')} - '
             : '';
-        return '$prefix${_sanitizePath(item.name)}.$container';
+        return '$prefix${_sanitizePath(item.serverName)}.$container';
 
       case 'Episode':
         final s = item.parentIndexNumber;
@@ -1175,10 +1175,10 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
         final prefix = (s != null && e != null)
             ? 'S${s.toString().padLeft(2, '0')}E${e.toString().padLeft(2, '0')} - '
             : '';
-        return '$prefix${_sanitizePath(item.name)}.$container';
+        return '$prefix${_sanitizePath(item.serverName)}.$container';
 
       default:
-        return '${_sanitizePath(item.name)}.$container';
+        return '${_sanitizePath(item.serverName)}.$container';
     }
   }
 
@@ -3462,7 +3462,7 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
 
         case 'Series':
           final seriesImageIds = await _relatedImageIds(item);
-          final seriesName = _sanitizePath(item.seriesName ?? item.name);
+          final seriesName = _sanitizePath(item.serverSeriesName ?? item.name);
           final seriesDir = Directory('${downloadsDir.path}/TV/$seriesName');
           if (await seriesDir.exists()) await seriesDir.delete(recursive: true);
           await _deleteImagesForIds(seriesImageIds, imageDir);
@@ -3471,7 +3471,7 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
 
         default:
           final defaultDir = Directory(
-            '${downloadsDir.path}/Other/${_sanitizePath(item.name)}',
+            '${downloadsDir.path}/Other/${_sanitizePath(item.serverName)}',
           );
           if (await defaultDir.exists())
             await defaultDir.delete(recursive: true);

@@ -30,7 +30,7 @@ class ChapterMarkerTrack extends StatelessWidget {
   /// radius, so the overlay wins. Measuring the real slider at 200 wide puts
   /// its thumb at 13.5 for 0.0 and 185.5 for 1.0, which a thumb radius inset
   /// misses by up to 7 at the ends.
-  static const double _trackInset = 14;
+  static const double trackInset = 14;
 
   @override
   Widget build(BuildContext context) {
@@ -73,7 +73,7 @@ class _ChapterMarkerPainter extends CustomPainter {
     final paint = Paint()
       ..color = color
       ..strokeWidth = 2;
-    const inset = ChapterMarkerTrack._trackInset;
+    const inset = ChapterMarkerTrack.trackInset;
     final usable = math.max(size.width - inset * 2, 0.0);
     for (final ms in positionsMs) {
       final fraction = (ms / durationMs).clamp(0.0, 1.0);

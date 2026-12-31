@@ -602,6 +602,14 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
       if (!mounted) return;
       setState(() {});
     });
+    if (widget.amberStyle) {
+      PersonalMarks.instance.addListener(_onMarksChanged);
+      unawaited(
+        PersonalMarks.instance.open(
+          GetIt.instance<UserRepository>().currentUser?.id,
+        ),
+      );
+    }
     _checkOffline();
     _loadRecordingOwners();
     _maybeStartIntrosLookup();
@@ -612,6 +620,7 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
 
   @override
   void dispose() {
+    PersonalMarks.instance.removeListener(_onMarksChanged);
     _downloadService?.removeListener(_onDownloadChanged);
     _recordingOwners?.removeListener(_onOwnersChanged);
     _userSub?.cancel();
@@ -973,6 +982,10 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
 
   void _onDownloadChanged() => _checkOffline();
 
+  void _onMarksChanged() {
+    if (mounted) setState(() {});
+  }
+
   /// The download service notifies on every progress tick, so only rebuild
   /// when the resolved offline availability actually changes.
   Future<void> _checkOffline() async {
@@ -1023,6 +1036,19 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
         ?_actionForOverflow(context, btn),
     ];
     if (actions.isEmpty) return;
+    if (widget.amberStyle) {
+      await showAmberMenu(context, [
+        for (final action in actions)
+          AmberMenuRow(
+            label: action.label,
+            icon: action.icon,
+            iconBuilder: action.iconBuilder,
+            active: action.isActive,
+            onTap: action.onPressed,
+          ),
+      ]);
+      return;
+    }
     final selected = await showStyledPlayerDialog<VoidCallback>(
       context,
       title: l10n.spotlightMoreActions,
@@ -1622,7 +1648,7 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
       prefs.get(UserPreferences.kidsModeEnabled)
       ? DetailButton.kidsModeOrder
       : detailButtonLayout.ordered(
-          DetailButton.values,
+          widget.amberStyle ? DetailButton.ownOrder : DetailButton.values,
           (button) => button.id,
           prefs,
         );
@@ -2114,6 +2140,16 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
           isActive: item.isPlayed,
           activeColor: AppColorScheme.accent,
         ),
+      if (widget.amberStyle &&
+          _ratableItemTypes.contains(item.type) &&
+          shows(DetailButton.like))
+        DetailButton.like: _DetailActionButton(
+          label: l10n.likeTitle,
+          icon: Icons.thumb_up,
+          onPressed: () => unawaited(PersonalMarks.instance.toggleLike(item)),
+          isActive: PersonalMarks.instance.isLiked(item),
+          activeColor: AppColorScheme.accent,
+        ),
       if (shows(DetailButton.favorite) &&
           itemServerSupports(
             item.serverId,
@@ -2166,6 +2202,14 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
             itemIds: [item.id],
             serverId: item.serverId,
           ),
+        ),
+      if (widget.amberStyle &&
+          shows(DetailButton.artwork) &&
+          canPickArtwork(item))
+        DetailButton.artwork: _DetailActionButton(
+          label: l10n.artworkChange,
+          icon: Icons.photo_library_outlined,
+          onPressed: () => unawaited(showArtworkSheet(context, item)),
         ),
       if (canShowDownloadActions &&
           itemIsOnActiveServer(item.serverId) &&
@@ -2958,7 +3002,7 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
       _overflowButtons = extraButtons;
       final moreButton = _DetailActionButton(
         label: widget.overflowAsMenu
-            ? l10n.spotlightMoreActions
+            ? (widget.amberStyle ? l10n.more : l10n.spotlightMoreActions)
             : (_expanded ? l10n.less : l10n.more),
         icon: widget.overflowAsMenu
             ? Icons.more_horiz

@@ -35339,55 +35339,7 @@ abstract class AppLocalizations {
   /// **'Explore'**
   String get exploreTitle;
 
-  /// Chip that shows every genre
-  ///
-  /// In en, this message translates to:
-  /// **'All'**
-  String get exploreAll;
-
-  /// Shown when the picked chips and search leave no titles
-  ///
-  /// In en, this message translates to:
-  /// **'Nothing here matches'**
-  String get exploreEmpty;
-
-  /// Sort option
-  ///
-  /// In en, this message translates to:
-  /// **'Recently added'**
-  String get exploreSortRecentlyAdded;
-
-  /// Sort option
-  ///
-  /// In en, this message translates to:
-  /// **'Name'**
-  String get exploreSortName;
-
-  /// Sort option
-  ///
-  /// In en, this message translates to:
-  /// **'Release date'**
-  String get exploreSortReleaseDate;
-
-  /// Sort option
-  ///
-  /// In en, this message translates to:
-  /// **'Rating'**
-  String get exploreSortRating;
-
-  /// Filter that hides watched titles
-  ///
-  /// In en, this message translates to:
-  /// **'Unwatched only'**
-  String get exploreUnwatchedOnly;
-
-  /// Filter that keeps only favorites
-  ///
-  /// In en, this message translates to:
-  /// **'Favorites only'**
-  String get exploreFavoritesOnly;
-
-  /// Button that opens a random title from the ones shown
+  /// Button that opens a random title the viewer has not watched
   ///
   /// In en, this message translates to:
   /// **'Surprise me'**
@@ -35404,6 +35356,546 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Search everything, with people and episodes'**
   String get exploreSearchEverything;
+
+  /// Sleep timer button in the player, a word short enough to stand under it
+  ///
+  /// In en, this message translates to:
+  /// **'Sleep'**
+  String get playerCaptionSleep;
+
+  /// Sleep timer choice in the video player that stops playback once the current episode is over
+  ///
+  /// In en, this message translates to:
+  /// **'When this episode ends'**
+  String get sleepEndOfEpisode;
+
+  /// Sleep timer choice in the video player that stops playback once the current film or video is over
+  ///
+  /// In en, this message translates to:
+  /// **'When it ends'**
+  String get sleepEndOfVideo;
+
+  /// Short message in the video player after the sleep timer ran out and paused the video
+  ///
+  /// In en, this message translates to:
+  /// **'The sleep timer paused playback'**
+  String get sleepTimerStopped;
+
+  /// Row in the player's subtitle menu, and title of the strip it opens, for choosing the font subtitles are drawn in
+  ///
+  /// In en, this message translates to:
+  /// **'Subtitle font'**
+  String get subtitleFontPlayerTitle;
+
+  /// Heading over the subtitle fonts that draw Arabic letters
+  ///
+  /// In en, this message translates to:
+  /// **'Arabic'**
+  String get subtitleFontArabicGroup;
+
+  /// Heading over the subtitle fonts that only change Latin letters and leave Arabic as it is
+  ///
+  /// In en, this message translates to:
+  /// **'Latin letters only'**
+  String get subtitleFontLatinGroup;
+
+  /// Shown over a video that has kept the viewer waiting for half a minute, above the offer of a slightly lower quality
+  ///
+  /// In en, this message translates to:
+  /// **'This is loading slower than it plays'**
+  String get playerStallTitle;
+
+  /// Under playerStallTitle
+  ///
+  /// In en, this message translates to:
+  /// **'The file needs {rate}. A little less, and it carries on from the same spot.'**
+  String playerStallBody(String rate);
+
+  /// Accepts the slightly lower quality offered under playerStallTitle
+  ///
+  /// In en, this message translates to:
+  /// **'Lower to {rate}'**
+  String playerStallLower(String rate);
+
+  /// Declines the lower quality offered under playerStallTitle
+  ///
+  /// In en, this message translates to:
+  /// **'Keep as is'**
+  String get playerStallKeep;
+
+  /// Title of what the player shows when a video can't be opened
+  ///
+  /// In en, this message translates to:
+  /// **'The video didn\'t play'**
+  String get playerTroubleTitle;
+
+  /// Reason under playerTroubleTitle when nothing better is known
+  ///
+  /// In en, this message translates to:
+  /// **'The player couldn\'t open this file.'**
+  String get playerTroubleGeneric;
+
+  /// Reason under playerTroubleTitle when the stream opened but no picture came
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing arrived from the server in time. It may be busy, or the connection is slow.'**
+  String get playerTroubleNothingCame;
+
+  /// Reason under playerTroubleTitle when the server refused the stream
+  ///
+  /// In en, this message translates to:
+  /// **'The server wouldn\'t send this file.'**
+  String get playerTroubleServerRefused;
+
+  /// Opens the video that didn't play at a slightly lower quality, converted by the server
+  ///
+  /// In en, this message translates to:
+  /// **'Play it at {rate}'**
+  String playerTroubleLower(String rate);
+
+  /// Opens the video that didn't play with no quality limit
+  ///
+  /// In en, this message translates to:
+  /// **'Back to the original quality'**
+  String get playerTroubleOriginal;
+
+  /// Explore row: the ten most watched titles everywhere that this server has, numbered
+  ///
+  /// In en, this message translates to:
+  /// **'Trending now'**
+  String get exploreTrending;
+
+  /// Under exploreTrending
+  ///
+  /// In en, this message translates to:
+  /// **'Updated every two days'**
+  String get exploreTrendingNote;
+
+  /// Explore row of popular movies
+  ///
+  /// In en, this message translates to:
+  /// **'Movies people are watching'**
+  String get exploreMovies;
+
+  /// Explore row of popular shows
+  ///
+  /// In en, this message translates to:
+  /// **'Shows people are watching'**
+  String get exploreSeries;
+
+  /// Explore row of titles close to one the viewer watched
+  ///
+  /// In en, this message translates to:
+  /// **'Because you watched {title}'**
+  String exploreBecause(String title);
+
+  /// Explore row of the best rated titles
+  ///
+  /// In en, this message translates to:
+  /// **'Highest rated'**
+  String get exploreBest;
+
+  /// Explore row of the newest titles on the server
+  ///
+  /// In en, this message translates to:
+  /// **'Just added'**
+  String get exploreNewHere;
+
+  /// Shown when a search on the Explore screen finds nothing
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing matches your search'**
+  String get exploreNothingFound;
+
+  /// Button that marks a title as liked
+  ///
+  /// In en, this message translates to:
+  /// **'Like'**
+  String get likeTitle;
+
+  /// Title of the sheet that lists other pictures for a title
+  ///
+  /// In en, this message translates to:
+  /// **'Change poster'**
+  String get artworkChange;
+
+  /// Note under the title of the picture picker
+  ///
+  /// In en, this message translates to:
+  /// **'Only you will see the change'**
+  String get artworkOnlyHere;
+
+  /// Tab with upright posters
+  ///
+  /// In en, this message translates to:
+  /// **'Poster'**
+  String get artworkPoster;
+
+  /// Tab with wide backgrounds
+  ///
+  /// In en, this message translates to:
+  /// **'Background'**
+  String get artworkBackdrop;
+
+  /// The picture the server has, first in the picker
+  ///
+  /// In en, this message translates to:
+  /// **'Original'**
+  String get artworkOriginal;
+
+  /// Shown when the picture sources can't be reached
+  ///
+  /// In en, this message translates to:
+  /// **'The pictures couldn\'t be loaded'**
+  String get artworkLoadFailed;
+
+  /// Administrator button that puts the picture on the server
+  ///
+  /// In en, this message translates to:
+  /// **'Use for everyone'**
+  String get artworkForEveryone;
+
+  /// Question before a picture is put on the server
+  ///
+  /// In en, this message translates to:
+  /// **'This replaces the picture on the server for everyone who uses it.'**
+  String get artworkForEveryoneNote;
+
+  /// Shown once the picture was put on the server
+  ///
+  /// In en, this message translates to:
+  /// **'The picture is on the server now'**
+  String get artworkShared;
+
+  /// Shown when the picture couldn't be put on the server
+  ///
+  /// In en, this message translates to:
+  /// **'The server didn\'t take the picture'**
+  String get artworkShareFailed;
+
+  /// What a single title is, beside its year
+  ///
+  /// In en, this message translates to:
+  /// **'Show'**
+  String get homeKindSeries;
+
+  /// Home row
+  ///
+  /// In en, this message translates to:
+  /// **'Picked for you'**
+  String get homeForYou;
+
+  /// Small note beside the title of a row
+  ///
+  /// In en, this message translates to:
+  /// **'Changes every day'**
+  String get homeEveryDay;
+
+  /// Home row
+  ///
+  /// In en, this message translates to:
+  /// **'Recently added'**
+  String get homeAdded;
+
+  /// Home row, numbered
+  ///
+  /// In en, this message translates to:
+  /// **'Movies this week'**
+  String get homeTopMovies;
+
+  /// Home row, numbered
+  ///
+  /// In en, this message translates to:
+  /// **'Shows this week'**
+  String get homeTopSeries;
+
+  /// Home row of streaming platforms
+  ///
+  /// In en, this message translates to:
+  /// **'Platforms'**
+  String get homePlatforms;
+
+  /// Home row of film series
+  ///
+  /// In en, this message translates to:
+  /// **'Collections'**
+  String get homeCollections;
+
+  /// Name of a Home row in the list to arrange them
+  ///
+  /// In en, this message translates to:
+  /// **'Genre of the day'**
+  String get homeGenreToday;
+
+  /// Name of a Home row in the list to arrange them
+  ///
+  /// In en, this message translates to:
+  /// **'Platform of the day'**
+  String get homePlatformToday;
+
+  /// Name of Home rows in the list to arrange them
+  ///
+  /// In en, this message translates to:
+  /// **'A row for each library'**
+  String get homeLibraryRows;
+
+  /// Why a title was picked
+  ///
+  /// In en, this message translates to:
+  /// **'Like {title}'**
+  String homeLike(String title);
+
+  /// How many titles are behind a card
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 title} other{{count} titles}}'**
+  String homeTitles(int count);
+
+  /// Button that arranges the rows of Home
+  ///
+  /// In en, this message translates to:
+  /// **'Customize Home'**
+  String get homeCustomize;
+
+  /// Under the title of the list of Home rows
+  ///
+  /// In en, this message translates to:
+  /// **'Hold a row and drag it to move it'**
+  String get homeCustomizeNote;
+
+  /// Puts the rows of Home back as they came
+  ///
+  /// In en, this message translates to:
+  /// **'Start over'**
+  String get homeCustomizeReset;
+
+  /// Button that opens the titles the viewer saved
+  ///
+  /// In en, this message translates to:
+  /// **'My list'**
+  String get homeMyList;
+
+  /// Arrow beside the logo that lists the libraries
+  ///
+  /// In en, this message translates to:
+  /// **'Go to a library'**
+  String get homeSwitch;
+
+  /// Name of today in the calendar
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get calendarToday;
+
+  /// Name of tomorrow in the calendar
+  ///
+  /// In en, this message translates to:
+  /// **'Tomorrow'**
+  String get calendarTomorrow;
+
+  /// Group of episodes that are out
+  ///
+  /// In en, this message translates to:
+  /// **'New episodes you haven\'t seen'**
+  String get calendarOutNow;
+
+  /// Beside the first episode of a season
+  ///
+  /// In en, this message translates to:
+  /// **'New season'**
+  String get calendarNewSeason;
+
+  /// The episode is on the server
+  ///
+  /// In en, this message translates to:
+  /// **'Ready to play'**
+  String get calendarReady;
+
+  /// The episode is out but the server doesn't have it
+  ///
+  /// In en, this message translates to:
+  /// **'Not in the library yet'**
+  String get calendarNotHere;
+
+  /// A day without episodes
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing on this day'**
+  String get calendarNothingThatDay;
+
+  /// Goes back from one day to all of them
+  ///
+  /// In en, this message translates to:
+  /// **'Show every day'**
+  String get calendarAllDays;
+
+  /// Nothing new and nothing coming
+  ///
+  /// In en, this message translates to:
+  /// **'You haven\'t missed a thing'**
+  String get calendarCaughtUp;
+
+  /// Empty calendar
+  ///
+  /// In en, this message translates to:
+  /// **'Shows you watch or add to your list turn up here with the dates of their next episodes'**
+  String get calendarFollowNothing;
+
+  /// Opens the search from the calendar
+  ///
+  /// In en, this message translates to:
+  /// **'Find a title'**
+  String get calendarFindShow;
+
+  /// Shows with a season that has no date yet
+  ///
+  /// In en, this message translates to:
+  /// **'Coming seasons'**
+  String get calendarComingSeasons;
+
+  /// A season without a date
+  ///
+  /// In en, this message translates to:
+  /// **'no date yet'**
+  String get calendarNoDate;
+
+  /// Hours, shortened
+  ///
+  /// In en, this message translates to:
+  /// **'{hours}h'**
+  String runtimeHours(int hours);
+
+  /// Minutes, shortened
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes}m'**
+  String runtimeMinutes(int minutes);
+
+  /// Under the total time
+  ///
+  /// In en, this message translates to:
+  /// **'Watch time'**
+  String get meTime;
+
+  /// Under the number of films and episodes watched
+  ///
+  /// In en, this message translates to:
+  /// **'Watched'**
+  String get meWatched;
+
+  /// Under the number of titles watched
+  ///
+  /// In en, this message translates to:
+  /// **'Titles'**
+  String get meTitles;
+
+  /// Card with the summary of a year
+  ///
+  /// In en, this message translates to:
+  /// **'Your {year}'**
+  String meYear(String year);
+
+  /// Opens the summary of the year
+  ///
+  /// In en, this message translates to:
+  /// **'Watch your year'**
+  String get meWatchYear;
+
+  /// Genres by how much they were watched
+  ///
+  /// In en, this message translates to:
+  /// **'Your taste'**
+  String get meTaste;
+
+  /// Next episodes of followed shows
+  ///
+  /// In en, this message translates to:
+  /// **'Coming soon'**
+  String get meComing;
+
+  /// The last titles watched
+  ///
+  /// In en, this message translates to:
+  /// **'Watched lately'**
+  String get meRecent;
+
+  /// Titles the viewer liked
+  ///
+  /// In en, this message translates to:
+  /// **'Liked'**
+  String get meLiked;
+
+  /// Nothing liked yet
+  ///
+  /// In en, this message translates to:
+  /// **'Press Like on any title\'s page and it shows up here'**
+  String get meLikedHint;
+
+  /// Under the hours of the year
+  ///
+  /// In en, this message translates to:
+  /// **'in front of the screen'**
+  String get yearTimeNote;
+
+  /// Over the number of titles
+  ///
+  /// In en, this message translates to:
+  /// **'You watched'**
+  String get yearWatched;
+
+  /// Films and episodes of the year
+  ///
+  /// In en, this message translates to:
+  /// **'{movies, plural, =1{1 movie} other{{movies} movies}} · {episodes, plural, =1{1 episode} other{{episodes} episodes}}'**
+  String yearSplit(int movies, int episodes);
+
+  /// Over the most watched show
+  ///
+  /// In en, this message translates to:
+  /// **'Your show of the year'**
+  String get yearTopShow;
+
+  /// Episodes of the most watched show
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 episode} other{{count} episodes}}'**
+  String yearEpisodes(int count);
+
+  /// Over the most watched genre
+  ///
+  /// In en, this message translates to:
+  /// **'You lean toward'**
+  String get yearTopGenre;
+
+  /// Share of the most watched genre
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}% of what you watched'**
+  String yearShare(int percent);
+
+  /// Over the day with the most watching
+  ///
+  /// In en, this message translates to:
+  /// **'Your longest day'**
+  String get yearLongestDay;
+
+  /// The month with the most watching
+  ///
+  /// In en, this message translates to:
+  /// **'Your busiest month was {month}'**
+  String yearBusiestMonth(String month);
+
+  /// Switch in the appearance settings
+  ///
+  /// In en, this message translates to:
+  /// **'Arabic titles for movies and shows'**
+  String get arabicTitles;
+
+  /// Under the switch for Arabic titles
+  ///
+  /// In en, this message translates to:
+  /// **'Shows them by their Arabic names when there is one. Library names stay as they are.'**
+  String get arabicTitlesNote;
 }
 
 class _AppLocalizationsDelegate

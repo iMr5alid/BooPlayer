@@ -21276,41 +21276,9 @@
     "@exploreTitle": {
         "description": "Title of the screen for browsing and searching the library"
     },
-    "exploreAll": "All",
-    "@exploreAll": {
-        "description": "Chip that shows every genre"
-    },
-    "exploreEmpty": "Nothing here matches",
-    "@exploreEmpty": {
-        "description": "Shown when the picked chips and search leave no titles"
-    },
-    "exploreSortRecentlyAdded": "Recently added",
-    "@exploreSortRecentlyAdded": {
-        "description": "Sort option"
-    },
-    "exploreSortName": "Name",
-    "@exploreSortName": {
-        "description": "Sort option"
-    },
-    "exploreSortReleaseDate": "Release date",
-    "@exploreSortReleaseDate": {
-        "description": "Sort option"
-    },
-    "exploreSortRating": "Rating",
-    "@exploreSortRating": {
-        "description": "Sort option"
-    },
-    "exploreUnwatchedOnly": "Unwatched only",
-    "@exploreUnwatchedOnly": {
-        "description": "Filter that hides watched titles"
-    },
-    "exploreFavoritesOnly": "Favorites only",
-    "@exploreFavoritesOnly": {
-        "description": "Filter that keeps only favorites"
-    },
     "exploreSurpriseMe": "Surprise me",
     "@exploreSurpriseMe": {
-        "description": "Button that opens a random title from the ones shown"
+        "description": "Button that opens a random title the viewer has not watched"
     },
     "playbackFromTime": "from {time}",
     "@playbackFromTime": {
@@ -21324,5 +21292,437 @@
     "exploreSearchEverything": "Search everything, with people and episodes",
     "@exploreSearchEverything": {
         "description": "Button on the Explore screen that opens the full search with what was typed"
+    },
+    "playerCaptionSleep": "Sleep",
+    "@playerCaptionSleep": {
+        "description": "Sleep timer button in the player, a word short enough to stand under it"
+    },
+    "sleepEndOfEpisode": "When this episode ends",
+    "@sleepEndOfEpisode": {
+        "description": "Sleep timer choice in the video player that stops playback once the current episode is over"
+    },
+    "sleepEndOfVideo": "When it ends",
+    "@sleepEndOfVideo": {
+        "description": "Sleep timer choice in the video player that stops playback once the current film or video is over"
+    },
+    "sleepTimerStopped": "The sleep timer paused playback",
+    "@sleepTimerStopped": {
+        "description": "Short message in the video player after the sleep timer ran out and paused the video"
+    },
+    "subtitleFontPlayerTitle": "Subtitle font",
+    "@subtitleFontPlayerTitle": {
+        "description": "Row in the player's subtitle menu, and title of the strip it opens, for choosing the font subtitles are drawn in"
+    },
+    "subtitleFontArabicGroup": "Arabic",
+    "@subtitleFontArabicGroup": {
+        "description": "Heading over the subtitle fonts that draw Arabic letters"
+    },
+    "subtitleFontLatinGroup": "Latin letters only",
+    "@subtitleFontLatinGroup": {
+        "description": "Heading over the subtitle fonts that only change Latin letters and leave Arabic as it is"
+    },
+    "playerStallTitle": "This is loading slower than it plays",
+    "@playerStallTitle": {
+        "description": "Shown over a video that has kept the viewer waiting for half a minute, above the offer of a slightly lower quality"
+    },
+    "playerStallBody": "The file needs {rate}. A little less, and it carries on from the same spot.",
+    "@playerStallBody": {
+        "description": "Under playerStallTitle",
+        "placeholders": {
+            "rate": {
+                "type": "String",
+                "example": "84 Mbps"
+            }
+        }
+    },
+    "playerStallLower": "Lower to {rate}",
+    "@playerStallLower": {
+        "description": "Accepts the slightly lower quality offered under playerStallTitle",
+        "placeholders": {
+            "rate": {
+                "type": "String",
+                "example": "60 Mbps"
+            }
+        }
+    },
+    "playerStallKeep": "Keep as is",
+    "@playerStallKeep": {
+        "description": "Declines the lower quality offered under playerStallTitle"
+    },
+    "playerTroubleTitle": "The video didn't play",
+    "@playerTroubleTitle": {
+        "description": "Title of what the player shows when a video can't be opened"
+    },
+    "playerTroubleGeneric": "The player couldn't open this file.",
+    "@playerTroubleGeneric": {
+        "description": "Reason under playerTroubleTitle when nothing better is known"
+    },
+    "playerTroubleNothingCame": "Nothing arrived from the server in time. It may be busy, or the connection is slow.",
+    "@playerTroubleNothingCame": {
+        "description": "Reason under playerTroubleTitle when the stream opened but no picture came"
+    },
+    "playerTroubleServerRefused": "The server wouldn't send this file.",
+    "@playerTroubleServerRefused": {
+        "description": "Reason under playerTroubleTitle when the server refused the stream"
+    },
+    "playerTroubleLower": "Play it at {rate}",
+    "@playerTroubleLower": {
+        "description": "Opens the video that didn't play at a slightly lower quality, converted by the server",
+        "placeholders": {
+            "rate": {
+                "type": "String",
+                "example": "60 Mbps"
+            }
+        }
+    },
+    "playerTroubleOriginal": "Back to the original quality",
+    "@playerTroubleOriginal": {
+        "description": "Opens the video that didn't play with no quality limit"
+    },
+    "exploreTrending": "Trending now",
+    "@exploreTrending": {
+        "description": "Explore row: the ten most watched titles everywhere that this server has, numbered"
+    },
+    "exploreTrendingNote": "Updated every two days",
+    "@exploreTrendingNote": {
+        "description": "Under exploreTrending"
+    },
+    "exploreMovies": "Movies people are watching",
+    "@exploreMovies": {
+        "description": "Explore row of popular movies"
+    },
+    "exploreSeries": "Shows people are watching",
+    "@exploreSeries": {
+        "description": "Explore row of popular shows"
+    },
+    "exploreBecause": "Because you watched {title}",
+    "@exploreBecause": {
+        "description": "Explore row of titles close to one the viewer watched",
+        "placeholders": {
+            "title": {
+                "type": "String",
+                "example": "Dune"
+            }
+        }
+    },
+    "exploreBest": "Highest rated",
+    "@exploreBest": {
+        "description": "Explore row of the best rated titles"
+    },
+    "exploreNewHere": "Just added",
+    "@exploreNewHere": {
+        "description": "Explore row of the newest titles on the server"
+    },
+    "exploreNothingFound": "Nothing matches your search",
+    "@exploreNothingFound": {
+        "description": "Shown when a search on the Explore screen finds nothing"
+    },
+    "likeTitle": "Like",
+    "@likeTitle": {
+        "description": "Button that marks a title as liked"
+    },
+    "artworkChange": "Change poster",
+    "@artworkChange": {
+        "description": "Title of the sheet that lists other pictures for a title"
+    },
+    "artworkOnlyHere": "Only you will see the change",
+    "@artworkOnlyHere": {
+        "description": "Note under the title of the picture picker"
+    },
+    "artworkPoster": "Poster",
+    "@artworkPoster": {
+        "description": "Tab with upright posters"
+    },
+    "artworkBackdrop": "Background",
+    "@artworkBackdrop": {
+        "description": "Tab with wide backgrounds"
+    },
+    "artworkOriginal": "Original",
+    "@artworkOriginal": {
+        "description": "The picture the server has, first in the picker"
+    },
+    "artworkLoadFailed": "The pictures couldn't be loaded",
+    "@artworkLoadFailed": {
+        "description": "Shown when the picture sources can't be reached"
+    },
+    "artworkForEveryone": "Use for everyone",
+    "@artworkForEveryone": {
+        "description": "Administrator button that puts the picture on the server"
+    },
+    "artworkForEveryoneNote": "This replaces the picture on the server for everyone who uses it.",
+    "@artworkForEveryoneNote": {
+        "description": "Question before a picture is put on the server"
+    },
+    "artworkShared": "The picture is on the server now",
+    "@artworkShared": {
+        "description": "Shown once the picture was put on the server"
+    },
+    "artworkShareFailed": "The server didn't take the picture",
+    "@artworkShareFailed": {
+        "description": "Shown when the picture couldn't be put on the server"
+    },
+    "homeKindSeries": "Show",
+    "@homeKindSeries": {
+        "description": "What a single title is, beside its year"
+    },
+    "homeForYou": "Picked for you",
+    "@homeForYou": {
+        "description": "Home row"
+    },
+    "homeEveryDay": "Changes every day",
+    "@homeEveryDay": {
+        "description": "Small note beside the title of a row"
+    },
+    "homeAdded": "Recently added",
+    "@homeAdded": {
+        "description": "Home row"
+    },
+    "homeTopMovies": "Movies this week",
+    "@homeTopMovies": {
+        "description": "Home row, numbered"
+    },
+    "homeTopSeries": "Shows this week",
+    "@homeTopSeries": {
+        "description": "Home row, numbered"
+    },
+    "homePlatforms": "Platforms",
+    "@homePlatforms": {
+        "description": "Home row of streaming platforms"
+    },
+    "homeCollections": "Collections",
+    "@homeCollections": {
+        "description": "Home row of film series"
+    },
+    "homeGenreToday": "Genre of the day",
+    "@homeGenreToday": {
+        "description": "Name of a Home row in the list to arrange them"
+    },
+    "homePlatformToday": "Platform of the day",
+    "@homePlatformToday": {
+        "description": "Name of a Home row in the list to arrange them"
+    },
+    "homeLibraryRows": "A row for each library",
+    "@homeLibraryRows": {
+        "description": "Name of Home rows in the list to arrange them"
+    },
+    "homeLike": "Like {title}",
+    "@homeLike": {
+        "description": "Why a title was picked",
+        "placeholders": {
+            "title": {
+                "type": "String"
+            }
+        }
+    },
+    "homeTitles": "{count, plural, =1{1 title} other{{count} titles}}",
+    "@homeTitles": {
+        "description": "How many titles are behind a card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "homeCustomize": "Customize Home",
+    "@homeCustomize": {
+        "description": "Button that arranges the rows of Home"
+    },
+    "homeCustomizeNote": "Hold a row and drag it to move it",
+    "@homeCustomizeNote": {
+        "description": "Under the title of the list of Home rows"
+    },
+    "homeCustomizeReset": "Start over",
+    "@homeCustomizeReset": {
+        "description": "Puts the rows of Home back as they came"
+    },
+    "homeMyList": "My list",
+    "@homeMyList": {
+        "description": "Button that opens the titles the viewer saved"
+    },
+    "homeSwitch": "Go to a library",
+    "@homeSwitch": {
+        "description": "Arrow beside the logo that lists the libraries"
+    },
+    "calendarToday": "Today",
+    "@calendarToday": {
+        "description": "Name of today in the calendar"
+    },
+    "calendarTomorrow": "Tomorrow",
+    "@calendarTomorrow": {
+        "description": "Name of tomorrow in the calendar"
+    },
+    "calendarOutNow": "New episodes you haven't seen",
+    "@calendarOutNow": {
+        "description": "Group of episodes that are out"
+    },
+    "calendarNewSeason": "New season",
+    "@calendarNewSeason": {
+        "description": "Beside the first episode of a season"
+    },
+    "calendarReady": "Ready to play",
+    "@calendarReady": {
+        "description": "The episode is on the server"
+    },
+    "calendarNotHere": "Not in the library yet",
+    "@calendarNotHere": {
+        "description": "The episode is out but the server doesn't have it"
+    },
+    "calendarNothingThatDay": "Nothing on this day",
+    "@calendarNothingThatDay": {
+        "description": "A day without episodes"
+    },
+    "calendarAllDays": "Show every day",
+    "@calendarAllDays": {
+        "description": "Goes back from one day to all of them"
+    },
+    "calendarCaughtUp": "You haven't missed a thing",
+    "@calendarCaughtUp": {
+        "description": "Nothing new and nothing coming"
+    },
+    "calendarFollowNothing": "Shows you watch or add to your list turn up here with the dates of their next episodes",
+    "@calendarFollowNothing": {
+        "description": "Empty calendar"
+    },
+    "calendarFindShow": "Find a title",
+    "@calendarFindShow": {
+        "description": "Opens the search from the calendar"
+    },
+    "calendarComingSeasons": "Coming seasons",
+    "@calendarComingSeasons": {
+        "description": "Shows with a season that has no date yet"
+    },
+    "calendarNoDate": "no date yet",
+    "@calendarNoDate": {
+        "description": "A season without a date"
+    },
+    "runtimeHours": "{hours}h",
+    "@runtimeHours": {
+        "description": "Hours, shortened",
+        "placeholders": {
+            "hours": {
+                "type": "int"
+            }
+        }
+    },
+    "runtimeMinutes": "{minutes}m",
+    "@runtimeMinutes": {
+        "description": "Minutes, shortened",
+        "placeholders": {
+            "minutes": {
+                "type": "int"
+            }
+        }
+    },
+    "meTime": "Watch time",
+    "@meTime": {
+        "description": "Under the total time"
+    },
+    "meWatched": "Watched",
+    "@meWatched": {
+        "description": "Under the number of films and episodes watched"
+    },
+    "meTitles": "Titles",
+    "@meTitles": {
+        "description": "Under the number of titles watched"
+    },
+    "meYear": "Your {year}",
+    "@meYear": {
+        "description": "Card with the summary of a year",
+        "placeholders": {
+            "year": {
+                "type": "String"
+            }
+        }
+    },
+    "meWatchYear": "Watch your year",
+    "@meWatchYear": {
+        "description": "Opens the summary of the year"
+    },
+    "meTaste": "Your taste",
+    "@meTaste": {
+        "description": "Genres by how much they were watched"
+    },
+    "meComing": "Coming soon",
+    "@meComing": {
+        "description": "Next episodes of followed shows"
+    },
+    "meRecent": "Watched lately",
+    "@meRecent": {
+        "description": "The last titles watched"
+    },
+    "meLiked": "Liked",
+    "@meLiked": {
+        "description": "Titles the viewer liked"
+    },
+    "meLikedHint": "Press Like on any title's page and it shows up here",
+    "@meLikedHint": {
+        "description": "Nothing liked yet"
+    },
+    "yearTimeNote": "in front of the screen",
+    "@yearTimeNote": {
+        "description": "Under the hours of the year"
+    },
+    "yearWatched": "You watched",
+    "@yearWatched": {
+        "description": "Over the number of titles"
+    },
+    "yearSplit": "{movies, plural, =1{1 movie} other{{movies} movies}} · {episodes, plural, =1{1 episode} other{{episodes} episodes}}",
+    "@yearSplit": {
+        "description": "Films and episodes of the year",
+        "placeholders": {
+            "movies": {
+                "type": "int"
+            },
+            "episodes": {
+                "type": "int"
+            }
+        }
+    },
+    "yearTopShow": "Your show of the year",
+    "@yearTopShow": {
+        "description": "Over the most watched show"
+    },
+    "yearEpisodes": "{count, plural, =1{1 episode} other{{count} episodes}}",
+    "@yearEpisodes": {
+        "description": "Episodes of the most watched show",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "yearTopGenre": "You lean toward",
+    "@yearTopGenre": {
+        "description": "Over the most watched genre"
+    },
+    "yearShare": "{percent}% of what you watched",
+    "@yearShare": {
+        "description": "Share of the most watched genre",
+        "placeholders": {
+            "percent": {
+                "type": "int"
+            }
+        }
+    },
+    "yearLongestDay": "Your longest day",
+    "@yearLongestDay": {
+        "description": "Over the day with the most watching"
+    },
+    "yearBusiestMonth": "Your busiest month was {month}",
+    "@yearBusiestMonth": {
+        "description": "The month with the most watching",
+        "placeholders": {
+            "month": {
+                "type": "String"
+            }
+        }
+    },
+    "arabicTitles": "Arabic titles for movies and shows",
+    "@arabicTitles": {
+        "description": "Switch in the appearance settings"
+    },
+    "arabicTitlesNote": "Shows them by their Arabic names when there is one. Library names stay as they are.",
+    "@arabicTitlesNote": {
+        "description": "Under the switch for Arabic titles"
     }
 }

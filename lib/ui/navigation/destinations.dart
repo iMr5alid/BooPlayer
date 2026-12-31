@@ -85,6 +85,9 @@ class Destinations {
 
   /// Opens the user's calendar style. The month grid sits under it.
   static const calendar = '/calendar';
+
+  /// The viewer's own page: what they watched, liked and are waiting for.
+  static const me = '/me';
   static const calendarMonth = '/calendar/month';
 
   /// The notification history. A quiet hours summary push opens it.

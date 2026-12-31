@@ -7,6 +7,7 @@ import '../../util/focus/dpad_keys.dart';
 import '../../util/idiom/glass_capability.dart';
 import '../../util/platform_detection.dart';
 import '../theme/focus_foreground.dart';
+import 'amber/amber_surface.dart';
 import 'focus/glass_focus_halo.dart';
 import 'scroll_edge_arrows.dart';
 
@@ -403,8 +404,45 @@ class _SlidingPillTabsState extends State<SlidingPillTabs> {
     );
   }
 
+  /// This app's own look: bare words with a line under the picked one.
+  Widget _words() => Focus(
+    focusNode: _node,
+    onKeyEvent: _onKeyEvent,
+    child: Align(
+      alignment: widget.alignment == Alignment.centerLeft
+          ? AlignmentDirectional.centerStart
+          : widget.alignment,
+      heightFactor: 1,
+      child: SingleChildScrollView(
+        controller: _scroll,
+        scrollDirection: Axis.horizontal,
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          spacing: 4,
+          children: [
+            for (var i = 0; i < widget.labels.length; i++)
+              AmberChip(
+                key: _segmentKeys[i],
+                label: widget.labels[i],
+                selected: i == widget.selectedIndex,
+                onTap: () {
+                  final onSelectCurrent = widget.onSelectCurrent;
+                  if (i == widget.selectedIndex && onSelectCurrent != null) {
+                    onSelectCurrent();
+                  } else {
+                    widget.onChanged(i);
+                  }
+                },
+              ),
+          ],
+        ),
+      ),
+    ),
+  );
+
   @override
   Widget build(BuildContext context) {
+    if (amberTouch) return _words();
     final glass = GlassCapability.glassLookActive;
     final veilOnly =
         glass &&

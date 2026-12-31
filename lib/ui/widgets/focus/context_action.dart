@@ -32,6 +32,8 @@ import '../add_to_playlist_dialog.dart';
 import '../remove_from_collection_dialog.dart';
 import '../remove_from_playlist_dialog.dart';
 import '../adaptive/adaptive_dialog.dart';
+import '../amber/amber_surface.dart';
+import '../amber/artwork_sheet.dart';
 import '../change_artwork_dialog.dart';
 import '../identify_dialog.dart';
 import '../merged_copy_picker.dart';
@@ -227,6 +229,10 @@ Future<void> _changeEveryCopy(
     ),
   );
 }
+
+/// Puts [item] on the viewer's list, or takes it off.
+Future<void> toggleFavorite(BuildContext context, AggregatedItem item) =>
+    _changeEveryCopy(context, item, favorite: !item.isFavorite);
 
 List<ItemContextAction> contextActionsFor(
   BuildContext context,
@@ -594,7 +600,16 @@ List<ItemContextAction> contextActionsFor(
           type == 'Network') &&
       isAdminUser;
 
-  if (canChangeArtwork) {
+  if (amberTouch && canPickArtwork(item)) {
+    actions.add(ItemContextAction(
+      icon: Icons.photo_library_outlined,
+      label: l10n.artworkChange,
+      onSelect: () async {
+        if (!context.mounted) return;
+        await showArtworkSheet(context, item);
+      },
+    ));
+  } else if (canChangeArtwork) {
     actions.add(ItemContextAction(
       icon: Icons.image_outlined,
       label: l10n.changeArtwork,

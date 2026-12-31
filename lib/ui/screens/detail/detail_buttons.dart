@@ -13,6 +13,7 @@ import '../../../syncplay/syncplay_manager.dart';
 import '../../../watch_party/silo_watch_party_manager.dart';
 import '../../../util/platform_detection.dart';
 import '../../../util/signed_in_server_features.dart';
+import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/live_tv/incomplete_recording.dart';
 
 /// The details screen action buttons a user can arrange. Play is absent on
@@ -36,9 +37,15 @@ enum DetailButton {
   trailer('trailer'),
   watchWithGroup('watchWithGroup'),
   watched('watched'),
+  // Only this app's own page draws it. Emby has nowhere to keep it, so the
+  // app does.
+  like('like'),
   favorite('favorite'),
   personalRating('personalRating'),
   playlist('playlist'),
+  // On this app's own page, for everyone. An administrator of another look
+  // finds it among the admin's.
+  artwork('artwork'),
   download('download'),
   deleteFiles('deleteFiles'),
   goToSeries('goToSeries'),
@@ -98,8 +105,31 @@ enum DetailButton {
         _recordingOwnersSupported && canManageLiveTv(),
       // Not when no signed-in server has playlists (all Silo, say).
       DetailButton.playlist => playlistsOnAnySignedInServer(),
+      DetailButton.like || DetailButton.artwork => amberTouch,
       _ => true,
     };
+  }
+
+  /// The order this app's own page starts from: what's done with every title
+  /// first, and the rest behind More.
+  static List<DetailButton> get ownOrder {
+    const first = [
+      DetailButton.watched,
+      DetailButton.like,
+      DetailButton.favorite,
+      DetailButton.download,
+      DetailButton.deleteFiles,
+      DetailButton.playlist,
+      DetailButton.artwork,
+      DetailButton.version,
+      DetailButton.restart,
+      DetailButton.trailer,
+    ];
+    return [
+      ...first,
+      for (final button in values)
+        if (!first.contains(button)) button,
+    ];
   }
 
   /// The only buttons Kids Mode offers, alongside Play.
@@ -180,9 +210,11 @@ enum DetailButton {
     DetailButton.trailer => Icons.movie_outlined,
     DetailButton.watchWithGroup => Icons.groups_rounded,
     DetailButton.watched => Icons.check_circle_outline,
+    DetailButton.like => Icons.thumb_up_alt_outlined,
     DetailButton.favorite => Icons.favorite_border,
     DetailButton.personalRating => Icons.star_outline,
     DetailButton.playlist => Icons.playlist_add,
+    DetailButton.artwork => Icons.photo_library_outlined,
     DetailButton.download => Icons.download_for_offline,
     DetailButton.deleteFiles => Icons.delete_outline,
     DetailButton.goToSeries => Icons.tv,
@@ -206,9 +238,11 @@ enum DetailButton {
     DetailButton.trailer => l10n.trailer,
     DetailButton.watchWithGroup => l10n.watchWithGroup,
     DetailButton.watched => l10n.watched,
+    DetailButton.like => l10n.likeTitle,
     DetailButton.favorite => l10n.favorite,
     DetailButton.personalRating => l10n.rate,
     DetailButton.playlist => l10n.addToPlaylist,
+    DetailButton.artwork => l10n.artworkChange,
     DetailButton.download => l10n.download,
     DetailButton.deleteFiles => l10n.deleteDownloadedFiles,
     DetailButton.goToSeries => l10n.goToSeries,

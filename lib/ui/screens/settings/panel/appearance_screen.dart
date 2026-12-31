@@ -166,6 +166,10 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                 ],
               ),
               _SectionHeader(l10n.display),
+              if (AppScope.current.ownInterface)
+                adaptiveListSection(
+                  children: const [_ArabicTitlesTile()],
+                ),
               if (!PlatformDetection.useMobileUi)
                 adaptiveListSection(
                   children: [
@@ -342,3 +346,35 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
 bool get _posterLabelsAvailable =>
     GetIt.instance.isRegistered<PosterBadgeRepository>() &&
     GetIt.instance<PosterBadgeRepository>().available.value == true;
+
+/// Whether films and shows go by their Arabic names.
+class _ArabicTitlesTile extends StatelessWidget {
+  const _ArabicTitlesTile();
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return ListenableBuilder(
+      listenable: WorkTitles.instance,
+      builder: (context, _) => TvFocusHighlight(
+        builder: (context, focused) => SwitchListTile.adaptive(
+          secondary: buildSettingsLeadingIconShell(
+            context,
+            icon: const Icon(Icons.translate_rounded),
+            focused: focused,
+            iconColor:
+                Theme.of(context).iconTheme.color ?? AppColorScheme.onSurface,
+          ),
+          title: Text(l10n.arabicTitles),
+          subtitle: Text(l10n.arabicTitlesNote),
+          contentPadding: const EdgeInsets.symmetric(
+            horizontal: 16,
+            vertical: 4,
+          ),
+          value: WorkTitles.instance.arabic,
+          onChanged: (on) => unawaited(WorkTitles.instance.setArabic(on)),
+        ),
+      ),
+    );
+  }
+}

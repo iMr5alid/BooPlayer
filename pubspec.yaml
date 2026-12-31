@@ -319,6 +319,8 @@ flutter:
     # Phosphor Icons duotone/fill set for BooPlayer (MIT, license beside them).
     - assets/icons/phosphor/
     - assets/fonts/
+    # A font that only goes into builds. See the README beside it.
+    - assets/brand_fonts/
     - assets/subtitle_fonts/
     - assets/licenses/cores/
     - assets/reader/

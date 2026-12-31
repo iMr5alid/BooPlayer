@@ -1,9 +1,12 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
 import 'focus_theme.dart';
 import '../../../util/focus/dpad_keys.dart';
 import '../../mixins/focus_state_mixin.dart';
+import '../amber/amber_surface.dart';
 
 enum ToolbarButtonVariant {
   /// Background fills white when focused; icon inverts to black.
@@ -56,7 +59,19 @@ class _FocusableToolbarButtonState extends State<FocusableToolbarButton>
   Widget build(BuildContext context) {
     final focusColor = widget.accentColor ?? this.focusColor;
 
-    Widget content = AnimatedContainer(
+    // This app's own look is the icon alone, as large as a finger needs. A
+    // page often opens with one of these focused, which a touch screen has no
+    // reason to show.
+    Widget content = amberTouch
+        ? SizedBox.square(
+            dimension: math.max(widget.size, 44),
+            child: Icon(
+              widget.icon,
+              size: math.max(widget.iconSize, 24),
+              color: AppColorScheme.onSurface.withValues(alpha: 0.9),
+            ),
+          )
+        : AnimatedContainer(
       duration: const Duration(milliseconds: 150),
       width: widget.size,
       height: widget.size,

@@ -10,6 +10,7 @@ import '../../../preference/button_layout.dart';
 import '../../../preference/preference_constants.dart';
 import '../../../preference/user_preferences.dart';
 import '../../../util/platform_detection.dart';
+import '../../widgets/amber/amber_surface.dart';
 
 /// The buttons around the playback controls, the ones a user can switch off.
 /// Play, pause, seek and track skip are absent on purpose, the player always
@@ -38,7 +39,8 @@ enum OsdButton {
   info('info'),
   pictureInPicture('pictureInPicture'),
   fullscreen('fullscreen'),
-  floatOnTop('floatOnTop');
+  floatOnTop('floatOnTop'),
+  sleepTimer('sleepTimer');
 
   const OsdButton(this.id);
 
@@ -48,6 +50,8 @@ enum OsdButton {
   /// never gets drawn here isn't worth offering a switch for.
   bool get isOffered => switch (this) {
     OsdButton.castControls => false,
+    // Only this app's own controls draw it.
+    OsdButton.sleepTimer => amberTouch,
     OsdButton.syncPlay => AppScope.current.watchParties,
     OsdButton.cast => !PlatformDetection.isTV,
     OsdButton.volume => PlatformDetection.useDesktopUi,
@@ -81,6 +85,7 @@ enum OsdButton {
     OsdButton.pictureInPicture => Icons.picture_in_picture_alt_rounded,
     OsdButton.fullscreen => Icons.fullscreen_rounded,
     OsdButton.floatOnTop => Icons.push_pin_outlined,
+    OsdButton.sleepTimer => Icons.bedtime_outlined,
   };
 
   String label(AppLocalizations l10n) => switch (this) {
@@ -103,6 +108,7 @@ enum OsdButton {
     OsdButton.pictureInPicture => l10n.playerTooltipPictureInPicture,
     OsdButton.fullscreen => l10n.fullscreen,
     OsdButton.floatOnTop => l10n.playerTooltipFloatOnTop,
+    OsdButton.sleepTimer => l10n.audiobookSleepTimer,
   };
 }
 

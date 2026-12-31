@@ -300,6 +300,27 @@ void main() {
     }
   });
 
+  test('reopening plays from the same spot, with the limit asked for', () async {
+    await startPlayback();
+    // The wait ended with the viewer pausing, then taking a lower quality.
+    await manager.pause();
+    await manager.reopenCurrent(limitMbps: 60);
+    expect(resolver.calls, 2);
+    expect(manager.maxBitrateOverrideMbps, 60);
+    expect(manager.lastStartPosition, const Duration(seconds: 90));
+    expect(backend.autoPlayValues.last, isTrue);
+    expect(manager.viewerPaused, isFalse);
+
+    // Trying again leaves the limit as it is.
+    await manager.reopenCurrent();
+    expect(manager.maxBitrateOverrideMbps, 60);
+    expect(manager.lastStartPosition, const Duration(seconds: 90));
+
+    await manager.reopenCurrent(dropLimit: true);
+    expect(manager.maxBitrateOverrideMbps, isNull);
+    expect(resolver.calls, 4);
+  });
+
   test('a background stop drops the stream changes made before it', () async {
     await startPlayback();
     final gate = backend.stopGate = Completer<void>();

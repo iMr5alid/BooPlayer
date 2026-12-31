@@ -7,13 +7,16 @@ enum SleepTimerMode {
   off,
   duration,
   endOfChapter,
+
+  /// The video on screen plays out and nothing follows it.
+  endOfVideo,
 }
 
-/// Coordinates an audiobook sleep timer: countdown, end-of-chapter watch,
-/// and the final pause.
+/// Coordinates the sleep timer of audiobooks and videos: countdown,
+/// end-of-chapter watch, and the final pause.
 ///
 /// Lives as a singleton via GetIt so the same timer survives navigation in and
-/// out of the audiobook player.
+/// out of the player.
 class SleepTimerController extends ChangeNotifier {
   SleepTimerController(this._manager);
 
@@ -84,6 +87,15 @@ class SleepTimerController extends ChangeNotifier {
       _remaining = next < Duration.zero ? Duration.zero : next;
       notifyListeners();
     });
+    notifyListeners();
+  }
+
+  /// Stops after the video on screen. The player does the stopping, by not
+  /// moving on to the next one, so this only remembers the choice until then.
+  void startEndOfVideo() {
+    cancel();
+    _mode = SleepTimerMode.endOfVideo;
+    _queueSub = _manager.queueService.queueChangedStream.listen((_) => cancel());
     notifyListeners();
   }
 

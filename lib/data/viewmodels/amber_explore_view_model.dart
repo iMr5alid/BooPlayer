@@ -3,42 +3,48 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:server_core/server_core.dart';
 
+import '../../booplayer/trending_titles.dart';
 import '../models/aggregated_item.dart';
+import '../services/amber_catalog.dart';
 import '../services/user_data_sync.dart';
-import '../utils/blocked_ratings.dart';
 
-enum ExploreKind {
-  movies('Movie'),
-  series('Series');
+/// The rows of the Explore screen, in the order they're shown.
+enum ExploreShelfKind {
+  /// Films and shows together, numbered.
+  trending,
+  movies,
+  series,
 
-  const ExploreKind(this.itemType);
-
-  final String itemType;
+  /// Close to the title in [ExploreShelf.subject].
+  becauseYouWatched,
+  best,
+  newHere,
 }
 
-enum ExploreSort {
-  recentlyAdded('DateCreated,SortName', 'Descending'),
-  name('SortName', 'Ascending'),
-  releaseDate('PremiereDate,ProductionYear,SortName', 'Descending'),
-  rating('CommunityRating,SortName', 'Descending');
+class ExploreShelf {
+  final ExploreShelfKind kind;
+  final List<AggregatedItem> items;
 
-  const ExploreSort(this.sortBy, this.sortOrder);
+  /// The title the row is built around, when it's built around one.
+  final AggregatedItem? subject;
 
-  final String sortBy;
-  final String sortOrder;
+  const ExploreShelf(this.kind, this.items, {this.subject});
 }
 
-/// What the Explore screen shows: one kind of title from every library on the
-/// active server, narrowed by a genre, a search and a couple of filters.
+/// What the Explore screen shows: ready rows of what people are watching now,
+/// kept to titles on the active server, and a search over all of it. Nothing
+/// has to be picked first.
 class AmberExploreViewModel extends ChangeNotifier {
   AmberExploreViewModel(
     this._client, {
+    TrendingTitles? trending,
     this.searchDelay = const Duration(milliseconds: 350),
-  }) {
+  }) : _catalog = AmberCatalog(_client, trending: trending) {
     userDataSync.addListener(_onUserDataChanged);
   }
 
   final MediaServerClient _client;
+  final AmberCatalog _catalog;
 
   /// How long typing has to pause before the server is asked.
   final Duration searchDelay;
@@ -46,32 +52,23 @@ class AmberExploreViewModel extends ChangeNotifier {
   @visibleForTesting
   static const pageSize = 60;
 
-  static const _fields =
-      'Genres,ProductionYear,ProviderIds,OfficialRating,RecursiveItemCount,'
-      'RunTimeTicks,UserData';
+  static const _shelfSize = 20;
+  static const _trendingSize = 10;
 
-  ExploreKind _kind = ExploreKind.movies;
-  ExploreSort _sort = ExploreSort.recentlyAdded;
-  String? _genre;
-  String _query = '';
-  bool _unwatchedOnly = false;
-  bool _favoritesOnly = false;
+  /// A row with fewer than this says nothing.
+  static const _fewest = 3;
 
-  ExploreKind get kind => _kind;
-  ExploreSort get sort => _sort;
+  final Map<ExploreShelfKind, ExploreShelf> _shelves = {};
 
-  /// The picked genre's name, or null for all of them.
-  String? get genre => _genre;
-  String get query => _query;
-  bool get unwatchedOnly => _unwatchedOnly;
-  bool get favoritesOnly => _favoritesOnly;
-  bool get filtered => _unwatchedOnly || _favoritesOnly;
+  /// The rows with something in them.
+  List<ExploreShelf> get shelves => [
+    for (final kind in ExploreShelfKind.values) ?_shelves[kind],
+  ];
 
-  List<AggregatedItem> _items = const [];
-  List<AggregatedItem> get items => _items;
-
-  final Map<ExploreKind, List<String>> _genres = {};
-  List<String> get genres => _genres[_kind] ?? const [];
+  /// The title at the top: the most watched one with a wide picture.
+  AggregatedItem? get lead => _shelves[ExploreShelfKind.trending]?.items
+      .where((item) => item.backdropImageTags.isNotEmpty)
+      .firstOrNull;
 
   bool _loading = false;
   bool get isLoading => _loading;
@@ -81,54 +78,164 @@ class AmberExploreViewModel extends ChangeNotifier {
   /// The last load didn't get through, with nothing to show for it.
   bool get failed => _failed;
 
+  String _query = '';
+  String get query => _query;
+
+  List<AggregatedItem> _results = const [];
+
+  /// What the search found.
+  List<AggregatedItem> get results => _results;
+
+  bool _searching = false;
+  bool get isSearching => _searching;
+
   // How far into the server's list has been read, which blocked titles
-  // dropping out would put ahead of [items].
+  // dropping out would put ahead of [results].
   int _read = 0;
   bool _more = false;
   bool get hasMore => _more;
 
-  /// Bumped by every change of what's asked for, so an answer to the last
-  /// question can't land on this one.
-  int _generation = 0;
+  /// Bumped by every load and every search, so an old answer can't land on a
+  /// new question.
+  int _load = 0;
+  int _search = 0;
   Timer? _typing;
   bool _disposed = false;
 
   ImageApi get imageApi => _client.imageApi;
 
-  Future<void> load() => Future.wait([_reload(), _loadGenres()]);
+  Future<void> load({bool refresh = false}) async {
+    final load = ++_load;
+    _loading = true;
+    _failed = false;
+    _notify();
+    var reached = false;
 
-  Future<void> refresh() {
-    _genres.remove(_kind);
-    return load();
-  }
-
-  void setKind(ExploreKind kind) {
-    if (kind == _kind) return;
-    _kind = kind;
-    // Shows and films don't share every genre.
-    _genre = null;
-    unawaited(load());
-  }
-
-  void setGenre(String? genre) {
-    if (genre == _genre) return;
-    _genre = genre;
-    unawaited(_reload());
-  }
-
-  void setSort(ExploreSort sort) {
-    if (sort == _sort) return;
-    _sort = sort;
-    unawaited(_reload());
-  }
-
-  void setFilters({required bool unwatchedOnly, required bool favoritesOnly}) {
-    if (unwatchedOnly == _unwatchedOnly && favoritesOnly == _favoritesOnly) {
-      return;
+    Future<void> shelf(
+      Iterable<ExploreShelfKind> kinds,
+      Future<List<ExploreShelf>> Function() build,
+    ) async {
+      List<ExploreShelf> built;
+      try {
+        built = await build();
+        reached = true;
+      } catch (error) {
+        debugPrint('[Explore] ${kinds.first.name} did not load: $error');
+        // What's on the screen is better than a gap.
+        return;
+      }
+      if (_disposed || load != _load) return;
+      for (final kind in kinds) {
+        _shelves.remove(kind);
+      }
+      for (final shelf in built) {
+        if (shelf.items.length >= _fewest) _shelves[shelf.kind] = shelf;
+      }
+      _notify();
     }
-    _unwatchedOnly = unwatchedOnly;
-    _favoritesOnly = favoritesOnly;
-    unawaited(_reload());
+
+    await Future.wait([
+      shelf(const [
+        ExploreShelfKind.trending,
+        ExploreShelfKind.movies,
+        ExploreShelfKind.series,
+      ], () => _popular(refresh)),
+      shelf(const [ExploreShelfKind.best], () => _best(refresh)),
+      shelf(const [
+        ExploreShelfKind.becauseYouWatched,
+      ], _becauseYouWatched),
+      shelf(const [ExploreShelfKind.newHere], _newHere),
+    ]);
+    if (_disposed || load != _load) return;
+    _loading = false;
+    _failed = !reached && _shelves.isEmpty;
+    _notify();
+  }
+
+  Future<void> refresh() => load(refresh: true);
+
+  Future<List<ExploreShelf>> _popular(bool refresh) async {
+    final (movies, series) = await (
+      _catalog.trending(TrendingList.movies, refresh: refresh),
+      _catalog.trending(TrendingList.series, refresh: refresh),
+    ).wait;
+    return [
+      ExploreShelf(
+        ExploreShelfKind.trending,
+        takingTurns([movies, series]).take(_trendingSize).toList(),
+      ),
+      // The first few are up in the numbered row already.
+      ExploreShelf(
+        ExploreShelfKind.movies,
+        movies.skip(_trendingSize ~/ 2).take(_shelfSize).toList(),
+      ),
+      ExploreShelf(
+        ExploreShelfKind.series,
+        series.skip(_trendingSize ~/ 2).take(_shelfSize).toList(),
+      ),
+    ];
+  }
+
+  Future<List<ExploreShelf>> _best(bool refresh) async {
+    final (movies, series) = await (
+      _catalog.trending(TrendingList.bestMovies, refresh: refresh),
+      _catalog.trending(TrendingList.bestSeries, refresh: refresh),
+    ).wait;
+    return [
+      ExploreShelf(
+        ExploreShelfKind.best,
+        takingTurns([movies, series]).take(_shelfSize).toList(),
+      ),
+    ];
+  }
+
+  Future<List<ExploreShelf>> _becauseYouWatched() async {
+    final watched = await _catalog.ask(
+      sortBy: 'DatePlayed',
+      filters: const ['IsPlayed'],
+      limit: 1,
+    );
+    final subject = watched.firstOrNull;
+    if (subject == null) return const [];
+    final similar = await _catalog.similarTo(
+      subject.id,
+      limit: _shelfSize * 2,
+    );
+    return [
+      ExploreShelf(
+        ExploreShelfKind.becauseYouWatched,
+        [
+          for (final item in similar)
+            if (!item.isPlayed && item.id != subject.id) item,
+        ].take(_shelfSize).toList(),
+        subject: subject,
+      ),
+    ];
+  }
+
+  Future<List<ExploreShelf>> _newHere() async => [
+    ExploreShelf(
+      ExploreShelfKind.newHere,
+      await _catalog.ask(
+          sortBy: 'DateCreated,SortName',
+        limit: _shelfSize,
+      ),
+    ),
+  ];
+
+  /// Something not watched yet, for someone who can't decide.
+  Future<AggregatedItem?> surprise() async {
+    try {
+      final found = await _catalog.ask(
+          sortBy: 'Random',
+        filters: const ['IsUnplayed'],
+        limit: 5,
+      );
+      return found.firstOrNull;
+    } catch (error) {
+      debugPrint('[Explore] Nothing to surprise with: $error');
+      return null;
+    }
   }
 
   void setQuery(String text, {bool now = false}) {
@@ -136,52 +243,41 @@ class AmberExploreViewModel extends ChangeNotifier {
     _typing?.cancel();
     if (query == _query) return;
     if (now || query.isEmpty) {
-      _query = query;
-      unawaited(_reload());
+      _startSearch(query);
       return;
     }
-    _typing = Timer(searchDelay, () {
-      _query = query;
-      unawaited(_reload());
-    });
+    _typing = Timer(searchDelay, () => _startSearch(query));
   }
 
-  Future<void> _reload() async {
-    final generation = ++_generation;
-    _loading = true;
-    _failed = false;
-    _items = const [];
+  void _startSearch(String query) {
+    final search = ++_search;
+    _query = query;
+    _results = const [];
     _read = 0;
     _more = false;
+    _searching = query.isNotEmpty;
     _notify();
-    await _loadPage(generation);
+    if (query.isNotEmpty) unawaited(_loadResults(search));
   }
 
   Future<void> loadMore() async {
-    if (_loading || !_more) return;
-    _loading = true;
+    if (_searching || !_more) return;
+    _searching = true;
     _notify();
-    await _loadPage(_generation);
+    await _loadResults(_search);
   }
 
-  Future<void> _loadPage(int generation) async {
+  Future<void> _loadResults(int search) async {
     try {
       final response = await _client.itemsApi.getItems(
-        includeItemTypes: [_kind.itemType],
+        includeItemTypes: const ['Movie', 'Series'],
         recursive: true,
-        searchTerm: _query.isEmpty ? null : _query,
-        genres: _genre == null ? null : [_genre!],
-        sortBy: _sort.sortBy,
-        sortOrder: _sort.sortOrder,
-        filters: [
-          if (_unwatchedOnly) 'IsUnplayed',
-          if (_favoritesOnly) 'IsFavorite',
-        ],
-        fields: _fields,
+        searchTerm: _query,
+        fields: AmberCatalog.fields,
         startIndex: _read,
         limit: pageSize,
       );
-      if (_disposed || generation != _generation) return;
+      if (_disposed || search != _search) return;
       final raw = response['Items'] as List? ?? const [];
       _read += raw.length;
       final total = response['TotalRecordCount'] as int?;
@@ -190,61 +286,35 @@ class AmberExploreViewModel extends ChangeNotifier {
           (total != null && total > 0
               ? _read < total
               : raw.length >= pageSize);
-      final seen = {for (final item in _items) item.id};
-      final page = [
-        for (final entry in raw)
-          if (entry is Map)
-            AggregatedItem(
-              id: entry['Id']?.toString() ?? '',
-              serverId: entry['ServerId']?.toString() ?? '',
-              rawData: Map<String, dynamic>.from(entry),
-            ),
-      ];
-      _items = userDataSync.applyAll([
-        ..._items,
-        for (final item in withoutBlockedItems(page))
+      final seen = {for (final item in _results) item.id};
+      _results = [
+        ..._results,
+        for (final item in _catalog.parse(response))
           if (seen.add(item.id)) item,
-      ]);
-    } catch (error) {
-      if (_disposed || generation != _generation) return;
-      debugPrint('[Explore] Could not load titles: $error');
-      _more = false;
-      _failed = _items.isEmpty;
-    }
-    _loading = false;
-    _notify();
-  }
-
-  Future<void> _loadGenres() async {
-    final kind = _kind;
-    if (_genres.containsKey(kind)) return;
-    try {
-      final response = await _client.itemsApi.getGenres(
-        sortBy: 'SortName',
-        sortOrder: 'Ascending',
-        recursive: true,
-        includeItemTypes: [kind.itemType],
-      );
-      if (_disposed) return;
-      _genres[kind] = [
-        for (final entry in response['Items'] as List? ?? const [])
-          if (entry is Map)
-            if (entry['Name']?.toString().trim() case final name?
-                when name.isNotEmpty)
-              name,
       ];
-      _notify();
     } catch (error) {
-      // The rest of the screen works without them.
-      debugPrint('[Explore] Could not load genres: $error');
+      if (_disposed || search != _search) return;
+      debugPrint('[Explore] Search did not get through: $error');
+      _more = false;
     }
+    _searching = false;
+    _notify();
   }
 
   void _onUserDataChanged() {
-    final patched = userDataSync.applyAll(_items);
-    if (identical(patched, _items)) return;
-    _items = patched;
-    _notify();
+    var changed = false;
+    for (final MapEntry(:key, value: shelf) in _shelves.entries.toList()) {
+      final patched = userDataSync.applyAll(shelf.items);
+      if (identical(patched, shelf.items)) continue;
+      _shelves[key] = ExploreShelf(key, patched, subject: shelf.subject);
+      changed = true;
+    }
+    final results = userDataSync.applyAll(_results);
+    if (!identical(results, _results)) {
+      _results = results;
+      changed = true;
+    }
+    if (changed) _notify();
   }
 
   void _notify() {

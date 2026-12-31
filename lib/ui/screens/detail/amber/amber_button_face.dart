@@ -3,6 +3,7 @@ import 'package:moonfin_design/moonfin_design.dart';
 
 import '../../../../l10n/app_localizations.dart';
 import '../../../widgets/adaptive/sf_symbol.dart';
+import '../../../widgets/amber/amber_marks.dart';
 import '../../../widgets/amber/amber_surface.dart';
 
 /// How far the title behind the Play pill has been watched, and the line
@@ -107,12 +108,14 @@ class AmberButtonFace extends StatelessWidget {
   static const double _tileHeight = 58;
 
   Color get _idleColor => isActive
-      ? (activeColor ?? AppColorScheme.accent)
+      // One color for everything that's on, whatever the other looks give it.
+      ? (_markKind == null ? activeColor : null) ?? AppColorScheme.accent
       : AppColorScheme.onBackground;
 
   @override
-  Widget build(BuildContext context) =>
-      isPrimary ? _play(context) : _secondary(context);
+  Widget build(BuildContext context) => AmberPressable(
+    child: isPrimary ? _play(context) : _secondary(context),
+  );
 
   Widget _play(BuildContext context) {
     final progress = AmberActionsScope.maybeOf(context)?.progress;
@@ -222,13 +225,17 @@ class AmberButtonFace extends StatelessWidget {
     );
   }
 
+  /// The buttons that turn something on and off move as they do.
+  AmberMarkKind? get _markKind => switch (icon) {
+    Icons.favorite => AmberMarkKind.list,
+    Icons.thumb_up => AmberMarkKind.like,
+    Icons.check_circle || Icons.check_circle_outline => AmberMarkKind.watched,
+    _ => null,
+  };
+
   /// The same mark drawn in outline until it's on, so an idle row stays light.
   IconData get _lineIcon => switch (icon) {
-    Icons.favorite when !isActive => Icons.favorite_border_rounded,
-    Icons.favorite => Icons.favorite_rounded,
-    Icons.check_circle_outline => Icons.check_circle_outline_rounded,
-    Icons.check_circle => Icons.check_circle_rounded,
-    Icons.playlist_add => Icons.add_rounded,
+    Icons.playlist_add => Icons.playlist_add_rounded,
     Icons.download_for_offline => Icons.file_download_outlined,
     Icons.more_horiz || null => Icons.more_horiz_rounded,
     final other => other,
@@ -249,9 +256,17 @@ class AmberButtonFace extends StatelessWidget {
   Widget _secondary(BuildContext context) {
     final color = focused ? AppColorScheme.background : _idleColor;
     final size = (compact ? 27.0 : 24.0) * scale;
-    final mark =
+    final mark = switch (_markKind) {
+      final kind? => AmberMark(
+        kind: kind,
+        active: isActive,
+        color: color,
+        size: size,
+      ),
+      null =>
         iconBuilder?.call(size * (compact ? 1.2 : 1.4), color) ??
-        AdaptiveIcon(_lineIcon, color: color, size: size);
+            AdaptiveIcon(_lineIcon, color: color, size: size),
+    };
     final on = AppColorScheme.onBackground;
 
     if (compact) {

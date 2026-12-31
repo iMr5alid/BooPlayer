@@ -3208,9 +3208,7 @@ class UserPreferences extends ChangeNotifier {
 
   static final playbackTimeBelowCenter = EnumPreference(
     key: 'playback_time_below_center',
-    defaultValue: AppScope.current.ownInterface
-        ? PlaybackTimeSlot.endsAt
-        : PlaybackTimeSlot.none,
+    defaultValue: PlaybackTimeSlot.none,
     values: PlaybackTimeSlot.values,
   );
 
@@ -3670,7 +3668,8 @@ class UserPreferences extends ChangeNotifier {
 
   static final skipForwardLength = Preference(
     key: 'skipForwardLength',
-    defaultValue: 30000,
+    // The same as back in this app's own player.
+    defaultValue: AppScope.current.ownInterface ? 10000 : 30000,
   );
 
   static final appleTvClickpadSeekMode = EnumPreference(

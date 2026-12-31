@@ -3,12 +3,12 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:moonfin_design/moonfin_design.dart';
-import 'package:server_core/server_core.dart' show ImageApi;
+import 'package:server_core/server_core.dart' show ImageApi, PictureChoice;
 
+import '../../../booplayer/artwork_choices.dart';
 import '../../../data/models/aggregated_item.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../util/item_watch_state.dart';
-import '../../../util/playback_time_label.dart';
 import '../../navigation/destinations.dart';
 import '../bidi_text.dart';
 import '../focus/context_menu_sheet.dart';
@@ -19,6 +19,10 @@ import '../offline_aware_image.dart';
 /// The upright picture for [item]: its poster, or its show's for a season or
 /// an episode.
 String? amberPosterUrl(AggregatedItem item, ImageApi api, {int width = 400}) {
+  // One that was picked shows even where the server has none.
+  if (PictureChoice.of(item.id, 'Primary', width) case final picked?) {
+    return picked;
+  }
   final showId = item.seriesId;
   final showTag = item.seriesPrimaryImageTag;
   if (item.type == 'Episode' && showId != null && showTag != null) {
@@ -36,6 +40,9 @@ String? amberPosterUrl(AggregatedItem item, ImageApi api, {int width = 400}) {
 
 /// The backdrop for [item], or its show's.
 String? amberBackdropUrl(AggregatedItem item, ImageApi api, {int width = 800}) {
+  if (PictureChoice.of(item.id, 'Backdrop', width) case final picked?) {
+    return picked;
+  }
   if (item.backdropImageTags.isNotEmpty) {
     return api.getBackdropImageUrl(
       item.id,
@@ -56,6 +63,9 @@ String? amberBackdropUrl(AggregatedItem item, ImageApi api, {int width = 800}) {
 
 /// The logo for [item], or its show's.
 String? amberLogoUrl(AggregatedItem item, ImageApi api, {int width = 600}) {
+  if (PictureChoice.of(item.id, 'Logo', width) case final picked?) {
+    return picked;
+  }
   if (item.logoImageTag case final tag?) {
     return api.getLogoImageUrl(item.id, maxWidth: width, tag: tag);
   }
@@ -100,6 +110,37 @@ void openAmberItem(BuildContext context, AggregatedItem item) {
   );
 }
 
+/// A length of time in short, such as "1h 25m", in the app's language.
+String amberRuntime(AppLocalizations l10n, Duration time) {
+  final hours = time.inHours;
+  final minutes = time.inMinutes.remainder(60);
+  final words = [
+    if (hours > 0) l10n.runtimeHours(hours),
+    if (minutes > 0 || hours == 0) l10n.runtimeMinutes(minutes),
+  ].join(' ');
+  // Kept together, or its numbers wander off in a line that reads the other
+  // way.
+  return '\u2068$words\u2069';
+}
+
+/// A title's poster by itself, for a page that writes its own words under it.
+class AmberPosterArt extends StatelessWidget {
+  final AggregatedItem item;
+  final ImageApi imageApi;
+
+  const AmberPosterArt({super.key, required this.item, required this.imageApi});
+
+  @override
+  Widget build(BuildContext context) => _AmberCardArt(
+    imageUrl: amberPosterUrl(item, imageApi),
+    title: item.name,
+    aspectRatio: 2 / 3,
+    sourceAspectRatio: 2 / 3,
+    onTap: () => openAmberItem(context, item),
+    onLongPress: () => unawaited(showContextMenu(context, item)),
+  );
+}
+
 /// The picture every card is made of, with a hairline edge and the ink of a
 /// press over it.
 class _AmberCardArt extends StatelessWidget {
@@ -109,11 +150,15 @@ class _AmberCardArt extends StatelessWidget {
   final double sourceAspectRatio;
   final List<Widget> overlays;
   final VoidCallback onTap;
-  final VoidCallback onLongPress;
+  final VoidCallback? onLongPress;
+
+  /// What its waiting color is made from, when that isn't [title].
+  final String? tintFor;
 
   const _AmberCardArt({
     required this.imageUrl,
     required this.title,
+    this.tintFor,
     required this.aspectRatio,
     required this.sourceAspectRatio,
     required this.onTap,
@@ -126,9 +171,10 @@ class _AmberCardArt extends StatelessWidget {
     final radius = ThemeRegistry.active.borders.cardRadius;
     final on = AppColorScheme.onBackground;
     final url = imageUrl;
+    final tint = _tint(tintFor ?? title);
     // The name stands in for art that's missing or didn't load.
     final placeholder = ColoredBox(
-      color: AppColorScheme.surfaceVariant,
+      color: tint,
       child: Center(
         child: Padding(
           padding: const EdgeInsets.all(10),
@@ -159,8 +205,7 @@ class _AmberCardArt extends StatelessWidget {
                 imageUrl: url,
                 fit: BoxFit.cover,
                 sourceAspectRatio: sourceAspectRatio,
-                placeholder: (_, _) =>
-                    ColoredBox(color: AppColorScheme.surfaceVariant),
+                placeholder: (_, _) => ColoredBox(color: tint),
                 errorWidget: (_, _, _) => placeholder,
               ),
             ...overlays,
@@ -179,6 +224,12 @@ class _AmberCardArt extends StatelessWidget {
       ),
     );
   }
+}
+
+/// A quiet color of a title's own, to hold its place until its picture is in.
+Color _tint(String title) {
+  final sum = title.runes.fold(7, (sum, rune) => (sum * 31 + rune) & 0xFFFFFF);
+  return HSLColor.fromAHSL(1, (sum % 360).toDouble(), 0.3, 0.2).toColor();
 }
 
 /// Darkens the foot of a card so what's written there reads on any art.
@@ -226,6 +277,12 @@ class AmberPosterCard extends StatelessWidget {
   final AggregatedItem item;
   final ImageApi imageApi;
   final bool square;
+
+  /// Its place in a list of the most watched, written on the corner.
+  final int? rank;
+
+  /// The line under the name. The genre and the year, without one.
+  final String? note;
   final VoidCallback? onChanged;
 
   const AmberPosterCard({
@@ -233,6 +290,8 @@ class AmberPosterCard extends StatelessWidget {
     required this.item,
     required this.imageApi,
     this.square = false,
+    this.rank,
+    this.note,
     this.onChanged,
   });
 
@@ -240,7 +299,12 @@ class AmberPosterCard extends StatelessWidget {
   static const double captionHeight = 46;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: ArtworkChoices.instance,
+    builder: (context, _) => _card(context),
+  );
+
+  Widget _card(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
     final on = AppColorScheme.onBackground;
@@ -255,12 +319,12 @@ class AmberPosterCard extends StatelessWidget {
     final title = item.type == 'Episode'
         ? item.seriesName ?? item.name
         : item.name;
-    final facts = [
+    final facts = note ?? [
       if (item.type == 'Episode') ?item.seasonEpisodeLabel(l10n),
       if (item.type != 'Episode' && item.genres.isNotEmpty) item.genres.first,
       if (item.productionYear != null) '${item.productionYear}',
     ].join(' · ');
-    final note = text.labelSmall?.copyWith(
+    final footNote = text.labelSmall?.copyWith(
       color: AppColors.white,
       fontWeight: FontWeight.w600,
     );
@@ -290,7 +354,7 @@ class AmberPosterCard extends StatelessWidget {
                   children: [
                     Expanded(child: AmberProgressLine(value: progress)),
                     if (left != null && left > Duration.zero)
-                      Text(formatRuntimeShort(left), style: note),
+                      Text(amberRuntime(l10n, left), style: footNote),
                   ],
                 ),
               ),
@@ -307,11 +371,13 @@ class AmberPosterCard extends StatelessWidget {
                       size: 16,
                       color: AppColorScheme.accent,
                     ),
-                    Text(l10n.watched, style: note),
+                    Text(l10n.watched, style: footNote),
                   ],
                 ),
               ),
-            if (unplayed != null && unplayed > 0)
+            if (rank case final rank?)
+              _RankOnCard(rank: rank)
+            else if (unplayed != null && unplayed > 0)
               PositionedDirectional(
                 top: 7,
                 end: 7,
@@ -331,7 +397,7 @@ class AmberPosterCard extends StatelessWidget {
           ),
         ),
         if (facts.isNotEmpty)
-          Text(
+          BidiText(
             facts,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
@@ -343,6 +409,43 @@ class AmberPosterCard extends StatelessWidget {
       ],
     );
   }
+}
+
+/// A title's place, large on the top corner of its poster.
+class _RankOnCard extends StatelessWidget {
+  final int rank;
+
+  const _RankOnCard({required this.rank});
+
+  @override
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: BoxDecoration(
+      gradient: LinearGradient(
+        begin: AlignmentDirectional.topEnd,
+        end: AlignmentDirectional.center,
+        colors: [
+          AppColors.black.withValues(alpha: 0.6),
+          AppColors.black.withValues(alpha: 0),
+        ],
+      ),
+    ),
+    child: Align(
+      alignment: AlignmentDirectional.topEnd,
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
+        child: Text(
+          '$rank',
+          textScaler: TextScaler.noScaling,
+          style: Theme.of(context).textTheme.headlineMedium?.copyWith(
+            color: AppColors.white,
+            fontSize: 28,
+            height: 1.2,
+            fontWeight: FontWeight.w800,
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 /// How many episodes are left to watch.
@@ -389,7 +492,12 @@ class AmberResumeCard extends StatelessWidget {
   static const double captionHeight = 46;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: ArtworkChoices.instance,
+    builder: (context, _) => _card(context),
+  );
+
+  Widget _card(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
     final on = AppColorScheme.onBackground;
@@ -405,7 +513,7 @@ class AmberResumeCard extends StatelessWidget {
       if (episode) ?item.seasonEpisodeLabel(l10n),
       if (episode) item.name,
       if (left != null && left > Duration.zero)
-        l10n.timeRemaining(formatRuntimeShort(left)),
+        l10n.timeRemaining(amberRuntime(l10n, left)),
     ].join(' · ');
     final backdrop = amberBackdropUrl(item, imageApi);
     final logo = backdrop == null ? null : amberLogoUrl(item, imageApi);
@@ -474,6 +582,169 @@ class AmberResumeCard extends StatelessWidget {
             ),
           ),
       ],
+    );
+  }
+}
+
+/// A wide card for a title: its backdrop with the logo on it, and its name
+/// over a line that says why it's here or what it is.
+class AmberWideCard extends StatelessWidget {
+  final AggregatedItem item;
+  final ImageApi imageApi;
+
+  /// The line under the name. What the title is, without one.
+  final String? note;
+
+  const AmberWideCard({
+    super.key,
+    required this.item,
+    required this.imageApi,
+    this.note,
+  });
+
+  static const double captionHeight = 46;
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: ArtworkChoices.instance,
+    builder: (context, _) => _card(context),
+  );
+
+  Widget _card(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final text = Theme.of(context).textTheme;
+    final on = AppColorScheme.onBackground;
+    final backdrop = amberBackdropUrl(item, imageApi);
+    final logo = backdrop == null ? null : amberLogoUrl(item, imageApi);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        _AmberCardArt(
+          imageUrl: backdrop ?? amberPosterUrl(item, imageApi, width: 800),
+          title: item.name,
+          aspectRatio: 16 / 9,
+          sourceAspectRatio: 16 / 9,
+          onTap: () => openAmberItem(context, item),
+          onLongPress: () => unawaited(showContextMenu(context, item)),
+          overlays: [
+            if (logo != null) ...[
+              const _FootShade(alpha: 0.7),
+              PositionedDirectional(
+                start: 14,
+                bottom: 12,
+                child: LogoView(imageUrl: logo, maxWidth: 130, maxHeight: 48),
+              ),
+            ],
+          ],
+        ),
+        const SizedBox(height: 7),
+        BidiText(
+          item.name,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: text.bodyMedium?.copyWith(
+            color: on,
+            fontWeight: FontWeight.w600,
+            height: 1.3,
+          ),
+        ),
+        Text(
+          note ??
+              [
+                item.type == 'Series' ? l10n.homeKindSeries : l10n.movie,
+                if (item.productionYear != null) '${item.productionYear}',
+                ...item.genres.take(1),
+              ].join(' · '),
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: text.bodySmall?.copyWith(
+            color: on.withValues(alpha: 0.55),
+            height: 1.3,
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// A wide card for many titles at once, with its name and how many on it.
+class AmberTileCard extends StatelessWidget {
+  final String name;
+  final String? note;
+  final AggregatedItem? face;
+  final ImageApi imageApi;
+  final VoidCallback onTap;
+
+  const AmberTileCard({
+    super.key,
+    required this.name,
+    required this.note,
+    required this.face,
+    required this.imageApi,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final text = Theme.of(context).textTheme;
+    final face = this.face;
+    final shadow = [
+      Shadow(color: AppColors.black.withValues(alpha: 0.6), blurRadius: 10),
+    ];
+    return Semantics(
+      button: true,
+      label: [name, ?note].join(', '),
+      excludeSemantics: true,
+      onTap: onTap,
+      child: _AmberCardArt(
+        imageUrl: face == null
+            ? null
+            : amberBackdropUrl(face, imageApi) ??
+                  amberPosterUrl(face, imageApi, width: 800),
+        // The name is written on it either way.
+        title: '',
+        tintFor: name,
+        aspectRatio: 16 / 9,
+        sourceAspectRatio: 16 / 9,
+        onTap: onTap,
+        onLongPress: null,
+        overlays: [
+          const _FootShade(),
+          PositionedDirectional(
+            start: 12,
+            end: 12,
+            bottom: 10,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                BidiText(
+                  name,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: text.titleMedium?.copyWith(
+                    color: AppColors.white,
+                    fontWeight: FontWeight.w800,
+                    height: 1.2,
+                    shadows: shadow,
+                  ),
+                ),
+                if (note case final note?)
+                  Text(
+                    note,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: text.bodySmall?.copyWith(
+                      color: AppColors.white.withValues(alpha: 0.8),
+                      height: 1.4,
+                      shadows: shadow,
+                    ),
+                  ),
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

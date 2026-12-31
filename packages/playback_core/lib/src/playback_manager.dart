@@ -5674,6 +5674,29 @@ class PlaybackManager implements AudioOwnable {
     await _backend?.disableSubtitleTrack();
   });
 
+  /// Opens the current item again where it was and plays it, after it failed or
+  /// kept the viewer waiting. [limitMbps] sets a new bitrate limit and
+  /// [dropLimit] takes the one there is off, otherwise it stays as it was.
+  Future<void> reopenCurrent({int? limitMbps, bool dropLimit = false}) {
+    final changed = dropLimit || limitMbps != null;
+    if (changed) _maxBitrateOverrideMbps = limitMbps;
+    // A stream that never opened reports no position of its own.
+    final reached = [
+      _mediaPosition(_backend?.position ?? Duration.zero),
+      state.position,
+      _lastKnownPosition,
+      _lastStartPosition,
+    ].reduce((a, b) => a > b ? a : b);
+    _viewerPaused = false;
+    return _reResolveAtCurrentPosition(
+      forceTranscode: _maxBitrateOverrideMbps != null,
+      reason: changed ? 'viewer-quality' : 'viewer-retry',
+      replanReason: changed ? ReplanReason.qualityChange : ReplanReason.failure,
+      atPosition: _currentItemIsLive ? null : reached,
+      autoPlay: true,
+    );
+  }
+
   Future<void> changeBitrate(int? mbps) async {
     _maxBitrateOverrideMbps = mbps;
     await _reResolveAtCurrentPosition(

@@ -21,12 +21,14 @@ import '../../../preference/user_preferences.dart';
 import '../../../util/remote_subtitle_labels.dart';
 import '../../../util/subtitle_appearance_schedule.dart';
 import '../../../util/subtitle_track_logic.dart';
+import '../amber/amber_surface.dart';
 import '../overlay_sheet.dart';
 import '../progress_snack_bar.dart';
 import '../track_selector_dialog.dart';
 import 'delay_footer.dart';
 import 'subtitle_appearance_footer.dart';
 import 'subtitle_delay_panel.dart';
+import 'subtitle_font_strip.dart';
 import 'subtitle_sync_controller.dart';
 import 'subtitle_sync_panel.dart';
 import 'track_choices.dart';
@@ -227,6 +229,25 @@ abstract final class TrackPicker {
         ),
       );
     }
+    // The font is for text subtitles, which picture ones and a file's own
+    // styled ones aren't.
+    final fontRow =
+        amberTouch &&
+            !audio &&
+            showControls &&
+            streams.any(isTextSubtitleStream)
+        ? options.length
+        : null;
+    if (fontRow != null) {
+      final family = prefs.get(UserPreferences.subtitlesFont);
+      options.add(
+        TrackOption(
+          label: l10n.subtitleFontPlayerTitle,
+          subtitle: family.isEmpty ? l10n.defaultLabel : family,
+          icon: Icons.text_fields_rounded,
+        ),
+      );
+    }
     if (delayLimits != null) {
       options.add(
         TrackOption(
@@ -333,7 +354,9 @@ abstract final class TrackPicker {
         options: options,
         selectedIndex: showSlots ? null : choices.selectedIndex,
         dividerBefore:
-            syncRow ?? (delayLimits == null ? null : options.length - 1),
+            syncRow ??
+            fontRow ??
+            (delayLimits == null ? null : options.length - 1),
         useRootNavigator: useRootNavigator,
         footer: footer,
         closeKeys: closeKeys,
@@ -350,6 +373,19 @@ abstract final class TrackPicker {
         mutate: mutate,
         onSubtitlesChanged: onSubtitlesChanged,
         onDialogOpenChanged: onDialogOpenChanged,
+      );
+      return;
+    }
+    if (fontRow != null && result == fontRow) {
+      await _whileOpen(
+        (open) {
+          onDialogOpenChanged?.call(open);
+          onSubtitleDelayOpenChanged?.call(open);
+        },
+        () => showSubtitleFontStrip(
+          context,
+          useRootNavigator: useRootNavigator,
+        ),
       );
       return;
     }
