@@ -1,4 +1,5 @@
 import 'package:flutter/services.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../util/platform_detection.dart';
 
@@ -31,9 +32,11 @@ class AppIconService {
   static const _channel = MethodChannel('moonfin/app_icon');
 
   static bool get isAvailable =>
-      PlatformDetection.isIOS ||
-      PlatformDetection.isAppleTV ||
-      PlatformDetection.isAndroid;
+      // The other icons are all Moonfin's own.
+      !AppScope.current.ownInterface &&
+      (PlatformDetection.isIOS ||
+          PlatformDetection.isAppleTV ||
+          PlatformDetection.isAndroid);
 
   static Future<AppIconVariant> current() async {
     final name = await _channel.invokeMethod<String>('current');

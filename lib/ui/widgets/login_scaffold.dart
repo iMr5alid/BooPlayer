@@ -71,6 +71,25 @@ class LoginBackdrop extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isMoonfin = ThemeRegistry.active.id == ThemeRegistry.moonfinId;
+    if (ThemeRegistry.active.id == ThemeRegistry.amberId) {
+      // Black, with a little of the accent glowing down from above.
+      return Scaffold(
+        backgroundColor: AppColorScheme.background,
+        body: DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: RadialGradient(
+              center: const Alignment(0, -1.15),
+              radius: 1.1,
+              colors: [
+                AppColorScheme.accent.withValues(alpha: 0.2),
+                AppColorScheme.accent.withValues(alpha: 0),
+              ],
+            ),
+          ),
+          child: SafeArea(child: child),
+        ),
+      );
+    }
     final gradientColors = isMoonfin
         ? const [Color(0xFF0a0a0a), Color(0xFF1a1a2e), Color(0xFF16213e)]
         : [

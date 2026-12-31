@@ -97,6 +97,51 @@ void main() {
     return repo;
   }
 
+  group('when Emby is the only server', () {
+    setUp(() => AppScope.current = const AppScope.embyPlayer());
+    tearDown(() => AppScope.current = const AppScope.everything());
+
+    testWidgets('Emby Connect comes first and Plex is not offered', (
+      tester,
+    ) async {
+      final (controller: _, :closed) = await openDialog(tester, address: '');
+
+      expect(find.text(l10n.signInWithPlex), findsNothing);
+      expect(find.text(l10n.embyOnlyAddressChoice), findsOneWidget);
+      expect(
+        tester.getTopLeft(find.text(l10n.embyConnect)).dy,
+        lessThan(tester.getTopLeft(find.text(l10n.serverAddress)).dy),
+      );
+
+      await tester.tap(find.text(l10n.embyConnect));
+      await tester.pumpAndSettle();
+      expect(await closed, isA<AddServerEmbyConnect>());
+    });
+
+    testWidgets('a server of another kind is named', (tester) async {
+      final repo = repoThatFinds([]);
+      when(
+        () => repo.addServer(
+          any(),
+          offerSiloNative: any(named: 'offerSiloNative'),
+        ),
+      ).thenAnswer((_) async => null);
+      when(() => repo.lastFailure).thenReturn(
+        const ServerUnableToConnect(
+          candidatesTried: ['http://localhos'],
+          lastErrorType: unsupportedServerErrorType,
+          lastErrorMessage: 'Jellyfin',
+        ),
+      );
+      await openDialog(tester, serverRepo: repo);
+      await tester.tap(find.widgetWithText(FilledButton, 'Connect'));
+      await tester.pumpAndSettle();
+
+      expect(find.text(l10n.embyOnlyServerError('Jellyfin')), findsOneWidget);
+      expect(find.byType(AddServerDialog), findsOneWidget);
+    });
+  });
+
   testWidgets('backspace deletes text instead of closing the dialog', (
     tester,
   ) async {

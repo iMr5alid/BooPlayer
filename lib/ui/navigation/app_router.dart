@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:get_it/get_it.dart';
 import 'package:go_router/go_router.dart';
 import 'package:playback_core/playback_core.dart';
-import 'package:server_core/server_core.dart' show ServerType;
+import 'package:server_core/server_core.dart' show AppScope, ServerType;
 
 import '../../auth/repositories/server_repository.dart';
 import '../../auth/repositories/session_repository.dart';
@@ -22,6 +22,8 @@ import '../../preference/preference_constants.dart';
 import '../../preview/preview_mode.dart';
 import '../../preview/preview_scenes.dart';
 import '../../util/game_cores.dart';
+import '../../data/offline/connectivity_aware_media_server_client.dart'
+    show shouldUseOfflineCatalog;
 import '../../util/platform_detection.dart';
 import '../screens/admin/admin_nav.dart';
 import '../screens/admin/admin_routes.dart';
@@ -84,6 +86,7 @@ import '../screens/playback/trailer_player_screen.dart';
 import '../screens/playback/video_player_screen.dart';
 import '../screens/playback/appletv_player_host_screen.dart';
 import '../screens/playback/appletv_livetv_player_host_screen.dart';
+import '../screens/amber/amber_explore_screen.dart';
 import '../screens/search/kids_shows_screen.dart';
 import '../screens/search/search_screen.dart';
 import '../screens/settings/settings_side_panel.dart';
@@ -220,6 +223,7 @@ final appRouter = GoRouter(
     if (_authRoutes.contains(path)) return null;
     // The old Folders screen, for a bookmark or a link from an older app.
     if (path == '/folders') return Destinations.home;
+    if (!AppScope.current.showsRoute(path)) return Destinations.home;
 
     final session = GetIt.instance<SessionRepository>();
     if (session.activeUserId == null) {
@@ -230,7 +234,9 @@ final appRouter = GoRouter(
     // wizard needs a user to set up, and nothing else is worth showing until
     // it has had its turn. Exempting its own path is what stops it redirecting
     // to itself forever. The theme preview is never set up.
-    if (path != Destinations.setup &&
+    // The setup picks between Moonfin's looks, which this app's own replaces.
+    if (!AppScope.current.ownInterface &&
+        path != Destinations.setup &&
         !PreviewMode.active &&
         _shouldRunSetupWizard()) {
       return Destinations.setup;
@@ -387,9 +393,18 @@ final appRouter = GoRouter(
         // A query, a library or a remote search still means search, and so
         // does turning the mode off while My Shows is open.
         if (params.isNotEmpty || state.extra != null) return search;
+        // What's downloaded has no genres to browse, so offline keeps the
+        // plain search.
+        final explore =
+            AppScope.current.ownInterface &&
+            PlatformDetection.useMobileUi &&
+            !shouldUseOfflineCatalog();
         return Consumer(
-          builder: (context, ref, _) =>
-              ref.watch(kidsModeProvider) ? const KidsShowsScreen() : search,
+          builder: (context, ref, _) => ref.watch(kidsModeProvider)
+              ? const KidsShowsScreen()
+              : explore
+              ? const AmberExploreScreen()
+              : search,
         );
       },
     ),

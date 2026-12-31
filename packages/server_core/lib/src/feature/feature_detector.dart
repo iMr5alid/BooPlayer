@@ -1,5 +1,6 @@
 import '../media_server_client.dart';
 import '../models/server_type.dart';
+import 'app_scope.dart';
 
 /// What Moonfin can do with a given server.
 ///
@@ -20,7 +21,7 @@ class FeatureDetector {
   bool get _isSilo => serverType == ServerType.silo;
   bool get _isPlex => serverType == ServerType.plex;
 
-  bool get supportsSyncPlay => _isJellyfin;
+  bool get supportsSyncPlay => AppScope.current.watchParties && _isJellyfin;
   /// Sprite-sheet seek previews (Jellyfin's `Trickplay`), asked for through
   /// `TrickplayManifestApi` when an item comes without them.
   bool get supportsTrickplay => _isJellyfin || _isSilo;
@@ -53,7 +54,7 @@ class FeatureDetector {
   /// Seerr requests and discovery. Moonfin reaches Seerr through the Moonfin
   /// plugin's proxy (`/Moonfin/Seerr/*`) on Jellyfin and Emby. On Silo the
   /// same screens use Silo's own requests (`/api/v2/requests`).
-  bool get supportsJellyseerr => true;
+  bool get supportsJellyseerr => AppScope.current.requests;
 
   /// A version that doesn't parse counts as recent enough, since the
   /// alternative is hiding a feature on every server that reports something
@@ -68,7 +69,7 @@ class FeatureDetector {
   }
 
   /// Live TV, DVR and the guide. Silo has none of these by design.
-  bool get supportsLiveTv => !_isSilo;
+  bool get supportsLiveTv => AppScope.current.liveTv && !_isSilo;
 
   /// Music libraries, artists, albums and lyrics. Silo has no music.
   bool get supportsMusic => !_isSilo;
@@ -81,7 +82,8 @@ class FeatureDetector {
 
   /// Moonfin's admin panel, which speaks the Jellyfin and Emby admin APIs.
   /// Silo is administered from its own web app.
-  bool get supportsAdmin => _isJellyfin || _isEmby;
+  bool get supportsAdmin =>
+      AppScope.current.admin && (_isJellyfin || _isEmby);
 
   /// The Moonfin server plugin, Moonbase. Jellyfin and Emby serve it at the
   /// server root. Silo serves it under the plugin's installation id, and Plex,
@@ -96,7 +98,8 @@ class FeatureDetector {
   bool get supportsFullMoonfinPlugin => _isJellyfin || _isEmby;
 
   /// Moonbase's retro games, which Moonbase for Plex serves too.
-  bool get supportsRetroGames => supportsFullMoonfinPlugin || _isPlex;
+  bool get supportsRetroGames =>
+      AppScope.current.retroGames && (supportsFullMoonfinPlugin || _isPlex);
 
   /// Remote control: listing the account's other sessions and sending them
   /// play, pause and navigation commands (the Jellyfin/Emby Sessions API).

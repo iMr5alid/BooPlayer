@@ -100,6 +100,10 @@ class DetailActionButtons extends StatefulWidget {
   final bool marqueeStyle;
   final String? marqueeStub;
 
+  /// This app's own look: a white Play pill that fills as the title is
+  /// watched, over a line of glass buttons. Needs [modernStyle].
+  final bool amberStyle;
+
   const DetailActionButtons({
     super.key,
     required this.viewModel,
@@ -135,6 +139,7 @@ class DetailActionButtons extends StatefulWidget {
     this.centerRow = false,
     this.frosted = false,
     this.marqueeStyle = false,
+    this.amberStyle = false,
     this.marqueeStub,
   });
 
@@ -1938,6 +1943,9 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
       playButtonLabel = (boxSetAllWatched || boxSetAllUnwatched)
           ? l10n.play
           : l10n.resume;
+    } else if (hasProgress && widget.amberStyle) {
+      // The time it picks up from has a line of its own under the label.
+      playButtonLabel = l10n.continueWatchingAction;
     } else if (hasProgress) {
       playButtonLabel = l10n.resumeFrom(
         _formatResumePosition(item.playbackPosition),
@@ -2741,6 +2749,12 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
 
     final isRtl = Directionality.of(context) == TextDirection.rtl;
 
+    final amberPhone = widget.amberStyle && compact;
+    Widget amberRow(List<Widget> buttons) => AmberActionRow(
+      primary: primaryAction == null ? null : buttons.firstOrNull,
+      tiles: buttons.skip(primaryAction == null ? 0 : 1).toList(),
+    );
+
     final Widget rowContent;
     if (!needsOverflow) {
       final normalizedButtons = allButtons.asMap().entries.map((entry) {
@@ -2824,7 +2838,9 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
                 children: normalizedButtons,
               ),
             );
-      rowContent = playAbove
+      rowContent = amberPhone
+          ? amberRow(normalizedButtons)
+          : playAbove
           ? Column(
               mainAxisSize: MainAxisSize.min,
               children: [
@@ -2975,7 +2991,9 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
             : () => setState(() => _expanded = !_expanded),
       );
 
-      if (widget.modernStyle) {
+      if (amberPhone) {
+        rowContent = amberRow([...normalizedPrimaryButtons, moreButton]);
+      } else if (widget.modernStyle) {
         if (isTwoColumnLayout) {
           // Build a Row so the play pill (first button) can grow via Flexible
           // to fill available space, which keeps long labels from truncating.

@@ -7,14 +7,17 @@ class _AboutCategoryScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final appVersion = AppBeta.label(GetIt.instance<DeviceInfo>().appVersion);
     final l10n = AppLocalizations.of(context);
+    // Moonfin's chat, privacy page and setup are about its own builds.
+    final own = AppScope.current.ownInterface;
+    final sourceUrl = own
+        ? appSourceUrl
+        : 'https://github.com/Moonfin-Client/Moonfin-Core';
     return Scaffold(
       appBar: buildSettingsAppBar(context, Text(l10n.aboutTitle)),
       body: ListView(
         children: [
           const SizedBox(height: 24),
-          Center(
-            child: Image.asset('assets/images/logo_and_text.png', height: 72),
-          ),
+          const Center(child: AppBrand(height: 72)),
           const SizedBox(height: 8),
           Center(
             child: Text(
@@ -40,10 +43,10 @@ class _AboutCategoryScreen extends StatelessWidget {
               _TvSettingsListTile(
                 leading: const Icon(Icons.code),
                 title: Text(l10n.sourceCode),
-                subtitle: Text(l10n.sourceCodeUrl),
+                subtitle: Text(own ? appSourceUrl : l10n.sourceCodeUrl),
                 onTap: () => showQrOrLaunch(
                   context,
-                  url: 'https://github.com/Moonfin-Client/Moonfin-Core',
+                  url: sourceUrl,
                   title: l10n.sourceCode,
                 ),
               ),
@@ -53,7 +56,7 @@ class _AboutCategoryScreen extends StatelessWidget {
                 subtitle: Text(l10n.settingsReportAnIssueSubtitle),
                 onTap: () => showQrOrLaunch(
                   context,
-                  url: 'https://github.com/Moonfin-Client/Moonfin-Core/issues',
+                  url: '$sourceUrl/issues',
                   title: l10n.settingsReportAnIssue,
                 ),
               ),
@@ -77,26 +80,28 @@ class _AboutCategoryScreen extends StatelessWidget {
                     const _KeyboardShortcutsScreen(),
                   ),
                 ),
-              _TvSettingsListTile(
-                leading: const Icon(Icons.auto_awesome),
-                title: Text(l10n.runSetupAgain),
-                // Asking again on purpose says more than the stored answers do,
-                // so a deliberate re-run offers every question back.
-                onTap: () {
-                  GetIt.instance<SetupWizardGate>().beginRerun();
-                  context.navigateTopLevel(Destinations.setup);
-                },
-              ),
-              _TvSettingsListTile(
-                leading: const Icon(Icons.forum),
-                title: Text(l10n.settingsJoinDiscord),
-                subtitle: Text(l10n.settingsJoinDiscordSubtitle),
-                onTap: () => showQrOrLaunch(
-                  context,
-                  url: 'https://discord.gg/moonfin',
-                  title: l10n.settingsJoinTheDiscord,
+              if (!own)
+                _TvSettingsListTile(
+                  leading: const Icon(Icons.auto_awesome),
+                  title: Text(l10n.runSetupAgain),
+                  // Asking again on purpose says more than the stored answers do,
+                  // so a deliberate re-run offers every question back.
+                  onTap: () {
+                    GetIt.instance<SetupWizardGate>().beginRerun();
+                    context.navigateTopLevel(Destinations.setup);
+                  },
                 ),
-              ),
+              if (!own)
+                _TvSettingsListTile(
+                  leading: const Icon(Icons.forum),
+                  title: Text(l10n.settingsJoinDiscord),
+                  subtitle: Text(l10n.settingsJoinDiscordSubtitle),
+                  onTap: () => showQrOrLaunch(
+                    context,
+                    url: 'https://discord.gg/moonfin',
+                    title: l10n.settingsJoinTheDiscord,
+                  ),
+                ),
               _TvSettingsListTile(
                 leading: const Icon(Icons.favorite),
                 title: Text(l10n.settingsSupportMoonfin),
@@ -114,21 +119,23 @@ class _AboutCategoryScreen extends StatelessWidget {
                 subtitle: Text(l10n.settingsOpenSourceLicenseNotices),
                 onTap: () => showQrOrLaunch(
                   context,
-                  url:
-                      'https://github.com/Moonfin-Client/Moonfin-Core/blob/main/LICENSE',
+                  url: own
+                      ? '$sourceUrl/blob/main/THIRD_PARTY_NOTICES.md'
+                      : '$sourceUrl/blob/main/LICENSE',
                   title: l10n.settingsLicenses,
                 ),
               ),
-              _TvSettingsListTile(
-                leading: const Icon(Icons.privacy_tip),
-                title: Text(l10n.settingsPrivacyPolicy),
-                subtitle: Text(l10n.settingsPrivacyPolicySubtitle),
-                onTap: () => showQrOrLaunch(
-                  context,
-                  url: 'https://moonfin.io/privacy',
-                  title: l10n.settingsPrivacyPolicy,
+              if (!own)
+                _TvSettingsListTile(
+                  leading: const Icon(Icons.privacy_tip),
+                  title: Text(l10n.settingsPrivacyPolicy),
+                  subtitle: Text(l10n.settingsPrivacyPolicySubtitle),
+                  onTap: () => showQrOrLaunch(
+                    context,
+                    url: 'https://moonfin.io/privacy',
+                    title: l10n.settingsPrivacyPolicy,
+                  ),
                 ),
-              ),
             ],
           ),
         ],

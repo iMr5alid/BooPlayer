@@ -7,6 +7,7 @@ import 'package:go_router/go_router.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart';
 
+import '../../widgets/app_brand.dart';
 import '../../../auth/models/server.dart';
 import '../../../auth/models/server_addition_state.dart';
 import '../../../auth/models/user.dart';
@@ -365,7 +366,8 @@ class _ServerSelectScreenState extends State<ServerSelectScreen> {
         final savedAddresses = _serverRepo.servers
             .map((s) => s.address)
             .toSet();
-        if (!savedAddresses.contains(server.address)) {
+        if (AppScope.current.supportsServer(server.serverType) &&
+            !savedAddresses.contains(server.address)) {
           if (mounted) {
             setState(() => _discoveredServers.add(server));
           }
@@ -567,7 +569,7 @@ class _ServerSelectScreenState extends State<ServerSelectScreen> {
     return LoginScaffold(
       header: Padding(
         padding: const EdgeInsets.only(bottom: 24),
-        child: Image.asset('assets/images/logo_and_text.png', height: 80),
+        child: AppBrand(height: 80),
       ),
       footer: Padding(
         padding: const EdgeInsets.only(top: 16),

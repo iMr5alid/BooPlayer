@@ -450,6 +450,19 @@ class _DetailActionButtonState extends State<_DetailActionButton>
         stub: host!.marqueeStub,
       );
     }
+    if (host?.amberStyle ?? false) {
+      return AmberButtonFace(
+        label: widget.label,
+        icon: widget.icon,
+        iconBuilder: widget.iconBuilder,
+        isPrimary: widget.isPrimary,
+        isActive: widget.isActive,
+        activeColor: widget.activeColor,
+        focused: showHighlight,
+        compact: isMobile,
+        scale: isMobile ? 1 : _modernButtonScale(context),
+      );
+    }
     if (host?.frosted ?? false) {
       return _FrostedButtonFace(
         label: widget.label,

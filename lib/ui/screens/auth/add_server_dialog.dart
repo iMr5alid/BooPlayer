@@ -6,6 +6,7 @@ import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart';
 
 import '../../../auth/models/server.dart';
+import '../../../auth/models/server_addition_state.dart';
 import '../../../auth/repositories/server_repository.dart';
 import '../../../data/services/plex_tv_service.dart';
 import '../../../l10n/app_localizations.dart';
@@ -242,7 +243,9 @@ class _AddServerButtonState extends State<AddServerButton> {
                           ),
                           const SizedBox(height: 2),
                           Text(
-                            l10n.addServerButtonSubtitle,
+                            _embyOnly
+                                ? l10n.embyOnlyAddServerSubtitle
+                                : l10n.addServerButtonSubtitle,
                             style: TextStyle(
                               fontSize: 13,
                               height: 1.3,
@@ -253,7 +256,7 @@ class _AddServerButtonState extends State<AddServerButton> {
                       ),
                     ),
                     if (constraints.maxWidth >= 360)
-                      for (final type in ServerType.values)
+                      for (final type in AppScope.current.serverTypes)
                         Padding(
                           padding: const EdgeInsetsDirectional.only(start: 10),
                           child: ServerTypeIcon(
@@ -276,7 +279,20 @@ class _AddServerButtonState extends State<AddServerButton> {
 
 enum _Step { choose, address, found }
 
-enum _Failure { none, unreachable, untrusted, clientCert, siloUpdate }
+enum _Failure {
+  none,
+  unreachable,
+  untrusted,
+  clientCert,
+  siloUpdate,
+  unsupportedServer,
+}
+
+/// Whether Emby is the only server there is to add, so Emby Connect comes
+/// first and the text names no other.
+bool get _embyOnly =>
+    AppScope.current.serverTypes.length == 1 &&
+    AppScope.current.supportsServer(ServerType.emby);
 
 class AddServerDialog extends StatefulWidget {
   final AppLocalizations l10n;
@@ -311,6 +327,7 @@ class _AddServerDialogState extends State<AddServerDialog> {
   String? _untrustedAddress;
   String? _clientCertAddress;
   String? _siloUpdateMessage;
+  String? _unsupportedServerMessage;
   Server? _found;
   bool _foundIsNew = false;
   bool _dismissed = false;
@@ -437,7 +454,9 @@ class _AddServerDialogState extends State<AddServerDialog> {
       }
       // Only Jellyfin, Emby and Silo answer that probe, so a Plex server goes
       // to its plex.tv sign-in.
-      final plexUri = GetIt.instance.isRegistered<PlexTvService>()
+      final plexUri =
+          AppScope.current.supportsServer(ServerType.plex) &&
+              GetIt.instance.isRegistered<PlexTvService>()
           ? await GetIt.instance<PlexTvService>().findServerAt(address)
           : null;
       if (!mounted) return;
@@ -446,11 +465,17 @@ class _AddServerDialogState extends State<AddServerDialog> {
         return;
       }
       final failure = widget.serverRepo.lastFailure;
+      if (failure?.lastErrorType == unsupportedServerErrorType) {
+        _unsupportedServerMessage = widget.l10n.embyOnlyServerError(
+          failure?.lastErrorMessage ?? '',
+        );
+        _fail(_Failure.unsupportedServer);
+        return;
+      }
       final unsupportedSilo = failure?.unsupportedSilo;
       if (unsupportedSilo != null) {
-        _siloUpdateMessage = SiloUpdateRequired.of(
-          unsupportedSilo,
-        ).message(widget.l10n);
+        _siloUpdateMessage = SiloUpdateRequired.of(unsupportedSilo)
+            .message(widget.l10n);
         _fail(_Failure.siloUpdate);
         return;
       }
@@ -698,6 +723,28 @@ class _AddServerDialogState extends State<AddServerDialog> {
     final accent = AppColorScheme.accent;
     final plex = _serverTint(ServerType.plex);
     final emby = _serverTint(ServerType.emby);
+    final address = _ChoiceCard(
+      focusNode: _embyOnly ? null : _firstChoiceFocus,
+      tileColor: accent.withValues(alpha: 0.14),
+      icon: Icon(Icons.language_rounded, color: accent, size: 24),
+      title: l10n.serverAddress,
+      subtitle: _embyOnly
+          ? l10n.embyOnlyAddressChoice
+          : l10n.addServerAddressChoice,
+      onTap: () => _goTo(_Step.address),
+    );
+    final embyConnect = _ChoiceCard(
+      focusNode: _embyOnly ? _firstChoiceFocus : null,
+      tileColor: emby.tile,
+      icon: ServerTypeIcon(
+        serverType: ServerType.emby,
+        size: 24,
+        color: emby.glyph,
+      ),
+      title: l10n.embyConnect,
+      subtitle: l10n.embyConnectSignInSubtitle,
+      onTap: () => _close(const AddServerEmbyConnect()),
+    );
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
@@ -708,38 +755,23 @@ class _AddServerDialogState extends State<AddServerDialog> {
           trailing: _closeButton(),
         ),
         const SizedBox(height: 20),
-        _ChoiceCard(
-          focusNode: _firstChoiceFocus,
-          tileColor: accent.withValues(alpha: 0.14),
-          icon: Icon(Icons.language_rounded, color: accent, size: 24),
-          title: l10n.serverAddress,
-          subtitle: l10n.addServerAddressChoice,
-          onTap: () => _goTo(_Step.address),
-        ),
-        const SizedBox(height: 10),
-        _ChoiceCard(
-          tileColor: plex.tile,
-          icon: ServerTypeIcon(
-            serverType: ServerType.plex,
-            size: 22,
-            color: plex.glyph,
+        _embyOnly ? embyConnect : address,
+        if (AppScope.current.supportsServer(ServerType.plex)) ...[
+          const SizedBox(height: 10),
+          _ChoiceCard(
+            tileColor: plex.tile,
+            icon: ServerTypeIcon(
+              serverType: ServerType.plex,
+              size: 22,
+              color: plex.glyph,
+            ),
+            title: l10n.signInWithPlex,
+            subtitle: l10n.addServerPlexChoice,
+            onTap: () => _close(const AddServerPlexSignIn()),
           ),
-          title: l10n.signInWithPlex,
-          subtitle: l10n.addServerPlexChoice,
-          onTap: () => _close(const AddServerPlexSignIn()),
-        ),
+        ],
         const SizedBox(height: 10),
-        _ChoiceCard(
-          tileColor: emby.tile,
-          icon: ServerTypeIcon(
-            serverType: ServerType.emby,
-            size: 24,
-            color: emby.glyph,
-          ),
-          title: l10n.embyConnect,
-          subtitle: l10n.embyConnectSignInSubtitle,
-          onTap: () => _close(const AddServerEmbyConnect()),
-        ),
+        _embyOnly ? address : embyConnect,
       ],
     );
   }
@@ -789,6 +821,8 @@ class _AddServerDialogState extends State<AddServerDialog> {
         Text(
           _isConnecting
               ? l10n.addServerChecking(entered)
+              : _embyOnly
+              ? l10n.embyOnlyDetectNote
               : l10n.addServerDetectNote,
           style: TextStyle(fontSize: 12, height: 1.4, color: _fg(0.5)),
         ),
@@ -828,6 +862,10 @@ class _AddServerDialogState extends State<AddServerDialog> {
         if (_failure == _Failure.siloUpdate) ...[
           const SizedBox(height: 14),
           _Notice(warning: false, body: _siloUpdateMessage!),
+        ],
+        if (_failure == _Failure.unsupportedServer) ...[
+          const SizedBox(height: 14),
+          _Notice(warning: false, body: _unsupportedServerMessage!),
         ],
       ],
     );
@@ -933,9 +971,7 @@ class _AddServerDialogState extends State<AddServerDialog> {
             isFocused: focused,
             inputPurpose: InputPurpose.url,
             recentSuggestions: _recentServerAddresses,
-            keyboardStyle: _userPreferences.get(
-              UserPreferences.keyboardStyle,
-            ),
+            keyboardStyle: _userPreferences.get(UserPreferences.keyboardStyle),
             hint: l10n.serverAddressHint,
             textFieldType: TextFieldType.url,
             keyboardType: KeyboardType.alphabetic,

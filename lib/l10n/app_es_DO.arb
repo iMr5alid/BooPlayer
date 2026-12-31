@@ -65,7 +65,7 @@
     "@selectServer": {
         "description": "Button to navigate back to server selection"
     },
-    "appVersionFooter": "Versión Moonfin {version}",
+    "appVersionFooter": "Versión BooPlayer {version}",
     "@appVersionFooter": {
         "description": "App version shown in footer",
         "placeholders": {
@@ -139,7 +139,7 @@
     "@secureStorageUnavailable": {
         "description": "Dialog title when system keyring is inaccessible"
     },
-    "secureStorageUnavailableMessage": "Moonfin no pudo acceder al conjunto de claves de su sistema. El inicio de sesión puede continuar, pero es posible que el almacenamiento seguro del token no esté disponible hasta que se desbloquee el llavero.",
+    "secureStorageUnavailableMessage": "BooPlayer no pudo acceder al conjunto de claves de su sistema. El inicio de sesión puede continuar, pero es posible que el almacenamiento seguro del token no esté disponible hasta que se desbloquee el llavero.",
     "@secureStorageUnavailableMessage": {
         "description": "Explanation when secure storage is not available"
     },
@@ -151,7 +151,7 @@
     "@settingsAppearanceTheme": {
         "description": "Title for the theme selection screen and theme settings entry"
     },
-    "settingsAppearanceThemeSubtitle": "Cambia entre Moonfin y Neon Pulse sin reiniciar la aplicación",
+    "settingsAppearanceThemeSubtitle": "Cambia entre BooPlayer y Neon Pulse sin reiniciar la aplicación",
     "@settingsAppearanceThemeSubtitle": {
         "description": "Subtitle for the theme selection screen and theme settings entry"
     },
@@ -228,7 +228,7 @@
             }
         }
     },
-    "exitApp": "¿Salir de Moonfin?",
+    "exitApp": "¿Salir de BooPlayer?",
     "@exitApp": {
         "description": "Title of exit confirmation dialog"
     },
@@ -3059,7 +3059,7 @@
     "@customMpvConfPath": {
         "description": "Setting for custom mpv.conf path"
     },
-    "notSetMpvConf": "No establecido. Moonfin probará un mpv.conf predeterminado en las carpetas de aplicaciones/datos.",
+    "notSetMpvConf": "No establecido. BooPlayer probará un mpv.conf predeterminado en las carpetas de aplicaciones/datos.",
     "@notSetMpvConf": {
         "description": "Description when no custom mpv.conf is set"
     },
@@ -3454,7 +3454,7 @@
     "@libraryVisibility": {
         "description": "Section title for library visibility"
     },
-    "libraryVisibilityDescription": "Alternar la visibilidad de la página de inicio por biblioteca. Reinicie Moonfin para que los cambios surtan efecto.",
+    "libraryVisibilityDescription": "Alternar la visibilidad de la página de inicio por biblioteca. Reinicie BooPlayer para que los cambios surtan efecto.",
     "@libraryVisibilityDescription": {
         "description": "Explanation shown on the library visibility settings screen"
     },
@@ -4207,7 +4207,7 @@
     "@cancelRequest": {
         "description": "Button/dialog title to cancel a media request"
     },
-    "playInMoonfin": "Jugar en Moonfin",
+    "playInMoonfin": "Jugar en BooPlayer",
     "@playInMoonfin": {
         "description": "Button to play available media in Moonfin"
     },
@@ -4261,7 +4261,7 @@
     "@keep": {
         "description": "Button to keep/dismiss a cancel dialog"
     },
-    "itemNotFoundInLibrary": "Artículo no encontrado en tu biblioteca Moonfin",
+    "itemNotFoundInLibrary": "Artículo no encontrado en tu biblioteca BooPlayer",
     "@itemNotFoundInLibrary": {
         "description": "Snackbar when Seerr item cannot be found in Jellyfin"
     },
@@ -4563,7 +4563,7 @@
         }
     },
     "adminServerRebootInProgress": "Reinicio del servidor en progreso",
-    "adminServerRebootMessage": "Reinicio del servidor en progreso, reinicie Moonfin",
+    "adminServerRebootMessage": "Reinicio del servidor en progreso, reinicie BooPlayer",
     "adminActiveSessions": "Sesiones activas",
     "adminSessionsLoadFailed": "No se pudieron cargar las sesiones",
     "adminNoActiveSessions": "No hay sesiones activas",
@@ -6433,7 +6433,7 @@
     "settingsShowGenresButtonInNavigation": "Mostrar el botón de géneros en la barra de navegación.",
     "settingsShowFavoritesButtonInNavigation": "Mostrar el botón de favoritos en la barra de navegación",
     "settingsShowLibrariesButtonInNavigation": "Mostrar el botón de bibliotecas en la barra de navegación",
-    "settingsLibraryVisibilitySubtitle": "Alternar la visibilidad de la página de inicio por biblioteca. Reinicie Moonfin para que los cambios surtan efecto.",
+    "settingsLibraryVisibilitySubtitle": "Alternar la visibilidad de la página de inicio por biblioteca. Reinicie BooPlayer para que los cambios surtan efecto.",
     "settingsMediaBarAndLocalPreviews": "Barra multimedia y vistas previas locales",
     "settingsVisualOverlays": "Superposiciones visuales",
     "settingsSeasonalSurprise": "Sorpresa estacional",
@@ -6457,9 +6457,9 @@
     "settingsLicenses": "Licencias",
     "settingsOpenSourceLicenseNotices": "Avisos de licencia de código abierto",
     "settingsPrivacyPolicy": "política de privacidad",
-    "settingsPrivacyPolicySubtitle": "Cómo maneja Moonfin tus datos",
+    "settingsPrivacyPolicySubtitle": "Cómo maneja BooPlayer tus datos",
     "settingsCheckForUpdates": "Buscar actualizaciones",
-    "settingsCheckForUpdatesSubtitle": "Busque la última versión de Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Busque la última versión de BooPlayer",
     "settingsPoweredByFlutter": "Desarrollado por Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# aviso de licencia} other {# avisos de licencia}}",
     "@settingsLicenseNoticesCount": {
@@ -6956,12 +6956,12 @@
     "preferSdhSubtitles": "Prefiere subtítulos SDH",
     "preferSdhSubtitlesSubtitle": "Priorice las pistas de subtítulos SDH/CC al realizar la selección automática.",
     "webDiagnostics": "Diagnóstico web",
-    "webDiagnosticsTitle": "Moonfin Diagnóstico web",
+    "webDiagnosticsTitle": "BooPlayer Diagnóstico web",
     "webDiagnosticsIntro": "Utilice esta página para diagnosticar problemas de conectividad del navegador (CORS, contenido mixto y configuración de descubrimiento).",
     "webDiagnosticsDetectedMixedContentFailure": "Error de contenido mixto detectado",
     "webDiagnosticsDetectedCorsPreflightFailure": "Falla CORS/verificación previa detectada",
-    "webDiagnosticsMixedContentFailureBody": "Moonfin detectó una página HTTPS que intentaba llamar a una URL del servidor HTTP. Los navegadores bloquean esta solicitud antes de que llegue a su servidor.",
-    "webDiagnosticsCorsFailureBody": "Moonfin detectó una falla en la solicitud a nivel del navegador que comúnmente se debe a la falta de CORS o encabezados de verificación previa en el servidor de medios.",
+    "webDiagnosticsMixedContentFailureBody": "BooPlayer detectó una página HTTPS que intentaba llamar a una URL del servidor HTTP. Los navegadores bloquean esta solicitud antes de que llegue a su servidor.",
+    "webDiagnosticsCorsFailureBody": "BooPlayer detectó una falla en la solicitud a nivel del navegador que comúnmente se debe a la falta de CORS o encabezados de verificación previa en el servidor de medios.",
     "webDiagnosticsTargetUrl": "URL de destino: {url}",
     "@webDiagnosticsTargetUrl": {
         "description": "Target URL shown in diagnostics summary",
@@ -6991,7 +6991,7 @@
     "notConfigured": "no configurado",
     "webDiagnosticsMixedContent": "Contenido mixto",
     "webDiagnosticsMixedContentDetected": "Esta página se carga a través de HTTPS, pero una o más URL configuradas son HTTP. Los navegadores impiden que las páginas HTTPS llamen a las API HTTP.",
-    "webDiagnosticsMixedContentFix": "Solución: sirva su servidor de medios o punto final proxy a través de HTTPS, o cargue Moonfin a través de HTTP solo en redes locales confiables.",
+    "webDiagnosticsMixedContentFix": "Solución: sirva su servidor de medios o punto final proxy a través de HTTPS, o cargue BooPlayer a través de HTTP solo en redes locales confiables.",
     "webDiagnosticsNoMixedContentDetected": "No se detectó ninguna configuración obvia de contenido mixto en la configuración actual del tiempo de ejecución.",
     "webDiagnosticsCorsChecklist": "Lista de verificación CORS",
     "webDiagnosticsCorsChecklistItem1": "• Permitir el origen del navegador en Access-Control-Allow-Origin.",
@@ -8041,7 +8041,7 @@
     "@loadingAnimation": {
         "description": "Setting title for custom loading animation"
     },
-    "loadingAnimationDescription": "Personalice las animaciones de carga usadas en Moonfin",
+    "loadingAnimationDescription": "Personalice las animaciones de carga usadas en BooPlayer",
     "@loadingAnimationDescription": {
         "description": "Description for loading animation customization settings"
     },
@@ -9981,7 +9981,7 @@
         "description": "Home row title for a Since You Watched row before its source item is known"
     },
     "sinceYouWatchedSource": "Fuente de recomendaciones",
-    "sinceYouWatchedSourceLocal": "Moonfin recomienda",
+    "sinceYouWatchedSourceLocal": "BooPlayer recomienda",
     "sinceYouWatchedSourceServer": "Recomendaciones del servidor",
     "sinceYouWatchedSourceOnline": "Similitud de TMDb",
     "sinceYouWatchedSourceType": "Tipo de fuente",
@@ -11897,7 +11897,7 @@
     "@recommendationSystem": {
         "description": "Label for the Recommendation System setting"
     },
-    "recommendationSystemMoonfin": "Moonfin recomienda",
+    "recommendationSystemMoonfin": "BooPlayer recomienda",
     "@recommendationSystemMoonfin": {
         "description": "Recommendation system option: Moonfin Recommends"
     },
@@ -12618,11 +12618,11 @@
     "@setupMoonbaseTitle": {
         "description": "Row on the last setup wizard step that opens the Moonbase server plugin dialog"
     },
-    "setupMoonbaseHint": "Un complemento gratuito para el servidor que desbloquea más funciones de Moonfin",
+    "setupMoonbaseHint": "Un complemento gratuito para el servidor que desbloquea más funciones de BooPlayer",
     "@setupMoonbaseHint": {
         "description": "Line under the Moonbase row on the last setup wizard step"
     },
-    "setupMoonbaseIntro": "Moonbase es gratis y se ejecuta en su servidor. Con esto, Moonfin obtiene:",
+    "setupMoonbaseIntro": "Moonbase es gratis y se ejecuta en su servidor. Con esto, BooPlayer obtiene:",
     "@setupMoonbaseIntro": {
         "description": "First line of the Moonbase dialog, followed by a list of features"
     },
@@ -13499,11 +13499,11 @@
     "@unableToRequestLaterShowing": {
         "description": "Snackbar when the recording started but asking for a future showing failed"
     },
-    "siloAppUpdateRequired": "Este servidor Silo necesita una versión más reciente de Moonfin. Actualice Moonfin para usarlo.",
+    "siloAppUpdateRequired": "Este servidor Silo necesita una versión más reciente de BooPlayer. Actualice BooPlayer para usarlo.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Este servidor Silo es demasiado antiguo para esta versión de Moonfin. Actualice Silo para usarlo.",
+    "siloServerUpdateRequired": "Este servidor Silo es demasiado antiguo para esta versión de BooPlayer. Actualice Silo para usarlo.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -13533,7 +13533,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Este servidor Silo necesita una versión más reciente de Moonfin para reproducir.",
+    "siloPlaybackUpdateRequired": "Este servidor Silo necesita una versión más reciente de BooPlayer para reproducir.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -15878,5 +15878,70 @@
     "@watchChannelLive": {
         "description": "Button label to tune a channel live when the selected program is not the one that will play (ended or upcoming)"
     },
-    "impellerOn": "Activado"
+    "impellerOn": "Activado",
+    "seerrReleasedDecade": "Años {year}",
+    "@seerrReleasedDecade": {
+        "description": "Release window filter in the Seerr browse dialog. A decade named by its first year, such as 2010s.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrReleasedBefore": "Antes de {year}",
+    "@seerrReleasedBefore": {
+        "description": "Release window filter in the Seerr browse dialog. Everything released before this year.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrMinimumValue": "{value}+",
+    "@seerrMinimumValue": {
+        "description": "Minimum rating and minimum votes filters in the Seerr browse dialog. This number or more, such as 7+ or 500+.",
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrRuntimeUnder": "Menos de {duration}",
+    "@seerrRuntimeUnder": {
+        "description": "Runtime filter in the Seerr browse dialog. Shorter than a duration such as 30m.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeBetween": "De {from} a {to}",
+    "@seerrRuntimeBetween": {
+        "description": "Runtime filter in the Seerr browse dialog. Between two durations, such as 30m to 1h.",
+        "placeholders": {
+            "from": {
+                "type": "String"
+            },
+            "to": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeOver": "Más de {duration}",
+    "@seerrRuntimeOver": {
+        "description": "Runtime filter in the Seerr browse dialog. Longer than a duration such as 2h.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "settingsHide": "Ocultar configuración",
+    "@settingsHide": {
+        "description": "Button that clears the settings away so the live preview fills the screen"
+    },
+    "settingsShow": "Mostrar configuración",
+    "@settingsShow": {
+        "description": "Button that brings the settings back over the live preview"
+    }
 }

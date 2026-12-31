@@ -82,7 +82,7 @@
     "@selectServer": {
         "description": "Button to navigate back to server selection"
     },
-    "appVersionFooter": "Moonfin versiunea {version}",
+    "appVersionFooter": "BooPlayer versiunea {version}",
     "@appVersionFooter": {
         "description": "App version shown in footer",
         "placeholders": {
@@ -156,7 +156,7 @@
     "@secureStorageUnavailable": {
         "description": "Dialog title when system keyring is inaccessible"
     },
-    "secureStorageUnavailableMessage": "Moonfin nu a putut accesa breloul de chei al sistemului. Autentificarea poate continua, dar stocarea securizată a token-ului poate fi indisponibilă până la deblocarea breloului de chei.",
+    "secureStorageUnavailableMessage": "BooPlayer nu a putut accesa breloul de chei al sistemului. Autentificarea poate continua, dar stocarea securizată a token-ului poate fi indisponibilă până la deblocarea breloului de chei.",
     "@secureStorageUnavailableMessage": {
         "description": "Explanation when secure storage is not available"
     },
@@ -249,7 +249,7 @@
             }
         }
     },
-    "exitApp": "Ieși din Moonfin?",
+    "exitApp": "Ieși din BooPlayer?",
     "@exitApp": {
         "description": "Title of exit confirmation dialog"
     },
@@ -3080,7 +3080,7 @@
     "@customMpvConfPath": {
         "description": "Setting for custom mpv.conf path"
     },
-    "notSetMpvConf": "Nesetat. Moonfin va încerca un mpv.conf implicit în folderele aplicației/datelor.",
+    "notSetMpvConf": "Nesetat. BooPlayer va încerca un mpv.conf implicit în folderele aplicației/datelor.",
     "@notSetMpvConf": {
         "description": "Description when no custom mpv.conf is set"
     },
@@ -3475,7 +3475,7 @@
     "@libraryVisibility": {
         "description": "Section title for library visibility"
     },
-    "libraryVisibilityDescription": "Comută vizibilitatea pe ecranul principal pentru fiecare bibliotecă. Repornește Moonfin pentru ca modificările să aibă efect.",
+    "libraryVisibilityDescription": "Comută vizibilitatea pe ecranul principal pentru fiecare bibliotecă. Repornește BooPlayer pentru ca modificările să aibă efect.",
     "@libraryVisibilityDescription": {
         "description": "Explanation shown on the library visibility settings screen"
     },
@@ -4252,7 +4252,7 @@
     "@cancelRequest": {
         "description": "Button/dialog title to cancel a media request"
     },
-    "playInMoonfin": "Redă în Moonfin",
+    "playInMoonfin": "Redă în BooPlayer",
     "@playInMoonfin": {
         "description": "Button to play available media in Moonfin"
     },
@@ -4306,7 +4306,7 @@
     "@keep": {
         "description": "Button to keep/dismiss a cancel dialog"
     },
-    "itemNotFoundInLibrary": "Elementul nu a fost găsit în biblioteca ta Moonfin",
+    "itemNotFoundInLibrary": "Elementul nu a fost găsit în biblioteca ta BooPlayer",
     "@itemNotFoundInLibrary": {
         "description": "Snackbar when Seerr item cannot be found in Jellyfin"
     },
@@ -4610,7 +4610,7 @@
         }
     },
     "adminServerRebootInProgress": "Repornirea serverului este în curs",
-    "adminServerRebootMessage": "Repornirea serverului este în curs, repornește Moonfin",
+    "adminServerRebootMessage": "Repornirea serverului este în curs, repornește BooPlayer",
     "adminActiveSessions": "Sesiuni active",
     "adminSessionsLoadFailed": "Nu s-au putut încărca sesiunile",
     "adminNoActiveSessions": "Nicio sesiune activă",
@@ -6498,7 +6498,7 @@
     "settingsShowGenresButtonInNavigation": "Afișează butonul de genuri în bara de navigare",
     "settingsShowFavoritesButtonInNavigation": "Afișează butonul de favorite în bara de navigare",
     "settingsShowLibrariesButtonInNavigation": "Afișează butonul de biblioteci în bara de navigare",
-    "settingsLibraryVisibilitySubtitle": "Comută vizibilitatea pe ecranul principal pentru fiecare bibliotecă. Repornește Moonfin pentru ca modificările să aibă efect.",
+    "settingsLibraryVisibilitySubtitle": "Comută vizibilitatea pe ecranul principal pentru fiecare bibliotecă. Repornește BooPlayer pentru ca modificările să aibă efect.",
     "settingsMediaBarAndLocalPreviews": "Bara media și previzualizările locale",
     "settingsVisualOverlays": "Suprapuneri vizuale",
     "settingsSeasonalSurprise": "Surpriză de sezon",
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Licențe",
     "settingsOpenSourceLicenseNotices": "Notificări despre licențele open-source",
     "settingsPrivacyPolicy": "Politica de confidențialitate",
-    "settingsPrivacyPolicySubtitle": "Cum gestionează Moonfin datele tale",
+    "settingsPrivacyPolicySubtitle": "Cum gestionează BooPlayer datele tale",
     "settingsCheckForUpdates": "Verifică actualizările",
-    "settingsCheckForUpdatesSubtitle": "Verifică cea mai recentă versiune Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Verifică cea mai recentă versiune BooPlayer",
     "settingsPoweredByFlutter": "Realizat cu Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# notificare de licență} few {# notificări de licență} other {# de notificări de licență}}",
     "@settingsLicenseNoticesCount": {
@@ -7057,12 +7057,12 @@
     "preferSdhSubtitles": "Preferă subtitrările SDH",
     "preferSdhSubtitlesSubtitle": "Prioritizează pistele de subtitrare SDH/CC la selectarea automată.",
     "webDiagnostics": "Diagnosticare web",
-    "webDiagnosticsTitle": "Diagnosticare web Moonfin",
+    "webDiagnosticsTitle": "Diagnosticare web BooPlayer",
     "webDiagnosticsIntro": "Folosește această pagină pentru a diagnostica problemele de conectivitate ale browserului (CORS, conținut mixt și setări de descoperire).",
     "webDiagnosticsDetectedMixedContentFailure": "A fost detectată o eroare de conținut mixt",
     "webDiagnosticsDetectedCorsPreflightFailure": "A fost detectată o eroare CORS/preflight",
-    "webDiagnosticsMixedContentFailureBody": "Moonfin a detectat o pagină HTTPS care încearcă să apeleze un URL de server HTTP. Browserele blochează această cerere înainte să ajungă la server.",
-    "webDiagnosticsCorsFailureBody": "Moonfin a detectat o eroare de cerere la nivel de browser, cauzată de obicei de lipsa antetelor CORS sau preflight de pe serverul media.",
+    "webDiagnosticsMixedContentFailureBody": "BooPlayer a detectat o pagină HTTPS care încearcă să apeleze un URL de server HTTP. Browserele blochează această cerere înainte să ajungă la server.",
+    "webDiagnosticsCorsFailureBody": "BooPlayer a detectat o eroare de cerere la nivel de browser, cauzată de obicei de lipsa antetelor CORS sau preflight de pe serverul media.",
     "webDiagnosticsTargetUrl": "URL țintă: {url}",
     "@webDiagnosticsTargetUrl": {
         "description": "Target URL shown in diagnostics summary",
@@ -7092,7 +7092,7 @@
     "notConfigured": "neconfigurat",
     "webDiagnosticsMixedContent": "Conținut mixt",
     "webDiagnosticsMixedContentDetected": "Această pagină este încărcată prin HTTPS, dar unul sau mai multe URL-uri configurate folosesc HTTP. Browserele blochează apelurile către API-uri HTTP din pagini HTTPS.",
-    "webDiagnosticsMixedContentFix": "Soluție: servește serverul media sau endpointul proxy prin HTTPS ori încarcă Moonfin prin HTTP doar în rețele locale de încredere.",
+    "webDiagnosticsMixedContentFix": "Soluție: servește serverul media sau endpointul proxy prin HTTPS ori încarcă BooPlayer prin HTTP doar în rețele locale de încredere.",
     "webDiagnosticsNoMixedContentDetected": "Nu a fost detectată nicio configurație evidentă de conținut mixt în setările curente de execuție.",
     "webDiagnosticsCorsChecklist": "Listă de verificare CORS",
     "webDiagnosticsCorsChecklistItem1": "• Permite originea browserului în Access-Control-Allow-Origin.",
@@ -7288,7 +7288,7 @@
     "@detailScreenStyle": {
         "description": "Label for the media detail screen layout style setting"
     },
-    "detailScreenStyleSubtitle": "Clasic este aspectul original Moonfin, centrat. Modern este un aspect cinematic adaptabil. Spotlight este un aspect cu accent pe imaginea principală și carduri de conținut pop-up. Nouveau este un aspect pe tot ecranul, cu secțiunile așezate una sub alta pe pagină. Minimalist înseamnă ilustrații, un singur buton de redare și episoadele.",
+    "detailScreenStyleSubtitle": "Clasic este aspectul original BooPlayer, centrat. Modern este un aspect cinematic adaptabil. Spotlight este un aspect cu accent pe imaginea principală și carduri de conținut pop-up. Nouveau este un aspect pe tot ecranul, cu secțiunile așezate una sub alta pe pagină. Minimalist înseamnă ilustrații, un singur buton de redare și episoadele.",
     "@detailScreenStyleSubtitle": {
         "description": "Explanation under the detail screen style setting"
     },
@@ -7320,11 +7320,11 @@
     "@recommendationSystem": {
         "description": "Label for the Recommendation System setting"
     },
-    "recommendationSystemSubtitle": "Folosește algoritmul local Moonfin Recommends pentru biblioteca ta, motorul Jellyfin Recommends de pe server sau metricile de similaritate TMDb online. Notă: recomandările online necesită integrarea Seerr.",
+    "recommendationSystemSubtitle": "Folosește algoritmul local BooPlayer Recommends pentru biblioteca ta, motorul Jellyfin Recommends de pe server sau metricile de similaritate TMDb online. Notă: recomandările online necesită integrarea Seerr.",
     "@recommendationSystemSubtitle": {
         "description": "Explanation under the recommendation system setting"
     },
-    "recommendationSystemMoonfin": "Moonfin Recommends",
+    "recommendationSystemMoonfin": "BooPlayer Recommends",
     "@recommendationSystemMoonfin": {
         "description": "Recommendation system option: Moonfin Recommends"
     },
@@ -7336,7 +7336,7 @@
     "@recommendationsApplyParentalRatingCap": {
         "description": "Label for the toggle that controls whether similar suggestions are capped by target media parental rating"
     },
-    "recommendationsApplyParentalRatingCapSubtitle": "Limitează sugestiile Moonfin Recommends în funcție de clasificarea parentală a conținutului vizat",
+    "recommendationsApplyParentalRatingCapSubtitle": "Limitează sugestiile BooPlayer Recommends în funcție de clasificarea parentală a conținutului vizat",
     "@recommendationsApplyParentalRatingCapSubtitle": {
         "description": "Explanation under the parental rating cap setting toggle"
     },
@@ -7557,7 +7557,7 @@
     "@shuffleAllMusic": {
         "description": "Car browse action that shuffles the whole music library"
     },
-    "carSignInPrompt": "Autentifică-te în Moonfin pe telefon",
+    "carSignInPrompt": "Autentifică-te în BooPlayer pe telefon",
     "@carSignInPrompt": {
         "description": "Shown in the car when no account is signed in"
     },
@@ -8897,7 +8897,7 @@
     "@impellerRendering": {
         "description": "Title of the setting that selects the Flutter rendering engine (Impeller vs. legacy)."
     },
-    "impellerRenderingSubtitle": "Impeller este motorul GPU modern al Flutter, pentru animații mai fluide și mai puține sacadări. Pe unele TV box-uri și plăci grafice mai vechi poate provoca artefacte sau imagine neagră; dezactivează-l dacă observi astfel de probleme. Opțiunea Automat alege cea mai bună valoare implicită pentru dispozitivul tău. Repornește Moonfin pentru a aplica modificarea.",
+    "impellerRenderingSubtitle": "Impeller este motorul GPU modern al Flutter, pentru animații mai fluide și mai puține sacadări. Pe unele TV box-uri și plăci grafice mai vechi poate provoca artefacte sau imagine neagră; dezactivează-l dacă observi astfel de probleme. Opțiunea Automat alege cea mai bună valoare implicită pentru dispozitivul tău. Repornește BooPlayer pentru a aplica modificarea.",
     "@impellerRenderingSubtitle": {
         "description": "Explanatory description under the rendering engine setting."
     },
@@ -8908,7 +8908,7 @@
     "@impellerRestartTitle": {
         "description": "Title of the dialog shown after changing the rendering engine."
     },
-    "impellerRestartMessage": "Moonfin trebuie repornit pentru a schimba motorul de randare. Închide aplicația acum, apoi redeschide-o pentru a aplica modificarea.",
+    "impellerRestartMessage": "BooPlayer trebuie repornit pentru a schimba motorul de randare. Închide aplicația acum, apoi redeschide-o pentru a aplica modificarea.",
     "@impellerRestartMessage": {
         "description": "Body of the dialog shown after changing the rendering engine."
     },
@@ -9137,7 +9137,7 @@
     "@sdCard": {
         "description": "Download location option for a removable storage volume"
     },
-    "downloadLocationLimitedByAndroid": "Android permite aplicației Moonfin să scrie doar în folderele proprii, iar acest dispozitiv nu are stocare detașabilă. Activează mai sus „Salvează în folderul Descărcări” pentru a păstra descărcările într-un loc accesibil și altor aplicații.",
+    "downloadLocationLimitedByAndroid": "Android permite aplicației BooPlayer să scrie doar în folderele proprii, iar acest dispozitiv nu are stocare detașabilă. Activează mai sus „Salvează în folderul Descărcări” pentru a păstra descărcările într-un loc accesibil și altor aplicații.",
     "@downloadLocationLimitedByAndroid": {
         "description": "Note shown when the only download location Android allows is the default one"
     },
@@ -9620,7 +9620,7 @@
     "@interfaceLayout": {
         "description": "Setting to override which UI layout the app uses"
     },
-    "interfaceLayoutSubtitle": "Suprascrie aspectul detectat când acest dispozitiv este recunoscut greșit. Repornește Moonfin pentru ca modificările să aibă efect.",
+    "interfaceLayoutSubtitle": "Suprascrie aspectul detectat când acest dispozitiv este recunoscut greșit. Repornește BooPlayer pentru ca modificările să aibă efect.",
     "@interfaceLayoutSubtitle": {
         "description": "Subtitle for the interface layout setting"
     },
@@ -10242,7 +10242,7 @@
     "@loadingAnimation": {
         "description": "Setting title for custom loading animation"
     },
-    "loadingAnimationDescription": "Personalizează animațiile de încărcare folosite în Moonfin",
+    "loadingAnimationDescription": "Personalizează animațiile de încărcare folosite în BooPlayer",
     "@loadingAnimationDescription": {
         "description": "Description for loading animation customization settings"
     },
@@ -10589,7 +10589,7 @@
             }
         }
     },
-    "autoDownloadTranscodedForegroundNote": "Calitățile transcodate se descarcă doar cât timp Moonfin este deschis. Calitatea originală se descarcă și în fundal.",
+    "autoDownloadTranscodedForegroundNote": "Calitățile transcodate se descarcă doar cât timp BooPlayer este deschis. Calitatea originală se descarcă și în fundal.",
     "@autoDownloadTranscodedForegroundNote": {
         "description": "Shown under transcoded options when choosing the quality of an auto-download subscription"
     },
@@ -10597,7 +10597,7 @@
     "@autoDownloadTranscodedRunningNote": {
         "description": "Shown under a running transcoded download that a subscription queued"
     },
-    "autoDownloadForegroundOnly": "Se descarcă doar cât timp Moonfin este deschis",
+    "autoDownloadForegroundOnly": "Se descarcă doar cât timp BooPlayer este deschis",
     "@autoDownloadForegroundOnly": {
         "description": "Short note next to a followed series in a transcoded quality"
     },
@@ -10663,7 +10663,7 @@
     "@autoDownloadDeleteAfterWeek": {
         "description": "Delete-after-watching option"
     },
-    "autoDownloadBackgroundRefreshSubtitle": "Permite sistemului să verifice periodic dacă există episoade noi cât timp Moonfin este închis",
+    "autoDownloadBackgroundRefreshSubtitle": "Permite sistemului să verifice periodic dacă există episoade noi cât timp BooPlayer este închis",
     "@autoDownloadBackgroundRefreshSubtitle": {
         "description": "Explains the background refresh setting"
     },
@@ -10671,7 +10671,7 @@
     "@autoDownloadBackgroundRefresh": {
         "description": "Setting that lets the system wake the app to check for new episodes"
     },
-    "autoDownloadBackgroundRefreshDenied": "Reîmprospătarea aplicațiilor în fundal este dezactivată pentru Moonfin. Activeaz-o în Setările iOS.",
+    "autoDownloadBackgroundRefreshDenied": "Reîmprospătarea aplicațiilor în fundal este dezactivată pentru BooPlayer. Activeaz-o în Setările iOS.",
     "@autoDownloadBackgroundRefreshDenied": {
         "description": "Shown when iOS forbids background refresh for the app"
     },
@@ -10679,7 +10679,7 @@
     "@autoDownloadCheckNow": {
         "description": "Button that runs a subscription check immediately"
     },
-    "autoDownloadBackgroundRestrictedAndroid": "Utilizarea în fundal este restricționată pentru Moonfin în Setările Android.",
+    "autoDownloadBackgroundRestrictedAndroid": "Utilizarea în fundal este restricționată pentru BooPlayer în Setările Android.",
     "@autoDownloadBackgroundRestrictedAndroid": {
         "description": "Shown when Android restricts the app from running in the background"
     },
@@ -11178,7 +11178,7 @@
     "@shortcutPlayPause": {
         "description": "Player shortcut action"
     },
-    "shortcutQuit": "Ieși din Moonfin",
+    "shortcutQuit": "Ieși din BooPlayer",
     "@shortcutQuit": {
         "description": "What Ctrl+Q does on desktop"
     },
@@ -12839,7 +12839,7 @@
         "description": "Home row title for a Since You Watched row before its source item is known"
     },
     "sinceYouWatchedSource": "Sursa recomandărilor",
-    "sinceYouWatchedSourceLocal": "Recomandări Moonfin",
+    "sinceYouWatchedSourceLocal": "Recomandări BooPlayer",
     "sinceYouWatchedSourceServer": "Recomandări de la server",
     "sinceYouWatchedSourceOnline": "Similaritate TMDb",
     "sinceYouWatchedSourceType": "Tip sursă",
@@ -13521,7 +13521,7 @@
     "@appIconStarlight": {
         "description": "Name of an app icon with a white logo under a navy night sky with stars"
     },
-    "appIconAndroidCloses": "Moonfin se va închide pentru a-și schimba pictograma. Deschide-l din nou de pe noua pictogramă.",
+    "appIconAndroidCloses": "BooPlayer se va închide pentru a-și schimba pictograma. Deschide-l din nou de pe noua pictogramă.",
     "@appIconAndroidCloses": {
         "description": "Shown on Android before the app icon changes, because Android closes the app to switch its launcher icon"
     },
@@ -13797,7 +13797,7 @@
     "@bookReadingUnavailableTitle": {
         "description": "Title of the dialog shown on Apple TV when the user tries to open a book or comic, which tvOS has no reader for"
     },
-    "bookReadingUnavailableMessage": "Pentru a citi, deschide titlul în Moonfin pe telefon, tabletă sau computer. Cărțile audio se redau în continuare aici.",
+    "bookReadingUnavailableMessage": "Pentru a citi, deschide titlul în BooPlayer pe telefon, tabletă sau computer. Cărțile audio se redau în continuare aici.",
     "@bookReadingUnavailableMessage": {
         "description": "Body of the dialog shown on Apple TV when the user tries to open a book or comic"
     },
@@ -16423,7 +16423,7 @@
     },
     "displaySinceYouWatchedRows": "Afișează rândurile „Pentru că ai vizionat”",
     "displaySinceYouWatchedRowsSubtitle": "Afișează și personalizează rândurile „Pentru că ai vizionat” în secțiunile ecranului Acasă.",
-    "sinceYouWatchedSourceDescription": "Alege sursa recomandărilor (algoritmul local personalizat „Moonfin recomandă”, „Serverul recomandă” de pe serverul tău media sau indicatorii de similaritate TMDb. Notă: recomandările online necesită integrarea cu Seerr).",
+    "sinceYouWatchedSourceDescription": "Alege sursa recomandărilor (algoritmul local personalizat „BooPlayer recomandă”, „Serverul recomandă” de pe serverul tău media sau indicatorii de similaritate TMDb. Notă: recomandările online necesită integrarea cu Seerr).",
     "sinceYouWatchedSourceTypeDescription": "Alege tipul de elemente recomandate",
     "sinceYouWatchedSourceItemDescription": "Alege elementul sursă pe baza căruia se fac recomandările",
     "sinceYouWatchedNumRows": "Număr de rânduri de adăugat",
@@ -16473,7 +16473,7 @@
     "@hdrToneMapping": {
         "description": "Apple TV and Mac player setting that picks the screen's peak brightness so Moonfin tone maps brighter HDR10 video to it"
     },
-    "hdrToneMappingDescription": "Setează această valoare la luminozitatea maximă a ecranului tău, iar titlurile HDR10 masterizate la o luminozitate mai mare vor fi adaptate prin mapare de tonuri în Moonfin, nu de către ecran. Necesită tvOS sau macOS 26. Dolby Vision și HDR10+ se redau ca de obicei. Pe Apple TV, Dolby Atmos în Dolby Digital Plus se redă ca sunet surround standard.",
+    "hdrToneMappingDescription": "Setează această valoare la luminozitatea maximă a ecranului tău, iar titlurile HDR10 masterizate la o luminozitate mai mare vor fi adaptate prin mapare de tonuri în BooPlayer, nu de către ecran. Necesită tvOS sau macOS 26. Dolby Vision și HDR10+ se redau ca de obicei. Pe Apple TV, Dolby Atmos în Dolby Digital Plus se redă ca sunet surround standard.",
     "@hdrToneMappingDescription": {
         "description": "Description for the HDR tone mapping setting. HDR10, HDR10+, Dolby Vision, Dolby Atmos and Dolby Digital Plus are product names"
     },
@@ -16523,7 +16523,7 @@
     },
     "cadenceTipTitle": "Activează potrivirea ratei de cadre",
     "cadenceTipMessage": "Acest videoclip nu poate fi redat fluid la rata actuală de reîmprospătare a televizorului. Pe Apple TV, deschide Setări > Video și audio > Potrivire conținut și activează Potrivire rată de cadre.",
-    "cadenceTipSlowdownHint": "Sau activează Redare fluidă 24 fps pe un televizor de 60 Hz în Moonfin, la Redare > Calitate și decodare.",
+    "cadenceTipSlowdownHint": "Sau activează Redare fluidă 24 fps pe un televizor de 60 Hz în BooPlayer, la Redare > Calitate și decodare.",
     "externalPlayerLiveTvOnly": "Doar TV în direct",
     "@externalPlayerLiveTvOnly": {
         "description": "Setting that limits the external player to Live TV channels"
@@ -16827,7 +16827,7 @@
     "@watchPartyRoomsEmpty": {
         "description": "Empty room list on the Watch Parties screen"
     },
-    "watchPartyPasteHint": "Poți și să lipești un link de invitație aici. Pe telefon, linkul deschide Moonfin direct în petrecere.",
+    "watchPartyPasteHint": "Poți și să lipești un link de invitație aici. Pe telefon, linkul deschide BooPlayer direct în petrecere.",
     "@watchPartyPasteHint": {
         "description": "Hint under the room code field on the Watch Parties screen"
     },
@@ -16893,7 +16893,7 @@
     "@watchPartyYours": {
         "description": "Title of the lobby and party controls"
     },
-    "watchPartyInviteHint": "Lipește-l în orice chat. Deschide o pagină pe acest server cu butonul „Deschide în Moonfin”.",
+    "watchPartyInviteHint": "Lipește-l în orice chat. Deschide o pagină pe acest server cu butonul „Deschide în BooPlayer”.",
     "@watchPartyInviteHint": {
         "description": "Hint under Copy invite link in the lobby"
     },
@@ -18020,11 +18020,11 @@
     "@setupMoonbaseTitle": {
         "description": "Row on the last setup wizard step that opens the Moonbase server plugin dialog"
     },
-    "setupMoonbaseHint": "Un plugin gratuit pentru server care deblochează mai multe funcții în Moonfin",
+    "setupMoonbaseHint": "Un plugin gratuit pentru server care deblochează mai multe funcții în BooPlayer",
     "@setupMoonbaseHint": {
         "description": "Line under the Moonbase row on the last setup wizard step"
     },
-    "setupMoonbaseIntro": "Moonbase este gratuit și rulează pe serverul tău. Cu el, Moonfin primește:",
+    "setupMoonbaseIntro": "Moonbase este gratuit și rulează pe serverul tău. Cu el, BooPlayer primește:",
     "@setupMoonbaseIntro": {
         "description": "First line of the Moonbase dialog, followed by a list of features"
     },
@@ -18145,7 +18145,7 @@
     "@smartDownloadsEnable": {
         "description": "Switch that swaps a watched downloaded episode for the next episodes of the series"
     },
-    "smartDownloadsEnableDescription": "Când termini un episod pe orice dispozitiv, Moonfin le descarcă pe următoarele. Episoadele descărcate de Moonfin sunt șterse după vizionare.",
+    "smartDownloadsEnableDescription": "Când termini un episod pe orice dispozitiv, BooPlayer le descarcă pe următoarele. Episoadele descărcate de BooPlayer sunt șterse după vizionare.",
     "@smartDownloadsEnableDescription": {
         "description": "Explains the smart downloads switch, including that watched episodes are deleted"
     },
@@ -18215,7 +18215,7 @@
     "@topShelf": {
         "description": "Apple TV settings label for what the tvOS home screen shows above the Moonfin icon. Top Shelf is Apple's name for that area"
     },
-    "topShelfDescription": "Ce afișează ecranul principal Apple TV deasupra pictogramei Moonfin atunci când este selectată. Această setare rămâne pe acest dispozitiv.",
+    "topShelfDescription": "Ce afișează ecranul principal Apple TV deasupra pictogramei BooPlayer atunci când este selectată. Această setare rămâne pe acest dispozitiv.",
     "@topShelfDescription": {
         "description": "Apple TV settings subtitle for the Top Shelf option"
     },
@@ -18223,7 +18223,7 @@
     "@topShelfLatestMedia": {
         "description": "Top Shelf option that shows a carousel of the newest items from the home screen's Latest rows"
     },
-    "topShelfAppBanner": "Banner Moonfin",
+    "topShelfAppBanner": "Banner BooPlayer",
     "@topShelfAppBanner": {
         "description": "Top Shelf option that shows only the static Moonfin logo banner, nothing from the library"
     },
@@ -19226,7 +19226,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Această adresă este serviciul compatibil cu Jellyfin al serverului {serverName}. Moonfin se poate conecta direct la Silo la adresa {address}, cu funcțiile proprii Silo.",
+    "siloNativeOfferMessage": "Această adresă este serviciul compatibil cu Jellyfin al serverului {serverName}. BooPlayer se poate conecta direct la Silo la adresa {address}, cu funcțiile proprii Silo.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19246,11 +19246,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Acest server Silo necesită o versiune mai nouă de Moonfin. Actualizează Moonfin pentru a-l folosi.",
+    "siloAppUpdateRequired": "Acest server Silo necesită o versiune mai nouă de BooPlayer. Actualizează BooPlayer pentru a-l folosi.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Acest server Silo este prea vechi pentru această versiune de Moonfin. Actualizează Silo pentru a-l folosi.",
+    "siloServerUpdateRequired": "Acest server Silo este prea vechi pentru această versiune de BooPlayer. Actualizează Silo pentru a-l folosi.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19293,7 +19293,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Acest server Silo necesită o versiune mai nouă de Moonfin pentru redare.",
+    "siloPlaybackUpdateRequired": "Acest server Silo necesită o versiune mai nouă de BooPlayer pentru redare.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -19407,7 +19407,7 @@
     "@rommLinked": {
         "description": "Shown when the user's RomM account is linked and the server sent no user name"
     },
-    "rommUnlinkNote": "Dezasocierea împiedică Moonfin să îți mai folosească cheia RomM. Cheia rămâne în RomM până când o elimini din tokenurile API de acolo.",
+    "rommUnlinkNote": "Dezasocierea împiedică BooPlayer să îți mai folosească cheia RomM. Cheia rămâne în RomM până când o elimini din tokenurile API de acolo.",
     "@rommUnlinkNote": {
         "description": "Explains what Unlink does on the RomM account screen"
     },
@@ -19423,7 +19423,7 @@
     "@rommLinkDenied": {
         "description": "Error when the user declined the RomM link request"
     },
-    "rommUnreachable": "Moonfin nu a putut contacta RomM. Încearcă din nou în câteva momente.",
+    "rommUnreachable": "BooPlayer nu a putut contacta RomM. Încearcă din nou în câteva momente.",
     "@rommUnreachable": {
         "description": "Error when the server couldn't reach RomM while linking"
     },
@@ -19944,7 +19944,7 @@
     "@calendarProblemAdminsOnly": {
         "description": "Calendar message when the server admin keeps the calendar to admins"
     },
-    "calendarProblemNeedsSeerr": "Un administrator trebuie să se autentifice în Seerr din Moonfin înainte să se poată încărca calendarul.",
+    "calendarProblemNeedsSeerr": "Un administrator trebuie să se autentifice în Seerr din BooPlayer înainte să se poată încărca calendarul.",
     "@calendarProblemNeedsSeerr": {
         "description": "Calendar message when the server can't reach Sonarr and Radarr yet"
     },
@@ -20548,11 +20548,11 @@
     "@remoteMediaNotificationSubtitle": {
         "description": "Subtitle for the remote playback notification toggle in General settings on Android mobile"
     },
-    "remoteActivityWatching": "Se vizionează pe Moonfin",
+    "remoteActivityWatching": "Se vizionează pe BooPlayer",
     "@remoteActivityWatching": {
         "description": "Line in the Android media notification that mirrors a video another device on the same account is playing. Moonfin is the app name"
     },
-    "remoteActivityListening": "Se ascultă pe Moonfin",
+    "remoteActivityListening": "Se ascultă pe BooPlayer",
     "@remoteActivityListening": {
         "description": "Line in the Android media notification that mirrors music or an audiobook another device on the same account is playing. Moonfin is the app name"
     },
@@ -21770,5 +21770,70 @@
     "seerrStatusPilot": "Pilot",
     "@seerrStatusPilot": {
         "description": "Series status filter in the Seerr browse dialog. Only a pilot episode was made."
+    },
+    "seerrReleasedDecade": "Anii {year}",
+    "@seerrReleasedDecade": {
+        "description": "Release window filter in the Seerr browse dialog. A decade named by its first year, such as 2010s.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrReleasedBefore": "Înainte de {year}",
+    "@seerrReleasedBefore": {
+        "description": "Release window filter in the Seerr browse dialog. Everything released before this year.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrMinimumValue": "{value}+",
+    "@seerrMinimumValue": {
+        "description": "Minimum rating and minimum votes filters in the Seerr browse dialog. This number or more, such as 7+ or 500+.",
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrRuntimeUnder": "Sub {duration}",
+    "@seerrRuntimeUnder": {
+        "description": "Runtime filter in the Seerr browse dialog. Shorter than a duration such as 30m.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeBetween": "Între {from} și {to}",
+    "@seerrRuntimeBetween": {
+        "description": "Runtime filter in the Seerr browse dialog. Between two durations, such as 30m to 1h.",
+        "placeholders": {
+            "from": {
+                "type": "String"
+            },
+            "to": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeOver": "Peste {duration}",
+    "@seerrRuntimeOver": {
+        "description": "Runtime filter in the Seerr browse dialog. Longer than a duration such as 2h.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "settingsHide": "Ascunde setările",
+    "@settingsHide": {
+        "description": "Button that clears the settings away so the live preview fills the screen"
+    },
+    "settingsShow": "Arată setările",
+    "@settingsShow": {
+        "description": "Button that brings the settings back over the live preview"
     }
 }

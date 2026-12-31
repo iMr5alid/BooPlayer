@@ -8,6 +8,7 @@ import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../widgets/app_brand.dart';
 import '../../../auth/repositories/plex_repository.dart';
 import '../../../data/services/plex_tv_service.dart';
 import '../../../l10n/app_localizations.dart';
@@ -182,7 +183,7 @@ class _PlexSignInScreenState extends State<PlexSignInScreen> {
         maxWidth: qrPin == null ? 700 : 900,
         header: Padding(
           padding: const EdgeInsets.only(bottom: 24),
-          child: Image.asset('assets/images/logo_and_text.png', height: 80),
+          child: AppBrand(height: 80),
         ),
         footer: AnimatedContainer(
           duration: const Duration(milliseconds: 180),

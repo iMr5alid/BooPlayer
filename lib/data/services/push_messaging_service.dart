@@ -100,6 +100,8 @@ class PushMessagingService extends ChangeNotifier {
   /// listener, which retries once a server can.
   Future<void> registerWithCurrentToken() async {
     if (!PlatformDetection.isMobile) return;
+    // The Firebase project is Moonfin's, which this app has no business with.
+    if (AppScope.current.ownInterface) return;
     // A server switch reuses the same FCM token, so drop the last server's
     // registration first and let this one get its own.
     _setRegisteredToken(null);

@@ -78,7 +78,7 @@
     "@selectServer": {
         "description": "Button to navigate back to server selection"
     },
-    "appVersionFooter": "Moonfin 版本{version}",
+    "appVersionFooter": "BooPlayer 版本{version}",
     "@appVersionFooter": {
         "description": "App version shown in footer",
         "placeholders": {
@@ -152,7 +152,7 @@
     "@secureStorageUnavailable": {
         "description": "Dialog title when system keyring is inaccessible"
     },
-    "secureStorageUnavailableMessage": "Moonfin 无法访问您的系统密钥环。登录可以继续，但在密钥环解锁之前，安全令牌存储可能不可用。",
+    "secureStorageUnavailableMessage": "BooPlayer 无法访问您的系统密钥环。登录可以继续，但在密钥环解锁之前，安全令牌存储可能不可用。",
     "@secureStorageUnavailableMessage": {
         "description": "Explanation when secure storage is not available"
     },
@@ -164,7 +164,7 @@
     "@settingsAppearanceTheme": {
         "description": "Title for the theme selection screen and theme settings entry"
     },
-    "settingsAppearanceThemeSubtitle": "在 Moonfin 和 Neon Pulse 之间切换，无需重新启动应用程序",
+    "settingsAppearanceThemeSubtitle": "在 BooPlayer 和 Neon Pulse 之间切换，无需重新启动应用程序",
     "@settingsAppearanceThemeSubtitle": {
         "description": "Subtitle for the theme selection screen and theme settings entry"
     },
@@ -245,7 +245,7 @@
             }
         }
     },
-    "exitApp": "退出Moonfin？",
+    "exitApp": "退出BooPlayer？",
     "@exitApp": {
         "description": "Title of exit confirmation dialog"
     },
@@ -3072,7 +3072,7 @@
     "@customMpvConfPath": {
         "description": "Setting for custom mpv.conf path"
     },
-    "notSetMpvConf": "未设置。 Moonfin 将尝试应用程序/数据文件夹中的默认 mpv.conf。",
+    "notSetMpvConf": "未设置。 BooPlayer 将尝试应用程序/数据文件夹中的默认 mpv.conf。",
     "@notSetMpvConf": {
         "description": "Description when no custom mpv.conf is set"
     },
@@ -3467,7 +3467,7 @@
     "@libraryVisibility": {
         "description": "Section title for library visibility"
     },
-    "libraryVisibilityDescription": "切换每个库的主页可见性。重新启动 Moonfin 以使更改生效。",
+    "libraryVisibilityDescription": "切换每个库的主页可见性。重新启动 BooPlayer 以使更改生效。",
     "@libraryVisibilityDescription": {
         "description": "Explanation shown on the library visibility settings screen"
     },
@@ -3512,7 +3512,7 @@
     "@mediaBarMode": {
         "description": "Setting for choosing media bar style"
     },
-    "mediaBarModeDescription": "在 Moonfin、MakD 之间进行选择，或关闭媒体栏",
+    "mediaBarModeDescription": "在 BooPlayer、MakD 之间进行选择，或关闭媒体栏",
     "@mediaBarModeDescription": {
         "description": "Description for media bar style setting"
     },
@@ -4184,7 +4184,7 @@
     "@cancelRequest": {
         "description": "Button/dialog title to cancel a media request"
     },
-    "playInMoonfin": "玩 Moonfin",
+    "playInMoonfin": "玩 BooPlayer",
     "@playInMoonfin": {
         "description": "Button to play available media in Moonfin"
     },
@@ -4238,7 +4238,7 @@
     "@keep": {
         "description": "Button to keep/dismiss a cancel dialog"
     },
-    "itemNotFoundInLibrary": "在您的 Moonfin 库中找不到项目",
+    "itemNotFoundInLibrary": "在您的 BooPlayer 库中找不到项目",
     "@itemNotFoundInLibrary": {
         "description": "Snackbar when Seerr item cannot be found in Jellyfin"
     },
@@ -4540,7 +4540,7 @@
         }
     },
     "adminServerRebootInProgress": "服务器正在重启",
-    "adminServerRebootMessage": "服务器正在重新启动，请重新启动 Moonfin",
+    "adminServerRebootMessage": "服务器正在重新启动，请重新启动 BooPlayer",
     "adminActiveSessions": "活跃会话",
     "adminSessionsLoadFailed": "无法加载会话",
     "adminNoActiveSessions": "没有活动会话",
@@ -6416,7 +6416,7 @@
     "settingsShowGenresButtonInNavigation": "在导航栏中显示流派按钮",
     "settingsShowFavoritesButtonInNavigation": "在导航栏中显示收藏夹按钮",
     "settingsShowLibrariesButtonInNavigation": "在导航栏中显示库按钮",
-    "settingsLibraryVisibilitySubtitle": "切换每个库的主页可见性。重新启动 Moonfin 以使更改生效。",
+    "settingsLibraryVisibilitySubtitle": "切换每个库的主页可见性。重新启动 BooPlayer 以使更改生效。",
     "settingsMediaBarAndLocalPreviews": "媒体栏和本地预览",
     "settingsVisualOverlays": "视觉叠加",
     "settingsSeasonalSurprise": "季节性惊喜",
@@ -6440,9 +6440,9 @@
     "settingsLicenses": "许可证",
     "settingsOpenSourceLicenseNotices": "开源许可声明",
     "settingsPrivacyPolicy": "隐私政策",
-    "settingsPrivacyPolicySubtitle": "Moonfin 如何处理您的数据",
+    "settingsPrivacyPolicySubtitle": "BooPlayer 如何处理您的数据",
     "settingsCheckForUpdates": "检查更新",
-    "settingsCheckForUpdatesSubtitle": "检查最新的 Moonfin 版本",
+    "settingsCheckForUpdatesSubtitle": "检查最新的 BooPlayer 版本",
     "settingsPoweredByFlutter": "由颤动提供支持",
     "settingsLicenseNoticesCount": "{count, plural, one {# license notice} other {# license notices}}",
     "@settingsLicenseNoticesCount": {
@@ -6971,12 +6971,12 @@
     "preferSdhSubtitles": "Prefer SDH subtitles",
     "preferSdhSubtitlesSubtitle": "Prioritize SDH/CC subtitle tracks when auto-selecting.",
     "webDiagnostics": "Web diagnostics",
-    "webDiagnosticsTitle": "Moonfin Web Diagnostics",
+    "webDiagnosticsTitle": "BooPlayer Web Diagnostics",
     "webDiagnosticsIntro": "Use this page to diagnose browser connectivity issues (CORS, mixed content, and discovery settings).",
     "webDiagnosticsDetectedMixedContentFailure": "Detected Mixed-Content Failure",
     "webDiagnosticsDetectedCorsPreflightFailure": "Detected CORS/Preflight Failure",
-    "webDiagnosticsMixedContentFailureBody": "Moonfin detected an HTTPS page trying to call an HTTP server URL. Browsers block this request before it reaches your server.",
-    "webDiagnosticsCorsFailureBody": "Moonfin detected a browser-level request failure that is commonly caused by missing CORS or preflight headers on the media server.",
+    "webDiagnosticsMixedContentFailureBody": "BooPlayer detected an HTTPS page trying to call an HTTP server URL. Browsers block this request before it reaches your server.",
+    "webDiagnosticsCorsFailureBody": "BooPlayer detected a browser-level request failure that is commonly caused by missing CORS or preflight headers on the media server.",
     "webDiagnosticsTargetUrl": "Target URL: {url}",
     "@webDiagnosticsTargetUrl": {
         "description": "Target URL shown in diagnostics summary",
@@ -7006,7 +7006,7 @@
     "notConfigured": "not configured",
     "webDiagnosticsMixedContent": "Mixed Content",
     "webDiagnosticsMixedContentDetected": "This page is loaded over HTTPS, but one or more configured URLs are HTTP. Browsers block HTTPS pages from calling HTTP APIs.",
-    "webDiagnosticsMixedContentFix": "Fix: serve your media server or proxy endpoint via HTTPS, or load Moonfin over HTTP on trusted local networks only.",
+    "webDiagnosticsMixedContentFix": "Fix: serve your media server or proxy endpoint via HTTPS, or load BooPlayer over HTTP on trusted local networks only.",
     "webDiagnosticsNoMixedContentDetected": "No obvious mixed-content configuration detected from current runtime settings.",
     "webDiagnosticsCorsChecklist": "CORS Checklist",
     "webDiagnosticsCorsChecklistItem1": "• Allow the browser origin in Access-Control-Allow-Origin.",
@@ -8266,11 +8266,11 @@
     "@recommendationSystem": {
         "description": "Label for the Recommendation System setting"
     },
-    "recommendationSystemSubtitle": "使用“Moonfin 推荐”本地媒体库算法、您媒体服务器上的“服务器推荐”，或在线 TMDb 相似度指标。注意：在线推荐需要集成 Seerr。",
+    "recommendationSystemSubtitle": "使用“BooPlayer 推荐”本地媒体库算法、您媒体服务器上的“服务器推荐”，或在线 TMDb 相似度指标。注意：在线推荐需要集成 Seerr。",
     "@recommendationSystemSubtitle": {
         "description": "Explanation under the recommendation system setting"
     },
-    "recommendationSystemMoonfin": "Moonfin 推荐",
+    "recommendationSystemMoonfin": "BooPlayer 推荐",
     "@recommendationSystemMoonfin": {
         "description": "Recommendation system option: Moonfin Recommends"
     },
@@ -8290,7 +8290,7 @@
     "@recommendationsApplyParentalRatingCap": {
         "description": "Label for the toggle that controls whether similar suggestions are capped by target media parental rating"
     },
-    "recommendationsApplyParentalRatingCapSubtitle": "根据目标媒体的家长分级限制“Moonfin 推荐”内容",
+    "recommendationsApplyParentalRatingCapSubtitle": "根据目标媒体的家长分级限制“BooPlayer 推荐”内容",
     "@recommendationsApplyParentalRatingCapSubtitle": {
         "description": "Explanation under the parental rating cap setting toggle"
     },
@@ -8350,7 +8350,7 @@
     "@appIconStarlight": {
         "description": "Name of an app icon with a white logo under a navy night sky with stars"
     },
-    "appIconAndroidCloses": "Moonfin 将关闭以更换图标。请通过新图标重新打开应用。",
+    "appIconAndroidCloses": "BooPlayer 将关闭以更换图标。请通过新图标重新打开应用。",
     "@appIconAndroidCloses": {
         "description": "Shown on Android before the app icon changes, because Android closes the app to switch its launcher icon"
     },
@@ -8370,7 +8370,7 @@
     "@interfaceLayout": {
         "description": "Setting to override which UI layout the app uses"
     },
-    "interfaceLayoutSubtitle": "当设备识别有误时，手动覆盖检测到的布局。重启 Moonfin 后生效。",
+    "interfaceLayoutSubtitle": "当设备识别有误时，手动覆盖检测到的布局。重启 BooPlayer 后生效。",
     "@interfaceLayoutSubtitle": {
         "description": "Subtitle for the interface layout setting"
     },
@@ -8948,7 +8948,7 @@
     "@shuffleAllMusic": {
         "description": "Car browse action that shuffles the whole music library"
     },
-    "carSignInPrompt": "请在您的手机上登入 Moonfin",
+    "carSignInPrompt": "请在您的手机上登入 BooPlayer",
     "@carSignInPrompt": {
         "description": "Shown in the car when no account is signed in"
     },
@@ -9150,7 +9150,7 @@
     "@shortcutToggleFullscreen": {
         "description": "F11 and Alt+Enter anywhere, F in the player"
     },
-    "shortcutQuit": "退出 Moonfin",
+    "shortcutQuit": "退出 BooPlayer",
     "@shortcutQuit": {
         "description": "What Ctrl+Q does on desktop"
     },
@@ -9286,7 +9286,7 @@
     "@bookReadingUnavailableTitle": {
         "description": "Title of the dialog shown on Apple TV when the user tries to open a book or comic, which tvOS has no reader for"
     },
-    "bookReadingUnavailableMessage": "请在手机、平板或电脑上的 Moonfin 中打开阅读。有声书仍可在此播放。",
+    "bookReadingUnavailableMessage": "请在手机、平板或电脑上的 BooPlayer 中打开阅读。有声书仍可在此播放。",
     "@bookReadingUnavailableMessage": {
         "description": "Body of the dialog shown on Apple TV when the user tries to open a book or comic"
     },
@@ -9638,7 +9638,7 @@
     "@loadingAnimation": {
         "description": "Setting title for custom loading animation"
     },
-    "loadingAnimationDescription": "自定义 Moonfin 全局使用的加载动画",
+    "loadingAnimationDescription": "自定义 BooPlayer 全局使用的加载动画",
     "@loadingAnimationDescription": {
         "description": "Description for loading animation customization settings"
     },
@@ -10731,7 +10731,7 @@
     "@sdCard": {
         "description": "Download location option for a removable storage volume"
     },
-    "downloadLocationLimitedByAndroid": "Android 仅允许 Moonfin 写入其专属文件夹，且此设备没有可移动存储设备。请开启上方的“保存到下载文件夹”选项，以便其他应用访问已下载的内容。",
+    "downloadLocationLimitedByAndroid": "Android 仅允许 BooPlayer 写入其专属文件夹，且此设备没有可移动存储设备。请开启上方的“保存到下载文件夹”选项，以便其他应用访问已下载的内容。",
     "@downloadLocationLimitedByAndroid": {
         "description": "Note shown when the only download location Android allows is the default one"
     },
@@ -14010,8 +14010,8 @@
     "displaySinceYouWatchedRows": "显示“因为您看过”行",
     "displaySinceYouWatchedRowsSubtitle": "在“首页板块”中显示和自定义“因为您看过”行。",
     "sinceYouWatchedSource": "推荐来源",
-    "sinceYouWatchedSourceDescription": "选择推荐来源（Moonfin 推荐为自定义本地算法，服务器推荐来自您的媒体服务器，或选用 TMDb 的相似度指标。注意：在线推荐需要集成 Seerr）。",
-    "sinceYouWatchedSourceLocal": "Moonfin 推荐",
+    "sinceYouWatchedSourceDescription": "选择推荐来源（BooPlayer 推荐为自定义本地算法，服务器推荐来自您的媒体服务器，或选用 TMDb 的相似度指标。注意：在线推荐需要集成 Seerr）。",
+    "sinceYouWatchedSourceLocal": "BooPlayer 推荐",
     "sinceYouWatchedSourceServer": "服务器推荐",
     "sinceYouWatchedSourceOnline": "TMDb 相似度",
     "sinceYouWatchedSourceType": "来源类型",
@@ -14103,7 +14103,7 @@
     "@hdrToneMapping": {
         "description": "Apple TV and Mac player setting that picks the screen's peak brightness so Moonfin tone maps brighter HDR10 video to it"
     },
-    "hdrToneMappingDescription": "设为您的屏幕峰值亮度后，母版亮度更高的 HDR10 内容将由 Moonfin 进行色调映射，而非交给屏幕处理。需要 tvOS 或 macOS 26。Dolby Vision 和 HDR10+ 照常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 将以普通环绕声播放。",
+    "hdrToneMappingDescription": "设为您的屏幕峰值亮度后，母版亮度更高的 HDR10 内容将由 BooPlayer 进行色调映射，而非交给屏幕处理。需要 tvOS 或 macOS 26。Dolby Vision 和 HDR10+ 照常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 将以普通环绕声播放。",
     "@hdrToneMappingDescription": {
         "description": "Description for the HDR tone mapping setting. HDR10, HDR10+, Dolby Vision, Dolby Atmos and Dolby Digital Plus are product names"
     },
@@ -14153,7 +14153,7 @@
     },
     "cadenceTipTitle": "开启匹配帧速率",
     "cadenceTipMessage": "此视频在您电视当前的刷新率下无法流畅播放。请在 Apple TV 上打开“设置 > 视频和音频 > 匹配内容”，并开启“匹配帧速率”。",
-    "cadenceTipSlowdownHint": "或者在 Moonfin 的“播放 > 画质与解码”中开启“在 60 Hz 电视上流畅播放 24 fps”。",
+    "cadenceTipSlowdownHint": "或者在 BooPlayer 的“播放 > 画质与解码”中开启“在 60 Hz 电视上流畅播放 24 fps”。",
     "externalPlayerLiveTvOnly": "仅限直播电视",
     "@externalPlayerLiveTvOnly": {
         "description": "Setting that limits the external player to Live TV channels"
@@ -14458,7 +14458,7 @@
     "@watchPartyRoomsEmpty": {
         "description": "Empty room list on the Watch Parties screen"
     },
-    "watchPartyPasteHint": "您也可以直接在此粘贴邀请链接。在手机上，打开链接会直接进入 Moonfin 派对。",
+    "watchPartyPasteHint": "您也可以直接在此粘贴邀请链接。在手机上，打开链接会直接进入 BooPlayer 派对。",
     "@watchPartyPasteHint": {
         "description": "Hint under the room code field on the Watch Parties screen"
     },
@@ -14524,7 +14524,7 @@
     "@watchPartyYours": {
         "description": "Title of the lobby and party controls"
     },
-    "watchPartyInviteHint": "可粘贴到任意聊天中。它会打开此服务器上的页面，其中包含“在 Moonfin 中打开”按钮。",
+    "watchPartyInviteHint": "可粘贴到任意聊天中。它会打开此服务器上的页面，其中包含“在 BooPlayer 中打开”按钮。",
     "@watchPartyInviteHint": {
         "description": "Hint under Copy invite link in the lobby"
     },
@@ -16229,7 +16229,7 @@
     "@impellerRendering": {
         "description": "Title of the setting that selects the Flutter rendering engine (Impeller vs. legacy)."
     },
-    "impellerRenderingSubtitle": "Impeller 是 Flutter 的现代 GPU 渲染器，可带来更流畅的动画并减少卡顿。在部分电视盒子和较旧的 GPU 上，它可能导致画面异常或黑屏；如遇此类情况，请将其关闭。选择“自动”将为您的设备挑选最佳默认设置。重启 Moonfin 后生效。",
+    "impellerRenderingSubtitle": "Impeller 是 Flutter 的现代 GPU 渲染器，可带来更流畅的动画并减少卡顿。在部分电视盒子和较旧的 GPU 上，它可能导致画面异常或黑屏；如遇此类情况，请将其关闭。选择“自动”将为您的设备挑选最佳默认设置。重启 BooPlayer 后生效。",
     "@impellerRenderingSubtitle": {
         "description": "Explanatory description under the rendering engine setting."
     },
@@ -16239,7 +16239,7 @@
     "@impellerRestartTitle": {
         "description": "Title of the dialog shown after changing the rendering engine."
     },
-    "impellerRestartMessage": "更改渲染引擎需要重启 Moonfin。请立即关闭应用，然后重新打开以应用更改。",
+    "impellerRestartMessage": "更改渲染引擎需要重启 BooPlayer。请立即关闭应用，然后重新打开以应用更改。",
     "@impellerRestartMessage": {
         "description": "Body of the dialog shown after changing the rendering engine."
     },
@@ -17123,11 +17123,11 @@
     "@setupMoonbaseTitle": {
         "description": "Row on the last setup wizard step that opens the Moonbase server plugin dialog"
     },
-    "setupMoonbaseHint": "免费的服务器插件，解锁更多 Moonfin 功能",
+    "setupMoonbaseHint": "免费的服务器插件，解锁更多 BooPlayer 功能",
     "@setupMoonbaseHint": {
         "description": "Line under the Moonbase row on the last setup wizard step"
     },
-    "setupMoonbaseIntro": "Moonbase 免费且运行在您的服务器上。安装后，Moonfin 将获得：",
+    "setupMoonbaseIntro": "Moonbase 免费且运行在您的服务器上。安装后，BooPlayer 将获得：",
     "@setupMoonbaseIntro": {
         "description": "First line of the Moonbase dialog, followed by a list of features"
     },
@@ -17298,7 +17298,7 @@
             }
         }
     },
-    "autoDownloadTranscodedForegroundNote": "转码画质仅在 Moonfin 打开时下载。原始画质也可在后台下载。",
+    "autoDownloadTranscodedForegroundNote": "转码画质仅在 BooPlayer 打开时下载。原始画质也可在后台下载。",
     "@autoDownloadTranscodedForegroundNote": {
         "description": "Shown under transcoded options when choosing the quality of an auto-download subscription"
     },
@@ -17306,7 +17306,7 @@
     "@autoDownloadTranscodedRunningNote": {
         "description": "Shown under a running transcoded download that a subscription queued"
     },
-    "autoDownloadForegroundOnly": "仅在 Moonfin 打开时下载",
+    "autoDownloadForegroundOnly": "仅在 BooPlayer 打开时下载",
     "@autoDownloadForegroundOnly": {
         "description": "Short note next to a followed series in a transcoded quality"
     },
@@ -17340,7 +17340,7 @@
     "@smartDownloadsEnable": {
         "description": "Switch that swaps a watched downloaded episode for the next episodes of the series"
     },
-    "smartDownloadsEnableDescription": "当您在任意设备上看完一集后，Moonfin 会下载接下来的剧集。这些剧集在观看后会被删除。",
+    "smartDownloadsEnableDescription": "当您在任意设备上看完一集后，BooPlayer 会下载接下来的剧集。这些剧集在观看后会被删除。",
     "@smartDownloadsEnableDescription": {
         "description": "Explains the smart downloads switch, including that watched episodes are deleted"
     },
@@ -17438,15 +17438,15 @@
     "@autoDownloadBackgroundRefresh": {
         "description": "Setting that lets the system wake the app to check for new episodes"
     },
-    "autoDownloadBackgroundRefreshSubtitle": "允许系统在 Moonfin 关闭时定期检查新剧集",
+    "autoDownloadBackgroundRefreshSubtitle": "允许系统在 BooPlayer 关闭时定期检查新剧集",
     "@autoDownloadBackgroundRefreshSubtitle": {
         "description": "Explains the background refresh setting"
     },
-    "autoDownloadBackgroundRefreshDenied": "Moonfin 的后台 App 刷新已停用。请在 iOS 设置中启用。",
+    "autoDownloadBackgroundRefreshDenied": "BooPlayer 的后台 App 刷新已停用。请在 iOS 设置中启用。",
     "@autoDownloadBackgroundRefreshDenied": {
         "description": "Shown when iOS forbids background refresh for the app"
     },
-    "autoDownloadBackgroundRestrictedAndroid": "Moonfin 的后台使用已在 Android 设置中受到限制。",
+    "autoDownloadBackgroundRestrictedAndroid": "BooPlayer 的后台使用已在 Android 设置中受到限制。",
     "@autoDownloadBackgroundRestrictedAndroid": {
         "description": "Shown when Android restricts the app from running in the background"
     },
@@ -17720,7 +17720,7 @@
     "@topShelf": {
         "description": "Apple TV settings label for what the tvOS home screen shows above the Moonfin icon. Top Shelf is Apple's name for that area"
     },
-    "topShelfDescription": "在 Apple TV 主屏幕上选中 Moonfin 图标时，图标上方显示的内容。此设置仅保存在本设备上。",
+    "topShelfDescription": "在 Apple TV 主屏幕上选中 BooPlayer 图标时，图标上方显示的内容。此设置仅保存在本设备上。",
     "@topShelfDescription": {
         "description": "Apple TV settings subtitle for the Top Shelf option"
     },
@@ -17728,7 +17728,7 @@
     "@topShelfLatestMedia": {
         "description": "Top Shelf option that shows a carousel of the newest items from the home screen's Latest rows"
     },
-    "topShelfAppBanner": "Moonfin 横幅",
+    "topShelfAppBanner": "BooPlayer 横幅",
     "@topShelfAppBanner": {
         "description": "Top Shelf option that shows only the static Moonfin logo banner, nothing from the library"
     },
@@ -18879,7 +18879,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "此地址是 {serverName} 的 Jellyfin 兼容服务。Moonfin 可通过 {address} 直接连接到 Silo，并使用 Silo 的原生功能。",
+    "siloNativeOfferMessage": "此地址是 {serverName} 的 Jellyfin 兼容服务。BooPlayer 可通过 {address} 直接连接到 Silo，并使用 Silo 的原生功能。",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -18899,11 +18899,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "此 Silo 服务器需要更新版本的 Moonfin。请更新 Moonfin 后使用。",
+    "siloAppUpdateRequired": "此 Silo 服务器需要更新版本的 BooPlayer。请更新 BooPlayer 后使用。",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "此 Silo 服务器版本过旧，无法与此版本的 Moonfin 兼容。请更新 Silo 后使用。",
+    "siloServerUpdateRequired": "此 Silo 服务器版本过旧，无法与此版本的 BooPlayer 兼容。请更新 Silo 后使用。",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -18955,7 +18955,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "此 Silo 服务器需要更新版本的 Moonfin 才能播放。",
+    "siloPlaybackUpdateRequired": "此 Silo 服务器需要更新版本的 BooPlayer 才能播放。",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -19077,7 +19077,7 @@
     "@rommLinked": {
         "description": "Shown when the user's RomM account is linked and the server sent no user name"
     },
-    "rommUnlinkNote": "取消关联后，Moonfin 将停止使用您的 RomM 密钥。该密钥会继续保留在 RomM 中，直至您前往 RomM 的 API 令牌中将其移除。",
+    "rommUnlinkNote": "取消关联后，BooPlayer 将停止使用您的 RomM 密钥。该密钥会继续保留在 RomM 中，直至您前往 RomM 的 API 令牌中将其移除。",
     "@rommUnlinkNote": {
         "description": "Explains what Unlink does on the RomM account screen"
     },
@@ -19093,7 +19093,7 @@
     "@rommLinkDenied": {
         "description": "Error when the user declined the RomM link request"
     },
-    "rommUnreachable": "Moonfin 无法连接到 RomM。请稍后重试。",
+    "rommUnreachable": "BooPlayer 无法连接到 RomM。请稍后重试。",
     "@rommUnreachable": {
         "description": "Error when the server couldn't reach RomM while linking"
     },
@@ -19622,7 +19622,7 @@
     "@calendarProblemAdminsOnly": {
         "description": "Calendar message when the server admin keeps the calendar to admins"
     },
-    "calendarProblemNeedsSeerr": "需由管理员在 Moonfin 中登入 Seerr 后，方可加载日历。",
+    "calendarProblemNeedsSeerr": "需由管理员在 BooPlayer 中登入 Seerr 后，方可加载日历。",
     "@calendarProblemNeedsSeerr": {
         "description": "Calendar message when the server can't reach Sonarr and Radarr yet"
     },
@@ -20238,11 +20238,11 @@
     "@remoteMediaNotificationSubtitle": {
         "description": "Subtitle for the remote playback notification toggle in General settings on Android mobile"
     },
-    "remoteActivityWatching": "正在 Moonfin 上观看",
+    "remoteActivityWatching": "正在 BooPlayer 上观看",
     "@remoteActivityWatching": {
         "description": "Line in the Android media notification that mirrors a video another device on the same account is playing. Moonfin is the app name"
     },
-    "remoteActivityListening": "正在 Moonfin 上收听",
+    "remoteActivityListening": "正在 BooPlayer 上收听",
     "@remoteActivityListening": {
         "description": "Line in the Android media notification that mirrors music or an audiobook another device on the same account is playing. Moonfin is the app name"
     },
@@ -21572,5 +21572,70 @@
     "seerrStatusPilot": "试播集",
     "@seerrStatusPilot": {
         "description": "Series status filter in the Seerr browse dialog. Only a pilot episode was made."
+    },
+    "seerrReleasedDecade": "{year} 年代",
+    "@seerrReleasedDecade": {
+        "description": "Release window filter in the Seerr browse dialog. A decade named by its first year, such as 2010s.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrReleasedBefore": "早于 {year} 年",
+    "@seerrReleasedBefore": {
+        "description": "Release window filter in the Seerr browse dialog. Everything released before this year.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrMinimumValue": "{value}+",
+    "@seerrMinimumValue": {
+        "description": "Minimum rating and minimum votes filters in the Seerr browse dialog. This number or more, such as 7+ or 500+.",
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrRuntimeUnder": "少于 {duration}",
+    "@seerrRuntimeUnder": {
+        "description": "Runtime filter in the Seerr browse dialog. Shorter than a duration such as 30m.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeBetween": "{from} 至 {to}",
+    "@seerrRuntimeBetween": {
+        "description": "Runtime filter in the Seerr browse dialog. Between two durations, such as 30m to 1h.",
+        "placeholders": {
+            "from": {
+                "type": "String"
+            },
+            "to": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeOver": "超过 {duration}",
+    "@seerrRuntimeOver": {
+        "description": "Runtime filter in the Seerr browse dialog. Longer than a duration such as 2h.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "settingsHide": "隐藏设置",
+    "@settingsHide": {
+        "description": "Button that clears the settings away so the live preview fills the screen"
+    },
+    "settingsShow": "显示设置",
+    "@settingsShow": {
+        "description": "Button that brings the settings back over the live preview"
     }
 }

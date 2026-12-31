@@ -35,9 +35,11 @@ class EmbyUserViewsApi implements UserViewsApi {
       final revision = _cacheRevision;
       final response = await _dio.get('/Users/$userId/Views');
       final views = response.data as Map<String, dynamic>;
-      final result = includeHidden && revision == _cacheRevision
-          ? await _withExcludedViews(userId, views, revision)
-          : views;
+      final result = _inScope(
+        includeHidden && revision == _cacheRevision
+            ? await _withExcludedViews(userId, views, revision)
+            : views,
+      );
       if (accountRevision != _accountRevision) {
         throw StateError('Emby account changed while loading library views');
       }
@@ -49,6 +51,25 @@ class EmbyUserViewsApi implements UserViewsApi {
     throw StateError(
       'Emby configuration kept changing while loading library views',
     );
+  }
+
+  /// [views] without the libraries the app doesn't cover, so that no screen,
+  /// row or settings list has to leave them out for itself.
+  static Map<String, dynamic> _inScope(Map<String, dynamic> views) {
+    final items = (views['Items'] as List?) ?? const [];
+    final shown = items
+        .where(
+          (item) =>
+              item is! Map ||
+              AppScope.current.showsLibrary(item['CollectionType']?.toString()),
+        )
+        .toList(growable: false);
+    if (shown.length == items.length) return views;
+    return <String, dynamic>{
+      ...views,
+      'Items': shown,
+      'TotalRecordCount': shown.length,
+    };
   }
 
   Future<Map<String, dynamic>> _withExcludedViews(

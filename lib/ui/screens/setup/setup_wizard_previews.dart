@@ -3695,6 +3695,8 @@ Widget detailStylePreview(DetailScreenStyle style) => _liveOrFallback(
       DetailScreenStyle.quickLook => _quickLookDetail(context, items),
       DetailScreenStyle.frost => _frostDetail(context, items.first),
       DetailScreenStyle.marquee => _marqueeDetail(context, items.first),
+      // Amber is laid out as Premiere is: the title low over its art, centered.
+      DetailScreenStyle.amber => _premiereDetail(context, items.first),
     };
   },
   fallback: _fallbackDetail(style),

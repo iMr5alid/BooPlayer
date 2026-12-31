@@ -82,7 +82,7 @@
     "@selectServer": {
         "description": "Button to navigate back to server selection"
     },
-    "appVersionFooter": "إصدار Moonfin {version}",
+    "appVersionFooter": "إصدار BooPlayer {version}",
     "@appVersionFooter": {
         "description": "App version shown in footer",
         "placeholders": {
@@ -156,7 +156,7 @@
     "@secureStorageUnavailable": {
         "description": "Dialog title when system keyring is inaccessible"
     },
-    "secureStorageUnavailableMessage": "تعذّر على Moonfin الوصول إلى سلسلة مفاتيح النظام. يمكنك متابعة تسجيل الدخول، لكن قد لا يكون التخزين الآمن لرمز الدخول متاحًا حتى إلغاء قفل سلسلة المفاتيح.",
+    "secureStorageUnavailableMessage": "تعذّر على BooPlayer الوصول إلى سلسلة مفاتيح النظام. يمكنك متابعة تسجيل الدخول، لكن قد لا يكون التخزين الآمن لرمز الدخول متاحًا حتى إلغاء قفل سلسلة المفاتيح.",
     "@secureStorageUnavailableMessage": {
         "description": "Explanation when secure storage is not available"
     },
@@ -249,7 +249,7 @@
             }
         }
     },
-    "exitApp": "هل تريد الخروج من Moonfin؟",
+    "exitApp": "هل تريد الخروج من BooPlayer؟",
     "@exitApp": {
         "description": "Title of exit confirmation dialog"
     },
@@ -3080,7 +3080,7 @@
     "@customMpvConfPath": {
         "description": "Setting for custom mpv.conf path"
     },
-    "notSetMpvConf": "غير محدد. سيحاول Moonfin استخدام ملف mpv.conf افتراضي في مجلدات التطبيق والبيانات.",
+    "notSetMpvConf": "غير محدد. سيحاول BooPlayer استخدام ملف mpv.conf افتراضي في مجلدات التطبيق والبيانات.",
     "@notSetMpvConf": {
         "description": "Description when no custom mpv.conf is set"
     },
@@ -3475,7 +3475,7 @@
     "@libraryVisibility": {
         "description": "Section title for library visibility"
     },
-    "libraryVisibilityDescription": "التحكم في إظهار كل مكتبة في الرئيسية. أعد تشغيل Moonfin لتطبيق التغييرات.",
+    "libraryVisibilityDescription": "التحكم في إظهار كل مكتبة في الرئيسية. أعد تشغيل BooPlayer لتطبيق التغييرات.",
     "@libraryVisibilityDescription": {
         "description": "Explanation shown on the library visibility settings screen"
     },
@@ -4252,7 +4252,7 @@
     "@cancelRequest": {
         "description": "Button/dialog title to cancel a media request"
     },
-    "playInMoonfin": "تشغيل في Moonfin",
+    "playInMoonfin": "تشغيل في BooPlayer",
     "@playInMoonfin": {
         "description": "Button to play available media in Moonfin"
     },
@@ -4306,7 +4306,7 @@
     "@keep": {
         "description": "Button to keep/dismiss a cancel dialog"
     },
-    "itemNotFoundInLibrary": "لم يُعثر على العنصر في مكتبتك على Moonfin",
+    "itemNotFoundInLibrary": "لم يُعثر على العنصر في مكتبتك على BooPlayer",
     "@itemNotFoundInLibrary": {
         "description": "Snackbar when Seerr item cannot be found in Jellyfin"
     },
@@ -4610,7 +4610,7 @@
         }
     },
     "adminServerRebootInProgress": "إعادة تشغيل الخادم قيد التنفيذ",
-    "adminServerRebootMessage": "إعادة تشغيل الخادم قيد التنفيذ، يُرجى إعادة تشغيل Moonfin",
+    "adminServerRebootMessage": "إعادة تشغيل الخادم قيد التنفيذ، يُرجى إعادة تشغيل BooPlayer",
     "adminActiveSessions": "الجلسات النشطة",
     "adminSessionsLoadFailed": "تعذّر تحميل الجلسات",
     "adminNoActiveSessions": "لا توجد جلسات نشطة",
@@ -6498,7 +6498,7 @@
     "settingsShowGenresButtonInNavigation": "إظهار زر التصنيفات في شريط التنقل",
     "settingsShowFavoritesButtonInNavigation": "إظهار زر المفضلة في شريط التنقل",
     "settingsShowLibrariesButtonInNavigation": "إظهار زر المكتبات في شريط التنقل",
-    "settingsLibraryVisibilitySubtitle": "إظهار كل مكتبة أو إخفاؤها في الرئيسية. أعد تشغيل Moonfin لتطبيق التغييرات.",
+    "settingsLibraryVisibilitySubtitle": "إظهار كل مكتبة أو إخفاؤها في الرئيسية. أعد تشغيل BooPlayer لتطبيق التغييرات.",
     "settingsMediaBarAndLocalPreviews": "شريط الوسائط والمعاينات المحلية",
     "settingsVisualOverlays": "التراكبات المرئية",
     "settingsSeasonalSurprise": "مفاجأة موسمية",
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "التراخيص",
     "settingsOpenSourceLicenseNotices": "إشعارات التراخيص المفتوحة المصدر",
     "settingsPrivacyPolicy": "سياسة الخصوصية",
-    "settingsPrivacyPolicySubtitle": "كيف يتعامل Moonfin مع بياناتك",
+    "settingsPrivacyPolicySubtitle": "كيف يتعامل BooPlayer مع بياناتك",
     "settingsCheckForUpdates": "التحقق من التحديثات",
-    "settingsCheckForUpdatesSubtitle": "التحقق من أحدث إصدار لـ Moonfin",
+    "settingsCheckForUpdatesSubtitle": "التحقق من أحدث إصدار لـ BooPlayer",
     "settingsPoweredByFlutter": "مدعوم من رفرفة",
     "settingsLicenseNoticesCount": "{count, plural, zero{# إشعارات ترخيص} one{# إشعار ترخيص} two{# إشعارا ترخيص} few{# إشعارات ترخيص} many{# إشعار ترخيص} other{# إشعار ترخيص}}",
     "@settingsLicenseNoticesCount": {
@@ -7057,12 +7057,12 @@
     "preferSdhSubtitles": "تفضيل ترجمات SDH",
     "preferSdhSubtitlesSubtitle": "إعطاء الأولوية لمسارات ترجمة SDH/CC عند التحديد التلقائي.",
     "webDiagnostics": "تشخيص الويب",
-    "webDiagnosticsTitle": "تشخيص الويب في Moonfin",
+    "webDiagnosticsTitle": "تشخيص الويب في BooPlayer",
     "webDiagnosticsIntro": "استخدم هذه الصفحة لتشخيص مشكلات اتصال المتصفح (CORS والمحتوى المختلط وإعدادات الاكتشاف).",
     "webDiagnosticsDetectedMixedContentFailure": "اكتُشِف فشل بسبب المحتوى المختلط",
     "webDiagnosticsDetectedCorsPreflightFailure": "اكتُشِف فشل في CORS أو الطلب المسبق",
-    "webDiagnosticsMixedContentFailureBody": "اكتشف Moonfin صفحة HTTPS تحاول الاتصال بعنوان URL لخادم HTTP. تحظر المتصفحات هذا الطلب قبل وصوله إلى خادمك.",
-    "webDiagnosticsCorsFailureBody": "اكتشف Moonfin فشل طلب على مستوى المتصفح، يحدث عادةً بسبب غياب ترويسات CORS أو الطلب المسبق في خادم الوسائط.",
+    "webDiagnosticsMixedContentFailureBody": "اكتشف BooPlayer صفحة HTTPS تحاول الاتصال بعنوان URL لخادم HTTP. تحظر المتصفحات هذا الطلب قبل وصوله إلى خادمك.",
+    "webDiagnosticsCorsFailureBody": "اكتشف BooPlayer فشل طلب على مستوى المتصفح، يحدث عادةً بسبب غياب ترويسات CORS أو الطلب المسبق في خادم الوسائط.",
     "webDiagnosticsTargetUrl": "عنوان URL المستهدف: {url}",
     "@webDiagnosticsTargetUrl": {
         "description": "Target URL shown in diagnostics summary",
@@ -7092,7 +7092,7 @@
     "notConfigured": "غير مهيّأ",
     "webDiagnosticsMixedContent": "المحتوى المختلط",
     "webDiagnosticsMixedContentDetected": "حُمِّلت هذه الصفحة عبر HTTPS، لكن عنوان URL واحدًا أو أكثر من العناوين المهيّأة يستخدم HTTP. تحظر المتصفحات اتصال صفحات HTTPS بواجهات API عبر HTTP.",
-    "webDiagnosticsMixedContentFix": "الحل: وفّر الوصول إلى خادم الوسائط أو نقطة نهاية الوكيل عبر HTTPS، أو حمّل Moonfin عبر HTTP على الشبكات المحلية الموثوقة فقط.",
+    "webDiagnosticsMixedContentFix": "الحل: وفّر الوصول إلى خادم الوسائط أو نقطة نهاية الوكيل عبر HTTPS، أو حمّل BooPlayer عبر HTTP على الشبكات المحلية الموثوقة فقط.",
     "webDiagnosticsNoMixedContentDetected": "لم تُكتشف أي تهيئة واضحة للمحتوى المختلط في إعدادات وقت التشغيل الحالية.",
     "webDiagnosticsCorsChecklist": "قائمة التحقق من CORS",
     "webDiagnosticsCorsChecklistItem1": "• السماح بأصل المتصفح في Access-Control-Allow-Origin.",
@@ -7320,11 +7320,11 @@
     "@recommendationSystem": {
         "description": "Label for the Recommendation System setting"
     },
-    "recommendationSystemSubtitle": "استخدم خوارزمية «توصيات Moonfin» للمكتبة المحلية، أو «توصيات الخادم» من خادم الوسائط لديك، أو مقاييس التشابه من TMDb عبر الإنترنت. ملاحظة: تتطلب التوصيات عبر الإنترنت التكامل مع Seerr.",
+    "recommendationSystemSubtitle": "استخدم خوارزمية «توصيات BooPlayer» للمكتبة المحلية، أو «توصيات الخادم» من خادم الوسائط لديك، أو مقاييس التشابه من TMDb عبر الإنترنت. ملاحظة: تتطلب التوصيات عبر الإنترنت التكامل مع Seerr.",
     "@recommendationSystemSubtitle": {
         "description": "Explanation under the recommendation system setting"
     },
-    "recommendationSystemMoonfin": "توصيات Moonfin",
+    "recommendationSystemMoonfin": "توصيات BooPlayer",
     "@recommendationSystemMoonfin": {
         "description": "Recommendation system option: Moonfin Recommends"
     },
@@ -7336,7 +7336,7 @@
     "@recommendationsApplyParentalRatingCap": {
         "description": "Label for the toggle that controls whether similar suggestions are capped by target media parental rating"
     },
-    "recommendationsApplyParentalRatingCapSubtitle": "تقييد نتائج «توصيات Moonfin» وفق التصنيف العمري للمحتوى المعني",
+    "recommendationsApplyParentalRatingCapSubtitle": "تقييد نتائج «توصيات BooPlayer» وفق التصنيف العمري للمحتوى المعني",
     "@recommendationsApplyParentalRatingCapSubtitle": {
         "description": "Explanation under the parental rating cap setting toggle"
     },
@@ -7557,7 +7557,7 @@
     "@shuffleAllMusic": {
         "description": "Car browse action that shuffles the whole music library"
     },
-    "carSignInPrompt": "سجّل الدخول إلى Moonfin على هاتفك",
+    "carSignInPrompt": "سجّل الدخول إلى BooPlayer على هاتفك",
     "@carSignInPrompt": {
         "description": "Shown in the car when no account is signed in"
     },
@@ -8897,7 +8897,7 @@
     "@impellerRendering": {
         "description": "Title of the setting that selects the Flutter rendering engine (Impeller vs. legacy)."
     },
-    "impellerRenderingSubtitle": "يُعدّ Impeller محرك التصيير الحديث في Flutter المعتمد على GPU لتقديم رسوم متحركة أكثر سلاسةً وتقليل التقطّع. قد يسبّب خللًا في العرض أو شاشة سوداء عند تشغيل الفيديو على بعض أجهزة البث التلفزيوني ومعالجات GPU الأقدم؛ اضبطه على «إيقاف» إذا واجهت ذلك. يختار الوضع «التلقائي» أفضل إعداد افتراضي لجهازك. أعد تشغيل Moonfin لتطبيق التغيير.",
+    "impellerRenderingSubtitle": "يُعدّ Impeller محرك التصيير الحديث في Flutter المعتمد على GPU لتقديم رسوم متحركة أكثر سلاسةً وتقليل التقطّع. قد يسبّب خللًا في العرض أو شاشة سوداء عند تشغيل الفيديو على بعض أجهزة البث التلفزيوني ومعالجات GPU الأقدم؛ اضبطه على «إيقاف» إذا واجهت ذلك. يختار الوضع «التلقائي» أفضل إعداد افتراضي لجهازك. أعد تشغيل BooPlayer لتطبيق التغيير.",
     "@impellerRenderingSubtitle": {
         "description": "Explanatory description under the rendering engine setting."
     },
@@ -8908,7 +8908,7 @@
     "@impellerRestartTitle": {
         "description": "Title of the dialog shown after changing the rendering engine."
     },
-    "impellerRestartMessage": "يحتاج Moonfin إلى إعادة التشغيل لتغيير محرك التصيير. أغلق التطبيق الآن، ثم أعد فتحه لتطبيق التغيير.",
+    "impellerRestartMessage": "يحتاج BooPlayer إلى إعادة التشغيل لتغيير محرك التصيير. أغلق التطبيق الآن، ثم أعد فتحه لتطبيق التغيير.",
     "@impellerRestartMessage": {
         "description": "Body of the dialog shown after changing the rendering engine."
     },
@@ -8963,7 +8963,7 @@
     "@interfaceLayout": {
         "description": "Setting to override which UI layout the app uses"
     },
-    "interfaceLayoutSubtitle": "تجاوز التخطيط المكتشف عند التعرّف خطأً على هذا الجهاز. أعد تشغيل Moonfin لتطبيق التغييرات.",
+    "interfaceLayoutSubtitle": "تجاوز التخطيط المكتشف عند التعرّف خطأً على هذا الجهاز. أعد تشغيل BooPlayer لتطبيق التغييرات.",
     "@interfaceLayoutSubtitle": {
         "description": "Subtitle for the interface layout setting"
     },
@@ -9706,7 +9706,7 @@
     "@settingsPreviewSaved": {
         "description": "Tag on the option that is saved while another option is being tried in the Settings live preview"
     },
-    "sinceYouWatchedSourceLocal": "توصيات Moonfin",
+    "sinceYouWatchedSourceLocal": "توصيات BooPlayer",
     "sinceYouWatchedSourceOnline": "تشابه TMDb",
     "calendarSettingsSpecials": "الحلقات الخاصة",
     "@calendarSettingsSpecials": {
@@ -10360,7 +10360,7 @@
     "@appIconStarlight": {
         "description": "Name of an app icon with a white logo under a navy night sky with stars"
     },
-    "appIconAndroidCloses": "سيُغلق Moonfin لتغيير أيقونته. أعد فتحه من الأيقونة الجديدة.",
+    "appIconAndroidCloses": "سيُغلق BooPlayer لتغيير أيقونته. أعد فتحه من الأيقونة الجديدة.",
     "@appIconAndroidCloses": {
         "description": "Shown on Android before the app icon changes, because Android closes the app to switch its launcher icon"
     },
@@ -10741,7 +10741,7 @@
     "@shortcutToggleFullscreen": {
         "description": "F11 and Alt+Enter anywhere, F in the player"
     },
-    "shortcutQuit": "إنهاء Moonfin",
+    "shortcutQuit": "إنهاء BooPlayer",
     "@shortcutQuit": {
         "description": "What Ctrl+Q does on desktop"
     },
@@ -10877,7 +10877,7 @@
     "@bookReadingUnavailableTitle": {
         "description": "Title of the dialog shown on Apple TV when the user tries to open a book or comic, which tvOS has no reader for"
     },
-    "bookReadingUnavailableMessage": "افتحه في Moonfin على هاتف أو جهاز لوحي أو حاسوب لقراءته. لا يزال بإمكانك تشغيل الكتب الصوتية هنا.",
+    "bookReadingUnavailableMessage": "افتحه في BooPlayer على هاتف أو جهاز لوحي أو حاسوب لقراءته. لا يزال بإمكانك تشغيل الكتب الصوتية هنا.",
     "@bookReadingUnavailableMessage": {
         "description": "Body of the dialog shown on Apple TV when the user tries to open a book or comic"
     },
@@ -11175,7 +11175,7 @@
     "@loadingAnimation": {
         "description": "Setting title for custom loading animation"
     },
-    "loadingAnimationDescription": "تخصيص حركات التحميل المستخدمة في Moonfin",
+    "loadingAnimationDescription": "تخصيص حركات التحميل المستخدمة في BooPlayer",
     "@loadingAnimationDescription": {
         "description": "Description for loading animation customization settings"
     },
@@ -12070,7 +12070,7 @@
     "@sdCard": {
         "description": "Download location option for a removable storage volume"
     },
-    "downloadLocationLimitedByAndroid": "يسمح Android لتطبيق Moonfin بالكتابة في مجلداته الخاصة فقط، ولا يحتوي هذا الجهاز على وحدة تخزين قابلة للإزالة. فعّل خيار «حفظ في مجلد التنزيلات» أعلاه لتخزين التنزيلات في موقع يمكن للتطبيقات الأخرى الوصول إليه.",
+    "downloadLocationLimitedByAndroid": "يسمح Android لتطبيق BooPlayer بالكتابة في مجلداته الخاصة فقط، ولا يحتوي هذا الجهاز على وحدة تخزين قابلة للإزالة. فعّل خيار «حفظ في مجلد التنزيلات» أعلاه لتخزين التنزيلات في موقع يمكن للتطبيقات الأخرى الوصول إليه.",
     "@downloadLocationLimitedByAndroid": {
         "description": "Note shown when the only download location Android allows is the default one"
     },
@@ -14600,7 +14600,7 @@
     "displaySinceYouWatchedRows": "عرض صفوف «لأنك شاهدت»",
     "displaySinceYouWatchedRowsSubtitle": "عرض صفوف «لأنك شاهدت» وتخصيصها في أقسام الرئيسية.",
     "sinceYouWatchedSource": "مصدر التوصيات",
-    "sinceYouWatchedSourceDescription": "اختر مصدر التوصيات (توصيات Moonfin بخوارزميتها المحلية المخصصة، أو توصيات الخادم من خادم الوسائط لديك، أو معايير التشابه من TMDb. ملاحظة: تتطلب التوصيات عبر الإنترنت التكامل مع Seerr).",
+    "sinceYouWatchedSourceDescription": "اختر مصدر التوصيات (توصيات BooPlayer بخوارزميتها المحلية المخصصة، أو توصيات الخادم من خادم الوسائط لديك، أو معايير التشابه من TMDb. ملاحظة: تتطلب التوصيات عبر الإنترنت التكامل مع Seerr).",
     "sinceYouWatchedSourceServer": "توصيات الخادم",
     "sinceYouWatchedSourceType": "نوع المصدر",
     "sinceYouWatchedSourceTypeDescription": "اختر نوع العناصر للتوصيات",
@@ -14675,7 +14675,7 @@
     "@hdrToneMapping": {
         "description": "Apple TV and Mac player setting that picks the screen's peak brightness so Moonfin tone maps brighter HDR10 video to it"
     },
-    "hdrToneMappingDescription": "اضبط هذا الخيار على أقصى سطوع لشاشتك، فيتولى Moonfin، بدلًا من الشاشة، تخطيط الدرجات اللونية لأعمال HDR10 ذات السطوع الأعلى لتتوافق معه. يتطلب tvOS أو macOS 26. يستمر تشغيل Dolby Vision وHDR10+ كالمعتاد. أما على Apple TV، فيُشغَّل Dolby Atmos ضمن Dolby Digital Plus بصوت محيطي عادي.",
+    "hdrToneMappingDescription": "اضبط هذا الخيار على أقصى سطوع لشاشتك، فيتولى BooPlayer، بدلًا من الشاشة، تخطيط الدرجات اللونية لأعمال HDR10 ذات السطوع الأعلى لتتوافق معه. يتطلب tvOS أو macOS 26. يستمر تشغيل Dolby Vision وHDR10+ كالمعتاد. أما على Apple TV، فيُشغَّل Dolby Atmos ضمن Dolby Digital Plus بصوت محيطي عادي.",
     "@hdrToneMappingDescription": {
         "description": "Description for the HDR tone mapping setting. HDR10, HDR10+, Dolby Vision, Dolby Atmos and Dolby Digital Plus are product names"
     },
@@ -14725,7 +14725,7 @@
     },
     "cadenceTipTitle": "تفعيل مطابقة معدل الإطارات",
     "cadenceTipMessage": "لا يمكن تشغيل هذا الفيديو بسلاسة بمعدل التحديث الحالي لتلفازك. على جهاز Apple TV، افتح الإعدادات > الفيديو والصوت > مطابقة المحتوى، ثم فعّل مطابقة معدل الإطارات.",
-    "cadenceTipSlowdownHint": "أو فعّل خيار «تشغيل سلس بمعدل 24 FPS على تلفاز 60 هرتز» في Moonfin ضمن التشغيل > الجودة وفك الترميز.",
+    "cadenceTipSlowdownHint": "أو فعّل خيار «تشغيل سلس بمعدل 24 FPS على تلفاز 60 هرتز» في BooPlayer ضمن التشغيل > الجودة وفك الترميز.",
     "externalPlayerLiveTvOnly": "البث التلفزيوني المباشر فقط",
     "@externalPlayerLiveTvOnly": {
         "description": "Setting that limits the external player to Live TV channels"
@@ -15029,7 +15029,7 @@
     "@watchPartyRoomsEmpty": {
         "description": "Empty room list on the Watch Parties screen"
     },
-    "watchPartyPasteHint": "يمكنك أيضًا لصق رابط الدعوة هنا. على الهاتف، يفتح الرابط الحفلة في Moonfin مباشرةً.",
+    "watchPartyPasteHint": "يمكنك أيضًا لصق رابط الدعوة هنا. على الهاتف، يفتح الرابط الحفلة في BooPlayer مباشرةً.",
     "@watchPartyPasteHint": {
         "description": "Hint under the room code field on the Watch Parties screen"
     },
@@ -15095,7 +15095,7 @@
     "@watchPartyYours": {
         "description": "Title of the lobby and party controls"
     },
-    "watchPartyInviteHint": "ألصقه في أي محادثة. يفتح صفحة على هذا الخادم تتضمن زر «فتح في Moonfin».",
+    "watchPartyInviteHint": "ألصقه في أي محادثة. يفتح صفحة على هذا الخادم تتضمن زر «فتح في BooPlayer».",
     "@watchPartyInviteHint": {
         "description": "Hint under Copy invite link in the lobby"
     },
@@ -17307,11 +17307,11 @@
     "@setupMoonbaseTitle": {
         "description": "Row on the last setup wizard step that opens the Moonbase server plugin dialog"
     },
-    "setupMoonbaseHint": "مكوّن إضافي مجاني للخادم يتيح المزيد من مزايا Moonfin",
+    "setupMoonbaseHint": "مكوّن إضافي مجاني للخادم يتيح المزيد من مزايا BooPlayer",
     "@setupMoonbaseHint": {
         "description": "Line under the Moonbase row on the last setup wizard step"
     },
-    "setupMoonbaseIntro": "المكوّن الإضافي Moonbase مجاني ويعمل على خادمك، ومعه يحصل Moonfin على:",
+    "setupMoonbaseIntro": "المكوّن الإضافي Moonbase مجاني ويعمل على خادمك، ومعه يحصل BooPlayer على:",
     "@setupMoonbaseIntro": {
         "description": "First line of the Moonbase dialog, followed by a list of features"
     },
@@ -17482,7 +17482,7 @@
             }
         }
     },
-    "autoDownloadTranscodedForegroundNote": "لا تُنزَّل الجودات التي حُوِّل ترميزها إلا عندما يكون Moonfin مفتوحًا. أما الجودة الأصلية فتُنزَّل في الخلفية أيضًا.",
+    "autoDownloadTranscodedForegroundNote": "لا تُنزَّل الجودات التي حُوِّل ترميزها إلا عندما يكون BooPlayer مفتوحًا. أما الجودة الأصلية فتُنزَّل في الخلفية أيضًا.",
     "@autoDownloadTranscodedForegroundNote": {
         "description": "Shown under transcoded options when choosing the quality of an auto-download subscription"
     },
@@ -17490,7 +17490,7 @@
     "@autoDownloadTranscodedRunningNote": {
         "description": "Shown under a running transcoded download that a subscription queued"
     },
-    "autoDownloadForegroundOnly": "التنزيل فقط عندما يكون Moonfin مفتوحًا",
+    "autoDownloadForegroundOnly": "التنزيل فقط عندما يكون BooPlayer مفتوحًا",
     "@autoDownloadForegroundOnly": {
         "description": "Short note next to a followed series in a transcoded quality"
     },
@@ -17524,7 +17524,7 @@
     "@smartDownloadsEnable": {
         "description": "Switch that swaps a watched downloaded episode for the next episodes of the series"
     },
-    "smartDownloadsEnableDescription": "عند الانتهاء من مشاهدة حلقة على أي جهاز، ينزّل Moonfin الحلقات التالية. وتُحذف الحلقات التي ينزّلها بمجرد مشاهدتها.",
+    "smartDownloadsEnableDescription": "عند الانتهاء من مشاهدة حلقة على أي جهاز، ينزّل BooPlayer الحلقات التالية. وتُحذف الحلقات التي ينزّلها بمجرد مشاهدتها.",
     "@smartDownloadsEnableDescription": {
         "description": "Explains the smart downloads switch, including that watched episodes are deleted"
     },
@@ -17622,15 +17622,15 @@
     "@autoDownloadBackgroundRefresh": {
         "description": "Setting that lets the system wake the app to check for new episodes"
     },
-    "autoDownloadBackgroundRefreshSubtitle": "السماح للنظام بالتحقق من الحلقات الجديدة دوريًا عندما يكون Moonfin مغلقًا",
+    "autoDownloadBackgroundRefreshSubtitle": "السماح للنظام بالتحقق من الحلقات الجديدة دوريًا عندما يكون BooPlayer مغلقًا",
     "@autoDownloadBackgroundRefreshSubtitle": {
         "description": "Explains the background refresh setting"
     },
-    "autoDownloadBackgroundRefreshDenied": "تحديث التطبيقات في الخلفية معطّل لتطبيق Moonfin. فعّله من إعدادات iOS.",
+    "autoDownloadBackgroundRefreshDenied": "تحديث التطبيقات في الخلفية معطّل لتطبيق BooPlayer. فعّله من إعدادات iOS.",
     "@autoDownloadBackgroundRefreshDenied": {
         "description": "Shown when iOS forbids background refresh for the app"
     },
-    "autoDownloadBackgroundRestrictedAndroid": "تم تقييد استخدام Moonfin في الخلفية ضمن إعدادات Android.",
+    "autoDownloadBackgroundRestrictedAndroid": "تم تقييد استخدام BooPlayer في الخلفية ضمن إعدادات Android.",
     "@autoDownloadBackgroundRestrictedAndroid": {
         "description": "Shown when Android restricts the app from running in the background"
     },
@@ -17884,7 +17884,7 @@
     "@topShelf": {
         "description": "Apple TV settings label for what the tvOS home screen shows above the Moonfin icon. Top Shelf is Apple's name for that area"
     },
-    "topShelfDescription": "ما تعرضه الشاشة الرئيسية في Apple TV فوق أيقونة Moonfin عند تحديدها. يبقى هذا الإعداد على هذا الجهاز فقط.",
+    "topShelfDescription": "ما تعرضه الشاشة الرئيسية في Apple TV فوق أيقونة BooPlayer عند تحديدها. يبقى هذا الإعداد على هذا الجهاز فقط.",
     "@topShelfDescription": {
         "description": "Apple TV settings subtitle for the Top Shelf option"
     },
@@ -17892,7 +17892,7 @@
     "@topShelfLatestMedia": {
         "description": "Top Shelf option that shows a carousel of the newest items from the home screen's Latest rows"
     },
-    "topShelfAppBanner": "بانر Moonfin",
+    "topShelfAppBanner": "بانر BooPlayer",
     "@topShelfAppBanner": {
         "description": "Top Shelf option that shows only the static Moonfin logo banner, nothing from the library"
     },
@@ -19019,7 +19019,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "يمثّل هذا العنوان الخدمة المتوافقة مع Jellyfin لخادم {serverName}. يمكن لـ Moonfin الاتصال بـ Silo مباشرة عبر {address} للاستفادة من ميزات Silo الأصلية.",
+    "siloNativeOfferMessage": "يمثّل هذا العنوان الخدمة المتوافقة مع Jellyfin لخادم {serverName}. يمكن لـ BooPlayer الاتصال بـ Silo مباشرة عبر {address} للاستفادة من ميزات Silo الأصلية.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19039,11 +19039,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "يتطلب خادم Silo هذا إصدارًا أحدث من Moonfin. حدّث Moonfin لاستخدامه.",
+    "siloAppUpdateRequired": "يتطلب خادم Silo هذا إصدارًا أحدث من BooPlayer. حدّث BooPlayer لاستخدامه.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "خادم Silo هذا أقدم من أن يتوافق مع هذا الإصدار من Moonfin. حدّث Silo لاستخدامه.",
+    "siloServerUpdateRequired": "خادم Silo هذا أقدم من أن يتوافق مع هذا الإصدار من BooPlayer. حدّث Silo لاستخدامه.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19095,7 +19095,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "يتطلب خادم Silo هذا إصدارًا أحدث من Moonfin للتشغيل.",
+    "siloPlaybackUpdateRequired": "يتطلب خادم Silo هذا إصدارًا أحدث من BooPlayer للتشغيل.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -19217,7 +19217,7 @@
     "@rommLinked": {
         "description": "Shown when the user's RomM account is linked and the server sent no user name"
     },
-    "rommUnlinkNote": "يوقف إلغاء الربط استخدام Moonfin لمفتاح RomM الخاص بك. ويبقى المفتاح في RomM حتى تزيله من رموز API.",
+    "rommUnlinkNote": "يوقف إلغاء الربط استخدام BooPlayer لمفتاح RomM الخاص بك. ويبقى المفتاح في RomM حتى تزيله من رموز API.",
     "@rommUnlinkNote": {
         "description": "Explains what Unlink does on the RomM account screen"
     },
@@ -19233,7 +19233,7 @@
     "@rommLinkDenied": {
         "description": "Error when the user declined the RomM link request"
     },
-    "rommUnreachable": "تعذّر على Moonfin الوصول إلى RomM. حاول مرة أخرى بعد قليل.",
+    "rommUnreachable": "تعذّر على BooPlayer الوصول إلى RomM. حاول مرة أخرى بعد قليل.",
     "@rommUnreachable": {
         "description": "Error when the server couldn't reach RomM while linking"
     },
@@ -19266,6 +19266,10 @@
     "@readOnTmdb": {
         "description": "Button in an opened review that opens the review on the TMDB website"
     },
+    "embyOnlyAddServerSubtitle": "بحسابك في Emby Connect، أو عبر العنوان",
+    "embyOnlyAddressChoice": "خادم Emby على شبكتك أو عبر الإنترنت",
+    "embyOnlyDetectNote": "يعمل مع خوادم Emby.",
+    "embyOnlyServerError": "هذا خادم {product}، والتطبيق يتصل بخوادم Emby فقط.",
     "addServerButtonSubtitle": "عبر العنوان، أو باستخدام حساب Plex أو Emby Connect",
     "@addServerButtonSubtitle": {
         "description": "Second line of the Add Server button on the server screen"
@@ -19754,7 +19758,7 @@
     "@calendarProblemAdminsOnly": {
         "description": "Calendar message when the server admin keeps the calendar to admins"
     },
-    "calendarProblemNeedsSeerr": "يجب على المسؤول تسجيل الدخول إلى Seerr في Moonfin قبل تحميل التقويم.",
+    "calendarProblemNeedsSeerr": "يجب على المسؤول تسجيل الدخول إلى Seerr في BooPlayer قبل تحميل التقويم.",
     "@calendarProblemNeedsSeerr": {
         "description": "Calendar message when the server can't reach Sonarr and Radarr yet"
     },
@@ -20362,11 +20366,11 @@
     "@remoteMediaNotificationSubtitle": {
         "description": "Subtitle for the remote playback notification toggle in General settings on Android mobile"
     },
-    "remoteActivityWatching": "المشاهدة على Moonfin",
+    "remoteActivityWatching": "المشاهدة على BooPlayer",
     "@remoteActivityWatching": {
         "description": "Line in the Android media notification that mirrors a video another device on the same account is playing. Moonfin is the app name"
     },
-    "remoteActivityListening": "الاستماع على Moonfin",
+    "remoteActivityListening": "الاستماع على BooPlayer",
     "@remoteActivityListening": {
         "description": "Line in the Android media notification that mirrors music or an audiobook another device on the same account is playing. Moonfin is the app name"
     },
@@ -21688,5 +21692,143 @@
     "seerrStatusPilot": "الحلقة التجريبية",
     "@seerrStatusPilot": {
         "description": "Series status filter in the Seerr browse dialog. Only a pilot episode was made."
+    },
+    "seerrReleasedDecade": "عقد {year}",
+    "@seerrReleasedDecade": {
+        "description": "Release window filter in the Seerr browse dialog. A decade named by its first year, such as 2010s.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrReleasedBefore": "قبل {year}",
+    "@seerrReleasedBefore": {
+        "description": "Release window filter in the Seerr browse dialog. Everything released before this year.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrMinimumValue": "{value}+",
+    "@seerrMinimumValue": {
+        "description": "Minimum rating and minimum votes filters in the Seerr browse dialog. This number or more, such as 7+ or 500+.",
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrRuntimeUnder": "أقل من {duration}",
+    "@seerrRuntimeUnder": {
+        "description": "Runtime filter in the Seerr browse dialog. Shorter than a duration such as 30m.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeBetween": "من {from} إلى {to}",
+    "@seerrRuntimeBetween": {
+        "description": "Runtime filter in the Seerr browse dialog. Between two durations, such as 30m to 1h.",
+        "placeholders": {
+            "from": {
+                "type": "String"
+            },
+            "to": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeOver": "أكثر من {duration}",
+    "@seerrRuntimeOver": {
+        "description": "Runtime filter in the Seerr browse dialog. Longer than a duration such as 2h.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "settingsHide": "إخفاء الإعدادات",
+    "@settingsHide": {
+        "description": "Button that clears the settings away so the live preview fills the screen"
+    },
+    "settingsShow": "إظهار الإعدادات",
+    "@settingsShow": {
+        "description": "Button that brings the settings back over the live preview"
+    },
+    "detailScreenStyleAmber": "عنبر",
+    "@detailScreenStyleAmber": {
+        "description": "Name of the details page style that is this app's own"
+    },
+    "setupDetailAmberHint": "الملصق يملأ أعلى الصفحة ويذوب في ألوانه، وتحته زر التشغيل وأزرار زجاجية",
+    "@setupDetailAmberHint": {
+        "description": "Describes the Amber details page style in the setup wizard"
+    },
+    "themeAmber": "عنبر",
+    "@themeAmber": {
+        "description": "Name of this app's own theme"
+    },
+    "themeAmberSubtitle": "أسود صافٍ وزجاج داكن ولمسة عنبرية",
+    "@themeAmberSubtitle": {
+        "description": "Describes the Amber theme"
+    },
+    "continueWatchingAction": "متابعة",
+    "@continueWatchingAction": {
+        "description": "Play button label for a title that was left partway"
+    },
+    "exploreTitle": "استكشاف",
+    "@exploreTitle": {
+        "description": "Title of the screen for browsing and searching the library"
+    },
+    "exploreAll": "الكل",
+    "@exploreAll": {
+        "description": "Chip that shows every genre"
+    },
+    "exploreEmpty": "ما فيه شي يطابق اختيارك",
+    "@exploreEmpty": {
+        "description": "Shown when the picked chips and search leave no titles"
+    },
+    "exploreSortRecentlyAdded": "المضاف حديثًا",
+    "@exploreSortRecentlyAdded": {
+        "description": "Sort option"
+    },
+    "exploreSortName": "الاسم",
+    "@exploreSortName": {
+        "description": "Sort option"
+    },
+    "exploreSortReleaseDate": "تاريخ الإصدار",
+    "@exploreSortReleaseDate": {
+        "description": "Sort option"
+    },
+    "exploreSortRating": "التقييم",
+    "@exploreSortRating": {
+        "description": "Sort option"
+    },
+    "exploreUnwatchedOnly": "غير المشاهد فقط",
+    "@exploreUnwatchedOnly": {
+        "description": "Filter that hides watched titles"
+    },
+    "exploreFavoritesOnly": "المفضلة فقط",
+    "@exploreFavoritesOnly": {
+        "description": "Filter that keeps only favorites"
+    },
+    "exploreSurpriseMe": "اختر لي",
+    "@exploreSurpriseMe": {
+        "description": "Button that opens a random title from the ones shown"
+    },
+    "playbackFromTime": "من {time}",
+    "@playbackFromTime": {
+        "description": "Under the Continue button, the time playback picks up from, like 6:12",
+        "placeholders": {
+            "time": {
+                "type": "String"
+            }
+        }
+    },
+    "exploreSearchEverything": "ابحث بكل شي، مع الأشخاص والحلقات",
+    "@exploreSearchEverything": {
+        "description": "Button on the Explore screen that opens the full search with what was typed"
     }
 }

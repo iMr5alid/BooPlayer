@@ -16,6 +16,7 @@ library;
 
 import 'dart:io';
 import 'package:flutter/foundation.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 enum DistributionChannel {
   apk,
@@ -71,6 +72,8 @@ class AppDistribution {
   /// Returns false for store/managed distributions (AAB, AUR, PKG, Microsoft
   /// Store, signed IPA), which update through their store.
   static bool get supportsInAppUpdates {
+    // The releases page belongs to Moonfin, whose builds aren't this app.
+    if (AppScope.current.ownInterface) return false;
     switch (channel) {
       case DistributionChannel.apk:
       case DistributionChannel.macosDmg:

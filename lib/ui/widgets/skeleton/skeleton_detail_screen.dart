@@ -7,6 +7,7 @@ import '../../../preference/preference_constants.dart';
 import '../../../preference/user_preferences.dart';
 import '../../../util/overview_text.dart';
 import '../../../util/platform_detection.dart';
+import '../../screens/detail/amber/amber_skeleton.dart';
 import '../../screens/detail/detail_layout_metrics.dart';
 import '../../screens/detail/frost/frost_detail_content.dart';
 import '../../screens/detail/marquee/marquee_skeleton.dart';
@@ -53,6 +54,7 @@ class DetailScreenSkeleton extends StatelessWidget {
         DetailScreenStyle.quickLook => _buildQuickLook(context),
         DetailScreenStyle.frost => _buildFrost(context),
         DetailScreenStyle.marquee => const MarqueeSkeleton(),
+        DetailScreenStyle.amber => const AmberSkeleton(),
       },
     );
   }

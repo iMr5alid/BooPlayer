@@ -673,7 +673,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get appIconAndroidCloses =>
-      'Moonfin ће се затворити ради промене иконе. Отвори га поново преко нове иконе.';
+      'BooPlayer ће се затворити ради промене иконе. Отвори га поново преко нове иконе.';
 
   @override
   String get interfaceStyleAutomatic => 'Аутоматски';
@@ -2141,7 +2141,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get carSignInPrompt =>
-      'Пријавите се у апликацију Мунфин (Moonfin) на телефону';
+      'Пријавите се у апликацију Мунфин (BooPlayer) на телефону';
 
   @override
   String get carServerUnreachable => 'Није могуће повезати се са сервером';
@@ -2645,7 +2645,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get bookReadingUnavailableMessage =>
-      'Отвори у апликацији Moonfin на телефону, таблету или рачунару ради читања. Аудио-књиге се и даље пуштају овде.';
+      'Отвори у апликацији BooPlayer на телефону, таблету или рачунару ради читања. Аудио-књиге се и даље пуштају овде.';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -3520,7 +3520,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get loadingAnimationDescription =>
-      'Прилагодите анимације учитавања које се користе широм Мунфина (Moonfin)';
+      'Прилагодите анимације учитавања које се користе широм Мунфина (BooPlayer)';
 
   @override
   String get loadingAnimationConfiguration => 'Подешавање анимације учитавања';
@@ -4728,7 +4728,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get notSetMpvConf =>
-      'Није подешено. Мунфин (Moonfin) ће покушати да пронађе подразумевану датотеку mpv.conf у фасциклама апликације или података.';
+      'Није подешено. Мунфин (BooPlayer) ће покушати да пронађе подразумевану датотеку mpv.conf у фасциклама апликације или података.';
 
   @override
   String get selectMpvConf => 'Изабери mpv.conf';
@@ -5029,7 +5029,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get downloadLocationLimitedByAndroid =>
-      'Андроид (Android) дозвољава Мунфину (Moonfin) да уписује само у фасцикле које припадају апликацији, а овај уређај нема преносиво складиште. Укључите опцију „Сачувај у фасциклу за преузимања“ изнад да би преузимања била на месту доступном другим апликацијама.';
+      'Андроид (Android) дозвољава Мунфину (BooPlayer) да уписује само у фасцикле које припадају апликацији, а овај уређај нема преносиво складиште. Укључите опцију „Сачувај у фасциклу за преузимања“ изнад да би преузимања била на месту доступном другим апликацијама.';
 
   @override
   String get saveToDownloadsFolder => 'Сачувај у фасциклу за преузимања';
@@ -5365,7 +5365,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get libraryVisibilityDescription =>
-      'Укључите или искључите видљивост сваке библиотеке на почетној страници. Поново покрените Мунфин (Moonfin) да би промене ступиле на снагу.';
+      'Укључите или искључите видљивост сваке библиотеке на почетној страници. Поново покрените Мунфин (BooPlayer) да би промене ступиле на снагу.';
 
   @override
   String get showInNavigation => 'Прикажи у навигацији';
@@ -6680,7 +6680,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get cancelRequest4k => 'Откажи захтев за 4К резолуцију';
 
   @override
-  String get playInMoonfin => 'Пусти у Мунфину (Moonfin)';
+  String get playInMoonfin => 'Пусти у Мунфину (BooPlayer)';
 
   @override
   String get requestedByLabel => 'Затражио/ла';
@@ -6747,7 +6747,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get itemNotFoundInLibrary =>
-      'Ставка није пронађена у вашој библиотеци Мунфина (Moonfin)';
+      'Ставка није пронађена у вашој библиотеци Мунфина (BooPlayer)';
 
   @override
   String get errorSearchingLibrary => 'Грешка при претрази библиотеке';
@@ -8851,7 +8851,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get adminServerRebootMessage =>
-      'Поновно покретање сервера је у току, поново покрените Мунфин (Moonfin)';
+      'Поновно покретање сервера је у току, поново покрените Мунфин (BooPlayer)';
 
   @override
   String get adminActiveSessions => 'Активне сесије';
@@ -12817,7 +12817,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get settingsLibraryVisibilitySubtitle =>
-      'Укључите или искључите видљивост сваке библиотеке на почетној страници. Поново покрените Мунфин (Moonfin) да би промене ступиле на снагу.';
+      'Укључите или искључите видљивост сваке библиотеке на почетној страници. Поново покрените Мунфин (BooPlayer) да би промене ступиле на снагу.';
 
   @override
   String get settingsMediaBarAndLocalPreviews =>
@@ -12962,14 +12962,14 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get settingsPrivacyPolicySubtitle =>
-      'Како Мунфин (Moonfin) поступа са вашим подацима';
+      'Како Мунфин (BooPlayer) поступа са вашим подацима';
 
   @override
   String get settingsCheckForUpdates => 'Провери да ли постоје ажурирања';
 
   @override
   String get settingsCheckForUpdatesSubtitle =>
-      'Проверите да ли је доступно најновије издање Мунфина (Moonfin)';
+      'Проверите да ли је доступно најновије издање Мунфина (BooPlayer)';
 
   @override
   String get settingsBoth => 'Обоје';
@@ -13734,7 +13734,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get sinceYouWatchedSourceDescription =>
-      'Изабери извор препорука (прилагођени локални алгоритам „Moonfin препоручује“, „Сервер препоручује“ са твог медијског сервера или метрике сличности сервиса TMDb. Напомена: онлајн препоруке захтевају интеграцију са сервисом Seerr).';
+      'Изабери извор препорука (прилагођени локални алгоритам „BooPlayer препоручује“, „Сервер препоручује“ са твог медијског сервера или метрике сличности сервиса TMDb. Напомена: онлајн препоруке захтевају интеграцију са сервисом Seerr).';
 
   @override
   String get sinceYouWatchedSourceLocal => 'Мунфинове препоруке';
@@ -14052,7 +14052,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get hdrToneMappingDescription =>
-      'Подеси ово на максималну осветљеност свог екрана, па ће се HDR10 наслови мастеровани са већом осветљеношћу мапирати на ту вредност у апликацији Moonfin уместо на екрану. Захтева tvOS или macOS 26. Dolby Vision и HDR10+ се пуштају уобичајено. На уређају Apple TV, Dolby Atmos у формату Dolby Digital Plus пушта се као обичан просторни звук.';
+      'Подеси ово на максималну осветљеност свог екрана, па ће се HDR10 наслови мастеровани са већом осветљеношћу мапирати на ту вредност у апликацији BooPlayer уместо на екрану. Захтева tvOS или macOS 26. Dolby Vision и HDR10+ се пуштају уобичајено. На уређају Apple TV, Dolby Atmos у формату Dolby Digital Plus пушта се као обичан просторни звук.';
 
   @override
   String get binauralHeadphones => 'Бинаурални звук за слушалице';
@@ -14100,7 +14100,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get cadenceTipSlowdownHint =>
-      'Или укључи „Глатких 24 fps на ТВ-у од 60 Hz“ у апликацији Moonfin под Репродукција > Квалитет и декодирање.';
+      'Или укључи „Глатких 24 fps на ТВ-у од 60 Hz“ у апликацији BooPlayer под Репродукција > Квалитет и декодирање.';
 
   @override
   String get useExternalPlayer => 'Увек користи спољни плејер';
@@ -14184,7 +14184,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get webDiagnostics => 'Веб-дијагностика';
 
   @override
-  String get webDiagnosticsTitle => 'Веб-дијагностика Муфин (Moonfin)';
+  String get webDiagnosticsTitle => 'Веб-дијагностика Муфин (BooPlayer)';
 
   @override
   String get webDiagnosticsIntro =>
@@ -14200,11 +14200,11 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFailureBody =>
-      'Муфин (Moonfin) је открио да страница учитана преко ХТТПС-а (HTTPS) покушава да приступи адреси сервера преко ХТТП-а (HTTP). Прегледачи блокирају овај захтев пре него што стигне до сервера.';
+      'Муфин (BooPlayer) је открио да страница учитана преко ХТТПС-а (HTTPS) покушава да приступи адреси сервера преко ХТТП-а (HTTP). Прегледачи блокирају овај захтев пре него што стигне до сервера.';
 
   @override
   String get webDiagnosticsCorsFailureBody =>
-      'Муфин (Moonfin) је открио неуспех захтева на нивоу прегледача, који је често последица недостајућих заглавља за ЦОРС (CORS) или претходну проверу на медијском серверу.';
+      'Муфин (BooPlayer) је открио неуспех захтева на нивоу прегледача, који је често последица недостајућих заглавља за ЦОРС (CORS) или претходну проверу на медијском серверу.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -14254,7 +14254,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFix =>
-      'Решење: омогућите приступ медијском серверу или адреси посредника преко ХТТПС-а (HTTPS), или учитајте Муфин (Moonfin) преко ХТТП-а (HTTP) само на поузданим локалним мрежама.';
+      'Решење: омогућите приступ медијском серверу или адреси посредника преко ХТТПС-а (HTTPS), или учитајте Муфин (BooPlayer) преко ХТТП-а (HTTP) само на поузданим локалним мрежама.';
 
   @override
   String get webDiagnosticsNoMixedContentDetected =>
@@ -14576,7 +14576,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get watchPartyPasteHint =>
-      'Овде можеш и да налепиш линк за позив. На телефону линк отвара Moonfin директно у собу за гледање.';
+      'Овде можеш и да налепиш линк за позив. На телефону линк отвара BooPlayer директно у собу за гледање.';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -14633,7 +14633,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get watchPartyInviteHint =>
-      'Налепи га у било које ћаскање. Отвара страницу на овом серверу са дугметом „Отвори у апликацији Moonfin“.';
+      'Налепи га у било које ћаскање. Отвара страницу на овом серверу са дугметом „Отвори у апликацији BooPlayer“.';
 
   @override
   String get watchPartySendInvite => 'Пошаљи позивницу';
@@ -16790,12 +16790,12 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String seerrReleasedDecade(int year) {
-    return '${year}s';
+    return '$year-е';
   }
 
   @override
   String seerrReleasedBefore(int year) {
-    return 'Before $year';
+    return 'Пре $year. године';
   }
 
   @override
@@ -16805,17 +16805,17 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String seerrRuntimeUnder(String duration) {
-    return 'Under $duration';
+    return 'Мање од $duration';
   }
 
   @override
   String seerrRuntimeBetween(String from, String to) {
-    return '$from to $to';
+    return 'Од $from до $to';
   }
 
   @override
   String seerrRuntimeOver(String duration) {
-    return 'Over $duration';
+    return 'Више од $duration';
   }
 
   @override
@@ -17231,11 +17231,11 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get setupMoonbaseHint =>
-      'Бесплатан додатак за сервер који откључава додатне могућности апликације Moonfin';
+      'Бесплатан додатак за сервер који откључава додатне могућности апликације BooPlayer';
 
   @override
   String get setupMoonbaseIntro =>
-      'Moonbase је бесплатан и ради на твом серверу. Уз њега, Moonfin добија:';
+      'Moonbase је бесплатан и ради на твом серверу. Уз њега, BooPlayer добија:';
 
   @override
   String get setupMoonbaseAskAdmin =>
@@ -17387,7 +17387,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get autoDownloadTranscodedForegroundNote =>
-      'Транскодирани квалитети преузимају се само док је Мунфин (Moonfin) отворен. Оригинални квалитет се преузима и у позадини.';
+      'Транскодирани квалитети преузимају се само док је Мунфин (BooPlayer) отворен. Оригинални квалитет се преузима и у позадини.';
 
   @override
   String get autoDownloadTranscodedRunningNote =>
@@ -17395,7 +17395,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get autoDownloadForegroundOnly =>
-      'Преузима се само док је Мунфин (Moonfin) отворен';
+      'Преузима се само док је Мунфин (BooPlayer) отворен';
 
   @override
   String get autoDownloadQualityTitle => 'Квалитет аутоматског преузимања';
@@ -17418,7 +17418,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get smartDownloadsEnableDescription =>
-      'Када одгледаш епизоду на било ком уређају, Moonfin преузима следеће. Епизоде које преузме бришу се након што их одгледаш.';
+      'Када одгледаш епизоду на било ком уређају, BooPlayer преузима следеће. Епизоде које преузме бришу се након што их одгледаш.';
 
   @override
   String get smartDownloadsKeepReady => 'Епизоде које остају преузете';
@@ -17507,15 +17507,15 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get autoDownloadBackgroundRefreshSubtitle =>
-      'Дозволи систему да повремено проверава има ли нових епизода док је Мунфин (Moonfin) затворен';
+      'Дозволи систему да повремено проверава има ли нових епизода док је Мунфин (BooPlayer) затворен';
 
   @override
   String get autoDownloadBackgroundRefreshDenied =>
-      'Освежавање апликације у позадини је онемогућено за Мунфин (Moonfin). Омогућите га у подешавањима иОС-а (iOS).';
+      'Освежавање апликације у позадини је онемогућено за Мунфин (BooPlayer). Омогућите га у подешавањима иОС-а (iOS).';
 
   @override
   String get autoDownloadBackgroundRestrictedAndroid =>
-      'Употреба Мунфина (Moonfin) у позадини ограничена је у подешавањима Андроида (Android).';
+      'Употреба Мунфина (BooPlayer) у позадини ограничена је у подешавањима Андроида (Android).';
 
   @override
   String get autoDownloadCheckNow => 'Провери сада';
@@ -17726,13 +17726,13 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get topShelfDescription =>
-      'Садржај који се приказује изнад иконе Мунфина (Moonfin) на почетном екрану Епл ТВ-а (Apple TV) када је изабрана. Ово подешавање важи само за овај уређај.';
+      'Садржај који се приказује изнад иконе Мунфина (BooPlayer) на почетном екрану Епл ТВ-а (Apple TV) када је изабрана. Ово подешавање важи само за овај уређај.';
 
   @override
   String get topShelfLatestMedia => 'Најновији садржаји';
 
   @override
-  String get topShelfAppBanner => 'Банер Мунфина (Moonfin)';
+  String get topShelfAppBanner => 'Банер Мунфина (BooPlayer)';
 
   @override
   String get keepVideoClearOfDynamicIsland =>
@@ -18642,7 +18642,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return 'Ова адреса је сервис компатибилан са платформом Jellyfin за сервер $serverName. Moonfin може директно да се повеже са сервером Silo на адреси $address, уз све функције платформе Silo.';
+    return 'Ова адреса је сервис компатибилан са платформом Jellyfin за сервер $serverName. BooPlayer може директно да се повеже са сервером Silo на адреси $address, уз све функције платформе Silo.';
   }
 
   @override
@@ -18653,11 +18653,11 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      'Овај Silo сервер захтева новију верзију апликације Moonfin. Ажурирај Moonfin за коришћење овог сервера.';
+      'Овај Silo сервер захтева новију верзију апликације BooPlayer. Ажурирај BooPlayer за коришћење овог сервера.';
 
   @override
   String get siloServerUpdateRequired =>
-      'Овај Silo сервер је престар за ову верзију апликације Moonfin. Ажурирај Silo за даље коришћење.';
+      'Овај Silo сервер је престар за ову верзију апликације BooPlayer. Ажурирај Silo за даље коришћење.';
 
   @override
   String get siloTooManyAttempts => 'Превише покушаја. Покушај поново касније.';
@@ -18706,7 +18706,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      'За репродукцију на овом Silo серверу потребна је новија верзија апликације Moonfin.';
+      'За репродукцију на овом Silo серверу потребна је новија верзија апликације BooPlayer.';
 
   @override
   String get siloPlaybackEndedOnServer =>
@@ -18801,7 +18801,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get rommUnlinkNote =>
-      'Прекидом везе Moonfin престаје да користи твој RomM кључ. Кључ остаје сачуван у сервису RomM док га тамо не уклониш из API токена.';
+      'Прекидом везе BooPlayer престаје да користи твој RomM кључ. Кључ остаје сачуван у сервису RomM док га тамо не уклониш из API токена.';
 
   @override
   String get rommUnlink => 'Прекини везу';
@@ -18816,7 +18816,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get rommUnreachable =>
-      'Moonfin не може да приступи сервису RomM. Покушај поново за тренутак.';
+      'BooPlayer не може да приступи сервису RomM. Покушај поново за тренутак.';
 
   @override
   String get rommNotAvailable => 'Овај сервер нема RomM библиотеку.';
@@ -18844,6 +18844,22 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get readOnTmdb => 'Прочитај на сајту TMDB';
+
+  @override
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
+
+  @override
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
+
+  @override
+  String get embyOnlyDetectNote => 'Works with Emby servers.';
+
+  @override
+  String embyOnlyServerError(String product) {
+    return 'That\'s a $product server. This app connects to Emby servers only.';
+  }
 
   @override
   String get addServerButtonSubtitle =>
@@ -19042,10 +19058,10 @@ class AppLocalizationsSr extends AppLocalizations {
   String get settingsLivePreview => 'Преглед уживо';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'Сакриј подешавања';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'Прикажи подешавања';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -19227,7 +19243,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get calendarProblemNeedsSeerr =>
-      'Администратор мора да се пријави на Seerr у апликацији Moonfin да би календар могао да се учита.';
+      'Администратор мора да се пријави на Seerr у апликацији BooPlayer да би календар могао да се учита.';
 
   @override
   String get calendarProblemNotConfigured =>
@@ -19760,10 +19776,10 @@ class AppLocalizationsSr extends AppLocalizations {
       'Прикажи системске контроле медија током гледања на другом уређају';
 
   @override
-  String get remoteActivityWatching => 'Гледање у апликацији Moonfin';
+  String get remoteActivityWatching => 'Гледање у апликацији BooPlayer';
 
   @override
-  String get remoteActivityListening => 'Слушање у апликацији Moonfin';
+  String get remoteActivityListening => 'Слушање у апликацији BooPlayer';
 
   @override
   String get clickpadSeeking => 'Дозволи премотавање кликпедом';
@@ -20815,4 +20831,59 @@ class AppLocalizationsSr extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'Поново покрени откривање звука и врати на препоручена подешавања.';
+
+  @override
+  String get detailScreenStyleAmber => 'Amber';
+
+  @override
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+
+  @override
+  String get themeAmber => 'Amber';
+
+  @override
+  String get themeAmberSubtitle => 'Pure black, dark glass and an amber accent';
+
+  @override
+  String get continueWatchingAction => 'Continue';
+
+  @override
+  String get exploreTitle => 'Explore';
+
+  @override
+  String get exploreAll => 'All';
+
+  @override
+  String get exploreEmpty => 'Nothing here matches';
+
+  @override
+  String get exploreSortRecentlyAdded => 'Recently added';
+
+  @override
+  String get exploreSortName => 'Name';
+
+  @override
+  String get exploreSortReleaseDate => 'Release date';
+
+  @override
+  String get exploreSortRating => 'Rating';
+
+  @override
+  String get exploreUnwatchedOnly => 'Unwatched only';
+
+  @override
+  String get exploreFavoritesOnly => 'Favorites only';
+
+  @override
+  String get exploreSurpriseMe => 'Surprise me';
+
+  @override
+  String playbackFromTime(String time) {
+    return 'from $time';
+  }
+
+  @override
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 }

@@ -632,6 +632,10 @@ class _SetupWizardScreenState extends State<SetupWizardScreen> {
         l10n.setupStyleMarquee,
         l10n.setupDetailMarqueeHint,
       ),
+      DetailScreenStyle.amber: (
+        l10n.detailScreenStyleAmber,
+        l10n.setupDetailAmberHint,
+      ),
     };
     final selected =
         _detailStyle ?? _prefs.get(UserPreferences.detailScreenStyle);
@@ -672,6 +676,7 @@ class _SetupWizardScreenState extends State<SetupWizardScreen> {
             VisualThemeId.neonPulse => l10n.themeNeonPulse,
             VisualThemeId.glass => l10n.themeGlass,
             VisualThemeId.eightbitHero => l10n.theme8BitHero,
+            VisualThemeId.amber => l10n.themeAmber,
           },
           hint: '${l10n.setupTourMoreHeader}: $more',
           selected: active == theme,

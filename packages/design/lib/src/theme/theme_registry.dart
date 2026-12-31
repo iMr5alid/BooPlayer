@@ -16,6 +16,9 @@ class ThemeRegistry {
   static const String glassId = 'glass';
   static const String eightbitHeroId = '8bit_hero';
 
+  /// This app's own look: black, dark glass and amber.
+  static const String amberId = 'amber';
+
   /// IDs that are bundled with the app and cannot be removed.
   static const Set<String> builtInIds = {
     booplayerId,
@@ -23,6 +26,7 @@ class ThemeRegistry {
     neonPulseId,
     glassId,
     eightbitHeroId,
+    amberId,
   };
 
   /// Parsed from the bundled JSON, the same format as catalog and server themes.

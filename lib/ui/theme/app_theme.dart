@@ -25,6 +25,7 @@ class AppTheme {
     'NotoSans',
     'Literata',
     'Jersey10',
+    'PlexSansArabic',
   };
 
   // Roboto stops at about 900 codepoints and the pixel font at fewer, so

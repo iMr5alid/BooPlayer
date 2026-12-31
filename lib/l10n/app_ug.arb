@@ -82,7 +82,7 @@
     "@selectServer": {
         "description": "Button to navigate back to server selection"
     },
-    "appVersionFooter": "Moonfin نەشرى {version}",
+    "appVersionFooter": "BooPlayer نەشرى {version}",
     "@appVersionFooter": {
         "description": "App version shown in footer",
         "placeholders": {
@@ -156,7 +156,7 @@
     "@secureStorageUnavailable": {
         "description": "Dialog title when system keyring is inaccessible"
     },
-    "secureStorageUnavailableMessage": "Moonfin سىستېمىڭىزنىڭ ئاچقۇچلىرىنى زىيارەت قىلالمىدى. كىرىشنى داۋاملاشتۇرغىلى بولىدۇ ، ئەمما ئاچقۇچ ئېچىلمىغۇچە بىخەتەر بەلگە ساقلاشنى ئىشلەتكىلى بولمايدۇ.",
+    "secureStorageUnavailableMessage": "BooPlayer سىستېمىڭىزنىڭ ئاچقۇچلىرىنى زىيارەت قىلالمىدى. كىرىشنى داۋاملاشتۇرغىلى بولىدۇ ، ئەمما ئاچقۇچ ئېچىلمىغۇچە بىخەتەر بەلگە ساقلاشنى ئىشلەتكىلى بولمايدۇ.",
     "@secureStorageUnavailableMessage": {
         "description": "Explanation when secure storage is not available"
     },
@@ -168,7 +168,7 @@
     "@settingsAppearanceTheme": {
         "description": "Title for the theme selection screen and theme settings entry"
     },
-    "settingsAppearanceThemeSubtitle": "بۇ دېتالنى قايتا قوزغىماي Moonfin بىلەن Neon Pulse نى ئالماشتۇرۇڭ",
+    "settingsAppearanceThemeSubtitle": "بۇ دېتالنى قايتا قوزغىماي BooPlayer بىلەن Neon Pulse نى ئالماشتۇرۇڭ",
     "@settingsAppearanceThemeSubtitle": {
         "description": "Subtitle for the theme selection screen and theme settings entry"
     },
@@ -249,7 +249,7 @@
             }
         }
     },
-    "exitApp": "چىقىش Moonfin?",
+    "exitApp": "چىقىش BooPlayer?",
     "@exitApp": {
         "description": "Title of exit confirmation dialog"
     },
@@ -3080,7 +3080,7 @@
     "@customMpvConfPath": {
         "description": "Setting for custom mpv.conf path"
     },
-    "notSetMpvConf": "تەڭشەلمىدى. Moonfin ئەپ / سانلىق مەلۇمات قىسقۇچتا سۈكۈتتىكى mpv.conf نى سىنايدۇ.",
+    "notSetMpvConf": "تەڭشەلمىدى. BooPlayer ئەپ / سانلىق مەلۇمات قىسقۇچتا سۈكۈتتىكى mpv.conf نى سىنايدۇ.",
     "@notSetMpvConf": {
         "description": "Description when no custom mpv.conf is set"
     },
@@ -3475,7 +3475,7 @@
     "@libraryVisibility": {
         "description": "Section title for library visibility"
     },
-    "libraryVisibilityDescription": "ھەر بىر كۈتۈپخانىنىڭ باش بېتىنىڭ كۆرۈنۈشىنى توغرىلاڭ. ئۆزگەرتىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن Moonfin نى قايتا قوزغىتىڭ.",
+    "libraryVisibilityDescription": "ھەر بىر كۈتۈپخانىنىڭ باش بېتىنىڭ كۆرۈنۈشىنى توغرىلاڭ. ئۆزگەرتىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.",
     "@libraryVisibilityDescription": {
         "description": "Explanation shown on the library visibility settings screen"
     },
@@ -3520,7 +3520,7 @@
     "@mediaBarMode": {
         "description": "Setting for choosing media bar style"
     },
-    "mediaBarModeDescription": "Moonfin ، MakD نى تاللاڭ ياكى مېدىيا بالدىقىنى ئېتىۋېتىڭ",
+    "mediaBarModeDescription": "BooPlayer ، MakD نى تاللاڭ ياكى مېدىيا بالدىقىنى ئېتىۋېتىڭ",
     "@mediaBarModeDescription": {
         "description": "Description for media bar style setting"
     },
@@ -4252,7 +4252,7 @@
     "@cancelRequest": {
         "description": "Button/dialog title to cancel a media request"
     },
-    "playInMoonfin": "Moonfin دە ئويناڭ",
+    "playInMoonfin": "BooPlayer دە ئويناڭ",
     "@playInMoonfin": {
         "description": "Button to play available media in Moonfin"
     },
@@ -4306,7 +4306,7 @@
     "@keep": {
         "description": "Button to keep/dismiss a cancel dialog"
     },
-    "itemNotFoundInLibrary": "Moonfin كۈتۈپخانىسىدا تېپىلمىغان تۈر",
+    "itemNotFoundInLibrary": "BooPlayer كۈتۈپخانىسىدا تېپىلمىغان تۈر",
     "@itemNotFoundInLibrary": {
         "description": "Snackbar when Seerr item cannot be found in Jellyfin"
     },
@@ -4610,7 +4610,7 @@
         }
     },
     "adminServerRebootInProgress": "مۇلازىمېتىر قايتا قوزغىتىلىۋاتىدۇ",
-    "adminServerRebootMessage": "مۇلازىمېتىرنى قايتا قوزغىتىش باسقۇچىدا ، Moonfin نى قايتا قوزغىتىڭ",
+    "adminServerRebootMessage": "مۇلازىمېتىرنى قايتا قوزغىتىش باسقۇچىدا ، BooPlayer نى قايتا قوزغىتىڭ",
     "adminActiveSessions": "ئاكتىپ يىغىن",
     "adminSessionsLoadFailed": "ئولتۇرۇشنى يۈكلىيەلمىدى",
     "adminNoActiveSessions": "ئاكتىپ يىغىن يوق",
@@ -6498,7 +6498,7 @@
     "settingsShowGenresButtonInNavigation": "يولباشچى ستونىدا ژانىر كۇنۇپكىسىنى كۆرسىتىڭ",
     "settingsShowFavoritesButtonInNavigation": "يولباشچى ستونىدا ياقتۇرىدىغان كۇنۇپكىنى كۆرسىتىڭ",
     "settingsShowLibrariesButtonInNavigation": "يولباشچى ستونىدىكى كۈتۈپخانىلار كۇنۇپكىسىنى كۆرسەت",
-    "settingsLibraryVisibilitySubtitle": "ھەر بىر كۈتۈپخانىنىڭ باش بېتىنىڭ كۆرۈنۈشىنى توغرىلاڭ. ئۆزگەرتىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن Moonfin نى قايتا قوزغىتىڭ.",
+    "settingsLibraryVisibilitySubtitle": "ھەر بىر كۈتۈپخانىنىڭ باش بېتىنىڭ كۆرۈنۈشىنى توغرىلاڭ. ئۆزگەرتىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.",
     "settingsMediaBarAndLocalPreviews": "مېدىيا بالدىقى ۋە يەرلىك ئالدىن كۆرۈشلەر",
     "settingsVisualOverlays": "كۆرۈنۈش قاپلىمىلىرى",
     "settingsSeasonalSurprise": "پەسىل خاراكتېرلىك ھەيران قېلىش",
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "ئىجازەتنامە",
     "settingsOpenSourceLicenseNotices": "ئوچۇق كودلۇق ئىجازەتنامە ئۇقتۇرۇشى",
     "settingsPrivacyPolicy": "مەخپىيەتلىك تۈزۈمى",
-    "settingsPrivacyPolicySubtitle": "Moonfin سانلىق مەلۇماتلىرىڭىزنى قانداق بىر تەرەپ قىلىدۇ",
+    "settingsPrivacyPolicySubtitle": "BooPlayer سانلىق مەلۇماتلىرىڭىزنى قانداق بىر تەرەپ قىلىدۇ",
     "settingsCheckForUpdates": "يېڭىلانمىلارنى تەكشۈرۈڭ",
-    "settingsCheckForUpdatesSubtitle": "Moonfin نىڭ ئەڭ يېڭى تارقىتىلغانلىقىنى تەكشۈرۈڭ",
+    "settingsCheckForUpdatesSubtitle": "BooPlayer نىڭ ئەڭ يېڭى تارقىتىلغانلىقىنى تەكشۈرۈڭ",
     "settingsPoweredByFlutter": "Flutter تەرىپىدىن ئىشلەنگەن",
     "settingsLicenseNoticesCount": "{count, plural, one {# ئىجازەتنامە ئۇقتۇرۇشى} other {# ئىجازەتنامە ئۇقتۇرۇشى}}",
     "@settingsLicenseNoticesCount": {
@@ -7057,12 +7057,12 @@
     "preferSdhSubtitles": "SDH ئېكران خېتىنى ئالدىن تاللاش",
     "preferSdhSubtitlesSubtitle": "ئۆزلۈكىدىن تاللىغاندا SDH/CC ئېكران خېتى يوللىرىنى ئالدىنقى ئورۇنغا قويىدۇ.",
     "webDiagnostics": "تور دىئاگنوزى",
-    "webDiagnosticsTitle": "Moonfin تور دىئاگنوزى",
+    "webDiagnosticsTitle": "BooPlayer تور دىئاگنوزى",
     "webDiagnosticsIntro": "بۇ بەتنى تور كۆرگۈچ ئۇلىنىش مەسىلىلىرىنى (CORS، ئارىلاش مەزمۇن ۋە بايقاش تەڭشەكلىرى) دىئاگنوز قىلىشقا ئىشلىتىڭ.",
     "webDiagnosticsDetectedMixedContentFailure": "ئارىلاش مەزمۇن خاتالىقى بايقالدى",
     "webDiagnosticsDetectedCorsPreflightFailure": "CORS/Preflight خاتالىقى بايقالدى",
-    "webDiagnosticsMixedContentFailureBody": "Moonfin بىر HTTPS بەتنىڭ HTTP مۇلازىمېتىر URL ئادرېسىنى چاقىرماقچى بولغانلىقىنى بايقىدى. تور كۆرگۈچلەر بۇ تەلەپنى مۇلازىمېتىرىڭىزغا يېتىشتىن بۇرۇن توسىدۇ.",
-    "webDiagnosticsCorsFailureBody": "Moonfin كۆپىنچە مېدىيا مۇلازىمېتىرىدا CORS ياكى preflight قېشى كەم بولغاندا كۆرۈلىدىغان تور كۆرگۈچ دەرىجىلىك تەلەپ خاتالىقىنى بايقىدى.",
+    "webDiagnosticsMixedContentFailureBody": "BooPlayer بىر HTTPS بەتنىڭ HTTP مۇلازىمېتىر URL ئادرېسىنى چاقىرماقچى بولغانلىقىنى بايقىدى. تور كۆرگۈچلەر بۇ تەلەپنى مۇلازىمېتىرىڭىزغا يېتىشتىن بۇرۇن توسىدۇ.",
+    "webDiagnosticsCorsFailureBody": "BooPlayer كۆپىنچە مېدىيا مۇلازىمېتىرىدا CORS ياكى preflight قېشى كەم بولغاندا كۆرۈلىدىغان تور كۆرگۈچ دەرىجىلىك تەلەپ خاتالىقىنى بايقىدى.",
     "webDiagnosticsTargetUrl": "نىشان URL: {url}",
     "@webDiagnosticsTargetUrl": {
         "description": "Target URL shown in diagnostics summary",
@@ -7092,7 +7092,7 @@
     "notConfigured": "سەپلەنمىگەن",
     "webDiagnosticsMixedContent": "ئارىلاش مەزمۇن",
     "webDiagnosticsMixedContentDetected": "بۇ بەت HTTPS ئارقىلىق يۈكلەنگەن، ئەمما سەپلەنگەن بىر ياكى بىرنەچچە URL بولسا HTTP. تور كۆرگۈچلەر HTTPS بەتلەرنىڭ HTTP API چاقىرىشىنى توسىدۇ.",
-    "webDiagnosticsMixedContentFix": "ھەل قىلىش: مېدىيا مۇلازىمېتىرىڭىز ياكى ۋاكالەتچى ئېغىزىڭىزنى HTTPS ئارقىلىق تەمىنلەڭ، ياكى Moonfin نى پەقەت ئىشەنچلىك يەرلىك تورلاردىلا HTTP ئارقىلىق ئېچىڭ.",
+    "webDiagnosticsMixedContentFix": "ھەل قىلىش: مېدىيا مۇلازىمېتىرىڭىز ياكى ۋاكالەتچى ئېغىزىڭىزنى HTTPS ئارقىلىق تەمىنلەڭ، ياكى BooPlayer نى پەقەت ئىشەنچلىك يەرلىك تورلاردىلا HTTP ئارقىلىق ئېچىڭ.",
     "webDiagnosticsNoMixedContentDetected": "نۆۋەتتىكى ئىجرا تەڭشەكلىرىدىن ئېنىق ئارىلاش مەزمۇن سەپلىمىسى بايقالمىدى.",
     "webDiagnosticsCorsChecklist": "CORS تەكشۈرۈش تىزىملىكى",
     "webDiagnosticsCorsChecklistItem1": "• تور كۆرگۈچ Origin نى Access-Control-Allow-Origin غا كىرگۈزۈڭ.",
@@ -7353,11 +7353,11 @@
     "@recommendationSystem": {
         "description": "Label for the Recommendation System setting"
     },
-    "recommendationSystemSubtitle": "Moonfin Recommends يەرلىك ئامبار ئالگورىتمىنى ياكى توردىكى TMDb ئوخشاشلىق ئۆلچەملىرىنى ئىشلىتىڭ. ئەسكەرتىش: توردىكى تەۋسىيەلەرگە Seerr بىرىكمىسى كېرەك.",
+    "recommendationSystemSubtitle": "BooPlayer Recommends يەرلىك ئامبار ئالگورىتمىنى ياكى توردىكى TMDb ئوخشاشلىق ئۆلچەملىرىنى ئىشلىتىڭ. ئەسكەرتىش: توردىكى تەۋسىيەلەرگە Seerr بىرىكمىسى كېرەك.",
     "@recommendationSystemSubtitle": {
         "description": "Explanation under the recommendation system setting"
     },
-    "recommendationSystemMoonfin": "Moonfin Recommends",
+    "recommendationSystemMoonfin": "BooPlayer Recommends",
     "@recommendationSystemMoonfin": {
         "description": "Recommendation system option: Moonfin Recommends"
     },
@@ -7369,7 +7369,7 @@
     "@recommendationsApplyParentalRatingCap": {
         "description": "Label for the toggle that controls whether similar suggestions are capped by target media parental rating"
     },
-    "recommendationsApplyParentalRatingCapSubtitle": "Moonfin Recommends تەۋسىيەلىرىنى نىشان مېدىيانىڭ ياش چەكلىمىسى بويىچە چەكلەيدۇ",
+    "recommendationsApplyParentalRatingCapSubtitle": "BooPlayer Recommends تەۋسىيەلىرىنى نىشان مېدىيانىڭ ياش چەكلىمىسى بويىچە چەكلەيدۇ",
     "@recommendationsApplyParentalRatingCapSubtitle": {
         "description": "Explanation under the parental rating cap setting toggle"
     },
@@ -7590,7 +7590,7 @@
     "@shuffleAllMusic": {
         "description": "Car browse action that shuffles the whole music library"
     },
-    "carSignInPrompt": "تېلېفونىڭىزدا Moonfin غا كىرىڭ",
+    "carSignInPrompt": "تېلېفونىڭىزدا BooPlayer غا كىرىڭ",
     "@carSignInPrompt": {
         "description": "Shown in the car when no account is signed in"
     },
@@ -8899,7 +8899,7 @@
     "@impellerRendering": {
         "description": "Title of the setting that selects the Flutter rendering engine (Impeller vs. legacy)."
     },
-    "impellerRenderingSubtitle": "Impeller بولسا Flutter نىڭ زامانىۋى GPU سىزغۇچى بولۇپ، ھەرىكەتلەرنى تېخىمۇ سىلىق قىلىپ توختاپ قېلىشنى ئازايتىدۇ. بەزى TV قۇتىلىرى ۋە كونا GPU لاردا خاتالىق ياكى قارا سىن پەيدا قىلىشى مۇمكىن؛ شۇنداق ئەھۋال كۆرۈلسە ئۇنى تاقاق قىلىڭ. ئاپتوماتىك ئۈسكۈنىڭىزگە ئەڭ ماس سۈكۈتتىكىنى تاللايدۇ. قوللىنىش ئۈچۈن Moonfin نى قايتا قوزغىتىڭ.",
+    "impellerRenderingSubtitle": "Impeller بولسا Flutter نىڭ زامانىۋى GPU سىزغۇچى بولۇپ، ھەرىكەتلەرنى تېخىمۇ سىلىق قىلىپ توختاپ قېلىشنى ئازايتىدۇ. بەزى TV قۇتىلىرى ۋە كونا GPU لاردا خاتالىق ياكى قارا سىن پەيدا قىلىشى مۇمكىن؛ شۇنداق ئەھۋال كۆرۈلسە ئۇنى تاقاق قىلىڭ. ئاپتوماتىك ئۈسكۈنىڭىزگە ئەڭ ماس سۈكۈتتىكىنى تاللايدۇ. قوللىنىش ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.",
     "@impellerRenderingSubtitle": {
         "description": "Explanatory description under the rendering engine setting."
     },
@@ -8908,7 +8908,7 @@
     "@impellerRestartTitle": {
         "description": "Title of the dialog shown after changing the rendering engine."
     },
-    "impellerRestartMessage": "سىزىش ماتورىنى ئۆزگەرتىش ئۈچۈن Moonfin قايتا قوزغىتىلىشى كېرەك. ئەپنى ھازىر تاقاپ، ئاندىن قايتا ئېچىڭ.",
+    "impellerRestartMessage": "سىزىش ماتورىنى ئۆزگەرتىش ئۈچۈن BooPlayer قايتا قوزغىتىلىشى كېرەك. ئەپنى ھازىر تاقاپ، ئاندىن قايتا ئېچىڭ.",
     "@impellerRestartMessage": {
         "description": "Body of the dialog shown after changing the rendering engine."
     },
@@ -9419,7 +9419,7 @@
     "@keyboardStyleGlass": {
         "description": "Keyboard style option: a frosted glass panel with larger keys"
     },
-    "sinceYouWatchedSourceLocal": "Moonfin Recommends",
+    "sinceYouWatchedSourceLocal": "BooPlayer Recommends",
     "sinceYouWatchedSourceOnline": "TMDb ئوخشاشلىقى",
     "calendarSettingsView": "كۆرۈش",
     "@calendarSettingsView": {
@@ -10061,7 +10061,7 @@
     "@appIconStarlight": {
         "description": "Name of an app icon with a white logo under a navy night sky with stars"
     },
-    "appIconAndroidCloses": "سىنبەلگىسىنى ئالماشتۇرۇش ئۈچۈن Moonfin تاقىلىدۇ. ئۇنى يېڭى سىنبەلگىدىن قايتا ئېچىڭ.",
+    "appIconAndroidCloses": "سىنبەلگىسىنى ئالماشتۇرۇش ئۈچۈن BooPlayer تاقىلىدۇ. ئۇنى يېڭى سىنبەلگىدىن قايتا ئېچىڭ.",
     "@appIconAndroidCloses": {
         "description": "Shown on Android before the app icon changes, because Android closes the app to switch its launcher icon"
     },
@@ -10069,7 +10069,7 @@
     "@interfaceLayout": {
         "description": "Setting to override which UI layout the app uses"
     },
-    "interfaceLayoutSubtitle": "بۇ ئۈسكۈنە خاتا تونۇلغاندا، بايقالغان ئورۇنلاشتۇرمىنى ئۆزىڭىز ئۆزگەرتىڭ. ئۆزگىرىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن Moonfin نى قايتا قوزغىتىڭ.",
+    "interfaceLayoutSubtitle": "بۇ ئۈسكۈنە خاتا تونۇلغاندا، بايقالغان ئورۇنلاشتۇرمىنى ئۆزىڭىز ئۆزگەرتىڭ. ئۆزگىرىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.",
     "@interfaceLayoutSubtitle": {
         "description": "Subtitle for the interface layout setting"
     },
@@ -10653,7 +10653,7 @@
     "@shortcutToggleFullscreen": {
         "description": "F11 and Alt+Enter anywhere, F in the player"
     },
-    "shortcutQuit": "Moonfin دىن چىقىش",
+    "shortcutQuit": "BooPlayer دىن چىقىش",
     "@shortcutQuit": {
         "description": "What Ctrl+Q does on desktop"
     },
@@ -10789,7 +10789,7 @@
     "@bookReadingUnavailableTitle": {
         "description": "Title of the dialog shown on Apple TV when the user tries to open a book or comic, which tvOS has no reader for"
     },
-    "bookReadingUnavailableMessage": "ئوقۇش ئۈچۈن ئۇنى تېلېفون، تاختا كومپيۇتېر ياكى كومپيۇتېردىكى Moonfin دا ئېچىڭ. ئاۋازلىق كىتابلارنى يەنىلا مۇشۇ يەردە قويغىلى بولىدۇ.",
+    "bookReadingUnavailableMessage": "ئوقۇش ئۈچۈن ئۇنى تېلېفون، تاختا كومپيۇتېر ياكى كومپيۇتېردىكى BooPlayer دا ئېچىڭ. ئاۋازلىق كىتابلارنى يەنىلا مۇشۇ يەردە قويغىلى بولىدۇ.",
     "@bookReadingUnavailableMessage": {
         "description": "Body of the dialog shown on Apple TV when the user tries to open a book or comic"
     },
@@ -11091,7 +11091,7 @@
     "@loadingAnimation": {
         "description": "Setting title for custom loading animation"
     },
-    "loadingAnimationDescription": "Moonfin نىڭ بارلىق يەرلىرىدە ئىشلىتىلىدىغان يۈكلەش ئانىماتسىيىلىرىنى خاسلاشتۇرۇش",
+    "loadingAnimationDescription": "BooPlayer نىڭ بارلىق يەرلىرىدە ئىشلىتىلىدىغان يۈكلەش ئانىماتسىيىلىرىنى خاسلاشتۇرۇش",
     "@loadingAnimationDescription": {
         "description": "Description for loading animation customization settings"
     },
@@ -11994,7 +11994,7 @@
     "@sdCard": {
         "description": "Download location option for a removable storage volume"
     },
-    "downloadLocationLimitedByAndroid": "Android پەقەت Moonfin نىڭ ئۆز قىسقۇچلىرىغىلا يېزىشىغا يول قويىدۇ، بۇ ئۈسكۈنىدە بولسا ئېلىۋېتىشكە بولىدىغان ساقلىغۇچ يوق. چۈشۈرۈلگەن مەزمۇنلارنى باشقا ئەپلەرمۇ زىيارەت قىلالايدىغان ئورۇندا ساقلاش ئۈچۈن، يۇقىرىدىكى «چۈشۈرۈش قىسقۇچىغا ساقلاش» تاللانمىسىنى قوزغىتىڭ.",
+    "downloadLocationLimitedByAndroid": "Android پەقەت BooPlayer نىڭ ئۆز قىسقۇچلىرىغىلا يېزىشىغا يول قويىدۇ، بۇ ئۈسكۈنىدە بولسا ئېلىۋېتىشكە بولىدىغان ساقلىغۇچ يوق. چۈشۈرۈلگەن مەزمۇنلارنى باشقا ئەپلەرمۇ زىيارەت قىلالايدىغان ئورۇندا ساقلاش ئۈچۈن، يۇقىرىدىكى «چۈشۈرۈش قىسقۇچىغا ساقلاش» تاللانمىسىنى قوزغىتىڭ.",
     "@downloadLocationLimitedByAndroid": {
         "description": "Note shown when the only download location Android allows is the default one"
     },
@@ -14540,7 +14540,7 @@
     "displaySinceYouWatchedRows": "«كۆرگەنلىرىڭىزگە ئاساسەن» قۇرلىرىنى كۆرسىتىش",
     "displaySinceYouWatchedRowsSubtitle": "باش بەت بۆلەكلىرىدە «كۆرگەنلىرىڭىزگە ئاساسەن» قۇرلىرىنى كۆرسىتىڭ ۋە خاسلاشتۇرۇڭ.",
     "sinceYouWatchedSource": "تەۋسىيە مەنبەسى",
-    "sinceYouWatchedSourceDescription": "تەۋسىيە مەنبەسىنى تاللاڭ (Moonfin تەۋسىيەسى — خاس يەرلىك ئالگورىزم، مۇلازىمېتىر تەۋسىيەسى — مېدىيا مۇلازىمېتىرىڭىزدىن، ياكى TMDb نىڭ ئوخشاشلىق ئۆلچىمى. ئەسكەرتىش: تور تەۋسىيەلىرى Seerr بىرلەشتۈرۈلۈشىنى تەلەپ قىلىدۇ).",
+    "sinceYouWatchedSourceDescription": "تەۋسىيە مەنبەسىنى تاللاڭ (BooPlayer تەۋسىيەسى — خاس يەرلىك ئالگورىزم، مۇلازىمېتىر تەۋسىيەسى — مېدىيا مۇلازىمېتىرىڭىزدىن، ياكى TMDb نىڭ ئوخشاشلىق ئۆلچىمى. ئەسكەرتىش: تور تەۋسىيەلىرى Seerr بىرلەشتۈرۈلۈشىنى تەلەپ قىلىدۇ).",
     "sinceYouWatchedSourceServer": "مۇلازىمېتىر تەۋسىيەلىرى",
     "sinceYouWatchedSourceType": "مەنبە تىپى",
     "sinceYouWatchedSourceTypeDescription": "تەۋسىيە قىلىنىدىغان تۈرلەرنىڭ تىپىنى تاللاش",
@@ -14615,7 +14615,7 @@
     "@hdrToneMapping": {
         "description": "Apple TV and Mac player setting that picks the screen's peak brightness so Moonfin tone maps brighter HDR10 video to it"
     },
-    "hdrToneMappingDescription": "بۇنى ئېكرانىڭىزنىڭ ئەڭ يۇقىرى يورۇقلۇقىغا تەڭشەڭ، تېخىمۇ يورۇق ئىشلەنگەن HDR10 مەزمۇنلىرى ئېكران تەرىپىدىن ئەمەس، Moonfin دا شۇنىڭغا ماسلاشتۇرۇلىدۇ. tvOS ياكى macOS 26 كېرەك. Dolby Vision ۋە HDR10+ ئادەتتىكىدەك قويۇلىدۇ. Apple TV دا Dolby Digital Plus ئىچىدىكى Dolby Atmos ئادەتتىكى ئەتراپ ئاۋازى بولۇپ قويۇلىدۇ.",
+    "hdrToneMappingDescription": "بۇنى ئېكرانىڭىزنىڭ ئەڭ يۇقىرى يورۇقلۇقىغا تەڭشەڭ، تېخىمۇ يورۇق ئىشلەنگەن HDR10 مەزمۇنلىرى ئېكران تەرىپىدىن ئەمەس، BooPlayer دا شۇنىڭغا ماسلاشتۇرۇلىدۇ. tvOS ياكى macOS 26 كېرەك. Dolby Vision ۋە HDR10+ ئادەتتىكىدەك قويۇلىدۇ. Apple TV دا Dolby Digital Plus ئىچىدىكى Dolby Atmos ئادەتتىكى ئەتراپ ئاۋازى بولۇپ قويۇلىدۇ.",
     "@hdrToneMappingDescription": {
         "description": "Description for the HDR tone mapping setting. HDR10, HDR10+, Dolby Vision, Dolby Atmos and Dolby Digital Plus are product names"
     },
@@ -14665,7 +14665,7 @@
     },
     "cadenceTipTitle": "كادر نىسبىتىنى ماسلاشتۇرۇشنى ئېچىش",
     "cadenceTipMessage": "بۇ سىن تېلېۋىزورىڭىزنىڭ ھازىرقى يېڭىلاش نىسبىتىدە سىلىق قويۇلمايدۇ. Apple TV دا «تەڭشەكلەر > سىن ۋە ئاۋاز > مەزمۇننى ماسلاشتۇرۇش»نى ئېچىپ، «كادر نىسبىتىنى ماسلاشتۇرۇش»نى قوزغىتىڭ.",
-    "cadenceTipSlowdownHint": "ياكى Moonfin دا «قويۇش > سۈپەت ۋە يېشىش» بۆلىكىدىن «60 Hz تېلېۋىزوردا سىلىق 24 fps قويۇش»نى قوزغىتىڭ.",
+    "cadenceTipSlowdownHint": "ياكى BooPlayer دا «قويۇش > سۈپەت ۋە يېشىش» بۆلىكىدىن «60 Hz تېلېۋىزوردا سىلىق 24 fps قويۇش»نى قوزغىتىڭ.",
     "externalPlayerLiveTvOnly": "پەقەت بىۋاسىتە تېلېۋىزىيە",
     "@externalPlayerLiveTvOnly": {
         "description": "Setting that limits the external player to Live TV channels"
@@ -14969,7 +14969,7 @@
     "@watchPartyRoomsEmpty": {
         "description": "Empty room list on the Watch Parties screen"
     },
-    "watchPartyPasteHint": "بۇ يەرگە تەكلىپ ئۇلانمىسىنى چاپلىسىڭىزمۇ بولىدۇ. تېلېفوندا بۇ ئۇلانما Moonfin نى بىۋاسىتە بىللە كۆرۈش ئۆيىدە ئاچىدۇ.",
+    "watchPartyPasteHint": "بۇ يەرگە تەكلىپ ئۇلانمىسىنى چاپلىسىڭىزمۇ بولىدۇ. تېلېفوندا بۇ ئۇلانما BooPlayer نى بىۋاسىتە بىللە كۆرۈش ئۆيىدە ئاچىدۇ.",
     "@watchPartyPasteHint": {
         "description": "Hint under the room code field on the Watch Parties screen"
     },
@@ -15035,7 +15035,7 @@
     "@watchPartyYours": {
         "description": "Title of the lobby and party controls"
     },
-    "watchPartyInviteHint": "خالىغان پاراڭغا چاپلاڭ. ئۇ بۇ مۇلازىمېتىردا «Moonfin دا ئېچىش» كۇنۇپكىسى بار بەتنى ئاچىدۇ.",
+    "watchPartyInviteHint": "خالىغان پاراڭغا چاپلاڭ. ئۇ بۇ مۇلازىمېتىردا «BooPlayer دا ئېچىش» كۇنۇپكىسى بار بەتنى ئاچىدۇ.",
     "@watchPartyInviteHint": {
         "description": "Hint under Copy invite link in the lobby"
     },
@@ -17255,11 +17255,11 @@
     "@setupMoonbaseTitle": {
         "description": "Row on the last setup wizard step that opens the Moonbase server plugin dialog"
     },
-    "setupMoonbaseHint": "Moonfin نىڭ تېخىمۇ كۆپ ئىقتىدارلىرىنى ئاچىدىغان ھەقسىز مۇلازىمېتىر قىستۇرمىسى",
+    "setupMoonbaseHint": "BooPlayer نىڭ تېخىمۇ كۆپ ئىقتىدارلىرىنى ئاچىدىغان ھەقسىز مۇلازىمېتىر قىستۇرمىسى",
     "@setupMoonbaseHint": {
         "description": "Line under the Moonbase row on the last setup wizard step"
     },
-    "setupMoonbaseIntro": "Moonbase ھەقسىز بولۇپ، مۇلازىمېتىرىڭىزدا ئىشلەيدۇ. ئۇنىڭ بىلەن Moonfin تۆۋەندىكى ئىقتىدارلارغا ئېرىشىدۇ:",
+    "setupMoonbaseIntro": "Moonbase ھەقسىز بولۇپ، مۇلازىمېتىرىڭىزدا ئىشلەيدۇ. ئۇنىڭ بىلەن BooPlayer تۆۋەندىكى ئىقتىدارلارغا ئېرىشىدۇ:",
     "@setupMoonbaseIntro": {
         "description": "First line of the Moonbase dialog, followed by a list of features"
     },
@@ -17430,7 +17430,7 @@
             }
         }
     },
-    "autoDownloadTranscodedForegroundNote": "كود ئايلاندۇرۇلغان سۈپەتلەر پەقەت Moonfin ئوچۇق ۋاقىتتىلا چۈشۈرۈلىدۇ. ئەسلى سۈپەت ئارقا سۇپىدىمۇ چۈشۈرۈلىدۇ.",
+    "autoDownloadTranscodedForegroundNote": "كود ئايلاندۇرۇلغان سۈپەتلەر پەقەت BooPlayer ئوچۇق ۋاقىتتىلا چۈشۈرۈلىدۇ. ئەسلى سۈپەت ئارقا سۇپىدىمۇ چۈشۈرۈلىدۇ.",
     "@autoDownloadTranscodedForegroundNote": {
         "description": "Shown under transcoded options when choosing the quality of an auto-download subscription"
     },
@@ -17438,7 +17438,7 @@
     "@autoDownloadTranscodedRunningNote": {
         "description": "Shown under a running transcoded download that a subscription queued"
     },
-    "autoDownloadForegroundOnly": "پەقەت Moonfin ئوچۇق ۋاقىتتىلا چۈشۈرۈلىدۇ",
+    "autoDownloadForegroundOnly": "پەقەت BooPlayer ئوچۇق ۋاقىتتىلا چۈشۈرۈلىدۇ",
     "@autoDownloadForegroundOnly": {
         "description": "Short note next to a followed series in a transcoded quality"
     },
@@ -17472,7 +17472,7 @@
     "@smartDownloadsEnable": {
         "description": "Switch that swaps a watched downloaded episode for the next episodes of the series"
     },
-    "smartDownloadsEnableDescription": "خالىغان ئۈسكۈنىدە بىر قىسىمنى كۆرۈپ بولغىنىڭىزدا، Moonfin كېيىنكى قىسىملارنى چۈشۈرىدۇ. ئۇ چۈشۈرگەن قىسىملار كۆرۈلگەندىن كېيىن ئۆچۈرۈلىدۇ.",
+    "smartDownloadsEnableDescription": "خالىغان ئۈسكۈنىدە بىر قىسىمنى كۆرۈپ بولغىنىڭىزدا، BooPlayer كېيىنكى قىسىملارنى چۈشۈرىدۇ. ئۇ چۈشۈرگەن قىسىملار كۆرۈلگەندىن كېيىن ئۆچۈرۈلىدۇ.",
     "@smartDownloadsEnableDescription": {
         "description": "Explains the smart downloads switch, including that watched episodes are deleted"
     },
@@ -17570,15 +17570,15 @@
     "@autoDownloadBackgroundRefresh": {
         "description": "Setting that lets the system wake the app to check for new episodes"
     },
-    "autoDownloadBackgroundRefreshSubtitle": "Moonfin يېپىق ۋاقىتتا سىستېمىنىڭ يېڭى قىسىملارنى قەرەللىك تەكشۈرۈشىگە يول قويۇش",
+    "autoDownloadBackgroundRefreshSubtitle": "BooPlayer يېپىق ۋاقىتتا سىستېمىنىڭ يېڭى قىسىملارنى قەرەللىك تەكشۈرۈشىگە يول قويۇش",
     "@autoDownloadBackgroundRefreshSubtitle": {
         "description": "Explains the background refresh setting"
     },
-    "autoDownloadBackgroundRefreshDenied": "Moonfin ئۈچۈن ئارقا سۇپىدا ئەپ يېڭىلاش ئېتىلگەن. ئۇنى iOS تەڭشەكلىرىدىن قوزغىتىڭ.",
+    "autoDownloadBackgroundRefreshDenied": "BooPlayer ئۈچۈن ئارقا سۇپىدا ئەپ يېڭىلاش ئېتىلگەن. ئۇنى iOS تەڭشەكلىرىدىن قوزغىتىڭ.",
     "@autoDownloadBackgroundRefreshDenied": {
         "description": "Shown when iOS forbids background refresh for the app"
     },
-    "autoDownloadBackgroundRestrictedAndroid": "Android تەڭشەكلىرىدە Moonfin نىڭ ئارقا سۇپىدا ئىشلىتىلىشى چەكلەنگەن.",
+    "autoDownloadBackgroundRestrictedAndroid": "Android تەڭشەكلىرىدە BooPlayer نىڭ ئارقا سۇپىدا ئىشلىتىلىشى چەكلەنگەن.",
     "@autoDownloadBackgroundRestrictedAndroid": {
         "description": "Shown when Android restricts the app from running in the background"
     },
@@ -17852,7 +17852,7 @@
     "@topShelf": {
         "description": "Apple TV settings label for what the tvOS home screen shows above the Moonfin icon. Top Shelf is Apple's name for that area"
     },
-    "topShelfDescription": "Moonfin سىنبەلگىسى تاللانغاندا Apple TV باش ئېكرانىدا ئۇنىڭ ئۈستىدە كۆرسىتىلىدىغان مەزمۇن. بۇ تەڭشەك مۇشۇ ئۈسكۈنىدە ساقلىنىدۇ.",
+    "topShelfDescription": "BooPlayer سىنبەلگىسى تاللانغاندا Apple TV باش ئېكرانىدا ئۇنىڭ ئۈستىدە كۆرسىتىلىدىغان مەزمۇن. بۇ تەڭشەك مۇشۇ ئۈسكۈنىدە ساقلىنىدۇ.",
     "@topShelfDescription": {
         "description": "Apple TV settings subtitle for the Top Shelf option"
     },
@@ -17860,7 +17860,7 @@
     "@topShelfLatestMedia": {
         "description": "Top Shelf option that shows a carousel of the newest items from the home screen's Latest rows"
     },
-    "topShelfAppBanner": "Moonfin بەننەرى",
+    "topShelfAppBanner": "BooPlayer بەننەرى",
     "@topShelfAppBanner": {
         "description": "Top Shelf option that shows only the static Moonfin logo banner, nothing from the library"
     },
@@ -19003,7 +19003,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "بۇ ئادرېس {serverName} نىڭ Jellyfin غا ماس كېلىدىغان مۇلازىمىتى. Moonfin {address} ئادرېسىدىن Silo غا بىۋاسىتە ئۇلىنىپ، Silo نىڭ ئۆز ئىقتىدارلىرىنى ئىشلىتەلەيدۇ.",
+    "siloNativeOfferMessage": "بۇ ئادرېس {serverName} نىڭ Jellyfin غا ماس كېلىدىغان مۇلازىمىتى. BooPlayer {address} ئادرېسىدىن Silo غا بىۋاسىتە ئۇلىنىپ، Silo نىڭ ئۆز ئىقتىدارلىرىنى ئىشلىتەلەيدۇ.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19023,11 +19023,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "بۇ Silo مۇلازىمېتىرى Moonfin نىڭ يېڭىراق نەشرىنى تەلەپ قىلىدۇ. ئىشلىتىش ئۈچۈن Moonfin نى يېڭىلاڭ.",
+    "siloAppUpdateRequired": "بۇ Silo مۇلازىمېتىرى BooPlayer نىڭ يېڭىراق نەشرىنى تەلەپ قىلىدۇ. ئىشلىتىش ئۈچۈن BooPlayer نى يېڭىلاڭ.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "بۇ Silo مۇلازىمېتىرى Moonfin نىڭ بۇ نەشرى ئۈچۈن بەك كونا. ئىشلىتىش ئۈچۈن Silo نى يېڭىلاڭ.",
+    "siloServerUpdateRequired": "بۇ Silo مۇلازىمېتىرى BooPlayer نىڭ بۇ نەشرى ئۈچۈن بەك كونا. ئىشلىتىش ئۈچۈن Silo نى يېڭىلاڭ.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19079,7 +19079,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "بۇ Silo مۇلازىمېتىرىدا قويۇش ئۈچۈن Moonfin نىڭ يېڭىراق نەشرى كېرەك.",
+    "siloPlaybackUpdateRequired": "بۇ Silo مۇلازىمېتىرىدا قويۇش ئۈچۈن BooPlayer نىڭ يېڭىراق نەشرى كېرەك.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -19201,7 +19201,7 @@
     "@rommLinked": {
         "description": "Shown when the user's RomM account is linked and the server sent no user name"
     },
-    "rommUnlinkNote": "باغلىنىشنى ئۈزسىڭىز، Moonfin سىزنىڭ RomM ئاچقۇچىڭىزنى ئىشلىتىشنى توختىتىدۇ. ئاچقۇچنى RomM دىكى API توكېنلىرىڭىزدىن ئۆچۈرمىگۈچە، ئۇ RomM دا ساقلىنىپ قالىدۇ.",
+    "rommUnlinkNote": "باغلىنىشنى ئۈزسىڭىز، BooPlayer سىزنىڭ RomM ئاچقۇچىڭىزنى ئىشلىتىشنى توختىتىدۇ. ئاچقۇچنى RomM دىكى API توكېنلىرىڭىزدىن ئۆچۈرمىگۈچە، ئۇ RomM دا ساقلىنىپ قالىدۇ.",
     "@rommUnlinkNote": {
         "description": "Explains what Unlink does on the RomM account screen"
     },
@@ -19217,7 +19217,7 @@
     "@rommLinkDenied": {
         "description": "Error when the user declined the RomM link request"
     },
-    "rommUnreachable": "Moonfin ھازىر RomM غا ئۇلىنالمىدى. سەل تۇرۇپ قايتا سىناڭ.",
+    "rommUnreachable": "BooPlayer ھازىر RomM غا ئۇلىنالمىدى. سەل تۇرۇپ قايتا سىناڭ.",
     "@rommUnreachable": {
         "description": "Error when the server couldn't reach RomM while linking"
     },
@@ -19746,7 +19746,7 @@
     "@calendarProblemAdminsOnly": {
         "description": "Calendar message when the server admin keeps the calendar to admins"
     },
-    "calendarProblemNeedsSeerr": "كالېندار يۈكلىنىشى ئۈچۈن باشقۇرغۇچى ئالدى بىلەن Moonfin دا Seerr غا كىرىشى كېرەك.",
+    "calendarProblemNeedsSeerr": "كالېندار يۈكلىنىشى ئۈچۈن باشقۇرغۇچى ئالدى بىلەن BooPlayer دا Seerr غا كىرىشى كېرەك.",
     "@calendarProblemNeedsSeerr": {
         "description": "Calendar message when the server can't reach Sonarr and Radarr yet"
     },
@@ -20354,11 +20354,11 @@
     "@remoteMediaNotificationSubtitle": {
         "description": "Subtitle for the remote playback notification toggle in General settings on Android mobile"
     },
-    "remoteActivityWatching": "Moonfin دا كۆرۈلمەكتە",
+    "remoteActivityWatching": "BooPlayer دا كۆرۈلمەكتە",
     "@remoteActivityWatching": {
         "description": "Line in the Android media notification that mirrors a video another device on the same account is playing. Moonfin is the app name"
     },
-    "remoteActivityListening": "Moonfin دا ئاڭلانماقتا",
+    "remoteActivityListening": "BooPlayer دا ئاڭلانماقتا",
     "@remoteActivityListening": {
         "description": "Line in the Android media notification that mirrors music or an audiobook another device on the same account is playing. Moonfin is the app name"
     },
@@ -21684,5 +21684,70 @@
     "seerrStatusPilot": "سىناق قىسىم",
     "@seerrStatusPilot": {
         "description": "Series status filter in the Seerr browse dialog. Only a pilot episode was made."
+    },
+    "seerrReleasedDecade": "{year}-يىللار",
+    "@seerrReleasedDecade": {
+        "description": "Release window filter in the Seerr browse dialog. A decade named by its first year, such as 2010s.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrReleasedBefore": "{year}-يىلدىن بۇرۇن",
+    "@seerrReleasedBefore": {
+        "description": "Release window filter in the Seerr browse dialog. Everything released before this year.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrMinimumValue": "{value}+",
+    "@seerrMinimumValue": {
+        "description": "Minimum rating and minimum votes filters in the Seerr browse dialog. This number or more, such as 7+ or 500+.",
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrRuntimeUnder": "{duration}-دىن ئاز",
+    "@seerrRuntimeUnder": {
+        "description": "Runtime filter in the Seerr browse dialog. Shorter than a duration such as 30m.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeBetween": "{from} بىلەن {to} ئارىلىقىدا",
+    "@seerrRuntimeBetween": {
+        "description": "Runtime filter in the Seerr browse dialog. Between two durations, such as 30m to 1h.",
+        "placeholders": {
+            "from": {
+                "type": "String"
+            },
+            "to": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeOver": "{duration}-دىن ئارتۇق",
+    "@seerrRuntimeOver": {
+        "description": "Runtime filter in the Seerr browse dialog. Longer than a duration such as 2h.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "settingsHide": "تەڭشەكلەرنى يوشۇرۇش",
+    "@settingsHide": {
+        "description": "Button that clears the settings away so the live preview fills the screen"
+    },
+    "settingsShow": "تەڭشەكلەرنى كۆرسىتىش",
+    "@settingsShow": {
+        "description": "Button that brings the settings back over the live preview"
     }
 }

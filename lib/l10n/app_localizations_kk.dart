@@ -244,7 +244,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String appVersionFooter(String version) {
-    return 'Moonfin нұсқасы $version';
+    return 'BooPlayer нұсқасы $version';
   }
 
   @override
@@ -296,7 +296,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get secureStorageUnavailableMessage =>
-      'Moonfin жүйе кілттеріне қол жеткізе алмады. Жүйеге кіруді жалғастыруға болады, бірақ кілт сақинасының құлпы ашылғанша қауіпсіз таңбалауыш қоймасы қолжетімсіз болуы мүмкін.';
+      'BooPlayer жүйе кілттеріне қол жеткізе алмады. Жүйеге кіруді жалғастыруға болады, бірақ кілт сақинасының құлпы ашылғанша қауіпсіз таңбалауыш қоймасы қолжетімсіз болуы мүмкін.';
 
   @override
   String get ok => 'Жарайды';
@@ -309,7 +309,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get detailScreenStyleSubtitle =>
-      '«Классикалық» — Moonfin бағдарламасының бастапқы, ортаға тураланған қалыбы. «Заманауи» — бейімделгіш кинематографиялық қалып.';
+      '«Классикалық» — BooPlayer бағдарламасының бастапқы, ортаға тураланған қалыбы. «Заманауи» — бейімделгіш кинематографиялық қалып.';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -589,10 +589,10 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get recommendationSystemSubtitle =>
-      'Moonfin ұсынады жергілікті кітапхана алгоритмін немесе TMDb ұсынатын желілік ұқсастық метрикаларын пайдаланыңыз. Ескертпе: желілік ұсыныстар Seerr интеграциясын талап етеді.';
+      'BooPlayer ұсынады жергілікті кітапхана алгоритмін немесе TMDb ұсынатын желілік ұқсастық метрикаларын пайдаланыңыз. Ескертпе: желілік ұсыныстар Seerr интеграциясын талап етеді.';
 
   @override
-  String get recommendationSystemMoonfin => 'Moonfin ұсынады';
+  String get recommendationSystemMoonfin => 'BooPlayer ұсынады';
 
   @override
   String get recommendationSystemJellyfin => 'Сервер ұсыныстары';
@@ -609,7 +609,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get recommendationsApplyParentalRatingCapSubtitle =>
-      'Moonfin ұсынады тізіміндегі ұсыныстарды таңдалған медиафайлдың жас шектеуі бойынша шектеу';
+      'BooPlayer ұсынады тізіміндегі ұсыныстарды таңдалған медиафайлдың жас шектеуі бойынша шектеу';
 
   @override
   String get interfaceStyle => 'Интерфейс стилі';
@@ -659,7 +659,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get appIconAndroidCloses =>
-      'Белгішесін өзгерту үшін Moonfin жабылады. Оны жаңа белгішеден қайта ашыңыз.';
+      'Белгішесін өзгерту үшін BooPlayer жабылады. Оны жаңа белгішеден қайта ашыңыз.';
 
   @override
   String get interfaceStyleAutomatic => 'Автоматты';
@@ -675,7 +675,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get interfaceLayoutSubtitle =>
-      'Құрылғы түрі қате анықталса, макетті қолмен таңдаңыз. Өзгерістер күшіне енуі үшін Moonfin қолданбасын қайта іске қосыңыз.';
+      'Құрылғы түрі қате анықталса, макетті қолмен таңдаңыз. Өзгерістер күшіне енуі үшін BooPlayer қолданбасын қайта іске қосыңыз.';
 
   @override
   String get interfaceLayoutAutomatic => 'Автоматты';
@@ -753,7 +753,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get settingsAppearanceThemeSubtitle =>
-      'Қолданбаны қайта іске қоспай, Moonfin және Neon Pulse арасында ауысыңыз';
+      'Қолданбаны қайта іске қоспай, BooPlayer және Neon Pulse арасында ауысыңыз';
 
   @override
   String get customThemeTitle => 'Жеке тақырып';
@@ -901,7 +901,7 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get exitApp => 'Moonfin шығу керек пе?';
+  String get exitApp => 'BooPlayer шығу керек пе?';
 
   @override
   String get exitAppConfirmation => 'Шығыңыз келетініне сенімдісіз бе?';
@@ -2116,7 +2116,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get shuffleAllMusic => 'Барлық музыканы араластыру';
 
   @override
-  String get carSignInPrompt => 'Телефоныңызда Moonfin-ге кіріңіз';
+  String get carSignInPrompt => 'Телефоныңызда BooPlayer-ге кіріңіз';
 
   @override
   String get carServerUnreachable => 'Серверге қосылу мүмкін емес';
@@ -2445,7 +2445,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get shortcutToggleFullscreen => 'Толық экранды қосу немесе өшіру';
 
   @override
-  String get shortcutQuit => 'Moonfin қолданбасынан шығу';
+  String get shortcutQuit => 'BooPlayer қолданбасынан шығу';
 
   @override
   String get shortcutPlayPause => 'Ойнату немесе кідірту';
@@ -2620,7 +2620,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get bookReadingUnavailableMessage =>
-      'Оқу үшін оны телефонда, планшетте немесе компьютерде Moonfin қолданбасында ашыңыз. Аудиокітаптар мұнда бұрынғыдай ойнатылады.';
+      'Оқу үшін оны телефонда, планшетте немесе компьютерде BooPlayer қолданбасында ашыңыз. Аудиокітаптар мұнда бұрынғыдай ойнатылады.';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -3495,7 +3495,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get loadingAnimationDescription =>
-      'Бүкіл Moonfin қолданбасындағы жүктеу анимацияларын баптау';
+      'Бүкіл BooPlayer қолданбасындағы жүктеу анимацияларын баптау';
 
   @override
   String get loadingAnimationConfiguration => 'Жүктелу анимациясын баптау';
@@ -4690,7 +4690,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get notSetMpvConf =>
-      'Орнатылмаған. Moonfin қолданба/деректер қалталарында әдепкі mpv.conf файлын қолданып көреді.';
+      'Орнатылмаған. BooPlayer қолданба/деректер қалталарында әдепкі mpv.conf файлын қолданып көреді.';
 
   @override
   String get selectMpvConf => 'mpv.conf таңдаңыз';
@@ -4990,7 +4990,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get downloadLocationLimitedByAndroid =>
-      'Android жүйесі Moonfin қолданбасына тек өзіне тиесілі қалталарға жазуға рұқсат етеді, ал бұл құрылғыда алмалы-салмалы жад жоқ. Жүктемелерді басқа қолданбалар қол жеткізе алатын жерде сақтау үшін жоғарыдағы «Жүктемелер қалтасына сақтау» баптауын қосыңыз.';
+      'Android жүйесі BooPlayer қолданбасына тек өзіне тиесілі қалталарға жазуға рұқсат етеді, ал бұл құрылғыда алмалы-салмалы жад жоқ. Жүктемелерді басқа қолданбалар қол жеткізе алатын жерде сақтау үшін жоғарыдағы «Жүктемелер қалтасына сақтау» баптауын қосыңыз.';
 
   @override
   String get saveToDownloadsFolder => 'Жүктеулер қалтасына сақтаңыз';
@@ -5325,7 +5325,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get libraryVisibilityDescription =>
-      'Әрбір кітапхананың басты бетінің көріну мүмкіндігін ауыстырып-қосқыш. Өзгерістердің күшіне енуі үшін Moonfin қолданбасын қайта іске қосыңыз.';
+      'Әрбір кітапхананың басты бетінің көріну мүмкіндігін ауыстырып-қосқыш. Өзгерістердің күшіне енуі үшін BooPlayer қолданбасын қайта іске қосыңыз.';
 
   @override
   String get showInNavigation => 'Навигацияда көрсету';
@@ -6635,7 +6635,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get cancelRequest4k => '4K сұранысынан бас тарту';
 
   @override
-  String get playInMoonfin => 'Moonfin ойынында ойнаңыз';
+  String get playInMoonfin => 'BooPlayer ойынында ойнаңыз';
 
   @override
   String get requestedByLabel => 'Сұраған';
@@ -6702,7 +6702,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get itemNotFoundInLibrary =>
-      'Элемент Moonfin кітапханасынан табылмады';
+      'Элемент BooPlayer кітапханасынан табылмады';
 
   @override
   String get errorSearchingLibrary => 'Кітапхананы іздеу қатесі';
@@ -8820,7 +8820,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get adminServerRebootMessage =>
-      'Сервер қайта жүктелуде, Moonfin қайта іске қосыңыз';
+      'Сервер қайта жүктелуде, BooPlayer қайта іске қосыңыз';
 
   @override
   String get adminActiveSessions => 'Белсенді сессиялар';
@@ -12773,7 +12773,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get settingsLibraryVisibilitySubtitle =>
-      'Әрбір кітапхананың басты бетінің көріну мүмкіндігін ауыстырып-қосқыш. Өзгерістердің күшіне енуі үшін Moonfin қолданбасын қайта іске қосыңыз.';
+      'Әрбір кітапхананың басты бетінің көріну мүмкіндігін ауыстырып-қосқыш. Өзгерістердің күшіне енуі үшін BooPlayer қолданбасын қайта іске қосыңыз.';
 
   @override
   String get settingsMediaBarAndLocalPreviews =>
@@ -12918,14 +12918,14 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get settingsPrivacyPolicySubtitle =>
-      'Moonfin деректеріңізді қалай өңдейді';
+      'BooPlayer деректеріңізді қалай өңдейді';
 
   @override
   String get settingsCheckForUpdates => 'Жаңартуларды тексеріңіз';
 
   @override
   String get settingsCheckForUpdatesSubtitle =>
-      'Соңғы Moonfin шығарылымын тексеріңіз';
+      'Соңғы BooPlayer шығарылымын тексеріңіз';
 
   @override
   String get settingsBoth => 'Екеуі де';
@@ -13694,10 +13694,10 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get sinceYouWatchedSourceDescription =>
-      'Ұсыныс дереккөзін таңдаңыз («Moonfin ұсынады» арнайы жергілікті алгоритмі, медиасерверіңізден «Сервер ұсынады» немесе TMDb ұқсастық көрсеткіштері. Ескерту: онлайн ұсыныстар үшін Seerr интеграциясы қажет).';
+      'Ұсыныс дереккөзін таңдаңыз («BooPlayer ұсынады» арнайы жергілікті алгоритмі, медиасерверіңізден «Сервер ұсынады» немесе TMDb ұқсастық көрсеткіштері. Ескерту: онлайн ұсыныстар үшін Seerr интеграциясы қажет).';
 
   @override
-  String get sinceYouWatchedSourceLocal => 'Moonfin ұсынады';
+  String get sinceYouWatchedSourceLocal => 'BooPlayer ұсынады';
 
   @override
   String get sinceYouWatchedSourceServer => 'Сервер ұсыныстары';
@@ -14011,7 +14011,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get hdrToneMappingDescription =>
-      'Бұл мәнді экраныңыздың ең жоғары жарықтығына сәйкес орнатыңыз — сонда одан жарығырақ өңделген HDR10 туындыларының реңктері экранның өзінде емес, Moonfin қолданбасында бейнеленеді. tvOS немесе macOS 26 қажет. Dolby Vision және HDR10+ әдеттегідей ойнатылады. Apple TV құрылғысында Dolby Digital Plus ішіндегі Dolby Atmos қарапайым көлемді дыбыс ретінде ойнатылады.';
+      'Бұл мәнді экраныңыздың ең жоғары жарықтығына сәйкес орнатыңыз — сонда одан жарығырақ өңделген HDR10 туындыларының реңктері экранның өзінде емес, BooPlayer қолданбасында бейнеленеді. tvOS немесе macOS 26 қажет. Dolby Vision және HDR10+ әдеттегідей ойнатылады. Apple TV құрылғысында Dolby Digital Plus ішіндегі Dolby Atmos қарапайым көлемді дыбыс ретінде ойнатылады.';
 
   @override
   String get binauralHeadphones => 'Құлаққапқа арналған бинауралды аудио';
@@ -14059,7 +14059,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get cadenceTipSlowdownHint =>
-      'Немесе Moonfin қолданбасында «Ойнату > Сапа және декодтау» бөлімінен «60 Гц теледидарда 24 fps бірқалыпты ойнату» опциясын қосыңыз.';
+      'Немесе BooPlayer қолданбасында «Ойнату > Сапа және декодтау» бөлімінен «60 Гц теледидарда 24 fps бірқалыпты ойнату» опциясын қосыңыз.';
 
   @override
   String get useExternalPlayer => 'Use external player';
@@ -14144,7 +14144,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get webDiagnostics => 'Веб-диагностика';
 
   @override
-  String get webDiagnosticsTitle => 'Moonfin веб-диагностикасы';
+  String get webDiagnosticsTitle => 'BooPlayer веб-диагностикасы';
 
   @override
   String get webDiagnosticsIntro =>
@@ -14160,11 +14160,11 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFailureBody =>
-      'Moonfin HTTPS бетінің HTTP сервер URL-іне қоңырау шалу әрекетін анықтады. Браузерлер бұл сұранысты серверіңізге жетпей тұрып бұғаттайды.';
+      'BooPlayer HTTPS бетінің HTTP сервер URL-іне қоңырау шалу әрекетін анықтады. Браузерлер бұл сұранысты серверіңізге жетпей тұрып бұғаттайды.';
 
   @override
   String get webDiagnosticsCorsFailureBody =>
-      'Moonfin браузер деңгейіндегі сұраныс қатесін анықтады, ол әдетте медиасервердегі CORS немесе preflight тақырыптарының болмауынан туындайды.';
+      'BooPlayer браузер деңгейіндегі сұраныс қатесін анықтады, ол әдетте медиасервердегі CORS немесе preflight тақырыптарының болмауынан туындайды.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -14213,7 +14213,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFix =>
-      'Түзету: медиасерверіңізді немесе прокси нүктеңізді HTTPS арқылы ұсыныңыз, немесе Moonfin-ді HTTP арқылы тек сенімді жергілікті желілерде жүктеңіз.';
+      'Түзету: медиасерверіңізді немесе прокси нүктеңізді HTTPS арқылы ұсыныңыз, немесе BooPlayer-ді HTTP арқылы тек сенімді жергілікті желілерде жүктеңіз.';
 
   @override
   String get webDiagnosticsNoMixedContentDetected =>
@@ -14533,7 +14533,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get watchPartyPasteHint =>
-      'Мұнда шақыру сілтемесін қоюға да болады. Телефонда сілтеме Moonfin қолданбасын бірден бірлескен қарау бөлмесіне ашады.';
+      'Мұнда шақыру сілтемесін қоюға да болады. Телефонда сілтеме BooPlayer қолданбасын бірден бірлескен қарау бөлмесіне ашады.';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -14592,7 +14592,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get watchPartyInviteHint =>
-      'Кез келген чатқа қойыңыз. Ол осы серверде «Moonfin ішінде ашу» түймесі бар бетті ашады.';
+      'Кез келген чатқа қойыңыз. Ол осы серверде «BooPlayer ішінде ашу» түймесі бар бетті ашады.';
 
   @override
   String get watchPartySendInvite => 'Шақыруды жіберу';
@@ -16404,7 +16404,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get impellerRenderingSubtitle =>
-      'Impeller — плавнырақ анимациялар мен азырақ кідірістер үшін Flutter-дің заманауи GPU рендерері. Кейбір ТД-приставкаларда және ескі GPU-ларда ол ақаулар немесе қара бейне тудыруы мүмкін; мұны көрсеңіз, өшіріңіз. «Автоматты» құрылғыңызға ең қолайлы әдепкіні таңдайды. Қолдану үшін Moonfin-ді қайта іске қосыңыз.';
+      'Impeller — плавнырақ анимациялар мен азырақ кідірістер үшін Flutter-дің заманауи GPU рендерері. Кейбір ТД-приставкаларда және ескі GPU-ларда ол ақаулар немесе қара бейне тудыруы мүмкін; мұны көрсеңіз, өшіріңіз. «Автоматты» құрылғыңызға ең қолайлы әдепкіні таңдайды. Қолдану үшін BooPlayer-ді қайта іске қосыңыз.';
 
   @override
   String get impellerAuto => 'Автоматты';
@@ -16420,7 +16420,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get impellerRestartMessage =>
-      'Рендеринг қозғалтқышын өзгерту үшін Moonfin-ді қайта іске қосу қажет. Қолдану үшін қолданбаны қазір жауып, содан кейін қайта ашыңыз.';
+      'Рендеринг қозғалтқышын өзгерту үшін BooPlayer-ді қайта іске қосу қажет. Қолдану үшін қолданбаны қазір жауып, содан кейін қайта ашыңыз.';
 
   @override
   String get impellerCloseNow => 'Қолданбаны қазір жабу';
@@ -16746,12 +16746,12 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String seerrReleasedDecade(int year) {
-    return '${year}s';
+    return '$year-жылдар';
   }
 
   @override
   String seerrReleasedBefore(int year) {
-    return 'Before $year';
+    return '$year жылдан бұрын';
   }
 
   @override
@@ -16761,17 +16761,17 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String seerrRuntimeUnder(String duration) {
-    return 'Under $duration';
+    return '$duration-тан кем';
   }
 
   @override
   String seerrRuntimeBetween(String from, String to) {
-    return '$from to $to';
+    return '$from – $to';
   }
 
   @override
   String seerrRuntimeOver(String duration) {
-    return 'Over $duration';
+    return '$duration-тан астам';
   }
 
   @override
@@ -17187,11 +17187,11 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get setupMoonbaseHint =>
-      'Moonfin мүмкіндіктерін кеңейтетін тегін серверлік плагин';
+      'BooPlayer мүмкіндіктерін кеңейтетін тегін серверлік плагин';
 
   @override
   String get setupMoonbaseIntro =>
-      'Moonbase тегін және серверіңізде жұмыс істейді. Оның көмегімен Moonfin мына мүмкіндіктерге қол жеткізеді:';
+      'Moonbase тегін және серверіңізде жұмыс істейді. Оның көмегімен BooPlayer мына мүмкіндіктерге қол жеткізеді:';
 
   @override
   String get setupMoonbaseAskAdmin =>
@@ -17345,7 +17345,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get autoDownloadTranscodedForegroundNote =>
-      'Транскодталған сапа тек Moonfin ашық тұрғанда жүктеледі. Түпнұсқа сапа фонда да жүктеледі.';
+      'Транскодталған сапа тек BooPlayer ашық тұрғанда жүктеледі. Түпнұсқа сапа фонда да жүктеледі.';
 
   @override
   String get autoDownloadTranscodedRunningNote =>
@@ -17353,7 +17353,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get autoDownloadForegroundOnly =>
-      'Тек Moonfin ашық тұрғанда жүктеледі';
+      'Тек BooPlayer ашық тұрғанда жүктеледі';
 
   @override
   String get autoDownloadQualityTitle => 'Автоматты жүктеп алу сапасы';
@@ -17376,7 +17376,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get smartDownloadsEnableDescription =>
-      'Кез келген құрылғыда бөлімді аяқтағанда, Moonfin келесі бөлімдерді жүктеп алады. Ол жүктеген бөлімдер қаралған соң жойылады.';
+      'Кез келген құрылғыда бөлімді аяқтағанда, BooPlayer келесі бөлімдерді жүктеп алады. Ол жүктеген бөлімдер қаралған соң жойылады.';
 
   @override
   String get smartDownloadsKeepReady => 'Сақталатын жүктелген бөлімдер саны';
@@ -17464,15 +17464,15 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get autoDownloadBackgroundRefreshSubtitle =>
-      'Moonfin жабық тұрғанда жүйеге жаңа бөлімдерді мезгіл-мезгіл тексеруге рұқсат беру';
+      'BooPlayer жабық тұрғанда жүйеге жаңа бөлімдерді мезгіл-мезгіл тексеруге рұқсат беру';
 
   @override
   String get autoDownloadBackgroundRefreshDenied =>
-      'Moonfin үшін қолданбаны фонда жаңарту өшірілген. Оны iOS баптауларында қосыңыз.';
+      'BooPlayer үшін қолданбаны фонда жаңарту өшірілген. Оны iOS баптауларында қосыңыз.';
 
   @override
   String get autoDownloadBackgroundRestrictedAndroid =>
-      'Android баптауларында Moonfin үшін фонда пайдалану шектелген.';
+      'Android баптауларында BooPlayer үшін фонда пайдалану шектелген.';
 
   @override
   String get autoDownloadCheckNow => 'Қазір тексеру';
@@ -17683,13 +17683,13 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get topShelfDescription =>
-      'Moonfin белгішесі таңдалғанда Apple TV басты экранында оның үстінде не көрсетілетіні. Бұл баптау тек осы құрылғыда сақталады.';
+      'BooPlayer белгішесі таңдалғанда Apple TV басты экранында оның үстінде не көрсетілетіні. Бұл баптау тек осы құрылғыда сақталады.';
 
   @override
   String get topShelfLatestMedia => 'Соңғы медиа';
 
   @override
-  String get topShelfAppBanner => 'Moonfin баннері';
+  String get topShelfAppBanner => 'BooPlayer баннері';
 
   @override
   String get keepVideoClearOfDynamicIsland =>
@@ -18589,7 +18589,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return 'Бұл мекенжай — $serverName серверінің Jellyfin үйлесімді сервисі. Moonfin қолданбасы Silo серверіне $address мекенжайы арқылы тікелей қосылып, оның барлық мүмкіндігін пайдалана алады.';
+    return 'Бұл мекенжай — $serverName серверінің Jellyfin үйлесімді сервисі. BooPlayer қолданбасы Silo серверіне $address мекенжайы арқылы тікелей қосылып, оның барлық мүмкіндігін пайдалана алады.';
   }
 
   @override
@@ -18600,11 +18600,11 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      'Бұл Silo сервері үшін Moonfin қолданбасының жаңарақ нұсқасы қажет. Пайдалану үшін оны жаңартыңыз.';
+      'Бұл Silo сервері үшін BooPlayer қолданбасының жаңарақ нұсқасы қажет. Пайдалану үшін оны жаңартыңыз.';
 
   @override
   String get siloServerUpdateRequired =>
-      'Бұл Silo сервері осы Moonfin нұсқасы үшін тым ескі. Пайдалану үшін Silo серверін жаңартыңыз.';
+      'Бұл Silo сервері осы BooPlayer нұсқасы үшін тым ескі. Пайдалану үшін Silo серверін жаңартыңыз.';
 
   @override
   String get siloTooManyAttempts =>
@@ -18652,7 +18652,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      'Ойнату үшін бұл Silo серверіне Moonfin қолданбасының жаңарақ нұсқасы қажет.';
+      'Ойнату үшін бұл Silo серверіне BooPlayer қолданбасының жаңарақ нұсқасы қажет.';
 
   @override
   String get siloPlaybackEndedOnServer => 'Ойнату Silo серверінде тоқтатылды.';
@@ -18746,7 +18746,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get rommUnlinkNote =>
-      'Байланысты үзсеңіз, Moonfin енді RomM кілтіңізді пайдаланбайды. Кілтті RomM жүйесіндегі API токендеріңізден өзіңіз алып тастағанша, ол сонда қала береді.';
+      'Байланысты үзсеңіз, BooPlayer енді RomM кілтіңізді пайдаланбайды. Кілтті RomM жүйесіндегі API токендеріңізден өзіңіз алып тастағанша, ол сонда қала береді.';
 
   @override
   String get rommUnlink => 'Байланысты үзу';
@@ -18761,7 +18761,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get rommUnreachable =>
-      'Moonfin қолданбасы RomM серверіне қосыла алмады. Сәлден соң қайта әрекет етіңіз.';
+      'BooPlayer қолданбасы RomM серверіне қосыла алмады. Сәлден соң қайта әрекет етіңіз.';
 
   @override
   String get rommNotAvailable => 'Бұл серверде RomM кітапханасы жоқ.';
@@ -18789,6 +18789,22 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get readOnTmdb => 'TMDB сайтынан оқу';
+
+  @override
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
+
+  @override
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
+
+  @override
+  String get embyOnlyDetectNote => 'Works with Emby servers.';
+
+  @override
+  String embyOnlyServerError(String product) {
+    return 'That\'s a $product server. This app connects to Emby servers only.';
+  }
 
   @override
   String get addServerButtonSubtitle =>
@@ -18985,10 +19001,10 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsLivePreview => 'Тікелей алдын ала қарау';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'Баптауларды жасыру';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'Баптауларды көрсету';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -19170,7 +19186,7 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get calendarProblemNeedsSeerr =>
-      'Күнтізбені жүктеу үшін әкімші Moonfin қолданбасында Seerr сервисіне кіруі керек.';
+      'Күнтізбені жүктеу үшін әкімші BooPlayer қолданбасында Seerr сервисіне кіруі керек.';
 
   @override
   String get calendarProblemNotConfigured =>
@@ -19706,10 +19722,10 @@ class AppLocalizationsKk extends AppLocalizations {
       'Басқа құрылғыда қараған кезде жүйелік медиа басқару түймелерін көрсету';
 
   @override
-  String get remoteActivityWatching => 'Moonfin қолданбасында қаралуда';
+  String get remoteActivityWatching => 'BooPlayer қолданбасында қаралуда';
 
   @override
-  String get remoteActivityListening => 'Moonfin қолданбасында тыңдалуда';
+  String get remoteActivityListening => 'BooPlayer қолданбасында тыңдалуда';
 
   @override
   String get clickpadSeeking => 'Clickpad арқылы жылжытуға рұқсат ету';
@@ -20763,4 +20779,59 @@ class AppLocalizationsKk extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'Аудионы қайта анықтап, ұсынылған баптауларды қалпына келтіру.';
+
+  @override
+  String get detailScreenStyleAmber => 'Amber';
+
+  @override
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+
+  @override
+  String get themeAmber => 'Amber';
+
+  @override
+  String get themeAmberSubtitle => 'Pure black, dark glass and an amber accent';
+
+  @override
+  String get continueWatchingAction => 'Continue';
+
+  @override
+  String get exploreTitle => 'Explore';
+
+  @override
+  String get exploreAll => 'All';
+
+  @override
+  String get exploreEmpty => 'Nothing here matches';
+
+  @override
+  String get exploreSortRecentlyAdded => 'Recently added';
+
+  @override
+  String get exploreSortName => 'Name';
+
+  @override
+  String get exploreSortReleaseDate => 'Release date';
+
+  @override
+  String get exploreSortRating => 'Rating';
+
+  @override
+  String get exploreUnwatchedOnly => 'Unwatched only';
+
+  @override
+  String get exploreFavoritesOnly => 'Favorites only';
+
+  @override
+  String get exploreSurpriseMe => 'Surprise me';
+
+  @override
+  String playbackFromTime(String time) {
+    return 'from $time';
+  }
+
+  @override
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 }

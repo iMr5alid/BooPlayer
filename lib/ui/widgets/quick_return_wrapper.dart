@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../l10n/app_localizations.dart';
 import '../../util/platform_detection.dart';
@@ -214,12 +215,18 @@ class _QuickReturnWrapperState extends State<QuickReturnWrapper>
     final barInset =
         widget.hideNavbar ? null : BottomNavInsetScope.maybeOf(context);
 
+    // Lines start at the right in Arabic, where the button would cover the
+    // headings.
+    final atLeft = AppScope.current.ownInterface &&
+        Directionality.of(context) == TextDirection.rtl;
+
     return Stack(
       fit: StackFit.expand,
       children: [
         widget.child,
         Positioned(
-          right: 24,
+          left: atLeft ? 24 : null,
+          right: atLeft ? null : 24,
           bottom: barInset != null ? barInset + 12 : 24,
           child: SafeArea(
             bottom: barInset == null,

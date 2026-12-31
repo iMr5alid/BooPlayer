@@ -2,11 +2,13 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:get_it/get_it.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../preference/preference_constants.dart';
 import '../../preference/user_preferences.dart';
 import '../../util/artwork_timing.dart';
 import '../../util/clock_format.dart';
+import '../widgets/app_brand.dart';
 import '../widgets/baked_gradient.dart';
 import '../widgets/offline_aware_image.dart';
 import '../widgets/playback/loading_animation_widget.dart';
@@ -201,6 +203,9 @@ class _ScreensaverViewState extends State<ScreensaverView> {
         case ScreensaverComponent.none:
           return const SizedBox.shrink();
         case ScreensaverComponent.moonfinLogo:
+          if (AppScope.current.ownInterface) {
+            return const FittedBox(child: AppBrand(height: 120));
+          }
           return Image.asset(
             'assets/images/logo_and_text.png',
             fit: BoxFit.contain,

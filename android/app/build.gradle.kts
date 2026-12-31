@@ -3,15 +3,10 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     id("com.android.application")
-    // START: FlutterFire Configuration
-    // Applied only for a normal build. google-services.json lists clients for
-    // the real application ids, so a test build under MOONFIN_TEST_ID_SUFFIX
-    // (see productFlavors) would fail with "No matching client found". Skipping
-    // it there is safe because the initializeApp call is try/caught, so a test
-    // build just runs without push.
-    id("com.google.gms.google-services")
-        .apply(System.getenv("MOONFIN_TEST_ID_SUFFIX").isNullOrEmpty())
-    // END: FlutterFire Configuration
+    // google-services.json belongs to Moonfin's Firebase project and has no
+    // client for this application id, so the plugin would fail the build. The
+    // app runs without push instead.
+    id("com.google.gms.google-services") apply false
     id("kotlin-android")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
@@ -30,7 +25,9 @@ val hasReleaseKeystore = rootProject.file("app/release.keystore").exists() &&
     (keystoreProperties.getProperty("keyAlias")?.isNotBlank() == true)
 
 android {
-    namespace = "app.ghostmedia.booplayer"
+    // The Kotlin code's package, which the manifest's class names start from.
+    // The id the app installs under is baseAppId below.
+    namespace = "org.moonfin.androidtv"
     compileSdk = 36
     ndkVersion = "28.2.13676358"
 

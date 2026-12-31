@@ -73,6 +73,7 @@ class _DetailsScreenSettingsScreenState
                       DetailScreenStyle.frost => l10n.detailScreenStyleFrost,
                       DetailScreenStyle.marquee =>
                         l10n.detailScreenStyleMarquee,
+                      DetailScreenStyle.amber => l10n.detailScreenStyleAmber,
                     },
                   ),
                   if (detailsScreen.active != null ||
@@ -431,6 +432,7 @@ const _seriesThumbnailStyles = {
   DetailScreenStyle.stage,
   DetailScreenStyle.premiere,
   DetailScreenStyle.marquee,
+  DetailScreenStyle.amber,
 };
 
 /// Whether the blur slider blurs the backdrop (true) or darkens it (false), or

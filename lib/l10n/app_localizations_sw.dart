@@ -244,7 +244,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String appVersionFooter(String version) {
-    return 'Moonfin toleo $version';
+    return 'BooPlayer toleo $version';
   }
 
   @override
@@ -296,7 +296,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get secureStorageUnavailableMessage =>
-      'Moonfin haikuweza kufikia ufunguo wa mfumo wako. Kuingia kunaweza kuendelea, lakini hifadhi salama ya tokeni huenda isipatikane hadi ufunguo ufunguliwe.';
+      'BooPlayer haikuweza kufikia ufunguo wa mfumo wako. Kuingia kunaweza kuendelea, lakini hifadhi salama ya tokeni huenda isipatikane hadi ufunguo ufunguliwe.';
 
   @override
   String get ok => 'Sawa';
@@ -309,7 +309,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get detailScreenStyleSubtitle =>
-      'Klasiki ni mpangilio asili wa Moonfin ulio katikati. Kisasa ni mpangilio wa kisinema unaojirekebisha.';
+      'Klasiki ni mpangilio asili wa BooPlayer ulio katikati. Kisasa ni mpangilio wa kisinema unaojirekebisha.';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -588,10 +588,10 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get recommendationSystemSubtitle =>
-      'Tumia algoriti ya maktaba ya ndani ya Moonfin Recommends au Vipimo vya Ufanano vya TMDb mtandaoni. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr.';
+      'Tumia algoriti ya maktaba ya ndani ya BooPlayer Recommends au Vipimo vya Ufanano vya TMDb mtandaoni. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr.';
 
   @override
-  String get recommendationSystemMoonfin => 'Moonfin Recommends';
+  String get recommendationSystemMoonfin => 'BooPlayer Recommends';
 
   @override
   String get recommendationSystemJellyfin => 'Mapendekezo ya Seva';
@@ -608,7 +608,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get recommendationsApplyParentalRatingCapSubtitle =>
-      'Punguza mapendekezo ya Moonfin Recommends kulingana na ukadiriaji wa wazazi wa maudhui lengwa';
+      'Punguza mapendekezo ya BooPlayer Recommends kulingana na ukadiriaji wa wazazi wa maudhui lengwa';
 
   @override
   String get interfaceStyle => 'Mtindo wa Kiolesura';
@@ -658,7 +658,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get appIconAndroidCloses =>
-      'Moonfin itafungwa ili kubadilisha aikoni yake. Ifungue tena kupitia aikoni mpya.';
+      'BooPlayer itafungwa ili kubadilisha aikoni yake. Ifungue tena kupitia aikoni mpya.';
 
   @override
   String get interfaceStyleAutomatic => 'Kiotomatiki';
@@ -674,7 +674,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get interfaceLayoutSubtitle =>
-      'Batilisha muundo uliotambuliwa iwapo kifaa hiki hakitambuliwi ipasavyo. Anzisha upya Moonfin ili mabadiliko yaanze kutumika.';
+      'Batilisha muundo uliotambuliwa iwapo kifaa hiki hakitambuliwi ipasavyo. Anzisha upya BooPlayer ili mabadiliko yaanze kutumika.';
 
   @override
   String get interfaceLayoutAutomatic => 'Kiotomatiki';
@@ -752,7 +752,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get settingsAppearanceThemeSubtitle =>
-      'Badili kati ya Moonfin na Neon Pulse bila kuanzisha upya programu';
+      'Badili kati ya BooPlayer na Neon Pulse bila kuanzisha upya programu';
 
   @override
   String get customThemeTitle => 'Mandhari Maalum';
@@ -903,7 +903,7 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get exitApp => 'Ungependa kufunga Moonfin?';
+  String get exitApp => 'Ungependa kufunga BooPlayer?';
 
   @override
   String get exitAppConfirmation => 'Je, una uhakika unataka kuondoka?';
@@ -2126,7 +2126,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get shuffleAllMusic => 'Changanya muziki wote';
 
   @override
-  String get carSignInPrompt => 'Ingia kwenye Moonfin kwenye simu yako';
+  String get carSignInPrompt => 'Ingia kwenye BooPlayer kwenye simu yako';
 
   @override
   String get carServerUnreachable => 'Haiwezi kufikia seva yako';
@@ -2456,7 +2456,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get shortcutToggleFullscreen => 'Washa au zima skrini nzima';
 
   @override
-  String get shortcutQuit => 'Funga Moonfin';
+  String get shortcutQuit => 'Funga BooPlayer';
 
   @override
   String get shortcutPlayPause => 'Cheza au sitisha';
@@ -2631,7 +2631,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get bookReadingUnavailableMessage =>
-      'Kifungue kwenye Moonfin katika simu, kompyuta kibao au kompyuta ili kukisoma. Vitabu vya sauti bado vinacheza hapa.';
+      'Kifungue kwenye BooPlayer katika simu, kompyuta kibao au kompyuta ili kukisoma. Vitabu vya sauti bado vinacheza hapa.';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -3507,7 +3507,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get loadingAnimationDescription =>
-      'Geuza kukufaa uhuishaji wa kupakia unaotumika kote katika Moonfin';
+      'Geuza kukufaa uhuishaji wa kupakia unaotumika kote katika BooPlayer';
 
   @override
   String get loadingAnimationConfiguration => 'Usanidi wa Uhuishaji wa Kupakia';
@@ -4710,7 +4710,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get notSetMpvConf =>
-      'Haijawekwa. Moonfin itajaribu mpv.conf chaguo-msingi katika folda za programu/data.';
+      'Haijawekwa. BooPlayer itajaribu mpv.conf chaguo-msingi katika folda za programu/data.';
 
   @override
   String get selectMpvConf => 'Chagua mpv.conf';
@@ -5010,7 +5010,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get downloadLocationLimitedByAndroid =>
-      'Android inaruhusu Moonfin kuandika kwenye folda zake pekee, na kifaa hiki hakina hifadhi inayoweza kuondolewa. Washa Hifadhi kwenye folda ya Vipakuliwa hapo juu ili kuhifadhi vipakuliwa mahali ambapo programu nyingine zinaweza kuvifikia.';
+      'Android inaruhusu BooPlayer kuandika kwenye folda zake pekee, na kifaa hiki hakina hifadhi inayoweza kuondolewa. Washa Hifadhi kwenye folda ya Vipakuliwa hapo juu ili kuhifadhi vipakuliwa mahali ambapo programu nyingine zinaweza kuvifikia.';
 
   @override
   String get saveToDownloadsFolder => 'Hifadhi kwenye folda ya Vipakuliwa';
@@ -5344,7 +5344,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get libraryVisibilityDescription =>
-      'Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena Moonfin ili mabadiliko yaanze kutumika.';
+      'Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena BooPlayer ili mabadiliko yaanze kutumika.';
 
   @override
   String get showInNavigation => 'Onyesha katika urambazaji';
@@ -6658,7 +6658,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get cancelRequest4k => 'Ghairi Ombi la 4K';
 
   @override
-  String get playInMoonfin => 'Cheza katika Moonfin';
+  String get playInMoonfin => 'Cheza katika BooPlayer';
 
   @override
   String get requestedByLabel => 'Imeombwa na';
@@ -6725,7 +6725,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get itemNotFoundInLibrary =>
-      'Kipengee hakipatikani kwenye maktaba yako ya Moonfin';
+      'Kipengee hakipatikani kwenye maktaba yako ya BooPlayer';
 
   @override
   String get errorSearchingLibrary => 'Hitilafu katika kutafuta maktaba';
@@ -8838,7 +8838,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get adminServerRebootMessage =>
-      'Kuwasha upya seva kunaendelea, tafadhali anzisha upya Moonfin';
+      'Kuwasha upya seva kunaendelea, tafadhali anzisha upya BooPlayer';
 
   @override
   String get adminActiveSessions => 'Vipindi Amilifu';
@@ -12801,7 +12801,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get settingsLibraryVisibilitySubtitle =>
-      'Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena Moonfin ili mabadiliko yaanze kutumika.';
+      'Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena BooPlayer ili mabadiliko yaanze kutumika.';
 
   @override
   String get settingsMediaBarAndLocalPreviews =>
@@ -12946,14 +12946,14 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get settingsPrivacyPolicySubtitle =>
-      'Jinsi Moonfin hushughulikia data yako';
+      'Jinsi BooPlayer hushughulikia data yako';
 
   @override
   String get settingsCheckForUpdates => 'Angalia Usasisho';
 
   @override
   String get settingsCheckForUpdatesSubtitle =>
-      'Angalia toleo jipya zaidi la Moonfin';
+      'Angalia toleo jipya zaidi la BooPlayer';
 
   @override
   String get settingsBoth => 'Zote mbili';
@@ -13723,10 +13723,10 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get sinceYouWatchedSourceDescription =>
-      'Chagua chanzo cha mapendekezo (Moonfin Inapendekeza yenye algoriti maalum ya ndani, Seva Inapendekeza kutoka kwenye seva yako ya maudhui, au vipimo vya mfanano vya TMDb. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr).';
+      'Chagua chanzo cha mapendekezo (BooPlayer Inapendekeza yenye algoriti maalum ya ndani, Seva Inapendekeza kutoka kwenye seva yako ya maudhui, au vipimo vya mfanano vya TMDb. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr).';
 
   @override
-  String get sinceYouWatchedSourceLocal => 'Moonfin Recommends';
+  String get sinceYouWatchedSourceLocal => 'BooPlayer Recommends';
 
   @override
   String get sinceYouWatchedSourceServer => 'Mapendekezo ya Seva';
@@ -14041,7 +14041,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get hdrToneMappingDescription =>
-      'Weka kulingana na mwangaza wa juu zaidi wa skrini yako, na maudhui ya HDR10 yaliyotayarishwa kwa mwangaza mkali zaidi yatapangiwa toni kufikia kiwango hicho kwenye Moonfin badala ya skrini. Inahitaji tvOS au macOS 26. Dolby Vision na HDR10+ huchezwa kama kawaida. Kwenye Apple TV, Dolby Atmos katika Dolby Digital Plus huchezwa kama sauti ya kawaida ya kuzingira.';
+      'Weka kulingana na mwangaza wa juu zaidi wa skrini yako, na maudhui ya HDR10 yaliyotayarishwa kwa mwangaza mkali zaidi yatapangiwa toni kufikia kiwango hicho kwenye BooPlayer badala ya skrini. Inahitaji tvOS au macOS 26. Dolby Vision na HDR10+ huchezwa kama kawaida. Kwenye Apple TV, Dolby Atmos katika Dolby Digital Plus huchezwa kama sauti ya kawaida ya kuzingira.';
 
   @override
   String get binauralHeadphones =>
@@ -14090,7 +14090,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get cadenceTipSlowdownHint =>
-      'Au washa Uchezaji Laini wa 24 fps kwenye TV ya 60 Hz ndani ya Moonfin chini ya Uchezaji > Ubora na Usimbuaji.';
+      'Au washa Uchezaji Laini wa 24 fps kwenye TV ya 60 Hz ndani ya BooPlayer chini ya Uchezaji > Ubora na Usimbuaji.';
 
   @override
   String get useExternalPlayer => 'Use external player';
@@ -14174,7 +14174,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get webDiagnostics => 'Uchunguzi wa wavuti';
 
   @override
-  String get webDiagnosticsTitle => 'Uchunguzi wa Wavuti wa Moonfin';
+  String get webDiagnosticsTitle => 'Uchunguzi wa Wavuti wa BooPlayer';
 
   @override
   String get webDiagnosticsIntro =>
@@ -14190,11 +14190,11 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFailureBody =>
-      'Moonfin imetambua ukurasa wa HTTPS unaojaribu kupiga simu kwa URL ya seva ya HTTP. Vivinjari huzuia ombi hili kabla halijafika kwenye seva yako.';
+      'BooPlayer imetambua ukurasa wa HTTPS unaojaribu kupiga simu kwa URL ya seva ya HTTP. Vivinjari huzuia ombi hili kabla halijafika kwenye seva yako.';
 
   @override
   String get webDiagnosticsCorsFailureBody =>
-      'Moonfin imetambua hitilafu ya ombi katika kiwango cha kivinjari ambayo mara nyingi husababishwa na vichwa vya CORS au preflight vinavyokosekana kwenye seva ya maudhui.';
+      'BooPlayer imetambua hitilafu ya ombi katika kiwango cha kivinjari ambayo mara nyingi husababishwa na vichwa vya CORS au preflight vinavyokosekana kwenye seva ya maudhui.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -14243,7 +14243,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFix =>
-      'Suluhisho: toa seva yako ya maudhui au ncha ya proksi kupitia HTTPS, au pakia Moonfin kupitia HTTP kwenye mitandao ya ndani inayoaminika pekee.';
+      'Suluhisho: toa seva yako ya maudhui au ncha ya proksi kupitia HTTPS, au pakia BooPlayer kupitia HTTP kwenye mitandao ya ndani inayoaminika pekee.';
 
   @override
   String get webDiagnosticsNoMixedContentDetected =>
@@ -14564,7 +14564,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get watchPartyPasteHint =>
-      'Kubandika kiungo cha mwaliko hapa kunafanya kazi pia. Kwenye simu, kiungo hufungua Moonfin moja kwa moja kwenye kikao.';
+      'Kubandika kiungo cha mwaliko hapa kunafanya kazi pia. Kwenye simu, kiungo hufungua BooPlayer moja kwa moja kwenye kikao.';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -14620,7 +14620,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get watchPartyInviteHint =>
-      'Kibandike kwenye gumzo lolote. Kinafungua ukurasa kwenye seva hii wenye kitufe cha Fungua katika Moonfin.';
+      'Kibandike kwenye gumzo lolote. Kinafungua ukurasa kwenye seva hii wenye kitufe cha Fungua katika BooPlayer.';
 
   @override
   String get watchPartySendInvite => 'Tuma mwaliko';
@@ -16434,7 +16434,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get impellerRenderingSubtitle =>
-      'Impeller ni kionyeshi cha kisasa cha GPU cha Flutter kwa uhuishaji laini na mkwaruzo mdogo. Kwenye baadhi ya visanduku vya TV na GPU za zamani inaweza kusababisha hitilafu au video nyeusi; izime ikiwa unaona hayo. Kiotomatiki huchagua chaguo-msingi bora kwa kifaa chako. Anzisha upya Moonfin ili kutumia.';
+      'Impeller ni kionyeshi cha kisasa cha GPU cha Flutter kwa uhuishaji laini na mkwaruzo mdogo. Kwenye baadhi ya visanduku vya TV na GPU za zamani inaweza kusababisha hitilafu au video nyeusi; izime ikiwa unaona hayo. Kiotomatiki huchagua chaguo-msingi bora kwa kifaa chako. Anzisha upya BooPlayer ili kutumia.';
 
   @override
   String get impellerAuto => 'Kiotomatiki';
@@ -16450,7 +16450,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get impellerRestartMessage =>
-      'Moonfin inahitaji kuanzishwa upya ili kubadilisha injini ya uonyeshaji. Funga programu sasa, kisha uifungue tena ili kutumia.';
+      'BooPlayer inahitaji kuanzishwa upya ili kubadilisha injini ya uonyeshaji. Funga programu sasa, kisha uifungue tena ili kutumia.';
 
   @override
   String get impellerCloseNow => 'Funga programu sasa';
@@ -16779,12 +16779,12 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String seerrReleasedDecade(int year) {
-    return '${year}s';
+    return 'Miaka ya $year';
   }
 
   @override
   String seerrReleasedBefore(int year) {
-    return 'Before $year';
+    return 'Kabla ya $year';
   }
 
   @override
@@ -16794,17 +16794,17 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String seerrRuntimeUnder(String duration) {
-    return 'Under $duration';
+    return 'Chini ya $duration';
   }
 
   @override
   String seerrRuntimeBetween(String from, String to) {
-    return '$from to $to';
+    return '$from hadi $to';
   }
 
   @override
   String seerrRuntimeOver(String duration) {
-    return 'Over $duration';
+    return 'Zaidi ya $duration';
   }
 
   @override
@@ -17221,11 +17221,11 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get setupMoonbaseHint =>
-      'Programu-jalizi ya bure ya seva inayofungua vipengele zaidi vya Moonfin';
+      'Programu-jalizi ya bure ya seva inayofungua vipengele zaidi vya BooPlayer';
 
   @override
   String get setupMoonbaseIntro =>
-      'Moonbase ni bure na inafanya kazi kwenye seva yako. Kupitia hiyo, Moonfin inapata:';
+      'Moonbase ni bure na inafanya kazi kwenye seva yako. Kupitia hiyo, BooPlayer inapata:';
 
   @override
   String get setupMoonbaseAskAdmin =>
@@ -17380,7 +17380,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get autoDownloadTranscodedForegroundNote =>
-      'Viwango vya ubora vilivyogeuzwa umbizo hupakuliwa tu wakati Moonfin imefunguliwa. Ubora halisi hupakuliwa pia chinichini.';
+      'Viwango vya ubora vilivyogeuzwa umbizo hupakuliwa tu wakati BooPlayer imefunguliwa. Ubora halisi hupakuliwa pia chinichini.';
 
   @override
   String get autoDownloadTranscodedRunningNote =>
@@ -17388,7 +17388,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get autoDownloadForegroundOnly =>
-      'Hupakuliwa tu wakati Moonfin imefunguliwa';
+      'Hupakuliwa tu wakati BooPlayer imefunguliwa';
 
   @override
   String get autoDownloadQualityTitle => 'Ubora wa upakuaji wa kiotomatiki';
@@ -17411,7 +17411,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get smartDownloadsEnableDescription =>
-      'Ukimaliza kipindi kwenye kifaa chochote, Moonfin hupakua vipindi vinavyofuata. Vipindi inavyopakua hufutwa vikishatazamwa.';
+      'Ukimaliza kipindi kwenye kifaa chochote, BooPlayer hupakua vipindi vinavyofuata. Vipindi inavyopakua hufutwa vikishatazamwa.';
 
   @override
   String get smartDownloadsKeepReady => 'Vipindi vya Kubaki Vimepakuliwa';
@@ -17499,15 +17499,15 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get autoDownloadBackgroundRefreshSubtitle =>
-      'Ruhusu mfumo ukague vipindi vipya mara kwa mara wakati Moonfin imefungwa';
+      'Ruhusu mfumo ukague vipindi vipya mara kwa mara wakati BooPlayer imefungwa';
 
   @override
   String get autoDownloadBackgroundRefreshDenied =>
-      'Kipengele cha Onyesha Upya Programu Chinichini kimezimwa kwa Moonfin. Kiwashe katika Mipangilio ya iOS.';
+      'Kipengele cha Onyesha Upya Programu Chinichini kimezimwa kwa BooPlayer. Kiwashe katika Mipangilio ya iOS.';
 
   @override
   String get autoDownloadBackgroundRestrictedAndroid =>
-      'Matumizi ya chinichini yamewekewa vikwazo kwa Moonfin katika Mipangilio ya Android.';
+      'Matumizi ya chinichini yamewekewa vikwazo kwa BooPlayer katika Mipangilio ya Android.';
 
   @override
   String get autoDownloadCheckNow => 'Kagua Sasa';
@@ -17718,13 +17718,13 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get topShelfDescription =>
-      'Kinachoonyeshwa na skrini ya mwanzo ya Apple TV juu ya aikoni ya Moonfin inapochaguliwa. Mpangilio huu hubaki kwenye kifaa hiki.';
+      'Kinachoonyeshwa na skrini ya mwanzo ya Apple TV juu ya aikoni ya BooPlayer inapochaguliwa. Mpangilio huu hubaki kwenye kifaa hiki.';
 
   @override
   String get topShelfLatestMedia => 'Maudhui ya hivi karibuni';
 
   @override
-  String get topShelfAppBanner => 'Bango pana la Moonfin';
+  String get topShelfAppBanner => 'Bango pana la BooPlayer';
 
   @override
   String get keepVideoClearOfDynamicIsland =>
@@ -18628,7 +18628,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return 'Anwani hii ni huduma ya $serverName inayooana na Jellyfin. Moonfin inaweza kuunganisha na Silo moja kwa moja kwenye $address, ikiwa na vipengele vya Silo vyenyewe.';
+    return 'Anwani hii ni huduma ya $serverName inayooana na Jellyfin. BooPlayer inaweza kuunganisha na Silo moja kwa moja kwenye $address, ikiwa na vipengele vya Silo vyenyewe.';
   }
 
   @override
@@ -18639,11 +18639,11 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      'Seva hii ya Silo inahitaji toleo jipya zaidi la Moonfin. Sasisha Moonfin ili uitumie.';
+      'Seva hii ya Silo inahitaji toleo jipya zaidi la BooPlayer. Sasisha BooPlayer ili uitumie.';
 
   @override
   String get siloServerUpdateRequired =>
-      'Seva hii ya Silo ni ya zamani sana kwa toleo hili la Moonfin. Sasisha Silo ili uitumie.';
+      'Seva hii ya Silo ni ya zamani sana kwa toleo hili la BooPlayer. Sasisha Silo ili uitumie.';
 
   @override
   String get siloTooManyAttempts => 'Majaribio mengi mno. Jaribu tena baadaye.';
@@ -18690,7 +18690,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      'Seva hii ya Silo inahitaji toleo jipya zaidi la Moonfin ili kucheza.';
+      'Seva hii ya Silo inahitaji toleo jipya zaidi la BooPlayer ili kucheza.';
 
   @override
   String get siloPlaybackEndedOnServer =>
@@ -18784,7 +18784,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get rommUnlinkNote =>
-      'Kutenganisha kunazuia Moonfin kutumia ufunguo wako wa RomM. Ufunguo huo utabaki kwenye RomM hadi utakapouondoa kwenye tokeni zako za API huko.';
+      'Kutenganisha kunazuia BooPlayer kutumia ufunguo wako wa RomM. Ufunguo huo utabaki kwenye RomM hadi utakapouondoa kwenye tokeni zako za API huko.';
 
   @override
   String get rommUnlink => 'Tenganisha';
@@ -18798,7 +18798,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get rommUnreachable =>
-      'Moonfin haikuweza kuifikia RomM. Jaribu tena baada ya muda mfupi.';
+      'BooPlayer haikuweza kuifikia RomM. Jaribu tena baada ya muda mfupi.';
 
   @override
   String get rommNotAvailable => 'Seva hii haina maktaba ya RomM.';
@@ -18826,6 +18826,22 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get readOnTmdb => 'Soma kwenye TMDB';
+
+  @override
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
+
+  @override
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
+
+  @override
+  String get embyOnlyDetectNote => 'Works with Emby servers.';
+
+  @override
+  String embyOnlyServerError(String product) {
+    return 'That\'s a $product server. This app connects to Emby servers only.';
+  }
 
   @override
   String get addServerButtonSubtitle =>
@@ -19020,10 +19036,10 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsLivePreview => 'Onyesho la Awali la Moja kwa Moja';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'Ficha mipangilio';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'Onyesha mipangilio';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -19205,7 +19221,7 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get calendarProblemNeedsSeerr =>
-      'Msimamizi anahitaji kuingia kwenye Seerr ndani ya Moonfin kabla kalenda haijapakia.';
+      'Msimamizi anahitaji kuingia kwenye Seerr ndani ya BooPlayer kabla kalenda haijapakia.';
 
   @override
   String get calendarProblemNotConfigured =>
@@ -19740,10 +19756,10 @@ class AppLocalizationsSw extends AppLocalizations {
       'Onyesha vidhibiti vya midia vya mfumo unapotazama kwenye kifaa kingine';
 
   @override
-  String get remoteActivityWatching => 'Unatazama kwenye Moonfin';
+  String get remoteActivityWatching => 'Unatazama kwenye BooPlayer';
 
   @override
-  String get remoteActivityListening => 'Unasikiliza kwenye Moonfin';
+  String get remoteActivityListening => 'Unasikiliza kwenye BooPlayer';
 
   @override
   String get clickpadSeeking => 'Ruhusu Kusogeza kwa Clickpad';
@@ -20795,4 +20811,59 @@ class AppLocalizationsSw extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'Endesha tena utambuzi wa sauti na urejeshe mipangilio inayopendekezwa.';
+
+  @override
+  String get detailScreenStyleAmber => 'Amber';
+
+  @override
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+
+  @override
+  String get themeAmber => 'Amber';
+
+  @override
+  String get themeAmberSubtitle => 'Pure black, dark glass and an amber accent';
+
+  @override
+  String get continueWatchingAction => 'Continue';
+
+  @override
+  String get exploreTitle => 'Explore';
+
+  @override
+  String get exploreAll => 'All';
+
+  @override
+  String get exploreEmpty => 'Nothing here matches';
+
+  @override
+  String get exploreSortRecentlyAdded => 'Recently added';
+
+  @override
+  String get exploreSortName => 'Name';
+
+  @override
+  String get exploreSortReleaseDate => 'Release date';
+
+  @override
+  String get exploreSortRating => 'Rating';
+
+  @override
+  String get exploreUnwatchedOnly => 'Unwatched only';
+
+  @override
+  String get exploreFavoritesOnly => 'Favorites only';
+
+  @override
+  String get exploreSurpriseMe => 'Surprise me';
+
+  @override
+  String playbackFromTime(String time) {
+    return 'from $time';
+  }
+
+  @override
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 }

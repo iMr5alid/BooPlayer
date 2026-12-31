@@ -82,7 +82,7 @@
     "@selectServer": {
         "description": "Button to navigate back to server selection"
     },
-    "appVersionFooter": "Moonfin අනුවාදය {version}",
+    "appVersionFooter": "BooPlayer අනුවාදය {version}",
     "@appVersionFooter": {
         "description": "App version shown in footer",
         "placeholders": {
@@ -156,7 +156,7 @@
     "@secureStorageUnavailable": {
         "description": "Dialog title when system keyring is inaccessible"
     },
-    "secureStorageUnavailableMessage": "Moonfin හට ඔබගේ පද්ධති යතුරුකරණයට ප්‍රවේශ විය නොහැක. පුරනය දිගටම කරගෙන යා හැක, නමුත් යතුර අගුලු හරින තෙක් ආරක්ෂිත ටෝකන ගබඩාව නොතිබිය හැක.",
+    "secureStorageUnavailableMessage": "BooPlayer හට ඔබගේ පද්ධති යතුරුකරණයට ප්‍රවේශ විය නොහැක. පුරනය දිගටම කරගෙන යා හැක, නමුත් යතුර අගුලු හරින තෙක් ආරක්ෂිත ටෝකන ගබඩාව නොතිබිය හැක.",
     "@secureStorageUnavailableMessage": {
         "description": "Explanation when secure storage is not available"
     },
@@ -168,7 +168,7 @@
     "@settingsAppearanceTheme": {
         "description": "Title for the theme selection screen and theme settings entry"
     },
-    "settingsAppearanceThemeSubtitle": "යෙදුම නැවත ආරම්භ නොකර Moonfin සහ Neon Pulse අතර මාරු වන්න",
+    "settingsAppearanceThemeSubtitle": "යෙදුම නැවත ආරම්භ නොකර BooPlayer සහ Neon Pulse අතර මාරු වන්න",
     "@settingsAppearanceThemeSubtitle": {
         "description": "Subtitle for the theme selection screen and theme settings entry"
     },
@@ -249,7 +249,7 @@
             }
         }
     },
-    "exitApp": "Moonfin වෙතින් පිටවන්නද?",
+    "exitApp": "BooPlayer වෙතින් පිටවන්නද?",
     "@exitApp": {
         "description": "Title of exit confirmation dialog"
     },
@@ -3080,7 +3080,7 @@
     "@customMpvConfPath": {
         "description": "Setting for custom mpv.conf path"
     },
-    "notSetMpvConf": "සකසා නැත. Moonfin යෙදුම්/දත්ත ෆෝල්ඩරවල පෙරනිමි mpv.conf එකක් උත්සාහ කරනු ඇත.",
+    "notSetMpvConf": "සකසා නැත. BooPlayer යෙදුම්/දත්ත ෆෝල්ඩරවල පෙරනිමි mpv.conf එකක් උත්සාහ කරනු ඇත.",
     "@notSetMpvConf": {
         "description": "Description when no custom mpv.conf is set"
     },
@@ -3475,7 +3475,7 @@
     "@libraryVisibility": {
         "description": "Section title for library visibility"
     },
-    "libraryVisibilityDescription": "පුස්තකාලයකට මුල් පිටුව දෘශ්‍යතාව ටොගල් කරන්න. වෙනස්කම් බලාත්මක වීමට Moonfin නැවත ආරම්භ කරන්න.",
+    "libraryVisibilityDescription": "පුස්තකාලයකට මුල් පිටුව දෘශ්‍යතාව ටොගල් කරන්න. වෙනස්කම් බලාත්මක වීමට BooPlayer නැවත ආරම්භ කරන්න.",
     "@libraryVisibilityDescription": {
         "description": "Explanation shown on the library visibility settings screen"
     },
@@ -3520,7 +3520,7 @@
     "@mediaBarMode": {
         "description": "Setting for choosing media bar style"
     },
-    "mediaBarModeDescription": "Moonfin, MakD අතර තෝරන්න, නැතහොත් මාධ්‍ය තීරුව අක්‍රිය කරන්න",
+    "mediaBarModeDescription": "BooPlayer, MakD අතර තෝරන්න, නැතහොත් මාධ්‍ය තීරුව අක්‍රිය කරන්න",
     "@mediaBarModeDescription": {
         "description": "Description for media bar style setting"
     },
@@ -4252,7 +4252,7 @@
     "@cancelRequest": {
         "description": "Button/dialog title to cancel a media request"
     },
-    "playInMoonfin": "Moonfin හි සෙල්ලම් කරන්න",
+    "playInMoonfin": "BooPlayer හි සෙල්ලම් කරන්න",
     "@playInMoonfin": {
         "description": "Button to play available media in Moonfin"
     },
@@ -4306,7 +4306,7 @@
     "@keep": {
         "description": "Button to keep/dismiss a cancel dialog"
     },
-    "itemNotFoundInLibrary": "ඔබගේ Moonfin පුස්තකාලයේ අයිතමය හමු නොවීය",
+    "itemNotFoundInLibrary": "ඔබගේ BooPlayer පුස්තකාලයේ අයිතමය හමු නොවීය",
     "@itemNotFoundInLibrary": {
         "description": "Snackbar when Seerr item cannot be found in Jellyfin"
     },
@@ -4610,7 +4610,7 @@
         }
     },
     "adminServerRebootInProgress": "සේවාදායකය නැවත ආරම්භ කිරීම සිදු වෙමින් පවතී",
-    "adminServerRebootMessage": "සේවාදායකය නැවත ආරම්භ කිරීම සිදු වෙමින් පවතී, කරුණාකර Moonfin නැවත ආරම්භ කරන්න",
+    "adminServerRebootMessage": "සේවාදායකය නැවත ආරම්භ කිරීම සිදු වෙමින් පවතී, කරුණාකර BooPlayer නැවත ආරම්භ කරන්න",
     "adminActiveSessions": "ක්රියාකාරී සැසි",
     "adminSessionsLoadFailed": "සැසි පූරණය කිරීමට අසමත් විය",
     "adminNoActiveSessions": "සක්‍රිය සැසි නැත",
@@ -6498,7 +6498,7 @@
     "settingsShowGenresButtonInNavigation": "සංචාලන තීරුවේ ප්‍රභේද බොත්තම පෙන්වන්න",
     "settingsShowFavoritesButtonInNavigation": "සංචාලන තීරුවේ ප්‍රියතම බොත්තම පෙන්වන්න",
     "settingsShowLibrariesButtonInNavigation": "සංචාලන තීරුවේ පුස්තකාල බොත්තම පෙන්වන්න",
-    "settingsLibraryVisibilitySubtitle": "පුස්තකාලයකට මුල් පිටුව දෘශ්‍යතාව ටොගල් කරන්න. වෙනස්කම් බලාත්මක වීමට Moonfin නැවත ආරම්භ කරන්න.",
+    "settingsLibraryVisibilitySubtitle": "පුස්තකාලයකට මුල් පිටුව දෘශ්‍යතාව ටොගල් කරන්න. වෙනස්කම් බලාත්මක වීමට BooPlayer නැවත ආරම්භ කරන්න.",
     "settingsMediaBarAndLocalPreviews": "මාධ්‍ය තීරුව සහ දේශීය පෙරදසුන්",
     "settingsVisualOverlays": "දෘශ්ය ආවරණ",
     "settingsSeasonalSurprise": "සෘතුමය පුදුමය",
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "බලපත්ර",
     "settingsOpenSourceLicenseNotices": "විවෘත මූලාශ්‍ර බලපත්‍ර දැන්වීම්",
     "settingsPrivacyPolicy": "රහස්යතා ප්රතිපත්තිය",
-    "settingsPrivacyPolicySubtitle": "Moonfin ඔබේ දත්ත හසුරුවන ආකාරය",
+    "settingsPrivacyPolicySubtitle": "BooPlayer ඔබේ දත්ත හසුරුවන ආකාරය",
     "settingsCheckForUpdates": "යාවත්කාලීන සඳහා පරීක්ෂා කරන්න",
-    "settingsCheckForUpdatesSubtitle": "නවතම Moonfin නිකුතුව සඳහා පරීක්ෂා කරන්න",
+    "settingsCheckForUpdatesSubtitle": "නවතම BooPlayer නිකුතුව සඳහා පරීක්ෂා කරන්න",
     "settingsPoweredByFlutter": "Flutter මගින් බල ගැන්වේ",
     "settingsLicenseNoticesCount": "{count, plural, one {බලපත්‍ර දැන්වීම් #} other {බලපත්‍ර දැන්වීම් #}}",
     "@settingsLicenseNoticesCount": {
@@ -7057,12 +7057,12 @@
     "preferSdhSubtitles": "SDH උපසිරැසිවලට මුල් තැන දෙන්න",
     "preferSdhSubtitlesSubtitle": "ස්වයංක්‍රීයව තෝරන විට SDH/CC උපසිරැසි පථවලට ප්‍රමුඛත්වය දෙන්න.",
     "webDiagnostics": "වෙබ් දෝෂ නිර්ණය",
-    "webDiagnosticsTitle": "Moonfin වෙබ් දෝෂ නිර්ණය",
+    "webDiagnosticsTitle": "BooPlayer වෙබ් දෝෂ නිර්ණය",
     "webDiagnosticsIntro": "බ්‍රවුසර සම්බන්ධතා ගැටලු (CORS, මිශ්‍ර අන්තර්ගතය සහ සොයාගැනීමේ සැකසීම්) විනිශ්චය කිරීමට මෙම පිටුව භාවිත කරන්න.",
     "webDiagnosticsDetectedMixedContentFailure": "මිශ්‍ර-අන්තර්ගත අසාර්ථකත්වයක් හඳුනාගන්නා ලදී",
     "webDiagnosticsDetectedCorsPreflightFailure": "CORS/Preflight අසාර්ථකත්වයක් හඳුනාගන්නා ලදී",
-    "webDiagnosticsMixedContentFailureBody": "HTTP සේවාදායක URL එකක් ඇමතීමට උත්සාහ කරන HTTPS පිටුවක් Moonfin හඳුනාගත්තේය. බ්‍රවුසර මෙම ඉල්ලීම ඔබේ සේවාදායකයට ළඟා වීමට පෙර අවහිර කරයි.",
-    "webDiagnosticsCorsFailureBody": "මාධ්‍ය සේවාදායකයේ අස්ථානගත වූ CORS හෝ preflight ශීර්ෂ නිසා බහුලව ඇතිවන බ්‍රවුසර මට්ටමේ ඉල්ලීම් අසාර්ථකත්වයක් Moonfin හඳුනාගත්තේය.",
+    "webDiagnosticsMixedContentFailureBody": "HTTP සේවාදායක URL එකක් ඇමතීමට උත්සාහ කරන HTTPS පිටුවක් BooPlayer හඳුනාගත්තේය. බ්‍රවුසර මෙම ඉල්ලීම ඔබේ සේවාදායකයට ළඟා වීමට පෙර අවහිර කරයි.",
+    "webDiagnosticsCorsFailureBody": "මාධ්‍ය සේවාදායකයේ අස්ථානගත වූ CORS හෝ preflight ශීර්ෂ නිසා බහුලව ඇතිවන බ්‍රවුසර මට්ටමේ ඉල්ලීම් අසාර්ථකත්වයක් BooPlayer හඳුනාගත්තේය.",
     "webDiagnosticsTargetUrl": "ඉලක්ක URL: {url}",
     "@webDiagnosticsTargetUrl": {
         "description": "Target URL shown in diagnostics summary",
@@ -7092,7 +7092,7 @@
     "notConfigured": "වින්‍යාස කර නැත",
     "webDiagnosticsMixedContent": "මිශ්‍ර අන්තර්ගතය",
     "webDiagnosticsMixedContentDetected": "මෙම පිටුව HTTPS හරහා පූරණය වී ඇත, නමුත් වින්‍යාස කළ URL එකක් හෝ කිහිපයක් HTTP වේ. බ්‍රවුසර HTTPS පිටුවලට HTTP API ඇමතීම අවහිර කරයි.",
-    "webDiagnosticsMixedContentFix": "විසඳුම: ඔබේ මාධ්‍ය සේවාදායකය හෝ ප්‍රොක්සි අන්තය HTTPS හරහා සපයන්න, නැතහොත් Moonfin HTTP හරහා විශ්වාසනීය දේශීය ජාලවල පමණක් පූරණය කරන්න.",
+    "webDiagnosticsMixedContentFix": "විසඳුම: ඔබේ මාධ්‍ය සේවාදායකය හෝ ප්‍රොක්සි අන්තය HTTPS හරහා සපයන්න, නැතහොත් BooPlayer HTTP හරහා විශ්වාසනීය දේශීය ජාලවල පමණක් පූරණය කරන්න.",
     "webDiagnosticsNoMixedContentDetected": "වත්මන් ධාවන කාල සැකසීම්වලින් පැහැදිලි මිශ්‍ර-අන්තර්ගත වින්‍යාසයක් හඳුනාගත නොහැකි විය.",
     "webDiagnosticsCorsChecklist": "CORS පිරික්සුම් ලැයිස්තුව",
     "webDiagnosticsCorsChecklistItem1": "• Access-Control-Allow-Origin හි බ්‍රවුසර මූලාරම්භයට ඉඩ දෙන්න.",
@@ -7288,7 +7288,7 @@
     "@detailScreenStyle": {
         "description": "Label for the media detail screen layout style setting"
     },
-    "detailScreenStyleSubtitle": "සම්භාව්‍ය යනු Moonfin හි මුල් මධ්‍යගත සැකැස්මයි. නවීන යනු ප්‍රතිචාරාත්මක සිනමාත්මක සැකැස්මකි.",
+    "detailScreenStyleSubtitle": "සම්භාව්‍ය යනු BooPlayer හි මුල් මධ්‍යගත සැකැස්මයි. නවීන යනු ප්‍රතිචාරාත්මක සිනමාත්මක සැකැස්මකි.",
     "@detailScreenStyleSubtitle": {
         "description": "Explanation under the detail screen style setting"
     },
@@ -7320,11 +7320,11 @@
     "@recommendationSystem": {
         "description": "Label for the Recommendation System setting"
     },
-    "recommendationSystemSubtitle": "Moonfin නිර්දේශ නම් දේශීය පුස්තකාල ඇල්ගොරිතමය හෝ මාර්ගගත TMDb සමානතා මිතික භාවිත කරන්න. සටහන: මාර්ගගත නිර්දේශ සඳහා Seerr ඒකාබද්ධතාව අවශ්‍ය වේ.",
+    "recommendationSystemSubtitle": "BooPlayer නිර්දේශ නම් දේශීය පුස්තකාල ඇල්ගොරිතමය හෝ මාර්ගගත TMDb සමානතා මිතික භාවිත කරන්න. සටහන: මාර්ගගත නිර්දේශ සඳහා Seerr ඒකාබද්ධතාව අවශ්‍ය වේ.",
     "@recommendationSystemSubtitle": {
         "description": "Explanation under the recommendation system setting"
     },
-    "recommendationSystemMoonfin": "Moonfin නිර්දේශ",
+    "recommendationSystemMoonfin": "BooPlayer නිර්දේශ",
     "@recommendationSystemMoonfin": {
         "description": "Recommendation system option: Moonfin Recommends"
     },
@@ -7336,7 +7336,7 @@
     "@recommendationsApplyParentalRatingCap": {
         "description": "Label for the toggle that controls whether similar suggestions are capped by target media parental rating"
     },
-    "recommendationsApplyParentalRatingCapSubtitle": "ඉලක්ක මාධ්‍යයේ මාපිය ශ්‍රේණිගත කිරීම අනුව Moonfin නිර්දේශ යෝජනා සීමා කරන්න",
+    "recommendationsApplyParentalRatingCapSubtitle": "ඉලක්ක මාධ්‍යයේ මාපිය ශ්‍රේණිගත කිරීම අනුව BooPlayer නිර්දේශ යෝජනා සීමා කරන්න",
     "@recommendationsApplyParentalRatingCapSubtitle": {
         "description": "Explanation under the parental rating cap setting toggle"
     },
@@ -7557,7 +7557,7 @@
     "@shuffleAllMusic": {
         "description": "Car browse action that shuffles the whole music library"
     },
-    "carSignInPrompt": "ඔබේ දුරකථනයෙන් Moonfin වෙත පුරන්න",
+    "carSignInPrompt": "ඔබේ දුරකථනයෙන් BooPlayer වෙත පුරන්න",
     "@carSignInPrompt": {
         "description": "Shown in the car when no account is signed in"
     },
@@ -8897,7 +8897,7 @@
     "@impellerRendering": {
         "description": "Title of the setting that selects the Flutter rendering engine (Impeller vs. legacy)."
     },
-    "impellerRenderingSubtitle": "Impeller යනු සුමට සජීවීකරණ සහ අඩු ගැහීම් සඳහා Flutter හි නවීන GPU විදැහුම්කරුයි. සමහර TV පෙට්ටි සහ පැරණි GPU වල එය දෝෂ හෝ කළු වීඩියෝ ඇති කළ හැක; ඒවා දුටුවහොත් එය ක්‍රියාවිරහිත කරන්න. ස්වයංක්‍රීය මඟින් ඔබේ උපාංගයට හොඳම පෙරනිමිය තෝරයි. යෙදීමට Moonfin නැවත අරඹන්න.",
+    "impellerRenderingSubtitle": "Impeller යනු සුමට සජීවීකරණ සහ අඩු ගැහීම් සඳහා Flutter හි නවීන GPU විදැහුම්කරුයි. සමහර TV පෙට්ටි සහ පැරණි GPU වල එය දෝෂ හෝ කළු වීඩියෝ ඇති කළ හැක; ඒවා දුටුවහොත් එය ක්‍රියාවිරහිත කරන්න. ස්වයංක්‍රීය මඟින් ඔබේ උපාංගයට හොඳම පෙරනිමිය තෝරයි. යෙදීමට BooPlayer නැවත අරඹන්න.",
     "@impellerRenderingSubtitle": {
         "description": "Explanatory description under the rendering engine setting."
     },
@@ -8908,7 +8908,7 @@
     "@impellerRestartTitle": {
         "description": "Title of the dialog shown after changing the rendering engine."
     },
-    "impellerRestartMessage": "විදැහුම්කරණ එන්ජිම වෙනස් කිරීමට Moonfin නැවත ඇරඹිය යුතුය. දැන් යෙදුම වසා, යෙදීමට එය නැවත විවෘත කරන්න.",
+    "impellerRestartMessage": "විදැහුම්කරණ එන්ජිම වෙනස් කිරීමට BooPlayer නැවත ඇරඹිය යුතුය. දැන් යෙදුම වසා, යෙදීමට එය නැවත විවෘත කරන්න.",
     "@impellerRestartMessage": {
         "description": "Body of the dialog shown after changing the rendering engine."
     },
@@ -9419,7 +9419,7 @@
     "@keyboardStyleGlass": {
         "description": "Keyboard style option: a frosted glass panel with larger keys"
     },
-    "sinceYouWatchedSourceLocal": "Moonfin නිර්දේශ",
+    "sinceYouWatchedSourceLocal": "BooPlayer නිර්දේශ",
     "sinceYouWatchedSourceOnline": "TMDb සමානතාව",
     "calendarSettingsView": "බලන්න",
     "@calendarSettingsView": {
@@ -10061,7 +10061,7 @@
     "@appIconStarlight": {
         "description": "Name of an app icon with a white logo under a navy night sky with stars"
     },
-    "appIconAndroidCloses": "නිරූපකය වෙනස් කිරීමට Moonfin වැසෙනු ඇත. නව නිරූපකයෙන් එය නැවත විවෘත කරන්න.",
+    "appIconAndroidCloses": "නිරූපකය වෙනස් කිරීමට BooPlayer වැසෙනු ඇත. නව නිරූපකයෙන් එය නැවත විවෘත කරන්න.",
     "@appIconAndroidCloses": {
         "description": "Shown on Android before the app icon changes, because Android closes the app to switch its launcher icon"
     },
@@ -10069,7 +10069,7 @@
     "@interfaceLayout": {
         "description": "Setting to override which UI layout the app uses"
     },
-    "interfaceLayoutSubtitle": "මෙම උපාංගය වැරදියට හඳුනාගත් විට ස්වයංක්රීය සැලැස්ම වෙනස් කරන්න. වෙනස්කම් ක්රියාත්මක වීමට Moonfin නැවත අරඹන්න.",
+    "interfaceLayoutSubtitle": "මෙම උපාංගය වැරදියට හඳුනාගත් විට ස්වයංක්රීය සැලැස්ම වෙනස් කරන්න. වෙනස්කම් ක්රියාත්මක වීමට BooPlayer නැවත අරඹන්න.",
     "@interfaceLayoutSubtitle": {
         "description": "Subtitle for the interface layout setting"
     },
@@ -10653,7 +10653,7 @@
     "@shortcutToggleFullscreen": {
         "description": "F11 and Alt+Enter anywhere, F in the player"
     },
-    "shortcutQuit": "Moonfin වසන්න",
+    "shortcutQuit": "BooPlayer වසන්න",
     "@shortcutQuit": {
         "description": "What Ctrl+Q does on desktop"
     },
@@ -10789,7 +10789,7 @@
     "@bookReadingUnavailableTitle": {
         "description": "Title of the dialog shown on Apple TV when the user tries to open a book or comic, which tvOS has no reader for"
     },
-    "bookReadingUnavailableMessage": "එය කියවීමට දුරකථනයක, ටැබ්ලටයක හෝ පරිගණකයක Moonfin තුළින් විවෘත කරන්න. ශ්රව්ය පොත් තවමත් මෙහි වාදනය වේ.",
+    "bookReadingUnavailableMessage": "එය කියවීමට දුරකථනයක, ටැබ්ලටයක හෝ පරිගණකයක BooPlayer තුළින් විවෘත කරන්න. ශ්රව්ය පොත් තවමත් මෙහි වාදනය වේ.",
     "@bookReadingUnavailableMessage": {
         "description": "Body of the dialog shown on Apple TV when the user tries to open a book or comic"
     },
@@ -11091,7 +11091,7 @@
     "@loadingAnimation": {
         "description": "Setting title for custom loading animation"
     },
-    "loadingAnimationDescription": "Moonfin පුරා භාවිත වන පූරණ සජීවීකරණ අභිරුචිකරණය කරන්න",
+    "loadingAnimationDescription": "BooPlayer පුරා භාවිත වන පූරණ සජීවීකරණ අභිරුචිකරණය කරන්න",
     "@loadingAnimationDescription": {
         "description": "Description for loading animation customization settings"
     },
@@ -11994,7 +11994,7 @@
     "@sdCard": {
         "description": "Download location option for a removable storage volume"
     },
-    "downloadLocationLimitedByAndroid": "Android මඟින් Moonfin හට ඉඩ දෙන්නේ එයට අයත් ෆෝල්ඩරවලට පමණක් ලිවීමට වන අතර, මෙම උපාංගයේ ඉවත් කළ හැකි ආචයනයක් නොමැත. වෙනත් යෙදුම්වලට ප්රවේශ විය හැකි ස්ථානයක බාගත කිරීම් තබා ගැනීමට ඉහත ඇති 'බාගත කිරීම් ෆෝල්ඩරයට සුරකින්න' සක්රිය කරන්න.",
+    "downloadLocationLimitedByAndroid": "Android මඟින් BooPlayer හට ඉඩ දෙන්නේ එයට අයත් ෆෝල්ඩරවලට පමණක් ලිවීමට වන අතර, මෙම උපාංගයේ ඉවත් කළ හැකි ආචයනයක් නොමැත. වෙනත් යෙදුම්වලට ප්රවේශ විය හැකි ස්ථානයක බාගත කිරීම් තබා ගැනීමට ඉහත ඇති 'බාගත කිරීම් ෆෝල්ඩරයට සුරකින්න' සක්රිය කරන්න.",
     "@downloadLocationLimitedByAndroid": {
         "description": "Note shown when the only download location Android allows is the default one"
     },
@@ -14540,7 +14540,7 @@
     "displaySinceYouWatchedRows": "ඔබ නැරඹූ නිසා පේළි පෙන්වන්න",
     "displaySinceYouWatchedRowsSubtitle": "මුල් පිටුවේ කොටස්වල \"ඔබ නැරඹූ නිසා\" පේළි පෙන්වා අභිරුචිකරණය කරන්න.",
     "sinceYouWatchedSource": "නිර්දේශ මූලාශ්රය",
-    "sinceYouWatchedSourceDescription": "නිර්දේශ මූලාශ්රය තෝරන්න (Moonfin නිර්දේශ අභිරුචි දේශීය ඇල්ගොරිතමය, ඔබේ මාධ්ය සේවාදායකයෙන් ලැබෙන සේවාදායක නිර්දේශ, හෝ TMDb හි සමානතා මිනුම්. සටහන: මාර්ගගත නිර්දේශ සඳහා Seerr ඒකාබද්ධ කිරීම අවශ්ය වේ).",
+    "sinceYouWatchedSourceDescription": "නිර්දේශ මූලාශ්රය තෝරන්න (BooPlayer නිර්දේශ අභිරුචි දේශීය ඇල්ගොරිතමය, ඔබේ මාධ්ය සේවාදායකයෙන් ලැබෙන සේවාදායක නිර්දේශ, හෝ TMDb හි සමානතා මිනුම්. සටහන: මාර්ගගත නිර්දේශ සඳහා Seerr ඒකාබද්ධ කිරීම අවශ්ය වේ).",
     "sinceYouWatchedSourceServer": "සේවාදායක නිර්දේශ",
     "sinceYouWatchedSourceType": "මූලාශ්ර වර්ගය",
     "sinceYouWatchedSourceTypeDescription": "නිර්දේශ කළ යුතු අයිතම වර්ගය තෝරන්න",
@@ -14615,7 +14615,7 @@
     "@hdrToneMapping": {
         "description": "Apple TV and Mac player setting that picks the screen's peak brightness so Moonfin tone maps brighter HDR10 video to it"
     },
-    "hdrToneMappingDescription": "මෙය ඔබේ තිරයේ උපරිම දීප්තියට සකසන්න; එවිට ඊට වඩා දීප්තිමත්ව සැකසූ HDR10 නිර්මාණ තිරය මඟින් වෙනුවට Moonfin තුළ ඊට ගැළපෙන සේ ටෝන් මැප් කරයි. tvOS හෝ macOS 26 අවශ්ය වේ. Dolby Vision සහ HDR10+ සුපුරුදු ලෙස වාදනය වේ. Apple TV මත, Dolby Digital Plus තුළ ඇති Dolby Atmos සාමාන්ය සරවුන්ඩ් ශ්රව්ය ලෙස වාදනය වේ.",
+    "hdrToneMappingDescription": "මෙය ඔබේ තිරයේ උපරිම දීප්තියට සකසන්න; එවිට ඊට වඩා දීප්තිමත්ව සැකසූ HDR10 නිර්මාණ තිරය මඟින් වෙනුවට BooPlayer තුළ ඊට ගැළපෙන සේ ටෝන් මැප් කරයි. tvOS හෝ macOS 26 අවශ්ය වේ. Dolby Vision සහ HDR10+ සුපුරුදු ලෙස වාදනය වේ. Apple TV මත, Dolby Digital Plus තුළ ඇති Dolby Atmos සාමාන්ය සරවුන්ඩ් ශ්රව්ය ලෙස වාදනය වේ.",
     "@hdrToneMappingDescription": {
         "description": "Description for the HDR tone mapping setting. HDR10, HDR10+, Dolby Vision, Dolby Atmos and Dolby Digital Plus are product names"
     },
@@ -14665,7 +14665,7 @@
     },
     "cadenceTipTitle": "Match Frame Rate සක්රිය කරන්න",
     "cadenceTipMessage": "ඔබේ රූපවාහිනියේ වත්මන් නැවුම් කිරීමේ අනුපාතයෙන් මෙම වීඩියෝව සුමටව වාදනය කළ නොහැක. ඔබේ Apple TV හි Settings > Video and Audio > Match Content විවෘත කර Match Frame Rate සක්රිය කරන්න.",
-    "cadenceTipSlowdownHint": "නැතහොත් Moonfin හි පසුධාවනය > ගුණත්වය සහ විකේතනය යටතේ \"60 Hz රූපවාහිනියක සුමට 24 fps\" සක්රිය කරන්න.",
+    "cadenceTipSlowdownHint": "නැතහොත් BooPlayer හි පසුධාවනය > ගුණත්වය සහ විකේතනය යටතේ \"60 Hz රූපවාහිනියක සුමට 24 fps\" සක්රිය කරන්න.",
     "externalPlayerLiveTvOnly": "සජීවී රූපවාහිනී පමණි",
     "@externalPlayerLiveTvOnly": {
         "description": "Setting that limits the external player to Live TV channels"
@@ -14969,7 +14969,7 @@
     "@watchPartyRoomsEmpty": {
         "description": "Empty room list on the Watch Parties screen"
     },
-    "watchPartyPasteHint": "ආරාධනා සබැඳියක් මෙහි ඇලවීමත් ක්රියා කරයි. දුරකථනයකින්, එම සබැඳිය Moonfin කෙලින්ම නැරඹුම් සාදය තුළ විවෘත කරයි.",
+    "watchPartyPasteHint": "ආරාධනා සබැඳියක් මෙහි ඇලවීමත් ක්රියා කරයි. දුරකථනයකින්, එම සබැඳිය BooPlayer කෙලින්ම නැරඹුම් සාදය තුළ විවෘත කරයි.",
     "@watchPartyPasteHint": {
         "description": "Hint under the room code field on the Watch Parties screen"
     },
@@ -15035,7 +15035,7 @@
     "@watchPartyYours": {
         "description": "Title of the lobby and party controls"
     },
-    "watchPartyInviteHint": "එය ඕනෑම චැට් එකක අලවන්න. එය \"Moonfin හි විවෘත කරන්න\" බොත්තමක් සහිත පිටුවක් මෙම සේවාදායකයේ විවෘත කරයි.",
+    "watchPartyInviteHint": "එය ඕනෑම චැට් එකක අලවන්න. එය \"BooPlayer හි විවෘත කරන්න\" බොත්තමක් සහිත පිටුවක් මෙම සේවාදායකයේ විවෘත කරයි.",
     "@watchPartyInviteHint": {
         "description": "Hint under Copy invite link in the lobby"
     },
@@ -17255,11 +17255,11 @@
     "@setupMoonbaseTitle": {
         "description": "Row on the last setup wizard step that opens the Moonbase server plugin dialog"
     },
-    "setupMoonbaseHint": "Moonfin හි තවත් විශේෂාංග විවෘත කරන, නොමිලේ ලැබෙන සේවාදායක ප්ලගිනයක්",
+    "setupMoonbaseHint": "BooPlayer හි තවත් විශේෂාංග විවෘත කරන, නොමිලේ ලැබෙන සේවාදායක ප්ලගිනයක්",
     "@setupMoonbaseHint": {
         "description": "Line under the Moonbase row on the last setup wizard step"
     },
-    "setupMoonbaseIntro": "Moonbase නොමිලේ වන අතර ඔබේ සේවාදායකයේ ක්රියාත්මක වේ. එය සමඟ Moonfin වෙත ලැබෙන්නේ:",
+    "setupMoonbaseIntro": "Moonbase නොමිලේ වන අතර ඔබේ සේවාදායකයේ ක්රියාත්මක වේ. එය සමඟ BooPlayer වෙත ලැබෙන්නේ:",
     "@setupMoonbaseIntro": {
         "description": "First line of the Moonbase dialog, followed by a list of features"
     },
@@ -17430,7 +17430,7 @@
             }
         }
     },
-    "autoDownloadTranscodedForegroundNote": "ට්රාන්ස්කෝඩ් කළ ගුණාත්මකතා බාගත වන්නේ Moonfin විවෘතව තිබෙන විට පමණි. මුල් ගුණාත්මකතාව පසුබිමේද බාගත වේ.",
+    "autoDownloadTranscodedForegroundNote": "ට්රාන්ස්කෝඩ් කළ ගුණාත්මකතා බාගත වන්නේ BooPlayer විවෘතව තිබෙන විට පමණි. මුල් ගුණාත්මකතාව පසුබිමේද බාගත වේ.",
     "@autoDownloadTranscodedForegroundNote": {
         "description": "Shown under transcoded options when choosing the quality of an auto-download subscription"
     },
@@ -17438,7 +17438,7 @@
     "@autoDownloadTranscodedRunningNote": {
         "description": "Shown under a running transcoded download that a subscription queued"
     },
-    "autoDownloadForegroundOnly": "බාගත වන්නේ Moonfin විවෘතව ඇති විට පමණි",
+    "autoDownloadForegroundOnly": "බාගත වන්නේ BooPlayer විවෘතව ඇති විට පමණි",
     "@autoDownloadForegroundOnly": {
         "description": "Short note next to a followed series in a transcoded quality"
     },
@@ -17472,7 +17472,7 @@
     "@smartDownloadsEnable": {
         "description": "Switch that swaps a watched downloaded episode for the next episodes of the series"
     },
-    "smartDownloadsEnableDescription": "ඔබ ඕනෑම උපාංගයකින් කොටසක් නරඹා අවසන් කළ විට, Moonfin මීළඟ කොටස් බාගනී. එසේ බාගන්නා කොටස් නැරඹූ පසු මකා දමනු ලැබේ.",
+    "smartDownloadsEnableDescription": "ඔබ ඕනෑම උපාංගයකින් කොටසක් නරඹා අවසන් කළ විට, BooPlayer මීළඟ කොටස් බාගනී. එසේ බාගන්නා කොටස් නැරඹූ පසු මකා දමනු ලැබේ.",
     "@smartDownloadsEnableDescription": {
         "description": "Explains the smart downloads switch, including that watched episodes are deleted"
     },
@@ -17570,15 +17570,15 @@
     "@autoDownloadBackgroundRefresh": {
         "description": "Setting that lets the system wake the app to check for new episodes"
     },
-    "autoDownloadBackgroundRefreshSubtitle": "Moonfin වසා ඇති විට වරින් වර නව කොටස් සඳහා පරීක්ෂා කිරීමට පද්ධතියට ඉඩ දෙන්න",
+    "autoDownloadBackgroundRefreshSubtitle": "BooPlayer වසා ඇති විට වරින් වර නව කොටස් සඳහා පරීක්ෂා කිරීමට පද්ධතියට ඉඩ දෙන්න",
     "@autoDownloadBackgroundRefreshSubtitle": {
         "description": "Explains the background refresh setting"
     },
-    "autoDownloadBackgroundRefreshDenied": "Moonfin සඳහා Background App Refresh අක්රිය කර ඇත. iOS සැකසුම් වලින් එය සක්රිය කරන්න.",
+    "autoDownloadBackgroundRefreshDenied": "BooPlayer සඳහා Background App Refresh අක්රිය කර ඇත. iOS සැකසුම් වලින් එය සක්රිය කරන්න.",
     "@autoDownloadBackgroundRefreshDenied": {
         "description": "Shown when iOS forbids background refresh for the app"
     },
-    "autoDownloadBackgroundRestrictedAndroid": "Android සැකසුම් වල Moonfin සඳහා පසුබිම් භාවිතය සීමා කර ඇත.",
+    "autoDownloadBackgroundRestrictedAndroid": "Android සැකසුම් වල BooPlayer සඳහා පසුබිම් භාවිතය සීමා කර ඇත.",
     "@autoDownloadBackgroundRestrictedAndroid": {
         "description": "Shown when Android restricts the app from running in the background"
     },
@@ -17852,7 +17852,7 @@
     "@topShelf": {
         "description": "Apple TV settings label for what the tvOS home screen shows above the Moonfin icon. Top Shelf is Apple's name for that area"
     },
-    "topShelfDescription": "Moonfin අයිකනය තේරූ විට Apple TV මුල් තිරයේ එයට ඉහළින් පෙන්වන දෑ. මෙම සැකසුම මෙම උපාංගයේ පමණක් පවතී.",
+    "topShelfDescription": "BooPlayer අයිකනය තේරූ විට Apple TV මුල් තිරයේ එයට ඉහළින් පෙන්වන දෑ. මෙම සැකසුම මෙම උපාංගයේ පමණක් පවතී.",
     "@topShelfDescription": {
         "description": "Apple TV settings subtitle for the Top Shelf option"
     },
@@ -17860,7 +17860,7 @@
     "@topShelfLatestMedia": {
         "description": "Top Shelf option that shows a carousel of the newest items from the home screen's Latest rows"
     },
-    "topShelfAppBanner": "Moonfin බැනරය",
+    "topShelfAppBanner": "BooPlayer බැනරය",
     "@topShelfAppBanner": {
         "description": "Top Shelf option that shows only the static Moonfin logo banner, nothing from the library"
     },
@@ -19003,7 +19003,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "මෙම ලිපිනය {serverName} හි Jellyfin-අනුකූල සේවාවයි. Moonfin හට Silo සතු විශේෂාංග සමඟ {address} හිදී Silo වෙත සෘජුවම සම්බන්ධ විය හැක.",
+    "siloNativeOfferMessage": "මෙම ලිපිනය {serverName} හි Jellyfin-අනුකූල සේවාවයි. BooPlayer හට Silo සතු විශේෂාංග සමඟ {address} හිදී Silo වෙත සෘජුවම සම්බන්ධ විය හැක.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19023,11 +19023,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "මෙම Silo සේවාදායකය සඳහා Moonfin හි නව අනුවාදයක් අවශ්ය වේ. එය භාවිත කිරීමට Moonfin යාවත්කාලීන කරන්න.",
+    "siloAppUpdateRequired": "මෙම Silo සේවාදායකය සඳහා BooPlayer හි නව අනුවාදයක් අවශ්ය වේ. එය භාවිත කිරීමට BooPlayer යාවත්කාලීන කරන්න.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "මෙම Silo සේවාදායකය වත්මන් Moonfin අනුවාදය සඳහා පැරණි වැඩිය. එය භාවිත කිරීමට Silo යාවත්කාලීන කරන්න.",
+    "siloServerUpdateRequired": "මෙම Silo සේවාදායකය වත්මන් BooPlayer අනුවාදය සඳහා පැරණි වැඩිය. එය භාවිත කිරීමට Silo යාවත්කාලීන කරන්න.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19079,7 +19079,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "වාදනය කිරීමට මෙම Silo සේවාදායකය සඳහා Moonfin හි නව අනුවාදයක් අවශ්ය වේ.",
+    "siloPlaybackUpdateRequired": "වාදනය කිරීමට මෙම Silo සේවාදායකය සඳහා BooPlayer හි නව අනුවාදයක් අවශ්ය වේ.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -19201,7 +19201,7 @@
     "@rommLinked": {
         "description": "Shown when the user's RomM account is linked and the server sent no user name"
     },
-    "rommUnlinkNote": "සම්බන්ධය ඉවත් කිරීමෙන් Moonfin හට ඔබේ RomM යතුර භාවිත කිරීම නතර වේ. ඔබ එහි ඇති ඔබේ API ටෝකනවලින් එය ඉවත් කරන තෙක් යතුර RomM තුළ රැඳී පවතී.",
+    "rommUnlinkNote": "සම්බන්ධය ඉවත් කිරීමෙන් BooPlayer හට ඔබේ RomM යතුර භාවිත කිරීම නතර වේ. ඔබ එහි ඇති ඔබේ API ටෝකනවලින් එය ඉවත් කරන තෙක් යතුර RomM තුළ රැඳී පවතී.",
     "@rommUnlinkNote": {
         "description": "Explains what Unlink does on the RomM account screen"
     },
@@ -19217,7 +19217,7 @@
     "@rommLinkDenied": {
         "description": "Error when the user declined the RomM link request"
     },
-    "rommUnreachable": "Moonfin හට RomM වෙත සම්බන්ධ විය නොහැකි විය. මොහොතකින් නැවත උත්සාහ කරන්න.",
+    "rommUnreachable": "BooPlayer හට RomM වෙත සම්බන්ධ විය නොහැකි විය. මොහොතකින් නැවත උත්සාහ කරන්න.",
     "@rommUnreachable": {
         "description": "Error when the server couldn't reach RomM while linking"
     },
@@ -19746,7 +19746,7 @@
     "@calendarProblemAdminsOnly": {
         "description": "Calendar message when the server admin keeps the calendar to admins"
     },
-    "calendarProblemNeedsSeerr": "දින දර්ශනය පූරණය වීමට පෙර පරිපාලකයෙකු Moonfin තුළ Seerr වෙත පිවිසිය යුතුය.",
+    "calendarProblemNeedsSeerr": "දින දර්ශනය පූරණය වීමට පෙර පරිපාලකයෙකු BooPlayer තුළ Seerr වෙත පිවිසිය යුතුය.",
     "@calendarProblemNeedsSeerr": {
         "description": "Calendar message when the server can't reach Sonarr and Radarr yet"
     },
@@ -20354,11 +20354,11 @@
     "@remoteMediaNotificationSubtitle": {
         "description": "Subtitle for the remote playback notification toggle in General settings on Android mobile"
     },
-    "remoteActivityWatching": "Moonfin හි නරඹමින්",
+    "remoteActivityWatching": "BooPlayer හි නරඹමින්",
     "@remoteActivityWatching": {
         "description": "Line in the Android media notification that mirrors a video another device on the same account is playing. Moonfin is the app name"
     },
-    "remoteActivityListening": "Moonfin හි සවන් දෙමින්",
+    "remoteActivityListening": "BooPlayer හි සවන් දෙමින්",
     "@remoteActivityListening": {
         "description": "Line in the Android media notification that mirrors music or an audiobook another device on the same account is playing. Moonfin is the app name"
     },
@@ -21684,5 +21684,70 @@
     "seerrStatusPilot": "නියමු කොටස",
     "@seerrStatusPilot": {
         "description": "Series status filter in the Seerr browse dialog. Only a pilot episode was made."
+    },
+    "seerrReleasedDecade": "{year} දශකය",
+    "@seerrReleasedDecade": {
+        "description": "Release window filter in the Seerr browse dialog. A decade named by its first year, such as 2010s.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrReleasedBefore": "{year}ට පෙර",
+    "@seerrReleasedBefore": {
+        "description": "Release window filter in the Seerr browse dialog. Everything released before this year.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrMinimumValue": "{value}+",
+    "@seerrMinimumValue": {
+        "description": "Minimum rating and minimum votes filters in the Seerr browse dialog. This number or more, such as 7+ or 500+.",
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrRuntimeUnder": "{duration}ට අඩු",
+    "@seerrRuntimeUnder": {
+        "description": "Runtime filter in the Seerr browse dialog. Shorter than a duration such as 30m.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeBetween": "{from} සිට {to} දක්වා",
+    "@seerrRuntimeBetween": {
+        "description": "Runtime filter in the Seerr browse dialog. Between two durations, such as 30m to 1h.",
+        "placeholders": {
+            "from": {
+                "type": "String"
+            },
+            "to": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeOver": "{duration}ට වැඩි",
+    "@seerrRuntimeOver": {
+        "description": "Runtime filter in the Seerr browse dialog. Longer than a duration such as 2h.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "settingsHide": "සැකසුම් සඟවන්න",
+    "@settingsHide": {
+        "description": "Button that clears the settings away so the live preview fills the screen"
+    },
+    "settingsShow": "සැකසුම් පෙන්වන්න",
+    "@settingsShow": {
+        "description": "Button that brings the settings back over the live preview"
     }
 }

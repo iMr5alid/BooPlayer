@@ -1,0 +1,217 @@
+import 'package:flutter/material.dart';
+import 'package:moonfin_design/moonfin_design.dart';
+
+import '../bounded_network_image.dart';
+
+/// The pieces this app's own screens are built from: dark glass pills and
+/// boxes, chips that turn amber when picked, and a page colored by its art.
+
+/// Dark glass: a light film over whatever is behind it, with a hairline edge.
+///
+/// It's a flat fill rather than a live blur. The pages under it are black or
+/// already blurred, where a blur would cost a frame and show nothing.
+class AmberGlass extends StatelessWidget {
+  final Widget child;
+  final double radius;
+  final EdgeInsetsGeometry padding;
+
+  /// Drawn brighter, for the piece under a pointer or with focus.
+  final bool lit;
+
+  const AmberGlass({
+    super.key,
+    required this.child,
+    this.radius = 999,
+    this.padding = EdgeInsets.zero,
+    this.lit = false,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final on = AppColorScheme.onBackground;
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: on.withValues(alpha: lit ? 0.24 : 0.11),
+        borderRadius: BorderRadius.circular(radius),
+        border: Border.all(color: on.withValues(alpha: lit ? 0.5 : 0.1)),
+      ),
+      child: Padding(padding: padding, child: child),
+    );
+  }
+}
+
+/// A round glass button with one icon in it, like Back over a poster.
+class AmberIconButton extends StatelessWidget {
+  final IconData icon;
+  final String tooltip;
+  final VoidCallback? onPressed;
+  final double size;
+  final Color? color;
+
+  /// Darkens the glass, for a button that sits on a bright picture.
+  final bool overArt;
+
+  const AmberIconButton({
+    super.key,
+    required this.icon,
+    required this.tooltip,
+    required this.onPressed,
+    this.size = 44,
+    this.color,
+    this.overArt = false,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final on = AppColorScheme.onBackground;
+    return Tooltip(
+      message: tooltip,
+      child: Material(
+        color: overArt
+            ? AppColors.black.withValues(alpha: 0.35)
+            : on.withValues(alpha: 0.11),
+        shape: CircleBorder(
+          side: BorderSide(color: on.withValues(alpha: 0.12)),
+        ),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onPressed,
+          child: SizedBox.square(
+            dimension: size,
+            child: Icon(icon, size: size * 0.5, color: color ?? on),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// A pill to pick something by. The picked one fills with the accent and
+/// glows a little.
+class AmberChip extends StatelessWidget {
+  final String label;
+  final IconData? icon;
+  final Color? iconColor;
+  final bool selected;
+  final VoidCallback onTap;
+
+  const AmberChip({
+    super.key,
+    required this.label,
+    this.icon,
+    this.iconColor,
+    required this.selected,
+    required this.onTap,
+  });
+
+  static const double height = 40;
+
+  @override
+  Widget build(BuildContext context) {
+    final on = AppColorScheme.onBackground;
+    final accent = AppColorScheme.accent;
+    final fg = selected
+        ? AppColorScheme.onAccent
+        : on.withValues(alpha: 0.82);
+    return Semantics(
+      button: true,
+      selected: selected,
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 180),
+        height: height,
+        decoration: BoxDecoration(
+          color: selected ? accent : on.withValues(alpha: 0.11),
+          borderRadius: BorderRadius.circular(999),
+          border: Border.all(
+            color: selected ? accent : on.withValues(alpha: 0.1),
+          ),
+          boxShadow: [
+            if (selected)
+              BoxShadow(color: accent.withValues(alpha: 0.35), blurRadius: 14),
+          ],
+        ),
+        child: Material(
+          type: MaterialType.transparency,
+          borderRadius: BorderRadius.circular(999),
+          clipBehavior: Clip.antiAlias,
+          child: InkWell(
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  if (icon != null) ...[
+                    Icon(icon, size: 18, color: selected ? fg : iconColor ?? fg),
+                    const SizedBox(width: 8),
+                  ],
+                  Text(
+                    label,
+                    maxLines: 1,
+                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                      color: fg,
+                      fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
+                      height: 1.2,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// A page's background: its own art blurred until only the colors are left,
+/// darker toward the foot so text always reads on it.
+class AmberAmbient extends StatelessWidget {
+  final String? imageUrl;
+
+  const AmberAmbient({super.key, required this.imageUrl});
+
+  @override
+  Widget build(BuildContext context) {
+    final url = imageUrl;
+    final base = AppColorScheme.background;
+    return RepaintBoundary(
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          ColoredBox(color: base),
+          if (url != null && url.isNotEmpty)
+            AnimatedSwitcher(
+              duration: const Duration(milliseconds: 350),
+              child: SizedBox.expand(
+                key: ValueKey(url),
+                child: BoundedNetworkImage(
+                  imageUrl: url,
+                  // Only the colors are left of it, so a small decode will do.
+                  scale: 0.25,
+                  minWidth: 64,
+                  maxWidth: 240,
+                  blurSigma: 60,
+                  errorBuilder: (_, _, _) => const SizedBox.shrink(),
+                ),
+              ),
+            ),
+          DecoratedBox(
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [
+                  base.withValues(alpha: 0.35),
+                  base.withValues(alpha: 0.55),
+                  base.withValues(alpha: 0.82),
+                ],
+                stops: const [0, 0.55, 1],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

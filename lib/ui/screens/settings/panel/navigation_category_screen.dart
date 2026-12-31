@@ -260,7 +260,8 @@ class _NavigationCategoryScreenState extends State<_NavigationCategoryScreen> {
                       icon: Icons.video_library,
                       onChanged: _pushPersonalizationSync,
                     ),
-                  if (prefs.get(UserPreferences.syncPlayEnabled))
+                  if (AppScope.current.watchParties &&
+                      prefs.get(UserPreferences.syncPlayEnabled))
                     SwitchPreferenceTile(
                       preference: UserPreferences.showSyncPlayButton,
                       title: l10n.settingsSyncplayButton,

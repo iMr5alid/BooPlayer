@@ -82,7 +82,7 @@
     "@selectServer": {
         "description": "Button to navigate back to server selection"
     },
-    "appVersionFooter": "fersiwn Moonfin {version}",
+    "appVersionFooter": "fersiwn BooPlayer {version}",
     "@appVersionFooter": {
         "description": "App version shown in footer",
         "placeholders": {
@@ -156,7 +156,7 @@
     "@secureStorageUnavailable": {
         "description": "Dialog title when system keyring is inaccessible"
     },
-    "secureStorageUnavailableMessage": "Ni allai Moonfin gyrchu cylch allweddi eich system. Gall mewngofnodi barhau, ond mae'n bosibl na fydd storfa docynnau ddiogel ar gael nes bod y cylch allweddi wedi'i ddatgloi.",
+    "secureStorageUnavailableMessage": "Ni allai BooPlayer gyrchu cylch allweddi eich system. Gall mewngofnodi barhau, ond mae'n bosibl na fydd storfa docynnau ddiogel ar gael nes bod y cylch allweddi wedi'i ddatgloi.",
     "@secureStorageUnavailableMessage": {
         "description": "Explanation when secure storage is not available"
     },
@@ -168,7 +168,7 @@
     "@settingsAppearanceTheme": {
         "description": "Title for the theme selection screen and theme settings entry"
     },
-    "settingsAppearanceThemeSubtitle": "Newid rhwng Moonfin a Neon Pulse heb ailgychwyn yr app",
+    "settingsAppearanceThemeSubtitle": "Newid rhwng BooPlayer a Neon Pulse heb ailgychwyn yr app",
     "@settingsAppearanceThemeSubtitle": {
         "description": "Subtitle for the theme selection screen and theme settings entry"
     },
@@ -249,7 +249,7 @@
             }
         }
     },
-    "exitApp": "Gadael Moonfin?",
+    "exitApp": "Gadael BooPlayer?",
     "@exitApp": {
         "description": "Title of exit confirmation dialog"
     },
@@ -3080,7 +3080,7 @@
     "@customMpvConfPath": {
         "description": "Setting for custom mpv.conf path"
     },
-    "notSetMpvConf": "Heb ei osod. Bydd Moonfin yn ceisio mpv.conf rhagosodedig mewn ffolderi app/data.",
+    "notSetMpvConf": "Heb ei osod. Bydd BooPlayer yn ceisio mpv.conf rhagosodedig mewn ffolderi app/data.",
     "@notSetMpvConf": {
         "description": "Description when no custom mpv.conf is set"
     },
@@ -3475,7 +3475,7 @@
     "@libraryVisibility": {
         "description": "Section title for library visibility"
     },
-    "libraryVisibilityDescription": "Toglo gwelededd tudalen gartref fesul llyfrgell. Ailgychwyn Moonfin i newidiadau ddod i rym.",
+    "libraryVisibilityDescription": "Toglo gwelededd tudalen gartref fesul llyfrgell. Ailgychwyn BooPlayer i newidiadau ddod i rym.",
     "@libraryVisibilityDescription": {
         "description": "Explanation shown on the library visibility settings screen"
     },
@@ -4252,7 +4252,7 @@
     "@cancelRequest": {
         "description": "Button/dialog title to cancel a media request"
     },
-    "playInMoonfin": "Chwarae yn Moonfin",
+    "playInMoonfin": "Chwarae yn BooPlayer",
     "@playInMoonfin": {
         "description": "Button to play available media in Moonfin"
     },
@@ -4306,7 +4306,7 @@
     "@keep": {
         "description": "Button to keep/dismiss a cancel dialog"
     },
-    "itemNotFoundInLibrary": "Ni chanfuwyd yr eitem yn eich llyfrgell Moonfin",
+    "itemNotFoundInLibrary": "Ni chanfuwyd yr eitem yn eich llyfrgell BooPlayer",
     "@itemNotFoundInLibrary": {
         "description": "Snackbar when Seerr item cannot be found in Jellyfin"
     },
@@ -4610,7 +4610,7 @@
         }
     },
     "adminServerRebootInProgress": "Mae ailgychwyn gweinydd ar y gweill",
-    "adminServerRebootMessage": "Ailgychwyn gweinydd ar y gweill, ailgychwynwch Moonfin",
+    "adminServerRebootMessage": "Ailgychwyn gweinydd ar y gweill, ailgychwynwch BooPlayer",
     "adminActiveSessions": "Sesiynau Gweithredol",
     "adminSessionsLoadFailed": "Wedi methu llwytho sesiynau",
     "adminNoActiveSessions": "Dim sesiynau gweithredol",
@@ -6498,7 +6498,7 @@
     "settingsShowGenresButtonInNavigation": "Dangoswch y botwm genres yn y bar llywio",
     "settingsShowFavoritesButtonInNavigation": "Dangoswch y botwm ffefrynnau yn y bar llywio",
     "settingsShowLibrariesButtonInNavigation": "Dangoswch y botwm llyfrgelloedd yn y bar llywio",
-    "settingsLibraryVisibilitySubtitle": "Toglo gwelededd tudalen gartref fesul llyfrgell. Ailgychwyn Moonfin i newidiadau ddod i rym.",
+    "settingsLibraryVisibilitySubtitle": "Toglo gwelededd tudalen gartref fesul llyfrgell. Ailgychwyn BooPlayer i newidiadau ddod i rym.",
     "settingsMediaBarAndLocalPreviews": "Bar Cyfryngau a Rhagolygon Lleol",
     "settingsVisualOverlays": "Troshaenau Gweledol",
     "settingsSeasonalSurprise": "Syndod Tymhorol",
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Trwyddedau",
     "settingsOpenSourceLicenseNotices": "Hysbysiadau trwydded ffynhonnell agored",
     "settingsPrivacyPolicy": "Polisi Preifatrwydd",
-    "settingsPrivacyPolicySubtitle": "Sut mae Moonfin yn trin eich data",
+    "settingsPrivacyPolicySubtitle": "Sut mae BooPlayer yn trin eich data",
     "settingsCheckForUpdates": "Gwiriwch am Ddiweddariadau",
-    "settingsCheckForUpdatesSubtitle": "Gwiriwch am y datganiad Moonfin diweddaraf",
+    "settingsCheckForUpdatesSubtitle": "Gwiriwch am y datganiad BooPlayer diweddaraf",
     "settingsPoweredByFlutter": "Wedi'i bweru gan Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# hysbysiad trwydded} zero {# o hysbysiadau trwydded} other {# hysbysiad trwydded}}",
     "@settingsLicenseNoticesCount": {
@@ -7057,12 +7057,12 @@
     "preferSdhSubtitles": "Gwell isdeitlau SDH",
     "preferSdhSubtitlesSubtitle": "Blaenoriaethu traciau is-deitl SDH/CC wrth ddewis yn awtomatig.",
     "webDiagnostics": "Diagnosteg gwe",
-    "webDiagnosticsTitle": "Moonfin Diagnosteg Gwe",
+    "webDiagnosticsTitle": "BooPlayer Diagnosteg Gwe",
     "webDiagnosticsIntro": "Defnyddiwch y dudalen hon i wneud diagnosis o broblemau cysylltedd porwr (CORS, cynnwys cymysg, a gosodiadau darganfod).",
     "webDiagnosticsDetectedMixedContentFailure": "Canfod Methiant Cynnwys Cymysg",
     "webDiagnosticsDetectedCorsPreflightFailure": "Wedi canfod CORS/Methiant Rhag Hedfan",
-    "webDiagnosticsMixedContentFailureBody": "Canfu Moonfin dudalen HTTPS yn ceisio galw URL gweinydd HTTP. Mae porwyr yn rhwystro'r cais hwn cyn iddo gyrraedd eich gweinydd.",
-    "webDiagnosticsCorsFailureBody": "Canfu Moonfin fethiant cais ar lefel porwr a achosir yn aml gan fod penawdau CORS neu rag-hedfan ar goll ar y gweinydd cyfryngau.",
+    "webDiagnosticsMixedContentFailureBody": "Canfu BooPlayer dudalen HTTPS yn ceisio galw URL gweinydd HTTP. Mae porwyr yn rhwystro'r cais hwn cyn iddo gyrraedd eich gweinydd.",
+    "webDiagnosticsCorsFailureBody": "Canfu BooPlayer fethiant cais ar lefel porwr a achosir yn aml gan fod penawdau CORS neu rag-hedfan ar goll ar y gweinydd cyfryngau.",
     "webDiagnosticsTargetUrl": "URL targed: {url}",
     "@webDiagnosticsTargetUrl": {
         "description": "Target URL shown in diagnostics summary",
@@ -7092,7 +7092,7 @@
     "notConfigured": "heb ei ffurfweddu",
     "webDiagnosticsMixedContent": "Cynnwys Cymysg",
     "webDiagnosticsMixedContentDetected": "Mae'r dudalen hon wedi'i llwytho dros HTTPS, ond mae un neu fwy o URLau wedi'u ffurfweddu yn HTTP. Mae porwyr yn rhwystro tudalennau HTTPS rhag galw APIs HTTP.",
-    "webDiagnosticsMixedContentFix": "Trwsio: gwasanaethwch eich gweinydd cyfryngau neu bwynt terfyn dirprwy trwy HTTPS, neu llwythwch Moonfin dros HTTP ar rwydweithiau lleol dibynadwy yn unig.",
+    "webDiagnosticsMixedContentFix": "Trwsio: gwasanaethwch eich gweinydd cyfryngau neu bwynt terfyn dirprwy trwy HTTPS, neu llwythwch BooPlayer dros HTTP ar rwydweithiau lleol dibynadwy yn unig.",
     "webDiagnosticsNoMixedContentDetected": "Dim ffurfweddiad cynnwys cymysg amlwg wedi'i ganfod o'r gosodiadau amser rhedeg cyfredol.",
     "webDiagnosticsCorsChecklist": "Rhestr Wirio CORS",
     "webDiagnosticsCorsChecklistItem1": "• Caniatáu tarddiad y porwr yn Access-Control-Allow-Origin.",
@@ -7288,7 +7288,7 @@
     "@detailScreenStyle": {
         "description": "Label for the media detail screen layout style setting"
     },
-    "detailScreenStyleSubtitle": "Clasurol yw cynllun canolog gwreiddiol Moonfin. Modern yw cynllun sinematig ymatebol.",
+    "detailScreenStyleSubtitle": "Clasurol yw cynllun canolog gwreiddiol BooPlayer. Modern yw cynllun sinematig ymatebol.",
     "@detailScreenStyleSubtitle": {
         "description": "Explanation under the detail screen style setting"
     },
@@ -7320,11 +7320,11 @@
     "@recommendationSystem": {
         "description": "Label for the Recommendation System setting"
     },
-    "recommendationSystemSubtitle": "Defnyddiwch algorithm llyfrgell leol Moonfin Recommends neu Fetrigau Tebygrwydd ar-lein TMDb. Sylwer: mae angen integreiddio Seerr ar gyfer argymhellion ar-lein.",
+    "recommendationSystemSubtitle": "Defnyddiwch algorithm llyfrgell leol BooPlayer Recommends neu Fetrigau Tebygrwydd ar-lein TMDb. Sylwer: mae angen integreiddio Seerr ar gyfer argymhellion ar-lein.",
     "@recommendationSystemSubtitle": {
         "description": "Explanation under the recommendation system setting"
     },
-    "recommendationSystemMoonfin": "Moonfin Recommends",
+    "recommendationSystemMoonfin": "BooPlayer Recommends",
     "@recommendationSystemMoonfin": {
         "description": "Recommendation system option: Moonfin Recommends"
     },
@@ -7336,7 +7336,7 @@
     "@recommendationsApplyParentalRatingCap": {
         "description": "Label for the toggle that controls whether similar suggestions are capped by target media parental rating"
     },
-    "recommendationsApplyParentalRatingCapSubtitle": "Cyfyngu awgrymiadau Moonfin Recommends yn ôl dosbarthiad oedran y cyfrwng targed",
+    "recommendationsApplyParentalRatingCapSubtitle": "Cyfyngu awgrymiadau BooPlayer Recommends yn ôl dosbarthiad oedran y cyfrwng targed",
     "@recommendationsApplyParentalRatingCapSubtitle": {
         "description": "Explanation under the parental rating cap setting toggle"
     },
@@ -7557,7 +7557,7 @@
     "@shuffleAllMusic": {
         "description": "Car browse action that shuffles the whole music library"
     },
-    "carSignInPrompt": "Mewngofnodwch i Moonfin ar eich ffôn",
+    "carSignInPrompt": "Mewngofnodwch i BooPlayer ar eich ffôn",
     "@carSignInPrompt": {
         "description": "Shown in the car when no account is signed in"
     },
@@ -8897,7 +8897,7 @@
     "@impellerRendering": {
         "description": "Title of the setting that selects the Flutter rendering engine (Impeller vs. legacy)."
     },
-    "impellerRenderingSubtitle": "Impeller yw rendrwr GPU modern Flutter, ar gyfer animeiddiadau llyfnach a llai o hercian. Ar rai bocsys teledu a GPUau hŷn gall achosi namau neu fideo du; diffoddwch ef os gwelwch chi'r rheini. Mae Awtomatig yn dewis y rhagosodiad gorau ar gyfer eich dyfais. Ailgychwynnwch Moonfin i'w osod.",
+    "impellerRenderingSubtitle": "Impeller yw rendrwr GPU modern Flutter, ar gyfer animeiddiadau llyfnach a llai o hercian. Ar rai bocsys teledu a GPUau hŷn gall achosi namau neu fideo du; diffoddwch ef os gwelwch chi'r rheini. Mae Awtomatig yn dewis y rhagosodiad gorau ar gyfer eich dyfais. Ailgychwynnwch BooPlayer i'w osod.",
     "@impellerRenderingSubtitle": {
         "description": "Explanatory description under the rendering engine setting."
     },
@@ -8908,7 +8908,7 @@
     "@impellerRestartTitle": {
         "description": "Title of the dialog shown after changing the rendering engine."
     },
-    "impellerRestartMessage": "Mae angen i Moonfin ailgychwyn i newid yr injan rendro. Caewch yr ap nawr, yna ei ailagor i osod y newid.",
+    "impellerRestartMessage": "Mae angen i BooPlayer ailgychwyn i newid yr injan rendro. Caewch yr ap nawr, yna ei ailagor i osod y newid.",
     "@impellerRestartMessage": {
         "description": "Body of the dialog shown after changing the rendering engine."
     },
@@ -9419,7 +9419,7 @@
     "@keyboardStyleGlass": {
         "description": "Keyboard style option: a frosted glass panel with larger keys"
     },
-    "sinceYouWatchedSourceLocal": "Moonfin Recommends",
+    "sinceYouWatchedSourceLocal": "BooPlayer Recommends",
     "sinceYouWatchedSourceOnline": "Tebygrwydd TMDb",
     "calendarSettingsView": "Golwg",
     "@calendarSettingsView": {
@@ -10061,7 +10061,7 @@
     "@appIconStarlight": {
         "description": "Name of an app icon with a white logo under a navy night sky with stars"
     },
-    "appIconAndroidCloses": "Bydd Moonfin yn cau i newid ei eicon. Agorwch ef eto o'r eicon newydd.",
+    "appIconAndroidCloses": "Bydd BooPlayer yn cau i newid ei eicon. Agorwch ef eto o'r eicon newydd.",
     "@appIconAndroidCloses": {
         "description": "Shown on Android before the app icon changes, because Android closes the app to switch its launcher icon"
     },
@@ -10069,7 +10069,7 @@
     "@interfaceLayout": {
         "description": "Setting to override which UI layout the app uses"
     },
-    "interfaceLayoutSubtitle": "Diystyru'r cynllun a ganfuwyd os darllenwyd y ddyfais hon yn anghywir. Ailgychwynnwch Moonfin er mwyn i'r newidiadau ddod i rym.",
+    "interfaceLayoutSubtitle": "Diystyru'r cynllun a ganfuwyd os darllenwyd y ddyfais hon yn anghywir. Ailgychwynnwch BooPlayer er mwyn i'r newidiadau ddod i rym.",
     "@interfaceLayoutSubtitle": {
         "description": "Subtitle for the interface layout setting"
     },
@@ -10653,7 +10653,7 @@
     "@shortcutToggleFullscreen": {
         "description": "F11 and Alt+Enter anywhere, F in the player"
     },
-    "shortcutQuit": "Gadael Moonfin",
+    "shortcutQuit": "Gadael BooPlayer",
     "@shortcutQuit": {
         "description": "What Ctrl+Q does on desktop"
     },
@@ -10789,7 +10789,7 @@
     "@bookReadingUnavailableTitle": {
         "description": "Title of the dialog shown on Apple TV when the user tries to open a book or comic, which tvOS has no reader for"
     },
-    "bookReadingUnavailableMessage": "Agorwch ef yn Moonfin ar ffôn, tabled neu gyfrifiadur i'w ddarllen. Mae llyfrau sain yn dal i chwarae yma.",
+    "bookReadingUnavailableMessage": "Agorwch ef yn BooPlayer ar ffôn, tabled neu gyfrifiadur i'w ddarllen. Mae llyfrau sain yn dal i chwarae yma.",
     "@bookReadingUnavailableMessage": {
         "description": "Body of the dialog shown on Apple TV when the user tries to open a book or comic"
     },
@@ -11091,7 +11091,7 @@
     "@loadingAnimation": {
         "description": "Setting title for custom loading animation"
     },
-    "loadingAnimationDescription": "Addasu'r animeiddiadau llwytho a ddefnyddir ar draws Moonfin",
+    "loadingAnimationDescription": "Addasu'r animeiddiadau llwytho a ddefnyddir ar draws BooPlayer",
     "@loadingAnimationDescription": {
         "description": "Description for loading animation customization settings"
     },
@@ -11994,7 +11994,7 @@
     "@sdCard": {
         "description": "Download location option for a removable storage volume"
     },
-    "downloadLocationLimitedByAndroid": "Mae Android yn gadael i Moonfin ysgrifennu i'r ffolderi sy'n perthyn iddo yn unig, ac nid oes gan y ddyfais hon storfa symudol. Trowch Cadw i'r ffolder Lawrlwythiadau ymlaen uchod i gadw lawrlwythiadau mewn lle y gall apiau eraill ei gyrraedd.",
+    "downloadLocationLimitedByAndroid": "Mae Android yn gadael i BooPlayer ysgrifennu i'r ffolderi sy'n perthyn iddo yn unig, ac nid oes gan y ddyfais hon storfa symudol. Trowch Cadw i'r ffolder Lawrlwythiadau ymlaen uchod i gadw lawrlwythiadau mewn lle y gall apiau eraill ei gyrraedd.",
     "@downloadLocationLimitedByAndroid": {
         "description": "Note shown when the only download location Android allows is the default one"
     },
@@ -14540,7 +14540,7 @@
     "displaySinceYouWatchedRows": "Dangos Rhesi Gan eich Bod Wedi Gwylio",
     "displaySinceYouWatchedRowsSubtitle": "Dangos ac addasu rhesi Gan eich Bod Wedi Gwylio yn Adrannau'r Hafan.",
     "sinceYouWatchedSource": "Ffynhonnell Argymhellion",
-    "sinceYouWatchedSourceDescription": "Dewiswch ffynhonnell argymhellion (algorithm lleol personol Argymhellion Moonfin, Argymhellion y Gweinydd o'ch gweinydd cyfryngau, neu fetrigau tebygrwydd TMDb. Noder: Mae angen integreiddio Seerr ar gyfer argymhellion ar-lein).",
+    "sinceYouWatchedSourceDescription": "Dewiswch ffynhonnell argymhellion (algorithm lleol personol Argymhellion BooPlayer, Argymhellion y Gweinydd o'ch gweinydd cyfryngau, neu fetrigau tebygrwydd TMDb. Noder: Mae angen integreiddio Seerr ar gyfer argymhellion ar-lein).",
     "sinceYouWatchedSourceServer": "Argymhellion y Gweinydd",
     "sinceYouWatchedSourceType": "Math o Ffynhonnell",
     "sinceYouWatchedSourceTypeDescription": "Dewiswch y math o eitemau i'w hargymell",
@@ -14615,7 +14615,7 @@
     "@hdrToneMapping": {
         "description": "Apple TV and Mac player setting that picks the screen's peak brightness so Moonfin tone maps brighter HDR10 video to it"
     },
-    "hdrToneMappingDescription": "Gosodwch hwn i ddisgleirdeb uchaf eich sgrin, a chaiff teitlau HDR10 a feistrolwyd yn fwy llachar eu mapio iddo yn Moonfin yn lle gan y sgrin. Mae angen tvOS neu macOS 26. Mae Dolby Vision a HDR10+ yn chwarae fel arfer. Ar Apple TV, mae Dolby Atmos mewn Dolby Digital Plus yn chwarae fel sain amgylchynol arferol.",
+    "hdrToneMappingDescription": "Gosodwch hwn i ddisgleirdeb uchaf eich sgrin, a chaiff teitlau HDR10 a feistrolwyd yn fwy llachar eu mapio iddo yn BooPlayer yn lle gan y sgrin. Mae angen tvOS neu macOS 26. Mae Dolby Vision a HDR10+ yn chwarae fel arfer. Ar Apple TV, mae Dolby Atmos mewn Dolby Digital Plus yn chwarae fel sain amgylchynol arferol.",
     "@hdrToneMappingDescription": {
         "description": "Description for the HDR tone mapping setting. HDR10, HDR10+, Dolby Vision, Dolby Atmos and Dolby Digital Plus are product names"
     },
@@ -14665,7 +14665,7 @@
     },
     "cadenceTipTitle": "Troi Cydweddu Cyfradd Fframiau Ymlaen",
     "cadenceTipMessage": "Ni all y fideo hwn chwarae'n llyfn ar gyfradd adnewyddu bresennol eich teledu. Ar eich Apple TV, agorwch Gosodiadau > Fideo a Sain > Cydweddu Cynnwys a throwch Cydweddu Cyfradd Fframiau ymlaen.",
-    "cadenceTipSlowdownHint": "Neu drowch 24 fps llyfn ar deledu 60 Hz ymlaen yn Moonfin o dan Chwarae > Ansawdd a Dadgodio.",
+    "cadenceTipSlowdownHint": "Neu drowch 24 fps llyfn ar deledu 60 Hz ymlaen yn BooPlayer o dan Chwarae > Ansawdd a Dadgodio.",
     "externalPlayerLiveTvOnly": "Teledu Byw yn Unig",
     "@externalPlayerLiveTvOnly": {
         "description": "Setting that limits the external player to Live TV channels"
@@ -14969,7 +14969,7 @@
     "@watchPartyRoomsEmpty": {
         "description": "Empty room list on the Watch Parties screen"
     },
-    "watchPartyPasteHint": "Mae gludo dolen wahodd yma'n gweithio hefyd. Ar ffôn, mae'r ddolen yn agor Moonfin yn syth i mewn i'r parti.",
+    "watchPartyPasteHint": "Mae gludo dolen wahodd yma'n gweithio hefyd. Ar ffôn, mae'r ddolen yn agor BooPlayer yn syth i mewn i'r parti.",
     "@watchPartyPasteHint": {
         "description": "Hint under the room code field on the Watch Parties screen"
     },
@@ -15035,7 +15035,7 @@
     "@watchPartyYours": {
         "description": "Title of the lobby and party controls"
     },
-    "watchPartyInviteHint": "Gludwch hi mewn unrhyw sgwrs. Mae'n agor tudalen ar y gweinydd hwn gyda botwm Agor yn Moonfin.",
+    "watchPartyInviteHint": "Gludwch hi mewn unrhyw sgwrs. Mae'n agor tudalen ar y gweinydd hwn gyda botwm Agor yn BooPlayer.",
     "@watchPartyInviteHint": {
         "description": "Hint under Copy invite link in the lobby"
     },
@@ -17255,11 +17255,11 @@
     "@setupMoonbaseTitle": {
         "description": "Row on the last setup wizard step that opens the Moonbase server plugin dialog"
     },
-    "setupMoonbaseHint": "Ategyn gweinydd am ddim sy'n datgloi rhagor o Moonfin",
+    "setupMoonbaseHint": "Ategyn gweinydd am ddim sy'n datgloi rhagor o BooPlayer",
     "@setupMoonbaseHint": {
         "description": "Line under the Moonbase row on the last setup wizard step"
     },
-    "setupMoonbaseIntro": "Mae Moonbase yn rhad ac am ddim ac yn rhedeg ar eich gweinydd. Gydag ef, mae Moonfin yn cael:",
+    "setupMoonbaseIntro": "Mae Moonbase yn rhad ac am ddim ac yn rhedeg ar eich gweinydd. Gydag ef, mae BooPlayer yn cael:",
     "@setupMoonbaseIntro": {
         "description": "First line of the Moonbase dialog, followed by a list of features"
     },
@@ -17430,7 +17430,7 @@
             }
         }
     },
-    "autoDownloadTranscodedForegroundNote": "Dim ond tra bo Moonfin ar agor mae opsiynau ansawdd wedi'u trawsgodio yn llawrlwytho. Mae'r ansawdd gwreiddiol yn llawrlwytho yn y cefndir hefyd.",
+    "autoDownloadTranscodedForegroundNote": "Dim ond tra bo BooPlayer ar agor mae opsiynau ansawdd wedi'u trawsgodio yn llawrlwytho. Mae'r ansawdd gwreiddiol yn llawrlwytho yn y cefndir hefyd.",
     "@autoDownloadTranscodedForegroundNote": {
         "description": "Shown under transcoded options when choosing the quality of an auto-download subscription"
     },
@@ -17438,7 +17438,7 @@
     "@autoDownloadTranscodedRunningNote": {
         "description": "Shown under a running transcoded download that a subscription queued"
     },
-    "autoDownloadForegroundOnly": "Yn llawrlwytho dim ond tra bo Moonfin ar agor",
+    "autoDownloadForegroundOnly": "Yn llawrlwytho dim ond tra bo BooPlayer ar agor",
     "@autoDownloadForegroundOnly": {
         "description": "Short note next to a followed series in a transcoded quality"
     },
@@ -17472,7 +17472,7 @@
     "@smartDownloadsEnable": {
         "description": "Switch that swaps a watched downloaded episode for the next episodes of the series"
     },
-    "smartDownloadsEnableDescription": "Pan fyddwch yn gorffen pennod ar unrhyw ddyfais, mae Moonfin yn llawrlwytho'r rhai nesaf. Caiff penodau y mae'n eu llawrlwytho eu dileu unwaith y byddwch wedi'u gwylio.",
+    "smartDownloadsEnableDescription": "Pan fyddwch yn gorffen pennod ar unrhyw ddyfais, mae BooPlayer yn llawrlwytho'r rhai nesaf. Caiff penodau y mae'n eu llawrlwytho eu dileu unwaith y byddwch wedi'u gwylio.",
     "@smartDownloadsEnableDescription": {
         "description": "Explains the smart downloads switch, including that watched episodes are deleted"
     },
@@ -17570,15 +17570,15 @@
     "@autoDownloadBackgroundRefresh": {
         "description": "Setting that lets the system wake the app to check for new episodes"
     },
-    "autoDownloadBackgroundRefreshSubtitle": "Caniatáu i'r system wirio am benodau newydd o bryd i'w gilydd tra bo Moonfin ar gau",
+    "autoDownloadBackgroundRefreshSubtitle": "Caniatáu i'r system wirio am benodau newydd o bryd i'w gilydd tra bo BooPlayer ar gau",
     "@autoDownloadBackgroundRefreshSubtitle": {
         "description": "Explains the background refresh setting"
     },
-    "autoDownloadBackgroundRefreshDenied": "Mae Adnewyddu Apiau yn y Cefndir wedi'i analluogi ar gyfer Moonfin. Galluogwch ef yng Ngosodiadau iOS.",
+    "autoDownloadBackgroundRefreshDenied": "Mae Adnewyddu Apiau yn y Cefndir wedi'i analluogi ar gyfer BooPlayer. Galluogwch ef yng Ngosodiadau iOS.",
     "@autoDownloadBackgroundRefreshDenied": {
         "description": "Shown when iOS forbids background refresh for the app"
     },
-    "autoDownloadBackgroundRestrictedAndroid": "Mae defnydd yn y cefndir wedi'i gyfyngu ar gyfer Moonfin yng Ngosodiadau Android.",
+    "autoDownloadBackgroundRestrictedAndroid": "Mae defnydd yn y cefndir wedi'i gyfyngu ar gyfer BooPlayer yng Ngosodiadau Android.",
     "@autoDownloadBackgroundRestrictedAndroid": {
         "description": "Shown when Android restricts the app from running in the background"
     },
@@ -17852,7 +17852,7 @@
     "@topShelf": {
         "description": "Apple TV settings label for what the tvOS home screen shows above the Moonfin icon. Top Shelf is Apple's name for that area"
     },
-    "topShelfDescription": "Yr hyn mae sgrin hafan Apple TV yn ei ddangos uwchben eicon Moonfin pan fydd wedi'i ddewis. Mae'r gosodiad hwn yn aros ar y ddyfais hon.",
+    "topShelfDescription": "Yr hyn mae sgrin hafan Apple TV yn ei ddangos uwchben eicon BooPlayer pan fydd wedi'i ddewis. Mae'r gosodiad hwn yn aros ar y ddyfais hon.",
     "@topShelfDescription": {
         "description": "Apple TV settings subtitle for the Top Shelf option"
     },
@@ -17860,7 +17860,7 @@
     "@topShelfLatestMedia": {
         "description": "Top Shelf option that shows a carousel of the newest items from the home screen's Latest rows"
     },
-    "topShelfAppBanner": "Baner Moonfin",
+    "topShelfAppBanner": "Baner BooPlayer",
     "@topShelfAppBanner": {
         "description": "Top Shelf option that shows only the static Moonfin logo banner, nothing from the library"
     },
@@ -19003,7 +19003,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Y cyfeiriad hwn yw gwasanaeth {serverName} sy'n gydnaws â Jellyfin. Gall Moonfin gysylltu â Silo yn uniongyrchol yn {address}, gyda nodweddion Silo ei hun.",
+    "siloNativeOfferMessage": "Y cyfeiriad hwn yw gwasanaeth {serverName} sy'n gydnaws â Jellyfin. Gall BooPlayer gysylltu â Silo yn uniongyrchol yn {address}, gyda nodweddion Silo ei hun.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19023,11 +19023,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Mae angen fersiwn diweddarach o Moonfin ar y gweinydd Silo hwn. Diweddarwch Moonfin i'w ddefnyddio.",
+    "siloAppUpdateRequired": "Mae angen fersiwn diweddarach o BooPlayer ar y gweinydd Silo hwn. Diweddarwch BooPlayer i'w ddefnyddio.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Mae'r gweinydd Silo hwn yn rhy hen ar gyfer y fersiwn hwn o Moonfin. Diweddarwch Silo i'w ddefnyddio.",
+    "siloServerUpdateRequired": "Mae'r gweinydd Silo hwn yn rhy hen ar gyfer y fersiwn hwn o BooPlayer. Diweddarwch Silo i'w ddefnyddio.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19079,7 +19079,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Mae angen fersiwn diweddarach o Moonfin ar y gweinydd Silo hwn i chwarae.",
+    "siloPlaybackUpdateRequired": "Mae angen fersiwn diweddarach o BooPlayer ar y gweinydd Silo hwn i chwarae.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -19201,7 +19201,7 @@
     "@rommLinked": {
         "description": "Shown when the user's RomM account is linked and the server sent no user name"
     },
-    "rommUnlinkNote": "Mae datgysylltu'n atal Moonfin rhag defnyddio eich allwedd RomM. Mae'r allwedd yn aros yn RomM nes i chi ei thynnu o'ch tocynnau API yno.",
+    "rommUnlinkNote": "Mae datgysylltu'n atal BooPlayer rhag defnyddio eich allwedd RomM. Mae'r allwedd yn aros yn RomM nes i chi ei thynnu o'ch tocynnau API yno.",
     "@rommUnlinkNote": {
         "description": "Explains what Unlink does on the RomM account screen"
     },
@@ -19217,7 +19217,7 @@
     "@rommLinkDenied": {
         "description": "Error when the user declined the RomM link request"
     },
-    "rommUnreachable": "Ni allodd Moonfin gysylltu â RomM. Ceisiwch eto ymhen ychydig.",
+    "rommUnreachable": "Ni allodd BooPlayer gysylltu â RomM. Ceisiwch eto ymhen ychydig.",
     "@rommUnreachable": {
         "description": "Error when the server couldn't reach RomM while linking"
     },
@@ -19746,7 +19746,7 @@
     "@calendarProblemAdminsOnly": {
         "description": "Calendar message when the server admin keeps the calendar to admins"
     },
-    "calendarProblemNeedsSeerr": "Mae angen i weinyddwr fewngofnodi i Seerr yn Moonfin cyn y gall y calendr lwytho.",
+    "calendarProblemNeedsSeerr": "Mae angen i weinyddwr fewngofnodi i Seerr yn BooPlayer cyn y gall y calendr lwytho.",
     "@calendarProblemNeedsSeerr": {
         "description": "Calendar message when the server can't reach Sonarr and Radarr yet"
     },
@@ -20354,11 +20354,11 @@
     "@remoteMediaNotificationSubtitle": {
         "description": "Subtitle for the remote playback notification toggle in General settings on Android mobile"
     },
-    "remoteActivityWatching": "Yn gwylio ar Moonfin",
+    "remoteActivityWatching": "Yn gwylio ar BooPlayer",
     "@remoteActivityWatching": {
         "description": "Line in the Android media notification that mirrors a video another device on the same account is playing. Moonfin is the app name"
     },
-    "remoteActivityListening": "Yn gwrando ar Moonfin",
+    "remoteActivityListening": "Yn gwrando ar BooPlayer",
     "@remoteActivityListening": {
         "description": "Line in the Android media notification that mirrors music or an audiobook another device on the same account is playing. Moonfin is the app name"
     },
@@ -21684,5 +21684,70 @@
     "seerrStatusPilot": "Peilot",
     "@seerrStatusPilot": {
         "description": "Series status filter in the Seerr browse dialog. Only a pilot episode was made."
+    },
+    "seerrReleasedDecade": "{year}au",
+    "@seerrReleasedDecade": {
+        "description": "Release window filter in the Seerr browse dialog. A decade named by its first year, such as 2010s.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrReleasedBefore": "Cyn {year}",
+    "@seerrReleasedBefore": {
+        "description": "Release window filter in the Seerr browse dialog. Everything released before this year.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrMinimumValue": "{value}+",
+    "@seerrMinimumValue": {
+        "description": "Minimum rating and minimum votes filters in the Seerr browse dialog. This number or more, such as 7+ or 500+.",
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrRuntimeUnder": "O dan {duration}",
+    "@seerrRuntimeUnder": {
+        "description": "Runtime filter in the Seerr browse dialog. Shorter than a duration such as 30m.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeBetween": "{from} i {to}",
+    "@seerrRuntimeBetween": {
+        "description": "Runtime filter in the Seerr browse dialog. Between two durations, such as 30m to 1h.",
+        "placeholders": {
+            "from": {
+                "type": "String"
+            },
+            "to": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeOver": "Dros {duration}",
+    "@seerrRuntimeOver": {
+        "description": "Runtime filter in the Seerr browse dialog. Longer than a duration such as 2h.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "settingsHide": "Cuddio gosodiadau",
+    "@settingsHide": {
+        "description": "Button that clears the settings away so the live preview fills the screen"
+    },
+    "settingsShow": "Dangos gosodiadau",
+    "@settingsShow": {
+        "description": "Button that brings the settings back over the live preview"
     }
 }

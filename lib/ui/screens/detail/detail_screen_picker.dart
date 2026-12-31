@@ -20,6 +20,7 @@ enum DetailScreen {
   quickLook,
   frost,
   marquee,
+  amber,
 
   /// Quick Look's drawer for an item it can't draw. The full page replaces
   /// it right away.
@@ -38,10 +39,11 @@ enum DetailScreen {
     quickLook || none => DetailScreenStyle.quickLook,
     frost => DetailScreenStyle.frost,
     marquee => DetailScreenStyle.marquee,
+    amber => DetailScreenStyle.amber,
   };
 }
 
-/// The types Stage, Premiere, Quick Look, Frost and Minimalist draw, and the
+/// The types Stage, Premiere, Quick Look, Frost, Amber and Minimalist draw, and the
 /// ones a theme's details tree lays out.
 const detailPageTypes = {
   'Movie',
@@ -121,5 +123,6 @@ DetailScreen _styleScreen(DetailScreenStyle style, String? type) {
     DetailScreenStyle.premiere =>
       page ? DetailScreen.premiere : DetailScreen.modern,
     DetailScreenStyle.frost => page ? DetailScreen.frost : DetailScreen.modern,
+    DetailScreenStyle.amber => page ? DetailScreen.amber : DetailScreen.modern,
   };
 }

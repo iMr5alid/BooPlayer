@@ -4,6 +4,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:moonfin/auth/models/server.dart';
+import 'package:moonfin/auth/models/server_addition_state.dart';
 import 'package:moonfin/auth/repositories/server_repository.dart';
 import 'package:moonfin/auth/store/authentication_store.dart';
 import 'package:moonfin/data/services/media_server_client_factory.dart';
@@ -92,6 +93,31 @@ void main() {
     final checked = await (await holding(server)).withCheckedType(server);
 
     expect(checked.serverType, ServerType.emby);
+    expect(store.saved.single.serverType, ServerType.emby);
+  });
+
+  test('a Jellyfin server is found but not added to the Emby app', () async {
+    AppScope.current = const AppScope.embyPlayer();
+    addTearDown(() => AppScope.current = const AppScope.everything());
+    routes = {
+      '/System/Info/Public': {
+        'ServerName': 'Media',
+        'ProductName': 'Jellyfin Server',
+        'Version': '12.4.0',
+        'Id': 'abc',
+      },
+    };
+    final repo = ServerRepository(store, factory);
+
+    expect(await repo.addServer('http://127.0.0.1:${http.port}'), isNull);
+    expect(repo.lastFailure?.lastErrorType, unsupportedServerErrorType);
+    expect(repo.lastFailure?.lastErrorMessage, 'Jellyfin');
+    expect(repo.servers, isEmpty);
+    expect(store.saved, isEmpty);
+
+    routes = {'/System/Info/Public': embyInfo};
+    final server = await repo.addServer('http://127.0.0.1:${http.port}');
+    expect(server?.serverType, ServerType.emby);
     expect(store.saved.single.serverType, ServerType.emby);
   });
 

@@ -82,7 +82,7 @@
     "@selectServer": {
         "description": "Button to navigate back to server selection"
     },
-    "appVersionFooter": "Moonfin verzió {version}",
+    "appVersionFooter": "BooPlayer verzió {version}",
     "@appVersionFooter": {
         "description": "App version shown in footer",
         "placeholders": {
@@ -156,7 +156,7 @@
     "@secureStorageUnavailable": {
         "description": "Dialog title when system keyring is inaccessible"
     },
-    "secureStorageUnavailableMessage": "A Moonfin nem tudott hozzáférni a rendszer kulcstartójához. A bejelentkezés folytatódhat, de előfordulhat, hogy a biztonságos tokentároló nem érhető el, amíg a kulcstartót fel nem oldják.",
+    "secureStorageUnavailableMessage": "A BooPlayer nem tudott hozzáférni a rendszer kulcstartójához. A bejelentkezés folytatódhat, de előfordulhat, hogy a biztonságos tokentároló nem érhető el, amíg a kulcstartót fel nem oldják.",
     "@secureStorageUnavailableMessage": {
         "description": "Explanation when secure storage is not available"
     },
@@ -249,7 +249,7 @@
             }
         }
     },
-    "exitApp": "Kilépsz a Moonfinből?",
+    "exitApp": "Kilépsz a BooPlayerből?",
     "@exitApp": {
         "description": "Title of exit confirmation dialog"
     },
@@ -3080,7 +3080,7 @@
     "@customMpvConfPath": {
         "description": "Setting for custom mpv.conf path"
     },
-    "notSetMpvConf": "Nincs beállítva. A Moonfin megpróbálja az alapértelmezett mpv.conf fájlt az alkalmazás/adat mappákban.",
+    "notSetMpvConf": "Nincs beállítva. A BooPlayer megpróbálja az alapértelmezett mpv.conf fájlt az alkalmazás/adat mappákban.",
     "@notSetMpvConf": {
         "description": "Description when no custom mpv.conf is set"
     },
@@ -3475,7 +3475,7 @@
     "@libraryVisibility": {
         "description": "Section title for library visibility"
     },
-    "libraryVisibilityDescription": "A kezdőlap láthatóságának váltása könyvtáronként. A módosítások életbe lépéséhez indítsd újra a Moonfin alkalmazást.",
+    "libraryVisibilityDescription": "A kezdőlap láthatóságának váltása könyvtáronként. A módosítások életbe lépéséhez indítsd újra a BooPlayer alkalmazást.",
     "@libraryVisibilityDescription": {
         "description": "Explanation shown on the library visibility settings screen"
     },
@@ -4252,7 +4252,7 @@
     "@cancelRequest": {
         "description": "Button/dialog title to cancel a media request"
     },
-    "playInMoonfin": "Lejátszás a Moonfinben",
+    "playInMoonfin": "Lejátszás a BooPlayerben",
     "@playInMoonfin": {
         "description": "Button to play available media in Moonfin"
     },
@@ -4306,7 +4306,7 @@
     "@keep": {
         "description": "Button to keep/dismiss a cancel dialog"
     },
-    "itemNotFoundInLibrary": "Az elem nem található a Moonfin-könyvtáradban",
+    "itemNotFoundInLibrary": "Az elem nem található a BooPlayer-könyvtáradban",
     "@itemNotFoundInLibrary": {
         "description": "Snackbar when Seerr item cannot be found in Jellyfin"
     },
@@ -4610,7 +4610,7 @@
         }
     },
     "adminServerRebootInProgress": "A szerver újraindítása folyamatban van",
-    "adminServerRebootMessage": "A szerver újraindítása folyamatban van, kérlek, indítsd újra a Moonfint",
+    "adminServerRebootMessage": "A szerver újraindítása folyamatban van, kérlek, indítsd újra a BooPlayert",
     "adminActiveSessions": "Aktív munkamenetek",
     "adminSessionsLoadFailed": "Nem sikerült betölteni a munkameneteket",
     "adminNoActiveSessions": "Nincsenek aktív munkamenetek",
@@ -6498,7 +6498,7 @@
     "settingsShowGenresButtonInNavigation": "Műfajok gomb megjelenítése a navigációs sávban",
     "settingsShowFavoritesButtonInNavigation": "Kedvencek gomb megjelenítése a navigációs sávban",
     "settingsShowLibrariesButtonInNavigation": "Könyvtárak gomb megjelenítése a navigációs sávban",
-    "settingsLibraryVisibilitySubtitle": "A kezdőlap láthatóságának váltása könyvtáronként. Indítsd újra a Moonfin alkalmazást, hogy a változtatások életbe lépjenek.",
+    "settingsLibraryVisibilitySubtitle": "A kezdőlap láthatóságának váltása könyvtáronként. Indítsd újra a BooPlayer alkalmazást, hogy a változtatások életbe lépjenek.",
     "settingsMediaBarAndLocalPreviews": "Médiasáv és helyi előnézetek",
     "settingsVisualOverlays": "Vizuális fedvények",
     "settingsSeasonalSurprise": "Szezonális meglepetés",
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Licencek",
     "settingsOpenSourceLicenseNotices": "Nyílt forráskódú licencnyilatkozatok",
     "settingsPrivacyPolicy": "Adatvédelmi szabályzat",
-    "settingsPrivacyPolicySubtitle": "Hogyan kezeli a Moonfin az adataidat",
+    "settingsPrivacyPolicySubtitle": "Hogyan kezeli a BooPlayer az adataidat",
     "settingsCheckForUpdates": "Frissítések ellenőrzése",
-    "settingsCheckForUpdatesSubtitle": "A legújabb Moonfin kiadás ellenőrzése",
+    "settingsCheckForUpdatesSubtitle": "A legújabb BooPlayer kiadás ellenőrzése",
     "settingsPoweredByFlutter": "Flutterrel készült",
     "settingsLicenseNoticesCount": "{count, plural, one {# licencnyilatkozat} other {# licencnyilatkozat}}",
     "@settingsLicenseNoticesCount": {
@@ -7057,12 +7057,12 @@
     "preferSdhSubtitles": "SDH feliratok előnyben részesítése",
     "preferSdhSubtitlesSubtitle": "Sorold előre az SDH/CC feliratsávokat az automatikus kiválasztás során.",
     "webDiagnostics": "Webes diagnosztika",
-    "webDiagnosticsTitle": "Moonfin webes diagnosztika",
+    "webDiagnosticsTitle": "BooPlayer webes diagnosztika",
     "webDiagnosticsIntro": "Használd ezt az oldalt a böngésző csatlakozási problémáinak diagnosztizálására (CORS, vegyes tartalom és felderítési beállítások).",
     "webDiagnosticsDetectedMixedContentFailure": "Vegyes tartalom miatti hiba észlelve",
     "webDiagnosticsDetectedCorsPreflightFailure": "CORS/Preflight hiba észlelve",
-    "webDiagnosticsMixedContentFailureBody": "A Moonfin észlelte, hogy egy HTTPS-oldal próbál hívni egy HTTP-szerver URL-t. A böngészők blokkolják ezt a kérést, mielőtt az elérné a szerveredet.",
-    "webDiagnosticsCorsFailureBody": "A Moonfin böngészőszintű kéréshibát észlelt, amelyet általában a CORS- vagy preflight-fejlécek hiánya okoz a médiaszerveren.",
+    "webDiagnosticsMixedContentFailureBody": "A BooPlayer észlelte, hogy egy HTTPS-oldal próbál hívni egy HTTP-szerver URL-t. A böngészők blokkolják ezt a kérést, mielőtt az elérné a szerveredet.",
+    "webDiagnosticsCorsFailureBody": "A BooPlayer böngészőszintű kéréshibát észlelt, amelyet általában a CORS- vagy preflight-fejlécek hiánya okoz a médiaszerveren.",
     "webDiagnosticsTargetUrl": "Cél-URL: {url}",
     "@webDiagnosticsTargetUrl": {
         "description": "Target URL shown in diagnostics summary",
@@ -7092,7 +7092,7 @@
     "notConfigured": "nincs beállítva",
     "webDiagnosticsMixedContent": "Vegyes tartalom",
     "webDiagnosticsMixedContentDetected": "Ez az oldal HTTPS-en keresztül van betöltve, de egy vagy több beállított URL HTTP-s. A böngészők blokkolják a HTTPS-oldalakról indított HTTP API-hívásokat.",
-    "webDiagnosticsMixedContentFix": "Megoldás: szolgáld ki a médiaszerveredet vagy a proxyvégpontodat HTTPS-en keresztül, vagy a Moonfint csak megbízható helyi hálózatokon töltsd be HTTP-n.",
+    "webDiagnosticsMixedContentFix": "Megoldás: szolgáld ki a médiaszerveredet vagy a proxyvégpontodat HTTPS-en keresztül, vagy a BooPlayert csak megbízható helyi hálózatokon töltsd be HTTP-n.",
     "webDiagnosticsNoMixedContentDetected": "A jelenlegi futási beállítások alapján nem észlelhető egyértelmű vegyes tartalmú konfiguráció.",
     "webDiagnosticsCorsChecklist": "CORS-ellenőrzőlista",
     "webDiagnosticsCorsChecklistItem1": "• Engedélyezd a böngésző eredetét (origin) az Access-Control-Allow-Origin fejlécben.",
@@ -7841,7 +7841,7 @@
         }
     },
     "adminMetadataIdentify": "Azonosítás",
-    "detailScreenStyleSubtitle": "A Klasszikus az eredeti, középre igazított Moonfin elrendezés. A Modern egy reszponzív, moziszerű elrendezés. A Kiemelt egy tartalomközpontú elrendezés felugró tartalomkártyákkal. Az Újszerű egy teljesképernyős elrendezés, egymás alá rendezett szekciókkal. A Minimalista csak a borítóképet, lejátszási gombot és epizódlistát tartalmaz.",
+    "detailScreenStyleSubtitle": "A Klasszikus az eredeti, középre igazított BooPlayer elrendezés. A Modern egy reszponzív, moziszerű elrendezés. A Kiemelt egy tartalomközpontú elrendezés felugró tartalomkártyákkal. Az Újszerű egy teljesképernyős elrendezés, egymás alá rendezett szekciókkal. A Minimalista csak a borítóképet, lejátszási gombot és epizódlistát tartalmaz.",
     "@detailScreenStyleSubtitle": {
         "description": "Explanation under the detail screen style setting"
     },
@@ -7878,7 +7878,7 @@
     "adminBlockedTagsHint": "Az ilyen címkékkel rendelkező tartalmak el lesznek rejtve a felhasználó elől.",
     "adminLoginAttemptsHint": "Állítsd 0-ra az alapértelmezetthez, vagy -1-re a kizárás letiltásához.",
     "adminSyncPlayAccess": "SyncPlay-hozzáférés",
-    "recommendationsApplyParentalRatingCapSubtitle": "Korlátozd a „Moonfin ajánlásai” javaslatait a célmédia szülői korhatár-besorolása alapján",
+    "recommendationsApplyParentalRatingCapSubtitle": "Korlátozd a „BooPlayer ajánlásai” javaslatait a célmédia szülői korhatár-besorolása alapján",
     "@recommendationsApplyParentalRatingCapSubtitle": {
         "description": "Explanation under the parental rating cap setting toggle"
     },
@@ -8209,7 +8209,7 @@
     "@impellerRestartTitle": {
         "description": "Title of the dialog shown after changing the rendering engine."
     },
-    "impellerRestartMessage": "A Moonfinnek újra kell indulnia a megjelenítő motor megváltoztatásához. Zárd be most az alkalmazást, majd nyisd meg újra a beállítások érvényesítéséhez.",
+    "impellerRestartMessage": "A BooPlayernek újra kell indulnia a megjelenítő motor megváltoztatásához. Zárd be most az alkalmazást, majd nyisd meg újra a beállítások érvényesítéséhez.",
     "@impellerRestartMessage": {
         "description": "Body of the dialog shown after changing the rendering engine."
     },
@@ -8242,7 +8242,7 @@
     "@adminLibChapterImageResolutionMatchSource": {
         "description": "Chapter image resolution option that matches the source resolution"
     },
-    "recommendationSystemMoonfin": "Moonfin ajánlásai",
+    "recommendationSystemMoonfin": "BooPlayer ajánlásai",
     "@recommendationSystemMoonfin": {
         "description": "Recommendation system option: Moonfin Recommends"
     },
@@ -8276,7 +8276,7 @@
     "@impellerCloseNow": {
         "description": "Button that closes the app so the new rendering engine takes effect on next launch."
     },
-    "recommendationSystemSubtitle": "Használd a Moonfin helyi könyvtárhoz készült ajánlóalgoritmusát, a Jellyfin ajánlóalgoritmusát vagy a TMDb online hasonlósági mutatóit. Megjegyzés: Az online ajánlásokhoz Seerr-integráció szükséges.",
+    "recommendationSystemSubtitle": "Használd a BooPlayer helyi könyvtárhoz készült ajánlóalgoritmusát, a Jellyfin ajánlóalgoritmusát vagy a TMDb online hasonlósági mutatóit. Megjegyzés: Az online ajánlásokhoz Seerr-integráció szükséges.",
     "@recommendationSystemSubtitle": {
         "description": "Explanation under the recommendation system setting"
     },
@@ -8380,7 +8380,7 @@
         }
     },
     "noSubtitlesFound": "Nem találhatók feliratok.",
-    "impellerRenderingSubtitle": "Az Impeller a Flutter modern GPU-megjelenítője a simább animációkért és a kevesebb akadozásért. Néhány TV-boxon és régebbi GPU-n képhibákat vagy fekete videót okozhat; ha ezeket tapasztalod, kapcsold ki. Az Automatikus a legmegfelelőbb alapértelmezést választja ki az eszközödhöz. Indítsd újra a Moonfint a beállítások érvényesítéséhez.",
+    "impellerRenderingSubtitle": "Az Impeller a Flutter modern GPU-megjelenítője a simább animációkért és a kevesebb akadozásért. Néhány TV-boxon és régebbi GPU-n képhibákat vagy fekete videót okozhat; ha ezeket tapasztalod, kapcsold ki. Az Automatikus a legmegfelelőbb alapértelmezést választja ki az eszközödhöz. Indítsd újra a BooPlayert a beállítások érvényesítéséhez.",
     "@impellerRenderingSubtitle": {
         "description": "Explanatory description under the rendering engine setting."
     },
@@ -8543,7 +8543,7 @@
     "@shuffleAllMusic": {
         "description": "Car browse action that shuffles the whole music library"
     },
-    "carSignInPrompt": "Jelentkezz be a Moonfinbe a telefonodon",
+    "carSignInPrompt": "Jelentkezz be a BooPlayerbe a telefonodon",
     "@carSignInPrompt": {
         "description": "Shown in the car when no account is signed in"
     },
@@ -9198,7 +9198,7 @@
     "@interfaceLayout": {
         "description": "Setting to override which UI layout the app uses"
     },
-    "interfaceLayoutSubtitle": "Írd felül az észlelt elrendezést, ha az eszközt a rendszer hibásan ismeri fel. A módosítások érvénybe lépéséhez indítsd újra a Moonfint.",
+    "interfaceLayoutSubtitle": "Írd felül az észlelt elrendezést, ha az eszközt a rendszer hibásan ismeri fel. A módosítások érvénybe lépéséhez indítsd újra a BooPlayert.",
     "@interfaceLayoutSubtitle": {
         "description": "Subtitle for the interface layout setting"
     },
@@ -9582,7 +9582,7 @@
     "@shortcutToggleFullscreen": {
         "description": "F11 and Alt+Enter anywhere, F in the player"
     },
-    "shortcutQuit": "Kilépés a Moonfinből",
+    "shortcutQuit": "Kilépés a BooPlayerből",
     "@shortcutQuit": {
         "description": "What Ctrl+Q does on desktop"
     },
@@ -9988,7 +9988,7 @@
     "@loadingAnimation": {
         "description": "Setting title for custom loading animation"
     },
-    "loadingAnimationDescription": "A Moonfin alkalmazásban használt betöltési animációk testreszabása",
+    "loadingAnimationDescription": "A BooPlayer alkalmazásban használt betöltési animációk testreszabása",
     "@loadingAnimationDescription": {
         "description": "Description for loading animation customization settings"
     },
@@ -11255,7 +11255,7 @@
     "@detailsBackdropFullScreen": {
         "description": "Backdrop Size option that zooms the backdrop to fill the whole details screen"
     },
-    "sinceYouWatchedSourceLocal": "Moonfin ajánlásai",
+    "sinceYouWatchedSourceLocal": "BooPlayer ajánlásai",
     "sinceYouWatchedSourceServer": "Szerver ajánlások",
     "sinceYouWatchedSourceOnline": "TMDb hasonlóság",
     "calendarSettingsView": "Megtekintés",
@@ -11731,7 +11731,7 @@
     "@appIconStarlight": {
         "description": "Name of an app icon with a white logo under a navy night sky with stars"
     },
-    "appIconAndroidCloses": "A Moonfin bezárul az ikonváltáshoz. Nyisd meg újra az új ikonról.",
+    "appIconAndroidCloses": "A BooPlayer bezárul az ikonváltáshoz. Nyisd meg újra az új ikonról.",
     "@appIconAndroidCloses": {
         "description": "Shown on Android before the app icon changes, because Android closes the app to switch its launcher icon"
     },
@@ -11931,7 +11931,7 @@
     "@bookReadingUnavailableTitle": {
         "description": "Title of the dialog shown on Apple TV when the user tries to open a book or comic, which tvOS has no reader for"
     },
-    "bookReadingUnavailableMessage": "Az olvasáshoz nyisd meg a Moonfin alkalmazásban telefonon, táblagépen vagy számítógépen. A hangoskönyvek itt továbbra is lejátszhatók.",
+    "bookReadingUnavailableMessage": "Az olvasáshoz nyisd meg a BooPlayer alkalmazásban telefonon, táblagépen vagy számítógépen. A hangoskönyvek itt továbbra is lejátszhatók.",
     "@bookReadingUnavailableMessage": {
         "description": "Body of the dialog shown on Apple TV when the user tries to open a book or comic"
     },
@@ -12303,7 +12303,7 @@
     "@sdCard": {
         "description": "Download location option for a removable storage volume"
     },
-    "downloadLocationLimitedByAndroid": "Az Android csak a saját mappáiba engedi írni a Moonfint, ezen az eszközön pedig nincs cserélhető tárhely. Kapcsold be fent a „Mentés a Letöltések mappába” opciót, hogy más alkalmazások is elérjék a letöltéseket.",
+    "downloadLocationLimitedByAndroid": "Az Android csak a saját mappáiba engedi írni a BooPlayert, ezen az eszközön pedig nincs cserélhető tárhely. Kapcsold be fent a „Mentés a Letöltések mappába” opciót, hogy más alkalmazások is elérjék a letöltéseket.",
     "@downloadLocationLimitedByAndroid": {
         "description": "Note shown when the only download location Android allows is the default one"
     },
@@ -14800,7 +14800,7 @@
     "displaySinceYouWatchedRows": "„Mivel megnézted” sorok megjelenítése",
     "displaySinceYouWatchedRowsSubtitle": "A „Mivel megnézted” sorok megjelenítése és testreszabása a Főoldal szekcióiban.",
     "sinceYouWatchedSource": "Ajánlások forrása",
-    "sinceYouWatchedSourceDescription": "Válaszd ki az ajánlások forrását (a Moonfin ajánlásai egyéni helyi algoritmussal, a Szerverajánlások a médiaszerveredről, vagy a TMDb hasonlósági adatai. Megjegyzés: az online ajánlásokhoz Seerr-integráció szükséges).",
+    "sinceYouWatchedSourceDescription": "Válaszd ki az ajánlások forrását (a BooPlayer ajánlásai egyéni helyi algoritmussal, a Szerverajánlások a médiaszerveredről, vagy a TMDb hasonlósági adatai. Megjegyzés: az online ajánlásokhoz Seerr-integráció szükséges).",
     "sinceYouWatchedSourceType": "Forrástípus",
     "sinceYouWatchedSourceTypeDescription": "Válaszd ki az ajánlandó elemek típusát",
     "sinceYouWatchedSourceItem": "Forráselem",
@@ -14872,7 +14872,7 @@
     "@hdrToneMapping": {
         "description": "Apple TV and Mac player setting that picks the screen's peak brightness so Moonfin tone maps brighter HDR10 video to it"
     },
-    "hdrToneMappingDescription": "Állítsd be a kijelződ csúcsfényerejére, így az ennél fényesebbre készített HDR10-tartalmakat a kijelző helyett a Moonfin képezi le. tvOS vagy macOS 26 szükséges hozzá. A Dolby Vision és a HDR10+ a megszokott módon játszódik le. Apple TV-n a Dolby Digital Plus alapú Dolby Atmos egyszerű térhangzásként szól.",
+    "hdrToneMappingDescription": "Állítsd be a kijelződ csúcsfényerejére, így az ennél fényesebbre készített HDR10-tartalmakat a kijelző helyett a BooPlayer képezi le. tvOS vagy macOS 26 szükséges hozzá. A Dolby Vision és a HDR10+ a megszokott módon játszódik le. Apple TV-n a Dolby Digital Plus alapú Dolby Atmos egyszerű térhangzásként szól.",
     "@hdrToneMappingDescription": {
         "description": "Description for the HDR tone mapping setting. HDR10, HDR10+, Dolby Vision, Dolby Atmos and Dolby Digital Plus are product names"
     },
@@ -14922,7 +14922,7 @@
     },
     "cadenceTipTitle": "Képkockasebesség illesztésének bekapcsolása",
     "cadenceTipMessage": "Ez a videó nem játszható le gördülékenyen a TV jelenlegi képfrissítési frekvenciáján. Az Apple TV-n nyisd meg a Beállítások > Videó és hang > Tartalomillesztés menüpontot, és kapcsold be a Képkockasebesség illesztése opciót.",
-    "cadenceTipSlowdownHint": "Vagy kapcsold be a Gördülékeny 24 FPS 60 Hz-es TV-n beállítást a Moonfin alkalmazásban a Lejátszás > Minőség és dekódolás alatt.",
+    "cadenceTipSlowdownHint": "Vagy kapcsold be a Gördülékeny 24 FPS 60 Hz-es TV-n beállítást a BooPlayer alkalmazásban a Lejátszás > Minőség és dekódolás alatt.",
     "externalPlayerLiveTvOnly": "Csak Élő TV",
     "@externalPlayerLiveTvOnly": {
         "description": "Setting that limits the external player to Live TV channels"
@@ -15226,7 +15226,7 @@
     "@watchPartyRoomsEmpty": {
         "description": "Empty room list on the Watch Parties screen"
     },
-    "watchPartyPasteHint": "Meghívólink beillesztése is működik itt. Telefonon a link közvetlenül a közös nézésbe nyitja meg a Moonfin alkalmazást.",
+    "watchPartyPasteHint": "Meghívólink beillesztése is működik itt. Telefonon a link közvetlenül a közös nézésbe nyitja meg a BooPlayer alkalmazást.",
     "@watchPartyPasteHint": {
         "description": "Hint under the room code field on the Watch Parties screen"
     },
@@ -15292,7 +15292,7 @@
     "@watchPartyYours": {
         "description": "Title of the lobby and party controls"
     },
-    "watchPartyInviteHint": "Illeszd be bármelyik csevegésbe. Olyan oldalt nyit meg ezen a szerveren, amelyen egy „Megnyitás a Moonfinban” gomb szerepel.",
+    "watchPartyInviteHint": "Illeszd be bármelyik csevegésbe. Olyan oldalt nyit meg ezen a szerveren, amelyen egy „Megnyitás a BooPlayerban” gomb szerepel.",
     "@watchPartyInviteHint": {
         "description": "Hint under Copy invite link in the lobby"
     },
@@ -17392,11 +17392,11 @@
     "@setupMoonbaseTitle": {
         "description": "Row on the last setup wizard step that opens the Moonbase server plugin dialog"
     },
-    "setupMoonbaseHint": "Ingyenes szerverbővítmény, amely még több Moonfin-funkciót tesz elérhetővé",
+    "setupMoonbaseHint": "Ingyenes szerverbővítmény, amely még több BooPlayer-funkciót tesz elérhetővé",
     "@setupMoonbaseHint": {
         "description": "Line under the Moonbase row on the last setup wizard step"
     },
-    "setupMoonbaseIntro": "A Moonbase ingyenes, és a szervereden fut. Segítségével a Moonfin a következőket kapja:",
+    "setupMoonbaseIntro": "A Moonbase ingyenes, és a szervereden fut. Segítségével a BooPlayer a következőket kapja:",
     "@setupMoonbaseIntro": {
         "description": "First line of the Moonbase dialog, followed by a list of features"
     },
@@ -17567,7 +17567,7 @@
             }
         }
     },
-    "autoDownloadTranscodedForegroundNote": "Az átkódolt minőségek csak akkor töltődnek le, amikor a Moonfin nyitva van. Az eredeti minőség a háttérben is letöltődik.",
+    "autoDownloadTranscodedForegroundNote": "Az átkódolt minőségek csak akkor töltődnek le, amikor a BooPlayer nyitva van. Az eredeti minőség a háttérben is letöltődik.",
     "@autoDownloadTranscodedForegroundNote": {
         "description": "Shown under transcoded options when choosing the quality of an auto-download subscription"
     },
@@ -17575,7 +17575,7 @@
     "@autoDownloadTranscodedRunningNote": {
         "description": "Shown under a running transcoded download that a subscription queued"
     },
-    "autoDownloadForegroundOnly": "Csak akkor töltődik le, ha a Moonfin nyitva van",
+    "autoDownloadForegroundOnly": "Csak akkor töltődik le, ha a BooPlayer nyitva van",
     "@autoDownloadForegroundOnly": {
         "description": "Short note next to a followed series in a transcoded quality"
     },
@@ -17609,7 +17609,7 @@
     "@smartDownloadsEnable": {
         "description": "Switch that swaps a watched downloaded episode for the next episodes of the series"
     },
-    "smartDownloadsEnableDescription": "Amikor befejezel egy epizódot bármelyik eszközön, a Moonfin letölti a következőket. Az így letöltött epizódok megtekintés után törlődnek.",
+    "smartDownloadsEnableDescription": "Amikor befejezel egy epizódot bármelyik eszközön, a BooPlayer letölti a következőket. Az így letöltött epizódok megtekintés után törlődnek.",
     "@smartDownloadsEnableDescription": {
         "description": "Explains the smart downloads switch, including that watched episodes are deleted"
     },
@@ -17707,15 +17707,15 @@
     "@autoDownloadBackgroundRefresh": {
         "description": "Setting that lets the system wake the app to check for new episodes"
     },
-    "autoDownloadBackgroundRefreshSubtitle": "A rendszer időszakosan ellenőrizheti az új epizódokat, amíg a Moonfin zárva van",
+    "autoDownloadBackgroundRefreshSubtitle": "A rendszer időszakosan ellenőrizheti az új epizódokat, amíg a BooPlayer zárva van",
     "@autoDownloadBackgroundRefreshSubtitle": {
         "description": "Explains the background refresh setting"
     },
-    "autoDownloadBackgroundRefreshDenied": "Az Alkalmazásfrissítés a háttérben le van tiltva a Moonfin számára. Engedélyezd az iOS Beállításokban.",
+    "autoDownloadBackgroundRefreshDenied": "Az Alkalmazásfrissítés a háttérben le van tiltva a BooPlayer számára. Engedélyezd az iOS Beállításokban.",
     "@autoDownloadBackgroundRefreshDenied": {
         "description": "Shown when iOS forbids background refresh for the app"
     },
-    "autoDownloadBackgroundRestrictedAndroid": "A háttérbeli használat korlátozva van a Moonfin számára az Android Beállításokban.",
+    "autoDownloadBackgroundRestrictedAndroid": "A háttérbeli használat korlátozva van a BooPlayer számára az Android Beállításokban.",
     "@autoDownloadBackgroundRestrictedAndroid": {
         "description": "Shown when Android restricts the app from running in the background"
     },
@@ -17981,7 +17981,7 @@
     "@topShelf": {
         "description": "Apple TV settings label for what the tvOS home screen shows above the Moonfin icon. Top Shelf is Apple's name for that area"
     },
-    "topShelfDescription": "Ezt jeleníti meg az Apple TV főképernyője a Moonfin ikonja felett, amikor ki van jelölve. Ez a beállítás ezen az eszközön marad.",
+    "topShelfDescription": "Ezt jeleníti meg az Apple TV főképernyője a BooPlayer ikonja felett, amikor ki van jelölve. Ez a beállítás ezen az eszközön marad.",
     "@topShelfDescription": {
         "description": "Apple TV settings subtitle for the Top Shelf option"
     },
@@ -17989,7 +17989,7 @@
     "@topShelfLatestMedia": {
         "description": "Top Shelf option that shows a carousel of the newest items from the home screen's Latest rows"
     },
-    "topShelfAppBanner": "Moonfin-banner",
+    "topShelfAppBanner": "BooPlayer-banner",
     "@topShelfAppBanner": {
         "description": "Top Shelf option that shows only the static Moonfin logo banner, nothing from the library"
     },
@@ -19092,7 +19092,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Ez a cím a következő szerver Jellyfin-kompatibilis szolgáltatása: {serverName}. A Moonfin közvetlenül is csatlakozhat a Silo-szerverhez ezen a címen ({address}), a Silo saját funkcióival.",
+    "siloNativeOfferMessage": "Ez a cím a következő szerver Jellyfin-kompatibilis szolgáltatása: {serverName}. A BooPlayer közvetlenül is csatlakozhat a Silo-szerverhez ezen a címen ({address}), a Silo saját funkcióival.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19112,11 +19112,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Ehhez a Silo-szerverhez a Moonfin újabb verziója szükséges. A használathoz frissítsd a Moonfin alkalmazást.",
+    "siloAppUpdateRequired": "Ehhez a Silo-szerverhez a BooPlayer újabb verziója szükséges. A használathoz frissítsd a BooPlayer alkalmazást.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Ez a Silo-szerver túl régi a Moonfin jelenlegi verziójához. A használathoz frissítsd a Silo-szervert.",
+    "siloServerUpdateRequired": "Ez a Silo-szerver túl régi a BooPlayer jelenlegi verziójához. A használathoz frissítsd a Silo-szervert.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19168,7 +19168,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "A lejátszáshoz ezen a Silo-szerveren a Moonfin újabb verziója szükséges.",
+    "siloPlaybackUpdateRequired": "A lejátszáshoz ezen a Silo-szerveren a BooPlayer újabb verziója szükséges.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -19286,7 +19286,7 @@
     "@rommLinked": {
         "description": "Shown when the user's RomM account is linked and the server sent no user name"
     },
-    "rommUnlinkNote": "A szétkapcsolás után a Moonfin nem használja tovább a RomM-kulcsodat. A kulcs megmarad a RomM-fiókodban, amíg el nem távolítod onnan az API-tokenek közül.",
+    "rommUnlinkNote": "A szétkapcsolás után a BooPlayer nem használja tovább a RomM-kulcsodat. A kulcs megmarad a RomM-fiókodban, amíg el nem távolítod onnan az API-tokenek közül.",
     "@rommUnlinkNote": {
         "description": "Explains what Unlink does on the RomM account screen"
     },
@@ -19302,7 +19302,7 @@
     "@rommLinkDenied": {
         "description": "Error when the user declined the RomM link request"
     },
-    "rommUnreachable": "A Moonfin nem érte el a RomM-szervert. Próbáld újra egy pillanat múlva.",
+    "rommUnreachable": "A BooPlayer nem érte el a RomM-szervert. Próbáld újra egy pillanat múlva.",
     "@rommUnreachable": {
         "description": "Error when the server couldn't reach RomM while linking"
     },
@@ -19827,7 +19827,7 @@
     "@calendarProblemAdminsOnly": {
         "description": "Calendar message when the server admin keeps the calendar to admins"
     },
-    "calendarProblemNeedsSeerr": "A naptár betöltéséhez egy rendszergazdának be kell jelentkeznie a Seerrbe a Moonfinban.",
+    "calendarProblemNeedsSeerr": "A naptár betöltéséhez egy rendszergazdának be kell jelentkeznie a Seerrbe a BooPlayerban.",
     "@calendarProblemNeedsSeerr": {
         "description": "Calendar message when the server can't reach Sonarr and Radarr yet"
     },
@@ -20431,11 +20431,11 @@
     "@remoteMediaNotificationSubtitle": {
         "description": "Subtitle for the remote playback notification toggle in General settings on Android mobile"
     },
-    "remoteActivityWatching": "Megtekintés a Moonfinban",
+    "remoteActivityWatching": "Megtekintés a BooPlayerban",
     "@remoteActivityWatching": {
         "description": "Line in the Android media notification that mirrors a video another device on the same account is playing. Moonfin is the app name"
     },
-    "remoteActivityListening": "Hallgatás a Moonfinban",
+    "remoteActivityListening": "Hallgatás a BooPlayerban",
     "@remoteActivityListening": {
         "description": "Line in the Android media notification that mirrors music or an audiobook another device on the same account is playing. Moonfin is the app name"
     },
@@ -21713,5 +21713,70 @@
     "seerrStatusPilot": "Pilot",
     "@seerrStatusPilot": {
         "description": "Series status filter in the Seerr browse dialog. Only a pilot episode was made."
+    },
+    "seerrReleasedDecade": "Évtized: {year}",
+    "@seerrReleasedDecade": {
+        "description": "Release window filter in the Seerr browse dialog. A decade named by its first year, such as 2010s.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrReleasedBefore": "{year} előtt",
+    "@seerrReleasedBefore": {
+        "description": "Release window filter in the Seerr browse dialog. Everything released before this year.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrMinimumValue": "{value}+",
+    "@seerrMinimumValue": {
+        "description": "Minimum rating and minimum votes filters in the Seerr browse dialog. This number or more, such as 7+ or 500+.",
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrRuntimeUnder": "{duration} alatt",
+    "@seerrRuntimeUnder": {
+        "description": "Runtime filter in the Seerr browse dialog. Shorter than a duration such as 30m.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeBetween": "{from} és {to} között",
+    "@seerrRuntimeBetween": {
+        "description": "Runtime filter in the Seerr browse dialog. Between two durations, such as 30m to 1h.",
+        "placeholders": {
+            "from": {
+                "type": "String"
+            },
+            "to": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeOver": "{duration} felett",
+    "@seerrRuntimeOver": {
+        "description": "Runtime filter in the Seerr browse dialog. Longer than a duration such as 2h.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "settingsHide": "Beállítások elrejtése",
+    "@settingsHide": {
+        "description": "Button that clears the settings away so the live preview fills the screen"
+    },
+    "settingsShow": "Beállítások megjelenítése",
+    "@settingsShow": {
+        "description": "Button that brings the settings back over the live preview"
     }
 }

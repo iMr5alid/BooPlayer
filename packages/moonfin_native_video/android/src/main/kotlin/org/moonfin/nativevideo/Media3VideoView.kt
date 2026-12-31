@@ -130,6 +130,7 @@ import org.moonfin.nativevideo.subtitle.SidecarSourceFactory
 import org.moonfin.nativevideo.subtitle.SecondarySubtitleOverlay
 import org.moonfin.nativevideo.subtitle.SourceTree
 import org.moonfin.nativevideo.subtitle.SubtitleBox
+import org.moonfin.nativevideo.subtitle.ArabicSubtitleFace
 import org.moonfin.nativevideo.subtitle.SubtitleEdgeSpan
 import org.moonfin.nativevideo.subtitle.SupAwareSubtitleParserFactory
 import org.moonfin.nativevideo.subtitle.TextStreamOffsetMediaSource
@@ -139,6 +140,7 @@ import org.moonfin.nativevideo.subtitle.declaredSubtitleFrom
 import org.moonfin.nativevideo.subtitle.declaredSubtitlesFrom
 import org.moonfin.nativevideo.subtitle.externalFormatIdMatches
 import org.moonfin.nativevideo.subtitle.joinStackedCues
+import org.moonfin.nativevideo.subtitle.withArabicFace
 import org.moonfin.nativevideo.subtitle.overriddenTrackOrdinal
 import org.moonfin.nativevideo.subtitle.primaryCueWithoutDefaultMargin
 import org.moonfin.nativevideo.subtitle.setEdgedCues
@@ -920,6 +922,7 @@ class Media3VideoView(
         }
     private var displayModeSwitchRetriesForCurrentSource = 0
     private var decoderReclaimRetriesForCurrentSource = 0
+    private val damagedVideo = DamagedVideoPolicy()
 
     private fun newVideoView(): View =
         if (useSurfaceView) {
@@ -1408,7 +1411,9 @@ class Media3VideoView(
             }?.let { it.group.getFormat(it.trackIndex) }
             val stacked = joinStackedCues(cueGroup.cues.map {
                 primaryCueWithoutDefaultMargin(it, format)
-            }).map { it.withEdges(subtitleEdgeSpan) }
+            }).map {
+                it.withArabicFace(ArabicSubtitleFace.get(context)).withEdges(subtitleEdgeSpan)
+            }
             if (::secondarySubtitleOverlay.isInitialized) {
                 secondarySubtitleOverlay.updatePrimaryCues(stacked)
             } else {
@@ -1574,13 +1579,15 @@ class Media3VideoView(
             // retried with IEC disabled (raw/decode return) before anything
             // condemns the session to stereo. The downmix retry stays last and
             // handles 7.1 PCM that the device can't open as an 8-channel
-            // AudioTrack.
+            // AudioTrack. A damaged stretch of the film matches none of those,
+            // and is jumped over before the server is asked for a transcode.
             val nativeRetryTriggered = retryPlaybackOnDisplayModeSwitchErrorIfNeeded(error) ||
                 retryPlaybackOnReclaimedDecoderIfNeeded(error) ||
                 retryAudioWithoutOffloadIfNeeded(error) ||
                 retryAudioWithoutTunnelingIfNeeded(error) ||
                 retryAudioWithoutIecIfNeeded(error) ||
-                retryAudioWithStereoDownmixIfNeeded(error)
+                retryAudioWithStereoDownmixIfNeeded(error) ||
+                skipDamagedVideoIfNeeded(error)
             if (nativeRetryTriggered) {
                 Media3Bridge.emitEvent(
                     mapOf(
@@ -1714,6 +1721,7 @@ class Media3VideoView(
 
         override fun onRenderedFirstFrame() {
             rateSession.sourceToken?.let(videoDecoderStartupFailure::onRenderedFirstFrame)
+            damagedVideo.onRenderedFirstFrame()
             Media3Bridge.emitEvent(
                 mapOf(
                     "event" to "firstFrameRendered",
@@ -3830,6 +3838,7 @@ class Media3VideoView(
         videoDecoderStartupFailure.beginSource(frameTiming.generationToken)
         displayModeSwitchRetriesForCurrentSource = 0
         decoderReclaimRetriesForCurrentSource = 0
+        damagedVideo.beginSource()
         cancelResumeWedgeCheck()
         pausedWhileReady = false
 
@@ -5829,9 +5838,10 @@ class Media3VideoView(
         // borrow the next source's token when it eventually creates an extractor.
         val observations = streamObservationCallbacks()
         // Also lets go of the last source's ring when this one has none.
-        val bufferAhead = bufferAheadFactory(mediaItem)
+        val film = filmDataSourceFactory(mediaItem.localConfiguration?.uri)
+        val bufferAhead = bufferAheadFactory(mediaItem, film)
         if (!usesObservedHlsSource(mediaItem)) {
-            val upstream = bufferAhead ?: bootDataSourceFactory
+            val upstream = bufferAhead ?: film
             val uri = mediaItem.localConfiguration?.uri
             val factory = DefaultMediaSourceFactory(
                 uri?.let { StartupPrefetch.wrap(it, upstream) } ?: upstream,
@@ -5855,9 +5865,25 @@ class Media3VideoView(
         return if (sidecars.isEmpty()) content else MergingMediaSource(content, *sidecars.toTypedArray())
     }
 
+    /**
+     * Reads a direct-played film from a server out on the internet over several
+     * connections. Anything the server makes as it goes has to stay one request,
+     * since asking twice would start the work twice, and a phone short of memory
+     * can't spare what the pieces hold.
+     */
+    private fun filmDataSourceFactory(uri: Uri?): DataSource.Factory =
+        if (uri != null && !isLowRamDevice && !currentIsPreview &&
+            Runtime.getRuntime().maxMemory() >= 8L * ParallelRangeSource.MEMORY_BYTES &&
+            StartupPrefetch.keyFor(uri) != null && ParallelRangeSource.isRemoteHost(uri.host)
+        ) {
+            ParallelRangeSource(bootDataSourceFactory)
+        } else {
+            bootDataSourceFactory
+        }
+
     // Only a file streamed whole gets the ring. A download is already on disk
     // and an adaptive stream loads in segments.
-    private fun bufferAheadFactory(mediaItem: MediaItem): DataSource.Factory? {
+    private fun bufferAheadFactory(mediaItem: MediaItem, film: DataSource.Factory): DataSource.Factory? {
         val local = mediaItem.localConfiguration
         val uri = local?.uri?.takeIf {
             it.scheme?.startsWith("http") == true &&
@@ -5875,7 +5901,7 @@ class Media3VideoView(
             dir.listFiles()?.forEach { it.delete() }
         }
         return BufferAheadSource(
-            bootDataSourceFactory,
+            film,
             dir,
             uri,
             bufferAheadSeconds,
@@ -6658,6 +6684,23 @@ class Media3VideoView(
         if (currentUrl == null) return false
         decoderReclaimRetriesForCurrentSource++
         prepareCurrentSource(player.currentPosition.coerceAtLeast(0L), player.playWhenReady)
+        return true
+    }
+
+    private fun skipDamagedVideoIfNeeded(error: PlaybackException): Boolean {
+        val uri = currentUrl?.let(::parseUri) ?: return false
+        val local = uri.scheme == null || uri.scheme == "file" || uri.scheme == "content"
+        val next = damagedVideo.nextStartMs(
+            isVideoDamage = DamagedVideoPolicy.isVideoDamage(error),
+            // A transcode is the server's to skip through, and a file still
+            // being recorded can look broken at its end without being so.
+            isWholeFile = (local || StartupPrefetch.keyFor(uri) != null) &&
+                !currentIsLive && !currentIsPreview && !currentIsGrowingRecording && isPlayerLive(),
+            positionMs = player.currentPosition,
+            bufferedMs = player.bufferedPosition,
+            durationMs = player.duration,
+        ) ?: return false
+        prepareCurrentSource(next, player.playWhenReady)
         return true
     }
 

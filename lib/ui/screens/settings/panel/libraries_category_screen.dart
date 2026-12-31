@@ -50,20 +50,22 @@ class _LibrariesCategoryScreen extends StatelessWidget {
                   ),
                 ),
               ),
-              SwitchPreferenceTile(
-                preference: UserPreferences.showBookDiscoverTab,
-                title: l10n.showBookDiscoverTab,
-                subtitle: l10n.showBookDiscoverTabDescription,
-                icon: Icons.explore,
-                onChanged: _pushPersonalizationSync,
-              ),
-              SwitchPreferenceTile(
-                preference: UserPreferences.bookFoldersAsSeries,
-                title: l10n.bookFoldersAsSeries,
-                subtitle: l10n.bookFoldersAsSeriesDescription,
-                icon: Icons.book,
-                onChanged: _pushPersonalizationSync,
-              ),
+              if (AppScope.current.books) ...[
+                SwitchPreferenceTile(
+                  preference: UserPreferences.showBookDiscoverTab,
+                  title: l10n.showBookDiscoverTab,
+                  subtitle: l10n.showBookDiscoverTabDescription,
+                  icon: Icons.explore,
+                  onChanged: _pushPersonalizationSync,
+                ),
+                SwitchPreferenceTile(
+                  preference: UserPreferences.bookFoldersAsSeries,
+                  title: l10n.bookFoldersAsSeries,
+                  subtitle: l10n.bookFoldersAsSeriesDescription,
+                  icon: Icons.book,
+                  onChanged: _pushPersonalizationSync,
+                ),
+              ],
             ],
           ),
           _SectionHeader(l10n.libraryView),
@@ -84,7 +86,8 @@ class _LibrariesCategoryScreen extends StatelessWidget {
                 },
                 onChanged: _pushPersonalizationSync,
               ),
-              EnumPreferenceTile<BookLibraryStyle>(
+              if (AppScope.current.books)
+                EnumPreferenceTile<BookLibraryStyle>(
                 key: const ValueKey('pref_book_library_style'),
                 preference: UserPreferences.bookLibraryStyle,
                 title: l10n.bookLibraryStyle,

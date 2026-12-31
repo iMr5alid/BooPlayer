@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../data/models/aggregated_item.dart';
 import '../../data/models/media_bar_slide_item.dart';
@@ -408,16 +409,12 @@ class _SingleRating extends StatelessWidget {
       spacing: tvPx(8),
       children: [
         if (source == 'stars' || source == 'personal')
-          Text(
-            '\u2605',
-            style: TextStyle(
-              color: source == 'personal'
-                  ? AppColorScheme.accent
-                  : const Color(0xFFFFC107),
-              fontSize: tvPx(28),
-              height: 1,
-              shadows: shadows,
-            ),
+          _RatingStar(
+            color: source == 'personal'
+                ? AppColorScheme.accent
+                : const Color(0xFFFFC107),
+            size: tvPx(28),
+            shadows: shadows,
           )
         else
           _RatingIcon(source: source, value: value, height: tvPx(28)),
@@ -486,18 +483,14 @@ class _SingleRating extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             if (source == 'stars' || source == 'personal') ...[
-              Text(
-                '\u2605',
-                style: TextStyle(
-                  // The viewer's own star wears the accent so it never reads
-                  // as another community score.
-                  color: source == 'personal'
-                      ? AppColorScheme.accent
-                      : const Color(0xFFFFC107),
-                  fontSize: starSize,
-                  height: 1,
-                  shadows: _textShadows,
-                ),
+              _RatingStar(
+                // The viewer's own star wears the accent so it never reads
+                // as another community score.
+                color: source == 'personal'
+                    ? AppColorScheme.accent
+                    : const Color(0xFFFFC107),
+                size: starSize,
+                shadows: _textShadows,
               ),
               const SizedBox(width: 4),
             ] else ...[
@@ -552,6 +545,29 @@ class _SingleRating extends StatelessWidget {
     );
     return ClipRRect(borderRadius: AppRadius.circular(4), child: badge);
   }
+}
+
+/// The star before a score. This app's own font has no star letter, so its
+/// interface draws the icon and leaves nothing to a fallback font.
+class _RatingStar extends StatelessWidget {
+  final Color color;
+  final double size;
+  final List<Shadow>? shadows;
+
+  const _RatingStar({required this.color, required this.size, this.shadows});
+
+  @override
+  Widget build(BuildContext context) => AppScope.current.ownInterface
+      ? Icon(Icons.star_rounded, color: color, size: size, shadows: shadows)
+      : Text(
+          '\u2605',
+          style: TextStyle(
+            color: color,
+            fontSize: size,
+            height: 1,
+            shadows: shadows,
+          ),
+        );
 }
 
 class _RatingIcon extends StatelessWidget {

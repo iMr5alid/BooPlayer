@@ -404,6 +404,9 @@ enum VisualThemeId {
   neonPulse,
   glass,
   eightbitHero,
+
+  /// This app's own look.
+  amber,
 }
 
 /// Selectable structural style for the media detail screen.
@@ -423,6 +426,9 @@ enum VisualThemeId {
 /// a glass window over a blurred copy of its art, with tabs under its buttons.
 /// [marquee] puts every part of the page behind a tab ringed with bulbs, over
 /// the title and a ticket-shaped Play button.
+/// [amber] is this app's own page: the poster fills the top of a phone and
+/// melts into its own blurred colors, with the logo, a progress-filled Play
+/// pill and five glass buttons over them.
 /// Stored per server and user.
 enum DetailScreenStyle {
   classic,
@@ -434,7 +440,8 @@ enum DetailScreenStyle {
   premiere,
   quickLook,
   frost,
-  marquee;
+  marquee,
+  amber;
 }
 
 /// How an item's original title is shown when it differs from its localized

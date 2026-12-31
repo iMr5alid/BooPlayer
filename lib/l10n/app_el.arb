@@ -82,7 +82,7 @@
     "@selectServer": {
         "description": "Button to navigate back to server selection"
     },
-    "appVersionFooter": "Moonfin έκδοση {version}",
+    "appVersionFooter": "BooPlayer έκδοση {version}",
     "@appVersionFooter": {
         "description": "App version shown in footer",
         "placeholders": {
@@ -156,7 +156,7 @@
     "@secureStorageUnavailable": {
         "description": "Dialog title when system keyring is inaccessible"
     },
-    "secureStorageUnavailableMessage": "Ο Moonfin δεν μπόρεσε να αποκτήσει πρόσβαση στο μπρελόκ του συστήματός σας. Η σύνδεση μπορεί να συνεχιστεί, αλλά η ασφαλής αποθήκευση διακριτικών ενδέχεται να μην είναι διαθέσιμη μέχρι να ξεκλειδωθεί το μπρελόκ.",
+    "secureStorageUnavailableMessage": "Ο BooPlayer δεν μπόρεσε να αποκτήσει πρόσβαση στο μπρελόκ του συστήματός σας. Η σύνδεση μπορεί να συνεχιστεί, αλλά η ασφαλής αποθήκευση διακριτικών ενδέχεται να μην είναι διαθέσιμη μέχρι να ξεκλειδωθεί το μπρελόκ.",
     "@secureStorageUnavailableMessage": {
         "description": "Explanation when secure storage is not available"
     },
@@ -249,7 +249,7 @@
             }
         }
     },
-    "exitApp": "Έξοδος από Moonfin;",
+    "exitApp": "Έξοδος από BooPlayer;",
     "@exitApp": {
         "description": "Title of exit confirmation dialog"
     },
@@ -1037,7 +1037,7 @@
     "@read": {
         "description": "Action button label to start reading a book"
     },
-    "resumeFrom": "Βιογραφικό από {position}",
+    "resumeFrom": "Συνέχεια από {position}",
     "@resumeFrom": {
         "description": "Action button label showing resume position",
         "placeholders": {
@@ -3040,7 +3040,7 @@
             }
         }
     },
-    "resumeAndSkip": "Βιογραφικό & Παράλειψη",
+    "resumeAndSkip": "Συνέχεια & Παράλειψη",
     "@resumeAndSkip": {
         "description": "Section title for resume and skip settings"
     },
@@ -3080,7 +3080,7 @@
     "@customMpvConfPath": {
         "description": "Setting for custom mpv.conf path"
     },
-    "notSetMpvConf": "Δεν έχει οριστεί. Το Moonfin θα δοκιμάσει ένα προεπιλεγμένο mpv.conf στους φακέλους εφαρμογής/δεδομένων.",
+    "notSetMpvConf": "Δεν έχει οριστεί. Το BooPlayer θα δοκιμάσει ένα προεπιλεγμένο mpv.conf στους φακέλους εφαρμογής/δεδομένων.",
     "@notSetMpvConf": {
         "description": "Description when no custom mpv.conf is set"
     },
@@ -3475,7 +3475,7 @@
     "@libraryVisibility": {
         "description": "Section title for library visibility"
     },
-    "libraryVisibilityDescription": "Εναλλαγή ορατότητας αρχικής σελίδας ανά βιβλιοθήκη. Επανεκκινήστε το Moonfin για να τεθούν σε ισχύ οι αλλαγές.",
+    "libraryVisibilityDescription": "Εναλλαγή ορατότητας αρχικής σελίδας ανά βιβλιοθήκη. Επανεκκινήστε το BooPlayer για να τεθούν σε ισχύ οι αλλαγές.",
     "@libraryVisibilityDescription": {
         "description": "Explanation shown on the library visibility settings screen"
     },
@@ -4252,7 +4252,7 @@
     "@cancelRequest": {
         "description": "Button/dialog title to cancel a media request"
     },
-    "playInMoonfin": "Αναπαραγωγή στο Moonfin",
+    "playInMoonfin": "Αναπαραγωγή στο BooPlayer",
     "@playInMoonfin": {
         "description": "Button to play available media in Moonfin"
     },
@@ -4306,7 +4306,7 @@
     "@keep": {
         "description": "Button to keep/dismiss a cancel dialog"
     },
-    "itemNotFoundInLibrary": "Το αντικείμενο δεν βρέθηκε στη βιβλιοθήκη σας Moonfin",
+    "itemNotFoundInLibrary": "Το αντικείμενο δεν βρέθηκε στη βιβλιοθήκη σας BooPlayer",
     "@itemNotFoundInLibrary": {
         "description": "Snackbar when Seerr item cannot be found in Jellyfin"
     },
@@ -4357,7 +4357,7 @@
     "@submitRequest": {
         "description": "Button to finalize a media request"
     },
-    "allSeasons": "Όλες τις εποχές",
+    "allSeasons": "Όλοι οι κύκλοι",
     "@allSeasons": {
         "description": "Checkbox label for selecting all seasons"
     },
@@ -4610,7 +4610,7 @@
         }
     },
     "adminServerRebootInProgress": "Επανεκκίνηση διακομιστή σε εξέλιξη",
-    "adminServerRebootMessage": "Επανεκκίνηση διακομιστή σε εξέλιξη, κάντε επανεκκίνηση Moonfin",
+    "adminServerRebootMessage": "Επανεκκίνηση διακομιστή σε εξέλιξη, κάντε επανεκκίνηση BooPlayer",
     "adminActiveSessions": "Ενεργές συνεδρίες",
     "adminSessionsLoadFailed": "Αποτυχία φόρτωσης συνεδριών",
     "adminNoActiveSessions": "Δεν υπάρχουν ενεργές συνεδρίες",
@@ -6498,7 +6498,7 @@
     "settingsShowGenresButtonInNavigation": "Εμφάνιση του κουμπιού ειδών στη γραμμή πλοήγησης",
     "settingsShowFavoritesButtonInNavigation": "Εμφάνιση του κουμπιού αγαπημένων στη γραμμή πλοήγησης",
     "settingsShowLibrariesButtonInNavigation": "Εμφάνιση του κουμπιού βιβλιοθήκες στη γραμμή πλοήγησης",
-    "settingsLibraryVisibilitySubtitle": "Εναλλαγή ορατότητας αρχικής σελίδας ανά βιβλιοθήκη. Επανεκκινήστε το Moonfin για να τεθούν σε ισχύ οι αλλαγές.",
+    "settingsLibraryVisibilitySubtitle": "Εναλλαγή ορατότητας αρχικής σελίδας ανά βιβλιοθήκη. Επανεκκινήστε το BooPlayer για να τεθούν σε ισχύ οι αλλαγές.",
     "settingsMediaBarAndLocalPreviews": "Γραμμή πολυμέσων και τοπικές προεπισκοπήσεις",
     "settingsVisualOverlays": "Οπτικές επικαλύψεις",
     "settingsSeasonalSurprise": "Εποχιακή Έκπληξη",
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Άδειες",
     "settingsOpenSourceLicenseNotices": "Ειδοποιήσεις άδειας ανοιχτού κώδικα",
     "settingsPrivacyPolicy": "Πολιτική Απορρήτου",
-    "settingsPrivacyPolicySubtitle": "Πώς χειρίζεται ο Moonfin τα δεδομένα σας",
+    "settingsPrivacyPolicySubtitle": "Πώς χειρίζεται ο BooPlayer τα δεδομένα σας",
     "settingsCheckForUpdates": "Ελέγξτε για Ενημερώσεις",
-    "settingsCheckForUpdatesSubtitle": "Ελέγξτε για την πιο πρόσφατη έκδοση Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Ελέγξτε για την πιο πρόσφατη έκδοση BooPlayer",
     "settingsPoweredByFlutter": "Με την υποστήριξη του Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# ειδοποίηση άδειας} other {# ειδοποιήσεις άδειας}}",
     "@settingsLicenseNoticesCount": {
@@ -6649,7 +6649,7 @@
     "@desktopUiScale": {
         "description": "Setting for desktop UI scale"
     },
-    "nextUpDisplay": "Επόμενη Επόμενη Εμφάνιση",
+    "nextUpDisplay": "Εμφάνιση επόμενου επεισοδίου",
     "@nextUpDisplay": {
         "description": "Setting for next up behavior"
     },
@@ -7057,12 +7057,12 @@
     "preferSdhSubtitles": "Προτιμήστε υπότιτλους SDH",
     "preferSdhSubtitlesSubtitle": "Δώστε προτεραιότητα στα κομμάτια υποτίτλων SDH/CC κατά την αυτόματη επιλογή.",
     "webDiagnostics": "Διαγνωστικά Web",
-    "webDiagnosticsTitle": "Moonfin Διαγνωστικά Ιστού",
+    "webDiagnosticsTitle": "BooPlayer Διαγνωστικά Ιστού",
     "webDiagnosticsIntro": "Χρησιμοποιήστε αυτήν τη σελίδα για να διαγνώσετε προβλήματα συνδεσιμότητας του προγράμματος περιήγησης (CORS, μικτό περιεχόμενο και ρυθμίσεις εντοπισμού).",
     "webDiagnosticsDetectedMixedContentFailure": "Εντοπίστηκε αποτυχία μικτού περιεχομένου",
     "webDiagnosticsDetectedCorsPreflightFailure": "Εντοπίστηκε αποτυχία CORS/Προκαταρκτικής πτήσης",
-    "webDiagnosticsMixedContentFailureBody": "Ο Moonfin εντόπισε μια σελίδα HTTPS που προσπαθεί να καλέσει μια διεύθυνση URL διακομιστή HTTP. Τα προγράμματα περιήγησης αποκλείουν αυτό το αίτημα πριν φτάσει στον διακομιστή σας.",
-    "webDiagnosticsCorsFailureBody": "Ο Moonfin εντόπισε μια αποτυχία αιτήματος σε επίπεδο προγράμματος περιήγησης που συνήθως προκαλείται από έλλειψη κεφαλίδων CORS ή προκαταρκτικής πτήσης στον διακομιστή πολυμέσων.",
+    "webDiagnosticsMixedContentFailureBody": "Ο BooPlayer εντόπισε μια σελίδα HTTPS που προσπαθεί να καλέσει μια διεύθυνση URL διακομιστή HTTP. Τα προγράμματα περιήγησης αποκλείουν αυτό το αίτημα πριν φτάσει στον διακομιστή σας.",
+    "webDiagnosticsCorsFailureBody": "Ο BooPlayer εντόπισε μια αποτυχία αιτήματος σε επίπεδο προγράμματος περιήγησης που συνήθως προκαλείται από έλλειψη κεφαλίδων CORS ή προκαταρκτικής πτήσης στον διακομιστή πολυμέσων.",
     "webDiagnosticsTargetUrl": "Διεύθυνση URL στόχου: {url}",
     "@webDiagnosticsTargetUrl": {
         "description": "Target URL shown in diagnostics summary",
@@ -7092,7 +7092,7 @@
     "notConfigured": "δεν έχει ρυθμιστεί",
     "webDiagnosticsMixedContent": "Μικτό Περιεχόμενο",
     "webDiagnosticsMixedContentDetected": "Αυτή η σελίδα φορτώνεται μέσω HTTPS, αλλά μία ή περισσότερες διαμορφωμένες διευθύνσεις URL είναι HTTP. Τα προγράμματα περιήγησης εμποδίζουν τις σελίδες HTTPS να καλούν HTTP API.",
-    "webDiagnosticsMixedContentFix": "Διόρθωση: εξυπηρετήστε τον διακομιστή πολυμέσων ή το τελικό σημείο του διακομιστή μεσολάβησης μέσω HTTPS ή φορτώστε το Moonfin μέσω HTTP μόνο σε αξιόπιστα τοπικά δίκτυα.",
+    "webDiagnosticsMixedContentFix": "Διόρθωση: εξυπηρετήστε τον διακομιστή πολυμέσων ή το τελικό σημείο του διακομιστή μεσολάβησης μέσω HTTPS ή φορτώστε το BooPlayer μέσω HTTP μόνο σε αξιόπιστα τοπικά δίκτυα.",
     "webDiagnosticsNoMixedContentDetected": "Δεν εντοπίστηκε προφανής διαμόρφωση μικτού περιεχομένου από τις τρέχουσες ρυθμίσεις χρόνου εκτέλεσης.",
     "webDiagnosticsCorsChecklist": "Λίστα ελέγχου CORS",
     "webDiagnosticsCorsChecklistItem1": "• Να επιτρέπεται η προέλευση του προγράμματος περιήγησης στο Access-Control-Allow-Origin.",
@@ -7288,7 +7288,7 @@
     "@detailScreenStyle": {
         "description": "Label for the media detail screen layout style setting"
     },
-    "detailScreenStyleSubtitle": "Το Κλασικό είναι η αρχική, κεντραρισμένη διάταξη του Moonfin. Το Μοντέρνο είναι μια προσαρμοστική, κινηματογραφική διάταξη.",
+    "detailScreenStyleSubtitle": "Το Κλασικό είναι η αρχική, κεντραρισμένη διάταξη του BooPlayer. Το Μοντέρνο είναι μια προσαρμοστική, κινηματογραφική διάταξη.",
     "@detailScreenStyleSubtitle": {
         "description": "Explanation under the detail screen style setting"
     },
@@ -7320,11 +7320,11 @@
     "@recommendationSystem": {
         "description": "Label for the Recommendation System setting"
     },
-    "recommendationSystemSubtitle": "Χρησιμοποιήστε τον αλγόριθμο τοπικής βιβλιοθήκης «Προτάσεις Moonfin» ή τις διαδικτυακές μετρήσεις ομοιότητας του TMDb. Σημείωση: οι διαδικτυακές προτάσεις απαιτούν ενσωμάτωση με το Seerr.",
+    "recommendationSystemSubtitle": "Χρησιμοποιήστε τον αλγόριθμο τοπικής βιβλιοθήκης «Προτάσεις BooPlayer» ή τις διαδικτυακές μετρήσεις ομοιότητας του TMDb. Σημείωση: οι διαδικτυακές προτάσεις απαιτούν ενσωμάτωση με το Seerr.",
     "@recommendationSystemSubtitle": {
         "description": "Explanation under the recommendation system setting"
     },
-    "recommendationSystemMoonfin": "Προτάσεις Moonfin",
+    "recommendationSystemMoonfin": "Προτάσεις BooPlayer",
     "@recommendationSystemMoonfin": {
         "description": "Recommendation system option: Moonfin Recommends"
     },
@@ -7336,7 +7336,7 @@
     "@recommendationsApplyParentalRatingCap": {
         "description": "Label for the toggle that controls whether similar suggestions are capped by target media parental rating"
     },
-    "recommendationsApplyParentalRatingCapSubtitle": "Περιορισμός των προτάσεων του Moonfin με βάση τη γονική διαβάθμιση του επιλεγμένου περιεχομένου",
+    "recommendationsApplyParentalRatingCapSubtitle": "Περιορισμός των προτάσεων του BooPlayer με βάση τη γονική διαβάθμιση του επιλεγμένου περιεχομένου",
     "@recommendationsApplyParentalRatingCapSubtitle": {
         "description": "Explanation under the parental rating cap setting toggle"
     },
@@ -7557,7 +7557,7 @@
     "@shuffleAllMusic": {
         "description": "Car browse action that shuffles the whole music library"
     },
-    "carSignInPrompt": "Συνδεθείτε στο Moonfin από το τηλέφωνό σας",
+    "carSignInPrompt": "Συνδεθείτε στο BooPlayer από το τηλέφωνό σας",
     "@carSignInPrompt": {
         "description": "Shown in the car when no account is signed in"
     },
@@ -8897,7 +8897,7 @@
     "@impellerRendering": {
         "description": "Title of the setting that selects the Flutter rendering engine (Impeller vs. legacy)."
     },
-    "impellerRenderingSubtitle": "Το Impeller είναι ο σύγχρονος επεξεργαστής απόδοσης GPU του Flutter, για πιο ομαλά κινούμενα γραφικά και λιγότερα κολλήματα. Σε ορισμένα TV box και παλαιότερες GPU μπορεί να προκαλέσει προβλήματα εμφάνισης ή μαύρο βίντεο· απενεργοποιήστε το αν παρατηρήσετε κάτι τέτοιο. Το Αυτόματο επιλέγει την καλύτερη προεπιλογή για τη συσκευή σας. Επανεκκινήστε το Moonfin για να εφαρμοστεί.",
+    "impellerRenderingSubtitle": "Το Impeller είναι ο σύγχρονος επεξεργαστής απόδοσης GPU του Flutter, για πιο ομαλά κινούμενα γραφικά και λιγότερα κολλήματα. Σε ορισμένα TV box και παλαιότερες GPU μπορεί να προκαλέσει προβλήματα εμφάνισης ή μαύρο βίντεο· απενεργοποιήστε το αν παρατηρήσετε κάτι τέτοιο. Το Αυτόματο επιλέγει την καλύτερη προεπιλογή για τη συσκευή σας. Επανεκκινήστε το BooPlayer για να εφαρμοστεί.",
     "@impellerRenderingSubtitle": {
         "description": "Explanatory description under the rendering engine setting."
     },
@@ -8908,7 +8908,7 @@
     "@impellerRestartTitle": {
         "description": "Title of the dialog shown after changing the rendering engine."
     },
-    "impellerRestartMessage": "Το Moonfin πρέπει να επανεκκινήσει για να αλλάξει η μηχανή απόδοσης. Κλείστε την εφαρμογή τώρα και ανοίξτε την ξανά για να εφαρμοστεί.",
+    "impellerRestartMessage": "Το BooPlayer πρέπει να επανεκκινήσει για να αλλάξει η μηχανή απόδοσης. Κλείστε την εφαρμογή τώρα και ανοίξτε την ξανά για να εφαρμοστεί.",
     "@impellerRestartMessage": {
         "description": "Body of the dialog shown after changing the rendering engine."
     },
@@ -9640,7 +9640,7 @@
     "@keyboardStyleGlass": {
         "description": "Keyboard style option: a frosted glass panel with larger keys"
     },
-    "sinceYouWatchedSourceLocal": "Προτάσεις Moonfin",
+    "sinceYouWatchedSourceLocal": "Προτάσεις BooPlayer",
     "sinceYouWatchedSourceOnline": "Ομοιότητα TMDb",
     "calendarSettingsView": "Θέα",
     "@calendarSettingsView": {
@@ -10282,7 +10282,7 @@
     "@appIconStarlight": {
         "description": "Name of an app icon with a white logo under a navy night sky with stars"
     },
-    "appIconAndroidCloses": "Το Moonfin θα κλείσει για να αλλάξει το εικονίδιό του. Ανοίξτε το ξανά από το νέο εικονίδιο.",
+    "appIconAndroidCloses": "Το BooPlayer θα κλείσει για να αλλάξει το εικονίδιό του. Ανοίξτε το ξανά από το νέο εικονίδιο.",
     "@appIconAndroidCloses": {
         "description": "Shown on Android before the app icon changes, because Android closes the app to switch its launcher icon"
     },
@@ -10290,7 +10290,7 @@
     "@interfaceLayout": {
         "description": "Setting to override which UI layout the app uses"
     },
-    "interfaceLayoutSubtitle": "Παρακάμψτε τη διάταξη που εντοπίστηκε αν η συσκευή δεν αναγνωρίζεται σωστά. Επανεκκινήστε το Moonfin για να εφαρμοστούν οι αλλαγές.",
+    "interfaceLayoutSubtitle": "Παρακάμψτε τη διάταξη που εντοπίστηκε αν η συσκευή δεν αναγνωρίζεται σωστά. Επανεκκινήστε το BooPlayer για να εφαρμοστούν οι αλλαγές.",
     "@interfaceLayoutSubtitle": {
         "description": "Subtitle for the interface layout setting"
     },
@@ -10856,7 +10856,7 @@
     "@shortcutToggleFullscreen": {
         "description": "F11 and Alt+Enter anywhere, F in the player"
     },
-    "shortcutQuit": "Έξοδος από το Moonfin",
+    "shortcutQuit": "Έξοδος από το BooPlayer",
     "@shortcutQuit": {
         "description": "What Ctrl+Q does on desktop"
     },
@@ -10992,7 +10992,7 @@
     "@bookReadingUnavailableTitle": {
         "description": "Title of the dialog shown on Apple TV when the user tries to open a book or comic, which tvOS has no reader for"
     },
-    "bookReadingUnavailableMessage": "Ανοίξτε το στο Moonfin σε τηλέφωνο, tablet ή υπολογιστή για να το διαβάσετε. Τα ηχητικά βιβλία εξακολουθούν να αναπαράγονται εδώ.",
+    "bookReadingUnavailableMessage": "Ανοίξτε το στο BooPlayer σε τηλέφωνο, tablet ή υπολογιστή για να το διαβάσετε. Τα ηχητικά βιβλία εξακολουθούν να αναπαράγονται εδώ.",
     "@bookReadingUnavailableMessage": {
         "description": "Body of the dialog shown on Apple TV when the user tries to open a book or comic"
     },
@@ -11290,7 +11290,7 @@
     "@loadingAnimation": {
         "description": "Setting title for custom loading animation"
     },
-    "loadingAnimationDescription": "Προσαρμόστε τα εφέ φόρτωσης που χρησιμοποιούνται σε όλο το Moonfin",
+    "loadingAnimationDescription": "Προσαρμόστε τα εφέ φόρτωσης που χρησιμοποιούνται σε όλο το BooPlayer",
     "@loadingAnimationDescription": {
         "description": "Description for loading animation customization settings"
     },
@@ -12153,7 +12153,7 @@
     "@sdCard": {
         "description": "Download location option for a removable storage volume"
     },
-    "downloadLocationLimitedByAndroid": "Το Android επιτρέπει στο Moonfin να γράφει μόνο στους φακέλους που του ανήκουν και αυτή η συσκευή δεν διαθέτει αφαιρούμενο αποθηκευτικό χώρο. Ενεργοποιήστε την επιλογή «Αποθήκευση στον φάκελο Λήψεις» παραπάνω για να αποθηκεύετε τις λήψεις σε σημείο προσβάσιμο από άλλες εφαρμογές.",
+    "downloadLocationLimitedByAndroid": "Το Android επιτρέπει στο BooPlayer να γράφει μόνο στους φακέλους που του ανήκουν και αυτή η συσκευή δεν διαθέτει αφαιρούμενο αποθηκευτικό χώρο. Ενεργοποιήστε την επιλογή «Αποθήκευση στον φάκελο Λήψεις» παραπάνω για να αποθηκεύετε τις λήψεις σε σημείο προσβάσιμο από άλλες εφαρμογές.",
     "@downloadLocationLimitedByAndroid": {
         "description": "Note shown when the only download location Android allows is the default one"
     },
@@ -14604,7 +14604,7 @@
     "displaySinceYouWatchedRows": "Εμφάνιση γραμμών «Επειδή παρακολουθήσατε»",
     "displaySinceYouWatchedRowsSubtitle": "Εμφάνιση και προσαρμογή των γραμμών «Επειδή παρακολουθήσατε» στις ενότητες της Αρχικής.",
     "sinceYouWatchedSource": "Πηγή προτάσεων",
-    "sinceYouWatchedSourceDescription": "Επιλέξτε πηγή προτάσεων (προσαρμοσμένος τοπικός αλγόριθμος «Προτάσεις Moonfin», «Προτάσεις διακομιστή» από τον διακομιστή πολυμέσων σας ή μετρικές ομοιότητας του TMDb. Σημείωση: Οι διαδικτυακές προτάσεις απαιτούν ενσωμάτωση με το Seerr).",
+    "sinceYouWatchedSourceDescription": "Επιλέξτε πηγή προτάσεων (προσαρμοσμένος τοπικός αλγόριθμος «Προτάσεις BooPlayer», «Προτάσεις διακομιστή» από τον διακομιστή πολυμέσων σας ή μετρικές ομοιότητας του TMDb. Σημείωση: Οι διαδικτυακές προτάσεις απαιτούν ενσωμάτωση με το Seerr).",
     "sinceYouWatchedSourceServer": "Προτάσεις διακομιστή",
     "sinceYouWatchedSourceType": "Τύπος πηγής",
     "sinceYouWatchedSourceTypeDescription": "Επιλέξτε τύπο στοιχείων για προτάσεις",
@@ -14679,7 +14679,7 @@
     "@hdrToneMapping": {
         "description": "Apple TV and Mac player setting that picks the screen's peak brightness so Moonfin tone maps brighter HDR10 video to it"
     },
-    "hdrToneMappingDescription": "Ορίστε αυτή την τιμή στη μέγιστη φωτεινότητα της οθόνης σας, ώστε οι τίτλοι HDR10 με υψηλότερη φωτεινότητα να προσαρμόζονται μέσω χαρτογράφησης τόνων από το Moonfin αντί από την οθόνη. Απαιτεί tvOS ή macOS 26. Τα Dolby Vision και HDR10+ αναπαράγονται κανονικά. Στο Apple TV, ο ήχος Dolby Atmos σε Dolby Digital Plus αναπαράγεται ως απλός ήχος surround.",
+    "hdrToneMappingDescription": "Ορίστε αυτή την τιμή στη μέγιστη φωτεινότητα της οθόνης σας, ώστε οι τίτλοι HDR10 με υψηλότερη φωτεινότητα να προσαρμόζονται μέσω χαρτογράφησης τόνων από το BooPlayer αντί από την οθόνη. Απαιτεί tvOS ή macOS 26. Τα Dolby Vision και HDR10+ αναπαράγονται κανονικά. Στο Apple TV, ο ήχος Dolby Atmos σε Dolby Digital Plus αναπαράγεται ως απλός ήχος surround.",
     "@hdrToneMappingDescription": {
         "description": "Description for the HDR tone mapping setting. HDR10, HDR10+, Dolby Vision, Dolby Atmos and Dolby Digital Plus are product names"
     },
@@ -14729,7 +14729,7 @@
     },
     "cadenceTipTitle": "Ενεργοποίηση αντιστοίχισης ρυθμού καρέ",
     "cadenceTipMessage": "Αυτό το βίντεο δεν μπορεί να αναπαραχθεί ομαλά με τον τρέχοντα ρυθμό ανανέωσης της τηλεόρασής σας. Στο Apple TV σας, ανοίξτε Ρυθμίσεις > Βίντεο και ήχος > Αντιστοίχιση περιεχομένου και ενεργοποιήστε την Αντιστοίχιση ρυθμού καρέ.",
-    "cadenceTipSlowdownHint": "Ή ενεργοποιήστε το «Ομαλά 24 fps» σε τηλεόραση 60 Hz στο Moonfin, στην ενότητα Αναπαραγωγή > Ποιότητα και αποκωδικοποίηση.",
+    "cadenceTipSlowdownHint": "Ή ενεργοποιήστε το «Ομαλά 24 fps» σε τηλεόραση 60 Hz στο BooPlayer, στην ενότητα Αναπαραγωγή > Ποιότητα και αποκωδικοποίηση.",
     "externalPlayerLiveTvOnly": "Μόνο ζωντανή τηλεόραση",
     "@externalPlayerLiveTvOnly": {
         "description": "Setting that limits the external player to Live TV channels"
@@ -15033,7 +15033,7 @@
     "@watchPartyRoomsEmpty": {
         "description": "Empty room list on the Watch Parties screen"
     },
-    "watchPartyPasteHint": "Μπορείτε επίσης να επικολλήσετε εδώ έναν σύνδεσμο πρόσκλησης. Σε κινητό, ο σύνδεσμος ανοίγει το Moonfin απευθείας στην ομαδική προβολή.",
+    "watchPartyPasteHint": "Μπορείτε επίσης να επικολλήσετε εδώ έναν σύνδεσμο πρόσκλησης. Σε κινητό, ο σύνδεσμος ανοίγει το BooPlayer απευθείας στην ομαδική προβολή.",
     "@watchPartyPasteHint": {
         "description": "Hint under the room code field on the Watch Parties screen"
     },
@@ -15099,7 +15099,7 @@
     "@watchPartyYours": {
         "description": "Title of the lobby and party controls"
     },
-    "watchPartyInviteHint": "Επικολλήστε τον σε οποιαδήποτε συνομιλία. Ανοίγει μια σελίδα σε αυτόν τον διακομιστή με κουμπί «Άνοιγμα στο Moonfin».",
+    "watchPartyInviteHint": "Επικολλήστε τον σε οποιαδήποτε συνομιλία. Ανοίγει μια σελίδα σε αυτόν τον διακομιστή με κουμπί «Άνοιγμα στο BooPlayer».",
     "@watchPartyInviteHint": {
         "description": "Hint under Copy invite link in the lobby"
     },
@@ -17283,11 +17283,11 @@
     "@setupMoonbaseTitle": {
         "description": "Row on the last setup wizard step that opens the Moonbase server plugin dialog"
     },
-    "setupMoonbaseHint": "Δωρεάν πρόσθετο διακομιστή που ξεκλειδώνει περισσότερες δυνατότητες του Moonfin",
+    "setupMoonbaseHint": "Δωρεάν πρόσθετο διακομιστή που ξεκλειδώνει περισσότερες δυνατότητες του BooPlayer",
     "@setupMoonbaseHint": {
         "description": "Line under the Moonbase row on the last setup wizard step"
     },
-    "setupMoonbaseIntro": "Το Moonbase είναι δωρεάν και εκτελείται στον διακομιστή σας. Με αυτό, το Moonfin αποκτά:",
+    "setupMoonbaseIntro": "Το Moonbase είναι δωρεάν και εκτελείται στον διακομιστή σας. Με αυτό, το BooPlayer αποκτά:",
     "@setupMoonbaseIntro": {
         "description": "First line of the Moonbase dialog, followed by a list of features"
     },
@@ -17458,7 +17458,7 @@
             }
         }
     },
-    "autoDownloadTranscodedForegroundNote": "Οι μετακωδικοποιημένες ποιότητες λαμβάνονται μόνο όσο το Moonfin είναι ανοιχτό. Η αρχική ποιότητα λαμβάνεται και στο παρασκήνιο.",
+    "autoDownloadTranscodedForegroundNote": "Οι μετακωδικοποιημένες ποιότητες λαμβάνονται μόνο όσο το BooPlayer είναι ανοιχτό. Η αρχική ποιότητα λαμβάνεται και στο παρασκήνιο.",
     "@autoDownloadTranscodedForegroundNote": {
         "description": "Shown under transcoded options when choosing the quality of an auto-download subscription"
     },
@@ -17466,7 +17466,7 @@
     "@autoDownloadTranscodedRunningNote": {
         "description": "Shown under a running transcoded download that a subscription queued"
     },
-    "autoDownloadForegroundOnly": "Λήψη μόνο όσο το Moonfin είναι ανοιχτό",
+    "autoDownloadForegroundOnly": "Λήψη μόνο όσο το BooPlayer είναι ανοιχτό",
     "@autoDownloadForegroundOnly": {
         "description": "Short note next to a followed series in a transcoded quality"
     },
@@ -17500,7 +17500,7 @@
     "@smartDownloadsEnable": {
         "description": "Switch that swaps a watched downloaded episode for the next episodes of the series"
     },
-    "smartDownloadsEnableDescription": "Όταν ολοκληρώνετε ένα επεισόδιο σε οποιαδήποτε συσκευή, το Moonfin λαμβάνει τα επόμενα. Τα επεισόδια που λαμβάνει διαγράφονται μόλις προβληθούν.",
+    "smartDownloadsEnableDescription": "Όταν ολοκληρώνετε ένα επεισόδιο σε οποιαδήποτε συσκευή, το BooPlayer λαμβάνει τα επόμενα. Τα επεισόδια που λαμβάνει διαγράφονται μόλις προβληθούν.",
     "@smartDownloadsEnableDescription": {
         "description": "Explains the smart downloads switch, including that watched episodes are deleted"
     },
@@ -17598,15 +17598,15 @@
     "@autoDownloadBackgroundRefresh": {
         "description": "Setting that lets the system wake the app to check for new episodes"
     },
-    "autoDownloadBackgroundRefreshSubtitle": "Να επιτρέπεται στο σύστημα να ελέγχει περιοδικά για νέα επεισόδια όσο το Moonfin είναι κλειστό",
+    "autoDownloadBackgroundRefreshSubtitle": "Να επιτρέπεται στο σύστημα να ελέγχει περιοδικά για νέα επεισόδια όσο το BooPlayer είναι κλειστό",
     "@autoDownloadBackgroundRefreshSubtitle": {
         "description": "Explains the background refresh setting"
     },
-    "autoDownloadBackgroundRefreshDenied": "Η ανανέωση εφαρμογών στο παρασκήνιο είναι απενεργοποιημένη για το Moonfin. Ενεργοποιήστε την στις Ρυθμίσεις του iOS.",
+    "autoDownloadBackgroundRefreshDenied": "Η ανανέωση εφαρμογών στο παρασκήνιο είναι απενεργοποιημένη για το BooPlayer. Ενεργοποιήστε την στις Ρυθμίσεις του iOS.",
     "@autoDownloadBackgroundRefreshDenied": {
         "description": "Shown when iOS forbids background refresh for the app"
     },
-    "autoDownloadBackgroundRestrictedAndroid": "Η χρήση στο παρασκήνιο είναι περιορισμένη για το Moonfin στις Ρυθμίσεις του Android.",
+    "autoDownloadBackgroundRestrictedAndroid": "Η χρήση στο παρασκήνιο είναι περιορισμένη για το BooPlayer στις Ρυθμίσεις του Android.",
     "@autoDownloadBackgroundRestrictedAndroid": {
         "description": "Shown when Android restricts the app from running in the background"
     },
@@ -17880,7 +17880,7 @@
     "@topShelf": {
         "description": "Apple TV settings label for what the tvOS home screen shows above the Moonfin icon. Top Shelf is Apple's name for that area"
     },
-    "topShelfDescription": "Τι εμφανίζει η αρχική οθόνη του Apple TV πάνω από το εικονίδιο του Moonfin όταν είναι επιλεγμένο. Αυτή η ρύθμιση παραμένει σε αυτή τη συσκευή.",
+    "topShelfDescription": "Τι εμφανίζει η αρχική οθόνη του Apple TV πάνω από το εικονίδιο του BooPlayer όταν είναι επιλεγμένο. Αυτή η ρύθμιση παραμένει σε αυτή τη συσκευή.",
     "@topShelfDescription": {
         "description": "Apple TV settings subtitle for the Top Shelf option"
     },
@@ -17888,7 +17888,7 @@
     "@topShelfLatestMedia": {
         "description": "Top Shelf option that shows a carousel of the newest items from the home screen's Latest rows"
     },
-    "topShelfAppBanner": "Μπάνερ Moonfin",
+    "topShelfAppBanner": "Μπάνερ BooPlayer",
     "@topShelfAppBanner": {
         "description": "Top Shelf option that shows only the static Moonfin logo banner, nothing from the library"
     },
@@ -19031,7 +19031,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Αυτή η διεύθυνση είναι η υπηρεσία του {serverName} συμβατή με Jellyfin. Το Moonfin μπορεί να συνδεθεί απευθείας στο Silo στη διεύθυνση {address}, με τις λειτουργίες του ίδιου του Silo.",
+    "siloNativeOfferMessage": "Αυτή η διεύθυνση είναι η υπηρεσία του {serverName} συμβατή με Jellyfin. Το BooPlayer μπορεί να συνδεθεί απευθείας στο Silo στη διεύθυνση {address}, με τις λειτουργίες του ίδιου του Silo.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19051,11 +19051,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Αυτός ο διακομιστής Silo απαιτεί νεότερη έκδοση του Moonfin. Ενημερώστε το Moonfin για να τον χρησιμοποιήσετε.",
+    "siloAppUpdateRequired": "Αυτός ο διακομιστής Silo απαιτεί νεότερη έκδοση του BooPlayer. Ενημερώστε το BooPlayer για να τον χρησιμοποιήσετε.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Αυτός ο διακομιστής Silo είναι πολύ παλιός για αυτή την έκδοση του Moonfin. Ενημερώστε το Silo για να τον χρησιμοποιήσετε.",
+    "siloServerUpdateRequired": "Αυτός ο διακομιστής Silo είναι πολύ παλιός για αυτή την έκδοση του BooPlayer. Ενημερώστε το Silo για να τον χρησιμοποιήσετε.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19107,7 +19107,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Αυτός ο διακομιστής Silo χρειάζεται νεότερη έκδοση του Moonfin για αναπαραγωγή.",
+    "siloPlaybackUpdateRequired": "Αυτός ο διακομιστής Silo χρειάζεται νεότερη έκδοση του BooPlayer για αναπαραγωγή.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -19229,7 +19229,7 @@
     "@rommLinked": {
         "description": "Shown when the user's RomM account is linked and the server sent no user name"
     },
-    "rommUnlinkNote": "Με την αποσύνδεση, το Moonfin σταματά να χρησιμοποιεί το κλειδί σας για το RomM. Το κλειδί παραμένει στο RomM μέχρι να το αφαιρέσετε από τα διακριτικά API σας εκεί.",
+    "rommUnlinkNote": "Με την αποσύνδεση, το BooPlayer σταματά να χρησιμοποιεί το κλειδί σας για το RomM. Το κλειδί παραμένει στο RomM μέχρι να το αφαιρέσετε από τα διακριτικά API σας εκεί.",
     "@rommUnlinkNote": {
         "description": "Explains what Unlink does on the RomM account screen"
     },
@@ -19245,7 +19245,7 @@
     "@rommLinkDenied": {
         "description": "Error when the user declined the RomM link request"
     },
-    "rommUnreachable": "Το Moonfin δεν μπόρεσε να επικοινωνήσει με το RomM. Δοκιμάστε ξανά σε λίγο.",
+    "rommUnreachable": "Το BooPlayer δεν μπόρεσε να επικοινωνήσει με το RomM. Δοκιμάστε ξανά σε λίγο.",
     "@rommUnreachable": {
         "description": "Error when the server couldn't reach RomM while linking"
     },
@@ -19770,7 +19770,7 @@
     "@calendarProblemAdminsOnly": {
         "description": "Calendar message when the server admin keeps the calendar to admins"
     },
-    "calendarProblemNeedsSeerr": "Ένας διαχειριστής πρέπει να συνδεθεί στο Seerr μέσω του Moonfin για να φορτώσει το ημερολόγιο.",
+    "calendarProblemNeedsSeerr": "Ένας διαχειριστής πρέπει να συνδεθεί στο Seerr μέσω του BooPlayer για να φορτώσει το ημερολόγιο.",
     "@calendarProblemNeedsSeerr": {
         "description": "Calendar message when the server can't reach Sonarr and Radarr yet"
     },
@@ -20378,11 +20378,11 @@
     "@remoteMediaNotificationSubtitle": {
         "description": "Subtitle for the remote playback notification toggle in General settings on Android mobile"
     },
-    "remoteActivityWatching": "Παρακολουθείτε στο Moonfin",
+    "remoteActivityWatching": "Παρακολουθείτε στο BooPlayer",
     "@remoteActivityWatching": {
         "description": "Line in the Android media notification that mirrors a video another device on the same account is playing. Moonfin is the app name"
     },
-    "remoteActivityListening": "Ακούτε στο Moonfin",
+    "remoteActivityListening": "Ακούτε στο BooPlayer",
     "@remoteActivityListening": {
         "description": "Line in the Android media notification that mirrors music or an audiobook another device on the same account is playing. Moonfin is the app name"
     },
@@ -21708,5 +21708,70 @@
     "seerrStatusPilot": "Πιλοτικό",
     "@seerrStatusPilot": {
         "description": "Series status filter in the Seerr browse dialog. Only a pilot episode was made."
+    },
+    "seerrReleasedDecade": "Δεκαετία {year}",
+    "@seerrReleasedDecade": {
+        "description": "Release window filter in the Seerr browse dialog. A decade named by its first year, such as 2010s.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrReleasedBefore": "Πριν από το {year}",
+    "@seerrReleasedBefore": {
+        "description": "Release window filter in the Seerr browse dialog. Everything released before this year.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrMinimumValue": "{value}+",
+    "@seerrMinimumValue": {
+        "description": "Minimum rating and minimum votes filters in the Seerr browse dialog. This number or more, such as 7+ or 500+.",
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrRuntimeUnder": "Κάτω από {duration}",
+    "@seerrRuntimeUnder": {
+        "description": "Runtime filter in the Seerr browse dialog. Shorter than a duration such as 30m.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeBetween": "{from} έως {to}",
+    "@seerrRuntimeBetween": {
+        "description": "Runtime filter in the Seerr browse dialog. Between two durations, such as 30m to 1h.",
+        "placeholders": {
+            "from": {
+                "type": "String"
+            },
+            "to": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeOver": "Πάνω από {duration}",
+    "@seerrRuntimeOver": {
+        "description": "Runtime filter in the Seerr browse dialog. Longer than a duration such as 2h.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "settingsHide": "Απόκρυψη ρυθμίσεων",
+    "@settingsHide": {
+        "description": "Button that clears the settings away so the live preview fills the screen"
+    },
+    "settingsShow": "Εμφάνιση ρυθμίσεων",
+    "@settingsShow": {
+        "description": "Button that brings the settings back over the live preview"
     }
 }

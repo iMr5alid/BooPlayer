@@ -82,7 +82,7 @@
     "@selectServer": {
         "description": "Button to navigate back to server selection"
     },
-    "appVersionFooter": "Moonfin različica {version}",
+    "appVersionFooter": "BooPlayer različica {version}",
     "@appVersionFooter": {
         "description": "App version shown in footer",
         "placeholders": {
@@ -156,7 +156,7 @@
     "@secureStorageUnavailable": {
         "description": "Dialog title when system keyring is inaccessible"
     },
-    "secureStorageUnavailableMessage": "Moonfin ni mogel dostopati do vašega sistemskega obeska za ključe. Prijava se lahko nadaljuje, vendar varno shranjevanje žetonov morda ne bo na voljo, dokler se obesek za ključe ne odklene.",
+    "secureStorageUnavailableMessage": "BooPlayer ni mogel dostopati do vašega sistemskega obeska za ključe. Prijava se lahko nadaljuje, vendar varno shranjevanje žetonov morda ne bo na voljo, dokler se obesek za ključe ne odklene.",
     "@secureStorageUnavailableMessage": {
         "description": "Explanation when secure storage is not available"
     },
@@ -168,7 +168,7 @@
     "@settingsAppearanceTheme": {
         "description": "Title for the theme selection screen and theme settings entry"
     },
-    "settingsAppearanceThemeSubtitle": "Preklapljajte med Moonfin in Neon Pulse brez ponovnega zagona aplikacije",
+    "settingsAppearanceThemeSubtitle": "Preklapljajte med BooPlayer in Neon Pulse brez ponovnega zagona aplikacije",
     "@settingsAppearanceThemeSubtitle": {
         "description": "Subtitle for the theme selection screen and theme settings entry"
     },
@@ -249,7 +249,7 @@
             }
         }
     },
-    "exitApp": "Želite zapustiti Moonfin?",
+    "exitApp": "Želite zapustiti BooPlayer?",
     "@exitApp": {
         "description": "Title of exit confirmation dialog"
     },
@@ -3080,7 +3080,7 @@
     "@customMpvConfPath": {
         "description": "Setting for custom mpv.conf path"
     },
-    "notSetMpvConf": "Ni nastavljeno. Moonfin bo poskusil privzeti mpv.conf v mapah app/data.",
+    "notSetMpvConf": "Ni nastavljeno. BooPlayer bo poskusil privzeti mpv.conf v mapah app/data.",
     "@notSetMpvConf": {
         "description": "Description when no custom mpv.conf is set"
     },
@@ -3475,7 +3475,7 @@
     "@libraryVisibility": {
         "description": "Section title for library visibility"
     },
-    "libraryVisibilityDescription": "Preklopi vidnost domače strani na knjižnico. Znova zaženite Moonfin, da spremembe začnejo veljati.",
+    "libraryVisibilityDescription": "Preklopi vidnost domače strani na knjižnico. Znova zaženite BooPlayer, da spremembe začnejo veljati.",
     "@libraryVisibilityDescription": {
         "description": "Explanation shown on the library visibility settings screen"
     },
@@ -4252,7 +4252,7 @@
     "@cancelRequest": {
         "description": "Button/dialog title to cancel a media request"
     },
-    "playInMoonfin": "Igrajte v Moonfin",
+    "playInMoonfin": "Igrajte v BooPlayer",
     "@playInMoonfin": {
         "description": "Button to play available media in Moonfin"
     },
@@ -4306,7 +4306,7 @@
     "@keep": {
         "description": "Button to keep/dismiss a cancel dialog"
     },
-    "itemNotFoundInLibrary": "Predmeta ni bilo mogoče najti v vaši knjižnici Moonfin",
+    "itemNotFoundInLibrary": "Predmeta ni bilo mogoče najti v vaši knjižnici BooPlayer",
     "@itemNotFoundInLibrary": {
         "description": "Snackbar when Seerr item cannot be found in Jellyfin"
     },
@@ -4610,7 +4610,7 @@
         }
     },
     "adminServerRebootInProgress": "Poteka ponovni zagon strežnika",
-    "adminServerRebootMessage": "Poteka ponovni zagon strežnika, znova zaženite Moonfin",
+    "adminServerRebootMessage": "Poteka ponovni zagon strežnika, znova zaženite BooPlayer",
     "adminActiveSessions": "Aktivne seje",
     "adminSessionsLoadFailed": "Nalaganje sej ni uspelo",
     "adminNoActiveSessions": "Ni aktivnih sej",
@@ -6498,7 +6498,7 @@
     "settingsShowGenresButtonInNavigation": "Pokaži gumb zvrsti v navigacijski vrstici",
     "settingsShowFavoritesButtonInNavigation": "Pokažite gumb priljubljenih v navigacijski vrstici",
     "settingsShowLibrariesButtonInNavigation": "Prikažite gumb za knjižnice v navigacijski vrstici",
-    "settingsLibraryVisibilitySubtitle": "Preklopi vidnost domače strani na knjižnico. Znova zaženite Moonfin, da spremembe začnejo veljati.",
+    "settingsLibraryVisibilitySubtitle": "Preklopi vidnost domače strani na knjižnico. Znova zaženite BooPlayer, da spremembe začnejo veljati.",
     "settingsMediaBarAndLocalPreviews": "Medijska vrstica in lokalni predogledi",
     "settingsVisualOverlays": "Vizualne prekrivke",
     "settingsSeasonalSurprise": "Sezonsko presenečenje",
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Licence",
     "settingsOpenSourceLicenseNotices": "Obvestila o odprtokodnih licencah",
     "settingsPrivacyPolicy": "Politika zasebnosti",
-    "settingsPrivacyPolicySubtitle": "Kako Moonfin ravna z vašimi podatki",
+    "settingsPrivacyPolicySubtitle": "Kako BooPlayer ravna z vašimi podatki",
     "settingsCheckForUpdates": "Preverite posodobitve",
-    "settingsCheckForUpdatesSubtitle": "Preverite najnovejšo izdajo Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Preverite najnovejšo izdajo BooPlayer",
     "settingsPoweredByFlutter": "Poganja Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# licenčno obvestilo} two {# licenčni obvestili} few {# licenčna obvestila} other {# licenčnih obvestil}}",
     "@settingsLicenseNoticesCount": {
@@ -7057,12 +7057,12 @@
     "preferSdhSubtitles": "Prednostno uporabi podnapise SDH",
     "preferSdhSubtitlesSubtitle": "Pri samodejni izbiri daj prednost sledem podnapisov SDH/CC.",
     "webDiagnostics": "Spletna diagnostika",
-    "webDiagnosticsTitle": "Spletna diagnostika Moonfin",
+    "webDiagnosticsTitle": "Spletna diagnostika BooPlayer",
     "webDiagnosticsIntro": "Na tej strani lahko diagnosticirate težave s povezljivostjo v brskalniku (CORS, mešana vsebina in nastavitve odkrivanja).",
     "webDiagnosticsDetectedMixedContentFailure": "Zaznana napaka zaradi mešane vsebine",
     "webDiagnosticsDetectedCorsPreflightFailure": "Zaznana napaka CORS/preflight",
-    "webDiagnosticsMixedContentFailureBody": "Moonfin je zaznal, da stran HTTPS poskuša klicati URL strežnika prek HTTP. Brskalniki to zahtevo blokirajo, preden doseže vaš strežnik.",
-    "webDiagnosticsCorsFailureBody": "Moonfin je zaznal napako zahteve na ravni brskalnika, ki jo običajno povzročijo manjkajoče glave CORS ali preflight na predstavnostnem strežniku.",
+    "webDiagnosticsMixedContentFailureBody": "BooPlayer je zaznal, da stran HTTPS poskuša klicati URL strežnika prek HTTP. Brskalniki to zahtevo blokirajo, preden doseže vaš strežnik.",
+    "webDiagnosticsCorsFailureBody": "BooPlayer je zaznal napako zahteve na ravni brskalnika, ki jo običajno povzročijo manjkajoče glave CORS ali preflight na predstavnostnem strežniku.",
     "webDiagnosticsTargetUrl": "Ciljni URL: {url}",
     "@webDiagnosticsTargetUrl": {
         "description": "Target URL shown in diagnostics summary",
@@ -7092,7 +7092,7 @@
     "notConfigured": "ni nastavljeno",
     "webDiagnosticsMixedContent": "Mešana vsebina",
     "webDiagnosticsMixedContentDetected": "Ta stran je naložena prek HTTPS, vendar en ali več nastavljenih URL-jev uporablja HTTP. Brskalniki stranem HTTPS preprečujejo klice na vmesnike API prek HTTP.",
-    "webDiagnosticsMixedContentFix": "Rešitev: predstavnostni strežnik ali posredniško končno točko ponudite prek HTTPS ali pa Moonfin nalagajte prek HTTP samo v zaupanja vrednih lokalnih omrežjih.",
+    "webDiagnosticsMixedContentFix": "Rešitev: predstavnostni strežnik ali posredniško končno točko ponudite prek HTTPS ali pa BooPlayer nalagajte prek HTTP samo v zaupanja vrednih lokalnih omrežjih.",
     "webDiagnosticsNoMixedContentDetected": "V trenutnih nastavitvah izvajanja ni zaznane očitne konfiguracije z mešano vsebino.",
     "webDiagnosticsCorsChecklist": "Kontrolni seznam CORS",
     "webDiagnosticsCorsChecklistItem1": "• Dovolite origin brskalnika v Access-Control-Allow-Origin.",
@@ -7288,7 +7288,7 @@
     "@detailScreenStyle": {
         "description": "Label for the media detail screen layout style setting"
     },
-    "detailScreenStyleSubtitle": "Klasični je izvirna sredinska postavitev Moonfin. Sodobni je odzivna filmska postavitev.",
+    "detailScreenStyleSubtitle": "Klasični je izvirna sredinska postavitev BooPlayer. Sodobni je odzivna filmska postavitev.",
     "@detailScreenStyleSubtitle": {
         "description": "Explanation under the detail screen style setting"
     },
@@ -7320,11 +7320,11 @@
     "@recommendationSystem": {
         "description": "Label for the Recommendation System setting"
     },
-    "recommendationSystemSubtitle": "Uporabite algoritem Moonfin priporoča za lokalno knjižnico ali spletne metrike podobnosti TMDb. Opomba: spletna priporočila zahtevajo integracijo Seerr.",
+    "recommendationSystemSubtitle": "Uporabite algoritem BooPlayer priporoča za lokalno knjižnico ali spletne metrike podobnosti TMDb. Opomba: spletna priporočila zahtevajo integracijo Seerr.",
     "@recommendationSystemSubtitle": {
         "description": "Explanation under the recommendation system setting"
     },
-    "recommendationSystemMoonfin": "Moonfin priporoča",
+    "recommendationSystemMoonfin": "BooPlayer priporoča",
     "@recommendationSystemMoonfin": {
         "description": "Recommendation system option: Moonfin Recommends"
     },
@@ -7336,7 +7336,7 @@
     "@recommendationsApplyParentalRatingCap": {
         "description": "Label for the toggle that controls whether similar suggestions are capped by target media parental rating"
     },
-    "recommendationsApplyParentalRatingCapSubtitle": "Omeji predloge funkcije Moonfin priporoča glede na starševsko oceno ciljne vsebine",
+    "recommendationsApplyParentalRatingCapSubtitle": "Omeji predloge funkcije BooPlayer priporoča glede na starševsko oceno ciljne vsebine",
     "@recommendationsApplyParentalRatingCapSubtitle": {
         "description": "Explanation under the parental rating cap setting toggle"
     },
@@ -7557,7 +7557,7 @@
     "@shuffleAllMusic": {
         "description": "Car browse action that shuffles the whole music library"
     },
-    "carSignInPrompt": "Prijavite se v Moonfin na telefonu",
+    "carSignInPrompt": "Prijavite se v BooPlayer na telefonu",
     "@carSignInPrompt": {
         "description": "Shown in the car when no account is signed in"
     },
@@ -8896,7 +8896,7 @@
     "@impellerRendering": {
         "description": "Title of the setting that selects the Flutter rendering engine (Impeller vs. legacy)."
     },
-    "impellerRenderingSubtitle": "Impeller je sodobni GPU-izrisovalnik Flutterja za tekočejše animacije in manj zatikanja. Na nekaterih TV-škatlah in starejših grafičnih karticah lahko povzroči napake v prikazu ali črno sliko; v tem primeru ga izklopite. Samodejno izbere najboljšo privzeto nastavitev za vašo napravo. Za uveljavitev znova zaženite Moonfin.",
+    "impellerRenderingSubtitle": "Impeller je sodobni GPU-izrisovalnik Flutterja za tekočejše animacije in manj zatikanja. Na nekaterih TV-škatlah in starejših grafičnih karticah lahko povzroči napake v prikazu ali črno sliko; v tem primeru ga izklopite. Samodejno izbere najboljšo privzeto nastavitev za vašo napravo. Za uveljavitev znova zaženite BooPlayer.",
     "@impellerRenderingSubtitle": {
         "description": "Explanatory description under the rendering engine setting."
     },
@@ -8907,7 +8907,7 @@
     "@impellerRestartTitle": {
         "description": "Title of the dialog shown after changing the rendering engine."
     },
-    "impellerRestartMessage": "Moonfin se mora znova zagnati, da spremeni pogon za izrisovanje. Zaprite aplikacijo in jo znova odprite.",
+    "impellerRestartMessage": "BooPlayer se mora znova zagnati, da spremeni pogon za izrisovanje. Zaprite aplikacijo in jo znova odprite.",
     "@impellerRestartMessage": {
         "description": "Body of the dialog shown after changing the rendering engine."
     },
@@ -9419,7 +9419,7 @@
     "@keyboardStyleGlass": {
         "description": "Keyboard style option: a frosted glass panel with larger keys"
     },
-    "sinceYouWatchedSourceLocal": "Moonfin priporoča",
+    "sinceYouWatchedSourceLocal": "BooPlayer priporoča",
     "sinceYouWatchedSourceOnline": "Podobnost TMDb",
     "calendarSettingsView": "Pogled",
     "@calendarSettingsView": {
@@ -10061,7 +10061,7 @@
     "@appIconStarlight": {
         "description": "Name of an app icon with a white logo under a navy night sky with stars"
     },
-    "appIconAndroidCloses": "Aplikacija Moonfin se bo zaprla, da spremeni ikono. Znova jo odprite prek nove ikone.",
+    "appIconAndroidCloses": "Aplikacija BooPlayer se bo zaprla, da spremeni ikono. Znova jo odprite prek nove ikone.",
     "@appIconAndroidCloses": {
         "description": "Shown on Android before the app icon changes, because Android closes the app to switch its launcher icon"
     },
@@ -10069,7 +10069,7 @@
     "@interfaceLayout": {
         "description": "Setting to override which UI layout the app uses"
     },
-    "interfaceLayoutSubtitle": "Ročno nastavite postavitev, če je ta naprava napačno prepoznana. Za uveljavitev sprememb znova zaženite aplikacijo Moonfin.",
+    "interfaceLayoutSubtitle": "Ročno nastavite postavitev, če je ta naprava napačno prepoznana. Za uveljavitev sprememb znova zaženite aplikacijo BooPlayer.",
     "@interfaceLayoutSubtitle": {
         "description": "Subtitle for the interface layout setting"
     },
@@ -10653,7 +10653,7 @@
     "@shortcutToggleFullscreen": {
         "description": "F11 and Alt+Enter anywhere, F in the player"
     },
-    "shortcutQuit": "Izhod iz aplikacije Moonfin",
+    "shortcutQuit": "Izhod iz aplikacije BooPlayer",
     "@shortcutQuit": {
         "description": "What Ctrl+Q does on desktop"
     },
@@ -10789,7 +10789,7 @@
     "@bookReadingUnavailableTitle": {
         "description": "Title of the dialog shown on Apple TV when the user tries to open a book or comic, which tvOS has no reader for"
     },
-    "bookReadingUnavailableMessage": "Za branje odprite vsebino v aplikaciji Moonfin na telefonu, tablici ali računalniku. Zvočne knjige se tukaj še naprej predvajajo.",
+    "bookReadingUnavailableMessage": "Za branje odprite vsebino v aplikaciji BooPlayer na telefonu, tablici ali računalniku. Zvočne knjige se tukaj še naprej predvajajo.",
     "@bookReadingUnavailableMessage": {
         "description": "Body of the dialog shown on Apple TV when the user tries to open a book or comic"
     },
@@ -11091,7 +11091,7 @@
     "@loadingAnimation": {
         "description": "Setting title for custom loading animation"
     },
-    "loadingAnimationDescription": "Prilagodite animacije nalaganja v celotni aplikaciji Moonfin",
+    "loadingAnimationDescription": "Prilagodite animacije nalaganja v celotni aplikaciji BooPlayer",
     "@loadingAnimationDescription": {
         "description": "Description for loading animation customization settings"
     },
@@ -11994,7 +11994,7 @@
     "@sdCard": {
         "description": "Download location option for a removable storage volume"
     },
-    "downloadLocationLimitedByAndroid": "Android aplikaciji Moonfin dovoljuje pisanje samo v njene mape, ta naprava pa nima odstranljivega pomnilnika. Če želite prenose shranjevati na mesto, do katerega lahko dostopajo druge aplikacije, zgoraj vklopite možnost „Shrani v mapo Prenosi“.",
+    "downloadLocationLimitedByAndroid": "Android aplikaciji BooPlayer dovoljuje pisanje samo v njene mape, ta naprava pa nima odstranljivega pomnilnika. Če želite prenose shranjevati na mesto, do katerega lahko dostopajo druge aplikacije, zgoraj vklopite možnost „Shrani v mapo Prenosi“.",
     "@downloadLocationLimitedByAndroid": {
         "description": "Note shown when the only download location Android allows is the default one"
     },
@@ -14540,7 +14540,7 @@
     "displaySinceYouWatchedRows": "Prikaži vrstice „Ker ste si ogledali“",
     "displaySinceYouWatchedRowsSubtitle": "Prikažite in prilagodite vrstice „Ker ste si ogledali“ v razdelkih zavihka Domov.",
     "sinceYouWatchedSource": "Vir priporočil",
-    "sinceYouWatchedSourceDescription": "Izberite vir priporočil (lokalni algoritem po meri „Moonfin priporoča“, priporočila vašega medijskega strežnika „Strežnik priporoča“ ali meritve podobnosti TMDb. Opomba: spletna priporočila zahtevajo integracijo s storitvijo Seerr).",
+    "sinceYouWatchedSourceDescription": "Izberite vir priporočil (lokalni algoritem po meri „BooPlayer priporoča“, priporočila vašega medijskega strežnika „Strežnik priporoča“ ali meritve podobnosti TMDb. Opomba: spletna priporočila zahtevajo integracijo s storitvijo Seerr).",
     "sinceYouWatchedSourceServer": "Priporočila strežnika",
     "sinceYouWatchedSourceType": "Vrsta vira",
     "sinceYouWatchedSourceTypeDescription": "Izberite vrsto vsebin za priporočila",
@@ -14615,7 +14615,7 @@
     "@hdrToneMapping": {
         "description": "Apple TV and Mac player setting that picks the screen's peak brightness so Moonfin tone maps brighter HDR10 video to it"
     },
-    "hdrToneMappingDescription": "Nastavite najvišjo svetilnost svojega zaslona, da aplikacija Moonfin svetlejše naslove HDR10 tonsko preslika nanjo namesto zaslona. Zahteva tvOS ali macOS 26. Dolby Vision in HDR10+ se predvajata kot običajno. Na napravi Apple TV se Dolby Atmos v formatu Dolby Digital Plus predvaja kot navaden prostorski zvok.",
+    "hdrToneMappingDescription": "Nastavite najvišjo svetilnost svojega zaslona, da aplikacija BooPlayer svetlejše naslove HDR10 tonsko preslika nanjo namesto zaslona. Zahteva tvOS ali macOS 26. Dolby Vision in HDR10+ se predvajata kot običajno. Na napravi Apple TV se Dolby Atmos v formatu Dolby Digital Plus predvaja kot navaden prostorski zvok.",
     "@hdrToneMappingDescription": {
         "description": "Description for the HDR tone mapping setting. HDR10, HDR10+, Dolby Vision, Dolby Atmos and Dolby Digital Plus are product names"
     },
@@ -14665,7 +14665,7 @@
     },
     "cadenceTipTitle": "Vklopite „Uskladi hitrost sličic“",
     "cadenceTipMessage": "Tega videa ni mogoče tekoče predvajati pri trenutni frekvenci osveževanja televizorja. Na napravi Apple TV odprite Nastavitve > Video in zvok > Uskladi vsebino in vklopite Uskladi hitrost sličic.",
-    "cadenceTipSlowdownHint": "Ali pa v aplikaciji Moonfin v razdelku Predvajanje > Kakovost in dekodiranje vklopite možnost „Tekoče predvajanje 24 fps na 60-Hz televizorju“.",
+    "cadenceTipSlowdownHint": "Ali pa v aplikaciji BooPlayer v razdelku Predvajanje > Kakovost in dekodiranje vklopite možnost „Tekoče predvajanje 24 fps na 60-Hz televizorju“.",
     "externalPlayerLiveTvOnly": "Samo TV v živo",
     "@externalPlayerLiveTvOnly": {
         "description": "Setting that limits the external player to Live TV channels"
@@ -14969,7 +14969,7 @@
     "@watchPartyRoomsEmpty": {
         "description": "Empty room list on the Watch Parties screen"
     },
-    "watchPartyPasteHint": "Sem lahko prilepite tudi povezavo za povabilo. V telefonu povezava odpre Moonfin neposredno v skupinski ogled.",
+    "watchPartyPasteHint": "Sem lahko prilepite tudi povezavo za povabilo. V telefonu povezava odpre BooPlayer neposredno v skupinski ogled.",
     "@watchPartyPasteHint": {
         "description": "Hint under the room code field on the Watch Parties screen"
     },
@@ -15035,7 +15035,7 @@
     "@watchPartyYours": {
         "description": "Title of the lobby and party controls"
     },
-    "watchPartyInviteHint": "Prilepite jo v poljuben klepet. Odpre stran na tem strežniku z gumbom „Odpri v aplikaciji Moonfin“.",
+    "watchPartyInviteHint": "Prilepite jo v poljuben klepet. Odpre stran na tem strežniku z gumbom „Odpri v aplikaciji BooPlayer“.",
     "@watchPartyInviteHint": {
         "description": "Hint under Copy invite link in the lobby"
     },
@@ -17255,11 +17255,11 @@
     "@setupMoonbaseTitle": {
         "description": "Row on the last setup wizard step that opens the Moonbase server plugin dialog"
     },
-    "setupMoonbaseHint": "Brezplačen strežniški vtičnik, ki odklene več zmožnosti aplikacije Moonfin",
+    "setupMoonbaseHint": "Brezplačen strežniški vtičnik, ki odklene več zmožnosti aplikacije BooPlayer",
     "@setupMoonbaseHint": {
         "description": "Line under the Moonbase row on the last setup wizard step"
     },
-    "setupMoonbaseIntro": "Moonbase je brezplačen in deluje na vašem strežniku. Z njim Moonfin pridobi:",
+    "setupMoonbaseIntro": "Moonbase je brezplačen in deluje na vašem strežniku. Z njim BooPlayer pridobi:",
     "@setupMoonbaseIntro": {
         "description": "First line of the Moonbase dialog, followed by a list of features"
     },
@@ -17430,7 +17430,7 @@
             }
         }
     },
-    "autoDownloadTranscodedForegroundNote": "Prekodirane kakovosti se prenašajo samo, ko je aplikacija Moonfin odprta. Izvirna kakovost se prenaša tudi v ozadju.",
+    "autoDownloadTranscodedForegroundNote": "Prekodirane kakovosti se prenašajo samo, ko je aplikacija BooPlayer odprta. Izvirna kakovost se prenaša tudi v ozadju.",
     "@autoDownloadTranscodedForegroundNote": {
         "description": "Shown under transcoded options when choosing the quality of an auto-download subscription"
     },
@@ -17438,7 +17438,7 @@
     "@autoDownloadTranscodedRunningNote": {
         "description": "Shown under a running transcoded download that a subscription queued"
     },
-    "autoDownloadForegroundOnly": "Prenos samo, ko je aplikacija Moonfin odprta",
+    "autoDownloadForegroundOnly": "Prenos samo, ko je aplikacija BooPlayer odprta",
     "@autoDownloadForegroundOnly": {
         "description": "Short note next to a followed series in a transcoded quality"
     },
@@ -17472,7 +17472,7 @@
     "@smartDownloadsEnable": {
         "description": "Switch that swaps a watched downloaded episode for the next episodes of the series"
     },
-    "smartDownloadsEnableDescription": "Ko si na kateri koli napravi do konca ogledate epizodo, aplikacija Moonfin prenese naslednje. Tako prenesene epizode se po ogledu izbrišejo.",
+    "smartDownloadsEnableDescription": "Ko si na kateri koli napravi do konca ogledate epizodo, aplikacija BooPlayer prenese naslednje. Tako prenesene epizode se po ogledu izbrišejo.",
     "@smartDownloadsEnableDescription": {
         "description": "Explains the smart downloads switch, including that watched episodes are deleted"
     },
@@ -17570,15 +17570,15 @@
     "@autoDownloadBackgroundRefresh": {
         "description": "Setting that lets the system wake the app to check for new episodes"
     },
-    "autoDownloadBackgroundRefreshSubtitle": "Sistem lahko občasno preveri nove epizode, ko je aplikacija Moonfin zaprta",
+    "autoDownloadBackgroundRefreshSubtitle": "Sistem lahko občasno preveri nove epizode, ko je aplikacija BooPlayer zaprta",
     "@autoDownloadBackgroundRefreshSubtitle": {
         "description": "Explains the background refresh setting"
     },
-    "autoDownloadBackgroundRefreshDenied": "Osveževanje aplikacij v ozadju je za Moonfin onemogočeno. Omogočite ga v nastavitvah sistema iOS.",
+    "autoDownloadBackgroundRefreshDenied": "Osveževanje aplikacij v ozadju je za BooPlayer onemogočeno. Omogočite ga v nastavitvah sistema iOS.",
     "@autoDownloadBackgroundRefreshDenied": {
         "description": "Shown when iOS forbids background refresh for the app"
     },
-    "autoDownloadBackgroundRestrictedAndroid": "Uporaba v ozadju je za Moonfin omejena v nastavitvah sistema Android.",
+    "autoDownloadBackgroundRestrictedAndroid": "Uporaba v ozadju je za BooPlayer omejena v nastavitvah sistema Android.",
     "@autoDownloadBackgroundRestrictedAndroid": {
         "description": "Shown when Android restricts the app from running in the background"
     },
@@ -17852,7 +17852,7 @@
     "@topShelf": {
         "description": "Apple TV settings label for what the tvOS home screen shows above the Moonfin icon. Top Shelf is Apple's name for that area"
     },
-    "topShelfDescription": "Kaj začetni zaslon naprave Apple TV prikaže nad ikono aplikacije Moonfin, ko je ta izbrana. Ta nastavitev ostane shranjena na tej napravi.",
+    "topShelfDescription": "Kaj začetni zaslon naprave Apple TV prikaže nad ikono aplikacije BooPlayer, ko je ta izbrana. Ta nastavitev ostane shranjena na tej napravi.",
     "@topShelfDescription": {
         "description": "Apple TV settings subtitle for the Top Shelf option"
     },
@@ -17860,7 +17860,7 @@
     "@topShelfLatestMedia": {
         "description": "Top Shelf option that shows a carousel of the newest items from the home screen's Latest rows"
     },
-    "topShelfAppBanner": "Pasica Moonfin",
+    "topShelfAppBanner": "Pasica BooPlayer",
     "@topShelfAppBanner": {
         "description": "Top Shelf option that shows only the static Moonfin logo banner, nothing from the library"
     },
@@ -19003,7 +19003,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Ta naslov je storitev strežnika {serverName}, združljiva s strežnikom Jellyfin. Moonfin se lahko neposredno poveže s strežnikom Silo na naslovu {address} in omogoči lastne funkcije strežnika Silo.",
+    "siloNativeOfferMessage": "Ta naslov je storitev strežnika {serverName}, združljiva s strežnikom Jellyfin. BooPlayer se lahko neposredno poveže s strežnikom Silo na naslovu {address} in omogoči lastne funkcije strežnika Silo.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19023,11 +19023,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Ta strežnik Silo zahteva novejšo različico aplikacije Moonfin. Posodobite Moonfin, da ga boste lahko uporabljali.",
+    "siloAppUpdateRequired": "Ta strežnik Silo zahteva novejšo različico aplikacije BooPlayer. Posodobite BooPlayer, da ga boste lahko uporabljali.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Ta strežnik Silo je prestar za to različico aplikacije Moonfin. Posodobite Silo, da ga boste lahko uporabljali.",
+    "siloServerUpdateRequired": "Ta strežnik Silo je prestar za to različico aplikacije BooPlayer. Posodobite Silo, da ga boste lahko uporabljali.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19079,7 +19079,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Ta strežnik Silo za predvajanje zahteva novejšo različico aplikacije Moonfin.",
+    "siloPlaybackUpdateRequired": "Ta strežnik Silo za predvajanje zahteva novejšo različico aplikacije BooPlayer.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -19201,7 +19201,7 @@
     "@rommLinked": {
         "description": "Shown when the user's RomM account is linked and the server sent no user name"
     },
-    "rommUnlinkNote": "Prekinitev povezave prepreči, da bi Moonfin uporabljal vaš ključ RomM. Ključ ostane v storitvi RomM, dokler ga tam ne odstranite iz svojih žetonov API.",
+    "rommUnlinkNote": "Prekinitev povezave prepreči, da bi BooPlayer uporabljal vaš ključ RomM. Ključ ostane v storitvi RomM, dokler ga tam ne odstranite iz svojih žetonov API.",
     "@rommUnlinkNote": {
         "description": "Explains what Unlink does on the RomM account screen"
     },
@@ -19217,7 +19217,7 @@
     "@rommLinkDenied": {
         "description": "Error when the user declined the RomM link request"
     },
-    "rommUnreachable": "Moonfin ni mogel vzpostaviti povezave s storitvijo RomM. Poskusite znova čez trenutek.",
+    "rommUnreachable": "BooPlayer ni mogel vzpostaviti povezave s storitvijo RomM. Poskusite znova čez trenutek.",
     "@rommUnreachable": {
         "description": "Error when the server couldn't reach RomM while linking"
     },
@@ -19746,7 +19746,7 @@
     "@calendarProblemAdminsOnly": {
         "description": "Calendar message when the server admin keeps the calendar to admins"
     },
-    "calendarProblemNeedsSeerr": "Skrbnik se mora v aplikaciji Moonfin prijaviti v storitev Seerr, preden se lahko naloži koledar.",
+    "calendarProblemNeedsSeerr": "Skrbnik se mora v aplikaciji BooPlayer prijaviti v storitev Seerr, preden se lahko naloži koledar.",
     "@calendarProblemNeedsSeerr": {
         "description": "Calendar message when the server can't reach Sonarr and Radarr yet"
     },
@@ -20354,11 +20354,11 @@
     "@remoteMediaNotificationSubtitle": {
         "description": "Subtitle for the remote playback notification toggle in General settings on Android mobile"
     },
-    "remoteActivityWatching": "Gledanje v aplikaciji Moonfin",
+    "remoteActivityWatching": "Gledanje v aplikaciji BooPlayer",
     "@remoteActivityWatching": {
         "description": "Line in the Android media notification that mirrors a video another device on the same account is playing. Moonfin is the app name"
     },
-    "remoteActivityListening": "Poslušanje v aplikaciji Moonfin",
+    "remoteActivityListening": "Poslušanje v aplikaciji BooPlayer",
     "@remoteActivityListening": {
         "description": "Line in the Android media notification that mirrors music or an audiobook another device on the same account is playing. Moonfin is the app name"
     },
@@ -21684,5 +21684,70 @@
     "seerrStatusPilot": "Pilot",
     "@seerrStatusPilot": {
         "description": "Series status filter in the Seerr browse dialog. Only a pilot episode was made."
+    },
+    "seerrReleasedDecade": "Desetletje {year}",
+    "@seerrReleasedDecade": {
+        "description": "Release window filter in the Seerr browse dialog. A decade named by its first year, such as 2010s.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrReleasedBefore": "Pred letom {year}",
+    "@seerrReleasedBefore": {
+        "description": "Release window filter in the Seerr browse dialog. Everything released before this year.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrMinimumValue": "{value}+",
+    "@seerrMinimumValue": {
+        "description": "Minimum rating and minimum votes filters in the Seerr browse dialog. This number or more, such as 7+ or 500+.",
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrRuntimeUnder": "Manj kot {duration}",
+    "@seerrRuntimeUnder": {
+        "description": "Runtime filter in the Seerr browse dialog. Shorter than a duration such as 30m.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeBetween": "Od {from} do {to}",
+    "@seerrRuntimeBetween": {
+        "description": "Runtime filter in the Seerr browse dialog. Between two durations, such as 30m to 1h.",
+        "placeholders": {
+            "from": {
+                "type": "String"
+            },
+            "to": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeOver": "Več kot {duration}",
+    "@seerrRuntimeOver": {
+        "description": "Runtime filter in the Seerr browse dialog. Longer than a duration such as 2h.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "settingsHide": "Skrij nastavitve",
+    "@settingsHide": {
+        "description": "Button that clears the settings away so the live preview fills the screen"
+    },
+    "settingsShow": "Prikaži nastavitve",
+    "@settingsShow": {
+        "description": "Button that brings the settings back over the live preview"
     }
 }

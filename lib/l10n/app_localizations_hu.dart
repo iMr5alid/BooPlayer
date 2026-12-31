@@ -243,7 +243,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String appVersionFooter(String version) {
-    return 'Moonfin verzió $version';
+    return 'BooPlayer verzió $version';
   }
 
   @override
@@ -295,7 +295,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get secureStorageUnavailableMessage =>
-      'A Moonfin nem tudott hozzáférni a rendszer kulcstartójához. A bejelentkezés folytatódhat, de előfordulhat, hogy a biztonságos tokentároló nem érhető el, amíg a kulcstartót fel nem oldják.';
+      'A BooPlayer nem tudott hozzáférni a rendszer kulcstartójához. A bejelentkezés folytatódhat, de előfordulhat, hogy a biztonságos tokentároló nem érhető el, amíg a kulcstartót fel nem oldják.';
 
   @override
   String get ok => 'OK';
@@ -308,7 +308,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get detailScreenStyleSubtitle =>
-      'A Klasszikus az eredeti, középre igazított Moonfin elrendezés. A Modern egy reszponzív, moziszerű elrendezés. A Kiemelt egy tartalomközpontú elrendezés felugró tartalomkártyákkal. Az Újszerű egy teljesképernyős elrendezés, egymás alá rendezett szekciókkal. A Minimalista csak a borítóképet, lejátszási gombot és epizódlistát tartalmaz.';
+      'A Klasszikus az eredeti, középre igazított BooPlayer elrendezés. A Modern egy reszponzív, moziszerű elrendezés. A Kiemelt egy tartalomközpontú elrendezés felugró tartalomkártyákkal. Az Újszerű egy teljesképernyős elrendezés, egymás alá rendezett szekciókkal. A Minimalista csak a borítóképet, lejátszási gombot és epizódlistát tartalmaz.';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -586,10 +586,10 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get recommendationSystemSubtitle =>
-      'Használd a Moonfin helyi könyvtárhoz készült ajánlóalgoritmusát, a Jellyfin ajánlóalgoritmusát vagy a TMDb online hasonlósági mutatóit. Megjegyzés: Az online ajánlásokhoz Seerr-integráció szükséges.';
+      'Használd a BooPlayer helyi könyvtárhoz készült ajánlóalgoritmusát, a Jellyfin ajánlóalgoritmusát vagy a TMDb online hasonlósági mutatóit. Megjegyzés: Az online ajánlásokhoz Seerr-integráció szükséges.';
 
   @override
-  String get recommendationSystemMoonfin => 'Moonfin ajánlásai';
+  String get recommendationSystemMoonfin => 'BooPlayer ajánlásai';
 
   @override
   String get recommendationSystemJellyfin => 'Szerver ajánlások';
@@ -606,7 +606,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get recommendationsApplyParentalRatingCapSubtitle =>
-      'Korlátozd a „Moonfin ajánlásai” javaslatait a célmédia szülői korhatár-besorolása alapján';
+      'Korlátozd a „BooPlayer ajánlásai” javaslatait a célmédia szülői korhatár-besorolása alapján';
 
   @override
   String get interfaceStyle => 'Felület stílusa';
@@ -656,7 +656,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get appIconAndroidCloses =>
-      'A Moonfin bezárul az ikonváltáshoz. Nyisd meg újra az új ikonról.';
+      'A BooPlayer bezárul az ikonváltáshoz. Nyisd meg újra az új ikonról.';
 
   @override
   String get interfaceStyleAutomatic => 'Automatikus';
@@ -672,7 +672,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get interfaceLayoutSubtitle =>
-      'Írd felül az észlelt elrendezést, ha az eszközt a rendszer hibásan ismeri fel. A módosítások érvénybe lépéséhez indítsd újra a Moonfint.';
+      'Írd felül az észlelt elrendezést, ha az eszközt a rendszer hibásan ismeri fel. A módosítások érvénybe lépéséhez indítsd újra a BooPlayert.';
 
   @override
   String get interfaceLayoutAutomatic => 'Automatikus';
@@ -899,7 +899,7 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get exitApp => 'Kilépsz a Moonfinből?';
+  String get exitApp => 'Kilépsz a BooPlayerből?';
 
   @override
   String get exitAppConfirmation => 'Biztosan ki szeretnél lépni?';
@@ -2117,7 +2117,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get shuffleAllMusic => 'Összes zene keverése';
 
   @override
-  String get carSignInPrompt => 'Jelentkezz be a Moonfinbe a telefonodon';
+  String get carSignInPrompt => 'Jelentkezz be a BooPlayerbe a telefonodon';
 
   @override
   String get carServerUnreachable => 'A szervered nem érhető el';
@@ -2447,7 +2447,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get shortcutToggleFullscreen => 'Teljesképernyő be- vagy kikapcsolása';
 
   @override
-  String get shortcutQuit => 'Kilépés a Moonfinből';
+  String get shortcutQuit => 'Kilépés a BooPlayerből';
 
   @override
   String get shortcutPlayPause => 'Lejátszás vagy szüneteltetés';
@@ -2623,7 +2623,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get bookReadingUnavailableMessage =>
-      'Az olvasáshoz nyisd meg a Moonfin alkalmazásban telefonon, táblagépen vagy számítógépen. A hangoskönyvek itt továbbra is lejátszhatók.';
+      'Az olvasáshoz nyisd meg a BooPlayer alkalmazásban telefonon, táblagépen vagy számítógépen. A hangoskönyvek itt továbbra is lejátszhatók.';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -3500,7 +3500,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get loadingAnimationDescription =>
-      'A Moonfin alkalmazásban használt betöltési animációk testreszabása';
+      'A BooPlayer alkalmazásban használt betöltési animációk testreszabása';
 
   @override
   String get loadingAnimationConfiguration => 'Betöltési animáció beállítások';
@@ -4702,7 +4702,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get notSetMpvConf =>
-      'Nincs beállítva. A Moonfin megpróbálja az alapértelmezett mpv.conf fájlt az alkalmazás/adat mappákban.';
+      'Nincs beállítva. A BooPlayer megpróbálja az alapértelmezett mpv.conf fájlt az alkalmazás/adat mappákban.';
 
   @override
   String get selectMpvConf => 'mpv.conf kiválasztása';
@@ -5002,7 +5002,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get downloadLocationLimitedByAndroid =>
-      'Az Android csak a saját mappáiba engedi írni a Moonfint, ezen az eszközön pedig nincs cserélhető tárhely. Kapcsold be fent a „Mentés a Letöltések mappába” opciót, hogy más alkalmazások is elérjék a letöltéseket.';
+      'Az Android csak a saját mappáiba engedi írni a BooPlayert, ezen az eszközön pedig nincs cserélhető tárhely. Kapcsold be fent a „Mentés a Letöltések mappába” opciót, hogy más alkalmazások is elérjék a letöltéseket.';
 
   @override
   String get saveToDownloadsFolder => 'Mentés a Letöltések mappába';
@@ -5336,7 +5336,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get libraryVisibilityDescription =>
-      'A kezdőlap láthatóságának váltása könyvtáronként. A módosítások életbe lépéséhez indítsd újra a Moonfin alkalmazást.';
+      'A kezdőlap láthatóságának váltása könyvtáronként. A módosítások életbe lépéséhez indítsd újra a BooPlayer alkalmazást.';
 
   @override
   String get showInNavigation => 'Megjelenítés a navigációban';
@@ -6655,7 +6655,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get cancelRequest4k => '4K-kérés visszavonása';
 
   @override
-  String get playInMoonfin => 'Lejátszás a Moonfinben';
+  String get playInMoonfin => 'Lejátszás a BooPlayerben';
 
   @override
   String get requestedByLabel => 'Kérte';
@@ -6722,7 +6722,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get itemNotFoundInLibrary =>
-      'Az elem nem található a Moonfin-könyvtáradban';
+      'Az elem nem található a BooPlayer-könyvtáradban';
 
   @override
   String get errorSearchingLibrary => 'Hiba a könyvtár keresése közben';
@@ -8832,7 +8832,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get adminServerRebootMessage =>
-      'A szerver újraindítása folyamatban van, kérlek, indítsd újra a Moonfint';
+      'A szerver újraindítása folyamatban van, kérlek, indítsd újra a BooPlayert';
 
   @override
   String get adminActiveSessions => 'Aktív munkamenetek';
@@ -12810,7 +12810,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get settingsLibraryVisibilitySubtitle =>
-      'A kezdőlap láthatóságának váltása könyvtáronként. Indítsd újra a Moonfin alkalmazást, hogy a változtatások életbe lépjenek.';
+      'A kezdőlap láthatóságának váltása könyvtáronként. Indítsd újra a BooPlayer alkalmazást, hogy a változtatások életbe lépjenek.';
 
   @override
   String get settingsMediaBarAndLocalPreviews => 'Médiasáv és helyi előnézetek';
@@ -12954,14 +12954,14 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get settingsPrivacyPolicySubtitle =>
-      'Hogyan kezeli a Moonfin az adataidat';
+      'Hogyan kezeli a BooPlayer az adataidat';
 
   @override
   String get settingsCheckForUpdates => 'Frissítések ellenőrzése';
 
   @override
   String get settingsCheckForUpdatesSubtitle =>
-      'A legújabb Moonfin kiadás ellenőrzése';
+      'A legújabb BooPlayer kiadás ellenőrzése';
 
   @override
   String get settingsBoth => 'Mindkettő';
@@ -13730,10 +13730,10 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get sinceYouWatchedSourceDescription =>
-      'Válaszd ki az ajánlások forrását (a Moonfin ajánlásai egyéni helyi algoritmussal, a Szerverajánlások a médiaszerveredről, vagy a TMDb hasonlósági adatai. Megjegyzés: az online ajánlásokhoz Seerr-integráció szükséges).';
+      'Válaszd ki az ajánlások forrását (a BooPlayer ajánlásai egyéni helyi algoritmussal, a Szerverajánlások a médiaszerveredről, vagy a TMDb hasonlósági adatai. Megjegyzés: az online ajánlásokhoz Seerr-integráció szükséges).';
 
   @override
-  String get sinceYouWatchedSourceLocal => 'Moonfin ajánlásai';
+  String get sinceYouWatchedSourceLocal => 'BooPlayer ajánlásai';
 
   @override
   String get sinceYouWatchedSourceServer => 'Szerver ajánlások';
@@ -14048,7 +14048,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get hdrToneMappingDescription =>
-      'Állítsd be a kijelződ csúcsfényerejére, így az ennél fényesebbre készített HDR10-tartalmakat a kijelző helyett a Moonfin képezi le. tvOS vagy macOS 26 szükséges hozzá. A Dolby Vision és a HDR10+ a megszokott módon játszódik le. Apple TV-n a Dolby Digital Plus alapú Dolby Atmos egyszerű térhangzásként szól.';
+      'Állítsd be a kijelződ csúcsfényerejére, így az ennél fényesebbre készített HDR10-tartalmakat a kijelző helyett a BooPlayer képezi le. tvOS vagy macOS 26 szükséges hozzá. A Dolby Vision és a HDR10+ a megszokott módon játszódik le. Apple TV-n a Dolby Digital Plus alapú Dolby Atmos egyszerű térhangzásként szól.';
 
   @override
   String get binauralHeadphones => 'Binaurális hang fejhallgatóhoz';
@@ -14096,7 +14096,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get cadenceTipSlowdownHint =>
-      'Vagy kapcsold be a Gördülékeny 24 FPS 60 Hz-es TV-n beállítást a Moonfin alkalmazásban a Lejátszás > Minőség és dekódolás alatt.';
+      'Vagy kapcsold be a Gördülékeny 24 FPS 60 Hz-es TV-n beállítást a BooPlayer alkalmazásban a Lejátszás > Minőség és dekódolás alatt.';
 
   @override
   String get useExternalPlayer => 'Mindig külső lejátszó használata';
@@ -14180,7 +14180,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get webDiagnostics => 'Webes diagnosztika';
 
   @override
-  String get webDiagnosticsTitle => 'Moonfin webes diagnosztika';
+  String get webDiagnosticsTitle => 'BooPlayer webes diagnosztika';
 
   @override
   String get webDiagnosticsIntro =>
@@ -14196,11 +14196,11 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFailureBody =>
-      'A Moonfin észlelte, hogy egy HTTPS-oldal próbál hívni egy HTTP-szerver URL-t. A böngészők blokkolják ezt a kérést, mielőtt az elérné a szerveredet.';
+      'A BooPlayer észlelte, hogy egy HTTPS-oldal próbál hívni egy HTTP-szerver URL-t. A böngészők blokkolják ezt a kérést, mielőtt az elérné a szerveredet.';
 
   @override
   String get webDiagnosticsCorsFailureBody =>
-      'A Moonfin böngészőszintű kéréshibát észlelt, amelyet általában a CORS- vagy preflight-fejlécek hiánya okoz a médiaszerveren.';
+      'A BooPlayer böngészőszintű kéréshibát észlelt, amelyet általában a CORS- vagy preflight-fejlécek hiánya okoz a médiaszerveren.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -14249,7 +14249,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFix =>
-      'Megoldás: szolgáld ki a médiaszerveredet vagy a proxyvégpontodat HTTPS-en keresztül, vagy a Moonfint csak megbízható helyi hálózatokon töltsd be HTTP-n.';
+      'Megoldás: szolgáld ki a médiaszerveredet vagy a proxyvégpontodat HTTPS-en keresztül, vagy a BooPlayert csak megbízható helyi hálózatokon töltsd be HTTP-n.';
 
   @override
   String get webDiagnosticsNoMixedContentDetected =>
@@ -14570,7 +14570,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get watchPartyPasteHint =>
-      'Meghívólink beillesztése is működik itt. Telefonon a link közvetlenül a közös nézésbe nyitja meg a Moonfin alkalmazást.';
+      'Meghívólink beillesztése is működik itt. Telefonon a link közvetlenül a közös nézésbe nyitja meg a BooPlayer alkalmazást.';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -14625,7 +14625,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get watchPartyInviteHint =>
-      'Illeszd be bármelyik csevegésbe. Olyan oldalt nyit meg ezen a szerveren, amelyen egy „Megnyitás a Moonfinban” gomb szerepel.';
+      'Illeszd be bármelyik csevegésbe. Olyan oldalt nyit meg ezen a szerveren, amelyen egy „Megnyitás a BooPlayerban” gomb szerepel.';
 
   @override
   String get watchPartySendInvite => 'Meghívó elküldése';
@@ -16437,7 +16437,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get impellerRenderingSubtitle =>
-      'Az Impeller a Flutter modern GPU-megjelenítője a simább animációkért és a kevesebb akadozásért. Néhány TV-boxon és régebbi GPU-n képhibákat vagy fekete videót okozhat; ha ezeket tapasztalod, kapcsold ki. Az Automatikus a legmegfelelőbb alapértelmezést választja ki az eszközödhöz. Indítsd újra a Moonfint a beállítások érvényesítéséhez.';
+      'Az Impeller a Flutter modern GPU-megjelenítője a simább animációkért és a kevesebb akadozásért. Néhány TV-boxon és régebbi GPU-n képhibákat vagy fekete videót okozhat; ha ezeket tapasztalod, kapcsold ki. Az Automatikus a legmegfelelőbb alapértelmezést választja ki az eszközödhöz. Indítsd újra a BooPlayert a beállítások érvényesítéséhez.';
 
   @override
   String get impellerAuto => 'Automatikus';
@@ -16453,7 +16453,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get impellerRestartMessage =>
-      'A Moonfinnek újra kell indulnia a megjelenítő motor megváltoztatásához. Zárd be most az alkalmazást, majd nyisd meg újra a beállítások érvényesítéséhez.';
+      'A BooPlayernek újra kell indulnia a megjelenítő motor megváltoztatásához. Zárd be most az alkalmazást, majd nyisd meg újra a beállítások érvényesítéséhez.';
 
   @override
   String get impellerCloseNow => 'Alkalmazás bezárása most';
@@ -16780,12 +16780,12 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String seerrReleasedDecade(int year) {
-    return '${year}s';
+    return 'Évtized: $year';
   }
 
   @override
   String seerrReleasedBefore(int year) {
-    return 'Before $year';
+    return '$year előtt';
   }
 
   @override
@@ -16795,17 +16795,17 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String seerrRuntimeUnder(String duration) {
-    return 'Under $duration';
+    return '$duration alatt';
   }
 
   @override
   String seerrRuntimeBetween(String from, String to) {
-    return '$from to $to';
+    return '$from és $to között';
   }
 
   @override
   String seerrRuntimeOver(String duration) {
-    return 'Over $duration';
+    return '$duration felett';
   }
 
   @override
@@ -17217,11 +17217,11 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get setupMoonbaseHint =>
-      'Ingyenes szerverbővítmény, amely még több Moonfin-funkciót tesz elérhetővé';
+      'Ingyenes szerverbővítmény, amely még több BooPlayer-funkciót tesz elérhetővé';
 
   @override
   String get setupMoonbaseIntro =>
-      'A Moonbase ingyenes, és a szervereden fut. Segítségével a Moonfin a következőket kapja:';
+      'A Moonbase ingyenes, és a szervereden fut. Segítségével a BooPlayer a következőket kapja:';
 
   @override
   String get setupMoonbaseAskAdmin =>
@@ -17370,7 +17370,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get autoDownloadTranscodedForegroundNote =>
-      'Az átkódolt minőségek csak akkor töltődnek le, amikor a Moonfin nyitva van. Az eredeti minőség a háttérben is letöltődik.';
+      'Az átkódolt minőségek csak akkor töltődnek le, amikor a BooPlayer nyitva van. Az eredeti minőség a háttérben is letöltődik.';
 
   @override
   String get autoDownloadTranscodedRunningNote =>
@@ -17378,7 +17378,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get autoDownloadForegroundOnly =>
-      'Csak akkor töltődik le, ha a Moonfin nyitva van';
+      'Csak akkor töltődik le, ha a BooPlayer nyitva van';
 
   @override
   String get autoDownloadQualityTitle => 'Automatikus letöltés minősége';
@@ -17401,7 +17401,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get smartDownloadsEnableDescription =>
-      'Amikor befejezel egy epizódot bármelyik eszközön, a Moonfin letölti a következőket. Az így letöltött epizódok megtekintés után törlődnek.';
+      'Amikor befejezel egy epizódot bármelyik eszközön, a BooPlayer letölti a következőket. Az így letöltött epizódok megtekintés után törlődnek.';
 
   @override
   String get smartDownloadsKeepReady => 'Letöltve tartott epizódok száma';
@@ -17489,15 +17489,15 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get autoDownloadBackgroundRefreshSubtitle =>
-      'A rendszer időszakosan ellenőrizheti az új epizódokat, amíg a Moonfin zárva van';
+      'A rendszer időszakosan ellenőrizheti az új epizódokat, amíg a BooPlayer zárva van';
 
   @override
   String get autoDownloadBackgroundRefreshDenied =>
-      'Az Alkalmazásfrissítés a háttérben le van tiltva a Moonfin számára. Engedélyezd az iOS Beállításokban.';
+      'Az Alkalmazásfrissítés a háttérben le van tiltva a BooPlayer számára. Engedélyezd az iOS Beállításokban.';
 
   @override
   String get autoDownloadBackgroundRestrictedAndroid =>
-      'A háttérbeli használat korlátozva van a Moonfin számára az Android Beállításokban.';
+      'A háttérbeli használat korlátozva van a BooPlayer számára az Android Beállításokban.';
 
   @override
   String get autoDownloadCheckNow => 'Ellenőrzés most';
@@ -17707,13 +17707,13 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get topShelfDescription =>
-      'Ezt jeleníti meg az Apple TV főképernyője a Moonfin ikonja felett, amikor ki van jelölve. Ez a beállítás ezen az eszközön marad.';
+      'Ezt jeleníti meg az Apple TV főképernyője a BooPlayer ikonja felett, amikor ki van jelölve. Ez a beállítás ezen az eszközön marad.';
 
   @override
   String get topShelfLatestMedia => 'Legújabb tartalmak';
 
   @override
-  String get topShelfAppBanner => 'Moonfin-banner';
+  String get topShelfAppBanner => 'BooPlayer-banner';
 
   @override
   String get keepVideoClearOfDynamicIsland =>
@@ -18617,7 +18617,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return 'Ez a cím a következő szerver Jellyfin-kompatibilis szolgáltatása: $serverName. A Moonfin közvetlenül is csatlakozhat a Silo-szerverhez ezen a címen ($address), a Silo saját funkcióival.';
+    return 'Ez a cím a következő szerver Jellyfin-kompatibilis szolgáltatása: $serverName. A BooPlayer közvetlenül is csatlakozhat a Silo-szerverhez ezen a címen ($address), a Silo saját funkcióival.';
   }
 
   @override
@@ -18628,11 +18628,11 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      'Ehhez a Silo-szerverhez a Moonfin újabb verziója szükséges. A használathoz frissítsd a Moonfin alkalmazást.';
+      'Ehhez a Silo-szerverhez a BooPlayer újabb verziója szükséges. A használathoz frissítsd a BooPlayer alkalmazást.';
 
   @override
   String get siloServerUpdateRequired =>
-      'Ez a Silo-szerver túl régi a Moonfin jelenlegi verziójához. A használathoz frissítsd a Silo-szervert.';
+      'Ez a Silo-szerver túl régi a BooPlayer jelenlegi verziójához. A használathoz frissítsd a Silo-szervert.';
 
   @override
   String get siloTooManyAttempts => 'Túl sok próbálkozás. Próbáld újra később.';
@@ -18679,7 +18679,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      'A lejátszáshoz ezen a Silo-szerveren a Moonfin újabb verziója szükséges.';
+      'A lejátszáshoz ezen a Silo-szerveren a BooPlayer újabb verziója szükséges.';
 
   @override
   String get siloPlaybackEndedOnServer =>
@@ -18773,7 +18773,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get rommUnlinkNote =>
-      'A szétkapcsolás után a Moonfin nem használja tovább a RomM-kulcsodat. A kulcs megmarad a RomM-fiókodban, amíg el nem távolítod onnan az API-tokenek közül.';
+      'A szétkapcsolás után a BooPlayer nem használja tovább a RomM-kulcsodat. A kulcs megmarad a RomM-fiókodban, amíg el nem távolítod onnan az API-tokenek közül.';
 
   @override
   String get rommUnlink => 'Leválasztás';
@@ -18788,7 +18788,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get rommUnreachable =>
-      'A Moonfin nem érte el a RomM-szervert. Próbáld újra egy pillanat múlva.';
+      'A BooPlayer nem érte el a RomM-szervert. Próbáld újra egy pillanat múlva.';
 
   @override
   String get rommNotAvailable => 'Ezen a szerveren nincs RomM-könyvtár.';
@@ -18815,6 +18815,22 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get readOnTmdb => 'Olvasás a TMDB oldalán';
+
+  @override
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
+
+  @override
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
+
+  @override
+  String get embyOnlyDetectNote => 'Works with Emby servers.';
+
+  @override
+  String embyOnlyServerError(String product) {
+    return 'That\'s a $product server. This app connects to Emby servers only.';
+  }
 
   @override
   String get addServerButtonSubtitle =>
@@ -19011,10 +19027,10 @@ class AppLocalizationsHu extends AppLocalizations {
   String get settingsLivePreview => 'Élő előnézet';
 
   @override
-  String get settingsHide => 'Hide settings';
+  String get settingsHide => 'Beállítások elrejtése';
 
   @override
-  String get settingsShow => 'Show settings';
+  String get settingsShow => 'Beállítások megjelenítése';
 
   @override
   String settingsPreviewShowsOn(String screen) {
@@ -19196,7 +19212,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get calendarProblemNeedsSeerr =>
-      'A naptár betöltéséhez egy rendszergazdának be kell jelentkeznie a Seerrbe a Moonfinban.';
+      'A naptár betöltéséhez egy rendszergazdának be kell jelentkeznie a Seerrbe a BooPlayerban.';
 
   @override
   String get calendarProblemNotConfigured =>
@@ -19729,10 +19745,10 @@ class AppLocalizationsHu extends AppLocalizations {
       'Rendszerszintű médiavezérlők megjelenítése, ha egy másik eszközön nézel tartalmat';
 
   @override
-  String get remoteActivityWatching => 'Megtekintés a Moonfinban';
+  String get remoteActivityWatching => 'Megtekintés a BooPlayerban';
 
   @override
-  String get remoteActivityListening => 'Hallgatás a Moonfinban';
+  String get remoteActivityListening => 'Hallgatás a BooPlayerban';
 
   @override
   String get clickpadSeeking => 'Tekerés engedélyezése a kattintófelületen';
@@ -20772,4 +20788,59 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'A hangbeállítások újbóli felismerése és visszaállítása az ajánlott értékekre.';
+
+  @override
+  String get detailScreenStyleAmber => 'Amber';
+
+  @override
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+
+  @override
+  String get themeAmber => 'Amber';
+
+  @override
+  String get themeAmberSubtitle => 'Pure black, dark glass and an amber accent';
+
+  @override
+  String get continueWatchingAction => 'Continue';
+
+  @override
+  String get exploreTitle => 'Explore';
+
+  @override
+  String get exploreAll => 'All';
+
+  @override
+  String get exploreEmpty => 'Nothing here matches';
+
+  @override
+  String get exploreSortRecentlyAdded => 'Recently added';
+
+  @override
+  String get exploreSortName => 'Name';
+
+  @override
+  String get exploreSortReleaseDate => 'Release date';
+
+  @override
+  String get exploreSortRating => 'Rating';
+
+  @override
+  String get exploreUnwatchedOnly => 'Unwatched only';
+
+  @override
+  String get exploreFavoritesOnly => 'Favorites only';
+
+  @override
+  String get exploreSurpriseMe => 'Surprise me';
+
+  @override
+  String playbackFromTime(String time) {
+    return 'from $time';
+  }
+
+  @override
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 }

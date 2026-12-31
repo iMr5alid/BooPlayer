@@ -71,21 +71,24 @@ class _PlaybackCategoryScreen extends StatelessWidget {
                   ),
                 ],
               ),
-              _SectionHeader(l10n.settingsWatchTogetherSection),
-              adaptiveListSection(
-                children: [
-                  _TvSettingsListTile(
-                    leading: const Icon(Icons.groups),
-                    title: Text(l10n.watchParties),
-                    subtitle: Text(l10n.settingsSyncplaySubtitle),
-                    onTap: () => context.pushSettingsScreen(
-                      const _SyncPlaySettingsScreen(),
+              if (AppScope.current.watchParties) ...[
+                _SectionHeader(l10n.settingsWatchTogetherSection),
+                adaptiveListSection(
+                  children: [
+                    _TvSettingsListTile(
+                      leading: const Icon(Icons.groups),
+                      title: Text(l10n.watchParties),
+                      subtitle: Text(l10n.settingsSyncplaySubtitle),
+                      onTap: () => context.pushSettingsScreen(
+                        const _SyncPlaySettingsScreen(),
+                      ),
                     ),
-                  ),
-                ],
-              ),
-              if ((canToggleGameBackend && _gamesOnAnyServer) ||
-                  usesNativeGameBackend) ...[
+                  ],
+                ),
+              ],
+              if (AppScope.current.retroGames &&
+                  ((canToggleGameBackend && _gamesOnAnyServer) ||
+                      usesNativeGameBackend)) ...[
                 _SectionHeader(l10n.games),
                 adaptiveListSection(
                   children: [

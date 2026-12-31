@@ -239,7 +239,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String appVersionFooter(String version) {
-    return 'Moonfin 版本 $version';
+    return 'BooPlayer 版本 $version';
   }
 
   @override
@@ -291,7 +291,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get secureStorageUnavailableMessage =>
-      'Moonfin 無法存取您的系統金鑰環。登入可以繼續，但在密鑰環解鎖之前，安全令牌儲存可能不可用。';
+      'BooPlayer 無法存取您的系統金鑰環。登入可以繼續，但在密鑰環解鎖之前，安全令牌儲存可能不可用。';
 
   @override
   String get ok => '好的';
@@ -304,7 +304,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get detailScreenStyleSubtitle =>
-      '「經典」係 Moonfin 原本嘅置中版面。「現代」係自適應嘅電影感版面。';
+      '「經典」係 BooPlayer 原本嘅置中版面。「現代」係自適應嘅電影感版面。';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -579,10 +579,10 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get recommendationSystemSubtitle =>
-      '用 Moonfin Recommends 嘅本機媒體庫演算法，或者網上 TMDb 嘅相似度指標。注意：網上推薦需要整合 Seerr。';
+      '用 BooPlayer Recommends 嘅本機媒體庫演算法，或者網上 TMDb 嘅相似度指標。注意：網上推薦需要整合 Seerr。';
 
   @override
-  String get recommendationSystemMoonfin => 'Moonfin 推介';
+  String get recommendationSystemMoonfin => 'BooPlayer 推介';
 
   @override
   String get recommendationSystemJellyfin => '伺服器推薦';
@@ -598,7 +598,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get recommendationsApplyParentalRatingCapSubtitle =>
-      '根據目標媒體嘅家長分級嚟限制 Moonfin Recommends 嘅建議';
+      '根據目標媒體嘅家長分級嚟限制 BooPlayer Recommends 嘅建議';
 
   @override
   String get interfaceStyle => '介面風格';
@@ -647,7 +647,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get appIconStarlight => '星光';
 
   @override
-  String get appIconAndroidCloses => 'Moonfin 將會關閉以更換圖示。請從新圖示重新開啟。';
+  String get appIconAndroidCloses => 'BooPlayer 將會關閉以更換圖示。請從新圖示重新開啟。';
 
   @override
   String get interfaceStyleAutomatic => '自動';
@@ -662,7 +662,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get interfaceLayout => '介面版面';
 
   @override
-  String get interfaceLayoutSubtitle => '若裝置偵測的版面有誤，可手動覆寫。重新啟動 Moonfin 後生效。';
+  String get interfaceLayoutSubtitle => '若裝置偵測的版面有誤，可手動覆寫。重新啟動 BooPlayer 後生效。';
 
   @override
   String get interfaceLayoutAutomatic => '自動';
@@ -873,7 +873,7 @@ class AppLocalizationsYue extends AppLocalizations {
   }
 
   @override
-  String get exitApp => '退出Moonfin？';
+  String get exitApp => '退出BooPlayer？';
 
   @override
   String get exitAppConfirmation => '您確定要退出嗎？';
@@ -2065,7 +2065,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get shuffleAllMusic => '隨機播放所有音樂';
 
   @override
-  String get carSignInPrompt => '用你部電話登入 Moonfin';
+  String get carSignInPrompt => '用你部電話登入 BooPlayer';
 
   @override
   String get carServerUnreachable => '連唔到你個伺服器';
@@ -2387,7 +2387,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get shortcutToggleFullscreen => '切換全螢幕';
 
   @override
-  String get shortcutQuit => '結束 Moonfin';
+  String get shortcutQuit => '結束 BooPlayer';
 
   @override
   String get shortcutPlayPause => '播放或暫停';
@@ -2555,7 +2555,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get bookReadingUnavailableMessage =>
-      '用手機、平板或電腦嘅 Moonfin 開啟就可以閱讀。有聲書依然可以喺呢度播放。';
+      '用手機、平板或電腦嘅 BooPlayer 開啟就可以閱讀。有聲書依然可以喺呢度播放。';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -3400,7 +3400,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get loadingAnimation => '載入動畫';
 
   @override
-  String get loadingAnimationDescription => '自訂 Moonfin 各處使用的載入動畫';
+  String get loadingAnimationDescription => '自訂 BooPlayer 各處使用的載入動畫';
 
   @override
   String get loadingAnimationConfiguration => '載入動畫設定';
@@ -4538,7 +4538,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get customMpvConfPath => '自訂 mpv.conf 路徑';
 
   @override
-  String get notSetMpvConf => '未設定。 Moonfin 將嘗試應用程式/資料資料夾中的預設 mpv.conf。';
+  String get notSetMpvConf => '未設定。 BooPlayer 將嘗試應用程式/資料資料夾中的預設 mpv.conf。';
 
   @override
   String get selectMpvConf => '選擇mpv.conf';
@@ -4827,7 +4827,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get downloadLocationLimitedByAndroid =>
-      'Android 淨係容許 Moonfin 寫入自己嘅資料夾，而且呢部裝置冇可移除儲存空間。開啟上方嘅「儲存到下載資料夾」，即可將下載內容放喺其他應用程式存取到嘅位置。';
+      'Android 淨係容許 BooPlayer 寫入自己嘅資料夾，而且呢部裝置冇可移除儲存空間。開啟上方嘅「儲存到下載資料夾」，即可將下載內容放喺其他應用程式存取到嘅位置。';
 
   @override
   String get saveToDownloadsFolder => '儲存到下載資料夾';
@@ -5146,7 +5146,8 @@ class AppLocalizationsYue extends AppLocalizations {
   String get libraryVisibility => '圖書館可見性';
 
   @override
-  String get libraryVisibilityDescription => '切換每個庫的主頁可見性。重新啟動 Moonfin 以使變更生效。';
+  String get libraryVisibilityDescription =>
+      '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
 
   @override
   String get showInNavigation => '在導航中顯示';
@@ -5203,7 +5204,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get mediaBarMode => '媒體欄風格';
 
   @override
-  String get mediaBarModeDescription => '在 Moonfin、MakD 之間進行選擇，或關閉媒體列';
+  String get mediaBarModeDescription => '在 BooPlayer、MakD 之間進行選擇，或關閉媒體列';
 
   @override
   String get peekHomeRows => '預覽主頁列';
@@ -6389,7 +6390,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get cancelRequest4k => '取消 4K 請求';
 
   @override
-  String get playInMoonfin => '玩 Moonfin';
+  String get playInMoonfin => '玩 BooPlayer';
 
   @override
   String get requestedByLabel => '請求者';
@@ -6453,7 +6454,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get removeFailedRequestError => '移除唔到呢個請求。請再試一次。';
 
   @override
-  String get itemNotFoundInLibrary => '在您的 Moonfin 庫中找不到項目';
+  String get itemNotFoundInLibrary => '在您的 BooPlayer 庫中找不到項目';
 
   @override
   String get errorSearchingLibrary => '搜尋庫時出錯';
@@ -8408,7 +8409,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminServerRebootInProgress => '伺服器正在重啟';
 
   @override
-  String get adminServerRebootMessage => '伺服器正在重新啟動，請重新啟動 Moonfin';
+  String get adminServerRebootMessage => '伺服器正在重新啟動，請重新啟動 BooPlayer';
 
   @override
   String get adminActiveSessions => '活躍會話';
@@ -12169,7 +12170,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get settingsLibraryVisibilitySubtitle =>
-      '切換每個庫的主頁可見性。重新啟動 Moonfin 以使變更生效。';
+      '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
 
   @override
   String get settingsMediaBarAndLocalPreviews => '媒體欄和本地預覽';
@@ -12300,13 +12301,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsPrivacyPolicy => '隱私權政策';
 
   @override
-  String get settingsPrivacyPolicySubtitle => 'Moonfin 如何處理您的數據';
+  String get settingsPrivacyPolicySubtitle => 'BooPlayer 如何處理您的數據';
 
   @override
   String get settingsCheckForUpdates => '檢查更新';
 
   @override
-  String get settingsCheckForUpdatesSubtitle => '檢查最新的 Moonfin 版本';
+  String get settingsCheckForUpdatesSubtitle => '檢查最新的 BooPlayer 版本';
 
   @override
   String get settingsBoth => '兩個都';
@@ -13002,10 +13003,10 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get sinceYouWatchedSourceDescription =>
-      '選擇推薦來源（「Moonfin 推薦」自訂本機演算法、來自你媒體伺服器的「伺服器推薦」，或 TMDb 相似度指標。注意：網上推薦需要整合 Seerr）。';
+      '選擇推薦來源（「BooPlayer 推薦」自訂本機演算法、來自你媒體伺服器的「伺服器推薦」，或 TMDb 相似度指標。注意：網上推薦需要整合 Seerr）。';
 
   @override
-  String get sinceYouWatchedSourceLocal => 'Moonfin 推介';
+  String get sinceYouWatchedSourceLocal => 'BooPlayer 推介';
 
   @override
   String get sinceYouWatchedSourceServer => '伺服器推薦';
@@ -13293,7 +13294,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get hdrToneMappingDescription =>
-      '設定為你螢幕的峰值亮度，高於此亮度的 HDR10 影片會由 Moonfin 進行色調映射，而非由螢幕處理。需要 tvOS 或 macOS 26。Dolby Vision 及 HDR10+ 會如常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
+      '設定為你螢幕的峰值亮度，高於此亮度的 HDR10 影片會由 BooPlayer 進行色調映射，而非由螢幕處理。需要 tvOS 或 macOS 26。Dolby Vision 及 HDR10+ 會如常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
 
   @override
   String get binauralHeadphones => '耳機雙耳音訊';
@@ -13341,7 +13342,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get cadenceTipSlowdownHint =>
-      '或在 Moonfin 的「播放」>「畫質與解碼」開啟「60 Hz 電視流暢播放 24 fps」。';
+      '或在 BooPlayer 的「播放」>「畫質與解碼」開啟「60 Hz 電視流暢播放 24 fps」。';
 
   @override
   String get useExternalPlayer => 'Use external player';
@@ -13418,7 +13419,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get webDiagnostics => '網頁診斷';
 
   @override
-  String get webDiagnosticsTitle => 'Moonfin 網頁診斷';
+  String get webDiagnosticsTitle => 'BooPlayer 網頁診斷';
 
   @override
   String get webDiagnosticsIntro => '用呢版嚟診斷瀏覽器嘅連線問題（CORS、混合內容同探索設定）。';
@@ -13431,11 +13432,11 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFailureBody =>
-      'Moonfin 偵測到有 HTTPS 網頁想呼叫 HTTP 嘅伺服器 URL。瀏覽器會喺要求去到你部伺服器之前就封鎖咗佢。';
+      'BooPlayer 偵測到有 HTTPS 網頁想呼叫 HTTP 嘅伺服器 URL。瀏覽器會喺要求去到你部伺服器之前就封鎖咗佢。';
 
   @override
   String get webDiagnosticsCorsFailureBody =>
-      'Moonfin 偵測到瀏覽器層面嘅要求失敗，通常係因為媒體伺服器度缺少咗 CORS 或者預檢標頭。';
+      'BooPlayer 偵測到瀏覽器層面嘅要求失敗，通常係因為媒體伺服器度缺少咗 CORS 或者預檢標頭。';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -13483,7 +13484,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFix =>
-      '解決方法：用 HTTPS 提供你嘅媒體伺服器或者代理端點，又或者淨係喺可信嘅本地網路度用 HTTP 載入 Moonfin。';
+      '解決方法：用 HTTPS 提供你嘅媒體伺服器或者代理端點，又或者淨係喺可信嘅本地網路度用 HTTP 載入 BooPlayer。';
 
   @override
   String get webDiagnosticsNoMixedContentDetected =>
@@ -13780,7 +13781,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get watchPartyRoomsEmpty => '你可以參與嘅觀看派對會顯示喺呢度。收到朋友嘅代碼？揀「使用代碼加入」。';
 
   @override
-  String get watchPartyPasteHint => '亦可在這裡貼上邀請連結。在手機上，連結會直接開啟 Moonfin 並進入派對。';
+  String get watchPartyPasteHint => '亦可在這裡貼上邀請連結。在手機上，連結會直接開啟 BooPlayer 並進入派對。';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -13833,7 +13834,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get watchPartyInviteHint =>
-      '可貼到任何聊天室，開啟後會顯示此伺服器的頁面，並附有「在 Moonfin 開啟」按鈕。';
+      '可貼到任何聊天室，開啟後會顯示此伺服器的頁面，並附有「在 BooPlayer 開啟」按鈕。';
 
   @override
   String get watchPartySendInvite => '發送邀請';
@@ -15558,7 +15559,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get impellerRenderingSubtitle =>
-      'Impeller 係 Flutter 新一代嘅 GPU 算圖器，動畫會順啲、少啲窒。喺部分電視盒同舊 GPU 上面可能會有花屏或者黑畫面；如果你見到咁就閂咗佢。「自動」會為你部裝置揀最啱嘅預設值。要重新啟動 Moonfin 先生效。';
+      'Impeller 係 Flutter 新一代嘅 GPU 算圖器，動畫會順啲、少啲窒。喺部分電視盒同舊 GPU 上面可能會有花屏或者黑畫面；如果你見到咁就閂咗佢。「自動」會為你部裝置揀最啱嘅預設值。要重新啟動 BooPlayer 先生效。';
 
   @override
   String get impellerAuto => '自動';
@@ -15574,7 +15575,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get impellerRestartMessage =>
-      'Moonfin 要重新啟動先可以更改算圖引擎。而家閂咗個應用程式，再開返就會生效。';
+      'BooPlayer 要重新啟動先可以更改算圖引擎。而家閂咗個應用程式，再開返就會生效。';
 
   @override
   String get impellerCloseNow => '而家閂咗應用程式';
@@ -16299,11 +16300,11 @@ class AppLocalizationsYue extends AppLocalizations {
   String get setupMoonbaseTitle => '將 Moonbase 新增至你的伺服器';
 
   @override
-  String get setupMoonbaseHint => '免費的伺服器外掛程式，解鎖更多 Moonfin 功能';
+  String get setupMoonbaseHint => '免費的伺服器外掛程式，解鎖更多 BooPlayer 功能';
 
   @override
   String get setupMoonbaseIntro =>
-      'Moonbase 係免費嘅，會喺你嘅伺服器上運行。安裝之後，Moonfin 即可享有：';
+      'Moonbase 係免費嘅，會喺你嘅伺服器上運行。安裝之後，BooPlayer 即可享有：';
 
   @override
   String get setupMoonbaseAskAdmin => '只有伺服器管理員先可以安裝。將呢條連結傳送俾佢哋。';
@@ -16436,14 +16437,14 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get autoDownloadTranscodedForegroundNote =>
-      '轉碼畫質僅於開啟 Moonfin 時下載。原始畫質亦支援背景下載。';
+      '轉碼畫質僅於開啟 BooPlayer 時下載。原始畫質亦支援背景下載。';
 
   @override
   String get autoDownloadTranscodedRunningNote =>
       '轉碼下載中斷後無法續傳，需要重新開始。原始畫質可以續傳。';
 
   @override
-  String get autoDownloadForegroundOnly => '僅於開啟 Moonfin 時下載';
+  String get autoDownloadForegroundOnly => '僅於開啟 BooPlayer 時下載';
 
   @override
   String get autoDownloadQualityTitle => '自動下載畫質';
@@ -16466,7 +16467,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get smartDownloadsEnableDescription =>
-      '在任何裝置看完一集後，Moonfin 會下載後續集數。透過這項功能下載的集數在觀看後會自動刪除。';
+      '在任何裝置看完一集後，BooPlayer 會下載後續集數。透過這項功能下載的集數在觀看後會自動刪除。';
 
   @override
   String get smartDownloadsKeepReady => '保留已下載集數';
@@ -16550,15 +16551,15 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get autoDownloadBackgroundRefreshSubtitle =>
-      '允許系統在關閉 Moonfin 時定期檢查新集數';
+      '允許系統在關閉 BooPlayer 時定期檢查新集數';
 
   @override
   String get autoDownloadBackgroundRefreshDenied =>
-      'Moonfin 的背景 App 重新整理已停用。請在 iOS 設定中啟用。';
+      'BooPlayer 的背景 App 重新整理已停用。請在 iOS 設定中啟用。';
 
   @override
   String get autoDownloadBackgroundRestrictedAndroid =>
-      'Android 設定已限制 Moonfin 的背景運作。';
+      'Android 設定已限制 BooPlayer 的背景運作。';
 
   @override
   String get autoDownloadCheckNow => '立即檢查';
@@ -16762,13 +16763,13 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get topShelfDescription =>
-      '選取 Moonfin 圖示時，Apple TV 主畫面上方所顯示的內容。此設定只會儲存在這部裝置。';
+      '選取 BooPlayer 圖示時，Apple TV 主畫面上方所顯示的內容。此設定只會儲存在這部裝置。';
 
   @override
   String get topShelfLatestMedia => '最新媒體';
 
   @override
-  String get topShelfAppBanner => 'Moonfin 橫幅';
+  String get topShelfAppBanner => 'BooPlayer 橫幅';
 
   @override
   String get keepVideoClearOfDynamicIsland => '避免影片被動態島遮擋';
@@ -17608,7 +17609,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return '呢個位址係 $serverName 嘅 Jellyfin 相容服務。Moonfin 可以直接經 $address 連接 Silo，使用 Silo 原生功能。';
+    return '呢個位址係 $serverName 嘅 Jellyfin 相容服務。BooPlayer 可以直接經 $address 連接 Silo，使用 Silo 原生功能。';
   }
 
   @override
@@ -17619,11 +17620,11 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      '呢個 Silo 伺服器需要較新版本嘅 Moonfin。請更新 Moonfin 後再使用。';
+      '呢個 Silo 伺服器需要較新版本嘅 BooPlayer。請更新 BooPlayer 後再使用。';
 
   @override
   String get siloServerUpdateRequired =>
-      '呢個 Silo 伺服器版本太舊，唔相容目前嘅 Moonfin。請更新 Silo 後再使用。';
+      '呢個 Silo 伺服器版本太舊，唔相容目前嘅 BooPlayer。請更新 Silo 後再使用。';
 
   @override
   String get siloTooManyAttempts => '嘗試次數過多。請稍後再試。';
@@ -17667,7 +17668,8 @@ class AppLocalizationsYue extends AppLocalizations {
   String get siloPlaybackUnavailable => '呢個 Silo 伺服器目前唔提供播放功能。';
 
   @override
-  String get siloPlaybackUpdateRequired => '呢個 Silo 伺服器需要較新版本嘅 Moonfin 先可以播放。';
+  String get siloPlaybackUpdateRequired =>
+      '呢個 Silo 伺服器需要較新版本嘅 BooPlayer 先可以播放。';
 
   @override
   String get siloPlaybackEndedOnServer => 'Silo 伺服器已經結束呢次播放。';
@@ -17756,7 +17758,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get rommUnlinkNote =>
-      '解除連結後，Moonfin 會停止使用你的 RomM 金鑰。該金鑰會保留在 RomM，直至你在 API 權杖中將其移除。';
+      '解除連結後，BooPlayer 會停止使用你的 RomM 金鑰。該金鑰會保留在 RomM，直至你在 API 權杖中將其移除。';
 
   @override
   String get rommUnlink => '解除連結';
@@ -17768,7 +17770,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get rommLinkDenied => '已在 RomM 中拒絕此連結請求。';
 
   @override
-  String get rommUnreachable => 'Moonfin 連唔到 RomM。請稍後再試。';
+  String get rommUnreachable => 'BooPlayer 連唔到 RomM。請稍後再試。';
 
   @override
   String get rommNotAvailable => '呢部伺服器冇 RomM 媒體庫。';
@@ -17795,6 +17797,22 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get readOnTmdb => '在 TMDB 閱讀';
+
+  @override
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
+
+  @override
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
+
+  @override
+  String get embyOnlyDetectNote => 'Works with Emby servers.';
+
+  @override
+  String embyOnlyServerError(String product) {
+    return 'That\'s a $product server. This app connects to Emby servers only.';
+  }
 
   @override
   String get addServerButtonSubtitle => '透過位址，或使用 Plex 或 Emby Connect 帳戶';
@@ -18161,7 +18179,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get calendarProblemAdminsOnly => '此伺服器只限管理員使用日曆功能。';
 
   @override
-  String get calendarProblemNeedsSeerr => '管理員需要先喺 Moonfin 登入 Seerr，先可以載入日曆。';
+  String get calendarProblemNeedsSeerr => '管理員需要先喺 BooPlayer 登入 Seerr，先可以載入日曆。';
 
   @override
   String get calendarProblemNotConfigured => '暫時未連結 Sonarr 或 Radarr 伺服器。';
@@ -18649,10 +18667,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get remoteMediaNotificationSubtitle => '在另一部裝置觀看時顯示系統媒體控制項';
 
   @override
-  String get remoteActivityWatching => '喺 Moonfin 睇緊';
+  String get remoteActivityWatching => '喺 BooPlayer 睇緊';
 
   @override
-  String get remoteActivityListening => '喺 Moonfin 聽緊';
+  String get remoteActivityListening => '喺 BooPlayer 聽緊';
 
   @override
   String get clickpadSeeking => '容許點按板跳轉';
@@ -19640,6 +19658,61 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String get audioRedetectSubtitle => '重新執行音訊偵測，並重設為建議設定。';
+
+  @override
+  String get detailScreenStyleAmber => 'Amber';
+
+  @override
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+
+  @override
+  String get themeAmber => 'Amber';
+
+  @override
+  String get themeAmberSubtitle => 'Pure black, dark glass and an amber accent';
+
+  @override
+  String get continueWatchingAction => 'Continue';
+
+  @override
+  String get exploreTitle => 'Explore';
+
+  @override
+  String get exploreAll => 'All';
+
+  @override
+  String get exploreEmpty => 'Nothing here matches';
+
+  @override
+  String get exploreSortRecentlyAdded => 'Recently added';
+
+  @override
+  String get exploreSortName => 'Name';
+
+  @override
+  String get exploreSortReleaseDate => 'Release date';
+
+  @override
+  String get exploreSortRating => 'Rating';
+
+  @override
+  String get exploreUnwatchedOnly => 'Unwatched only';
+
+  @override
+  String get exploreFavoritesOnly => 'Favorites only';
+
+  @override
+  String get exploreSurpriseMe => 'Surprise me';
+
+  @override
+  String playbackFromTime(String time) {
+    return 'from $time';
+  }
+
+  @override
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 }
 
 /// The translations for Yue Chinese Cantonese, as used in China (`yue_CN`).
@@ -19876,7 +19949,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String appVersionFooter(String version) {
-    return 'Moonfin 版本$version';
+    return 'BooPlayer 版本$version';
   }
 
   @override
@@ -19928,7 +20001,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get secureStorageUnavailableMessage =>
-      'Moonfin 无法访问您的系统密钥环。登录可以继续，但在密钥环解锁之前，安全令牌存储可能不可用。';
+      'BooPlayer 无法访问您的系统密钥环。登录可以继续，但在密钥环解锁之前，安全令牌存储可能不可用。';
 
   @override
   String get ok => '好的';
@@ -20215,10 +20288,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get recommendationSystemSubtitle =>
-      '使用“Moonfin 推荐”本地媒体库算法、您媒体服务器上的“服务器推荐”，或在线 TMDb 相似度指标。注意：在线推荐需要集成 Seerr。';
+      '使用“BooPlayer 推荐”本地媒体库算法、您媒体服务器上的“服务器推荐”，或在线 TMDb 相似度指标。注意：在线推荐需要集成 Seerr。';
 
   @override
-  String get recommendationSystemMoonfin => 'Moonfin 推荐';
+  String get recommendationSystemMoonfin => 'BooPlayer 推荐';
 
   @override
   String get recommendationSystemJellyfin => '服务器推荐';
@@ -20234,7 +20307,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get recommendationsApplyParentalRatingCapSubtitle =>
-      '根据目标媒体的家长分级限制“Moonfin 推荐”内容';
+      '根据目标媒体的家长分级限制“BooPlayer 推荐”内容';
 
   @override
   String get interfaceStyle => '界面风格';
@@ -20283,7 +20356,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get appIconStarlight => '星光';
 
   @override
-  String get appIconAndroidCloses => 'Moonfin 将关闭以更换图标。请通过新图标重新打开应用。';
+  String get appIconAndroidCloses => 'BooPlayer 将关闭以更换图标。请通过新图标重新打开应用。';
 
   @override
   String get interfaceStyleAutomatic => '自动';
@@ -20298,7 +20371,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get interfaceLayout => '界面布局';
 
   @override
-  String get interfaceLayoutSubtitle => '当设备识别有误时，手动覆盖检测到的布局。重启 Moonfin 后生效。';
+  String get interfaceLayoutSubtitle => '当设备识别有误时，手动覆盖检测到的布局。重启 BooPlayer 后生效。';
 
   @override
   String get interfaceLayoutAutomatic => '自动';
@@ -20374,7 +20447,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get settingsAppearanceThemeSubtitle =>
-      '在 Moonfin 和 Neon Pulse 之间切换，无需重新启动应用程序';
+      '在 BooPlayer 和 Neon Pulse 之间切换，无需重新启动应用程序';
 
   @override
   String get customThemeTitle => '自定义主题';
@@ -20509,7 +20582,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String get exitApp => '退出Moonfin？';
+  String get exitApp => '退出BooPlayer？';
 
   @override
   String get exitAppConfirmation => '您确定要退出吗？';
@@ -21701,7 +21774,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get shuffleAllMusic => '随机播放所有音乐';
 
   @override
-  String get carSignInPrompt => '请在您的手机上登入 Moonfin';
+  String get carSignInPrompt => '请在您的手机上登入 BooPlayer';
 
   @override
   String get carServerUnreachable => '无法连接到您的服务器';
@@ -22023,7 +22096,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get shortcutToggleFullscreen => '开启或关闭全屏';
 
   @override
-  String get shortcutQuit => '退出 Moonfin';
+  String get shortcutQuit => '退出 BooPlayer';
 
   @override
   String get shortcutPlayPause => '播放或暂停';
@@ -22191,7 +22264,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get bookReadingUnavailableMessage =>
-      '请在手机、平板或电脑上的 Moonfin 中打开阅读。有声书仍可在此播放。';
+      '请在手机、平板或电脑上的 BooPlayer 中打开阅读。有声书仍可在此播放。';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -23036,7 +23109,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get loadingAnimation => '加载动画';
 
   @override
-  String get loadingAnimationDescription => '自定义 Moonfin 全局使用的加载动画';
+  String get loadingAnimationDescription => '自定义 BooPlayer 全局使用的加载动画';
 
   @override
   String get loadingAnimationConfiguration => '加载动画配置';
@@ -24175,7 +24248,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get customMpvConfPath => '自定义 mpv.conf 路径';
 
   @override
-  String get notSetMpvConf => '未设置。 Moonfin 将尝试应用程序/数据文件夹中的默认 mpv.conf。';
+  String get notSetMpvConf => '未设置。 BooPlayer 将尝试应用程序/数据文件夹中的默认 mpv.conf。';
 
   @override
   String get selectMpvConf => '选择mpv.conf';
@@ -24462,7 +24535,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get downloadLocationLimitedByAndroid =>
-      'Android 仅允许 Moonfin 写入其专属文件夹，且此设备没有可移动存储设备。请开启上方的“保存到下载文件夹”选项，以便其他应用访问已下载的内容。';
+      'Android 仅允许 BooPlayer 写入其专属文件夹，且此设备没有可移动存储设备。请开启上方的“保存到下载文件夹”选项，以便其他应用访问已下载的内容。';
 
   @override
   String get saveToDownloadsFolder => '保存到下载文件夹';
@@ -24782,7 +24855,8 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get libraryVisibility => '图书馆可见性';
 
   @override
-  String get libraryVisibilityDescription => '切换每个库的主页可见性。重新启动 Moonfin 以使更改生效。';
+  String get libraryVisibilityDescription =>
+      '切换每个库的主页可见性。重新启动 BooPlayer 以使更改生效。';
 
   @override
   String get showInNavigation => '在导航中显示';
@@ -24839,7 +24913,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get mediaBarMode => '媒体栏风格';
 
   @override
-  String get mediaBarModeDescription => '在 Moonfin、MakD 之间进行选择，或关闭媒体栏';
+  String get mediaBarModeDescription => '在 BooPlayer、MakD 之间进行选择，或关闭媒体栏';
 
   @override
   String get peekHomeRows => '露出首页内容行';
@@ -26024,7 +26098,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get cancelRequest4k => '取消 4K 请求';
 
   @override
-  String get playInMoonfin => '玩 Moonfin';
+  String get playInMoonfin => '玩 BooPlayer';
 
   @override
   String get requestedByLabel => '请求人';
@@ -26088,7 +26162,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get removeFailedRequestError => '无法移除该请求。请重试。';
 
   @override
-  String get itemNotFoundInLibrary => '在您的 Moonfin 库中找不到项目';
+  String get itemNotFoundInLibrary => '在您的 BooPlayer 库中找不到项目';
 
   @override
   String get errorSearchingLibrary => '搜索库时出错';
@@ -28041,7 +28115,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminServerRebootInProgress => '服务器正在重启';
 
   @override
-  String get adminServerRebootMessage => '服务器正在重新启动，请重新启动 Moonfin';
+  String get adminServerRebootMessage => '服务器正在重新启动，请重新启动 BooPlayer';
 
   @override
   String get adminActiveSessions => '活跃会话';
@@ -31802,7 +31876,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get settingsLibraryVisibilitySubtitle =>
-      '切换每个库的主页可见性。重新启动 Moonfin 以使更改生效。';
+      '切换每个库的主页可见性。重新启动 BooPlayer 以使更改生效。';
 
   @override
   String get settingsMediaBarAndLocalPreviews => '媒体栏和本地预览';
@@ -31934,13 +32008,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsPrivacyPolicy => '隐私政策';
 
   @override
-  String get settingsPrivacyPolicySubtitle => 'Moonfin 如何处理您的数据';
+  String get settingsPrivacyPolicySubtitle => 'BooPlayer 如何处理您的数据';
 
   @override
   String get settingsCheckForUpdates => '检查更新';
 
   @override
-  String get settingsCheckForUpdatesSubtitle => '检查最新的 Moonfin 版本';
+  String get settingsCheckForUpdatesSubtitle => '检查最新的 BooPlayer 版本';
 
   @override
   String get settingsBoth => '两个都';
@@ -32652,10 +32726,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get sinceYouWatchedSourceDescription =>
-      '选择推荐来源（Moonfin 推荐为自定义本地算法，服务器推荐来自您的媒体服务器，或选用 TMDb 的相似度指标。注意：在线推荐需要集成 Seerr）。';
+      '选择推荐来源（BooPlayer 推荐为自定义本地算法，服务器推荐来自您的媒体服务器，或选用 TMDb 的相似度指标。注意：在线推荐需要集成 Seerr）。';
 
   @override
-  String get sinceYouWatchedSourceLocal => 'Moonfin 推荐';
+  String get sinceYouWatchedSourceLocal => 'BooPlayer 推荐';
 
   @override
   String get sinceYouWatchedSourceServer => '服务器推荐';
@@ -32945,7 +33019,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get hdrToneMappingDescription =>
-      '设为您的屏幕峰值亮度后，母版亮度更高的 HDR10 内容将由 Moonfin 进行色调映射，而非交给屏幕处理。需要 tvOS 或 macOS 26。Dolby Vision 和 HDR10+ 照常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 将以普通环绕声播放。';
+      '设为您的屏幕峰值亮度后，母版亮度更高的 HDR10 内容将由 BooPlayer 进行色调映射，而非交给屏幕处理。需要 tvOS 或 macOS 26。Dolby Vision 和 HDR10+ 照常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 将以普通环绕声播放。';
 
   @override
   String get binauralHeadphones => '耳机双耳音频';
@@ -32993,7 +33067,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get cadenceTipSlowdownHint =>
-      '或者在 Moonfin 的“播放 > 画质与解码”中开启“在 60 Hz 电视上流畅播放 24 fps”。';
+      '或者在 BooPlayer 的“播放 > 画质与解码”中开启“在 60 Hz 电视上流畅播放 24 fps”。';
 
   @override
   String get useExternalPlayer => 'Use external player';
@@ -33074,7 +33148,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get webDiagnostics => 'Web diagnostics';
 
   @override
-  String get webDiagnosticsTitle => 'Moonfin Web Diagnostics';
+  String get webDiagnosticsTitle => 'BooPlayer Web Diagnostics';
 
   @override
   String get webDiagnosticsIntro =>
@@ -33090,11 +33164,11 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get webDiagnosticsMixedContentFailureBody =>
-      'Moonfin detected an HTTPS page trying to call an HTTP server URL. Browsers block this request before it reaches your server.';
+      'BooPlayer detected an HTTPS page trying to call an HTTP server URL. Browsers block this request before it reaches your server.';
 
   @override
   String get webDiagnosticsCorsFailureBody =>
-      'Moonfin detected a browser-level request failure that is commonly caused by missing CORS or preflight headers on the media server.';
+      'BooPlayer detected a browser-level request failure that is commonly caused by missing CORS or preflight headers on the media server.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -33142,7 +33216,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get webDiagnosticsMixedContentFix =>
-      'Fix: serve your media server or proxy endpoint via HTTPS, or load Moonfin over HTTP on trusted local networks only.';
+      'Fix: serve your media server or proxy endpoint via HTTPS, or load BooPlayer over HTTP on trusted local networks only.';
 
   @override
   String get webDiagnosticsNoMixedContentDetected =>
@@ -33445,7 +33519,8 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get watchPartyRoomsEmpty => '可观看的派对会显示在此处。收到邀请码了吗？请选择“使用邀请码加入”。';
 
   @override
-  String get watchPartyPasteHint => '您也可以直接在此粘贴邀请链接。在手机上，打开链接会直接进入 Moonfin 派对。';
+  String get watchPartyPasteHint =>
+      '您也可以直接在此粘贴邀请链接。在手机上，打开链接会直接进入 BooPlayer 派对。';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -33498,7 +33573,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get watchPartyInviteHint =>
-      '可粘贴到任意聊天中。它会打开此服务器上的页面，其中包含“在 Moonfin 中打开”按钮。';
+      '可粘贴到任意聊天中。它会打开此服务器上的页面，其中包含“在 BooPlayer 中打开”按钮。';
 
   @override
   String get watchPartySendInvite => '发送邀请';
@@ -35235,7 +35310,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get impellerRenderingSubtitle =>
-      'Impeller 是 Flutter 的现代 GPU 渲染器，可带来更流畅的动画并减少卡顿。在部分电视盒子和较旧的 GPU 上，它可能导致画面异常或黑屏；如遇此类情况，请将其关闭。选择“自动”将为您的设备挑选最佳默认设置。重启 Moonfin 后生效。';
+      'Impeller 是 Flutter 的现代 GPU 渲染器，可带来更流畅的动画并减少卡顿。在部分电视盒子和较旧的 GPU 上，它可能导致画面异常或黑屏；如遇此类情况，请将其关闭。选择“自动”将为您的设备挑选最佳默认设置。重启 BooPlayer 后生效。';
 
   @override
   String get impellerAuto => '自动';
@@ -35251,7 +35326,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get impellerRestartMessage =>
-      '更改渲染引擎需要重启 Moonfin。请立即关闭应用，然后重新打开以应用更改。';
+      '更改渲染引擎需要重启 BooPlayer。请立即关闭应用，然后重新打开以应用更改。';
 
   @override
   String get impellerCloseNow => '立即关闭应用';
@@ -35570,6 +35645,36 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get seerrStatusPilot => '试播集';
+
+  @override
+  String seerrReleasedDecade(int year) {
+    return '$year 年代';
+  }
+
+  @override
+  String seerrReleasedBefore(int year) {
+    return '早于 $year 年';
+  }
+
+  @override
+  String seerrMinimumValue(int value) {
+    return '$value+';
+  }
+
+  @override
+  String seerrRuntimeUnder(String duration) {
+    return '少于 $duration';
+  }
+
+  @override
+  String seerrRuntimeBetween(String from, String to) {
+    return '$from 至 $to';
+  }
+
+  @override
+  String seerrRuntimeOver(String duration) {
+    return '超过 $duration';
+  }
 
   @override
   String get subtitleHdrSeparate => '独立 HDR 样式';
@@ -35945,10 +36050,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get setupMoonbaseTitle => '将 Moonbase 添加到您的服务器';
 
   @override
-  String get setupMoonbaseHint => '免费的服务器插件，解锁更多 Moonfin 功能';
+  String get setupMoonbaseHint => '免费的服务器插件，解锁更多 BooPlayer 功能';
 
   @override
-  String get setupMoonbaseIntro => 'Moonbase 免费且运行在您的服务器上。安装后，Moonfin 将获得：';
+  String get setupMoonbaseIntro => 'Moonbase 免费且运行在您的服务器上。安装后，BooPlayer 将获得：';
 
   @override
   String get setupMoonbaseAskAdmin => '仅服务器管理员可以安装。请将此链接发送给管理员。';
@@ -36081,14 +36186,14 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get autoDownloadTranscodedForegroundNote =>
-      '转码画质仅在 Moonfin 打开时下载。原始画质也可在后台下载。';
+      '转码画质仅在 BooPlayer 打开时下载。原始画质也可在后台下载。';
 
   @override
   String get autoDownloadTranscodedRunningNote =>
       '转码下载中断后无法断点续传，需要从头开始。原始画质支持断点续传。';
 
   @override
-  String get autoDownloadForegroundOnly => '仅在 Moonfin 打开时下载';
+  String get autoDownloadForegroundOnly => '仅在 BooPlayer 打开时下载';
 
   @override
   String get autoDownloadQualityTitle => '自动下载画质';
@@ -36111,7 +36216,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get smartDownloadsEnableDescription =>
-      '当您在任意设备上看完一集后，Moonfin 会下载接下来的剧集。这些剧集在观看后会被删除。';
+      '当您在任意设备上看完一集后，BooPlayer 会下载接下来的剧集。这些剧集在观看后会被删除。';
 
   @override
   String get smartDownloadsKeepReady => '保留已下载集数';
@@ -36195,15 +36300,15 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get autoDownloadBackgroundRefreshSubtitle =>
-      '允许系统在 Moonfin 关闭时定期检查新剧集';
+      '允许系统在 BooPlayer 关闭时定期检查新剧集';
 
   @override
   String get autoDownloadBackgroundRefreshDenied =>
-      'Moonfin 的后台 App 刷新已停用。请在 iOS 设置中启用。';
+      'BooPlayer 的后台 App 刷新已停用。请在 iOS 设置中启用。';
 
   @override
   String get autoDownloadBackgroundRestrictedAndroid =>
-      'Moonfin 的后台使用已在 Android 设置中受到限制。';
+      'BooPlayer 的后台使用已在 Android 设置中受到限制。';
 
   @override
   String get autoDownloadCheckNow => '立即检查';
@@ -36407,13 +36512,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get topShelfDescription =>
-      '在 Apple TV 主屏幕上选中 Moonfin 图标时，图标上方显示的内容。此设置仅保存在本设备上。';
+      '在 Apple TV 主屏幕上选中 BooPlayer 图标时，图标上方显示的内容。此设置仅保存在本设备上。';
 
   @override
   String get topShelfLatestMedia => '最新媒体';
 
   @override
-  String get topShelfAppBanner => 'Moonfin 横幅';
+  String get topShelfAppBanner => 'BooPlayer 横幅';
 
   @override
   String get keepVideoClearOfDynamicIsland => '视频避开灵动岛';
@@ -37254,7 +37359,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return '此地址是 $serverName 的 Jellyfin 兼容服务。Moonfin 可通过 $address 直接连接到 Silo，并使用 Silo 的原生功能。';
+    return '此地址是 $serverName 的 Jellyfin 兼容服务。BooPlayer 可通过 $address 直接连接到 Silo，并使用 Silo 的原生功能。';
   }
 
   @override
@@ -37265,11 +37370,11 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get siloAppUpdateRequired =>
-      '此 Silo 服务器需要更新版本的 Moonfin。请更新 Moonfin 后使用。';
+      '此 Silo 服务器需要更新版本的 BooPlayer。请更新 BooPlayer 后使用。';
 
   @override
   String get siloServerUpdateRequired =>
-      '此 Silo 服务器版本过旧，无法与此版本的 Moonfin 兼容。请更新 Silo 后使用。';
+      '此 Silo 服务器版本过旧，无法与此版本的 BooPlayer 兼容。请更新 Silo 后使用。';
 
   @override
   String get siloTooManyAttempts => '尝试次数过多。请稍后重试。';
@@ -37313,7 +37418,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get siloPlaybackUnavailable => '此 Silo 服务器未启用播放功能。';
 
   @override
-  String get siloPlaybackUpdateRequired => '此 Silo 服务器需要更新版本的 Moonfin 才能播放。';
+  String get siloPlaybackUpdateRequired => '此 Silo 服务器需要更新版本的 BooPlayer 才能播放。';
 
   @override
   String get siloPlaybackEndedOnServer => '播放已在 Silo 服务器端结束。';
@@ -37402,7 +37507,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String get rommUnlinkNote =>
-      '取消关联后，Moonfin 将停止使用您的 RomM 密钥。该密钥会继续保留在 RomM 中，直至您前往 RomM 的 API 令牌中将其移除。';
+      '取消关联后，BooPlayer 将停止使用您的 RomM 密钥。该密钥会继续保留在 RomM 中，直至您前往 RomM 的 API 令牌中将其移除。';
 
   @override
   String get rommUnlink => '取消关联';
@@ -37414,7 +37519,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get rommLinkDenied => '已在 RomM 中拒绝此次关联请求。';
 
   @override
-  String get rommUnreachable => 'Moonfin 无法连接到 RomM。请稍后重试。';
+  String get rommUnreachable => 'BooPlayer 无法连接到 RomM。请稍后重试。';
 
   @override
   String get rommNotAvailable => '此服务器没有 RomM 游戏库。';
@@ -37629,6 +37734,12 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsLivePreview => '实时预览';
 
   @override
+  String get settingsHide => '隐藏设置';
+
+  @override
+  String get settingsShow => '显示设置';
+
+  @override
   String settingsPreviewShowsOn(String screen) {
     return '将在 $screen 预览中显示';
   }
@@ -37801,7 +37912,8 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get calendarProblemAdminsOnly => '此服务器的日历仅限管理员访问。';
 
   @override
-  String get calendarProblemNeedsSeerr => '需由管理员在 Moonfin 中登入 Seerr 后，方可加载日历。';
+  String get calendarProblemNeedsSeerr =>
+      '需由管理员在 BooPlayer 中登入 Seerr 后，方可加载日历。';
 
   @override
   String get calendarProblemNotConfigured => '尚未关联 Sonarr 或 Radarr 服务器。';
@@ -38291,10 +38403,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get remoteMediaNotificationSubtitle => '在其他设备上观看时显示系统媒体控制';
 
   @override
-  String get remoteActivityWatching => '正在 Moonfin 上观看';
+  String get remoteActivityWatching => '正在 BooPlayer 上观看';
 
   @override
-  String get remoteActivityListening => '正在 Moonfin 上收听';
+  String get remoteActivityListening => '正在 BooPlayer 上收听';
 
   @override
   String get clickpadSeeking => '允许点按板跳转进度';
@@ -39518,7 +39630,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String appVersionFooter(String version) {
-    return 'Moonfin 版本 $version';
+    return 'BooPlayer 版本 $version';
   }
 
   @override
@@ -39570,7 +39682,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get secureStorageUnavailableMessage =>
-      'Moonfin 無法存取您的系統鑰匙圈。您仍可繼續登入，但在解鎖鑰匙圈前，可能無法使用安全權杖儲存功能。';
+      'BooPlayer 無法存取您的系統鑰匙圈。您仍可繼續登入，但在解鎖鑰匙圈前，可能無法使用安全權杖儲存功能。';
 
   @override
   String get ok => '好的';
@@ -39844,10 +39956,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get recommendationSystemSubtitle =>
-      '使用「Moonfin 推薦」本地媒體庫演算法、媒體伺服器的「伺服器推薦」，或網上 TMDb 的相似度指標。注意：網上推薦需要整合 Seerr。';
+      '使用「BooPlayer 推薦」本地媒體庫演算法、媒體伺服器的「伺服器推薦」，或網上 TMDb 的相似度指標。注意：網上推薦需要整合 Seerr。';
 
   @override
-  String get recommendationSystemMoonfin => 'Moonfin 推薦';
+  String get recommendationSystemMoonfin => 'BooPlayer 推薦';
 
   @override
   String get recommendationSystemJellyfin => '伺服器推薦';
@@ -39863,7 +39975,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get recommendationsApplyParentalRatingCapSubtitle =>
-      '按目標媒體的內容分級限制「Moonfin 推薦」的建議內容';
+      '按目標媒體的內容分級限制「BooPlayer 推薦」的建議內容';
 
   @override
   String get interfaceStyle => '介面風格';
@@ -39912,7 +40024,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get appIconStarlight => '星光';
 
   @override
-  String get appIconAndroidCloses => 'Moonfin 將會關閉以更改圖示。請從新圖示重新開啟。';
+  String get appIconAndroidCloses => 'BooPlayer 將會關閉以更改圖示。請從新圖示重新開啟。';
 
   @override
   String get interfaceStyleAutomatic => '自動';
@@ -39928,7 +40040,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get interfaceLayoutSubtitle =>
-      '如裝置偵測有誤，可覆寫系統偵測的版面。重新啟動 Moonfin 後變更即會生效。';
+      '如裝置偵測有誤，可覆寫系統偵測的版面。重新啟動 BooPlayer 後變更即會生效。';
 
   @override
   String get interfaceLayoutAutomatic => '自動';
@@ -40139,7 +40251,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   }
 
   @override
-  String get exitApp => '退出Moonfin？';
+  String get exitApp => '退出BooPlayer？';
 
   @override
   String get exitAppConfirmation => '您確定要退出嗎？';
@@ -41330,7 +41442,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get shuffleAllMusic => '隨機播放所有音樂';
 
   @override
-  String get carSignInPrompt => '請在手機上登入 Moonfin';
+  String get carSignInPrompt => '請在手機上登入 BooPlayer';
 
   @override
   String get carServerUnreachable => '無法連接到你的伺服器';
@@ -41652,7 +41764,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get shortcutToggleFullscreen => '開啟或關閉全螢幕';
 
   @override
-  String get shortcutQuit => '結束 Moonfin';
+  String get shortcutQuit => '結束 BooPlayer';
 
   @override
   String get shortcutPlayPause => '播放或暫停';
@@ -41820,7 +41932,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get bookReadingUnavailableMessage =>
-      '請在手機、平板電腦或電腦上的 Moonfin 開啟以閱讀。有聲書仍可在此播放。';
+      '請在手機、平板電腦或電腦上的 BooPlayer 開啟以閱讀。有聲書仍可在此播放。';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -42663,7 +42775,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get loadingAnimation => '載入動畫';
 
   @override
-  String get loadingAnimationDescription => '自訂 Moonfin 中使用的載入動畫';
+  String get loadingAnimationDescription => '自訂 BooPlayer 中使用的載入動畫';
 
   @override
   String get loadingAnimationConfiguration => '載入動畫設定';
@@ -43802,7 +43914,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get customMpvConfPath => '自訂 mpv.conf 路徑';
 
   @override
-  String get notSetMpvConf => '未設定。 Moonfin 將嘗試應用程式 / 資料資料夾中的預設 mpv.conf。';
+  String get notSetMpvConf => '未設定。 BooPlayer 將嘗試應用程式 / 資料資料夾中的預設 mpv.conf。';
 
   @override
   String get selectMpvConf => '選擇 mpv.conf';
@@ -44090,7 +44202,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get downloadLocationLimitedByAndroid =>
-      'Android 僅允許 Moonfin 寫入其專用資料夾，而此裝置沒有可移除式儲存空間。請開啟上方的「儲存至下載資料夾」，將下載內容存放於其他應用程式可存取的位置。';
+      'Android 僅允許 BooPlayer 寫入其專用資料夾，而此裝置沒有可移除式儲存空間。請開啟上方的「儲存至下載資料夾」，將下載內容存放於其他應用程式可存取的位置。';
 
   @override
   String get saveToDownloadsFolder => '儲存到下載資料夾';
@@ -44409,7 +44521,8 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get libraryVisibility => '媒體庫可見性';
 
   @override
-  String get libraryVisibilityDescription => '切換每個庫的主頁可見性。重新啟動 Moonfin 以使變更生效。';
+  String get libraryVisibilityDescription =>
+      '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
 
   @override
   String get showInNavigation => '在導航中顯示';
@@ -44466,7 +44579,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get mediaBarMode => '媒體欄風格';
 
   @override
-  String get mediaBarModeDescription => '在 Moonfin、MakD 之間進行選擇，或關閉媒體列';
+  String get mediaBarModeDescription => '在 BooPlayer、MakD 之間進行選擇，或關閉媒體列';
 
   @override
   String get peekHomeRows => '露出主頁首列';
@@ -45647,7 +45760,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get cancelRequest4k => '取消 4K 請求';
 
   @override
-  String get playInMoonfin => '玩 Moonfin';
+  String get playInMoonfin => '玩 BooPlayer';
 
   @override
   String get requestedByLabel => '請求者';
@@ -45711,7 +45824,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get removeFailedRequestError => '無法移除此請求。請再試一次。';
 
   @override
-  String get itemNotFoundInLibrary => '在您的 Moonfin 庫中找不到項目';
+  String get itemNotFoundInLibrary => '在您的 BooPlayer 庫中找不到項目';
 
   @override
   String get errorSearchingLibrary => '搜尋庫時出錯';
@@ -47662,7 +47775,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminServerRebootInProgress => '伺服器正在重啟';
 
   @override
-  String get adminServerRebootMessage => '伺服器正在重新啟動，請重新啟動 Moonfin';
+  String get adminServerRebootMessage => '伺服器正在重新啟動，請重新啟動 BooPlayer';
 
   @override
   String get adminActiveSessions => '活躍會話';
@@ -51423,7 +51536,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get settingsLibraryVisibilitySubtitle =>
-      '切換每個庫的主頁可見性。重新啟動 Moonfin 以使變更生效。';
+      '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
 
   @override
   String get settingsMediaBarAndLocalPreviews => '媒體欄和本地預覽';
@@ -51554,13 +51667,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsPrivacyPolicy => '隱私權政策';
 
   @override
-  String get settingsPrivacyPolicySubtitle => 'Moonfin 如何處理您的數據';
+  String get settingsPrivacyPolicySubtitle => 'BooPlayer 如何處理您的數據';
 
   @override
   String get settingsCheckForUpdates => '檢查更新';
 
   @override
-  String get settingsCheckForUpdatesSubtitle => '檢查最新的 Moonfin 版本';
+  String get settingsCheckForUpdatesSubtitle => '檢查最新的 BooPlayer 版本';
 
   @override
   String get settingsBoth => '兩者';
@@ -52260,10 +52373,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get sinceYouWatchedSourceDescription =>
-      '選擇推薦來源（「Moonfin 推薦」的自訂本機演算法、來自媒體伺服器的「伺服器推薦」，或 TMDb 的相似度指標。注意：網上推薦需要整合 Seerr）。';
+      '選擇推薦來源（「BooPlayer 推薦」的自訂本機演算法、來自媒體伺服器的「伺服器推薦」，或 TMDb 的相似度指標。注意：網上推薦需要整合 Seerr）。';
 
   @override
-  String get sinceYouWatchedSourceLocal => 'Moonfin 推薦';
+  String get sinceYouWatchedSourceLocal => 'BooPlayer 推薦';
 
   @override
   String get sinceYouWatchedSourceServer => '伺服器推薦';
@@ -52551,7 +52664,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get hdrToneMappingDescription =>
-      '將此項設為螢幕的峰值亮度後，母帶亮度更高的 HDR10 內容會由 Moonfin 進行色調對應，而非交由螢幕處理。需要 tvOS 或 macOS 26。Dolby Vision 及 HDR10+ 會照常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
+      '將此項設為螢幕的峰值亮度後，母帶亮度更高的 HDR10 內容會由 BooPlayer 進行色調對應，而非交由螢幕處理。需要 tvOS 或 macOS 26。Dolby Vision 及 HDR10+ 會照常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
 
   @override
   String get binauralHeadphones => '耳機雙耳音訊';
@@ -52599,7 +52712,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get cadenceTipSlowdownHint =>
-      '或者在 Moonfin 的「播放」>「畫質與解碼」中，開啟「在 60 Hz 電視上流暢播放 24 fps」。';
+      '或者在 BooPlayer 的「播放」>「畫質與解碼」中，開啟「在 60 Hz 電視上流暢播放 24 fps」。';
 
   @override
   String get useExternalPlayer => 'Use external player';
@@ -52677,7 +52790,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get webDiagnostics => '網頁診斷';
 
   @override
-  String get webDiagnosticsTitle => 'Moonfin 網頁診斷';
+  String get webDiagnosticsTitle => 'BooPlayer 網頁診斷';
 
   @override
   String get webDiagnosticsIntro => '使用此頁面診斷瀏覽器連線問題（CORS、混合內容與探索設定）。';
@@ -52690,11 +52803,11 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get webDiagnosticsMixedContentFailureBody =>
-      'Moonfin 偵測到 HTTPS 頁面正嘗試呼叫 HTTP 伺服器網址。瀏覽器會在請求抵達伺服器前先行封鎖。';
+      'BooPlayer 偵測到 HTTPS 頁面正嘗試呼叫 HTTP 伺服器網址。瀏覽器會在請求抵達伺服器前先行封鎖。';
 
   @override
   String get webDiagnosticsCorsFailureBody =>
-      'Moonfin 偵測到瀏覽器層級的請求失敗，通常是由於媒體伺服器缺少 CORS 或預檢標頭所致。';
+      'BooPlayer 偵測到瀏覽器層級的請求失敗，通常是由於媒體伺服器缺少 CORS 或預檢標頭所致。';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -52742,7 +52855,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get webDiagnosticsMixedContentFix =>
-      '解決方法：透過 HTTPS 提供媒體伺服器或代理端點服務，或僅在受信任的區域網路中使用 HTTP 載入 Moonfin。';
+      '解決方法：透過 HTTPS 提供媒體伺服器或代理端點服務，或僅在受信任的區域網路中使用 HTTP 載入 BooPlayer。';
 
   @override
   String get webDiagnosticsNoMixedContentDetected =>
@@ -53037,7 +53150,8 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get watchPartyRoomsEmpty => '你可以觀看的派對會顯示在這裡。收到別人的代碼？請選擇「使用代碼加入」。';
 
   @override
-  String get watchPartyPasteHint => '你亦可在這裡貼上邀請連結。在手機上，連結會直接開啟 Moonfin 並進入派對。';
+  String get watchPartyPasteHint =>
+      '你亦可在這裡貼上邀請連結。在手機上，連結會直接開啟 BooPlayer 並進入派對。';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -53090,7 +53204,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get watchPartyInviteHint =>
-      '貼上到任何聊天室，即可開啟此伺服器上的頁面，當中附有「在 Moonfin 中開啟」按鈕。';
+      '貼上到任何聊天室，即可開啟此伺服器上的頁面，當中附有「在 BooPlayer 中開啟」按鈕。';
 
   @override
   String get watchPartySendInvite => '傳送邀請';
@@ -54811,7 +54925,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get impellerRenderingSubtitle =>
-      'Impeller 是 Flutter 的現代 GPU 渲染器，可提供更流暢的動畫效果並減少畫面停頓。在部分電視盒及較舊的 GPU 上，可能會出現畫面異常或黑畫面；如遇上述情況，請將其關閉。「自動」會為你的裝置選擇最佳預設值。重新啟動 Moonfin 以套用變更。';
+      'Impeller 是 Flutter 的現代 GPU 渲染器，可提供更流暢的動畫效果並減少畫面停頓。在部分電視盒及較舊的 GPU 上，可能會出現畫面異常或黑畫面；如遇上述情況，請將其關閉。「自動」會為你的裝置選擇最佳預設值。重新啟動 BooPlayer 以套用變更。';
 
   @override
   String get impellerAuto => '自動';
@@ -54827,7 +54941,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get impellerRestartMessage =>
-      'Moonfin 需要重新啟動以變更渲染引擎。請立即關閉應用程式，然後重新開啟以套用變更。';
+      'BooPlayer 需要重新啟動以變更渲染引擎。請立即關閉應用程式，然後重新開啟以套用變更。';
 
   @override
   String get impellerCloseNow => '立即關閉應用程式';
@@ -55549,10 +55663,11 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get setupMoonbaseTitle => '將 Moonbase 新增至你的伺服器';
 
   @override
-  String get setupMoonbaseHint => '免費的伺服器外掛程式，解鎖更多 Moonfin 功能';
+  String get setupMoonbaseHint => '免費的伺服器外掛程式，解鎖更多 BooPlayer 功能';
 
   @override
-  String get setupMoonbaseIntro => 'Moonbase 免費在你的伺服器上執行。安裝後，Moonfin 將提供以下功能：';
+  String get setupMoonbaseIntro =>
+      'Moonbase 免費在你的伺服器上執行。安裝後，BooPlayer 將提供以下功能：';
 
   @override
   String get setupMoonbaseAskAdmin => '只有伺服器管理員可以安裝。請將此連結傳送給管理員。';
@@ -55684,14 +55799,14 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get autoDownloadTranscodedForegroundNote =>
-      '轉碼畫質只會在 Moonfin 開啟時下載。原始畫質亦可於背景下載。';
+      '轉碼畫質只會在 BooPlayer 開啟時下載。原始畫質亦可於背景下載。';
 
   @override
   String get autoDownloadTranscodedRunningNote =>
       '轉碼下載中斷後無法續傳，需要從頭重新下載。原始畫質支援續傳。';
 
   @override
-  String get autoDownloadForegroundOnly => '僅在 Moonfin 開啟時下載';
+  String get autoDownloadForegroundOnly => '僅在 BooPlayer 開啟時下載';
 
   @override
   String get autoDownloadQualityTitle => '自動下載畫質';
@@ -55714,7 +55829,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get smartDownloadsEnableDescription =>
-      '當你在任何裝置觀看完一集後，Moonfin 會下載後續集數。透過此功能下載的集數在觀看後會被刪除。';
+      '當你在任何裝置觀看完一集後，BooPlayer 會下載後續集數。透過此功能下載的集數在觀看後會被刪除。';
 
   @override
   String get smartDownloadsKeepReady => '保留下載的集數';
@@ -55798,15 +55913,15 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get autoDownloadBackgroundRefreshSubtitle =>
-      '允許系統在 Moonfin 關閉期間定期檢查新集數';
+      '允許系統在 BooPlayer 關閉期間定期檢查新集數';
 
   @override
   String get autoDownloadBackgroundRefreshDenied =>
-      'Moonfin 的背景 App 重新整理已停用。請在 iOS 設定中啟用。';
+      'BooPlayer 的背景 App 重新整理已停用。請在 iOS 設定中啟用。';
 
   @override
   String get autoDownloadBackgroundRestrictedAndroid =>
-      'Moonfin 的背景使用權限已在 Android 設定中受到限制。';
+      'BooPlayer 的背景使用權限已在 Android 設定中受到限制。';
 
   @override
   String get autoDownloadCheckNow => '立即檢查';
@@ -56006,13 +56121,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get topShelfDescription =>
-      '選取 Moonfin 圖示時，Apple TV 主畫面在其上方顯示的內容。此設定只會儲存在此裝置上。';
+      '選取 BooPlayer 圖示時，Apple TV 主畫面在其上方顯示的內容。此設定只會儲存在此裝置上。';
 
   @override
   String get topShelfLatestMedia => '最新媒體';
 
   @override
-  String get topShelfAppBanner => 'Moonfin 橫幅';
+  String get topShelfAppBanner => 'BooPlayer 橫幅';
 
   @override
   String get keepVideoClearOfDynamicIsland => '避免動態島遮擋影片';
@@ -56848,7 +56963,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return '此位址為 $serverName 的 Jellyfin 相容服務。Moonfin 可直接透過 $address 連接 Silo，並使用 Silo 的專屬功能。';
+    return '此位址為 $serverName 的 Jellyfin 相容服務。BooPlayer 可直接透過 $address 連接 Silo，並使用 Silo 的專屬功能。';
   }
 
   @override
@@ -56859,11 +56974,11 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get siloAppUpdateRequired =>
-      '此 Silo 伺服器需要較新版本的 Moonfin。請更新 Moonfin 以繼續使用。';
+      '此 Silo 伺服器需要較新版本的 BooPlayer。請更新 BooPlayer 以繼續使用。';
 
   @override
   String get siloServerUpdateRequired =>
-      '此 Silo 伺服器版本過舊，與目前版本的 Moonfin 不相容。請更新 Silo 以繼續使用。';
+      '此 Silo 伺服器版本過舊，與目前版本的 BooPlayer 不相容。請更新 Silo 以繼續使用。';
 
   @override
   String get siloTooManyAttempts => '嘗試次數過多。請稍後再試。';
@@ -56905,7 +57020,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get siloPlaybackUnavailable => '此 Silo 伺服器無法使用播放功能。';
 
   @override
-  String get siloPlaybackUpdateRequired => '此 Silo 伺服器需要較新版本的 Moonfin 才能播放。';
+  String get siloPlaybackUpdateRequired => '此 Silo 伺服器需要較新版本的 BooPlayer 才能播放。';
 
   @override
   String get siloPlaybackEndedOnServer => 'Silo 伺服器已結束播放。';
@@ -56993,7 +57108,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String get rommUnlinkNote =>
-      '解除連結後，Moonfin 將停止使用你的 RomM 金鑰。該金鑰會保留在 RomM 中，直至你從 RomM 的 API 權杖中將其移除。';
+      '解除連結後，BooPlayer 將停止使用你的 RomM 金鑰。該金鑰會保留在 RomM 中，直至你從 RomM 的 API 權杖中將其移除。';
 
   @override
   String get rommUnlink => '解除連結';
@@ -57005,7 +57120,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get rommLinkDenied => '連結請求已在 RomM 中被拒絕。';
 
   @override
-  String get rommUnreachable => 'Moonfin 無法連接 RomM。請稍後再試。';
+  String get rommUnreachable => 'BooPlayer 無法連接 RomM。請稍後再試。';
 
   @override
   String get rommNotAvailable => '此伺服器沒有 RomM 媒體庫。';
@@ -57392,7 +57507,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get calendarProblemAdminsOnly => '此伺服器的日曆僅限管理員存取。';
 
   @override
-  String get calendarProblemNeedsSeerr => '管理員需要先在 Moonfin 登入 Seerr，日曆才能載入。';
+  String get calendarProblemNeedsSeerr => '管理員需要先在 BooPlayer 登入 Seerr，日曆才能載入。';
 
   @override
   String get calendarProblemNotConfigured => '尚未連結 Sonarr 或 Radarr 伺服器。';
@@ -57882,10 +57997,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get remoteMediaNotificationSubtitle => '在另一部裝置觀看時顯示系統媒體控制選項';
 
   @override
-  String get remoteActivityWatching => '正在 Moonfin 上觀看';
+  String get remoteActivityWatching => '正在 BooPlayer 上觀看';
 
   @override
-  String get remoteActivityListening => '正在 Moonfin 收聽';
+  String get remoteActivityListening => '正在 BooPlayer 收聽';
 
   @override
   String get clickpadSeeking => '允許使用點按板跳轉';

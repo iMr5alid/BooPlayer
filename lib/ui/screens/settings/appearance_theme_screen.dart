@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:get_it/get_it.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 import 'package:moonfin_design/moonfin_design.dart';
 
 import '../../../data/services/plugin_sync_service.dart';
@@ -168,6 +169,7 @@ class _AppearanceThemeScreenState extends State<AppearanceThemeScreen> {
       ThemeRegistry.neonPulseId => l10n.themeNeonPulse,
       ThemeRegistry.glassId => l10n.themeGlass,
       ThemeRegistry.eightbitHeroId => l10n.theme8BitHero,
+      ThemeRegistry.amberId => l10n.themeAmber,
       _ => spec.displayName,
     };
   }
@@ -178,17 +180,21 @@ class _AppearanceThemeScreenState extends State<AppearanceThemeScreen> {
       ThemeRegistry.neonPulseId => l10n.themeNeonPulseSubtitle,
       ThemeRegistry.glassId => l10n.themeGlassSubtitle,
       ThemeRegistry.eightbitHeroId => l10n.theme8BitHeroSubtitle,
+      ThemeRegistry.amberId => l10n.themeAmberSubtitle,
       _ => spec.description,
     };
   }
 
   static int _themeSortRank(String id) {
-    if (id == ThemeRegistry.booplayerId) return 0;
-    if (id == ThemeRegistry.moonfinId) return 1;
-    if (id == ThemeRegistry.neonPulseId) return 2;
-    if (id == ThemeRegistry.glassId) return 3;
-    if (id == ThemeRegistry.eightbitHeroId) return 4;
-    return 5;
+    // The app's own looks lead the list where they're the ones it opens in.
+    final own = AppScope.current.ownInterface;
+    if (id == ThemeRegistry.amberId) return own ? -2 : 4;
+    if (id == ThemeRegistry.booplayerId) return own ? -1 : 5;
+    if (id == ThemeRegistry.moonfinId) return 0;
+    if (id == ThemeRegistry.neonPulseId) return 1;
+    if (id == ThemeRegistry.glassId) return 2;
+    if (id == ThemeRegistry.eightbitHeroId) return 3;
+    return 6;
   }
 }
 

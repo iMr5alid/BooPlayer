@@ -250,6 +250,7 @@ class SiloWatchPartyManager extends ChangeNotifier {
   /// What the signed-in server offers. Moonbase's answer is kept for the
   /// session, see [moonbaseConfig].
   Future<WatchPartyService> availability() async {
+    if (!AppScope.current.watchParties) return WatchPartyService.noMoonbase;
     final active = _activeClient;
     if (active == null) return WatchPartyService.noMoonbase;
     final silo = siloClientOf(active);

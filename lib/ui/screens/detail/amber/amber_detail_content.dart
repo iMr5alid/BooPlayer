@@ -1,0 +1,813 @@
+import 'dart:async';
+import 'dart:math' as math;
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
+import 'package:moonfin_design/moonfin_design.dart';
+
+import '../../../../data/models/aggregated_item.dart';
+import '../../../../data/viewmodels/item_detail_view_model.dart';
+import '../../../../l10n/app_localizations.dart';
+import '../../../../preference/detail_section_layout.dart';
+import '../../../../preference/user_preferences.dart';
+import '../../../../util/item_watch_state.dart';
+import '../../../../util/original_title.dart';
+import '../../../../util/overview_text.dart';
+import '../../../../util/platform_detection.dart';
+import '../../../../util/playback_time_label.dart';
+import '../../../widgets/amber/amber_cards.dart' show amberLogoUrl;
+import '../../../widgets/amber/amber_surface.dart';
+import '../../../widgets/bidi_text.dart';
+import '../../../widgets/bottom_nav/bottom_navbar.dart';
+import '../../../widgets/logo_view.dart';
+import '../../../widgets/navigation_layout.dart';
+import '../../../widgets/offline_aware_image.dart';
+import '../../../widgets/quick_return_wrapper.dart';
+import '../../../widgets/rating_display.dart';
+import '../detail_backdrop.dart';
+import '../detail_hold.dart';
+import '../detail_layout_metrics.dart';
+import '../detail_logo.dart';
+import '../detail_page.dart';
+import '../item_detail_screen.dart';
+import 'amber_button_face.dart';
+
+/// How tall the picture at the top of the page is. A phone shows the whole
+/// poster, unless that would push Play off the first screen, and a wide
+/// screen fills most of itself with the backdrop.
+double amberArtHeight(Size size, {required bool landscape}) => landscape
+    ? math.max(size.height * 0.9, 420)
+    : math.min(size.width * 1.5, size.height * 0.7);
+
+/// This app's own details page. The title's art fills the top and melts into
+/// its own colors, which run on behind the whole page. The logo sits at the
+/// foot of the art, with a line of facts, the ratings, Play and the rest of
+/// the buttons under it, and everything else down the page.
+class AmberDetailContent extends StatefulWidget {
+  final ItemDetailViewModel viewModel;
+  final UserPreferences prefs;
+  final ValueListenable<String?> backdropUrl;
+  final String? selectedMediaSourceId;
+  final ValueChanged<String?> onSelectedMediaSourceChanged;
+  final FocusNode? initialFocusNode;
+  final bool autoPlay;
+  final bool actionsExpanded;
+  final ValueChanged<bool> onActionsExpandedChanged;
+  final ValueChanged<bool>? onToggleNavbar;
+  final ValueChanged<Duration>? onPlayFromChapter;
+
+  const AmberDetailContent({
+    super.key,
+    required this.viewModel,
+    required this.prefs,
+    required this.backdropUrl,
+    this.selectedMediaSourceId,
+    required this.onSelectedMediaSourceChanged,
+    this.initialFocusNode,
+    this.autoPlay = false,
+    required this.actionsExpanded,
+    required this.onActionsExpandedChanged,
+    this.onToggleNavbar,
+    this.onPlayFromChapter,
+  });
+
+  @override
+  State<AmberDetailContent> createState() => _AmberDetailContentState();
+}
+
+class _AmberDetailContentState extends State<AmberDetailContent>
+    with DetailPage<AmberDetailContent> {
+  // The sections' stops down the page, for a remote. Rebuilt with the page,
+  // since which sections there are depends on what loaded.
+  List<FocusNode> _stops = const [];
+
+  ItemDetailViewModel get _vm => widget.viewModel;
+
+  @override
+  ItemDetailViewModel get pageViewModel => widget.viewModel;
+
+  @override
+  UserPreferences get pagePrefs => widget.prefs;
+
+  @override
+  ValueChanged<bool>? get pageNavbarToggle => widget.onToggleNavbar;
+
+  @override
+  ValueChanged<Duration>? get pagePlayFromChapter => widget.onPlayFromChapter;
+
+  @override
+  TextStyle? get sectionTitleStyle =>
+      Theme.of(context).textTheme.titleLarge?.copyWith(
+        color: AppColorScheme.onBackground,
+        fontWeight: FontWeight.w700,
+        fontSize: 20,
+      );
+
+  @override
+  void moveUp(FocusNode node) {
+    final i = _stops.indexOf(node);
+    if (i > 0) return _enter(_stops[i - 1]);
+    _toActions();
+  }
+
+  @override
+  void moveDown(FocusNode node) {
+    final i = _stops.indexOf(node);
+    if (i >= 0 && i + 1 < _stops.length) _enter(_stops[i + 1]);
+  }
+
+  void _enter(FocusNode? node) {
+    final target = node == null ? null : entryFor(node);
+    if (target?.context?.mounted == true) target!.requestFocus();
+  }
+
+  /// Back to whichever button was focused last, at the top of the page.
+  void _toActions() {
+    final last = lastActionFocus;
+    _enter(last?.context?.mounted == true ? last : widget.initialFocusNode);
+    if (!pageScroll.hasClients) return;
+    unawaited(
+      pageScroll.animateTo(
+        0,
+        duration: const Duration(milliseconds: 260),
+        curve: Curves.easeOut,
+      ),
+    );
+  }
+
+  /// Up from the buttons goes to the toolbar when it runs along the top, and
+  /// stays put beside a sidebar, which Left already opens.
+  void _onUpProxyFocus(bool focused) {
+    if (!focused) return;
+    if (navbarIsTop && NavigationLayout.focusNavbarNotifier.value != null) {
+      toNavbar();
+    } else {
+      final last = lastActionFocus;
+      _enter(last?.context?.mounted == true ? last : widget.initialFocusNode);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final item = _vm.item;
+    if (item == null) return const SizedBox.shrink();
+
+    final l10n = AppLocalizations.of(context);
+    final landscape = detailUsesLandscapeLayout(context);
+    final sections = DetailSectionVisibility.of(widget.prefs);
+    final size = MediaQuery.sizeOf(context);
+    final side = landscape
+        ? (size.width * 0.05).clamp(28.0, 90.0)
+        : (size.width >= 600 ? 32.0 : 20.0);
+
+    // Built before the buttons, so Down from them knows where to land.
+    final parts = _sections(item, sections, l10n, landscape, size);
+    _stops = [for (final s in parts) ?s.node];
+
+    final artHeight = amberArtHeight(size, landscape: landscape);
+    final hero = _hero(item, sections, l10n, landscape, size, artHeight, side);
+
+    final body = Stack(
+      fit: StackFit.expand,
+      children: [
+        ValueListenableBuilder<String?>(
+          valueListenable: widget.backdropUrl,
+          builder: (context, value, _) => AmberAmbient(
+            imageUrl: landscape
+                ? value ?? ownBackdropUrl(item) ?? _posterUrl(item, 240)
+                : _posterUrl(item, 240) ?? value ?? ownBackdropUrl(item),
+          ),
+        ),
+        SingleChildScrollView(
+          controller: pageScroll,
+          padding: EdgeInsets.only(
+            bottom: bottomNavContentPadding(context, landscape ? 64 : 32),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              hero,
+              for (final part in parts)
+                Padding(
+                  padding: EdgeInsets.fromLTRB(side, 28, side, 0),
+                  child: part.child,
+                ),
+            ],
+          ),
+        ),
+      ],
+    );
+
+    return QuickReturnWrapper(
+      scrollController: pageScroll,
+      topFocusNode: widget.initialFocusNode,
+      hideNavbar: true,
+      child: body,
+    );
+  }
+
+  Widget _hero(
+    AggregatedItem item,
+    DetailSectionVisibility sections,
+    AppLocalizations l10n,
+    bool landscape,
+    Size size,
+    double artHeight,
+    double side,
+  ) {
+    final info = _heroInfo(item, sections, l10n, landscape, size);
+    final foreground = landscape
+        ? SizedBox(
+            height: artHeight,
+            child: Align(
+              alignment: AlignmentDirectional.bottomStart,
+              child: Padding(
+                padding: EdgeInsets.fromLTRB(side, 0, side, 20),
+                child: ConstrainedBox(
+                  constraints: BoxConstraints(
+                    maxWidth: math.max(size.width * 0.46, 420),
+                    maxHeight: artHeight * 0.9,
+                  ),
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    alignment: AlignmentDirectional.bottomStart,
+                    child: SizedBox(
+                      width: math.max(size.width * 0.46, 420),
+                      child: info,
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          )
+        : Padding(
+            // The logo starts over the foot of the art, where it has faded.
+            padding: EdgeInsets.fromLTRB(side, artHeight - 118, side, 0),
+            child: Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 560),
+                child: info,
+              ),
+            ),
+          );
+
+    return Stack(
+      children: [
+        Positioned(
+          top: 0,
+          left: 0,
+          right: 0,
+          height: artHeight,
+          child: _art(item, landscape),
+        ),
+        DetailHold(child: foreground),
+      ],
+    );
+  }
+
+  /// The poster on a phone and the backdrop anywhere wider or under a logo,
+  /// faded out at the foot so the page's own colors come through.
+  Widget _art(AggregatedItem item, bool landscape) {
+    final backdrop = ownBackdropUrl(item);
+    // A poster has the name printed on it, which the logo would repeat.
+    final named = amberLogoUrl(item, _vm.imageApi) != null && backdrop != null;
+    final poster = landscape || named ? null : _posterUrl(item, 1080);
+    final Widget picture = poster != null
+        ? OfflineAwareImage(
+            imageUrl: poster,
+            fit: BoxFit.cover,
+            alignment: Alignment.topCenter,
+            sourceAspectRatio: 2 / 3,
+            priority: ImageFetchPriority.high,
+            errorWidget: (_, _, _) => const SizedBox.shrink(),
+          )
+        : ValueListenableBuilder<String?>(
+            valueListenable: widget.backdropUrl,
+            builder: (context, value, _) => DetailBackdropImage(
+              url: value ?? backdrop,
+              prefs: widget.prefs,
+              fit: false,
+            ),
+          );
+
+    final faded = ShaderMask(
+      blendMode: BlendMode.dstIn,
+      shaderCallback: (bounds) => LinearGradient(
+        begin: Alignment.topCenter,
+        end: Alignment.bottomCenter,
+        colors: const [
+          Color(0xFFFFFFFF),
+          Color(0xFFFFFFFF),
+          Color(0xB3FFFFFF),
+          Color(0x00FFFFFF),
+        ],
+        stops: landscape ? const [0, 0.5, 0.75, 1] : const [0, 0.62, 0.8, 1],
+      ).createShader(bounds),
+      child: picture,
+    );
+    if (!landscape) return RepaintBoundary(child: faded);
+
+    // The text stands at the leading edge, so the art darkens toward it.
+    final base = AppColorScheme.background;
+    return RepaintBoundary(
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          faded,
+          DecoratedBox(
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: AlignmentDirectional.centerStart,
+                end: AlignmentDirectional.centerEnd,
+                colors: [
+                  base.withValues(alpha: 0.72),
+                  base.withValues(alpha: 0.42),
+                  base.withValues(alpha: 0),
+                ],
+                stops: const [0, 0.35, 0.68],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  /// The title's poster, or its show's for a season or an episode, whose own
+  /// picture is a wide still.
+  String? _posterUrl(AggregatedItem item, int width) {
+    final api = _vm.imageApi;
+    final partOfShow = item.type == 'Episode' || item.type == 'Season';
+    final showId = item.seriesId;
+    final showTag = item.seriesPrimaryImageTag;
+    if (partOfShow && showId != null && showTag != null) {
+      return api.getPrimaryImageUrl(showId, maxWidth: width, tag: showTag);
+    }
+    if (item.type == 'Episode' || item.type == 'Video') return null;
+    final tag = item.primaryImageTag;
+    if (tag == null) return null;
+    return api.getPrimaryImageUrl(item.id, maxWidth: width, tag: tag);
+  }
+
+  Widget _heroInfo(
+    AggregatedItem item,
+    DetailSectionVisibility sections,
+    AppLocalizations l10n,
+    bool landscape,
+    Size size,
+  ) {
+    final align = landscape
+        ? CrossAxisAlignment.start
+        : CrossAxisAlignment.center;
+    final ratings = RatingsRow.forDetailScreen(
+      item: item,
+      extraRatings: _vm.ratings,
+      ratingPages: _vm.ratingPages,
+      prefs: widget.prefs,
+      labels: false,
+      centered: !landscape,
+    );
+    final facts = _factsLine(item, l10n);
+    final tagline = detailTagline(item, sections);
+    final overview = overviewText(item);
+    final muted = AppColorScheme.onBackground.withValues(alpha: 0.72);
+    final text = Theme.of(context).textTheme;
+
+    return Column(
+      key: const ValueKey('amber-hero'),
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: align,
+      children: [
+        _branding(item, sections, landscape, size),
+        const SizedBox(height: 14),
+        if (facts.isNotEmpty)
+          Text(
+            facts,
+            textAlign: landscape ? TextAlign.start : TextAlign.center,
+            style: text.bodyMedium?.copyWith(
+              color: muted,
+              fontWeight: FontWeight.w500,
+              height: 1.4,
+            ),
+          ),
+        if (ratings != null) ...[const SizedBox(height: 12), ratings],
+        if (_vm.supportsPersonalRating && _vm.supportsNumericUserRatings) ...[
+          const SizedBox(height: 12),
+          AmberStarRating(
+            rating: item.personalRating,
+            onRate: _rate,
+            label: l10n.rate,
+          ),
+        ],
+        if (landscape && overview != null) ...[
+          const SizedBox(height: 14),
+          Text(
+            overview,
+            maxLines: 3,
+            overflow: TextOverflow.ellipsis,
+            style: text.bodyMedium?.copyWith(color: muted, height: 1.55),
+          ),
+        ],
+        const SizedBox(height: 20),
+        _actions(item, l10n, landscape),
+        if (!landscape && tagline != null) ...[
+          const SizedBox(height: 22),
+          BidiText(
+            tagline,
+            textAlign: TextAlign.center,
+            style: text.titleMedium?.copyWith(
+              color: AppColorScheme.onBackground,
+              fontWeight: FontWeight.w600,
+              height: 1.4,
+            ),
+          ),
+        ],
+        if (!landscape && overview != null) ...[
+          SizedBox(height: tagline == null ? 22 : 10),
+          SizedBox(
+            width: double.infinity,
+            child: AmberOverview(text: overview),
+          ),
+        ],
+      ],
+    );
+  }
+
+  /// Up to two genres, the year and the length, in one quiet line.
+  String _factsLine(AggregatedItem item, AppLocalizations l10n) {
+    final runtime = item.type == 'Series' ? null : item.runtime;
+    final seasons = item.type == 'Series' ? item.childCount : null;
+    return [
+      ...item.genres.take(2),
+      if (item.productionYear != null) '${item.productionYear}',
+      if (seasons != null && seasons > 0) l10n.seasonCount(seasons),
+      if (runtime != null && runtime > Duration.zero)
+        formatRuntimeShort(runtime),
+      ?item.officialRating,
+    ].join(' · ');
+  }
+
+  /// The logo, or the name set large when there's none. A season or an
+  /// episode names its show and then itself.
+  Widget _branding(
+    AggregatedItem item,
+    DetailSectionVisibility sections,
+    bool landscape,
+    Size size,
+  ) {
+    final partOfShow = item.type == 'Episode' || item.type == 'Season';
+    final logo = detailLogoRef(item, sections);
+    final showName = partOfShow ? (item.seriesName ?? item.name) : item.name;
+    final subtitle = detailOriginalTitleLine(
+      widget.prefs,
+      item,
+      title: showName,
+      hasLogo: logo != null,
+    );
+    final textAlign = landscape ? TextAlign.start : TextAlign.center;
+    final shadows = [
+      Shadow(color: AppColors.black.withValues(alpha: 0.5), blurRadius: 18),
+    ];
+
+    final Widget mark = logo != null
+        ? SizedBox(
+            // Sized ahead of the logo, so nothing under it moves when it loads.
+            height: landscape ? 120 : 92,
+            child: Align(
+              alignment: landscape
+                  ? AlignmentDirectional.bottomStart
+                  : Alignment.bottomCenter,
+              child: LogoView(
+                imageUrl: _vm.imageApi.getLogoImageUrl(
+                  logo.id,
+                  maxWidth: 800,
+                  tag: logo.tag,
+                ),
+                maxWidth: landscape ? 420 : 300,
+                maxHeight: landscape ? 120 : 92,
+              ),
+            ),
+          )
+        : ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 92),
+            child: Align(
+              heightFactor: 1,
+              alignment: landscape
+                  ? AlignmentDirectional.bottomStart
+                  : Alignment.bottomCenter,
+              child: BidiText(
+                detailHeading(widget.prefs, item, title: showName),
+                textAlign: textAlign,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: Theme.of(context).textTheme.displaySmall?.copyWith(
+                  color: AppColorScheme.onBackground,
+                  fontSize: landscape ? 46 : 34,
+                  fontWeight: FontWeight.w700,
+                  height: 1.25,
+                  shadows: shadows,
+                ),
+              ),
+            ),
+          );
+
+    final number = item.type == 'Episode' ? episodeNumber(item) : null;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: landscape
+          ? CrossAxisAlignment.start
+          : CrossAxisAlignment.center,
+      children: [
+        mark,
+        if (subtitle != null)
+          OriginalTitleSubtitle(
+            text: subtitle,
+            color: AppColorScheme.onBackground.withValues(alpha: 0.7),
+            fontSize: 14,
+            textAlign: textAlign,
+          ),
+        if (partOfShow) ...[
+          const SizedBox(height: 8),
+          BidiText(
+            [?number, item.name].join(' · '),
+            textAlign: textAlign,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: Theme.of(context).textTheme.titleLarge?.copyWith(
+              color: AppColorScheme.onBackground,
+              fontWeight: FontWeight.w600,
+              shadows: shadows,
+            ),
+          ),
+        ],
+      ],
+    );
+  }
+
+  Widget _actions(AggregatedItem item, AppLocalizations l10n, bool landscape) {
+    final kidsMode = widget.prefs.get(UserPreferences.kidsModeEnabled);
+    final auto = widget.prefs.get(UserPreferences.detailButtonsMaxVisible) == 0;
+    // A phone fits four boxes and the menu under Play, and a wide screen
+    // keeps the line about as long as the text over it.
+    final maxVisible = detailIsCompact(context) ? 5 : 6;
+    return AmberActionsScope(
+      progress: _playProgress(item, l10n),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Focus(
+            focusNode: actionsUpProxy,
+            onFocusChange: _onUpProxyFocus,
+            child: const SizedBox.shrink(),
+          ),
+          DetailActionButtons(
+            key: actionsKey,
+            viewModel: _vm,
+            itemId: item.id,
+            selectedMediaSourceId: widget.selectedMediaSourceId,
+            onSelectedMediaSourceChanged: widget.onSelectedMediaSourceChanged,
+            tvPlayFocusNode: widget.initialFocusNode,
+            upTarget: actionsUpProxy,
+            downTarget: _stops.firstOrNull,
+            onRequestFocus: (target) {
+              _enter(target);
+              return KeyEventResult.handled;
+            },
+            autoPlay: widget.autoPlay,
+            modernStyle: true,
+            amberStyle: true,
+            fullWidthPrimary: detailIsCompact(context),
+            centerRow: !landscape,
+            overflowAsMenu: !kidsMode,
+            maxVisibleButtonsOverride: auto ? maxVisible : null,
+            actionsExpanded: widget.actionsExpanded,
+            onActionsExpandedChanged: widget.onActionsExpandedChanged,
+            omitTrackButtons: true,
+          ),
+        ],
+      ),
+    );
+  }
+
+  /// How far Play has got, and where it picks up. A show answers for the
+  /// episode that is next in it.
+  AmberPlayProgress? _playProgress(AggregatedItem item, AppLocalizations l10n) {
+    final show = item.type == 'Series';
+    final target = show ? _vm.nextUp : item;
+    if (target == null) return null;
+    final number = show ? episodeNumber(target) : null;
+    final runtime = target.runtime;
+    final position = target.playbackPosition;
+    final started =
+        watchStateOf(target).hasProgress &&
+        runtime != null &&
+        runtime > Duration.zero &&
+        position != null &&
+        position > Duration.zero;
+    if (!started) {
+      return number == null ? null : (fraction: 0, caption: number);
+    }
+    return (
+      fraction: position.inMilliseconds / runtime.inMilliseconds,
+      caption: [
+        ?number,
+        l10n.playbackFromTime(formatPlaybackDuration(position)),
+      ].join(' · '),
+    );
+  }
+
+  Future<void> _rate(double? rating) async {
+    try {
+      if (rating == null) {
+        await _vm.clearRating();
+      } else {
+        await _vm.setNumericRating(rating);
+      }
+    } catch (_) {
+      // The view model has put the old rating back, which says it didn't
+      // take, so a message would only repeat it.
+    }
+  }
+
+  /// Everything under the first screen, in reading order.
+  List<DetailPageSection> _sections(
+    AggregatedItem item,
+    DetailSectionVisibility sections,
+    AppLocalizations l10n,
+    bool landscape,
+    Size size,
+  ) {
+    final out = <DetailPageSection>[];
+    DetailPageSection titled(FocusNode? node, String title, Widget child) =>
+        DetailPageSection(
+          node: node,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(sectionTitle(title), style: sectionTitleStyle),
+              const SizedBox(height: 12),
+              child,
+            ],
+          ),
+        );
+
+    if (item.type == 'Series' ||
+        item.type == 'Season' ||
+        (item.type == 'Episode' &&
+            sections.shows(DetailSection.moreEpisodes))) {
+      final node = pageNode('episodes');
+      out.add(
+        titled(
+          node,
+          l10n.episodes,
+          episodesRail(
+            item,
+            node,
+            landscape: landscape,
+            maxHeight: landscape ? size.height * 0.42 : null,
+          ),
+        ),
+      );
+    }
+
+    out.addAll(collectionRows(l10n));
+    if (castSection(item, sections, l10n) case final cast?) out.add(cast);
+    out.addAll(libraryRows(sections, l10n));
+
+    if (tracksSection(l10n) case final tracks?) {
+      out.add(
+        titled(
+          tracks.node,
+          l10n.settingsAudioAndSubtitlesSection,
+          tracks.child,
+        ),
+      );
+    }
+    if (factsSection(item, sections, weighByText: true) case final facts?) {
+      out.add(titled(facts.node, l10n.details, facts.child));
+    }
+    return out;
+  }
+}
+
+/// The overview, cut to a few lines until it's tapped.
+class AmberOverview extends StatefulWidget {
+  final String text;
+
+  const AmberOverview({super.key, required this.text});
+
+  static const int lines = 4;
+
+  @override
+  State<AmberOverview> createState() => _AmberOverviewState();
+}
+
+class _AmberOverviewState extends State<AmberOverview> {
+  bool _open = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final theme = Theme.of(context).textTheme;
+    final style = theme.bodyLarge?.copyWith(
+      color: AppColorScheme.onBackground.withValues(alpha: 0.8),
+      height: 1.65,
+      fontSize: 15,
+    );
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final painter = TextPainter(
+          text: TextSpan(text: widget.text, style: style),
+          textDirection: Directionality.of(context),
+          textScaler: MediaQuery.textScalerOf(context),
+          maxLines: AmberOverview.lines,
+        )..layout(maxWidth: constraints.maxWidth);
+        final long = painter.didExceedMaxLines;
+        painter.dispose();
+        final text = Text(
+          widget.text,
+          style: style,
+          maxLines: _open ? null : AmberOverview.lines,
+          overflow: _open ? null : TextOverflow.ellipsis,
+        );
+        if (!long) return text;
+        return GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTap: () => setState(() => _open = !_open),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              AnimatedSize(
+                duration: const Duration(milliseconds: 200),
+                curve: Curves.easeOut,
+                alignment: Alignment.topCenter,
+                child: text,
+              ),
+              const SizedBox(height: 6),
+              Text(
+                _open ? l10n.less : l10n.more,
+                style: theme.labelLarge?.copyWith(
+                  color: AppColorScheme.accent,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+}
+
+/// Five stars to rate a title by, two points each on the server's scale of
+/// ten. Pressing the rating it already has takes it away.
+class AmberStarRating extends StatelessWidget {
+  final double? rating;
+  final ValueChanged<double?> onRate;
+  final String label;
+
+  const AmberStarRating({
+    super.key,
+    required this.rating,
+    required this.onRate,
+    required this.label,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final filled = ((rating ?? 0) / 2).round();
+    final idle = AppColorScheme.onBackground.withValues(alpha: 0.45);
+    // A remote rates from the menu, where the row can't get in its way.
+    final interactive = !PlatformDetection.isTV;
+    return Semantics(
+      label: label,
+      value: rating == null ? null : '$filled / 5',
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (var star = 1; star <= 5; star++)
+            ExcludeFocus(
+              child: InkResponse(
+                radius: 22,
+                onTap: interactive
+                    ? () => onRate(star == filled ? null : star * 2.0)
+                    : null,
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 8,
+                    vertical: 6,
+                  ),
+                  child: Icon(
+                    star <= filled ? Icons.star_rounded : Icons.star_border_rounded,
+                    size: 26,
+                    color: star <= filled ? AppColorScheme.accent : idle,
+                  ),
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}

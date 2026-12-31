@@ -82,7 +82,7 @@
     "@selectServer": {
         "description": "Button to navigate back to server selection"
     },
-    "appVersionFooter": "Moonfin toleo {version}",
+    "appVersionFooter": "BooPlayer toleo {version}",
     "@appVersionFooter": {
         "description": "App version shown in footer",
         "placeholders": {
@@ -156,7 +156,7 @@
     "@secureStorageUnavailable": {
         "description": "Dialog title when system keyring is inaccessible"
     },
-    "secureStorageUnavailableMessage": "Moonfin haikuweza kufikia ufunguo wa mfumo wako. Kuingia kunaweza kuendelea, lakini hifadhi salama ya tokeni huenda isipatikane hadi ufunguo ufunguliwe.",
+    "secureStorageUnavailableMessage": "BooPlayer haikuweza kufikia ufunguo wa mfumo wako. Kuingia kunaweza kuendelea, lakini hifadhi salama ya tokeni huenda isipatikane hadi ufunguo ufunguliwe.",
     "@secureStorageUnavailableMessage": {
         "description": "Explanation when secure storage is not available"
     },
@@ -168,7 +168,7 @@
     "@settingsAppearanceTheme": {
         "description": "Title for the theme selection screen and theme settings entry"
     },
-    "settingsAppearanceThemeSubtitle": "Badili kati ya Moonfin na Neon Pulse bila kuanzisha upya programu",
+    "settingsAppearanceThemeSubtitle": "Badili kati ya BooPlayer na Neon Pulse bila kuanzisha upya programu",
     "@settingsAppearanceThemeSubtitle": {
         "description": "Subtitle for the theme selection screen and theme settings entry"
     },
@@ -249,7 +249,7 @@
             }
         }
     },
-    "exitApp": "Ungependa kufunga Moonfin?",
+    "exitApp": "Ungependa kufunga BooPlayer?",
     "@exitApp": {
         "description": "Title of exit confirmation dialog"
     },
@@ -3080,7 +3080,7 @@
     "@customMpvConfPath": {
         "description": "Setting for custom mpv.conf path"
     },
-    "notSetMpvConf": "Haijawekwa. Moonfin itajaribu mpv.conf chaguo-msingi katika folda za programu/data.",
+    "notSetMpvConf": "Haijawekwa. BooPlayer itajaribu mpv.conf chaguo-msingi katika folda za programu/data.",
     "@notSetMpvConf": {
         "description": "Description when no custom mpv.conf is set"
     },
@@ -3475,7 +3475,7 @@
     "@libraryVisibility": {
         "description": "Section title for library visibility"
     },
-    "libraryVisibilityDescription": "Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena Moonfin ili mabadiliko yaanze kutumika.",
+    "libraryVisibilityDescription": "Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena BooPlayer ili mabadiliko yaanze kutumika.",
     "@libraryVisibilityDescription": {
         "description": "Explanation shown on the library visibility settings screen"
     },
@@ -4252,7 +4252,7 @@
     "@cancelRequest": {
         "description": "Button/dialog title to cancel a media request"
     },
-    "playInMoonfin": "Cheza katika Moonfin",
+    "playInMoonfin": "Cheza katika BooPlayer",
     "@playInMoonfin": {
         "description": "Button to play available media in Moonfin"
     },
@@ -4306,7 +4306,7 @@
     "@keep": {
         "description": "Button to keep/dismiss a cancel dialog"
     },
-    "itemNotFoundInLibrary": "Kipengee hakipatikani kwenye maktaba yako ya Moonfin",
+    "itemNotFoundInLibrary": "Kipengee hakipatikani kwenye maktaba yako ya BooPlayer",
     "@itemNotFoundInLibrary": {
         "description": "Snackbar when Seerr item cannot be found in Jellyfin"
     },
@@ -4610,7 +4610,7 @@
         }
     },
     "adminServerRebootInProgress": "Kuwasha upya seva kunaendelea",
-    "adminServerRebootMessage": "Kuwasha upya seva kunaendelea, tafadhali anzisha upya Moonfin",
+    "adminServerRebootMessage": "Kuwasha upya seva kunaendelea, tafadhali anzisha upya BooPlayer",
     "adminActiveSessions": "Vipindi Amilifu",
     "adminSessionsLoadFailed": "Imeshindwa kupakia vipindi",
     "adminNoActiveSessions": "Hakuna vipindi vinavyotumika",
@@ -6498,7 +6498,7 @@
     "settingsShowGenresButtonInNavigation": "Onyesha kitufe cha aina kwenye upau wa kusogeza",
     "settingsShowFavoritesButtonInNavigation": "Onyesha kitufe cha vipendwa kwenye upau wa kusogeza",
     "settingsShowLibrariesButtonInNavigation": "Onyesha kitufe cha maktaba kwenye upau wa kusogeza",
-    "settingsLibraryVisibilitySubtitle": "Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena Moonfin ili mabadiliko yaanze kutumika.",
+    "settingsLibraryVisibilitySubtitle": "Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena BooPlayer ili mabadiliko yaanze kutumika.",
     "settingsMediaBarAndLocalPreviews": "Upau wa Midia na Uhakiki wa Karibu Nawe",
     "settingsVisualOverlays": "Viwekeleo vya Kuonekana",
     "settingsSeasonalSurprise": "Mshangao wa Msimu",
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Leseni",
     "settingsOpenSourceLicenseNotices": "Notisi za leseni ya chanzo huria",
     "settingsPrivacyPolicy": "Sera ya Faragha",
-    "settingsPrivacyPolicySubtitle": "Jinsi Moonfin hushughulikia data yako",
+    "settingsPrivacyPolicySubtitle": "Jinsi BooPlayer hushughulikia data yako",
     "settingsCheckForUpdates": "Angalia Usasisho",
-    "settingsCheckForUpdatesSubtitle": "Angalia toleo jipya zaidi la Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Angalia toleo jipya zaidi la BooPlayer",
     "settingsPoweredByFlutter": "Inaendeshwa na Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {ilani # ya leseni} other {ilani # za leseni}}",
     "@settingsLicenseNoticesCount": {
@@ -7057,12 +7057,12 @@
     "preferSdhSubtitles": "Pendelea manukuu ya SDH",
     "preferSdhSubtitlesSubtitle": "Tanguliza mikondo ya manukuu ya SDH/CC wakati wa kuchagua kiotomatiki.",
     "webDiagnostics": "Uchunguzi wa wavuti",
-    "webDiagnosticsTitle": "Uchunguzi wa Wavuti wa Moonfin",
+    "webDiagnosticsTitle": "Uchunguzi wa Wavuti wa BooPlayer",
     "webDiagnosticsIntro": "Tumia ukurasa huu kuchunguza matatizo ya muunganisho wa kivinjari (CORS, maudhui mchanganyiko, na mipangilio ya ugunduzi).",
     "webDiagnosticsDetectedMixedContentFailure": "Hitilafu ya Maudhui Mchanganyiko Imetambuliwa",
     "webDiagnosticsDetectedCorsPreflightFailure": "Hitilafu ya CORS/Preflight Imetambuliwa",
-    "webDiagnosticsMixedContentFailureBody": "Moonfin imetambua ukurasa wa HTTPS unaojaribu kupiga simu kwa URL ya seva ya HTTP. Vivinjari huzuia ombi hili kabla halijafika kwenye seva yako.",
-    "webDiagnosticsCorsFailureBody": "Moonfin imetambua hitilafu ya ombi katika kiwango cha kivinjari ambayo mara nyingi husababishwa na vichwa vya CORS au preflight vinavyokosekana kwenye seva ya maudhui.",
+    "webDiagnosticsMixedContentFailureBody": "BooPlayer imetambua ukurasa wa HTTPS unaojaribu kupiga simu kwa URL ya seva ya HTTP. Vivinjari huzuia ombi hili kabla halijafika kwenye seva yako.",
+    "webDiagnosticsCorsFailureBody": "BooPlayer imetambua hitilafu ya ombi katika kiwango cha kivinjari ambayo mara nyingi husababishwa na vichwa vya CORS au preflight vinavyokosekana kwenye seva ya maudhui.",
     "webDiagnosticsTargetUrl": "URL lengwa: {url}",
     "@webDiagnosticsTargetUrl": {
         "description": "Target URL shown in diagnostics summary",
@@ -7092,7 +7092,7 @@
     "notConfigured": "haijasanidiwa",
     "webDiagnosticsMixedContent": "Maudhui Mchanganyiko",
     "webDiagnosticsMixedContentDetected": "Ukurasa huu umepakiwa kupitia HTTPS, lakini URL moja au zaidi zilizosanidiwa ni za HTTP. Vivinjari huzuia kurasa za HTTPS kupiga simu kwa API za HTTP.",
-    "webDiagnosticsMixedContentFix": "Suluhisho: toa seva yako ya maudhui au ncha ya proksi kupitia HTTPS, au pakia Moonfin kupitia HTTP kwenye mitandao ya ndani inayoaminika pekee.",
+    "webDiagnosticsMixedContentFix": "Suluhisho: toa seva yako ya maudhui au ncha ya proksi kupitia HTTPS, au pakia BooPlayer kupitia HTTP kwenye mitandao ya ndani inayoaminika pekee.",
     "webDiagnosticsNoMixedContentDetected": "Hakuna usanidi dhahiri wa maudhui mchanganyiko uliotambuliwa kutoka kwa mipangilio ya sasa ya utekelezaji.",
     "webDiagnosticsCorsChecklist": "Orodha ya Kukagua ya CORS",
     "webDiagnosticsCorsChecklistItem1": "• Ruhusu asili ya kivinjari katika Access-Control-Allow-Origin.",
@@ -7288,7 +7288,7 @@
     "@detailScreenStyle": {
         "description": "Label for the media detail screen layout style setting"
     },
-    "detailScreenStyleSubtitle": "Klasiki ni mpangilio asili wa Moonfin ulio katikati. Kisasa ni mpangilio wa kisinema unaojirekebisha.",
+    "detailScreenStyleSubtitle": "Klasiki ni mpangilio asili wa BooPlayer ulio katikati. Kisasa ni mpangilio wa kisinema unaojirekebisha.",
     "@detailScreenStyleSubtitle": {
         "description": "Explanation under the detail screen style setting"
     },
@@ -7320,11 +7320,11 @@
     "@recommendationSystem": {
         "description": "Label for the Recommendation System setting"
     },
-    "recommendationSystemSubtitle": "Tumia algoriti ya maktaba ya ndani ya Moonfin Recommends au Vipimo vya Ufanano vya TMDb mtandaoni. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr.",
+    "recommendationSystemSubtitle": "Tumia algoriti ya maktaba ya ndani ya BooPlayer Recommends au Vipimo vya Ufanano vya TMDb mtandaoni. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr.",
     "@recommendationSystemSubtitle": {
         "description": "Explanation under the recommendation system setting"
     },
-    "recommendationSystemMoonfin": "Moonfin Recommends",
+    "recommendationSystemMoonfin": "BooPlayer Recommends",
     "@recommendationSystemMoonfin": {
         "description": "Recommendation system option: Moonfin Recommends"
     },
@@ -7336,7 +7336,7 @@
     "@recommendationsApplyParentalRatingCap": {
         "description": "Label for the toggle that controls whether similar suggestions are capped by target media parental rating"
     },
-    "recommendationsApplyParentalRatingCapSubtitle": "Punguza mapendekezo ya Moonfin Recommends kulingana na ukadiriaji wa wazazi wa maudhui lengwa",
+    "recommendationsApplyParentalRatingCapSubtitle": "Punguza mapendekezo ya BooPlayer Recommends kulingana na ukadiriaji wa wazazi wa maudhui lengwa",
     "@recommendationsApplyParentalRatingCapSubtitle": {
         "description": "Explanation under the parental rating cap setting toggle"
     },
@@ -7557,7 +7557,7 @@
     "@shuffleAllMusic": {
         "description": "Car browse action that shuffles the whole music library"
     },
-    "carSignInPrompt": "Ingia kwenye Moonfin kwenye simu yako",
+    "carSignInPrompt": "Ingia kwenye BooPlayer kwenye simu yako",
     "@carSignInPrompt": {
         "description": "Shown in the car when no account is signed in"
     },
@@ -8897,7 +8897,7 @@
     "@impellerRendering": {
         "description": "Title of the setting that selects the Flutter rendering engine (Impeller vs. legacy)."
     },
-    "impellerRenderingSubtitle": "Impeller ni kionyeshi cha kisasa cha GPU cha Flutter kwa uhuishaji laini na mkwaruzo mdogo. Kwenye baadhi ya visanduku vya TV na GPU za zamani inaweza kusababisha hitilafu au video nyeusi; izime ikiwa unaona hayo. Kiotomatiki huchagua chaguo-msingi bora kwa kifaa chako. Anzisha upya Moonfin ili kutumia.",
+    "impellerRenderingSubtitle": "Impeller ni kionyeshi cha kisasa cha GPU cha Flutter kwa uhuishaji laini na mkwaruzo mdogo. Kwenye baadhi ya visanduku vya TV na GPU za zamani inaweza kusababisha hitilafu au video nyeusi; izime ikiwa unaona hayo. Kiotomatiki huchagua chaguo-msingi bora kwa kifaa chako. Anzisha upya BooPlayer ili kutumia.",
     "@impellerRenderingSubtitle": {
         "description": "Explanatory description under the rendering engine setting."
     },
@@ -8908,7 +8908,7 @@
     "@impellerRestartTitle": {
         "description": "Title of the dialog shown after changing the rendering engine."
     },
-    "impellerRestartMessage": "Moonfin inahitaji kuanzishwa upya ili kubadilisha injini ya uonyeshaji. Funga programu sasa, kisha uifungue tena ili kutumia.",
+    "impellerRestartMessage": "BooPlayer inahitaji kuanzishwa upya ili kubadilisha injini ya uonyeshaji. Funga programu sasa, kisha uifungue tena ili kutumia.",
     "@impellerRestartMessage": {
         "description": "Body of the dialog shown after changing the rendering engine."
     },
@@ -9419,7 +9419,7 @@
     "@keyboardStyleGlass": {
         "description": "Keyboard style option: a frosted glass panel with larger keys"
     },
-    "sinceYouWatchedSourceLocal": "Moonfin Recommends",
+    "sinceYouWatchedSourceLocal": "BooPlayer Recommends",
     "sinceYouWatchedSourceOnline": "Ufanano wa TMDb",
     "calendarSettingsView": "Tazama",
     "@calendarSettingsView": {
@@ -10061,7 +10061,7 @@
     "@appIconStarlight": {
         "description": "Name of an app icon with a white logo under a navy night sky with stars"
     },
-    "appIconAndroidCloses": "Moonfin itafungwa ili kubadilisha aikoni yake. Ifungue tena kupitia aikoni mpya.",
+    "appIconAndroidCloses": "BooPlayer itafungwa ili kubadilisha aikoni yake. Ifungue tena kupitia aikoni mpya.",
     "@appIconAndroidCloses": {
         "description": "Shown on Android before the app icon changes, because Android closes the app to switch its launcher icon"
     },
@@ -10069,7 +10069,7 @@
     "@interfaceLayout": {
         "description": "Setting to override which UI layout the app uses"
     },
-    "interfaceLayoutSubtitle": "Batilisha muundo uliotambuliwa iwapo kifaa hiki hakitambuliwi ipasavyo. Anzisha upya Moonfin ili mabadiliko yaanze kutumika.",
+    "interfaceLayoutSubtitle": "Batilisha muundo uliotambuliwa iwapo kifaa hiki hakitambuliwi ipasavyo. Anzisha upya BooPlayer ili mabadiliko yaanze kutumika.",
     "@interfaceLayoutSubtitle": {
         "description": "Subtitle for the interface layout setting"
     },
@@ -10653,7 +10653,7 @@
     "@shortcutToggleFullscreen": {
         "description": "F11 and Alt+Enter anywhere, F in the player"
     },
-    "shortcutQuit": "Funga Moonfin",
+    "shortcutQuit": "Funga BooPlayer",
     "@shortcutQuit": {
         "description": "What Ctrl+Q does on desktop"
     },
@@ -10789,7 +10789,7 @@
     "@bookReadingUnavailableTitle": {
         "description": "Title of the dialog shown on Apple TV when the user tries to open a book or comic, which tvOS has no reader for"
     },
-    "bookReadingUnavailableMessage": "Kifungue kwenye Moonfin katika simu, kompyuta kibao au kompyuta ili kukisoma. Vitabu vya sauti bado vinacheza hapa.",
+    "bookReadingUnavailableMessage": "Kifungue kwenye BooPlayer katika simu, kompyuta kibao au kompyuta ili kukisoma. Vitabu vya sauti bado vinacheza hapa.",
     "@bookReadingUnavailableMessage": {
         "description": "Body of the dialog shown on Apple TV when the user tries to open a book or comic"
     },
@@ -11091,7 +11091,7 @@
     "@loadingAnimation": {
         "description": "Setting title for custom loading animation"
     },
-    "loadingAnimationDescription": "Geuza kukufaa uhuishaji wa kupakia unaotumika kote katika Moonfin",
+    "loadingAnimationDescription": "Geuza kukufaa uhuishaji wa kupakia unaotumika kote katika BooPlayer",
     "@loadingAnimationDescription": {
         "description": "Description for loading animation customization settings"
     },
@@ -11994,7 +11994,7 @@
     "@sdCard": {
         "description": "Download location option for a removable storage volume"
     },
-    "downloadLocationLimitedByAndroid": "Android inaruhusu Moonfin kuandika kwenye folda zake pekee, na kifaa hiki hakina hifadhi inayoweza kuondolewa. Washa Hifadhi kwenye folda ya Vipakuliwa hapo juu ili kuhifadhi vipakuliwa mahali ambapo programu nyingine zinaweza kuvifikia.",
+    "downloadLocationLimitedByAndroid": "Android inaruhusu BooPlayer kuandika kwenye folda zake pekee, na kifaa hiki hakina hifadhi inayoweza kuondolewa. Washa Hifadhi kwenye folda ya Vipakuliwa hapo juu ili kuhifadhi vipakuliwa mahali ambapo programu nyingine zinaweza kuvifikia.",
     "@downloadLocationLimitedByAndroid": {
         "description": "Note shown when the only download location Android allows is the default one"
     },
@@ -14540,7 +14540,7 @@
     "displaySinceYouWatchedRows": "Onyesha Safu za Kwa Kuwa Ulitazama",
     "displaySinceYouWatchedRowsSubtitle": "Onyesha na ubinafsishe safu za Kwa Kuwa Ulitazama katika Sehemu za Mwanzo.",
     "sinceYouWatchedSource": "Chanzo cha Mapendekezo",
-    "sinceYouWatchedSourceDescription": "Chagua chanzo cha mapendekezo (Moonfin Inapendekeza yenye algoriti maalum ya ndani, Seva Inapendekeza kutoka kwenye seva yako ya maudhui, au vipimo vya mfanano vya TMDb. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr).",
+    "sinceYouWatchedSourceDescription": "Chagua chanzo cha mapendekezo (BooPlayer Inapendekeza yenye algoriti maalum ya ndani, Seva Inapendekeza kutoka kwenye seva yako ya maudhui, au vipimo vya mfanano vya TMDb. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr).",
     "sinceYouWatchedSourceServer": "Mapendekezo ya Seva",
     "sinceYouWatchedSourceType": "Aina ya Chanzo",
     "sinceYouWatchedSourceTypeDescription": "Chagua aina ya vipengee vya kupendekeza",
@@ -14615,7 +14615,7 @@
     "@hdrToneMapping": {
         "description": "Apple TV and Mac player setting that picks the screen's peak brightness so Moonfin tone maps brighter HDR10 video to it"
     },
-    "hdrToneMappingDescription": "Weka kulingana na mwangaza wa juu zaidi wa skrini yako, na maudhui ya HDR10 yaliyotayarishwa kwa mwangaza mkali zaidi yatapangiwa toni kufikia kiwango hicho kwenye Moonfin badala ya skrini. Inahitaji tvOS au macOS 26. Dolby Vision na HDR10+ huchezwa kama kawaida. Kwenye Apple TV, Dolby Atmos katika Dolby Digital Plus huchezwa kama sauti ya kawaida ya kuzingira.",
+    "hdrToneMappingDescription": "Weka kulingana na mwangaza wa juu zaidi wa skrini yako, na maudhui ya HDR10 yaliyotayarishwa kwa mwangaza mkali zaidi yatapangiwa toni kufikia kiwango hicho kwenye BooPlayer badala ya skrini. Inahitaji tvOS au macOS 26. Dolby Vision na HDR10+ huchezwa kama kawaida. Kwenye Apple TV, Dolby Atmos katika Dolby Digital Plus huchezwa kama sauti ya kawaida ya kuzingira.",
     "@hdrToneMappingDescription": {
         "description": "Description for the HDR tone mapping setting. HDR10, HDR10+, Dolby Vision, Dolby Atmos and Dolby Digital Plus are product names"
     },
@@ -14665,7 +14665,7 @@
     },
     "cadenceTipTitle": "Washa Linganisha Kasi ya Fremu",
     "cadenceTipMessage": "Video hii haiwezi kucheza kwa ulaini kwenye kiwango cha sasa cha kuonyesha upya cha TV yako. Kwenye Apple TV yako, fungua Mipangilio > Video na Sauti > Linganisha Maudhui kisha uwashe Linganisha Kasi ya Fremu.",
-    "cadenceTipSlowdownHint": "Au washa Uchezaji Laini wa 24 fps kwenye TV ya 60 Hz ndani ya Moonfin chini ya Uchezaji > Ubora na Usimbuaji.",
+    "cadenceTipSlowdownHint": "Au washa Uchezaji Laini wa 24 fps kwenye TV ya 60 Hz ndani ya BooPlayer chini ya Uchezaji > Ubora na Usimbuaji.",
     "externalPlayerLiveTvOnly": "TV ya Moja kwa Moja Pekee",
     "@externalPlayerLiveTvOnly": {
         "description": "Setting that limits the external player to Live TV channels"
@@ -14969,7 +14969,7 @@
     "@watchPartyRoomsEmpty": {
         "description": "Empty room list on the Watch Parties screen"
     },
-    "watchPartyPasteHint": "Kubandika kiungo cha mwaliko hapa kunafanya kazi pia. Kwenye simu, kiungo hufungua Moonfin moja kwa moja kwenye kikao.",
+    "watchPartyPasteHint": "Kubandika kiungo cha mwaliko hapa kunafanya kazi pia. Kwenye simu, kiungo hufungua BooPlayer moja kwa moja kwenye kikao.",
     "@watchPartyPasteHint": {
         "description": "Hint under the room code field on the Watch Parties screen"
     },
@@ -15035,7 +15035,7 @@
     "@watchPartyYours": {
         "description": "Title of the lobby and party controls"
     },
-    "watchPartyInviteHint": "Kibandike kwenye gumzo lolote. Kinafungua ukurasa kwenye seva hii wenye kitufe cha Fungua katika Moonfin.",
+    "watchPartyInviteHint": "Kibandike kwenye gumzo lolote. Kinafungua ukurasa kwenye seva hii wenye kitufe cha Fungua katika BooPlayer.",
     "@watchPartyInviteHint": {
         "description": "Hint under Copy invite link in the lobby"
     },
@@ -17255,11 +17255,11 @@
     "@setupMoonbaseTitle": {
         "description": "Row on the last setup wizard step that opens the Moonbase server plugin dialog"
     },
-    "setupMoonbaseHint": "Programu-jalizi ya bure ya seva inayofungua vipengele zaidi vya Moonfin",
+    "setupMoonbaseHint": "Programu-jalizi ya bure ya seva inayofungua vipengele zaidi vya BooPlayer",
     "@setupMoonbaseHint": {
         "description": "Line under the Moonbase row on the last setup wizard step"
     },
-    "setupMoonbaseIntro": "Moonbase ni bure na inafanya kazi kwenye seva yako. Kupitia hiyo, Moonfin inapata:",
+    "setupMoonbaseIntro": "Moonbase ni bure na inafanya kazi kwenye seva yako. Kupitia hiyo, BooPlayer inapata:",
     "@setupMoonbaseIntro": {
         "description": "First line of the Moonbase dialog, followed by a list of features"
     },
@@ -17430,7 +17430,7 @@
             }
         }
     },
-    "autoDownloadTranscodedForegroundNote": "Viwango vya ubora vilivyogeuzwa umbizo hupakuliwa tu wakati Moonfin imefunguliwa. Ubora halisi hupakuliwa pia chinichini.",
+    "autoDownloadTranscodedForegroundNote": "Viwango vya ubora vilivyogeuzwa umbizo hupakuliwa tu wakati BooPlayer imefunguliwa. Ubora halisi hupakuliwa pia chinichini.",
     "@autoDownloadTranscodedForegroundNote": {
         "description": "Shown under transcoded options when choosing the quality of an auto-download subscription"
     },
@@ -17438,7 +17438,7 @@
     "@autoDownloadTranscodedRunningNote": {
         "description": "Shown under a running transcoded download that a subscription queued"
     },
-    "autoDownloadForegroundOnly": "Hupakuliwa tu wakati Moonfin imefunguliwa",
+    "autoDownloadForegroundOnly": "Hupakuliwa tu wakati BooPlayer imefunguliwa",
     "@autoDownloadForegroundOnly": {
         "description": "Short note next to a followed series in a transcoded quality"
     },
@@ -17472,7 +17472,7 @@
     "@smartDownloadsEnable": {
         "description": "Switch that swaps a watched downloaded episode for the next episodes of the series"
     },
-    "smartDownloadsEnableDescription": "Ukimaliza kipindi kwenye kifaa chochote, Moonfin hupakua vipindi vinavyofuata. Vipindi inavyopakua hufutwa vikishatazamwa.",
+    "smartDownloadsEnableDescription": "Ukimaliza kipindi kwenye kifaa chochote, BooPlayer hupakua vipindi vinavyofuata. Vipindi inavyopakua hufutwa vikishatazamwa.",
     "@smartDownloadsEnableDescription": {
         "description": "Explains the smart downloads switch, including that watched episodes are deleted"
     },
@@ -17570,15 +17570,15 @@
     "@autoDownloadBackgroundRefresh": {
         "description": "Setting that lets the system wake the app to check for new episodes"
     },
-    "autoDownloadBackgroundRefreshSubtitle": "Ruhusu mfumo ukague vipindi vipya mara kwa mara wakati Moonfin imefungwa",
+    "autoDownloadBackgroundRefreshSubtitle": "Ruhusu mfumo ukague vipindi vipya mara kwa mara wakati BooPlayer imefungwa",
     "@autoDownloadBackgroundRefreshSubtitle": {
         "description": "Explains the background refresh setting"
     },
-    "autoDownloadBackgroundRefreshDenied": "Kipengele cha Onyesha Upya Programu Chinichini kimezimwa kwa Moonfin. Kiwashe katika Mipangilio ya iOS.",
+    "autoDownloadBackgroundRefreshDenied": "Kipengele cha Onyesha Upya Programu Chinichini kimezimwa kwa BooPlayer. Kiwashe katika Mipangilio ya iOS.",
     "@autoDownloadBackgroundRefreshDenied": {
         "description": "Shown when iOS forbids background refresh for the app"
     },
-    "autoDownloadBackgroundRestrictedAndroid": "Matumizi ya chinichini yamewekewa vikwazo kwa Moonfin katika Mipangilio ya Android.",
+    "autoDownloadBackgroundRestrictedAndroid": "Matumizi ya chinichini yamewekewa vikwazo kwa BooPlayer katika Mipangilio ya Android.",
     "@autoDownloadBackgroundRestrictedAndroid": {
         "description": "Shown when Android restricts the app from running in the background"
     },
@@ -17852,7 +17852,7 @@
     "@topShelf": {
         "description": "Apple TV settings label for what the tvOS home screen shows above the Moonfin icon. Top Shelf is Apple's name for that area"
     },
-    "topShelfDescription": "Kinachoonyeshwa na skrini ya mwanzo ya Apple TV juu ya aikoni ya Moonfin inapochaguliwa. Mpangilio huu hubaki kwenye kifaa hiki.",
+    "topShelfDescription": "Kinachoonyeshwa na skrini ya mwanzo ya Apple TV juu ya aikoni ya BooPlayer inapochaguliwa. Mpangilio huu hubaki kwenye kifaa hiki.",
     "@topShelfDescription": {
         "description": "Apple TV settings subtitle for the Top Shelf option"
     },
@@ -17860,7 +17860,7 @@
     "@topShelfLatestMedia": {
         "description": "Top Shelf option that shows a carousel of the newest items from the home screen's Latest rows"
     },
-    "topShelfAppBanner": "Bango pana la Moonfin",
+    "topShelfAppBanner": "Bango pana la BooPlayer",
     "@topShelfAppBanner": {
         "description": "Top Shelf option that shows only the static Moonfin logo banner, nothing from the library"
     },
@@ -19003,7 +19003,7 @@
     "@siloNativeOfferTitle": {
         "description": "Title of the dialog shown when the address being added is Silo's Jellyfin-compatible service and Silo's own API answers on another port of the same host"
     },
-    "siloNativeOfferMessage": "Anwani hii ni huduma ya {serverName} inayooana na Jellyfin. Moonfin inaweza kuunganisha na Silo moja kwa moja kwenye {address}, ikiwa na vipengele vya Silo vyenyewe.",
+    "siloNativeOfferMessage": "Anwani hii ni huduma ya {serverName} inayooana na Jellyfin. BooPlayer inaweza kuunganisha na Silo moja kwa moja kwenye {address}, ikiwa na vipengele vya Silo vyenyewe.",
     "@siloNativeOfferMessage": {
         "description": "Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service",
         "placeholders": {
@@ -19023,11 +19023,11 @@
     "@siloNativeOfferKeep": {
         "description": "Button: add the address as a Jellyfin server, as entered"
     },
-    "siloAppUpdateRequired": "Seva hii ya Silo inahitaji toleo jipya zaidi la Moonfin. Sasisha Moonfin ili uitumie.",
+    "siloAppUpdateRequired": "Seva hii ya Silo inahitaji toleo jipya zaidi la BooPlayer. Sasisha BooPlayer ili uitumie.",
     "@siloAppUpdateRequired": {
         "description": "Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)"
     },
-    "siloServerUpdateRequired": "Seva hii ya Silo ni ya zamani sana kwa toleo hili la Moonfin. Sasisha Silo ili uitumie.",
+    "siloServerUpdateRequired": "Seva hii ya Silo ni ya zamani sana kwa toleo hili la BooPlayer. Sasisha Silo ili uitumie.",
     "@siloServerUpdateRequired": {
         "description": "Shown when a Silo server's API is older than the one this version of Moonfin uses"
     },
@@ -19079,7 +19079,7 @@
     "@siloPlaybackUnavailable": {
         "description": "Player message: the Silo server has playback switched off for this account"
     },
-    "siloPlaybackUpdateRequired": "Seva hii ya Silo inahitaji toleo jipya zaidi la Moonfin ili kucheza.",
+    "siloPlaybackUpdateRequired": "Seva hii ya Silo inahitaji toleo jipya zaidi la BooPlayer ili kucheza.",
     "@siloPlaybackUpdateRequired": {
         "description": "Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses"
     },
@@ -19201,7 +19201,7 @@
     "@rommLinked": {
         "description": "Shown when the user's RomM account is linked and the server sent no user name"
     },
-    "rommUnlinkNote": "Kutenganisha kunazuia Moonfin kutumia ufunguo wako wa RomM. Ufunguo huo utabaki kwenye RomM hadi utakapouondoa kwenye tokeni zako za API huko.",
+    "rommUnlinkNote": "Kutenganisha kunazuia BooPlayer kutumia ufunguo wako wa RomM. Ufunguo huo utabaki kwenye RomM hadi utakapouondoa kwenye tokeni zako za API huko.",
     "@rommUnlinkNote": {
         "description": "Explains what Unlink does on the RomM account screen"
     },
@@ -19217,7 +19217,7 @@
     "@rommLinkDenied": {
         "description": "Error when the user declined the RomM link request"
     },
-    "rommUnreachable": "Moonfin haikuweza kuifikia RomM. Jaribu tena baada ya muda mfupi.",
+    "rommUnreachable": "BooPlayer haikuweza kuifikia RomM. Jaribu tena baada ya muda mfupi.",
     "@rommUnreachable": {
         "description": "Error when the server couldn't reach RomM while linking"
     },
@@ -19746,7 +19746,7 @@
     "@calendarProblemAdminsOnly": {
         "description": "Calendar message when the server admin keeps the calendar to admins"
     },
-    "calendarProblemNeedsSeerr": "Msimamizi anahitaji kuingia kwenye Seerr ndani ya Moonfin kabla kalenda haijapakia.",
+    "calendarProblemNeedsSeerr": "Msimamizi anahitaji kuingia kwenye Seerr ndani ya BooPlayer kabla kalenda haijapakia.",
     "@calendarProblemNeedsSeerr": {
         "description": "Calendar message when the server can't reach Sonarr and Radarr yet"
     },
@@ -20354,11 +20354,11 @@
     "@remoteMediaNotificationSubtitle": {
         "description": "Subtitle for the remote playback notification toggle in General settings on Android mobile"
     },
-    "remoteActivityWatching": "Unatazama kwenye Moonfin",
+    "remoteActivityWatching": "Unatazama kwenye BooPlayer",
     "@remoteActivityWatching": {
         "description": "Line in the Android media notification that mirrors a video another device on the same account is playing. Moonfin is the app name"
     },
-    "remoteActivityListening": "Unasikiliza kwenye Moonfin",
+    "remoteActivityListening": "Unasikiliza kwenye BooPlayer",
     "@remoteActivityListening": {
         "description": "Line in the Android media notification that mirrors music or an audiobook another device on the same account is playing. Moonfin is the app name"
     },
@@ -21684,5 +21684,70 @@
     "seerrStatusPilot": "Kipindi cha Majaribio",
     "@seerrStatusPilot": {
         "description": "Series status filter in the Seerr browse dialog. Only a pilot episode was made."
+    },
+    "seerrReleasedDecade": "Miaka ya {year}",
+    "@seerrReleasedDecade": {
+        "description": "Release window filter in the Seerr browse dialog. A decade named by its first year, such as 2010s.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrReleasedBefore": "Kabla ya {year}",
+    "@seerrReleasedBefore": {
+        "description": "Release window filter in the Seerr browse dialog. Everything released before this year.",
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrMinimumValue": "{value}+",
+    "@seerrMinimumValue": {
+        "description": "Minimum rating and minimum votes filters in the Seerr browse dialog. This number or more, such as 7+ or 500+.",
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "seerrRuntimeUnder": "Chini ya {duration}",
+    "@seerrRuntimeUnder": {
+        "description": "Runtime filter in the Seerr browse dialog. Shorter than a duration such as 30m.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeBetween": "{from} hadi {to}",
+    "@seerrRuntimeBetween": {
+        "description": "Runtime filter in the Seerr browse dialog. Between two durations, such as 30m to 1h.",
+        "placeholders": {
+            "from": {
+                "type": "String"
+            },
+            "to": {
+                "type": "String"
+            }
+        }
+    },
+    "seerrRuntimeOver": "Zaidi ya {duration}",
+    "@seerrRuntimeOver": {
+        "description": "Runtime filter in the Seerr browse dialog. Longer than a duration such as 2h.",
+        "placeholders": {
+            "duration": {
+                "type": "String"
+            }
+        }
+    },
+    "settingsHide": "Ficha mipangilio",
+    "@settingsHide": {
+        "description": "Button that clears the settings away so the live preview fills the screen"
+    },
+    "settingsShow": "Onyesha mipangilio",
+    "@settingsShow": {
+        "description": "Button that brings the settings back over the live preview"
     }
 }
