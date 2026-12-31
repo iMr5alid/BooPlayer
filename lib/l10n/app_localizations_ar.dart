@@ -21239,10 +21239,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get orbitTitle => 'أوربت';
 
   @override
-  String get orbitHint => 'اسحب ودوّر، واضغط أي بوستر';
-
-  @override
-  String get orbitPickForMe => 'دوّر لي';
+  String get orbitHint => 'اختر لون، ودوّر البوسترات.';
 
   @override
   String get orbitEveryColor => 'كل الألوان';
@@ -21279,4 +21276,19 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get orbitColorGrey => 'أبيض وأسود';
+
+  @override
+  String get orbitNotSeen => 'ما شفتها';
+
+  @override
+  String get orbitShuffle => 'عشوائي';
+
+  @override
+  String get orbitOwnColor => 'لون من اختيارك';
+
+  @override
+  String get orbitNoColor => 'ما فيه بوسترات بهالشكل';
+
+  @override
+  String get orbitShow => 'مسلسل';
 }

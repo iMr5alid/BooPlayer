@@ -22263,13 +22263,9 @@
     "@orbitTitle": {
         "description": "Name of the page with posters turning around the picked one"
     },
-    "orbitHint": "اسحب ودوّر، واضغط أي بوستر",
+    "orbitHint": "اختر لون، ودوّر البوسترات.",
     "@orbitHint": {
         "description": "Under the name of the page"
-    },
-    "orbitPickForMe": "دوّر لي",
-    "@orbitPickForMe": {
-        "description": "Spins the page and stops on a title"
     },
     "orbitEveryColor": "كل الألوان",
     "@orbitEveryColor": {
@@ -22318,5 +22314,25 @@
     "orbitColorGrey": "أبيض وأسود",
     "@orbitColorGrey": {
         "description": "Posters without a color"
+    },
+    "orbitNotSeen": "ما شفتها",
+    "@orbitNotSeen": {
+        "description": "Leaves only the titles that weren't watched"
+    },
+    "orbitShuffle": "عشوائي",
+    "@orbitShuffle": {
+        "description": "Brings any title to the middle"
+    },
+    "orbitOwnColor": "لون من اختيارك",
+    "@orbitOwnColor": {
+        "description": "Picks posters by any color"
+    },
+    "orbitNoColor": "ما فيه بوسترات بهالشكل",
+    "@orbitNoColor": {
+        "description": "Nothing in the library fits the picked color"
+    },
+    "orbitShow": "مسلسل",
+    "@orbitShow": {
+        "description": "What kind of title it is"
     }
 }

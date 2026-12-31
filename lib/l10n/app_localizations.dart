@@ -35900,14 +35900,8 @@ abstract class AppLocalizations {
   /// Under the name of the page
   ///
   /// In en, this message translates to:
-  /// **'Drag to spin, tap any poster'**
+  /// **'Pick a color. Spin the posters.'**
   String get orbitHint;
-
-  /// Spins the page and stops on a title
-  ///
-  /// In en, this message translates to:
-  /// **'Spin'**
-  String get orbitPickForMe;
 
   /// Clears the picked color
   ///
@@ -35980,6 +35974,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Black and white'**
   String get orbitColorGrey;
+
+  /// Leaves only the titles that weren't watched
+  ///
+  /// In en, this message translates to:
+  /// **'Not seen'**
+  String get orbitNotSeen;
+
+  /// Brings any title to the middle
+  ///
+  /// In en, this message translates to:
+  /// **'Shuffle'**
+  String get orbitShuffle;
+
+  /// Picks posters by any color
+  ///
+  /// In en, this message translates to:
+  /// **'Your own color'**
+  String get orbitOwnColor;
+
+  /// Nothing in the library fits the picked color
+  ///
+  /// In en, this message translates to:
+  /// **'No posters like that'**
+  String get orbitNoColor;
+
+  /// What kind of title it is
+  ///
+  /// In en, this message translates to:
+  /// **'TV show'**
+  String get orbitShow;
 }
 
 class _AppLocalizationsDelegate

@@ -21725,13 +21725,9 @@
     "@orbitTitle": {
         "description": "Name of the page with posters turning around the picked one"
     },
-    "orbitHint": "Drag to spin, tap any poster",
+    "orbitHint": "Pick a color. Spin the posters.",
     "@orbitHint": {
         "description": "Under the name of the page"
-    },
-    "orbitPickForMe": "Spin",
-    "@orbitPickForMe": {
-        "description": "Spins the page and stops on a title"
     },
     "orbitEveryColor": "Every color",
     "@orbitEveryColor": {
@@ -21780,5 +21776,25 @@
     "orbitColorGrey": "Black and white",
     "@orbitColorGrey": {
         "description": "Posters without a color"
+    },
+    "orbitNotSeen": "Not seen",
+    "@orbitNotSeen": {
+        "description": "Leaves only the titles that weren't watched"
+    },
+    "orbitShuffle": "Shuffle",
+    "@orbitShuffle": {
+        "description": "Brings any title to the middle"
+    },
+    "orbitOwnColor": "Your own color",
+    "@orbitOwnColor": {
+        "description": "Picks posters by any color"
+    },
+    "orbitNoColor": "No posters like that",
+    "@orbitNoColor": {
+        "description": "Nothing in the library fits the picked color"
+    },
+    "orbitShow": "TV show",
+    "@orbitShow": {
+        "description": "What kind of title it is"
     }
 }

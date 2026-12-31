@@ -21030,10 +21030,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get orbitTitle => 'Orbit';
 
   @override
-  String get orbitHint => 'Drag to spin, tap any poster';
-
-  @override
-  String get orbitPickForMe => 'Spin';
+  String get orbitHint => 'Pick a color. Spin the posters.';
 
   @override
   String get orbitEveryColor => 'Every color';
@@ -21070,4 +21067,19 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get orbitColorGrey => 'Black and white';
+
+  @override
+  String get orbitNotSeen => 'Not seen';
+
+  @override
+  String get orbitShuffle => 'Shuffle';
+
+  @override
+  String get orbitOwnColor => 'Your own color';
+
+  @override
+  String get orbitNoColor => 'No posters like that';
+
+  @override
+  String get orbitShow => 'TV show';
 }

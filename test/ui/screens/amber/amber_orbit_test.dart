@@ -2,6 +2,7 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:moonfin/booplayer/orbit_sky.dart';
 import 'package:moonfin/data/models/aggregated_item.dart';
 import 'package:moonfin/l10n/app_localizations.dart';
 import 'package:moonfin/ui/screens/amber/amber_orbit.dart';
@@ -13,7 +14,7 @@ class _Images extends Fake implements ImageApi {
       'https://media.example/${invocation.positionalArguments.first}';
 }
 
-AggregatedItem _film(int n) => AggregatedItem(
+AggregatedItem _film(int n, {bool seen = false}) => AggregatedItem(
   id: 'm$n',
   serverId: 's',
   rawData: {
@@ -22,6 +23,7 @@ AggregatedItem _film(int n) => AggregatedItem(
     'Type': 'Movie',
     'ProductionYear': 2000 + n,
     'ImageTags': {'Primary': 'p'},
+    'UserData': {'Played': seen},
   },
 );
 
@@ -79,38 +81,74 @@ void main() {
     expect(find.text('Film 2'), findsOneWidget);
   });
 
-  testWidgets('a spin stops by itself on another title', (tester) async {
-    final l10n = await pump(tester, (_) async => [_film(0), _film(1)]);
-    await tester.tap(find.byTooltip(l10n.orbitPickForMe));
-    for (var i = 0; i < 80; i++) {
-      await tester.pump(const Duration(milliseconds: 60));
-    }
-    expect(find.text('Film 1'), findsOneWidget);
-    // Over, so it can be asked again.
-    await tester.tap(find.byTooltip(l10n.orbitPickForMe));
-    await tester.pump(const Duration(milliseconds: 60));
-    // Leaving in the middle of one leaves nothing running.
-    await tester.pumpWidget(const SizedBox());
-  });
-
-  testWidgets('without animations a spin answers at once', (tester) async {
-    final l10n = await pump(
+  for (final still in [false, true]) {
+    testWidgets('shuffle brings another title at once, still: $still', (
       tester,
-      (_) async => [_film(0), _film(1)],
-      still: true,
-    );
-    await tester.tap(find.byTooltip(l10n.orbitPickForMe));
-    await tester.pump();
-    expect(find.text('Film 1'), findsOneWidget);
-  });
+    ) async {
+      final l10n = await pump(
+        tester,
+        (_) async => [_film(0), _film(1)],
+        still: still,
+      );
+      await tester.tap(find.byTooltip(l10n.orbitShuffle));
+      await tester.pump();
+      expect(find.text('Film 1'), findsOneWidget);
+      await tester.tap(find.byTooltip(l10n.orbitShuffle));
+      await tester.pump();
+      expect(find.text('Film 0'), findsOneWidget);
+      // Leaving in the middle of it leaves nothing running.
+      await tester.pumpWidget(const SizedBox());
+    });
+  }
 
-  testWidgets('a drag spins it and a second finger does no harm', (
+  testWidgets('a drag moves on by how far it went, to where one reads', (
     tester,
   ) async {
     await pump(tester, (_) async => [for (var n = 0; n < 45; n++) _film(n)]);
-    await tester.fling(find.byType(AmberOrbit), const Offset(-200, 40), 900);
+    // In Arabic the next one comes from the left.
+    await tester.dragFrom(const Offset(80, 700), const Offset(120, 10));
     await tester.pump(const Duration(milliseconds: 400));
+    expect(find.text('Film 1'), findsOneWidget);
+    await tester.dragFrom(const Offset(60, 700), const Offset(290, 10));
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(find.text('Film 4'), findsOneWidget);
+    await tester.dragFrom(const Offset(300, 700), const Offset(-120, 0));
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(find.text('Film 3'), findsOneWidget);
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('a tap brings that poster to the middle', (tester) async {
+    await pump(
+      tester,
+      (_) async => [for (var n = 0; n < 45; n++) _film(n)],
+      still: true,
+    );
+    // The same sky the page lays out on this screen.
+    const sky = OrbitSky(Rect.fromLTWH(0, 844 - 799.5, 390, 799.5));
+    const point = Offset(60, 520);
+    final n = sky.at(point, OrbitSky.start)!;
+    await tester.tapAt(point);
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(find.text('Film $n'), findsOneWidget);
+  });
+
+  testWidgets('only what was not seen, when asked for', (tester) async {
+    final l10n = await pump(
+      tester,
+      (_) async => [for (var n = 0; n < 6; n++) _film(n, seen: n != 4)],
+    );
+    await tester.tap(find.text(l10n.orbitNotSeen));
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(find.text('Film 4'), findsOneWidget);
+    await tester.tap(find.byTooltip(l10n.orbitNext));
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(find.text('Film 4'), findsOneWidget);
+    await tester.tap(find.text(l10n.orbitNotSeen));
+    await tester.pump(const Duration(milliseconds: 400));
+    await tester.tap(find.byTooltip(l10n.orbitNext));
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(find.text('Film 5'), findsOneWidget);
   });
 
   testWidgets('a color brings its posters, and looks further for more', (
@@ -151,10 +189,6 @@ void main() {
     await settle();
     expect(asked, 1);
     expect(find.text('Film 0'), findsOneWidget);
-    // Three red ones and nine blue, so both can be picked, and nothing else.
-    expect(find.bySemanticsLabel(l10n.orbitColorRed), findsOneWidget);
-    expect(find.bySemanticsLabel(l10n.orbitColorBlue), findsOneWidget);
-    expect(find.bySemanticsLabel(l10n.orbitColorGreen), findsNothing);
 
     await tester.tap(find.bySemanticsLabel(l10n.orbitColorRed));
     await settle();
@@ -163,6 +197,22 @@ void main() {
     await tester.tap(find.byTooltip(l10n.orbitNext));
     await settle();
     expect(find.text('Film 7'), findsOneWidget);
+
+    // The blue ones it met on the way weren't forgotten.
+    await tester.tap(find.bySemanticsLabel(l10n.orbitColorBlue));
+    await settle();
+    expect(find.text('Film 7'), findsNothing);
+
+    // A color nothing has brings everything back.
+    await tester.tap(find.bySemanticsLabel(l10n.orbitColorGreen));
+    for (
+      var i = 0;
+      i < 40 && find.text(l10n.orbitNoColor).evaluate().isEmpty;
+      i++
+    ) {
+      await settle();
+    }
+    expect(find.text(l10n.orbitNoColor), findsOneWidget);
 
     // Back to all of them ends the search.
     await tester.tap(find.bySemanticsLabel(l10n.orbitEveryColor));
