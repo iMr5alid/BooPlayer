@@ -423,7 +423,9 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
       _searchFieldFocus.onKeyEvent = _onDesktopSearchKey;
     }
     if (_phone) {
-      _preview.inlineDetail = settingsPreviewInlineDetail;
+      // The app's own look opens a list of choices from the bottom, and leaves
+      // the row that was touched as it is.
+      if (!amberTouch) _preview.inlineDetail = settingsPreviewInlineDetail;
     } else {
       _focusRowAfterPage();
     }

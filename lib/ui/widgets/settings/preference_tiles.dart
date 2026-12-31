@@ -12,6 +12,7 @@ import '../../../util/focus/dpad_keys.dart';
 import '../../../util/focus/input_mode_tracker.dart';
 import '../adaptive/adaptive_icons.dart';
 import '../adaptive/sf_symbol.dart';
+import '../amber/amber_choices.dart';
 import '../amber/amber_surface.dart';
 import '../overlay_sheet.dart';
 import 'multi_select_dialog.dart';
@@ -722,7 +723,9 @@ Future<T?> showSettingsPicker<T>(
   var picked = false;
   return showFocusRestoringDialog<T>(
     context: context,
-    useRootNavigator: false,
+    // Coming up from the bottom it covers the screen, not only the settings.
+    useRootNavigator: amberTouch,
+    useSafeArea: !amberTouch,
     builder: (ctx) => withBackClose(
       ctx,
       SettingsPickerDialog(
@@ -768,6 +771,27 @@ class SettingsPickerDialog extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (amberTouch) {
+      return AmberChoices(
+        child: ListView(
+          shrinkWrap: true,
+          padding: const EdgeInsets.fromLTRB(10, 14, 10, 12),
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(14, 0, 14, 8),
+              child: Text(
+                title,
+                style: const TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+            ),
+            ...children,
+          ],
+        ),
+      );
+    }
     return SimpleDialog(
       backgroundColor: settingsPickerBackground(context),
       titlePadding: const EdgeInsets.fromLTRB(24, 22, 24, 12),
@@ -804,7 +828,9 @@ class SettingsPickerOption extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final appleCheck =
-        AppUiIdiomResolver.isApple || AppUiIdiomResolver.appleTvStyle;
+        amberTouch ||
+        AppUiIdiomResolver.isApple ||
+        AppUiIdiomResolver.appleTvStyle;
     return Semantics(
       inMutuallyExclusiveGroup: true,
       checked: selected,

@@ -469,7 +469,8 @@ class _ExternalPlayerAppPickerTileState
 
       final result = await showFocusRestoringDialog<String>(
         context: context,
-        useRootNavigator: false,
+        useRootNavigator: amberTouch,
+        useSafeArea: !amberTouch,
         builder: (dialogContext) => SettingsPickerDialog(
           title: AppLocalizations.of(dialogContext).externalPlayerApp,
           children: [

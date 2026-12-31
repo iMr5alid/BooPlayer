@@ -41,6 +41,7 @@ import '../../../theme/focus_foreground.dart';
 import '../../../theme/oled_mode_tuning.dart';
 import '../../../theme/vibrance.dart';
 import '../../../widgets/adaptive/sf_symbol.dart';
+import '../../../widgets/amber/amber_surface.dart' show amberTouch;
 import '../../../widgets/book/book_navigation.dart' show BookCategoryKind;
 import '../../../widgets/bounded_network_image.dart';
 import '../../../widgets/image_source.dart';
@@ -775,22 +776,34 @@ class _OptionChip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final ink = live ? inkOnButtonActive() : AppColorScheme.onSurface;
+    // The app's own look has bare words, the one in use in the accent.
+    final bare = amberTouch;
+    final ink = !live
+        ? AppColorScheme.onSurface
+        : bare
+        ? AppColorScheme.accent
+        : inkOnButtonActive();
     final touch = onTap != null;
     final shape = RoundedRectangleBorder(
       borderRadius: AppRadius.circular(999),
     );
     final chip = Material(
-      color: live
+      color: bare
+          ? Colors.transparent
+          : live
           ? AppColorScheme.buttonActive
           : AppColorScheme.onSurface.withValues(alpha: 0.08),
-      shape: shape.copyWith(
-        side: BorderSide(
-          color: savedTag != null
-              ? AppColorScheme.accent
-              : AppColorScheme.onSurface.withValues(alpha: live ? 0 : 0.18),
-        ),
-      ),
+      shape: bare
+          ? shape
+          : shape.copyWith(
+              side: BorderSide(
+                color: savedTag != null
+                    ? AppColorScheme.accent
+                    : AppColorScheme.onSurface.withValues(
+                        alpha: live ? 0 : 0.18,
+                      ),
+              ),
+            ),
       child: InkWell(
         onTap: onTap,
         customBorder: shape,
