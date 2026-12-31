@@ -755,7 +755,6 @@ class Media3VideoView(
         private const val TS_SEARCH_BYTES_DEFAULT = TsExtractor.DEFAULT_TIMESTAMP_SEARCH_BYTES
         private const val EXTERNAL_SUBTITLE_ID_BASE = 10000
         private const val RETIME_DEBOUNCE_MS = 300L
-        private const val STREAMING_MAX_BUFFER_MS = 120_000
         // Memory stops at the byte target long before this.
         private const val WHOLE_VIDEO_BUFFER_MS = 6 * 60 * 60 * 1000
         // A stream connection dropped without a reset (NAT, proxy, Wi-Fi) is
@@ -813,7 +812,6 @@ class Media3VideoView(
         // broadcast or an audio focus loss. The sink coming back inside this
         // window undoes that pause, past it the pause is left as it is.
         private const val ROUTE_FLAP_RESUME_MS = 10_000L
-        private const val MAX_TARGET_BUFFER_BYTES = 384L * 1024 * 1024
         // A misread wrap jumps the head clock six hours or more, so an hour
         // of slack can never swallow one.
         private const val AUDIO_CLOCK_CORRUPTION_MARGIN_MS = 3_600_000L
@@ -1203,13 +1201,14 @@ class Media3VideoView(
     private var sourceInterlaced: Boolean? = null
     private var sourceVideoWidthHint = 0
     private var sourceVideoHeightHint = 0
-    // Offload only saves battery, which a TV has no use for, and on some TVs an
-    // offloaded audio-only track never starts.
-    private var audioOffloadDisabled = runCatching {
+    private val isTelevision = runCatching {
         val pm = context.packageManager
         pm.hasSystemFeature(PackageManager.FEATURE_LEANBACK) ||
             pm.hasSystemFeature("amazon.hardware.fire_tv")
     }.getOrDefault(false)
+    // Offload only saves battery, which a TV has no use for, and on some TVs an
+    // offloaded audio-only track never starts.
+    private var audioOffloadDisabled = isTelevision
     private var audioOffloadRetryAttemptedForCurrentSource = false
     // The TCL G10 fades its passthrough decoder on pause and never undoes it
     // on resume (#2261). Widen this if other TVs show the same thing.
@@ -1729,6 +1728,10 @@ class Media3VideoView(
                 ),
             )
             reportPlaybackFrameRate(resolveSelectedVideoFrameRate(), "firstFrame")
+            // The first try is before the film loads, when its surface may not exist yet.
+            if (role == "main" && currentMediaType != "audio" && !isFrameRateSwitchingEnabled()) {
+                (detectedFrameRate ?: resolveSelectedVideoFrameRate())?.let(::hintSeamlessFrameRate)
+            }
             revealVideo()
         }
     }
@@ -2163,21 +2166,15 @@ class Media3VideoView(
 
     // The default load control stops buffering at a byte budget that a
     // high bitrate remux burns through in seconds, so bursty networks
-    // underrun and stutter long before the time target is reached. Scale
-    // the byte budget to the app heap and stretch the streaming time
-    // ceiling so direct play keeps a real runway, leaving local playback
-    // durations at their defaults.
+    // underrun and stutter long before the time target is reached.
+    // BufferBudget sizes it from the app heap and the device's memory. Local
+    // playback keeps its default durations.
     private fun buildLoadControl(): DefaultLoadControl {
-        // The floor is media3's small pre track selection minimum on purpose.
-        // Its stock byte targets sit near 138MB, more than the entire heap on
-        // 128MB devices like the Fire TV Stick HD, so a stock floor lets the
-        // loader fill the heap and die on a segment allocation before the
-        // byte ceiling can ever trip.
         val maxHeapBytes = Runtime.getRuntime().maxMemory()
-        val targetBufferBytes = (maxHeapBytes / 3)
-            .coerceAtMost(MAX_TARGET_BUFFER_BYTES)
-            .coerceAtLeast(DefaultLoadControl.DEFAULT_MIN_BUFFER_SIZE.toLong())
-            .toInt()
+        val totalRamBytes = ActivityManager.MemoryInfo().also {
+            context.getSystemService<ActivityManager>()?.getMemoryInfo(it)
+        }.totalMem
+        val targetBufferBytes = BufferBudget.bytes(maxHeapBytes, totalRamBytes)
         // The stock allocator, held so the stats overlay can read its fill.
         val allocator = DefaultAllocator(true, C.DEFAULT_BUFFER_SEGMENT_SIZE)
         activeAllocator = allocator
@@ -2195,13 +2192,13 @@ class Media3VideoView(
             ahead == BufferAheadPlan.WHOLE -> WHOLE_VIDEO_BUFFER_MS
             ahead > 0 -> ahead * 1000
             isLowRamDevice -> DefaultLoadControl.DEFAULT_MAX_BUFFER_MS
-            else -> STREAMING_MAX_BUFFER_MS
+            else -> BufferBudget.DEPTH_MS + BufferBudget.MAX_IDLE_MS
         }
         builder.setBufferDurationsMsForStreaming(
-            if (ahead != 0) streamingMaxBufferMs else DefaultLoadControl.DEFAULT_MIN_BUFFER_MS,
+            if (ahead != 0) streamingMaxBufferMs else streamingMaxBufferMs - BufferBudget.MAX_IDLE_MS,
             streamingMaxBufferMs,
             DefaultLoadControl.DEFAULT_BUFFER_FOR_PLAYBACK_MS,
-            DefaultLoadControl.DEFAULT_BUFFER_FOR_PLAYBACK_AFTER_REBUFFER_MS,
+            BufferBudget.AFTER_REBUFFER_MS,
         )
         Media3Bridge.emitEvent(
             mapOf(
@@ -4197,7 +4194,7 @@ class Media3VideoView(
         detectedFrameRate = normalizedFrameRate
 
         if (!isFrameRateSwitchingEnabled()) {
-            clearSurfaceFrameRateHint()
+            hintSeamlessFrameRate(normalizedFrameRate)
             restorePreferredDisplayMode()
             emitFrameRateState(
                 detectedFrameRate = normalizedFrameRate,
@@ -4402,6 +4399,22 @@ class Media3VideoView(
                     Surface.FRAME_RATE_COMPATIBILITY_FIXED_SOURCE,
                 )
             }
+        }
+    }
+
+    /**
+     * Tells a phone or tablet the film's rate, for its screen to run at a
+     * multiple of it, such as 120 Hz for 24 fps. Only a change nobody can see
+     * is made. A TV changes modes with a black screen, so it needs the setting.
+     */
+    private fun hintSeamlessFrameRate(frameRate: Float) {
+        if (isTelevision || Build.VERSION.SDK_INT < Build.VERSION_CODES.R) {
+            clearSurfaceFrameRateHint()
+            return
+        }
+        val targetSurface = (videoView as? SurfaceView)?.holder?.surface?.takeIf { it.isValid } ?: return
+        runCatching {
+            targetSurface.setFrameRate(frameRate, Surface.FRAME_RATE_COMPATIBILITY_FIXED_SOURCE)
         }
     }
 
@@ -5849,6 +5862,8 @@ class Media3VideoView(
             ).setSubtitleParserFactory(assParserFactory)
             if (currentReopensOnConnectionLoss && uri != null) {
                 factory.setLoadErrorHandlingPolicy(ReopenOnConnectionLossPolicy(uri))
+            } else if (!currentIsLive) {
+                factory.setLoadErrorHandlingPolicy(OutageRetryPolicy(isFilm = { it == uri }))
             }
             return factory.createMediaSource(mediaItem)
         }
@@ -5856,6 +5871,7 @@ class Media3VideoView(
             .setExtractorFactory(CadenceObservingHlsExtractorFactory(DefaultHlsExtractorFactory()) { observations })
             .setPlaylistParserFactory(TrickPlayFreeHlsPlaylistParserFactory())
             .setSubtitleParserFactory(assParserFactory)
+            .apply { if (!currentIsLive) setLoadErrorHandlingPolicy(OutageRetryPolicy()) }
             .createMediaSource(mediaItem)
         // HlsMediaSource does not merge MediaItem sidecars. Preserve the
         // default factory's lazy subtitle behavior, including on live HLS.

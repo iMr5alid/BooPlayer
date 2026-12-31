@@ -249,7 +249,7 @@ private class DoviCompatExtractorOutput(
             return inner
         }
         return videoTracks.getOrPut(id) {
-            DoviCompatTrackOutput(inner, mode, stripDolbyVision, converter, videoDecoderReady, onReport)
+            DoviCompatTrackOutput(DolbyVisionColorTrackOutput(inner), mode, stripDolbyVision, converter, videoDecoderReady, onReport)
         }
     }
 
