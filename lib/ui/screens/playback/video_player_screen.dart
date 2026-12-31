@@ -4896,6 +4896,8 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     if (_reconnecting) {
       return l10n.watchPartyReconnecting;
     }
+    // The steps go by too fast to read, so the ring stands for all of them.
+    if (amberOsd) return l10n.playerLoadingStream;
     switch (_bringupState.phase) {
       case PlaybackBringupPhase.preparing:
         return l10n.playerLoadingStream;
@@ -5461,6 +5463,9 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     required Duration duration,
     required bool use24Hour,
   }) {
+    // Until the film is there its length isn't known, and saying 0:00 three
+    // times over tells nobody anything.
+    if (amberOsd && duration == Duration.zero) return '';
     return formatPlaybackTimeSlot(
       context,
       slot: slot,
@@ -8155,11 +8160,20 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
 
   void _showBitrateSelector() {
     final l10n = AppLocalizations.of(context);
-    final options = <int?>[null, 40, 20, 12, 8, 4, 2];
+    final options = <int?>[
+      null,
+      if (amberOsd) ...const [80, 60],
+      ...const [40, 20, 12, 8, 4, 2],
+    ];
     final current = _manager.maxBitrateOverrideMbps;
 
-    String label(int? mbps) =>
-        mbps == null ? l10n.auto : l10n.bitrateValueMbps(mbps);
+    // With no limit here or in Settings the file itself plays, so say that.
+    final unlimited =
+        userQualityLimitMbps(null, _prefs.get(UserPreferences.maxBitrate)) ==
+        null;
+    String label(int? mbps) => mbps == null
+        ? (amberOsd && unlimited ? l10n.original : l10n.auto)
+        : l10n.bitrateValueMbps(mbps);
 
     final trackOptions = options
         .map((mbps) => TrackOption(label: label(mbps)))

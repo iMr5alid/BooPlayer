@@ -2,23 +2,29 @@ import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
 import '../../../util/idiom/app_ui_idiom.dart';
+import '../amber/amber_surface.dart';
 
 const String kCleanSettingsFontFamily = 'NotoSans';
 
 Widget withCleanSettingsTypography(BuildContext context, Widget child) {
   final theme = Theme.of(context);
-  final apple = AppUiIdiomResolver.isApple;
+  final apple = AppUiIdiomResolver.isApple && !amberTouch;
+  // The app's own theme reads as well here as anywhere, so it keeps its font.
+  final spec = ThemeRegistry.active;
+  final family = amberTouch && spec.id == ThemeRegistry.amberId
+      ? spec.fontFamily ?? kCleanSettingsFontFamily
+      : kCleanSettingsFontFamily;
   final cleanTextTheme = theme.textTheme.apply(
-    fontFamily: kCleanSettingsFontFamily,
+    fontFamily: family,
   );
   final cleanPrimaryTextTheme = theme.primaryTextTheme.apply(
-    fontFamily: kCleanSettingsFontFamily,
+    fontFamily: family,
   );
 
   TextStyle? cleanStyle(TextStyle? style, TextStyle? fallback) {
     final base = style ?? fallback;
     if (base == null) return null;
-    return base.copyWith(fontFamily: kCleanSettingsFontFamily);
+    return base.copyWith(fontFamily: family);
   }
 
   return Theme(
@@ -63,7 +69,7 @@ Widget withCleanSettingsTypography(BuildContext context, Widget child) {
         ),
       ),
       child: DefaultTextStyle.merge(
-        style: const TextStyle(fontFamily: kCleanSettingsFontFamily),
+        style: TextStyle(fontFamily: family),
         child: child,
       ),
     ),

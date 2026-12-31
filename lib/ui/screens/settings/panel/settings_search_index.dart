@@ -1689,27 +1689,29 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
             : l10n.seasonalFollowerPointerDescription,
         keywords: ['planchette', 'cursor', 'pointer', 'mouse'],
       ),
-    loadingAnimation.screen(keywords: ['spinner', 'runner', 'moon', 'logo', 'loading']),
-    loadingAnimation.leaf(
-      'loadingAnimationImage',
-      l10n.loadingAnimationImage,
-    ),
-    loadingAnimation.leaf(
-      'loadingAnimationSize',
-      l10n.loadingAnimationSize,
-    ),
-    loadingAnimation.leaf(
-      'loadingAnimationPosition',
-      l10n.loadingAnimationPosition,
-    ),
-    loadingAnimation.leaf(
-      'loadingAnimationSpeed',
-      l10n.loadingAnimationSpeed,
-    ),
-    loadingAnimation.leaf(
-      'showLoadingAnimationText',
-      l10n.showLoadingAnimationText,
-    ),
+    if (!AppScope.current.ownInterface) ...[
+      loadingAnimation.screen(keywords: ['spinner', 'runner', 'moon', 'logo', 'loading']),
+      loadingAnimation.leaf(
+        'loadingAnimationImage',
+        l10n.loadingAnimationImage,
+      ),
+      loadingAnimation.leaf(
+        'loadingAnimationSize',
+        l10n.loadingAnimationSize,
+      ),
+      loadingAnimation.leaf(
+        'loadingAnimationPosition',
+        l10n.loadingAnimationPosition,
+      ),
+      loadingAnimation.leaf(
+        'loadingAnimationSpeed',
+        l10n.loadingAnimationSpeed,
+      ),
+      loadingAnimation.leaf(
+        'showLoadingAnimationText',
+        l10n.showLoadingAnimationText,
+      ),
+    ],
 
     playback.screen(keywords: ['video', 'audio', 'subtitles', 'player']),
     video.screen(keywords: ['player', 'playback']),

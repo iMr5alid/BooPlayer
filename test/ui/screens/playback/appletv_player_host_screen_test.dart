@@ -419,7 +419,7 @@ void main() {
     await tester.pumpWidget(const MaterialApp(home: AppleTvPlayerHostScreen()));
 
     expect(find.byType(CupertinoActivityIndicator), findsOneWidget);
-    expect(find.byType(PlayerLoadingOverlay), findsNothing);
+    expect(find.byType(PlacedPlayerLoadingOverlay), findsNothing);
     final spinner = tester.widget<CupertinoActivityIndicator>(
       find.byType(CupertinoActivityIndicator),
     );
@@ -451,14 +451,14 @@ void main() {
       ),
     );
 
-    expect(find.byType(PlayerLoadingOverlay), findsOneWidget);
+    expect(find.byType(PlacedPlayerLoadingOverlay), findsOneWidget);
     expect(find.byType(CupertinoActivityIndicator), findsNothing);
 
     bringupController.add(
       const PlaybackBringupState(phase: PlaybackBringupPhase.ready),
     );
     await tester.pump();
-    expect(find.byType(PlayerLoadingOverlay), findsNothing);
+    expect(find.byType(PlacedPlayerLoadingOverlay), findsNothing);
   }, skip: PlatformDetection.isAppleTV);
 
   testWidgets('removes launch feedback after startup failure', (tester) async {
@@ -477,7 +477,7 @@ void main() {
     await tester.pump();
 
     expect(find.byType(CupertinoActivityIndicator), findsNothing);
-    expect(find.byType(PlayerLoadingOverlay), findsNothing);
+    expect(find.byType(PlacedPlayerLoadingOverlay), findsNothing);
   });
 
   Future<void> openPlayer(WidgetTester tester) async {

@@ -1,17 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
-import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../../l10n/app_localizations.dart';
-import '../../../util/platform_detection.dart';
+import '../../widgets/amber/amber_surface.dart';
 import 'osd_buttons.dart';
 
-/// Whether the player wears this app's own controls. A TV and a desktop keep
-/// the ones made for a remote and a mouse.
-bool get amberOsd =>
-    AppScope.current.ownInterface &&
-    PlatformDetection.useMobileUi &&
-    !PlatformDetection.isTV;
+/// Whether the player wears this app's own controls.
+bool get amberOsd => amberTouch;
 
 /// The order the buttons under the seek bar start in. The first few stand in
 /// the row, and the rest wait behind More.

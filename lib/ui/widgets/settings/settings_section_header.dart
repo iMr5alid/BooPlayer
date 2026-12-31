@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 
+import '../amber/amber_surface.dart';
+
 /// Section header above a group of settings. Public so both the side-panel
 /// part files and the standalone settings screens share one header.
 class SettingsSectionHeader extends StatelessWidget {
@@ -10,15 +12,19 @@ class SettingsSectionHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final own = amberTouch;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 20, 16, 6),
+      padding: own
+          ? const EdgeInsets.fromLTRB(24, 28, 24, 6)
+          : const EdgeInsets.fromLTRB(16, 20, 16, 6),
       child: Text(
         text,
         style: TextStyle(
-          fontSize: 12,
+          fontSize: own ? 13 : 12,
           fontWeight: FontWeight.bold,
           color: Theme.of(context).colorScheme.primary,
-          letterSpacing: 1.2,
+          // Space between letters pulls joined Arabic ones apart.
+          letterSpacing: own ? 0 : 1.2,
         ),
       ),
     );

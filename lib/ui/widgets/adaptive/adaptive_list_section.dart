@@ -2,9 +2,29 @@ import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
 import '../../../util/idiom/app_ui_idiom.dart';
+import '../amber/amber_surface.dart';
 import 'adaptive_glass.dart';
 
 Widget adaptiveListSection({required List<Widget> children}) {
+  if (amberTouch) {
+    // A plain list on the page, with a hairline from the text on.
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        for (var i = 0; i < children.length; i++) ...[
+          if (i > 0)
+            Divider(
+              height: 1,
+              thickness: 0.5,
+              indent: 62,
+              endIndent: 24,
+              color: AppColorScheme.onSurface.withValues(alpha: 0.1),
+            ),
+          children[i],
+        ],
+      ],
+    );
+  }
   if (AppUiIdiomResolver.isApple) {
     final rows = <Widget>[];
     for (var i = 0; i < children.length; i++) {

@@ -12,6 +12,7 @@ import '../../../util/focus/dpad_keys.dart';
 import '../../../util/focus/input_mode_tracker.dart';
 import '../adaptive/adaptive_icons.dart';
 import '../adaptive/sf_symbol.dart';
+import '../amber/amber_surface.dart';
 import '../overlay_sheet.dart';
 import 'multi_select_dialog.dart';
 import 'preference_binding.dart';
@@ -68,6 +69,23 @@ const TextStyle _kSettingsSubtitleTextStyle = TextStyle(fontSize: 12);
 const TextStyle _kSettingsDescriptionTextStyle = TextStyle(fontSize: 11);
 const double _kSettingsTileRadius = 16;
 const double _kSettingsIconShellSize = 44;
+
+/// The icon of a row in the app's own look, which stands on its own with no
+/// box around it.
+const double _kAmberIconSize = 24;
+
+/// A list tile takes these as they are, so they start from the theme's own,
+/// which bring its font. Without one a row falls back to the system's.
+TextStyle _amberTitleStyle(BuildContext context) =>
+    (Theme.of(context).textTheme.bodyMedium ?? const TextStyle())
+        .merge(_kSettingsTitleTextStyle)
+        .copyWith(color: settingsHeadlineColor());
+
+TextStyle _amberSubtitleStyle(BuildContext context) =>
+    (Theme.of(context).textTheme.bodySmall ?? const TextStyle())
+        .merge(_kSettingsSubtitleTextStyle)
+        .copyWith(color: AppColorScheme.onSurface.withValues(alpha: 0.6));
+
 const EdgeInsets _kSettingsTileContentPadding = EdgeInsets.symmetric(
   horizontal: 16,
   vertical: 8,
@@ -79,6 +97,20 @@ Widget buildSettingsLeadingIconShell(
   required bool focused,
   required Color iconColor,
 }) {
+  if (amberTouch) {
+    return SizedBox.square(
+      dimension: _kAmberIconSize,
+      child: IconTheme(
+        data: IconThemeData(
+          size: _kAmberIconSize,
+          color: focused
+              ? AppColorScheme.accent
+              : AppColorScheme.onSurface.withValues(alpha: 0.72),
+        ),
+        child: icon,
+      ),
+    );
+  }
   if (AppUiIdiomResolver.isApple) {
     final glyph = icon is Icon ? icon.icon : null;
     final base = glyph != null
@@ -150,6 +182,7 @@ Color settingsHeadlineColor() =>
     : AppColorScheme.onSurface;
 
 EdgeInsets _settingsTileOuterPadding(BuildContext context) {
+  if (amberTouch) return const EdgeInsets.symmetric(horizontal: 8);
   if (AppUiIdiomResolver.isApple) {
     return EdgeInsets.zero;
   }
@@ -167,12 +200,22 @@ EdgeInsets _settingsTileOuterPadding(BuildContext context) {
 /// The Apple and leanback styles use translucent or dark fills, so content
 /// must stay light there.
 bool get settingsTileInvertsOnFocus =>
-    !AppUiIdiomResolver.isApple && !AppUiIdiomResolver.appleTvStyle;
+    !amberTouch &&
+    !AppUiIdiomResolver.isApple &&
+    !AppUiIdiomResolver.appleTvStyle;
 
 BoxDecoration _settingsTileDecoration(
   BuildContext context, {
   required bool focused,
 }) {
+  // Rows in the app's own look are a plain list. Only the one in use is marked.
+  if (amberTouch) {
+    final marked = focused || SettingsPreviewReporter.isOpen(context);
+    return BoxDecoration(
+      color: marked ? AppColorScheme.accent.withValues(alpha: 0.14) : null,
+      borderRadius: AppRadius.circular(12),
+    );
+  }
   // A touched tile keeps a light mark, since a finger leaves no focus behind.
   if (!focused && SettingsPreviewReporter.isOpen(context)) {
     return BoxDecoration(
@@ -245,6 +288,7 @@ Widget buildSettingsSelectionBubble(
   final theme = Theme.of(context);
   final colorScheme = theme.colorScheme;
   final invert = focused && settingsTileInvertsOnFocus;
+  final boxed = !amberTouch;
   // ListTile hands its trailing whatever width it asks for and leaves the
   // title the rest, so an uncapped long label crushes the title to a sliver.
   final maxBubbleWidth = (MediaQuery.sizeOf(context).width * 0.42).clamp(
@@ -253,22 +297,26 @@ Widget buildSettingsSelectionBubble(
   );
   return Container(
     constraints: BoxConstraints(maxWidth: maxBubbleWidth),
-    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
-    decoration: BoxDecoration(
-      color: invert
-          ? AppColors.black.withValues(alpha: 0.12)
-          : colorScheme.primary.withValues(alpha: 0.1),
-      borderRadius: AppRadius.circular(12),
-      border: Border.all(
-        color: invert
-            ? AppColors.black.withValues(alpha: 0.35)
-            : colorScheme.primary.withValues(alpha: 0.35),
-        width: 1,
-      ),
-    ),
+    padding: boxed
+        ? const EdgeInsets.symmetric(horizontal: 10, vertical: 8)
+        : EdgeInsets.zero,
+    decoration: boxed
+        ? BoxDecoration(
+            color: invert
+                ? AppColors.black.withValues(alpha: 0.12)
+                : colorScheme.primary.withValues(alpha: 0.1),
+            borderRadius: AppRadius.circular(12),
+            border: Border.all(
+              color: invert
+                  ? AppColors.black.withValues(alpha: 0.35)
+                  : colorScheme.primary.withValues(alpha: 0.35),
+              width: 1,
+            ),
+          )
+        : null,
     child: Text(
       label,
-      textAlign: TextAlign.center,
+      textAlign: boxed ? TextAlign.center : TextAlign.end,
       maxLines: 3,
       overflow: TextOverflow.ellipsis,
       style: theme.textTheme.labelMedium?.copyWith(
@@ -276,7 +324,7 @@ Widget buildSettingsSelectionBubble(
             ? AppColors.black.withValues(alpha: 0.87)
             : colorScheme.primary,
         fontWeight: FontWeight.w600,
-        fontSize: 11,
+        fontSize: boxed ? 11 : 13,
       ),
     ),
   );
@@ -329,7 +377,9 @@ class SettingsListTypography extends StatelessWidget {
               theme.textTheme.bodySmall?.merge(_kSettingsSubtitleTextStyle) ??
               _kSettingsSubtitleTextStyle,
           contentPadding: _kSettingsTileContentPadding,
-          minLeadingWidth: _kSettingsIconShellSize,
+          minLeadingWidth: amberTouch
+              ? _kAmberIconSize
+              : _kSettingsIconShellSize,
           horizontalTitleGap: 14,
         ),
         child: child,
@@ -1011,14 +1061,20 @@ class _SliderPreferenceTileState extends State<SliderPreferenceTile> {
           curve: Curves.easeOut,
           decoration: _settingsTileDecoration(context, focused: _outerFocused),
           child: ListTileTheme.merge(
-            textColor: invert
+            textColor: amberTouch
+                ? null
+                : invert
                 ? AppColors.black.withValues(alpha: 0.87)
                 : AppColorScheme.onSurface,
             iconColor: invert
                 ? AppColors.black.withValues(alpha: 0.54)
                 : AppColorScheme.onSurface.withValues(alpha: 0.7),
-            titleTextStyle: _kSettingsTitleTextStyle,
-            subtitleTextStyle: _kSettingsSubtitleTextStyle,
+            titleTextStyle: amberTouch
+                ? _amberTitleStyle(context)
+                : _kSettingsTitleTextStyle,
+            subtitleTextStyle: amberTouch
+                ? _amberSubtitleStyle(context)
+                : _kSettingsSubtitleTextStyle,
             child: ValueListenableBuilder<int>(
               valueListenable: _binding,
               builder: (context, value, _) => ListTile(
@@ -1627,6 +1683,7 @@ class _TvFocusHighlightState extends State<TvFocusHighlight> {
     // Gate the tile highlight to keyboard/D-pad
     final focusVisible = InputModeTracker.showFocusVisuals(context, _focused);
     final highlighted = focusVisible && settingsTileInvertsOnFocus;
+    final own = amberTouch;
     return Focus(
       focusNode: _effectiveFocusNode,
       canRequestFocus: false,
@@ -1651,14 +1708,21 @@ class _TvFocusHighlightState extends State<TvFocusHighlight> {
                   )
                 : _settingsTileDecoration(context, focused: focusVisible),
             child: ListTileTheme.merge(
-              textColor: highlighted
+              // The app's own look colors each line in its style below.
+              textColor: own
+                  ? null
+                  : highlighted
                   ? AppColors.black.withValues(alpha: 0.87)
                   : settingsHeadlineColor(),
               iconColor: highlighted
                   ? AppColors.black.withValues(alpha: 0.54)
                   : AppColorScheme.onSurface.withValues(alpha: 0.7),
-              titleTextStyle: _kSettingsTitleTextStyle,
-              subtitleTextStyle: _kSettingsSubtitleTextStyle,
+              titleTextStyle: own
+                  ? _amberTitleStyle(context)
+                  : _kSettingsTitleTextStyle,
+              subtitleTextStyle: own
+                  ? _amberSubtitleStyle(context)
+                  : _kSettingsSubtitleTextStyle,
               child: CheckboxTheme(
                 data: CheckboxThemeData(
                   side: BorderSide(

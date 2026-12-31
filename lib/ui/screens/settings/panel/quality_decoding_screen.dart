@@ -38,7 +38,9 @@ class _QualityDecodingScreen extends StatelessWidget {
                 description: l10n.settingsMaxResolutionDescription,
                 icon: Icons.high_quality,
                 labelOf: (v) => switch (v) {
-                  MaxVideoResolution.auto => l10n.auto,
+                  // There is no limit then, which auto hides.
+                  MaxVideoResolution.auto =>
+                    AppScope.current.ownInterface ? l10n.original : l10n.auto,
                   MaxVideoResolution.res480p => '480p',
                   MaxVideoResolution.res720p => '720p',
                   MaxVideoResolution.res1080p => '1080p',

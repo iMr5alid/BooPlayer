@@ -1,10 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
+import '../../../util/platform_detection.dart';
 import '../bounded_network_image.dart';
 
 /// The pieces this app's own screens are built from: dark glass pills and
 /// boxes, chips that turn amber when picked, and a page colored by its art.
+
+/// Whether this device wears the app's own look. A TV and a desktop keep the
+/// screens made for a remote and a mouse.
+bool get amberTouch =>
+    AppScope.current.ownInterface &&
+    PlatformDetection.useMobileUi &&
+    !PlatformDetection.isTV;
 
 /// Dark glass: a light film over whatever is behind it, with a hairline edge.
 ///

@@ -310,14 +310,16 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                       const _SeasonalEffectsScreen(),
                     ),
                   ),
-                  _TvSettingsListTile(
-                    leading: const Icon(Icons.motion_photos_on_outlined),
-                    title: Text(l10n.loadingAnimation),
-                    subtitle: Text(l10n.loadingAnimationDescription),
-                    onTap: () => context.pushSettingsScreen(
-                      const _LoadingAnimationScreen(),
+                  // The app's own look has one loading ring.
+                  if (!AppScope.current.ownInterface)
+                    _TvSettingsListTile(
+                      leading: const Icon(Icons.motion_photos_on_outlined),
+                      title: Text(l10n.loadingAnimation),
+                      subtitle: Text(l10n.loadingAnimationDescription),
+                      onTap: () => context.pushSettingsScreen(
+                        const _LoadingAnimationScreen(),
+                      ),
                     ),
-                  ),
                   if (PlatformDetection.isTV)
                     _TvSettingsListTile(
                       leading: const Icon(Icons.wallpaper),

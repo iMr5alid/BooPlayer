@@ -2841,7 +2841,9 @@ class UserPreferences extends ChangeNotifier {
 
   static final maxBitrate = Preference(
     key: 'pref_max_bitrate',
-    defaultValue: '120',
+    // The most there is, so the file itself plays and the server only converts
+    // what the device can't.
+    defaultValue: AppScope.current.ownInterface ? '200' : '120',
   );
 
   static final maxVideoResolution = EnumPreference(

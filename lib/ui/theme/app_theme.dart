@@ -10,6 +10,7 @@ import '../../preference/preference_constants.dart';
 import '../../preference/user_preferences.dart';
 import '../../util/idiom/app_ui_idiom.dart';
 import '../../util/platform_detection.dart';
+import '../widgets/amber/amber_surface.dart';
 
 class AppTheme {
   const AppTheme._();
@@ -223,14 +224,37 @@ class AppTheme {
                   )
                 : JellyfinTokens.shapes.largeShape,
       ),
-      switchTheme: SwitchThemeData(
-        thumbColor: WidgetStateProperty.resolveWith<Color?>((states) {
-          if (states.contains(WidgetState.selected)) {
-            return c.onAccent;
-          }
-          return null;
-        }),
+      switchTheme: amberTouch
+          ? _ownSwitchTheme(c)
+          : SwitchThemeData(
+              thumbColor: WidgetStateProperty.resolveWith<Color?>((states) {
+                if (states.contains(WidgetState.selected)) {
+                  return c.onAccent;
+                }
+                return null;
+              }),
+            ),
+    );
+  }
+
+  /// A switch with no outline, whose thumb is one size on and off.
+  static SwitchThemeData _ownSwitchTheme(ThemeColorTokens c) {
+    Color? pick(Set<WidgetState> states, Color on, Color off) =>
+        (states.contains(WidgetState.selected) ? on : off).withValues(
+          alpha: states.contains(WidgetState.disabled) ? 0.4 : null,
+        );
+    return SwitchThemeData(
+      trackOutlineColor: const WidgetStatePropertyAll(Colors.transparent),
+      trackColor: WidgetStateProperty.resolveWith(
+        (states) => states.contains(WidgetState.selected)
+            ? pick(states, c.accent, c.accent)
+            : c.onSurface.withValues(alpha: 0.18),
       ),
+      thumbColor: WidgetStateProperty.resolveWith(
+        (states) => pick(states, c.onAccent, c.onSurface),
+      ),
+      // A thumb with an icon is drawn full size, even when the icon is empty.
+      thumbIcon: const WidgetStatePropertyAll(Icon(null)),
     );
   }
 

@@ -1,10 +1,12 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:get_it/get_it.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../../l10n/app_localizations.dart';
 import '../../../preference/preference_constants.dart';
 import '../../../preference/user_preferences.dart';
+import '../amber/amber_loading.dart';
 import 'loading_animation_widget.dart';
 
 /// The loading animation where the viewer's settings put it on the screen.
@@ -15,6 +17,7 @@ class PlacedPlayerLoadingOverlay extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (AppScope.current.ownInterface) return AmberPlayerLoading(label: label);
     final prefs = GetIt.instance<UserPreferences>();
     final position = prefs.get(UserPreferences.loadingAnimationPosition);
     if (position == LoadingAnimationPosition.bouncing) {

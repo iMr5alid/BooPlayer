@@ -53,6 +53,7 @@ import '../../../util/app_distribution.dart';
 import '../../../util/pin_code_util.dart';
 import '../../../util/personal_rating_intervals.dart';
 import '../../../util/signed_in_server_features.dart';
+import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/app_brand.dart';
 import '../../widgets/pin_entry_dialog.dart';
 import '../../widgets/scroll_gutter.dart';
@@ -1206,7 +1207,13 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
     spacing: 8,
     children: [
       _closeButton(context),
-      Expanded(child: SettingsPreviewScenes(controller: _preview)),
+      Expanded(
+        // The preview follows the setting in hand, so the app's own look has
+        // the page's name here and one row of tabs, not two.
+        child: amberTouch
+            ? Center(child: _title(l10n, 18))
+            : SettingsPreviewScenes(controller: _preview),
+      ),
       _searchButton(l10n),
     ],
   );
