@@ -84,9 +84,11 @@ class PersonalMarks extends ChangeNotifier {
   }
 
   Future<void> _load(String? userId) async {
-    if (userId == null) return notifyListeners();
+    // Pages open these while they're being built, so nobody is told before
+    // that's done.
     final prefs = await SharedPreferences.getInstance();
     if (_user != userId) return;
+    if (userId == null) return notifyListeners();
     final loaded = <String, PersonalMark>{};
     try {
       final raw = jsonDecode(prefs.getString('$_keyPrefix$userId') ?? '{}');

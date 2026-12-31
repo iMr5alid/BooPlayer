@@ -10,6 +10,8 @@ import 'package:server_core/server_core.dart' show AppScope;
 import '../../l10n/app_localizations.dart';
 import '../../preference/user_preferences.dart';
 import '../../util/platform_detection.dart';
+import 'amber/amber_choices.dart';
+import 'amber/amber_surface.dart';
 import 'marquee_text.dart';
 import 'overlay_sheet.dart';
 
@@ -27,9 +29,11 @@ Future<T?> showStyledPlayerDialog<T>(
   Set<LogicalKeyboardKey> closeKeys = const {},
   Widget Function(BuildContext ctx)? titleBuilder,
 }) {
+  final sheet = amberTouch && !sidePanel;
   return showFocusRestoringDialog<T>(
     context: context,
     useRootNavigator: useRootNavigator,
+    useSafeArea: !sheet,
     barrierDismissible: barrierDismissible,
     closeKeys: closeKeys,
     builder: (dialogContext) {
@@ -54,6 +58,66 @@ Future<T?> showStyledPlayerDialog<T>(
               titleBuilder?.call(dialogContext) ??
               Text(title, style: playerDialogTitleStyle);
 
+          final body = Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Padding(
+                padding: EdgeInsets.fromLTRB(24, 0, 24, subtitle != null ? 4 : 12),
+                child: Align(
+                  alignment: AlignmentDirectional.centerStart,
+                  child: titleImage == null
+                      ? titleText
+                      : Image(
+                          image: titleImage,
+                          height: 44,
+                          fit: BoxFit.contain,
+                          alignment: AlignmentDirectional.centerStart,
+                          errorBuilder: (_, _, _) => titleText,
+                        ),
+                ),
+              ),
+              if (subtitle != null)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(24, 0, 24, 12),
+                  child: Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: Text(
+                      subtitle,
+                      style: TextStyle(
+                        fontSize: 13,
+                        color: Colors.white.withValues(alpha: 0.54),
+                      ),
+                    ),
+                  ),
+                ),
+              Container(height: 1, color: Colors.white.withValues(alpha: 0.08)),
+              const SizedBox(height: 8),
+              Flexible(child: builder(dialogContext)),
+              if (showCancel && !sheet) ...[
+                const SizedBox(height: 4),
+                Container(height: 1, color: Colors.white.withValues(alpha: 0.08)),
+                const SizedBox(height: 4),
+                _TrackRow(
+                  option: TrackOption(label: AppLocalizations.of(dialogContext).cancel),
+                  isSelected: false,
+                  onTap: () => Navigator.pop(dialogContext),
+                  dimmed: true,
+                ),
+              ],
+            ],
+          );
+
+          // On a phone they come up from the bottom like every other menu.
+          if (sheet) {
+            return AmberChoices(
+              maxWidth: maxWidth,
+              child: Padding(
+                padding: const EdgeInsets.only(top: 14, bottom: 8),
+                child: body,
+              ),
+            );
+          }
+
           final inner = playerDialogPanel(
             constraints: sidePanel
                 ? BoxConstraints.tightFor(
@@ -69,54 +133,7 @@ Future<T?> showStyledPlayerDialog<T>(
                     maxHeight: maxDialogHeight,
                   ),
             padding: const EdgeInsets.symmetric(vertical: 20),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Padding(
-                  padding: EdgeInsets.fromLTRB(24, 0, 24, subtitle != null ? 4 : 12),
-                  child: Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: titleImage == null
-                        ? titleText
-                        : Image(
-                            image: titleImage,
-                            height: 44,
-                            fit: BoxFit.contain,
-                            alignment: AlignmentDirectional.centerStart,
-                            errorBuilder: (_, _, _) => titleText,
-                          ),
-                  ),
-                ),
-                if (subtitle != null)
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(24, 0, 24, 12),
-                    child: Align(
-                      alignment: AlignmentDirectional.centerStart,
-                      child: Text(
-                        subtitle,
-                        style: TextStyle(
-                          fontSize: 13,
-                          color: Colors.white.withValues(alpha: 0.54),
-                        ),
-                      ),
-                    ),
-                  ),
-                Container(height: 1, color: Colors.white.withValues(alpha: 0.08)),
-                const SizedBox(height: 8),
-                Flexible(child: builder(dialogContext)),
-                if (showCancel) ...[
-                  const SizedBox(height: 4),
-                  Container(height: 1, color: Colors.white.withValues(alpha: 0.08)),
-                  const SizedBox(height: 4),
-                  _TrackRow(
-                    option: TrackOption(label: AppLocalizations.of(dialogContext).cancel),
-                    isSelected: false,
-                    onTap: () => Navigator.pop(dialogContext),
-                    dimmed: true,
-                  ),
-                ],
-              ],
-            ),
+            child: body,
           );
 
           return Dialog(
@@ -160,10 +177,13 @@ Widget playerDialogPanel({
         ? null
         : BoxDecoration(
             color: AppColorScheme.surface.withValues(alpha: 0.9),
-            borderRadius: AppRadius.circular(20),
-            border: Border.fromBorderSide(
-              ThemeRegistry.active.borders.chipBorder,
-            ),
+            borderRadius: AppRadius.circular(amberTouch ? 26 : 20),
+            // This app's own sheets have no line around them.
+            border: amberTouch
+                ? null
+                : Border.fromBorderSide(
+                    ThemeRegistry.active.borders.chipBorder,
+                  ),
           ),
     padding: padding,
     child: child,
@@ -336,7 +356,10 @@ class _TrackRowState extends State<_TrackRow> {
         onTap: widget.onTap,
         child: Container(
           width: double.infinity,
-          color: _isFocused ? focusColor.withValues(alpha: 0.2) : Colors.transparent,
+          // A finger leaves nothing to find again.
+          color: _isFocused && !amberTouch
+              ? focusColor.withValues(alpha: 0.2)
+              : Colors.transparent,
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 14),
           child: Row(
             children: [
@@ -430,6 +453,16 @@ class _OptionBadge extends StatelessWidget {
   Widget build(BuildContext context) {
     final accent = AppColorScheme.accent;
     final alpha = dimmed ? 0.3 : 0.55;
+    if (amberTouch) {
+      return Text(
+        label,
+        style: TextStyle(
+          fontSize: 12,
+          fontWeight: FontWeight.w700,
+          color: accent.withValues(alpha: dimmed ? 0.5 : 1),
+        ),
+      );
+    }
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
       decoration: BoxDecoration(

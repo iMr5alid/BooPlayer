@@ -147,4 +147,18 @@ void main() {
     expect(stars, isNull);
     expect(find.byIcon(Icons.star_rounded), findsNothing);
   });
+
+  test('nobody is told of marks while a page is still being built', () async {
+    var told = 0;
+    void onTold() => told++;
+    PersonalMarks.instance.addListener(onTold);
+    addTearDown(() => PersonalMarks.instance.removeListener(onTold));
+    for (final user in ['someone', null]) {
+      told = 0;
+      final opened = PersonalMarks.instance.open(user);
+      expect(told, 0);
+      await opened;
+      expect(told, 1);
+    }
+  });
 }

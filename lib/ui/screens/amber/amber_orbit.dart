@@ -88,6 +88,9 @@ class _AmberOrbitState extends State<AmberOrbit>
   /// than places they come round again.
   List<_Star> _places = const [];
 
+  /// Whether the ones in the sky are only there until one that fits is found.
+  bool _waiting = true;
+
   OrbitTone? _tone;
   double? _hue;
   bool _onlyNew = false;
@@ -168,10 +171,10 @@ class _AmberOrbitState extends State<AmberOrbit>
       });
       // A few at a time, the ones around the middle first: the server makes
       // each of these pictures when it's asked for.
-      await _dressAll(stars, (star) {
+      await (_reading = _dressAll(stars, (star) {
         if (star != null) _met(star);
         return mounted;
-      });
+      }));
     } catch (error) {
       debugPrint('[Orbit] Did not load: $error');
       if (!mounted) return;
@@ -185,6 +188,11 @@ class _AmberOrbitState extends State<AmberOrbit>
   /// Every title that was looked at, kept or not.
   final _seen = <String>{};
   bool _searching = false;
+
+  /// The posters read to begin with, done once their colors are known.
+  Future<void>? _reading;
+
+  (OrbitTone?, double?, bool) get _pick => (_tone, _hue, _onlyNew);
 
   bool _fits(_Star star) {
     if (_onlyNew && userDataSync.apply(star.item).isPlayed) return false;
@@ -202,7 +210,8 @@ class _AmberOrbitState extends State<AmberOrbit>
         if (_fits(star)) star,
     ];
     // Nothing yet: the old ones stay until the first one is found.
-    if (deck.isEmpty) return;
+    _waiting = deck.isEmpty;
+    if (_waiting) return;
     final now = _deck.isEmpty ? null : _focus;
     _deck = deck;
     _place = now == null ? 0 : math.max(0, deck.indexOf(now));
@@ -216,7 +225,7 @@ class _AmberOrbitState extends State<AmberOrbit>
   /// Takes a new star in without moving the others: it goes where one of them
   /// stands for the second time.
   void _welcome(_Star star) {
-    if (_deck.isEmpty || !_fits(_focus)) return _deal();
+    if (_waiting) return _deal();
     _deck = [..._deck, star];
     final met = <_Star>{};
     final free = _places.indexWhere((each) => !met.add(each));
@@ -227,7 +236,9 @@ class _AmberOrbitState extends State<AmberOrbit>
   void _met(_Star star) {
     if (!mounted) return star.drop();
     setState(() {
-      if (_fits(star) && !_deck.contains(star)) _welcome(star);
+      if (_fits(star) && (_waiting || !_deck.contains(star))) {
+        _welcome(star);
+      }
       if (!_places.contains(star)) star.drop();
     });
   }
@@ -266,8 +277,8 @@ class _AmberOrbitState extends State<AmberOrbit>
           _seen.length < _farthest &&
           (_tone != null || _hue != null || _onlyNew) &&
           _stars.where(_fits).length < _enough) {
-        final sought = (_tone, _hue, _onlyNew);
-        bool same() => mounted && sought == (_tone, _hue, _onlyNew);
+        final sought = _pick;
+        bool same() => mounted && sought == _pick;
         final fresh = [
           for (final item in await _ask(80))
             if (_seen.add(item.id) && amberPosterUrl(item, _images) != null)
@@ -286,6 +297,12 @@ class _AmberOrbitState extends State<AmberOrbit>
         for (final star in fresh) {
           if (!_stars.contains(star)) _seen.remove(star.item.id);
         }
+      }
+      final sought = _pick;
+      await _reading;
+      if (mounted && sought != _pick) {
+        _searching = false;
+        return await _findMore();
       }
       if (mounted && !_stars.any(_fits)) {
         ScaffoldMessenger.maybeOf(context)?.showSnackBar(

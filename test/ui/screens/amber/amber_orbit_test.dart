@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
@@ -220,6 +221,40 @@ void main() {
     final before = asked;
     await settle();
     expect(asked, before);
+  });
+
+  testWidgets('a color picked before the posters are read is waited for', (
+    tester,
+  ) async {
+    final ready = Completer<void>();
+    final l10n = await pump(
+      tester,
+      // A small library: asked again, it has nothing more.
+      (_) async => [for (var n = 0; n < 5; n++) _film(n)],
+      picture: (url) async {
+        await ready.future;
+        final recorder = ui.PictureRecorder();
+        Canvas(recorder).drawPaint(
+          Paint()
+            ..color = url.endsWith('m3')
+                ? const Color(0xFFD8201C)
+                : const Color(0xFF2050D8),
+        );
+        return recorder.endRecording().toImage(20, 30);
+      },
+    );
+    await tester.tap(find.bySemanticsLabel(l10n.orbitColorRed));
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text(l10n.orbitNoColor), findsNothing);
+    ready.complete();
+    for (var i = 0; i < 12; i++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 20)),
+      );
+      await tester.pump(const Duration(milliseconds: 60));
+    }
+    expect(find.text('Film 3'), findsOneWidget);
+    expect(find.text(l10n.orbitNoColor), findsNothing);
   });
 
   testWidgets('an empty library and a dead line each say so', (tester) async {

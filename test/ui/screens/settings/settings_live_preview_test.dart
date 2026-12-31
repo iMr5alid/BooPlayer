@@ -3639,6 +3639,8 @@ void main() {
         await tester.pumpAndSettle();
         await tester.tap(find.text(l10n.subtitleFont));
         await tester.pumpAndSettle();
+        await tester.ensureVisible(find.text('Fira Sans'));
+        await tester.pumpAndSettle();
         await tester.tap(find.text('Fira Sans'));
         await tester.runAsync(() => SubtitleFonts.instance.load('Fira Sans'));
         await tester.pumpAndSettle();

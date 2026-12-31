@@ -10,12 +10,14 @@ import 'amber_surface.dart';
 class AmberChoices extends StatelessWidget {
   final Color? backgroundColor;
   final ShapeBorder? shape;
+  final double maxWidth;
   final Widget child;
 
   const AmberChoices({
     super.key,
     this.backgroundColor,
     this.shape,
+    this.maxWidth = 560,
     required this.child,
   });
 
@@ -43,12 +45,10 @@ class AmberChoices extends StatelessWidget {
           ),
           duration: const Duration(milliseconds: 260),
           curve: Curves.easeOutCubic,
-          builder: (context, down, child) => FractionalTranslation(
-            translation: Offset(0, down),
-            child: child,
-          ),
+          builder: (context, down, child) =>
+              FractionalTranslation(translation: Offset(0, down), child: child),
           child: SizedBox(
-            width: math.min(screen.width, 560),
+            width: math.min(screen.width, math.max(maxWidth, 560)),
             child: ConstrainedBox(
               constraints: BoxConstraints(maxHeight: room * 0.78),
               child: Material(

@@ -68,8 +68,12 @@ AggregatedItem _work(
   },
 );
 
-Future<void> _settle() =>
-    Future<void>.delayed(const Duration(milliseconds: 450));
+/// Waits for everything that was asked to be answered and kept.
+Future<void> _settle() async {
+  do {
+    await Future<void>.delayed(const Duration(milliseconds: 20));
+  } while (WorkTitles.instance.busy);
+}
 
 void main() {
   final titles = WorkTitles.instance;

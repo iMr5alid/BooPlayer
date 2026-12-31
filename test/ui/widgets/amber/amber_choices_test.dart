@@ -1,10 +1,15 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:get_it/get_it.dart';
+import 'package:jellyfin_preference/jellyfin_preference.dart';
 import 'package:moonfin/l10n/app_localizations.dart';
+import 'package:moonfin/preference/user_preferences.dart';
 import 'package:moonfin/ui/widgets/amber/amber_choices.dart';
 import 'package:moonfin/ui/widgets/amber/amber_page_header.dart';
+import 'package:moonfin/ui/widgets/track_selector_dialog.dart';
 import 'package:server_core/server_core.dart' show AppScope;
+import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   setUp(() => AppScope.current = const AppScope.embyPlayer());
@@ -141,6 +146,64 @@ void main() {
       expect(tester.takeException(), isNull);
       await tester.tap(find.byTooltip('Back'));
       expect(left, 1);
+    }),
+  );
+
+  testWidgets(
+    "the player's lists come up from the bottom too",
+    (tester) => onPhone(() async {
+      await GetIt.instance.reset();
+      SharedPreferences.setMockInitialValues({});
+      final store = PreferenceStore();
+      await store.init();
+      GetIt.instance.registerSingleton(UserPreferences(store));
+      addTearDown(GetIt.instance.reset);
+      for (final screen in const [Size(390, 844), Size(844, 390)]) {
+        tester.view.physicalSize = screen;
+        tester.view.devicePixelRatio = 1;
+        addTearDown(tester.view.reset);
+        int? picked;
+        await tester.pumpWidget(
+          MaterialApp(
+            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            supportedLocales: AppLocalizations.supportedLocales,
+            home: Builder(
+              builder: (context) => TextButton(
+                onPressed: () async => picked = await TrackSelectorDialog.show(
+                  context,
+                  title: 'Sleep timer',
+                  selectedIndex: 0,
+                  options: [
+                    for (var i = 0; i < 12; i++)
+                      TrackOption(label: '$i minutes'),
+                  ],
+                ),
+                child: const Text('Open'),
+              ),
+            ),
+          ),
+        );
+        await tester.tap(find.text('Open'));
+        await tester.pumpAndSettle();
+        expect(find.byType(Dialog), findsNothing);
+        expect(
+          tester
+              .getRect(
+                find
+                    .descendant(
+                      of: find.byType(AmberChoices),
+                      matching: find.byType(Material),
+                    )
+                    .first,
+              )
+              .bottom,
+          screen.height,
+        );
+        await tester.tap(find.text('1 minutes'));
+        await tester.pumpAndSettle();
+        expect(picked, 1);
+        expect(find.byType(AmberChoices), findsNothing);
+      }
     }),
   );
 }

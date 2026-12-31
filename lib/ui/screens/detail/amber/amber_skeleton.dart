@@ -13,7 +13,7 @@ class AmberSkeleton extends StatelessWidget {
   Widget build(BuildContext context) {
     final landscape = detailUsesLandscapeLayout(context);
     final size = MediaQuery.sizeOf(context);
-    final art = amberArtHeight(size, landscape: landscape);
+    final art = amberArtHeight(context, landscape: landscape);
 
     Widget box(double width, double height, double radius) => SkeletonBox(
       width: width,

@@ -72,6 +72,10 @@ class WorkTitles extends ChangeNotifier {
   Timer? _timer;
   bool _asking = false;
 
+  /// Whether a question is on its way, or about to be.
+  @visibleForTesting
+  bool get busy => _asking || _timer != null;
+
   Future<void> load() async {
     try {
       final prefs = await SharedPreferences.getInstance();
@@ -194,7 +198,8 @@ class WorkTitles extends ChangeNotifier {
     }
     _asking = false;
     if (learned) notifyListeners();
-    if (_wantedShows.isNotEmpty) _askSoon();
+    // Asked for while the last answer was being kept.
+    if (_wantedShows.isNotEmpty || _wantedNames.isNotEmpty) _askSoon();
   }
 
   Future<bool> _askShows() async {

@@ -38,11 +38,20 @@ import '../item_detail_screen.dart';
 import 'amber_button_face.dart';
 
 /// How tall the picture at the top of the page is. A phone shows the whole
-/// poster, unless that would push Play off the first screen, and a wide
-/// screen fills most of itself with the backdrop.
-double amberArtHeight(Size size, {required bool landscape}) => landscape
-    ? math.max(size.height * 0.9, 420)
-    : math.min(size.width * 1.5, size.height * 0.7);
+/// poster, unless that would push Play and the buttons under it off the first
+/// screen or behind the bar, and a wide screen fills most of itself with the
+/// backdrop.
+double amberArtHeight(BuildContext context, {required bool landscape}) {
+  final size = MediaQuery.sizeOf(context);
+  if (landscape) return math.max(size.height * 0.9, 420);
+  // What stands under the picture's foot, down to the buttons' words.
+  const below = 236;
+  final room = size.height - bottomNavContentPadding(context, 24) - below;
+  return math.min(
+    size.width * 1.5,
+    room.clamp(size.height * 0.42, size.height * 0.7),
+  );
+}
 
 /// This app's own details page. The title's art fills the top and melts into
 /// its own colors, which run on behind the whole page. The logo sits at the
@@ -178,7 +187,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     final parts = _sections(item, sections, l10n, landscape, size);
     _stops = [for (final s in parts) ?s.node];
 
-    final artHeight = amberArtHeight(size, landscape: landscape);
+    final artHeight = amberArtHeight(context, landscape: landscape);
     final hero = _hero(item, sections, l10n, landscape, size, artHeight, side);
 
     final body = Stack(
