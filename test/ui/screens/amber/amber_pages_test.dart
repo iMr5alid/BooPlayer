@@ -170,15 +170,70 @@ void main() {
       expect(find.textContaining(l10n.calendarTomorrow), findsOneWidget);
       expect(find.text(l10n.calendarNewSeason), findsOneWidget);
       expect(
-        find.textContaining(l10n.seasonEpisodeLabel(2, 4)),
-        findsOneWidget,
-      );
-      expect(find.textContaining('8:45'), findsOneWidget);
-      expect(
         find.textContaining('00:00'),
         findsNothing,
         reason: 'an hour nobody gave is not shown',
       );
+
+      // The other card of the day is a swipe away.
+      await tester.fling(
+        find.bySemanticsLabel('Patience').first,
+        const Offset(120, 0),
+        900,
+      );
+      await tester.pumpAndSettle();
+      expect(find.text(l10n.calendarNewSeason), findsNothing);
+      expect(
+        find.textContaining(l10n.seasonEpisodeLabel(2, 4)),
+        findsOneWidget,
+      );
+      expect(find.textContaining('8:45'), findsOneWidget);
+
+      // And back with a press on it.
+      await tester.tapAt(
+        tester.getCenter(find.bySemanticsLabel('Patience').first) +
+            const Offset(50, 0),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text(l10n.calendarNewSeason), findsOneWidget);
+    });
+
+    testWidgets('holds two cards on a day, and counts the rest', (
+      tester,
+    ) async {
+      calendar
+        ..followed = 4
+        ..dates = [
+          for (var n = 1; n <= 8; n++)
+            _date('Whole season', 2, n, DateTime(2026, 12, 10)),
+          _date('Two', 1, 1, DateTime(2026, 12, 10)),
+          _date('One', 1, 1, DateTime(2026, 12, 15)),
+          _date('Pair', 1, 1, DateTime(2026, 12, 17)),
+          _date('Other', 1, 1, DateTime(2026, 12, 17)),
+          _date('Three', 1, 1, DateTime(2026, 12, 20)),
+          _date('Four', 1, 1, DateTime(2026, 12, 20)),
+          _date('Five', 1, 1, DateTime(2026, 12, 20)),
+          _date('Six', 1, 1, DateTime(2026, 12, 20)),
+        ];
+      final l10n = await pump(tester, AmberCalendarView(calendar: calendar));
+      await tester.pumpAndSettle();
+      expect(find.text('+2'), findsOneWidget);
+      expect(
+        find.textContaining('+'),
+        findsOneWidget,
+        reason: 'a season on one day is one card, and two need no number',
+      );
+      expect(find.text('Three'), findsOneWidget);
+      expect(find.text('Four'), findsOneWidget);
+      expect(find.text('Five'), findsNothing);
+
+      await tester.tap(day(10).first);
+      await tester.pumpAndSettle();
+      expect(
+        find.textContaining(l10n.seasonEpisodeRangeLabel(2, 1, 8)),
+        findsOneWidget,
+      );
+      expect(find.text(l10n.details), findsOneWidget);
     });
 
     testWidgets('turns its months, as far as there are dates', (tester) async {

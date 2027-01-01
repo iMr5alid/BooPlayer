@@ -358,7 +358,7 @@ class _AmberCalendarViewState extends State<AmberCalendarView> {
         SliverList.builder(
           itemCount: dates.length,
           itemBuilder: (_, index) =>
-              _DateRow(date: dates[index], calendar: _calendar, dated: true),
+              _DateRow(date: dates[index], calendar: _calendar),
         ),
       ],
     ),
@@ -477,8 +477,8 @@ class _AmberCalendarViewState extends State<AmberCalendarView> {
   );
 }
 
-/// One month: its weeks, and on each day the posters of what comes out.
-class _Month extends StatelessWidget {
+/// One month: its weeks, and on each day the cards of what comes out.
+class _Month extends StatefulWidget {
   final DateTime month;
   final ShowCalendar calendar;
   final FocusNode todayNode;
@@ -496,19 +496,49 @@ class _Month extends StatelessWidget {
     this.fitHeight,
   });
 
-  static const double _numberHeight = 30;
+  static const double _numberHeight = 28;
   static const double _gap = 12;
+
+  @override
+  State<_Month> createState() => _MonthState();
+}
+
+class _MonthState extends State<_Month> with SingleTickerProviderStateMixin {
+  /// Deals the cards onto their days, one after the other.
+  late final _deal = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 900),
+  );
+
+  @override
+  void dispose() {
+    _deal.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
     builder: (context, constraints) {
-      final weeks = CalendarDays.weeksOf(month);
+      final weeks = CalendarDays.weeksOf(widget.month);
       final day = constraints.maxWidth / 7;
-      final room = fitHeight == null
+      final fit = widget.fitHeight;
+      final room = fit == null
           ? double.infinity
-          : (fitHeight! / weeks.length - _numberHeight - _gap) / 1.5;
-      // Leaves the tilted ones of two neighbors room beside each other.
-      final poster = math.max(24.0, math.min(math.min(day - 11, 72.0), room));
+          : (fit / weeks.length - _Month._numberHeight - _Month._gap) / 1.5;
+      // Leaves two neighbors' leaning cards room beside each other.
+      final card = math.max(24.0, math.min(math.min(day - 11, 72.0), room));
+      final busy = [
+        for (final week in weeks)
+          for (final day in week)
+            if (widget.calendar.on(day).isNotEmpty) day,
+      ];
+      if (busy.isNotEmpty && !_deal.isAnimating && _deal.value == 0) {
+        if (MediaQuery.disableAnimationsOf(context)) {
+          _deal.value = 1;
+        } else {
+          _deal.forward();
+        }
+      }
       return Column(
         children: [
           for (final week in weeks)
@@ -519,16 +549,23 @@ class _Month extends StatelessWidget {
                   Expanded(
                     child: _Day(
                       day: day,
-                      dates: calendar.on(day),
-                      calendar: calendar,
-                      inMonth: day.month == month.month,
-                      poster: poster,
+                      shows: _Coming.of(widget.calendar.on(day)),
+                      calendar: widget.calendar,
+                      inMonth: day.month == widget.month.month,
+                      card: card,
+                      // A week without anything keeps to its numbers.
+                      height:
+                          _Month._numberHeight +
+                          (week.any(busy.contains)
+                              ? card * 1.5 + _Month._gap
+                              : 6),
+                      dealt: _turnOf(busy.indexOf(day), busy.length),
                       node:
-                          CalendarDays.isSameDate(day, calendar.today) &&
-                              day.month == month.month
-                          ? todayNode
+                          CalendarDays.isSameDate(day, widget.calendar.today) &&
+                              day.month == widget.month.month
+                          ? widget.todayNode
                           : null,
-                      onOpen: onOpen,
+                      onOpen: widget.onOpen,
                     ),
                   ),
               ],
@@ -537,25 +574,78 @@ class _Month extends StatelessWidget {
       );
     },
   );
+
+  /// When the cards of the day that's [index] in line are dealt.
+  Animation<double> _turnOf(int index, int of) {
+    if (index < 0) return kAlwaysCompleteAnimation;
+    final start = of < 2 ? 0.0 : 0.6 * index / (of - 1);
+    return _deal.drive(CurveTween(curve: Interval(start, start + 0.4)));
+  }
+}
+
+/// Everything one show lets out on a day, which is more than one episode when
+/// a whole season comes at once.
+class _Coming {
+  final AggregatedItem show;
+  final List<EpisodeDate> dates;
+
+  const _Coming(this.show, this.dates);
+
+  static List<_Coming> of(List<EpisodeDate> dates) {
+    final byShow = <String, List<EpisodeDate>>{};
+    for (final date in dates) {
+      byShow.putIfAbsent(date.show.id, () => []).add(date);
+    }
+    return [
+      for (final dates in byShow.values) _Coming(dates.first.show, dates),
+    ];
+  }
+
+  bool get isSeen => dates.every((date) => date.here?.isPlayed ?? false);
+
+  /// The first episode that's there and not watched, or any that's there.
+  AggregatedItem? get here {
+    final there = [for (final date in dates) ?date.here];
+    return there.where((item) => !item.isPlayed).firstOrNull ??
+        there.firstOrNull;
+  }
+
+  String label(AppLocalizations l10n) {
+    final first = dates.first;
+    final last = dates.last;
+    return dates.length > 1 && first.season == last.season
+        ? l10n.seasonEpisodeRangeLabel(
+            first.season,
+            first.episode,
+            last.episode,
+          )
+        : l10n.seasonEpisodeLabel(first.season, first.episode);
+  }
 }
 
 class _Day extends StatelessWidget {
   final DateTime day;
-  final List<EpisodeDate> dates;
+  final List<_Coming> shows;
   final ShowCalendar calendar;
 
   /// Not one of the neighbors' that fill the first and the last week.
   final bool inMonth;
-  final double poster;
+
+  /// How wide a card on its own is.
+  final double card;
+  final double height;
+  final Animation<double> dealt;
   final FocusNode? node;
   final ValueChanged<DateTime> onOpen;
 
   const _Day({
     required this.day,
-    required this.dates,
+    required this.shows,
     required this.calendar,
     required this.inMonth,
-    required this.poster,
+    required this.card,
+    required this.height,
+    required this.dealt,
     required this.node,
     required this.onOpen,
   });
@@ -564,12 +654,9 @@ class _Day extends StatelessWidget {
   Widget build(BuildContext context) {
     final on = AppColorScheme.onBackground;
     final isToday = CalendarDays.isSameDate(day, calendar.today);
-    // A show that lets out two episodes at once has one poster.
-    final shows = {for (final date in dates) date.show.id: date.show}.values
-        .toList();
     final busy = shows.isNotEmpty;
     final cell = SizedBox(
-      height: _Month._numberHeight + poster * 1.5 + _Month._gap,
+      height: height,
       width: double.infinity,
       child: Column(
         children: [
@@ -598,13 +685,18 @@ class _Day extends StatelessWidget {
             ),
           ),
           if (busy)
-            Opacity(
-              opacity: inMonth ? 1 : 0.4,
-              child: _Posters(
-                shows: shows,
-                width: poster,
-                imageApi: calendar.imageApi,
-              ),
+            _Hand(
+              shows: shows,
+              width: card,
+              imageApi: calendar.imageApi,
+              dealt: dealt,
+              glows: isToday,
+              // What was watched steps back, like the days of another month.
+              strength: !inMonth
+                  ? 0.35
+                  : shows.every((one) => one.isSeen)
+                  ? 0.45
+                  : 1,
             ),
         ],
       ),
@@ -614,7 +706,7 @@ class _Day extends StatelessWidget {
       button: busy,
       label: [
         DateFormat.MMMMEEEEd(locale).format(day),
-        for (final show in shows) show.name,
+        for (final one in shows) one.show.name,
       ].join('، '),
       excludeSemantics: true,
       onTap: busy ? () => onOpen(day) : null,
@@ -635,61 +727,154 @@ class _Day extends StatelessWidget {
   }
 }
 
-/// The posters of one day. One stands straight, and more lean out from behind
-/// the first like cards in a hand.
-class _Posters extends StatelessWidget {
-  final List<AggregatedItem> shows;
+/// The cards of one day, held like a hand in a card game: two that lean away
+/// from each other, and how many more there are. One by itself stands straight.
+class _Hand extends StatelessWidget {
+  final List<_Coming> shows;
   final double width;
   final ImageApi imageApi;
+  final Animation<double> dealt;
+  final bool glows;
+  final double strength;
 
-  const _Posters({
+  const _Hand({
     required this.shows,
     required this.width,
     required this.imageApi,
+    required this.dealt,
+    required this.glows,
+    required this.strength,
+  });
+
+  static const double _lean = 9 * math.pi / 180;
+
+  @override
+  Widget build(BuildContext context) => SizedBox(
+    width: width,
+    height: width * 1.5,
+    child: AnimatedBuilder(
+      animation: dealt,
+      builder: (context, _) {
+        final more = shows.length - 2;
+        final two = shows.length > 1;
+        return Opacity(
+          opacity: strength * const Interval(0, 0.35).transform(dealt.value),
+          child: Stack(
+            alignment: Alignment.center,
+            clipBehavior: Clip.none,
+            children: [
+              if (two) _card(shows[1], -1),
+              _card(shows.first, two ? 1 : 0),
+              if (more > 0)
+                PositionedDirectional(
+                  top: -3,
+                  end: -5,
+                  child: Transform.scale(
+                    scale: const Interval(
+                      0.7,
+                      1,
+                      curve: Curves.easeOutBack,
+                    ).transform(dealt.value),
+                    child: _More(more),
+                  ),
+                ),
+            ],
+          ),
+        );
+      },
+    ),
+  );
+
+  /// [side] is which way it leans: -1 for left, 1 for right.
+  Widget _card(_Coming one, int side) {
+    final size = side == 0 ? width * 0.94 : width * 0.82;
+    // It lands first and opens after, the one in front last.
+    final landed = Curves.easeOutCubic.transform(
+      Interval(side > 0 ? 0.1 : 0, 0.65).transform(dealt.value),
+    );
+    final opened = const Interval(
+      0.45,
+      1,
+      curve: Curves.easeOutBack,
+    ).transform(dealt.value);
+    return Transform.translate(
+      offset: Offset(size * 0.07 * side * opened, -width * 0.7 * (1 - landed)),
+      child: Transform.rotate(
+        angle: _lean * side * opened + 0.35 * (1 - landed),
+        alignment: Alignment.bottomCenter,
+        child: _Card(
+          show: one.show,
+          width: size,
+          imageApi: imageApi,
+          glows: glows,
+        ),
+      ),
+    );
+  }
+}
+
+/// How many cards are behind the two that show.
+class _More extends StatelessWidget {
+  final int count;
+
+  const _More(this.count);
+
+  @override
+  Widget build(BuildContext context) => Container(
+    height: 18,
+    constraints: const BoxConstraints(minWidth: 18),
+    padding: const EdgeInsets.symmetric(horizontal: 4),
+    alignment: Alignment.center,
+    decoration: BoxDecoration(
+      color: AppColorScheme.accent,
+      borderRadius: BorderRadius.circular(9),
+      boxShadow: const [BoxShadow(color: Color(0x99000000), blurRadius: 4)],
+    ),
+    child: Text(
+      '+$count',
+      textDirection: TextDirection.ltr,
+      textScaler: TextScaler.noScaling,
+      style: TextStyle(
+        fontSize: 11,
+        height: 1.1,
+        fontWeight: FontWeight.w800,
+        color: AppColorScheme.onAccent,
+      ),
+    ),
+  );
+}
+
+/// A show's poster as a playing card.
+class _Card extends StatelessWidget {
+  final AggregatedItem show;
+  final double width;
+  final ImageApi imageApi;
+  final bool glows;
+
+  const _Card({
+    required this.show,
+    required this.width,
+    required this.imageApi,
+    this.glows = false,
   });
 
   @override
   Widget build(BuildContext context) {
-    final many = shows.length > 1;
-    // Leaning ones are a little smaller, for the corners to stay in the day.
-    final size = many ? width * 0.88 : width;
-    return SizedBox(
-      width: width,
-      height: width * 1.5,
-      child: Stack(
-        alignment: Alignment.center,
-        clipBehavior: Clip.none,
-        children: [
-          if (shows.length > 2) _one(context, shows[2], size, 9, 0.1),
-          if (many) _one(context, shows[1], size, -8, -0.1),
-          _one(context, shows.first, size, many ? 3 : 0, many ? 0.04 : 0),
-        ],
-      ),
-    );
-  }
-
-  Widget _one(
-    BuildContext context,
-    AggregatedItem show,
-    double size,
-    double degrees,
-    double aside,
-  ) {
-    final url = amberPosterUrl(show, imageApi, width: 200);
-    final corners = BorderRadius.circular(size * 0.14);
+    final large = width > 100;
+    final url = amberPosterUrl(show, imageApi, width: large ? 500 : 200);
+    final corners = BorderRadius.circular(large ? 16 : width * 0.14);
     final bare = ColoredBox(
       color: AppColorScheme.surfaceVariant,
       child: Center(
         child: Padding(
-          padding: const EdgeInsets.all(3),
-          child: Text(
+          padding: EdgeInsets.all(large ? 12 : 3),
+          child: BidiText(
             show.name,
             maxLines: 3,
             textAlign: TextAlign.center,
             overflow: TextOverflow.ellipsis,
-            textScaler: TextScaler.noScaling,
             style: TextStyle(
-              fontSize: 8,
+              fontSize: large ? 15 : 8,
               height: 1.25,
               color: AppColorScheme.onBackground.withValues(alpha: 0.7),
             ),
@@ -697,42 +882,42 @@ class _Posters extends StatelessWidget {
         ),
       ),
     );
-    return Transform.translate(
-      offset: Offset(size * aside, 0),
-      child: Transform.rotate(
-        angle: degrees * math.pi / 180,
-        child: Container(
-          width: size,
-          height: size * 1.5,
-          decoration: BoxDecoration(
-            borderRadius: corners,
-            boxShadow: const [
-              BoxShadow(
-                color: Color(0x99000000),
-                blurRadius: 5,
-                offset: Offset(0, 2),
+    return Container(
+      width: width,
+      height: width * 1.5,
+      decoration: BoxDecoration(
+        borderRadius: corners,
+        boxShadow: [
+          BoxShadow(
+            color: const Color(0xA6000000),
+            blurRadius: large ? 18 : 5,
+            offset: Offset(0, large ? 8 : 2),
+          ),
+          if (glows)
+            BoxShadow(
+              color: AppColorScheme.accent.withValues(alpha: 0.5),
+              blurRadius: 14,
+            ),
+        ],
+      ),
+      child: ClipRRect(
+        borderRadius: corners,
+        child: url == null
+            ? bare
+            : OfflineAwareImage(
+                imageUrl: url,
+                fit: BoxFit.cover,
+                placeholder: (_, _) => bare,
+                errorWidget: (_, _, _) => bare,
               ),
-            ],
-          ),
-          child: ClipRRect(
-            borderRadius: corners,
-            child: url == null
-                ? bare
-                : OfflineAwareImage(
-                    imageUrl: url,
-                    fit: BoxFit.cover,
-                    placeholder: (_, _) => bare,
-                    errorWidget: (_, _, _) => bare,
-                  ),
-          ),
-        ),
       ),
     );
   }
 }
 
-/// What comes out on the day that was pressed. Gives back the one picked.
-class _DaySheet extends StatelessWidget {
+/// The day that was pressed: its hand opened wide, with the card in front
+/// named under it. Gives back the title that's opened.
+class _DaySheet extends StatefulWidget {
   final String title;
   final List<EpisodeDate> dates;
   final ShowCalendar calendar;
@@ -744,35 +929,286 @@ class _DaySheet extends StatelessWidget {
   });
 
   @override
-  Widget build(BuildContext context) => ListView(
-    shrinkWrap: true,
-    padding: EdgeInsets.fromLTRB(
-      20,
-      0,
-      20,
-      14 + MediaQuery.paddingOf(context).bottom,
-    ),
-    children: [
-      Center(
-        child: Container(
-          width: 38,
-          height: 4,
-          margin: const EdgeInsets.symmetric(vertical: 12),
-          decoration: BoxDecoration(
-            color: AppColorScheme.onSurface.withValues(alpha: 0.28),
-            borderRadius: BorderRadius.circular(2),
+  State<_DaySheet> createState() => _DaySheetState();
+}
+
+class _DaySheetState extends State<_DaySheet>
+    with SingleTickerProviderStateMixin {
+  late final _shows = _Coming.of(widget.dates);
+
+  /// Which card is in front, and between two while the hand moves.
+  late final _at = AnimationController.unbounded(vsync: this);
+
+  /// Opens the hand when the page comes up.
+  late final _open = Tween(begin: 0.0, end: 1.0);
+  int _front = 0;
+
+  @override
+  void dispose() {
+    _at.dispose();
+    super.dispose();
+  }
+
+  void _bring(int index) {
+    final to = index.clamp(0, _shows.length - 1);
+    if (to != _front) {
+      HapticFeedback.selectionClick();
+      setState(() => _front = to);
+    }
+    _at.animateTo(
+      to.toDouble(),
+      duration: const Duration(milliseconds: 260),
+      curve: Curves.easeOutCubic,
+    );
+  }
+
+  void _pick() {
+    final one = _shows[_front];
+    Navigator.pop(context, one.here ?? one.show);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final on = AppColorScheme.onSurface;
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final many = _shows.length > 1;
+    return CallbackShortcuts(
+      bindings: {
+        if (many) ...{
+          const SingleActivator(LogicalKeyboardKey.arrowLeft): () =>
+              _bring(_front + (rtl ? 1 : -1)),
+          const SingleActivator(LogicalKeyboardKey.arrowRight): () =>
+              _bring(_front + (rtl ? -1 : 1)),
+        },
+      },
+      child: SingleChildScrollView(
+        padding: EdgeInsets.only(
+          bottom: 18 + MediaQuery.paddingOf(context).bottom,
+        ),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Container(
+              width: 38,
+              height: 4,
+              margin: const EdgeInsets.symmetric(vertical: 12),
+              decoration: BoxDecoration(
+                color: on.withValues(alpha: 0.28),
+                borderRadius: BorderRadius.circular(2),
+              ),
+            ),
+            Text(
+              widget.title,
+              textAlign: TextAlign.center,
+              style: Theme.of(context).textTheme.titleMedium
+                  ?.copyWith(color: on, fontWeight: FontWeight.w700),
+            ),
+            const SizedBox(height: 20),
+            _hand(context, rtl),
+            const SizedBox(height: 20),
+            if (many) ...[_dots(), const SizedBox(height: 14)],
+            AnimatedSwitcher(
+              duration: const Duration(milliseconds: 180),
+              child: _words(l10n, _shows[_front]),
+            ),
+            const SizedBox(height: 18),
+            AmberTvRing(
+              child: FilledButton(
+                autofocus: true,
+                onPressed: _pick,
+                style: FilledButton.styleFrom(
+                  backgroundColor: AppColorScheme.accent,
+                  foregroundColor: AppColorScheme.onAccent,
+                  shape: const StadiumBorder(),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 34,
+                    vertical: 12,
+                  ),
+                ),
+                child: Text(l10n.details),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _hand(BuildContext context, bool rtl) {
+    final size = MediaQuery.sizeOf(context);
+    final width = math.min(
+      math.min(size.width, 560) * 0.4,
+      size.height * (amberTv ? 0.3 : 0.25),
+    );
+    // Cards later in line are on the side reading goes to.
+    final way = rtl ? -1 : 1;
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onHorizontalDragUpdate: _shows.length < 2
+          ? null
+          : (drag) => _at.value =
+                (_at.value - way * (drag.primaryDelta ?? 0) / (width * 0.7))
+                    .clamp(-0.3, _shows.length - 0.7),
+      onHorizontalDragEnd: _shows.length < 2
+          ? null
+          : (drag) {
+              final speed = drag.primaryVelocity ?? 0;
+              _bring(
+                speed.abs() > 300
+                    ? _front + (speed < 0 ? way : -way)
+                    : _at.value.round(),
+              );
+            },
+      child: SizedBox(
+        height: width * 1.5 + 14,
+        width: double.infinity,
+        child: TweenAnimationBuilder<double>(
+          tween: _open,
+          duration: const Duration(milliseconds: 520),
+          curve: Curves.easeOutBack,
+          builder: (context, open, _) => AnimatedBuilder(
+            animation: _at,
+            builder: (context, _) {
+              final at = _at.value;
+              // The one in front is drawn last.
+              final order = [for (var n = 0; n < _shows.length; n++) n]
+                ..sort((a, b) => (b - at).abs().compareTo((a - at).abs()));
+              return Stack(
+                alignment: Alignment.center,
+                clipBehavior: Clip.none,
+                children: [
+                  for (final n in order)
+                    if ((n - at).abs() < 3.5)
+                      _held(n, (n - at) * way * open, width),
+                ],
+              );
+            },
           ),
         ),
       ),
-      _Title(title),
-      for (final date in dates)
-        _DateRow(
-          date: date,
-          calendar: calendar,
-          onOpen: (item) => Navigator.pop(context, item),
+    );
+  }
+
+  /// One card, [off] places to the side of the one in front.
+  Widget _held(int n, double off, double width) {
+    final far = off.abs();
+    final one = _shows[n];
+    return Transform.rotate(
+      angle: off * 11 * math.pi / 180,
+      // The fingers that hold the hand are well below it.
+      origin: Offset(0, width * 1.9),
+      child: Transform.scale(
+        scale: 1 - 0.1 * math.min(far, 1),
+        child: Semantics(
+          button: true,
+          selected: n == _front,
+          label: one.show.name,
+          excludeSemantics: true,
+          child: GestureDetector(
+            onTap: () => n == _front ? _pick() : _bring(n),
+            child: ColorFiltered(
+              colorFilter: ColorFilter.mode(
+                AppColorScheme.surface.withValues(
+                  alpha: math.min(0.55, far * 0.45),
+                ),
+                BlendMode.srcATop,
+              ),
+              child: _Card(
+                show: one.show,
+                width: width,
+                imageApi: widget.calendar.imageApi,
+              ),
+            ),
+          ),
         ),
-    ],
+      ),
+    );
+  }
+
+  Widget _dots() => ExcludeSemantics(
+    child: Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        for (var n = 0; n < _shows.length; n++)
+          AnimatedContainer(
+            duration: const Duration(milliseconds: 200),
+            margin: const EdgeInsets.symmetric(horizontal: 3),
+            width: n == _front ? 16 : 6,
+            height: 6,
+            decoration: BoxDecoration(
+              color: n == _front
+                  ? AppColorScheme.accent
+                  : AppColorScheme.onSurface.withValues(alpha: 0.25),
+              borderRadius: BorderRadius.circular(3),
+            ),
+          ),
+      ],
+    ),
   );
+
+  Widget _words(AppLocalizations l10n, _Coming one) {
+    final text = Theme.of(context).textTheme;
+    final on = AppColorScheme.onSurface;
+    final date = one.dates.first;
+    final out = !date.airs.isAfter(widget.calendar.now);
+    final status = [
+      if (date.startsSeason) l10n.calendarNewSeason,
+      if (out && !one.isSeen)
+        one.here != null ? l10n.calendarReady : l10n.calendarNotHere,
+    ].join(' · ');
+    return Padding(
+      key: ValueKey(one.show.id),
+      padding: const EdgeInsets.symmetric(horizontal: 24),
+      child: Column(
+        children: [
+          BidiText(
+            one.show.name,
+            maxLines: 2,
+            textAlign: TextAlign.center,
+            overflow: TextOverflow.ellipsis,
+            style: text.titleLarge?.copyWith(
+              color: on,
+              fontWeight: FontWeight.w700,
+              height: 1.3,
+            ),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            [
+              one.label(l10n),
+              if (date.hasHour) _hour(context, date.airs),
+            ].join(' · '),
+            textAlign: TextAlign.center,
+            style: text.bodyLarge?.copyWith(
+              color: on.withValues(alpha: 0.65),
+              height: 1.4,
+            ),
+          ),
+          // Keeps its line, so the button stays where it is.
+          Text(
+            status,
+            textAlign: TextAlign.center,
+            style: text.bodyMedium?.copyWith(
+              color: AppColorScheme.accent,
+              fontWeight: FontWeight.w600,
+              height: 1.5,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// The hour in the viewer's own way of writing it.
+String _hour(BuildContext context, DateTime at) {
+  final locale = Localizations.localeOf(context).toString();
+  final form =
+      GetIt.instance<UserPreferences>().get(UserPreferences.use24HourClock)
+      ? DateFormat.Hm(locale)
+      : DateFormat.jm(locale);
+  return (form..useNativeDigits = false).format(at);
 }
 
 class _Title extends StatelessWidget {
@@ -793,23 +1229,12 @@ class _Title extends StatelessWidget {
   );
 }
 
-/// One episode on its day: the show's picture, which episode and when.
+/// An episode that came out: the show's picture, which one and on what day.
 class _DateRow extends StatelessWidget {
   final EpisodeDate date;
   final ShowCalendar calendar;
 
-  /// Writes the day, for a list that isn't one day's.
-  final bool dated;
-
-  /// Opens the title. Its page comes up over this one without it.
-  final ValueChanged<AggregatedItem>? onOpen;
-
-  const _DateRow({
-    required this.date,
-    required this.calendar,
-    this.dated = false,
-    this.onOpen,
-  });
+  const _DateRow({required this.date, required this.calendar});
 
   @override
   Widget build(BuildContext context) {
@@ -819,15 +1244,7 @@ class _DateRow extends StatelessWidget {
     final locale = Localizations.localeOf(context).toString();
     final airs = date.airs;
     final out = !airs.isAfter(calendar.now);
-    final when = dated
-        ? '${airs.day} ${DateFormat.MMMM(locale).format(airs)}'
-        : date.hasHour
-        ? (GetIt.instance<UserPreferences>().get(UserPreferences.use24HourClock)
-                    ? DateFormat.Hm(locale)
-                    : DateFormat.jm(locale)
-                ..useNativeDigits = false)
-              .format(airs)
-        : null;
+    final when = '${airs.day} ${DateFormat.MMMM(locale).format(airs)}';
     final here = date.here;
     final seen = here?.isPlayed ?? false;
     final image = amberBackdropUrl(date.show, calendar.imageApi, width: 400);
@@ -837,9 +1254,7 @@ class _DateRow extends StatelessWidget {
     );
     return InkWell(
       borderRadius: BorderRadius.circular(16),
-      onTap: () => onOpen == null
-          ? openAmberItem(context, here ?? date.show)
-          : onOpen!(here ?? date.show),
+      onTap: () => openAmberItem(context, here ?? date.show),
       child: Padding(
         padding: const EdgeInsets.symmetric(vertical: 8),
         child: Row(
@@ -883,7 +1298,7 @@ class _DateRow extends StatelessWidget {
                   Text(
                     [
                       l10n.seasonEpisodeLabel(date.season, date.episode),
-                      ?when,
+                      when,
                     ].join(' · '),
                     style: quiet,
                   ),
