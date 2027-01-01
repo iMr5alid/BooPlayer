@@ -386,7 +386,7 @@ class _CardQuality extends StatelessWidget {
           begin: Alignment.topCenter,
           end: Alignment.center,
           colors: [
-            AppColors.black.withValues(alpha: 0.6),
+            AppColors.black.withValues(alpha: 0.5),
             AppColors.black.withValues(alpha: 0),
           ],
         ),
@@ -395,7 +395,7 @@ class _CardQuality extends StatelessWidget {
         alignment: AlignmentDirectional.topStart,
         child: Padding(
           padding: EdgeInsets.all(inset),
-          child: AmberQuality(marks: marks, centered: false),
+          child: AmberQuality(marks: marks, centered: false, soft: true),
         ),
       ),
     );

@@ -9,7 +9,16 @@ class AmberQuality extends StatelessWidget {
   final List<String> marks;
   final bool centered;
 
-  const AmberQuality({super.key, required this.marks, this.centered = true});
+  /// Small light letters with nothing behind them, for the corner of a card,
+  /// where the picture comes first.
+  final bool soft;
+
+  const AmberQuality({
+    super.key,
+    required this.marks,
+    this.centered = true,
+    this.soft = false,
+  });
 
   static const double _height = 20;
 
@@ -23,7 +32,7 @@ class AmberQuality extends StatelessWidget {
         child: Wrap(
           alignment: centered ? WrapAlignment.center : WrapAlignment.start,
           crossAxisAlignment: WrapCrossAlignment.center,
-          spacing: 14,
+          spacing: soft ? 7 : 14,
           runSpacing: 8,
           children: [for (final mark in marks) _icon(mark)],
         ),
@@ -32,6 +41,8 @@ class AmberQuality extends StatelessWidget {
   );
 
   Widget _icon(String mark) => switch (mark) {
+    'Dolby Vision' when soft => const _SoftDolby('Vision'),
+    _ when soft => _SoftWord(mark),
     'Dolby Vision' => const _Dolby('VISION'),
     'Dolby Atmos' => const _Dolby('ATMOS'),
     '5.1' || '7.1' => _Sound(mark),
@@ -40,6 +51,42 @@ class AmberQuality extends StatelessWidget {
 }
 
 final _ink = AppColors.white.withValues(alpha: 0.9);
+
+final _softInk = AppColors.white.withValues(alpha: 0.82);
+
+class _SoftWord extends StatelessWidget {
+  final String word;
+
+  const _SoftWord(this.word);
+
+  @override
+  Widget build(BuildContext context) => Text(
+    word,
+    style: TextStyle(
+      color: _softInk,
+      fontSize: 11,
+      height: 1.2,
+      fontWeight: FontWeight.w500,
+      letterSpacing: 0.3,
+    ),
+  );
+}
+
+class _SoftDolby extends StatelessWidget {
+  final String word;
+
+  const _SoftDolby(this.word);
+
+  @override
+  Widget build(BuildContext context) => Row(
+    mainAxisSize: MainAxisSize.min,
+    spacing: 4,
+    children: [
+      CustomPaint(size: const Size(12, 8.5), painter: _FacingDs(_softInk)),
+      _SoftWord(word),
+    ],
+  );
+}
 
 /// Letters cut out of a light plate: 4K, FHD, HDR10+.
 class _Plate extends StatelessWidget {
