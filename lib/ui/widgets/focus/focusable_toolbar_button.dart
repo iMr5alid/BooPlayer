@@ -5,6 +5,7 @@ import 'package:moonfin_design/moonfin_design.dart';
 
 import 'focus_theme.dart';
 import '../../../util/focus/dpad_keys.dart';
+import '../../../util/tv_ui_scale.dart';
 import '../../mixins/focus_state_mixin.dart';
 import '../amber/amber_surface.dart';
 
@@ -69,6 +70,25 @@ class _FocusableToolbarButtonState extends State<FocusableToolbarButton>
               widget.icon,
               size: math.max(widget.iconSize, 24),
               color: AppColorScheme.onSurface.withValues(alpha: 0.9),
+            ),
+          )
+        : amberTv
+        ? AnimatedContainer(
+            duration: const Duration(milliseconds: 150),
+            width: tvPx(72),
+            height: tvPx(72),
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: focused
+                  ? AppColorScheme.accent
+                  : AppColorScheme.onSurface.withValues(alpha: 0.11),
+            ),
+            child: Icon(
+              widget.icon,
+              size: tvPx(36),
+              color: focused
+                  ? AppColorScheme.onAccent
+                  : AppColorScheme.onSurface,
             ),
           )
         : AnimatedContainer(

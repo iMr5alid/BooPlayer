@@ -3376,7 +3376,11 @@ class UserPreferences extends ChangeNotifier {
     defaultValue: PlatformDetection.isAndroid
         ? PlaybackEnginePreference.media3
         : PlaybackEnginePreference.mpv,
-    values: PlaybackEnginePreference.values,
+    // Our app plays everything on Media3 on Android, so a stored mpv reads as
+    // the default.
+    values: AppScope.current.ownInterface && PlatformDetection.isAndroid
+        ? const [PlaybackEnginePreference.media3]
+        : PlaybackEnginePreference.values,
   );
 
   /// Which player video plays through on iOS, Apple TV and macOS. Belongs to

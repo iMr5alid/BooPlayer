@@ -59,6 +59,23 @@ class HdrStreamCapability {
         : !PlatformDetection.supportsHevcHdr10;
   }
 
+  /// Whether [stream] is Dolby Vision with nothing under it for this device to
+  /// show. Only profile 5 is: its colours are wrong without Dolby Vision, while
+  /// every other profile carries an ordinary picture, which plays as it is.
+  static bool needsDolbyVisionScreen(Map<String, dynamic> stream) {
+    if (requiredDolbyVisionProfile(stream) !=
+        DolbyVisionRequiredProfile.profile5) {
+      return false;
+    }
+    // Jellyfin's names for a layout with an HLG or SDR picture under it read
+    // as profile 5 above.
+    final range = _videoRangeTypeToken(stream);
+    if (range.contains('WITH')) return false;
+    if (!PlatformDetection.supportsDolbyVision) return true;
+    return PlatformDetection.hasDolbyVisionCodecCapabilities &&
+        !PlatformDetection.supportsDoViProfile5;
+  }
+
   static DolbyVisionRequiredProfile? requiredDolbyVisionProfile(
     Map<String, dynamic> stream,
   ) {
@@ -87,7 +104,8 @@ class HdrStreamCapability {
     if (rangeType.contains('WITHEL')) {
       return DolbyVisionRequiredProfile.profile7;
     }
-    if (rangeType.contains('WITHHDR10PLUS') || rangeType.contains('WITHHDR10')) {
+    if (rangeType.contains('WITHHDR10PLUS') ||
+        rangeType.contains('WITHHDR10')) {
       return DolbyVisionRequiredProfile.profile7Or8;
     }
     // Jellyfin only writes a bare DOVI for profile 5 and gives every other
@@ -111,8 +129,7 @@ class HdrStreamCapability {
   static bool streamNeedsDolbyVisionProfileTranscode(
     Map<String, dynamic> stream, {
     bool allowDolbyVisionProfile7ElDirectPlay = false,
-  }
-  ) {
+  }) {
     final requiredProfile = requiredDolbyVisionProfile(stream);
     if (requiredProfile == null) {
       return false;

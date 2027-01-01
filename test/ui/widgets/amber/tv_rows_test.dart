@@ -59,6 +59,23 @@ void main() {
   const down = LogicalKeyboardKey.arrowDown;
   const enter = LogicalKeyboardKey.enter;
 
+  testWidgets('rows coming in on top take the remote until it is used', (
+    tester,
+  ) async {
+    Widget page(List<String> ids) => app(
+      TvRowsPage(title: 'Page', rows: [for (final id in ids) _row(id, opened)]),
+    );
+    await tester.pumpWidget(page(['c']));
+    await tester.pumpAndSettle();
+    await tester.pumpWidget(page(['b', 'c']));
+    await tester.pumpAndSettle();
+    await press(tester, enter);
+    await tester.pumpWidget(page(['a', 'b', 'c']));
+    await tester.pumpAndSettle();
+    await press(tester, enter);
+    expect(opened, ['b0', 'b0']);
+  });
+
   testWidgets('the remote starts on the first card, on the right', (
     tester,
   ) async {

@@ -168,8 +168,8 @@ class _SubtitleCustomizationScreenState
     return content;
   }
 
-  /// The look stays in sight on a phone while the list under it moves.
-  Widget _withPreview(Widget list) => amberTouch
+  /// The look stays in sight while the list under it moves.
+  Widget _withPreview(Widget list) => amberLook
       ? Column(
           children: [
             SubtitleLookPreview(changes: GetIt.instance<UserPreferences>()),
@@ -417,7 +417,7 @@ class _SubtitleCustomizationScreenState
   }) {
     final colorScheme = Theme.of(context).colorScheme;
     final useTvFocusStyling = PlatformDetection.isTV;
-    final activeFocusStyling = useTvFocusStyling && focused;
+    final activeFocusStyling = useTvFocusStyling && focused && !amberLook;
     final tile = ValueListenableBuilder<double>(
       valueListenable: binding,
       builder: (context, value, _) => Padding(
@@ -438,8 +438,8 @@ class _SubtitleCustomizationScreenState
           child: AnimatedContainer(
             duration: const Duration(milliseconds: 90),
             curve: Curves.easeOut,
-            // A phone's settings sit on the page itself, without a box.
-            decoration: amberTouch ? null : BoxDecoration(
+            // The app's own settings sit on the page itself, without a box.
+            decoration: amberLook ? _bareSlider(useTvFocusStyling && focused) : BoxDecoration(
               color: activeFocusStyling
                   ? AppColorScheme.onSurface
                   : colorScheme.surfaceContainerLow,
@@ -825,3 +825,11 @@ class _FontTileState extends State<_FontTile> {
     _binding.value = picked;
   }
 }
+
+/// Where the remote is on a slider in the app's own look, and nothing else.
+BoxDecoration? _bareSlider(bool focused) => focused
+    ? BoxDecoration(
+        color: AppColorScheme.accent.withValues(alpha: 0.26),
+        borderRadius: AppRadius.circular(12),
+      )
+    : null;

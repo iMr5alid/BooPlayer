@@ -236,4 +236,26 @@ void main() {
     expect(odd.detail, contains('code 7'));
     expect(odd.detail, isNot(contains('secret')));
   });
+
+  testWidgets('a lowered picture is said, with the reason', (tester) async {
+    await pump(
+      tester,
+      Stack(
+        children: [
+          const Positioned(
+            left: 0,
+            right: 0,
+            bottom: 0,
+            child: LoweredPictureStrip(
+              reason: 'لا يدعم هذا الجهاز عرض Dolby Vision',
+            ),
+          ),
+        ],
+      ),
+      size: const Size(360, 640),
+    );
+    expect(find.text('خُفّضت الجودة لتناسب هذا الجهاز'), findsOneWidget);
+    expect(find.textContaining('Dolby Vision'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
 }

@@ -156,6 +156,14 @@ String? dolbyVisionTranscodeReason(
     return null;
   }
 
+  if (AppScope.current.ownInterface) {
+    return resolution.mediaStreams.any(
+          HdrStreamCapability.needsDolbyVisionScreen,
+        )
+        ? 'displayLacksDolbyVision'
+        : null;
+  }
+
   if (_hasUnsupportedDolbyVisionProfile(resolution)) {
     return 'dolbyVisionProfileNotDirectPlayable';
   }

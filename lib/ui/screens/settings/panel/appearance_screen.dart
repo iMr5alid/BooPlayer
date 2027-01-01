@@ -49,11 +49,11 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
             padding: EdgeInsets.only(bottom: bottomPad),
             children: [
               // This app's own bar is the same for everyone.
-              if (!amberTouch || GamepadNavigationScope.isConfigurable) ...[
+              if (!amberLook || GamepadNavigationScope.isConfigurable) ...[
                 _SectionHeader(l10n.navigation),
                 adaptiveListSection(
                   children: [
-                    if (!amberTouch)
+                    if (!amberLook)
                       _TvSettingsListTile(
                         autofocus: true,
                         leading: const Icon(Icons.view_sidebar),

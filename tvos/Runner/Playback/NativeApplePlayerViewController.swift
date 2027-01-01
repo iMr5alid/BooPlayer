@@ -2464,8 +2464,8 @@ final class NativeApplePlayerViewController: UIViewController {
         }
     }
 
-    func showToast(_ text: String) {
-        partyOverlay.showToast(text: text, icon: nil)
+    func showToast(_ text: String, seconds: Double? = nil) {
+        partyOverlay.showToast(text: text, icon: nil, seconds: seconds ?? 3.5)
     }
 
     func showWatchPartyEvent(_ args: [String: Any]) {

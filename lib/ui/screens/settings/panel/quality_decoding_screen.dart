@@ -212,19 +212,21 @@ class _QualityDecodingScreen extends StatelessWidget {
             _SectionHeader(l10n.dolbyVision),
             adaptiveListSection(
               children: [
-                EnumPreferenceTile<DolbyVisionFallbackBehavior>(
-                  preference: UserPreferences.dolbyVisionFallbackBehavior,
-                  title: l10n.settingsDolbyVisionFallback,
-                  description: l10n.settingsDolbyVisionFallbackDescription,
-                  icon: Icons.hdr_strong,
-                  labelOf: (v) => switch (v) {
-                    DolbyVisionFallbackBehavior.ask => l10n.settingsAskEachTime,
-                    DolbyVisionFallbackBehavior.hdr10Fallback =>
-                      l10n.settingsPreferHdr10Fallback,
-                    DolbyVisionFallbackBehavior.transcode =>
-                      l10n.settingsPreferServerTranscode,
-                  },
-                ),
+                if (!AppScope.current.ownInterface)
+                  EnumPreferenceTile<DolbyVisionFallbackBehavior>(
+                    preference: UserPreferences.dolbyVisionFallbackBehavior,
+                    title: l10n.settingsDolbyVisionFallback,
+                    description: l10n.settingsDolbyVisionFallbackDescription,
+                    icon: Icons.hdr_strong,
+                    labelOf: (v) => switch (v) {
+                      DolbyVisionFallbackBehavior.ask =>
+                        l10n.settingsAskEachTime,
+                      DolbyVisionFallbackBehavior.hdr10Fallback =>
+                        l10n.settingsPreferHdr10Fallback,
+                      DolbyVisionFallbackBehavior.transcode =>
+                        l10n.settingsPreferServerTranscode,
+                    },
+                  ),
                 EnumPreferenceTile<DolbyVisionProfile7DirectPlayBehavior>(
                   preference:
                       UserPreferences.dolbyVisionProfile7DirectPlayBehavior,

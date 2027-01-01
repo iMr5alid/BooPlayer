@@ -194,7 +194,7 @@ final class WatchPartyOverlayView: UIView {
     }
 
     /// A message that isn't about the party carries no icon.
-    func showToast(text: String, icon: String?) {
+    func showToast(text: String, icon: String?, seconds: Double = 3.5) {
         let pill = UIView()
         pill.backgroundColor = UIColor(white: 0.1, alpha: 0.9)
         pill.layer.cornerRadius = 32
@@ -213,6 +213,8 @@ final class WatchPartyOverlayView: UIView {
         let label = UILabel()
         label.translatesAutoresizingMaskIntoConstraints = false
         label.text = text
+        label.numberOfLines = 0
+        label.textAlignment = icon == nil ? .center : .natural
         label.font = .systemFont(ofSize: 26, weight: .medium)
         label.textColor = .white
         pill.addSubview(badge)
@@ -237,7 +239,7 @@ final class WatchPartyOverlayView: UIView {
         while toastStack.arrangedSubviews.count > 3 {
             toastStack.arrangedSubviews.last?.removeFromSuperview()
         }
-        fadeOut(pill, after: 3.5)
+        fadeOut(pill, after: seconds)
     }
 
     func showChat(name: String, text: String) {

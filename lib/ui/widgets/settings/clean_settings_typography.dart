@@ -8,10 +8,10 @@ const String kCleanSettingsFontFamily = 'NotoSans';
 
 Widget withCleanSettingsTypography(BuildContext context, Widget child) {
   final theme = Theme.of(context);
-  final apple = AppUiIdiomResolver.isApple && !amberTouch;
+  final apple = AppUiIdiomResolver.isApple && !amberLook;
   // The app's own theme reads as well here as anywhere, so it keeps its font.
   final spec = ThemeRegistry.active;
-  if (amberTouch && spec.id == ThemeRegistry.amberId) return child;
+  if (amberLook && spec.id == ThemeRegistry.amberId) return child;
   const family = kCleanSettingsFontFamily;
   final cleanTextTheme = theme.textTheme.apply(
     fontFamily: family,

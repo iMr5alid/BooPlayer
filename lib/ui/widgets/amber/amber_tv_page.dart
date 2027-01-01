@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 import '../../../util/tv_ui_scale.dart';
@@ -12,10 +14,15 @@ class AmberTvPage extends StatefulWidget {
   final bool ready;
   final Widget child;
 
-  const AmberTvPage({super.key, this.ready = true, required this.child});
+  /// What the page keeps at its own sides.
+  final double sides;
 
-  /// What the pages keep at their own sides.
-  static const double _own = 20;
+  const AmberTvPage({
+    super.key,
+    this.ready = true,
+    this.sides = 20,
+    required this.child,
+  });
 
   @override
   State<AmberTvPage> createState() => _AmberTvPageState();
@@ -63,8 +70,8 @@ class _AmberTvPageState extends State<AmberTvPage> {
   Widget build(BuildContext context) {
     if (!amberTv) return widget.child;
     final media = MediaQuery.of(context);
-    final left = tvRailWidth - AmberTvPage._own + tvPx(16);
-    final right = tvSide - AmberTvPage._own;
+    final left = math.max(0.0, tvRailWidth - widget.sides + tvPx(16));
+    final right = math.max(0.0, tvSide - widget.sides);
     return Focus(
       focusNode: _page,
       child: Padding(

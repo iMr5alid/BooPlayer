@@ -37,6 +37,7 @@ import '../../../platform/web_runtime_config.dart';
 import '../../../playback/apple_player_ui.dart';
 import '../../../playback/display_hdr_probe.dart';
 import '../../../util/focus/dpad_keys.dart';
+import '../../../util/tv_ui_scale.dart';
 import '../../../util/focus/gamepad/gamepad_navigation_scope.dart';
 import '../../../util/language_codes.dart';
 import '../../../util/live_tv_library.dart';
@@ -661,6 +662,8 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
   }
 
   void _enterScenes(FocusNode from) {
+    // The app's own page has no preview to cross to.
+    if (amberTv) return;
     _scenesReturnFocus = from;
     _scenesFocus.requestFocus();
   }
@@ -1000,7 +1003,9 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
   ) {
     final window = MediaQuery.sizeOf(context);
     final margin = _panelMargin + MediaQuery.paddingOf(context);
-    final panelWidth = _panelWidth(window.width);
+    final panelWidth = amberTv
+        ? math.min(window.width * 0.72, tvPx(1380))
+        : _panelWidth(window.width);
     final cardHeight =
         MediaQuery.textScalerOf(context).scale(_cardHeight) + _panelGap;
     final rtl = _rtl;
@@ -1087,6 +1092,24 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
         ],
       ),
     );
+
+    if (amberTv) {
+      return Padding(
+        padding: EdgeInsets.fromLTRB(margin.left, tvPx(36), margin.right, 0),
+        child: Center(
+          child: SizedBox(
+            width: panelWidth,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                header,
+                Expanded(child: list),
+              ],
+            ),
+          ),
+        ),
+      );
+    }
 
     return Stack(
       children: [

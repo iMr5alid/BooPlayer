@@ -58,7 +58,8 @@ bool _shouldPromptDolbyVisionDirectPlayStartupFailure(
   PlaybackStartupFailureContext failure,
   UserPreferences prefs,
 ) {
-  if (failure.resolution.playMethod == StreamPlayMethod.transcode) {
+  if (AppScope.current.ownInterface ||
+      failure.resolution.playMethod == StreamPlayMethod.transcode) {
     return false;
   }
   if (!_allowDolbyVisionProfile7ElDirectPlay(prefs)) {
@@ -422,6 +423,9 @@ Future<bool> shouldForceTranscodeForDolbyVisionQueue(
   if (!(PlatformDetection.isAndroid && PlatformDetection.isTV)) {
     return false;
   }
+  // Settled film by film when it opens, with nothing to ask (see
+  // dolbyVisionTranscodeReason).
+  if (AppScope.current.ownInterface) return false;
 
   if (await _anyItemHasCompletedDownload(queue)) {
     return false;

@@ -234,6 +234,11 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
 
   /// Counts the waiting, for the offer of a slightly lower quality.
   final _stallOffer = StallOffer();
+
+  /// Why the picture is less than the file's, while the viewer is being told.
+  String? _loweredReason;
+  Object? _loweredToldFor;
+  Timer? _loweredTimer;
   Timer? _stallTicker;
   final _screensaverController = GetIt.instance<ScreensaverController>();
   final SiloWatchPartyManager? _watchParty =
@@ -991,6 +996,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
       // would put the HDR palette on an SDR title.
       if (state.phase == PlaybackBringupPhase.ready) {
         _applySubtitleStyle(force: true);
+        _tellIfLowered();
       }
       _syncCinemaSkip();
     });
@@ -1228,6 +1234,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     if (kIsWeb) unawaited(BrowserContextMenu.enableContextMenu());
     _closeQueuePanel();
     _stallTicker?.cancel();
+    _loweredTimer?.cancel();
     _cancelPopAfterBackKeyUp?.call();
     _trickplayLoadGeneration++;
     _hdrStatus?.removeListener(_onHdrStatusChanged);
@@ -1543,6 +1550,43 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
           .reopenCurrent(limitMbps: limitMbps, dropLimit: dropLimit)
           .then((_) => _pushMedia3UiMetadata())
           .catchError((_) {}),
+    );
+  }
+
+  /// Once per item: a track change opens the same one again.
+  void _tellIfLowered() {
+    final item = _queue.currentItem;
+    if (!amberOsd || _castOwnsTransport || identical(item, _loweredToldFor)) {
+      return;
+    }
+    final reason = loweredPictureReason(
+      AppLocalizations.of(context),
+      resolution: _manager.currentResolution,
+      clientReason: _manager.clientTranscodeReason,
+      qualityLimitMbps: userQualityLimitMbps(
+        _manager.maxBitrateOverrideMbps,
+        _prefs.get(UserPreferences.maxBitrate),
+      ),
+    );
+    if (reason == null) return;
+    _loweredToldFor = item;
+    _loweredTimer?.cancel();
+    _loweredTimer = Timer(const Duration(seconds: 9), () {
+      if (mounted) setState(() => _loweredReason = null);
+    });
+    setState(() => _loweredReason = reason);
+  }
+
+  Widget? _buildLoweredNotice() {
+    final reason = _loweredReason;
+    if (reason == null || _isInPiP || _stallOffer.offerMbps != null) {
+      return null;
+    }
+    return Positioned(
+      left: 0,
+      right: 0,
+      bottom: _controlsVisible ? _bottomOverlayHeight ?? 0 : 0,
+      child: LoweredPictureStrip(reason: reason),
     );
   }
 
@@ -2101,6 +2145,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
       transcodingInfo: transcodingInfo,
       offline: _manager.isOfflinePlayback,
       transcodeForced: transcodeForcedBySettings(_manager),
+      clientReason: _manager.clientTranscodeReason,
       qualityLimitMbps: userQualityLimitMbps(
         _manager.maxBitrateOverrideMbps,
         _prefs.get(UserPreferences.maxBitrate),
@@ -4759,6 +4804,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
                               : 0,
                         ),
                       _buildBufferingIndicator(),
+                      ?_buildLoweredNotice(),
                       ?_buildStallOffer(),
                       ?_buildTroubleView(),
                       _buildVolumeOverlay(),

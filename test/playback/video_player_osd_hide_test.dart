@@ -737,6 +737,38 @@ void main() {
     await tester.pumpWidget(const SizedBox());
   });
 
+  testWidgets('on TV in our own look, an arrow holds most of the buttons', (
+    tester,
+  ) async {
+    AppScope.current = const AppScope.embyPlayer();
+    addTearDown(() => AppScope.current = const AppScope.everything());
+    PlatformDetection.setTvMode(true);
+    addTearDown(() => PlatformDetection.setTvMode(false));
+    await mountPlayer(tester);
+    await pressWithFrames(tester, LogicalKeyboardKey.arrowDown);
+
+    final arrow = find.byIcon(Icons.chevron_right_rounded);
+    final back = find.byIcon(Icons.chevron_left_rounded);
+    expect(arrow, findsOneWidget);
+    final closed = tester.widgetList(find.byType(Icon)).length;
+
+    Focus.of(tester.element(arrow)).requestFocus();
+    await tester.pump();
+    await pressWithFrames(tester, LogicalKeyboardKey.select);
+    expect(back, findsOneWidget);
+    expect(tester.widgetList(find.byType(Icon)).length, greaterThan(closed));
+    expect(
+      FocusManager.instance.primaryFocus?.debugLabel,
+      'video_player_tv_more_first',
+    );
+
+    await pressWithFrames(tester, LogicalKeyboardKey.arrowLeft);
+    await pressWithFrames(tester, LogicalKeyboardKey.select);
+    expect(arrow, findsOneWidget);
+    expect(tester.widgetList(find.byType(Icon)).length, closed);
+    await tester.pumpWidget(const SizedBox());
+  });
+
   testWidgets('holding Space plays at 2x until it is let go', (tester) async {
     await mountPlayer(tester);
     manager.state.setPlaying(true);

@@ -429,6 +429,7 @@ class _AmberTvRailState extends State<AmberTvRail> with RouteAware {
         behavior: HitTestBehavior.opaque,
         onTap: onTap,
         child: SizedBox(
+          width: double.infinity,
           height: _slot,
           child: Stack(
             alignment: Alignment.centerLeft,

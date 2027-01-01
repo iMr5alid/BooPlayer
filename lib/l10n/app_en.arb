@@ -22121,5 +22121,13 @@
     "arabicArtCheckLineFailed": "No answer",
     "@arabicArtCheckLineFailed": {
         "description": "Beside a title the server gave no answer for"
+    },
+    "playerLoweredTitle": "Quality lowered for this screen",
+    "@playerLoweredTitle": {
+        "description": "Title of the line over the picture when the server sends less than the file, because this device or its screen can't show all of it. The reason follows"
+    },
+    "playbackVideoRefused": "This device can't play this video's format, and the server couldn't prepare a version that suits it.",
+    "@playbackVideoRefused": {
+        "description": "Shown in place of the picture when neither the file nor a converted version can play"
     }
 }

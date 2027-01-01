@@ -8,6 +8,7 @@ import 'package:moonfin_design/moonfin_design.dart';
 import '../../../util/focus/dpad_keys.dart';
 import '../../../util/focus/input_mode_tracker.dart';
 import '../../theme/focus_foreground.dart';
+import '../amber/amber_surface.dart';
 import '../sliding_pill_tabs.dart';
 
 const _namePadding = 11.0;
@@ -240,7 +241,11 @@ class _Name extends StatelessWidget {
           alignment: Alignment.center,
           decoration: selected
               ? BoxDecoration(
-                  color: focused
+                  color: amberTv
+                      ? AppColorScheme.accent.withValues(
+                          alpha: focused ? 1 : 0.18,
+                        )
+                      : focused
                       ? AppColorScheme.buttonFocused
                       : AppColorScheme.buttonActive,
                   borderRadius: AppRadius.circular(999),
@@ -253,6 +258,8 @@ class _Name extends StatelessWidget {
             style: SlidingPillTabs.labelStyle.copyWith(
               color: !selected
                   ? AppColorScheme.onSurface.withValues(alpha: 0.78)
+                  : amberTv
+                  ? (focused ? AppColorScheme.onAccent : AppColorScheme.accent)
                   : focused
                   ? AppColorScheme.onButtonFocused
                   : inkOnButtonActive(),

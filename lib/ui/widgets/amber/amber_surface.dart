@@ -20,6 +20,9 @@ bool get amberTouch =>
 /// and pages moved through with a remote.
 bool get amberTv => AppScope.current.ownInterface && PlatformDetection.isTV;
 
+/// Whether either look of the app's own is on, for what both draw alike.
+bool get amberLook => amberTouch || amberTv;
+
 /// Dark glass: a light film over whatever is behind it, with a hairline edge.
 ///
 /// It's a flat fill rather than a live blur. The pages under it are black or

@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:get_it/get_it.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi;
@@ -194,6 +195,10 @@ class TvRowsPageState extends State<TvRowsPage> {
   /// Where the remote is: a row, or -1 for what stands over them.
   int _at = -1;
 
+  /// Whether the viewer has pressed anything here yet. Until then the remote
+  /// belongs at the top, whichever row came in first.
+  bool _used = false;
+
   static const _move = Duration(milliseconds: 260);
 
   bool get _hasHead => widget.head != null;
@@ -205,6 +210,7 @@ class TvRowsPageState extends State<TvRowsPage> {
     _at = _first;
     _onHead.value = _hasHead;
     widget.headFocus?.addListener(_onHeadFocus);
+    HardwareKeyboard.instance.addHandler(_noteUse);
     InlineBackInterceptor.push(_onBack, wouldHandle: _wouldTakeBack);
     _settleLater();
   }
@@ -222,7 +228,10 @@ class TvRowsPageState extends State<TvRowsPage> {
       final now = widget.rows.indexWhere((row) => row.id == id);
       if (now != _at) {
         _at = now >= 0 ? now : math.min(_at, widget.rows.length - 1);
-        WidgetsBinding.instance.addPostFrameCallback((_) => _show(_at));
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (!mounted) return;
+          _used || !_page.hasFocus ? _show(_at) : _go(_first);
+        });
       }
     } else if (_at < 0 && !_hasHead) {
       _at = 0;
@@ -243,6 +252,7 @@ class TvRowsPageState extends State<TvRowsPage> {
   @override
   void dispose() {
     InlineBackInterceptor.remove(_onBack);
+    HardwareKeyboard.instance.removeHandler(_noteUse);
     widget.headFocus?.removeListener(_onHeadFocus);
     _artTimer?.cancel();
     _scroll.dispose();
@@ -261,6 +271,11 @@ class TvRowsPageState extends State<TvRowsPage> {
   );
 
   bool get _isCurrent => RouteListener.routeOf(context)?.isCurrent ?? true;
+
+  bool _noteUse(KeyEvent event) {
+    if (event is KeyDownEvent && _page.hasFocus) _used = true;
+    return false;
+  }
 
   void _onHeadFocus() {
     if (widget.headFocus?.hasFocus != true) return;

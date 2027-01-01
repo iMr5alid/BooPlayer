@@ -36394,6 +36394,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No answer'**
   String get arabicArtCheckLineFailed;
+
+  /// Title of the line over the picture when the server sends less than the file, because this device or its screen can't show all of it. The reason follows
+  ///
+  /// In en, this message translates to:
+  /// **'Quality lowered for this screen'**
+  String get playerLoweredTitle;
+
+  /// Shown in place of the picture when neither the file nor a converted version can play
+  ///
+  /// In en, this message translates to:
+  /// **'This device can\'t play this video\'s format, and the server couldn\'t prepare a version that suits it.'**
+  String get playbackVideoRefused;
 }
 
 class _AppLocalizationsDelegate

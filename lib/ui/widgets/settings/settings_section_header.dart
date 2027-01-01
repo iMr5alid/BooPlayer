@@ -12,7 +12,7 @@ class SettingsSectionHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final own = amberTouch;
+    final own = amberLook;
     return Padding(
       padding: own
           ? const EdgeInsets.fromLTRB(24, 28, 24, 6)

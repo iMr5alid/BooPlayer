@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
 import '../../../l10n/app_localizations.dart';
+import '../bidi_text.dart';
 
 /// Asks, along the bottom of the picture, whether to lower the quality a
 /// little. Only shown after a long wait, and nothing changes without a yes.
@@ -31,18 +32,7 @@ class StallOfferStrip extends StatelessWidget {
     return Material(
       type: MaterialType.transparency,
       child: DecoratedBox(
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.bottomCenter,
-            end: Alignment.topCenter,
-            colors: [
-              AppColors.black.withValues(alpha: 0.92),
-              AppColors.black.withValues(alpha: 0.72),
-              AppColors.black.withValues(alpha: 0),
-            ],
-            stops: const [0, 0.6, 1],
-          ),
-        ),
+        decoration: _stripShade,
         child: Padding(
           padding: EdgeInsets.fromLTRB(
             padding.left + 24 - _Word.side,
@@ -99,6 +89,68 @@ class StallOfferStrip extends StatelessWidget {
     );
   }
 }
+
+/// Says for a few seconds, along the bottom of the picture, that it's less than
+/// the one in the file and why. Nothing to answer, so it takes no focus.
+class LoweredPictureStrip extends StatelessWidget {
+  final String reason;
+
+  const LoweredPictureStrip({super.key, required this.reason});
+
+  @override
+  Widget build(BuildContext context) {
+    final text = Theme.of(context).textTheme;
+    final padding = MediaQuery.paddingOf(context);
+    return IgnorePointer(
+      child: Semantics(
+        liveRegion: true,
+        child: Material(
+          type: MaterialType.transparency,
+          child: DecoratedBox(
+            decoration: _stripShade,
+            child: Padding(
+              padding: EdgeInsets.fromLTRB(
+                padding.left + 24,
+                44,
+                padding.right + 24,
+                padding.bottom + 20,
+              ),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text(
+                    AppLocalizations.of(context).playerLoweredTitle,
+                    style: text.titleMedium?.copyWith(color: AppColors.white),
+                  ),
+                  BidiText(
+                    reason,
+                    style: text.bodyMedium?.copyWith(
+                      color: AppColors.white.withValues(alpha: 0.8),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+final _stripShade = BoxDecoration(
+  gradient: LinearGradient(
+    begin: Alignment.bottomCenter,
+    end: Alignment.topCenter,
+    colors: [
+      AppColors.black.withValues(alpha: 0.92),
+      AppColors.black.withValues(alpha: 0.72),
+      AppColors.black.withValues(alpha: 0),
+    ],
+    stops: const [0, 0.6, 1],
+  ),
+);
 
 /// What the player shows in place of a picture that isn't coming: the reason
 /// and what can be done about it, never just black.
@@ -228,9 +280,8 @@ class _Word extends StatelessWidget {
           padding: const EdgeInsets.symmetric(horizontal: side, vertical: 12),
           child: Text(
             label,
-            style: Theme.of(
-              context,
-            ).textTheme.titleSmall?.copyWith(color: color),
+            style: Theme.of(context).textTheme.titleSmall
+                ?.copyWith(color: color),
           ),
         ),
       ),

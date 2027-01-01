@@ -182,7 +182,8 @@ final class NativeApplePlayerChannel: NSObject, FlutterStreamHandler {
         case "updateNextUp":
             playerVC?.updateNextUpCard(args)
         case "showToast":
-            playerVC?.showToast((args["text"] as? String) ?? "")
+            playerVC?.showToast(
+                (args["text"] as? String) ?? "", seconds: args["seconds"] as? Double)
         case "hideNextUp":
             playerVC?.hideNextUpCard()
         case "setCinemaSkipState":

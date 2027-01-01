@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:playback_core/playback_core.dart';
 import 'package:playback_silo/playback_silo.dart';
+import 'package:server_core/server_core.dart';
 
 import '../../../l10n/app_localizations.dart';
 
@@ -32,7 +33,10 @@ String? playbackFailureText(BuildContext context, PlaybackBringupState state) {
   return switch (error) {
     // Internal sentinels the manager uses to tag why it gave up.
     liveStreamLostError || streamStarvedError => l10n.playbackStreamLost,
-    unsupportedVideoError => l10n.playbackVideoUnsupported,
+    unsupportedVideoError =>
+      AppScope.current.ownInterface
+          ? l10n.playbackVideoRefused
+          : l10n.playbackVideoUnsupported,
     // Silo's fixed refusals come from playback_silo in English.
     siloPlaybackUnavailableMessage => l10n.siloPlaybackUnavailable,
     siloUpgradeRequiredMessage => l10n.siloPlaybackUpdateRequired,

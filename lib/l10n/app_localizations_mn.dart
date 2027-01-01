@@ -21367,4 +21367,11 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get arabicArtCheckLineFailed => 'No answer';
+
+  @override
+  String get playerLoweredTitle => 'Quality lowered for this screen';
+
+  @override
+  String get playbackVideoRefused =>
+      'This device can\'t play this video\'s format, and the server couldn\'t prepare a version that suits it.';
 }

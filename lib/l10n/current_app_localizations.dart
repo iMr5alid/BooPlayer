@@ -9,7 +9,8 @@ import 'app_localizations.dart';
 /// Respects the user's language override in preferences, falling back
 /// to the device locale resolved against supported locales.
 Locale currentAppLocale([Locale? deviceLocale]) =>
-    _overrideLocale() ?? _resolveSupportedLocale(deviceLocale ?? PlatformDispatcher.instance.locale);
+    _overrideLocale() ??
+    _resolveSupportedLocale(deviceLocale ?? PlatformDispatcher.instance.locale);
 
 /// The locale MaterialApp runs in. Flutter hands it to the system when a
 /// character needs a fallback font, and Windows answers a bare `zh` with a
@@ -19,7 +20,11 @@ Locale currentAppLocale([Locale? deviceLocale]) =>
 Locale resolveAppUiLocale(Locale? target) {
   final locale = _resolveSupportedLocale(target ?? const Locale('en'));
   return locale == const Locale('zh')
-      ? const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hans', countryCode: 'CN')
+      ? const Locale.fromSubtags(
+          languageCode: 'zh',
+          scriptCode: 'Hans',
+          countryCode: 'CN',
+        )
       : locale;
 }
 
@@ -39,10 +44,15 @@ Locale _resolveSupportedLocale(Locale target) {
           : null);
   return supported.where((l) => l == target).firstOrNull ??
       supported
-          .where((l) => script != null && sameLanguage(l) && l.scriptCode == script)
+          .where(
+            (l) => script != null && sameLanguage(l) && l.scriptCode == script,
+          )
           .firstOrNull ??
       supported
-          .where((l) => country != null && sameLanguage(l) && l.countryCode == country)
+          .where(
+            (l) =>
+                country != null && sameLanguage(l) && l.countryCode == country,
+          )
           .firstOrNull ??
       supported.where(sameLanguage).firstOrNull ??
       const Locale('en');

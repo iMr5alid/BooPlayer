@@ -21534,4 +21534,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get arabicArtCheckLineFailed => 'بلا إجابة';
+
+  @override
+  String get playerLoweredTitle => 'خُفّضت الجودة لتناسب هذا الجهاز';
+
+  @override
+  String get playbackVideoRefused =>
+      'لا يدعم هذا الجهاز صيغة هذا الفيديو، ولم يستطع السيرفر تجهيز نسخة تناسبه.';
 }

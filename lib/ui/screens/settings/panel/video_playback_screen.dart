@@ -14,7 +14,8 @@ class _VideoPlaybackScreen extends StatelessWidget {
           _SectionHeader(l10n.mediaPlayerBehavior),
           adaptiveListSection(
             children: [
-              if (PlatformDetection.isAndroid)
+              if (PlatformDetection.isAndroid &&
+                  !AppScope.current.ownInterface)
                 EnumPreferenceTile<PlaybackEnginePreference>(
                   preference: UserPreferences.playbackEnginePreference,
                   title: PlatformDetection.isTV

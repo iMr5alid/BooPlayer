@@ -1723,7 +1723,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
 
     playback.screen(keywords: ['video', 'audio', 'subtitles', 'player']),
     video.screen(keywords: ['player', 'playback']),
-    if (PlatformDetection.isAndroid)
+    if (PlatformDetection.isAndroid && !own)
       video.leaf(
         'playback_engine_preference',
         l10n.settingsPlaybackEngineAndroidTv,
@@ -2005,11 +2005,12 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
         l10n.settingsDisplayIsSdr,
         keywords: ['hdr', 'sdr', 'dolby vision'],
       ),
-      quality.leaf(
-        'dolby_vision_fallback_behavior',
-        l10n.settingsDolbyVisionFallback,
-        keywords: ['hdr'],
-      ),
+      if (!own)
+        quality.leaf(
+          'dolby_vision_fallback_behavior',
+          l10n.settingsDolbyVisionFallback,
+          keywords: ['hdr'],
+        ),
       quality.leaf(
         'dolby_vision_profile7_direct_play_behavior',
         l10n.settingsDolbyVisionProfile7DirectPlay,

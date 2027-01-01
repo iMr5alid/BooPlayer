@@ -98,7 +98,7 @@ Widget buildSettingsLeadingIconShell(
   required bool focused,
   required Color iconColor,
 }) {
-  if (amberTouch) {
+  if (amberLook) {
     return SizedBox.square(
       dimension: _kAmberIconSize,
       child: IconTheme(
@@ -183,7 +183,7 @@ Color settingsHeadlineColor() =>
     : AppColorScheme.onSurface;
 
 EdgeInsets _settingsTileOuterPadding(BuildContext context) {
-  if (amberTouch) return const EdgeInsets.symmetric(horizontal: 8);
+  if (amberLook) return const EdgeInsets.symmetric(horizontal: 8);
   if (AppUiIdiomResolver.isApple) {
     return EdgeInsets.zero;
   }
@@ -201,7 +201,7 @@ EdgeInsets _settingsTileOuterPadding(BuildContext context) {
 /// The Apple and leanback styles use translucent or dark fills, so content
 /// must stay light there.
 bool get settingsTileInvertsOnFocus =>
-    !amberTouch &&
+    !amberLook &&
     !AppUiIdiomResolver.isApple &&
     !AppUiIdiomResolver.appleTvStyle;
 
@@ -210,10 +210,13 @@ BoxDecoration _settingsTileDecoration(
   required bool focused,
 }) {
   // Rows in the app's own look are a plain list. Only the one in use is marked.
-  if (amberTouch) {
+  if (amberLook) {
     final marked = focused || SettingsPreviewReporter.isOpen(context);
     return BoxDecoration(
-      color: marked ? AppColorScheme.accent.withValues(alpha: 0.14) : null,
+      // Seen from across a room, so a TV marks it harder.
+      color: marked
+          ? AppColorScheme.accent.withValues(alpha: amberTv ? 0.26 : 0.14)
+          : null,
       borderRadius: AppRadius.circular(12),
     );
   }
@@ -289,7 +292,7 @@ Widget buildSettingsSelectionBubble(
   final theme = Theme.of(context);
   final colorScheme = theme.colorScheme;
   final invert = focused && settingsTileInvertsOnFocus;
-  final boxed = !amberTouch;
+  final boxed = !amberLook;
   // ListTile hands its trailing whatever width it asks for and leaves the
   // title the rest, so an uncapped long label crushes the title to a sliver.
   final maxBubbleWidth = (MediaQuery.sizeOf(context).width * 0.42).clamp(
@@ -378,7 +381,7 @@ class SettingsListTypography extends StatelessWidget {
               theme.textTheme.bodySmall?.merge(_kSettingsSubtitleTextStyle) ??
               _kSettingsSubtitleTextStyle,
           contentPadding: _kSettingsTileContentPadding,
-          minLeadingWidth: amberTouch
+          minLeadingWidth: amberLook
               ? _kAmberIconSize
               : _kSettingsIconShellSize,
           horizontalTitleGap: 14,
@@ -828,7 +831,7 @@ class SettingsPickerOption extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final appleCheck =
-        amberTouch ||
+        amberLook ||
         AppUiIdiomResolver.isApple ||
         AppUiIdiomResolver.appleTvStyle;
     return Semantics(
@@ -1087,7 +1090,7 @@ class _SliderPreferenceTileState extends State<SliderPreferenceTile> {
           curve: Curves.easeOut,
           decoration: _settingsTileDecoration(context, focused: _outerFocused),
           child: ListTileTheme.merge(
-            textColor: amberTouch
+            textColor: amberLook
                 ? null
                 : invert
                 ? AppColors.black.withValues(alpha: 0.87)
@@ -1095,10 +1098,10 @@ class _SliderPreferenceTileState extends State<SliderPreferenceTile> {
             iconColor: invert
                 ? AppColors.black.withValues(alpha: 0.54)
                 : AppColorScheme.onSurface.withValues(alpha: 0.7),
-            titleTextStyle: amberTouch
+            titleTextStyle: amberLook
                 ? _amberTitleStyle(context)
                 : _kSettingsTitleTextStyle,
-            subtitleTextStyle: amberTouch
+            subtitleTextStyle: amberLook
                 ? _amberSubtitleStyle(context)
                 : _kSettingsSubtitleTextStyle,
             child: ValueListenableBuilder<int>(
@@ -1709,7 +1712,7 @@ class _TvFocusHighlightState extends State<TvFocusHighlight> {
     // Gate the tile highlight to keyboard/D-pad
     final focusVisible = InputModeTracker.showFocusVisuals(context, _focused);
     final highlighted = focusVisible && settingsTileInvertsOnFocus;
-    final own = amberTouch;
+    final own = amberLook;
     return Focus(
       focusNode: _effectiveFocusNode,
       canRequestFocus: false,

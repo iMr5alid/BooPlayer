@@ -152,6 +152,7 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
       : null;
   StreamSubscription<bool>? _screensaverPlayingSub;
   PlaybackBringupState _bringupState = const PlaybackBringupState.idle();
+  Object? _loweredToldFor;
   EpisodeBrowserController? _episodeBrowser;
   bool _episodeBrowserShown = false;
   bool _queueBrowserShown = false;
@@ -307,6 +308,7 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
         if (state.phase == PlaybackBringupPhase.ready) {
           _pushSubtitleStyle(force: true);
           _backend?.reportVolumeTo(_manager);
+          _tellIfLowered(manager);
         }
         // The initState load can run before the queue item resolves, so retry
         // here. The per-item guard makes repeat events a no-op.
@@ -637,6 +639,7 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
       subtitleStreamIndex: manager.subtitleStreamIndex,
       offline: manager.isOfflinePlayback,
       transcodeForced: transcodeForcedBySettings(manager),
+      clientReason: manager.clientTranscodeReason,
       qualityLimitMbps: qualityLimitMbps,
       player: 'AetherEngine',
       device: _deviceLabel,
@@ -2094,6 +2097,36 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
     unawaited(backend.hideNextUp());
     await backend.suspendPlayer();
     if (mounted && context.canPop()) context.pop();
+  }
+
+  /// Says why the picture is less than the file's, once per item: a track
+  /// change opens the same one again.
+  void _tellIfLowered(PlaybackManager manager) {
+    final item = manager.queueService.currentItem;
+    if (!mounted ||
+        !AppScope.current.ownInterface ||
+        identical(item, _loweredToldFor)) {
+      return;
+    }
+    final l10n = AppLocalizations.of(context);
+    final reason = loweredPictureReason(
+      l10n,
+      resolution: manager.currentResolution,
+      clientReason: manager.clientTranscodeReason,
+      qualityLimitMbps: userQualityLimitMbps(
+        manager.maxBitrateOverrideMbps,
+        GetIt.instance<UserPreferences>().get(UserPreferences.maxBitrate),
+      ),
+    );
+    if (reason == null) return;
+    _loweredToldFor = item;
+    unawaited(
+      _backend?.showToast(
+            '${l10n.playerLoweredTitle}\n$reason',
+            seconds: 9,
+          ) ??
+          Future<void>.value(),
+    );
   }
 
   void _showFailure(PlaybackBringupState state) {

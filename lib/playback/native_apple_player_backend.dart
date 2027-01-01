@@ -853,8 +853,8 @@ class NativeApplePlayerBackend
       _invoke<void>('updateNextUp', changes);
 
   /// A line that shows at the top of the player for a few seconds.
-  Future<void> showToast(String text) =>
-      _invoke<void>('showToast', {'text': text});
+  Future<void> showToast(String text, {int? seconds}) =>
+      _invoke<void>('showToast', {'text': text, 'seconds': ?seconds});
 
   Future<void> hideNextUp() async {
     await _invoke<void>('hideNextUp');

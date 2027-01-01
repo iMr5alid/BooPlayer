@@ -30,12 +30,16 @@ import '../../../util/focus/grid_section_target.dart';
 import '../../../util/platform_detection.dart';
 import '../../../util/safe_side_padding.dart';
 import '../../../util/wheel_scroll_controller.dart';
+import '../../../util/tv_ui_scale.dart';
 import '../../navigation/destinations.dart';
 import '../../navigation/route_lifecycle_observer.dart';
 import '../../widgets/amber/amber_choices.dart';
 import '../../widgets/amber/amber_menu.dart';
 import '../../widgets/amber/amber_page_header.dart';
 import '../../widgets/amber/amber_surface.dart';
+import '../../widgets/amber/amber_tv_page.dart';
+import '../../widgets/bidi_text.dart';
+import '../../widgets/navigation_layout.dart';
 import '../../widgets/alphabet_scrub_rail.dart';
 import '../../widgets/bottom_nav/bottom_navbar.dart';
 import '../../widgets/focus/context_menu_sheet.dart';
@@ -572,6 +576,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
   KeyEventResult _onTvSearchKey(FocusNode node, KeyEvent event) {
     if (!event.isActionable) return KeyEventResult.ignored;
     final key = event.logicalKey;
+    if (amberTv) return _onAmberTvSearchKey(event);
     switch (_prefs.get(UserPreferences.libraryStyle)) {
       case LibraryStyle.modern:
         if (key.isLeftKey) {
@@ -598,6 +603,21 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
       return KeyEventResult.handled;
     }
     return KeyEventResult.ignored;
+  }
+
+  /// The app's own header is one line: the field stands after the buttons.
+  KeyEventResult _onAmberTvSearchKey(KeyEvent event) {
+    final key = event.logicalKey;
+    if (key.isDownKey) {
+      _focusGrid();
+      return KeyEventResult.handled;
+    }
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    if (rtl ? key.isRightKey : key.isLeftKey) {
+      _homeButtonFocusNode.requestFocus();
+      return KeyEventResult.handled;
+    }
+    return key.isUpKey ? KeyEventResult.handled : KeyEventResult.ignored;
   }
 
   void _onItemFocused(AggregatedItem item) {
@@ -1329,7 +1349,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
         model != null &&
         _usesDockedBar &&
         MediaQuery.viewInsetsOf(context).bottom == 0;
-    return Scaffold(
+    final page = Scaffold(
       backgroundColor: _navyBackground,
       body: Stack(
         children: [
@@ -1350,7 +1370,14 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
                 ),
               ),
             ),
-          content,
+          // The grid takes the remote by itself.
+          amberTv
+              ? AmberTvPage(
+                  ready: false,
+                  sides: _horizontalPadding,
+                  child: content,
+                )
+              : content,
           if (showDockedBar)
             Positioned(
               left: kDockedBarMargin + padding.left,
@@ -1361,6 +1388,12 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
         ],
       ),
     );
+    return amberTv
+        ? NavigationLayout(
+            activeRoute: '/library/${widget.libraryId}',
+            child: page,
+          )
+        : page;
   }
 
   bool get _isSongsBrowse => _vm.isSongsBrowse;
@@ -1951,7 +1984,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
         playItem: item,
         cardFocusExpansion: _prefs.get(UserPreferences.cardFocusExpansion),
         isPlayed: item.isPlayed,
-        isFavorite: item.isFavorite,
+        isFavorite: item.isFavorite && !amberLook,
         unplayedCount: _unwatchedCount(item),
         playedPercentage:
             _hideWatchProgress ? null : _displayPlayedPercentage(item),
@@ -2433,6 +2466,7 @@ class _LibraryHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     final isMobile = _isCompact(context);
     if (amberTouch && isMobile) return _buildAmber(context);
+    if (amberTv) return _buildAmberTv(context);
     final desktopScale = _desktopUiScaleFactor();
     final prefs = GetIt.instance<UserPreferences>();
     final showAlpha =
@@ -2539,6 +2573,101 @@ class _LibraryHeader extends StatelessWidget {
   }
 
   void _focusSearch() => searchFocusNode?.requestFocus();
+
+  Widget _buildAmberTv(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final letters =
+        alphabetApplies &&
+        GetIt.instance<UserPreferences>().get(
+          UserPreferences.showAlphabeticalFilters,
+        );
+    // Nothing is over this line.
+    void top() {}
+    return Padding(
+      padding: EdgeInsets.fromLTRB(
+        _horizontalPadding,
+        tvPx(44),
+        _horizontalPadding,
+        tvPx(12),
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        spacing: tvPx(18),
+        children: [
+          Row(
+            spacing: tvPx(18),
+            children: [
+              Flexible(
+                child: BidiText(
+                  libraryName,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    fontSize: tvPx(50),
+                    fontWeight: FontWeight.w700,
+                    color: AppColorScheme.onBackground,
+                  ),
+                ),
+              ),
+              if (totalCount > 0)
+                Text(
+                  l10n.itemCountLabel(totalCount),
+                  style: TextStyle(
+                    fontSize: tvPx(24),
+                    color: AppColorScheme.onBackground.withValues(alpha: 0.55),
+                  ),
+                ),
+              const Spacer(),
+              FocusableToolbarButton(
+                focusNode: homeFocusNode,
+                icon: Icons.sort_rounded,
+                tooltip: l10n.sortAndFilter,
+                onTap: onSort,
+                onUpKey: top,
+              ),
+              if (canGroup && onGroupBy != null)
+                FocusableToolbarButton(
+                  icon: Icons.category_outlined,
+                  tooltip: l10n.groupByTitle,
+                  onTap: onGroupBy!,
+                  onUpKey: top,
+                ),
+              if (onShuffle != null)
+                FocusableToolbarButton(
+                  icon: Icons.shuffle_rounded,
+                  tooltip: l10n.shuffle,
+                  onTap: onShuffle!,
+                  onUpKey: top,
+                ),
+              if (!isMusicBrowse)
+                FocusableToolbarButton(
+                  icon: Icons.tune_rounded,
+                  tooltip: l10n.displaySettings,
+                  onTap: onSettings,
+                  onUpKey: top,
+                ),
+              if (searchController != null && searchFocusNode != null)
+                SizedBox(
+                  width: tvPx(440),
+                  child: LocalSearchField(
+                    controller: searchController!,
+                    focusNode: searchFocusNode!,
+                    onChanged: onSearchChanged,
+                    onTvKeyEvent: onTvSearchKey,
+                  ),
+                ),
+            ],
+          ),
+          if (letters)
+            AlphaPickerBar(
+              onChanged: onLetterChanged,
+              allFocusNode: allLetterFocusNode,
+              onUpKey: homeFocusNode?.requestFocus,
+            ),
+        ],
+      ),
+    );
+  }
 
   Widget _buildAmber(BuildContext context) {
     final l10n = AppLocalizations.of(context);

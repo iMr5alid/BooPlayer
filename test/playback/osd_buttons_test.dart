@@ -77,4 +77,10 @@ void main() {
       ]);
     },
   );
+
+  test('a TV shows subtitles and quality, and keeps every other button', () {
+    expect(amberTvOsdOrder.take(2), amberTvOsdMain);
+    expect(amberTvOsdOrder.toSet(), OsdButton.values.toSet());
+    expect(amberTvOsdOrder, hasLength(OsdButton.values.length));
+  });
 }

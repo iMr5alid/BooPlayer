@@ -1592,6 +1592,10 @@ class PlaybackManager implements AudioOwnable {
     _diagnosticLogger = logger;
   }
 
+  /// Why this app itself turned the file down and asked for a converted one,
+  /// or null when it didn't.
+  String? get clientTranscodeReason => _clientTranscodeReason;
+
   void _resetBackendSelectionLock() {
     _backendSelectionLockedForSession = false;
     _sessionLockedBackend = null;

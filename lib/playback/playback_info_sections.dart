@@ -35,6 +35,8 @@ List<Map<String, dynamic>> buildPlaybackInfoSections({
   Map<String, dynamic>? transcodingInfo,
   bool offline = false,
   bool transcodeForced = false,
+  // Why this app turned the file down, which the server knows nothing about.
+  String? clientReason,
   int? qualityLimitMbps,
   String? channel,
   String? program,
@@ -64,13 +66,16 @@ List<Map<String, dynamic>> buildPlaybackInfoSections({
       : playbackInfoMethod(resolution?.playMethod, fallbackPlayMethod, info);
   final transcoding = method == StreamPlayMethod.transcode;
   final explained = transcoding || method == StreamPlayMethod.directStream;
-  final reasons = !explained
+  var reasons = !explained
       ? const <String>[]
       : _firstReasons([
           query['transcodereasons'],
           info?['TranscodeReasons'],
           resolution?.transcodingReasons,
         ]);
+  if (transcoding && clientReason != null && !reasons.any(_isHdrReason)) {
+    reasons = [_hdrReason, ...reasons];
+  }
 
   final video = mediaStreams.where((s) => s['Type'] == 'Video').firstOrNull;
   final audio = _pickAudio(
@@ -708,7 +713,49 @@ bool _sameReasons(Object? a, Object? b) {
       (lowerA.length == lowerB.length && lowerA.containsAll(lowerB));
 }
 
+const _hdrReason = 'VideoRangeTypeNotSupported';
 const _hdrReasons = {'videorangetypenotsupported', 'videorangenotsupported'};
+
+bool _isHdrReason(String reason) => _hdrReasons.contains(reason.toLowerCase());
+
+/// Why the picture is less than the one in the file, in words, or null when it
+/// isn't. A container or sound the device can't take doesn't count, since the
+/// server passes the picture on as it is, and neither does a limit the viewer
+/// set, which is no news to them.
+String? loweredPictureReason(
+  AppLocalizations l10n, {
+  required StreamResolutionResult? resolution,
+  String? clientReason,
+  int? qualityLimitMbps,
+}) {
+  if (resolution == null ||
+      resolution.playMethod != StreamPlayMethod.transcode ||
+      qualityLimitMbps != null) {
+    return null;
+  }
+  final reasons = [
+    if (clientReason != null) _hdrReason,
+    for (final reason in _firstReasons([
+      _lowerQuery(resolution.streamUrl)['transcodereasons'],
+      resolution.transcodingReasons,
+    ]))
+      if (_lowersPicture(reason.toLowerCase())) reason,
+  ];
+  if (reasons.isEmpty) return null;
+  return playbackWhyLines(
+    l10n,
+    reasons,
+    video: resolution.mediaStreams
+        .where((stream) => stream['Type'] == 'Video')
+        .firstOrNull,
+    bitrate: resolution.sourceBitrate,
+  ).firstOrNull;
+}
+
+bool _lowersPicture(String reason) =>
+    reason.startsWith('video') ||
+    reason == 'refframesnotsupported' ||
+    _bitrateReasons.contains(reason);
 
 const _bitrateReasons = {
   'containerbitrateexceedslimit',
