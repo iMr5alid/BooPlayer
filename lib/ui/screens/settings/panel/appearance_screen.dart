@@ -175,7 +175,17 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
               _SectionHeader(l10n.display),
               if (AppScope.current.ownInterface)
                 adaptiveListSection(
-                  children: const [_ArabicTitlesTile()],
+                  children: [
+                    const _ArabicTitlesTile(),
+                    _TvSettingsListTile(
+                      leading: const Icon(Icons.image_search_rounded),
+                      title: Text(l10n.arabicArtCheck),
+                      subtitle: Text(l10n.arabicArtCheckNote),
+                      onTap: () => context.pushSettingsScreen(
+                        const ArabicArtCheckScreen(),
+                      ),
+                    ),
+                  ],
                 ),
               if (!PlatformDetection.useMobileUi)
                 adaptiveListSection(

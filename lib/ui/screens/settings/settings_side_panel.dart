@@ -116,6 +116,7 @@ import '../../widgets/focus/request_initial_focus.dart';
 import '../home/home_row_look.dart';
 import '../home/home_view_model.dart';
 import 'appearance_theme_screen.dart';
+import 'arabic_art_check_screen.dart';
 import 'diagnostics_settings_screen.dart';
 import 'download_settings_screen.dart';
 import 'saved_themes_screen.dart';

@@ -170,6 +170,33 @@ class ArabicArt {
     }
   }
 
+  /// The Arabic one among [offers], if there is one.
+  static String? pick(List<ArtworkOffer> offers, ImageType type) => offers
+      .where(
+        (offer) =>
+            offer.language == 'ar' &&
+            // A poster that lies on its side isn't one.
+            (type == ImageType.logo || offer.aspectRatio < 1),
+      )
+      .firstOrNull
+      ?.url;
+
+  /// How many pictures are kept, and how many titles are known to have none.
+  ({int found, int without}) get kept {
+    final found = _found.values.where((entry) => entry.url != null).length;
+    return (found: found, without: _found.length - found);
+  }
+
+  /// Forgets which titles had no Arabic picture, so they're asked about again.
+  void askAgain() {
+    _nothing.clear();
+    _restUntil = null;
+    _failures = 0;
+    _found.removeWhere((_, entry) => entry.url == null);
+    _saveSoon();
+    onFound?.call();
+  }
+
   Future<void> _askAbout(String server, String itemId, ImageType type) async {
     final serverOf = this.serverOf;
     final key = _key(server, itemId, type);
@@ -182,15 +209,7 @@ class ArabicArt {
         type,
         language: 'ar',
       );
-      final url = offers
-          .where(
-            (offer) =>
-                offer.language == 'ar' &&
-                // A poster that lies on its side isn't one.
-                (type == ImageType.logo || offer.aspectRatio < 1),
-          )
-          .firstOrNull
-          ?.url;
+      final url = pick(offers, type);
       _failures = 0;
       final now = DateTime.now().millisecondsSinceEpoch;
       if (offers.isEmpty) {

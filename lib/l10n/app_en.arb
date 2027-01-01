@@ -22025,5 +22025,101 @@
                 "type": "int"
             }
         }
+    },
+    "arabicArtCheck": "Check Arabic posters",
+    "@arabicArtCheck": {
+        "description": "Settings entry and title of a page that checks why Arabic posters are missing"
+    },
+    "arabicArtCheckNote": "Asks your server about a few titles and shows what it answered.",
+    "@arabicArtCheckNote": {
+        "description": "Under the entry for the Arabic poster check"
+    },
+    "arabicArtCheckStart": "Start",
+    "@arabicArtCheckStart": {
+        "description": "Button that starts the Arabic poster check"
+    },
+    "arabicArtCheckAgain": "Check again",
+    "@arabicArtCheckAgain": {
+        "description": "Button that runs the Arabic poster check once more"
+    },
+    "arabicArtCheckCopy": "Copy the result",
+    "@arabicArtCheckCopy": {
+        "description": "Button that copies the result of the check"
+    },
+    "arabicArtCheckCopied": "Result copied",
+    "@arabicArtCheckCopied": {
+        "description": "Shown after the result of the check was copied"
+    },
+    "arabicArtCheckProgress": "{done} of {total}",
+    "@arabicArtCheckProgress": {
+        "description": "How many titles have been checked",
+        "placeholders": {
+            "done": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "arabicArtCheckContents": "The copied result has the names of the titles below. It has no server address and no account name.",
+    "@arabicArtCheckContents": {
+        "description": "What the copied result contains"
+    },
+    "arabicArtCheckOff": "Arabic titles and posters are turned off in Appearance.",
+    "@arabicArtCheckOff": {
+        "description": "Shown when the switch for Arabic titles is off"
+    },
+    "arabicArtCheckWorking": "Your server has Arabic posters for {count} of {total} titles, and they can be shown.",
+    "@arabicArtCheckWorking": {
+        "description": "Result of the check when everything works",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "arabicArtCheckBlocked": "Your server has Arabic posters, but this device couldn't load the picture. The network may be blocking its source.",
+    "@arabicArtCheckBlocked": {
+        "description": "Result of the check when the picture can't be loaded"
+    },
+    "arabicArtCheckNone": "The picture sources answered, but had no Arabic poster for these titles.",
+    "@arabicArtCheckNone": {
+        "description": "Result of the check when there are only posters in other languages"
+    },
+    "arabicArtCheckNoPictures": "Your server found no pictures at all. It may not be able to reach its picture sources, or they're turned off for the library.",
+    "@arabicArtCheckNoPictures": {
+        "description": "Result of the check when the server lists no pictures"
+    },
+    "arabicArtCheckRefused": "Your server doesn't let this account look for pictures.",
+    "@arabicArtCheckRefused": {
+        "description": "Result of the check when the server refuses"
+    },
+    "arabicArtCheckUnreachable": "Your server didn't answer.",
+    "@arabicArtCheckUnreachable": {
+        "description": "Result of the check when the server can't be reached"
+    },
+    "arabicArtCheckNoTitles": "There are no movies or shows to check.",
+    "@arabicArtCheckNoTitles": {
+        "description": "Result of the check for an empty library"
+    },
+    "arabicArtCheckLine": "Arabic {arabic} of {total}",
+    "@arabicArtCheckLine": {
+        "description": "How many of a title's posters are in Arabic",
+        "placeholders": {
+            "arabic": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "arabicArtCheckLineFailed": "No answer",
+    "@arabicArtCheckLineFailed": {
+        "description": "Beside a title the server gave no answer for"
     }
 }

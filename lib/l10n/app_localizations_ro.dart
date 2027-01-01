@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -81,16 +80,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get email => 'E-mail';
 
   @override
-  String get quickConnectInstruction =>
-      'Introdu acest cod în panoul web al serverului tău:';
+  String get quickConnectInstruction => 'Introdu acest cod în panoul web al serverului tău:';
 
   @override
-  String get quickConnectScanHint =>
-      'Sau scanează acest cod cu un telefon autentificat pe serverul tău';
+  String get quickConnectScanHint => 'Sau scanează acest cod cu un telefon autentificat pe serverul tău';
 
   @override
-  String get quickConnectTapOrScanHint =>
-      'Atinge pentru a aproba în browser sau scanează acest cod cu alt dispozitiv';
+  String get quickConnectTapOrScanHint => 'Atinge pentru a aproba în browser sau scanează acest cod cu alt dispozitiv';
 
   @override
   String get timesUpTitle => 'Timpul a expirat';
@@ -143,8 +139,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get loginFailed => 'Autentificare eșuată';
 
   @override
-  String get loginForbidden =>
-      'Acest cont nu se poate autentifica momentan. Este posibil să fie în afara intervalului orar permis, blocat sau dezactivat. Încearcă din nou mai târziu sau contactează un administrator.';
+  String get loginForbidden => 'Acest cont nu se poate autentifica momentan. Este posibil să fie în afara intervalului orar permis, blocat sau dezactivat. Încearcă din nou mai târziu sau contactează un administrator.';
 
   @override
   String quickConnectUnavailable(String detail) {
@@ -207,8 +202,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get avatarPickerTitle => 'Alege un avatar';
 
   @override
-  String get avatarPickerSubtitle =>
-      'Aceasta va deveni imaginea ta de profil pe acest server.';
+  String get avatarPickerSubtitle => 'Aceasta va deveni imaginea ta de profil pe acest server.';
 
   @override
   String get avatarPickerPeople => 'Persoane';
@@ -296,8 +290,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get secureStorageUnavailable => 'Stocare securizată indisponibilă';
 
   @override
-  String get secureStorageUnavailableMessage =>
-      'BooPlayer nu a putut accesa breloul de chei al sistemului. Autentificarea poate continua, dar stocarea securizată a token-ului poate fi indisponibilă până la deblocarea breloului de chei.';
+  String get secureStorageUnavailableMessage => 'BooPlayer nu a putut accesa breloul de chei al sistemului. Autentificarea poate continua, dar stocarea securizată a token-ului poate fi indisponibilă până la deblocarea breloului de chei.';
 
   @override
   String get ok => 'OK';
@@ -309,8 +302,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get detailScreenStyle => 'Stilul ecranului de detalii';
 
   @override
-  String get detailScreenStyleSubtitle =>
-      'Clasic este aspectul original BooPlayer, centrat. Modern este un aspect cinematic adaptabil. Spotlight este un aspect cu accent pe imaginea principală și carduri de conținut pop-up. Nouveau este un aspect pe tot ecranul, cu secțiunile așezate una sub alta pe pagină. Minimalist înseamnă ilustrații, un singur buton de redare și episoadele.';
+  String get detailScreenStyleSubtitle => 'Clasic este aspectul original BooPlayer, centrat. Modern este un aspect cinematic adaptabil. Spotlight este un aspect cu accent pe imaginea principală și carduri de conținut pop-up. Nouveau este un aspect pe tot ecranul, cu secțiunile așezate una sub alta pe pagină. Minimalist înseamnă ilustrații, un singur buton de redare și episoadele.';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -581,29 +573,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get expandedTabs => 'File extinse';
 
   @override
-  String get expandedTabsSubtitle =>
-      'Afișează automat conținutul filelor în timp ce navighezi printre ele. Dezactivează pentru a deschide și închide fiecare filă manual.';
+  String get expandedTabsSubtitle => 'Afișează automat conținutul filelor în timp ce navighezi printre ele. Dezactivează pentru a deschide și închide fiecare filă manual.';
 
   @override
   String get showTechnicalDetails => 'Arată detaliile tehnice';
 
   @override
-  String get showTechnicalDetailsSubtitle =>
-      'Afișează informații despre codec, rezoluție și flux în rezumatul din banner';
+  String get showTechnicalDetailsSubtitle => 'Afișează informații despre codec, rezoluție și flux în rezumatul din banner';
 
   @override
   String get detailShowFullDate => 'Afișează data completă';
 
   @override
-  String get detailShowFullDateSubtitle =>
-      'Afișează data completă a lansării sau difuzării, nu doar anul, pe paginile de detalii';
+  String get detailShowFullDateSubtitle => 'Afișează data completă a lansării sau difuzării, nu doar anul, pe paginile de detalii';
 
   @override
   String get recommendationSystem => 'Sistem de recomandări';
 
   @override
-  String get recommendationSystemSubtitle =>
-      'Folosește algoritmul local BooPlayer Recommends pentru biblioteca ta, motorul Jellyfin Recommends de pe server sau metricile de similaritate TMDb online. Notă: recomandările online necesită integrarea Seerr.';
+  String get recommendationSystemSubtitle => 'Folosește algoritmul local BooPlayer Recommends pentru biblioteca ta, motorul Jellyfin Recommends de pe server sau metricile de similaritate TMDb online. Notă: recomandările online necesită integrarea Seerr.';
 
   @override
   String get recommendationSystemMoonfin => 'BooPlayer Recommends';
@@ -618,19 +606,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get recommendationSystemHybrid => 'Hibrid';
 
   @override
-  String get recommendationsApplyParentalRatingCap =>
-      'Aplici limita de clasificare parentală?';
+  String get recommendationsApplyParentalRatingCap => 'Aplici limita de clasificare parentală?';
 
   @override
-  String get recommendationsApplyParentalRatingCapSubtitle =>
-      'Limitează sugestiile BooPlayer Recommends în funcție de clasificarea parentală a conținutului vizat';
+  String get recommendationsApplyParentalRatingCapSubtitle => 'Limitează sugestiile BooPlayer Recommends în funcție de clasificarea parentală a conținutului vizat';
 
   @override
   String get interfaceStyle => 'Stilul interfeței';
 
   @override
-  String get interfaceStyleSubtitle =>
-      'Automat se potrivește cu dispozitivul tău. Alege Apple sau Material pentru a impune un anumit aspect.';
+  String get interfaceStyleSubtitle => 'Automat se potrivește cu dispozitivul tău. Alege Apple sau Material pentru a impune un anumit aspect.';
 
   @override
   String get appIcon => 'Pictograma aplicației';
@@ -672,8 +657,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get appIconStarlight => 'Lumină stelară';
 
   @override
-  String get appIconAndroidCloses =>
-      'BooPlayer se va închide pentru a-și schimba pictograma. Deschide-l din nou de pe noua pictogramă.';
+  String get appIconAndroidCloses => 'BooPlayer se va închide pentru a-și schimba pictograma. Deschide-l din nou de pe noua pictogramă.';
 
   @override
   String get interfaceStyleAutomatic => 'Automat';
@@ -688,8 +672,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get interfaceLayout => 'Aspectul interfeței';
 
   @override
-  String get interfaceLayoutSubtitle =>
-      'Suprascrie aspectul detectat când acest dispozitiv este recunoscut greșit. Repornește BooPlayer pentru ca modificările să aibă efect.';
+  String get interfaceLayoutSubtitle => 'Suprascrie aspectul detectat când acest dispozitiv este recunoscut greșit. Repornește BooPlayer pentru ca modificările să aibă efect.';
 
   @override
   String get interfaceLayoutAutomatic => 'Automat';
@@ -710,8 +693,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get oledMode => 'Mod OLED';
 
   @override
-  String get oledModeSubtitle =>
-      'Accentuează tonurile de negru și îmbogățește ilustrațiile. Recomandat pentru ecrane OLED.';
+  String get oledModeSubtitle => 'Accentuează tonurile de negru și îmbogățește ilustrațiile. Recomandat pentru ecrane OLED.';
 
   @override
   String get oledModeSubtle => 'Subtil';
@@ -720,8 +702,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get oledModeVivid => 'Intens';
 
   @override
-  String get glassQualitySubtitle =>
-      'Automat alege cel mai bun efect de sticlă pentru acest dispozitiv. Complet impune estomparea reală, iar Redus folosește un efect de sticlă ușor, care economisește resursele GPU.';
+  String get glassQualitySubtitle => 'Automat alege cel mai bun efect de sticlă pentru acest dispozitiv. Complet impune estomparea reală, iar Redus folosește un efect de sticlă ușor, care economisește resursele GPU.';
 
   @override
   String get glassQualityAuto => 'Auto';
@@ -736,8 +717,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get performanceMode => 'Performanță';
 
   @override
-  String get performanceModeSubtitle =>
-      'Automat măsoară acest dispozitiv și se reține pe cele cu memorie puțină, ceea ce păstrează mai puține imagini în memorie și lasă trailerele ca imagini statice. Are efect complet la următoarea pornire.';
+  String get performanceModeSubtitle => 'Automat măsoară acest dispozitiv și se reține pe cele cu memorie puțină, ceea ce păstrează mai puține imagini în memorie și lasă trailerele ca imagini statice. Are efect complet la următoarea pornire.';
 
   @override
   String get performanceModeAuto => 'Automat';
@@ -752,8 +732,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get rendererMode => 'Motor de randare';
 
   @override
-  String get rendererModeSubtitle =>
-      'Automat folosește Impeller pe dispozitivele a căror grafică îl rulează fluent și Skia în rest. Alege Skia dacă animațiile sau redarea video nu arată corect. Se aplică la următoarea pornire.';
+  String get rendererModeSubtitle => 'Automat folosește Impeller pe dispozitivele a căror grafică îl rulează fluent și Skia în rest. Alege Skia dacă animațiile sau redarea video nu arată corect. Se aplică la următoarea pornire.';
 
   @override
   String get rendererModeAuto => 'Auto';
@@ -762,26 +741,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String get rendererModeSkia => 'Skia';
 
   @override
-  String get trailerPreviewHeldBack =>
-      'Dezactivat deoarece Performanța este setată la Redusă pentru acest dispozitiv';
+  String get trailerPreviewHeldBack => 'Dezactivat deoarece Performanța este setată la Redusă pentru acest dispozitiv';
 
   @override
-  String get settingsAppearanceThemeSubtitle =>
-      'Aplică o temă complet personalizată și comută între o interfață inspirată de Apple sau de Material Design.';
+  String get settingsAppearanceThemeSubtitle => 'Aplică o temă complet personalizată și comută între o interfață inspirată de Apple sau de Material Design.';
 
   @override
   String get customThemeTitle => 'Temă personalizată';
 
   @override
-  String get customThemeSubtitle =>
-      'Temele personalizate modifică elementele vizuale din întreaga aplicație Moonfin. Alege una dintre aceste opțiuni, potrivită stilului tău.';
+  String get customThemeSubtitle => 'Temele personalizate modifică elementele vizuale din întreaga aplicație Moonfin. Alege una dintre aceste opțiuni, potrivită stilului tău.';
 
   @override
   String get keyboardStyle => 'Stilul tastaturii';
 
   @override
-  String get keyboardStyleDescription =>
-      'Nativ folosește tastatura televizorului tău. Clasic este tastatura originală Moonfin. Sticlă este un panou mat cu taste mai mari. Andocat ocupă partea de jos a ecranului și afișează ce tastezi deasupra tastelor.';
+  String get keyboardStyleDescription => 'Nativ folosește tastatura televizorului tău. Clasic este tastatura originală Moonfin. Sticlă este un panou mat cu taste mai mari. Andocat ocupă partea de jos a ecranului și afișează ce tastezi deasupra tastelor.';
 
   @override
   String get keyboardStyleNative => 'Nativ';
@@ -811,40 +786,34 @@ class AppLocalizationsRo extends AppLocalizations {
   String get gamepadNavigation => 'Navigare cu gamepad';
 
   @override
-  String get gamepadNavigationDescription =>
-      'Permite unui controler de joc conectat să mute focalizarea și să selecteze elemente';
+  String get gamepadNavigationDescription => 'Permite unui controler de joc conectat să mute focalizarea și să selecteze elemente';
 
   @override
   String get themeMoonfin => 'Moonfin';
 
   @override
-  String get themeMoonfinSubtitle =>
-      'Aspectul original, simplu și curat, implicit în Moonfin.';
+  String get themeMoonfinSubtitle => 'Aspectul original, simplu și curat, implicit în Moonfin.';
 
   @override
   String get themeNeonPulse => 'Neon Pulse';
 
   @override
-  String get themeNeonPulseSubtitle =>
-      'Stil Synthwave cu strălucire magenta, text cyan și contrast cromat mai puternic';
+  String get themeNeonPulseSubtitle => 'Stil Synthwave cu strălucire magenta, text cyan și contrast cromat mai puternic';
 
   @override
   String get themeGlass => 'Glass';
 
   @override
-  String get themeGlassSubtitle =>
-      'Stil liquid-glass, cu un fundal în degrade care se deplasează lent, suprafețe mate și accent albastru Apple';
+  String get themeGlassSubtitle => 'Stil liquid-glass, cu un fundal în degrade care se deplasează lent, suprafețe mate și accent albastru Apple';
 
   @override
   String get theme8BitHero => '8-bit Hero';
 
   @override
-  String get theme8BitHeroSubtitle =>
-      'Stil retro pixel-art, cu o paletă îndrăzneață, margini în blocuri, umbre puternice și un font pixelat';
+  String get theme8BitHeroSubtitle => 'Stil retro pixel-art, cu o paletă îndrăzneață, margini în blocuri, umbre puternice și un font pixelat';
 
   @override
-  String get embyConnectSignInSubtitle =>
-      'Autentifică-te cu contul tău Emby Connect';
+  String get embyConnectSignInSubtitle => 'Autentifică-te cu contul tău Emby Connect';
 
   @override
   String get emailOrUsername => 'E-mail sau nume de utilizator';
@@ -856,31 +825,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get tryAgain => 'Încearcă din nou';
 
   @override
-  String get noLinkedServers =>
-      'Nu există servere conectate la acest cont Emby Connect';
+  String get noLinkedServers => 'Nu există servere conectate la acest cont Emby Connect';
 
   @override
-  String get invalidEmbyConnectCredentials =>
-      'Date de autentificare Emby Connect nevalide';
+  String get invalidEmbyConnectCredentials => 'Date de autentificare Emby Connect nevalide';
 
   @override
-  String get invalidEmbyConnectLogin =>
-      'Nume de utilizator sau parolă Emby Connect nevalide';
+  String get invalidEmbyConnectLogin => 'Nume de utilizator sau parolă Emby Connect nevalide';
 
   @override
-  String get embyConnectExchangeNotSupported =>
-      'Serverul nu acceptă schimbul Emby Connect';
+  String get embyConnectExchangeNotSupported => 'Serverul nu acceptă schimbul Emby Connect';
 
   @override
-  String get embyConnectNetworkError =>
-      'Eroare de rețea la contactarea Emby Connect sau a serverului selectat';
+  String get embyConnectNetworkError => 'Eroare de rețea la contactarea Emby Connect sau a serverului selectat';
 
   @override
   String get signInWithPlex => 'Autentificare cu Plex';
 
   @override
-  String get plexLinkInstructions =>
-      'Accesează plex.tv/link de pe orice dispozitiv și introdu acest cod';
+  String get plexLinkInstructions => 'Accesează plex.tv/link de pe orice dispozitiv și introdu acest cod';
 
   @override
   String get plexOpenLink => 'Deschide plex.tv/link';
@@ -904,12 +867,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get connectingToServerEllipsis => 'Se conectează la server...';
 
   @override
-  String get noReachableAddress =>
-      'Nu a fost furnizată nicio adresă accesibilă';
+  String get noReachableAddress => 'Nu a fost furnizată nicio adresă accesibilă';
 
   @override
-  String get invalidServerExchangeResponse =>
-      'Răspuns nevalid de la endpoint-ul de schimb al serverului';
+  String get invalidServerExchangeResponse => 'Răspuns nevalid de la endpoint-ul de schimb al serverului';
 
   @override
   String unableToConnectTo(String target) {
@@ -947,8 +908,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get gameOrientation => 'Orientare joc';
 
   @override
-  String get gameOrientationSubtitle =>
-      'Orientarea ecranului în timpul jocurilor';
+  String get gameOrientationSubtitle => 'Orientarea ecranului în timpul jocurilor';
 
   @override
   String get landscape => 'Peisaj';
@@ -978,20 +938,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get gameSavingBeforeExit => 'Se salvează…';
 
   @override
-  String get gameSaveFailedStillPlaying =>
-      'Nu s-a putut salva starea. Jocul continuă.';
+  String get gameSaveFailedStillPlaying => 'Nu s-a putut salva starea. Jocul continuă.';
 
   @override
-  String get gamePlaybackUnsupported =>
-      'Rularea jocurilor nu este încă acceptată pe acest dispozitiv.';
+  String get gamePlaybackUnsupported => 'Rularea jocurilor nu este încă acceptată pe acest dispozitiv.';
 
   @override
-  String get noHomeRowsLoaded =>
-      'Nu s-au putut încărca rândurile de pe ecranul principal';
+  String get noHomeRowsLoaded => 'Nu s-au putut încărca rândurile de pe ecranul principal';
 
   @override
-  String get noHomeRowsHint =>
-      'Încearcă să reîmprospătezi sau să reduci secțiunile active ale ecranului principal.';
+  String get noHomeRowsHint => 'Încearcă să reîmprospătezi sau să reduci secțiunile active ale ecranului principal.';
 
   @override
   String get retryHomeRows => 'Reîncearcă rândurile de pe ecranul principal';
@@ -1027,8 +983,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get browseByLetter => 'Răsfoiește după literă';
 
   @override
-  String get alphabeticalBrowsePlaceholder =>
-      'Răsfoirea alfabetică va apărea aici';
+  String get alphabeticalBrowsePlaceholder => 'Răsfoirea alfabetică va apărea aici';
 
   @override
   String get suggestions => 'Sugestii';
@@ -1159,8 +1114,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get bookmarks => 'Marcaje';
 
   @override
-  String get noSavedBookmarks =>
-      'Încă nu au fost salvate marcaje pentru acest titlu.';
+  String get noSavedBookmarks => 'Încă nu au fost salvate marcaje pentru acest titlu.';
 
   @override
   String get openBook => 'Deschide cartea';
@@ -1253,31 +1207,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get pickUpAgain => 'Reia de unde ai rămas';
 
   @override
-  String get bookHighlightsDescription =>
-      'Cărțile tale cu pasaje evidențiate, favorite sau progres la lectură.';
+  String get bookHighlightsDescription => 'Cărțile tale cu pasaje evidențiate, favorite sau progres la lectură.';
 
   @override
   String get handPickedFromLibrary => 'Alese manual din biblioteca ta.';
 
   @override
-  String get handPickedFromListeningQueue =>
-      'Alese manual din coada ta de ascultare.';
+  String get handPickedFromListeningQueue => 'Alese manual din coada ta de ascultare.';
 
   @override
-  String get booksWithHighlights =>
-      'Cărți cu pasaje evidențiate, favorite sau progres la lectură.';
+  String get booksWithHighlights => 'Cărți cu pasaje evidențiate, favorite sau progres la lectură.';
 
   @override
-  String get jumpBackNarration =>
-      'Sari înapoi în narațiune fără a-ți căuta locul.';
+  String get jumpBackNarration => 'Sari înapoi în narațiune fără a-ți căuta locul.';
 
   @override
-  String get unreadBooksReady =>
-      'Cărți necitite gata pentru următoarea oră de liniște.';
+  String get unreadBooksReady => 'Cărți necitite gata pentru următoarea oră de liniște.';
 
   @override
-  String get quickAccessFavorites =>
-      'Acces rapid la cărțile la care revii mereu.';
+  String get quickAccessFavorites => 'Acces rapid la cărțile la care revii mereu.';
 
   @override
   String get searchAudiobooks => 'Caută cărți audio';
@@ -1289,8 +1237,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get pickUpStory => 'Reia povestea de unde ai rămas';
 
   @override
-  String get savedPlacesChapters =>
-      'Locurile tale salvate și capitolele neterminate';
+  String get savedPlacesChapters => 'Locurile tale salvate și capitolele neterminate';
 
   @override
   String authorsCount(int count) {
@@ -1346,8 +1293,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get noBookmarkedItems => 'Niciun element marcat încă';
 
   @override
-  String get nothingMatchesSection =>
-      'Nimic nu se potrivește încă cu această secțiune. Încearcă altă filă sau revino după ce se termină sincronizarea bibliotecii.';
+  String get nothingMatchesSection => 'Nimic nu se potrivește încă cu această secțiune. Încearcă altă filă sau revino după ce se termină sincronizarea bibliotecii.';
 
   @override
   String get audiobooks => 'Cărți audio';
@@ -1427,8 +1373,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get noBooksFound => 'Nu s-au găsit cărți pentru acest autor.';
 
   @override
-  String get noBooksFoundDescription =>
-      'Această bibliotecă nu conține încă nicio carte, carte audio sau bandă desenată.';
+  String get noBooksFoundDescription => 'Această bibliotecă nu conține încă nicio carte, carte audio sau bandă desenată.';
 
   @override
   String bookPercentRead(int percent) {
@@ -1459,8 +1404,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get overview => 'Prezentare generală';
 
   @override
-  String get noLibrivoxDescription =>
-      'Nu există încă o descriere furnizată de LibriVox pentru acest titlu.';
+  String get noLibrivoxDescription => 'Nu există încă o descriere furnizată de LibriVox pentru acest titlu.';
 
   @override
   String get readers => 'Cititori';
@@ -1491,8 +1435,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get noOpenLibraryOverview =>
-      'Nu există încă o prezentare disponibilă în Open Library pentru acest titlu.';
+  String get noOpenLibraryOverview => 'Nu există încă o prezentare disponibilă în Open Library pentru acest titlu.';
 
   @override
   String get subjects => 'Subiecte';
@@ -1600,16 +1543,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get authorDetails => 'Detalii autor';
 
   @override
-  String get noOverviewAvailable =>
-      'Nu există încă o prezentare disponibilă pentru acest titlu.';
+  String get noOverviewAvailable => 'Nu există încă o prezentare disponibilă pentru acest titlu.';
 
   @override
-  String get noBiographyAvailable =>
-      'Nicio biografie disponibilă pentru acest autor.';
+  String get noBiographyAvailable => 'Nicio biografie disponibilă pentru acest autor.';
 
   @override
-  String get unableToLoadAuthorDetails =>
-      'Nu s-au putut încărca detaliile autorului acum.';
+  String get unableToLoadAuthorDetails => 'Nu s-au putut încărca detaliile autorului acum.';
 
   @override
   String published(int year) {
@@ -1793,8 +1733,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get deletePlaylist => 'Șterge lista de redare';
 
   @override
-  String get deletePlaylistMessage =>
-      'Ștergi această listă de redare de pe server?';
+  String get deletePlaylistMessage => 'Ștergi această listă de redare de pe server?';
 
   @override
   String get deleteItemMessage => 'Ștergi acest element de pe server?';
@@ -1828,8 +1767,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get downloadedTracksDeleted => 'Melodiile descărcate au fost șterse';
 
   @override
-  String get downloadedTracksDeleteFailed =>
-      'Unele piese descărcate nu au putut fi șterse';
+  String get downloadedTracksDeleteFailed => 'Unele piese descărcate nu au putut fi șterse';
 
   @override
   String get noTracksLoaded => 'Nicio piesă încărcată';
@@ -1853,8 +1791,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get itemDeleted => 'Element șters';
 
   @override
-  String get noPlayableTrailerFound =>
-      'Nu a fost găsit niciun trailer redabil.';
+  String get noPlayableTrailerFound => 'Nu a fost găsit niciun trailer redabil.';
 
   @override
   String unsupportedBookFormat(String extension) {
@@ -1877,8 +1814,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get downloadSubtitlesLabel => 'Descarcă subtitrări...';
 
   @override
-  String get searchOpenSubtitlesPlugin =>
-      'Caută folosind pluginul OpenSubtitles';
+  String get searchOpenSubtitlesPlugin => 'Caută folosind pluginul OpenSubtitles';
 
   @override
   String get downloadSubtitles => 'Descarcă subtitrări';
@@ -1901,8 +1837,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get subtitleDownloadedPending =>
-      'Subtitrarea a fost descărcată. Poate dura un moment până apare, cât timp Jellyfin reîmprospătează elementul.';
+  String get subtitleDownloadedPending => 'Subtitrarea a fost descărcată. Poate dura un moment până apare, cât timp Jellyfin reîmprospătează elementul.';
 
   @override
   String noRemoteSubtitlesFound(String language) {
@@ -1939,8 +1874,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get originalFileNoReencoding => 'Fișier original, fără recodificare';
 
   @override
-  String get originalFilesNoReencoding =>
-      'Fișiere originale, fără recodificare';
+  String get originalFilesNoReencoding => 'Fișiere originale, fără recodificare';
 
   @override
   String get noEpisodesLoaded => 'Niciun episod încărcat';
@@ -1970,8 +1904,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get downloadScopeLoading => 'Se încarcă elementele...';
 
   @override
-  String get downloadScopeLoadFailed =>
-      'Nu s-au putut încărca elementele de descărcat';
+  String get downloadScopeLoadFailed => 'Nu s-au putut încărca elementele de descărcat';
 
   @override
   String downloadEstimateTotal(String size) {
@@ -2221,15 +2154,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get stillWatching => 'Încă vizionezi?';
 
   @override
-  String get unableToLoadTrailerStream =>
-      'Fluxul trailerului nu poate fi încărcat.';
+  String get unableToLoadTrailerStream => 'Fluxul trailerului nu poate fi încărcat.';
 
   @override
   String get trailerTimedOut => 'Trailerul a expirat în timpul încărcării.';
 
   @override
-  String get playbackFailedForTrailer =>
-      'Redarea a eșuat pentru acest trailer.';
+  String get playbackFailedForTrailer => 'Redarea a eșuat pentru acest trailer.';
 
   @override
   String photoCountOf(int current, int total) {
@@ -2237,8 +2168,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get castingUnavailableOffline =>
-      'Proiectarea nu este disponibilă în timpul redării offline.';
+  String get castingUnavailableOffline => 'Proiectarea nu este disponibilă în timpul redării offline.';
 
   @override
   String castActionFailed(String label, String error) {
@@ -2276,8 +2206,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get playerQueue => 'Coadă de redare';
 
   @override
-  String get playerPreviousQueueItem =>
-      'Elementul anterior din coada de redare';
+  String get playerPreviousQueueItem => 'Elementul anterior din coada de redare';
 
   @override
   String get playerNextQueueItem => 'Următorul element din coada de redare';
@@ -2390,12 +2319,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get keyboardShortcutsTitle => 'Comenzi rapide de la tastatură';
 
   @override
-  String get keyboardShortcutsSubtitle =>
-      'Taste pentru aplicație, playerul video și cititor';
+  String get keyboardShortcutsSubtitle => 'Taste pentru aplicație, playerul video și cititor';
 
   @override
-  String get keyboardShortcutsPlayerHint =>
-      'Apasă ? sau F1 în timpul redării unui videoclip pentru a vedea această listă fără a părăsi playerul.';
+  String get keyboardShortcutsPlayerHint => 'Apasă ? sau F1 în timpul redării unui videoclip pentru a vedea această listă fără a părăsi playerul.';
 
   @override
   String get keyboardShortcutsSectionApp => 'Peste tot';
@@ -2407,16 +2334,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get keyboardShortcutsSectionPlayer => 'Player video';
 
   @override
-  String get keyboardShortcutsSectionPlayerScope =>
-      'Cât timp un videoclip este deschis, în redare sau pe pauză';
+  String get keyboardShortcutsSectionPlayerScope => 'Cât timp un videoclip este deschis, în redare sau pe pauză';
 
   @override
-  String get keyboardShortcutsSectionReader =>
-      'Cititor de cărți și benzi desenate';
+  String get keyboardShortcutsSectionReader => 'Cititor de cărți și benzi desenate';
 
   @override
-  String get keyboardShortcutsSectionReaderScope =>
-      'În timpul citirii unei cărți sau a unei benzi desenate';
+  String get keyboardShortcutsSectionReaderScope => 'În timpul citirii unei cărți sau a unei benzi desenate';
 
   @override
   String get keyNameArrowKeys => 'Tastele săgeți';
@@ -2479,16 +2403,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get shortcutPlayPause => 'Redă sau pune pe pauză';
 
   @override
-  String get shortcutShowControlsOrPlayPause =>
-      'Arată comenzile sau redă/pauză dacă sunt afișate';
+  String get shortcutShowControlsOrPlayPause => 'Arată comenzile sau redă/pauză dacă sunt afișate';
 
   @override
-  String get shortcutSeekBack =>
-      'Derulează înapoi (ține apăsat pentru salturi mai mari)';
+  String get shortcutSeekBack => 'Derulează înapoi (ține apăsat pentru salturi mai mari)';
 
   @override
-  String get shortcutSeekForward =>
-      'Derulează înainte (ține apăsat pentru salturi mai mari)';
+  String get shortcutSeekForward => 'Derulează înainte (ține apăsat pentru salturi mai mari)';
 
   @override
   String get shortcutVolumeUp => 'Volum mai mare';
@@ -2518,8 +2439,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get shortcutRecropBlackBars => 'Decupează din nou benzile negre';
 
   @override
-  String get shortcutLeaveFullscreenOrStop =>
-      'Ieși din ecranul complet sau oprește dacă nu ești în ecran complet';
+  String get shortcutLeaveFullscreenOrStop => 'Ieși din ecranul complet sau oprește dacă nu ești în ecran complet';
 
   @override
   String get shortcutHideControls => 'Ascunde comenzile';
@@ -2600,8 +2520,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get videoRenderer => 'Motor de randare video';
 
   @override
-  String get videoRendererDescription =>
-      'Fereastra nativă oferă cea mai fluidă mișcare și trimite semnalul HDR nealterat către ecran. Încearcă altă opțiune dacă redarea video are probleme.';
+  String get videoRendererDescription => 'Fereastra nativă oferă cea mai fluidă mișcare și trimite semnalul HDR nealterat către ecran. Încearcă altă opțiune dacă redarea video are probleme.';
 
   @override
   String get videoRendererNativeWindow => 'Fereastră nativă (recomandată)';
@@ -2638,16 +2557,13 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get epubUnavailableOnPlatform =>
-      'Redarea EPUB în aplicație nu este încă disponibilă pe această platformă.';
+  String get epubUnavailableOnPlatform => 'Redarea EPUB în aplicație nu este încă disponibilă pe această platformă.';
 
   @override
-  String get bookReadingUnavailableTitle =>
-      'Cărțile nu pot fi citite pe Apple TV';
+  String get bookReadingUnavailableTitle => 'Cărțile nu pot fi citite pe Apple TV';
 
   @override
-  String get bookReadingUnavailableMessage =>
-      'Pentru a citi, deschide titlul în BooPlayer pe telefon, tabletă sau computer. Cărțile audio se redau în continuare aici.';
+  String get bookReadingUnavailableMessage => 'Pentru a citi, deschide titlul în BooPlayer pe telefon, tabletă sau computer. Cărțile audio se redau în continuare aici.';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -2655,12 +2571,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get embeddedRenderingUnavailable =>
-      'Redarea documentelor încorporate nu este disponibilă pe această platformă.';
+  String get embeddedRenderingUnavailable => 'Redarea documentelor încorporate nu este disponibilă pe această platformă.';
 
   @override
-  String get couldNotOpenExternalViewer =>
-      'Nu s-a putut deschide vizualizatorul extern.';
+  String get couldNotOpenExternalViewer => 'Nu s-a putut deschide vizualizatorul extern.';
 
   @override
   String failedToOpenInAppReader(String error) {
@@ -2678,8 +2592,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get noBookmarksYet =>
-      'Încă nu există marcaje.\nAtinge pictograma de marcaj în timpul lecturii pentru a-ți salva poziția.';
+  String get noBookmarksYet => 'Încă nu există marcaje.\nAtinge pictograma de marcaj în timpul lecturii pentru a-ți salva poziția.';
 
   @override
   String get noTableOfContentsAvailable => 'Nu este disponibil niciun cuprins';
@@ -2776,8 +2689,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get pdfDataNotAvailable => 'Datele PDF nu sunt disponibile.';
 
   @override
-  String get readerFallbackModeActive =>
-      'Modul de rezervă al cititorului este activ';
+  String get readerFallbackModeActive => 'Modul de rezervă al cititorului este activ';
 
   @override
   String platformCannotHostDocumentEngine(String extension) {
@@ -2785,8 +2697,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get reloadReaderPlatformHint =>
-      'Folosește Reîncarcă cititorul după trecerea la o platformă țintă acceptată (Android, iOS, macOS).';
+  String get reloadReaderPlatformHint => 'Folosește Reîncarcă cititorul după trecerea la o platformă țintă acceptată (Android, iOS, macOS).';
 
   @override
   String get openExternally => 'Deschide extern';
@@ -2868,8 +2779,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get addedToFavoriteChannels => 'Adăugat la canalele favorite';
 
   @override
-  String get failedToUpdateFavoriteChannel =>
-      'Nu s-a putut actualiza canalul favorit';
+  String get failedToUpdateFavoriteChannel => 'Nu s-a putut actualiza canalul favorit';
 
   @override
   String get unfavoriteChannel => 'Elimină canalul din favorite';
@@ -2886,49 +2796,40 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get noUpcomingSeriesRecording =>
-      'Înregistrarea serialului este programată, dar ghidul TV nu are episoade viitoare';
+  String get noUpcomingSeriesRecording => 'Înregistrarea serialului este programată, dar ghidul TV nu are episoade viitoare';
 
   @override
-  String get seriesRecordingSkipsShowing =>
-      'Înregistrarea serialului va omite această difuzare';
+  String get seriesRecordingSkipsShowing => 'Înregistrarea serialului va omite această difuzare';
 
   @override
-  String get seriesRecordingEpisodesQuestion =>
-      'Ce episoade să fie înregistrate?';
+  String get seriesRecordingEpisodesQuestion => 'Ce episoade să fie înregistrate?';
 
   @override
   String get seriesRecordingAllEpisodes => 'Toate episoadele';
 
   @override
-  String get seriesRecordingAllEpisodesDescription =>
-      'Fiecare difuzare, inclusiv reluările';
+  String get seriesRecordingAllEpisodesDescription => 'Fiecare difuzare, inclusiv reluările';
 
   @override
-  String get seriesRecordingNotRecordedEpisodes =>
-      'Episoade neînregistrate încă';
+  String get seriesRecordingNotRecordedEpisodes => 'Episoade neînregistrate încă';
 
   @override
-  String get seriesRecordingNotRecordedEpisodesDescription =>
-      'Omite episoadele care sunt deja în bibliotecă și înregistrează fiecare episod o singură dată';
+  String get seriesRecordingNotRecordedEpisodesDescription => 'Omite episoadele care sunt deja în bibliotecă și înregistrează fiecare episod o singură dată';
 
   @override
   String get seriesRecordingNewEpisodesOnly => 'Doar episoade noi';
 
   @override
-  String get seriesRecordingNewEpisodesOnlyDescription =>
-      'Doar premiere, fără reluări';
+  String get seriesRecordingNewEpisodesOnlyDescription => 'Doar premiere, fără reluări';
 
   @override
   String get seriesRecordingSettings => 'Setări serial';
 
   @override
-  String get seriesRecordingUpdated =>
-      'Înregistrarea serialului a fost actualizată';
+  String get seriesRecordingUpdated => 'Înregistrarea serialului a fost actualizată';
 
   @override
-  String get failedToUpdateSeriesRecording =>
-      'Nu s-a putut actualiza înregistrarea serialului';
+  String get failedToUpdateSeriesRecording => 'Nu s-a putut actualiza înregistrarea serialului';
 
   @override
   String get recordCurrentEpisode => 'Înregistrează acest episod';
@@ -2958,12 +2859,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get seriesSetToRecord => 'Serial setat la înregistrare';
 
   @override
-  String get seriesRecordingCancelled =>
-      'Înregistrarea serialului a fost anulată';
+  String get seriesRecordingCancelled => 'Înregistrarea serialului a fost anulată';
 
   @override
-  String get unableToCreateSeriesRecording =>
-      'Nu s-a putut crea înregistrarea serialului';
+  String get unableToCreateSeriesRecording => 'Nu s-a putut crea înregistrarea serialului';
 
   @override
   String get watch => 'Vizionează';
@@ -2975,8 +2874,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get liveTvWatchFromStart => 'Vizionează de la început';
 
   @override
-  String get liveTvRecordingFromStartPrompt =>
-      'Acest program este în curs de înregistrare, așa că îl poți viziona de la început.';
+  String get liveTvRecordingFromStartPrompt => 'Acest program este în curs de înregistrare, așa că îl poți viziona de la început.';
 
   @override
   String get close => 'Închide';
@@ -2987,12 +2885,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get playbackStreamLost =>
-      'Redarea s-a oprit și nu a putut fi recuperată.';
+  String get playbackStreamLost => 'Redarea s-a oprit și nu a putut fi recuperată.';
 
   @override
-  String get playbackVideoUnsupported =>
-      'Acest dispozitiv nu poate reda formatul acestui fișier video. Încearcă un player extern.';
+  String get playbackVideoUnsupported => 'Acest dispozitiv nu poate reda formatul acestui fișier video. Încearcă un player extern.';
 
   @override
   String liveReconnecting(int attempt, int total) {
@@ -3049,8 +2945,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get failedToCancelRecording => 'Nu s-a putut anula înregistrarea';
 
   @override
-  String get failedToLoadSeriesRecordings =>
-      'Nu s-au putut încărca înregistrările de seriale';
+  String get failedToLoadSeriesRecordings => 'Nu s-au putut încărca înregistrările de seriale';
 
   @override
   String get noSeriesRecordings => 'Nicio înregistrare de serial';
@@ -3059,8 +2954,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get cancelSeriesRecording => 'Anulează înregistrarea serialului';
 
   @override
-  String get cancelSeriesRecordingQuestion =>
-      'Anulezi înregistrarea serialului?';
+  String get cancelSeriesRecordingQuestion => 'Anulezi înregistrarea serialului?';
 
   @override
   String stopRecordingName(String name) {
@@ -3068,8 +2962,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get failedToCancelSeriesRecording =>
-      'Nu s-a putut anula înregistrarea serialului';
+  String get failedToCancelSeriesRecording => 'Nu s-a putut anula înregistrarea serialului';
 
   @override
   String get searchThisLibrary => 'Caută în această bibliotecă...';
@@ -3274,8 +3167,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get savedMediaNoDownloads => 'Nimic salvat încă';
 
   @override
-  String get savedMediaNoDownloadsDetail =>
-      'Descărcările pe care le pornești apar aici și se redau fără conexiune.';
+  String get savedMediaNoDownloadsDetail => 'Descărcările pe care le pornești apar aici și se redau fără conexiune.';
 
   @override
   String get savedMediaNoActiveDownloads => 'Nimic nu se descarcă acum';
@@ -3340,8 +3232,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get deleteAllDownloads => 'Șterge toate descărcările';
 
   @override
-  String get deleteAllDownloadsWarning =>
-      'Aceasta va elimina toate fișierele media descărcate și nu poate fi anulată.';
+  String get deleteAllDownloadsWarning => 'Aceasta va elimina toate fișierele media descărcate și nu poate fi anulată.';
 
   @override
   String get deleteAll => 'Șterge tot';
@@ -3378,8 +3269,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get authentication => 'Autentificare';
 
   @override
-  String get autoLoginServerManagement =>
-      'Autentificare automată, gestionarea serverelor';
+  String get autoLoginServerManagement => 'Autentificare automată, gestionarea serverelor';
 
   @override
   String get pinCode => 'Cod PIN';
@@ -3391,12 +3281,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get parentalControls => 'Control parental';
 
   @override
-  String get contentRatingRestrictions =>
-      'Restricții privind evaluarea conținutului';
+  String get contentRatingRestrictions => 'Restricții privind evaluarea conținutului';
 
   @override
-  String get bitRateResolutionBehavior =>
-      'Rată de biți, rezoluție, comportament';
+  String get bitRateResolutionBehavior => 'Rată de biți, rezoluție, comportament';
 
   @override
   String get languageSizeAppearance => 'Limbă, dimensiune, aspect';
@@ -3426,8 +3314,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get administration => 'Administrare';
 
   @override
-  String get serverSettingsUsersLibraries =>
-      'Setări server, utilizatori, biblioteci';
+  String get serverSettingsUsersLibraries => 'Setări server, utilizatori, biblioteci';
 
   @override
   String get customization => 'Personalizare';
@@ -3442,8 +3329,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get pluginAndRequests => 'Plugin și cereri';
 
   @override
-  String get customizeAccountPlaybackInterface =>
-      'Personalizează contul, redarea și comportamentul interfeței';
+  String get customizeAccountPlaybackInterface => 'Personalizează contul, redarea și comportamentul interfeței';
 
   @override
   String optionsCount(int count) {
@@ -3466,8 +3352,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get showPosterLabels => 'Etichete pe afișe';
 
   @override
-  String get showPosterLabelsSubtitle =>
-      'Afișează etichetele de pe afișe, precum 4K sau HDR.';
+  String get showPosterLabelsSubtitle => 'Afișează etichetele de pe afișe, precum 4K sau HDR.';
 
   @override
   String get always => 'Întotdeauna';
@@ -3491,23 +3376,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get desktopUiScale => 'Scalarea interfeței';
 
   @override
-  String get scaleFocusedCards =>
-      'Scalează cardurile și plăcile focalizate sau cu cursorul deasupra';
+  String get scaleFocusedCards => 'Scalează cardurile și plăcile focalizate sau cu cursorul deasupra';
 
   @override
   String get seriesThumbnails => 'Afișează miniaturile serialului';
 
   @override
-  String get seriesThumbnailsDescription =>
-      'Pentru serialele TV, folosește ilustrația principală a serialului în locul miniaturii episodului.';
+  String get seriesThumbnailsDescription => 'Pentru serialele TV, folosește ilustrația principală a serialului în locul miniaturii episodului.';
 
   @override
-  String get homeRowInfoOverlay =>
-      'Suprapunere cu informații pentru rândurile din ecranul principal';
+  String get homeRowInfoOverlay => 'Suprapunere cu informații pentru rândurile din ecranul principal';
 
   @override
-  String get showTitleMetadataOnHomeRows =>
-      'Afișează titlul și metadatele la navigarea prin rândurile din ecranul principal';
+  String get showTitleMetadataOnHomeRows => 'Afișează titlul și metadatele la navigarea prin rândurile din ecranul principal';
 
   @override
   String get clockDisplay => 'Afișarea ceasului';
@@ -3522,19 +3403,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get seasonalEffects => 'Efecte sezoniere';
 
   @override
-  String get seasonalEffectsDescription =>
-      'Efecte vizuale și decorațiuni de sezon';
+  String get seasonalEffectsDescription => 'Efecte vizuale și decorațiuni de sezon';
 
   @override
   String get loadingAnimation => 'Animație de încărcare';
 
   @override
-  String get loadingAnimationDescription =>
-      'Personalizează animațiile de încărcare folosite în BooPlayer';
+  String get loadingAnimationDescription => 'Personalizează animațiile de încărcare folosite în BooPlayer';
 
   @override
-  String get loadingAnimationConfiguration =>
-      'Configurarea animației de încărcare';
+  String get loadingAnimationConfiguration => 'Configurarea animației de încărcare';
 
   @override
   String get loadingAnimationImage => 'Imagine';
@@ -3666,19 +3544,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get seasonalFollower => 'Indicator de selecție';
 
   @override
-  String get seasonalFollowerDescription =>
-      'Un element festiv, precum planșeta de Halloween, urmărește ce selectezi pe Acasă';
+  String get seasonalFollowerDescription => 'Un element festiv, precum planșeta de Halloween, urmărește ce selectezi pe Acasă';
 
   @override
-  String get seasonalFollowerPointerDescription =>
-      'Un element festiv, precum planșeta de Halloween, înlocuiește cursorul mouse-ului în Acasă';
+  String get seasonalFollowerPointerDescription => 'Un element festiv, precum planșeta de Halloween, înlocuiește cursorul mouse-ului în Acasă';
 
   @override
   String get seasonalRow => 'Rând de sezon';
 
   @override
-  String get seasonalRowDescription =>
-      'Afișează un rând cu filme de sărbători din biblioteca ta, cu sugestii de pe Seerr atunci când sunt disponibile.';
+  String get seasonalRowDescription => 'Afișează un rând cu filme de sărbători din biblioteca ta, cu sugestii de pe Seerr atunci când sunt disponibile.';
 
   @override
   String get seasonalRowSubtitle => 'De sezon';
@@ -3702,15 +3577,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get seasonalRowHolidays => 'Sărbători';
 
   @override
-  String get seasonalRowHolidaysHint =>
-      'Debifează o sărbătoare pentru a-i ascunde rândul.';
+  String get seasonalRowHolidaysHint => 'Debifează o sărbătoare pentru a-i ascunde rândul.';
 
   @override
   String get seasonalRowAllYear => 'Afișează tot anul';
 
   @override
-  String get seasonalRowAllYearDescription =>
-      'Afișează un rând de sărbători și în afara datelor acestora, cu câte o sărbătoare bifată diferită în fiecare zi.';
+  String get seasonalRowAllYearDescription => 'Afișează un rând de sărbători și în afara datelor acestora, cu câte o sărbătoare bifată diferită în fiecare zi.';
 
   @override
   String get holidayNewYear => 'Anul Nou';
@@ -3740,8 +3613,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get themeMusic => 'Muzică tematică';
 
   @override
-  String get playThemeMusicOnDetailPages =>
-      'Redă muzică tematică în paginile de detalii';
+  String get playThemeMusicOnDetailPages => 'Redă muzică tematică în paginile de detalii';
 
   @override
   String get themeMusicVolume => 'Volumul muzicii tematice';
@@ -3752,19 +3624,16 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get themeMusicOnHomeRows =>
-      'Muzică tematică pe rândurile din ecranul principal';
+  String get themeMusicOnHomeRows => 'Muzică tematică pe rândurile din ecranul principal';
 
   @override
-  String get playWhenBrowsingHomeScreen =>
-      'Redă la navigarea pe ecranul principal';
+  String get playWhenBrowsingHomeScreen => 'Redă la navigarea pe ecranul principal';
 
   @override
   String get loopThemeMusic => 'Repetă muzica tematică';
 
   @override
-  String get loopThemeMusicSubtitle =>
-      'Repetă piesa în loc să o redea o singură dată';
+  String get loopThemeMusicSubtitle => 'Repetă piesa în loc să o redea o singură dată';
 
   @override
   String get detailsBackgroundBlur => 'Estomparea fundalului pentru detalii';
@@ -3793,8 +3662,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsScrollWheelAction => 'Rotița mouse-ului';
 
   @override
-  String get settingsScrollWheelActionDescription =>
-      'Alege ce se întâmplă când derulezi cu rotița mouse-ului peste videoclip în timpul redării.';
+  String get settingsScrollWheelActionDescription => 'Alege ce se întâmplă când derulezi cu rotița mouse-ului peste videoclip în timpul redării.';
 
   @override
   String get scrollWheelActionOff => 'Oprit';
@@ -3818,8 +3686,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get cropBlackBars => 'Decupează barele negre';
 
   @override
-  String get settingsCropBlackBarsDescription =>
-      'Detectează barele letterbox încorporate în video, le decupează, apoi umple ecranul.';
+  String get settingsCropBlackBarsDescription => 'Detectează barele letterbox încorporate în video, le decupează, apoi umple ecranul.';
 
   @override
   String get cropBlackBarsRecropInterval => 'Interval de redecupare';
@@ -3831,8 +3698,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get cropBlackBarsEverySecond => 'În fiecare secundă';
 
   @override
-  String get settingsCropBlackBarsIntervalDescription =>
-      'Urmărește schimbările raportului de aspect în timpul redării.';
+  String get settingsCropBlackBarsIntervalDescription => 'Urmărește schimbările raportului de aspect în timpul redării.';
 
   @override
   String get playerRecroppingBlackBars => 'Se decupează din nou benzile negre';
@@ -3844,8 +3710,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get playerNoBlackBarsFound => 'Nu s-au găsit benzi negre';
 
   @override
-  String get playerBlackBarsNotDetected =>
-      'Nu s-au putut detecta benzile negre. Încearcă din nou într-o scenă mai luminoasă';
+  String get playerBlackBarsNotDetected => 'Nu s-au putut detecta benzile negre. Încearcă din nou într-o scenă mai luminoasă';
 
   @override
   String get stretch => 'Întinde';
@@ -3872,8 +3737,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get trickPlay => 'Trick Play';
 
   @override
-  String get showPreviewThumbnailsWhenSeeking =>
-      'Afișează miniaturi de previzualizare la derulare';
+  String get showPreviewThumbnailsWhenSeeking => 'Afișează miniaturi de previzualizare la derulare';
 
   @override
   String get trickplayDisplayStyleSingle => 'Miniatură unică';
@@ -3885,8 +3749,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get trickplayModeFull => 'Ecran complet';
 
   @override
-  String get trickplaySettingsPreviewHint =>
-      'Trage cursorul pentru a previzualiza derularea';
+  String get trickplaySettingsPreviewHint => 'Trage cursorul pentru a previzualiza derularea';
 
   @override
   String get trickplayPreviewScale => 'Dimensiunea previzualizării';
@@ -3898,57 +3761,49 @@ class AppLocalizationsRo extends AppLocalizations {
   String get trickplayFollowScrubPosition => 'Urmărește poziția de derulare';
 
   @override
-  String get trickplayFollowScrubPositionSubtitle =>
-      'Previzualizarea alunecă de-a lungul barei de derulare în timp ce derulezi, în loc să rămână centrată';
+  String get trickplayFollowScrubPositionSubtitle => 'Previzualizarea alunecă de-a lungul barei de derulare în timp ce derulezi, în loc să rămână centrată';
 
   @override
   String get trickplayPauseWhileScrubbing => 'Pauză în timpul derulării';
 
   @override
-  String get trickplayPauseWhileScrubbingSubtitle =>
-      'Redarea se oprește cât derulezi și se reia când apeși redare. Dezactivează pentru a continua redarea și a sări direct la noul punct';
+  String get trickplayPauseWhileScrubbingSubtitle => 'Redarea se oprește cât derulezi și se reia când apeși redare. Dezactivează pentru a continua redarea și a sări direct la noul punct';
 
   @override
   String get showDescriptionOnPause => 'Afișează descrierea la pauză';
 
   @override
-  String get dimVideoShowOverview =>
-      'Întunecă videoclipul și afișează descrierea pe durata pauzei';
+  String get dimVideoShowOverview => 'Întunecă videoclipul și afișează descrierea pe durata pauzei';
 
   @override
   String get showChapterMarkers => 'Marcaje de capitol';
 
   @override
-  String get showChapterMarkersDescription =>
-      'Marchează pe bara de derulare unde începe fiecare capitol';
+  String get showChapterMarkersDescription => 'Marchează pe bara de derulare unde începe fiecare capitol';
 
   @override
   String get osdLockButton => 'Buton de blocare OSD';
 
   @override
-  String get osdLockButtonDescription =>
-      'Afișează un buton de blocare care blochează intrarea tactilă până la apăsare lungă';
+  String get osdLockButtonDescription => 'Afișează un buton de blocare care blochează intrarea tactilă până la apăsare lungă';
 
   @override
   String get playerSwipeGestures => 'Glisări pentru volum și luminozitate';
 
   @override
-  String get playerSwipeGesturesDescription =>
-      'Glisează în sus sau în jos pe player pentru a schimba luminozitatea în stânga și volumul în dreapta';
+  String get playerSwipeGesturesDescription => 'Glisează în sus sau în jos pe player pentru a schimba luminozitatea în stânga și volumul în dreapta';
 
   @override
   String get playerSwipeSeek => 'Glisare pentru derulare';
 
   @override
-  String get playerSwipeSeekDescription =>
-      'Glisează la stânga sau la dreapta în player pentru a derula înapoi sau înainte cât timp comenzile sunt ascunse';
+  String get playerSwipeSeekDescription => 'Glisează la stânga sau la dreapta în player pentru a derula înapoi sau înainte cât timp comenzile sunt ascunse';
 
   @override
   String get invertGestureIndicators => 'Inversare indicatori de gesturi';
 
   @override
-  String get invertGestureIndicatorsDescription =>
-      'Plasează indicatorii vizuali de luminozitate și volum pe aceeași parte a ecranului cu glisarea sau pe partea opusă';
+  String get invertGestureIndicatorsDescription => 'Plasează indicatorii vizuali de luminozitate și volum pe aceeași parte a ecranului cu glisarea sau pe partea opusă';
 
   @override
   String get gestureIndicatorSame => 'Aceeași parte';
@@ -3963,30 +3818,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get osdButtonsDescription => 'Alege ce butoane afișează playerul';
 
   @override
-  String get osdButtonsSectionDescription =>
-      'Comenzile de redare sunt afișate întotdeauna. Tot ce urmează depinde de tine, iar fiecare tip de dispozitiv își păstrează propria listă.';
+  String get osdButtonsSectionDescription => 'Comenzile de redare sunt afișate întotdeauna. Tot ce urmează depinde de tine, iar fiecare tip de dispozitiv își păstrează propria listă.';
 
   @override
   String get detailButtons => 'Butoane de acțiune';
 
   @override
-  String get detailButtonsDescription =>
-      'Alege ce butoane afișează ecranul de detalii';
+  String get detailButtonsDescription => 'Alege ce butoane afișează ecranul de detalii';
 
   @override
-  String get detailButtonsSectionDescription =>
-      'Butonul Redare este întotdeauna primul, iar butoanele blocate sunt afișate întotdeauna. Restul depinde de tine, iar fiecare tip de dispozitiv își păstrează propria listă.';
+  String get detailButtonsSectionDescription => 'Butonul Redare este întotdeauna primul, iar butoanele blocate sunt afișate întotdeauna. Restul depinde de tine, iar fiecare tip de dispozitiv își păstrează propria listă.';
 
   @override
   String get actionButtonsOnScreen => 'Butoane de acțiune pe ecran';
 
   @override
-  String get actionButtonsOnScreenDescription =>
-      'Personalizează câte butoane de acțiune apar înainte de a fi grupate în meniul Mai multe acțiuni.';
+  String get actionButtonsOnScreenDescription => 'Personalizează câte butoane de acțiune apar înainte de a fi grupate în meniul Mai multe acțiuni.';
 
   @override
-  String get actionButtonsOnScreenCappedDescription =>
-      'Stage afișează cel mult 5 butoane, Quick Look 6, iar Frost 5 sau 6, în funcție de ecran. Restul sunt sub „Mai multe”.';
+  String get actionButtonsOnScreenCappedDescription => 'Stage afișează cel mult 5 butoane, Quick Look 6, iar Frost 5 sau 6, în funcție de ecran. Restul sunt sub „Mai multe”.';
 
   @override
   String get actionButtonsOnScreenAuto => 'Automat (implicit temei)';
@@ -4001,12 +3851,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get detailMetadata => 'Rândul de metadate';
 
   @override
-  String get detailMetadataDescription =>
-      'Alege și reordonează metadatele afișate pe ecranul de detalii';
+  String get detailMetadataDescription => 'Alege și reordonează metadatele afișate pe ecranul de detalii';
 
   @override
-  String get detailMetadataSectionDescription =>
-      'Activează sau dezactivează elementele de metadate și stabilește ordinea în care apar pe ecranul de detalii. Fiecare tip de dispozitiv își păstrează propria listă.';
+  String get detailMetadataSectionDescription => 'Activează sau dezactivează elementele de metadate și stabilește ordinea în care apar pe ecranul de detalii. Fiecare tip de dispozitiv își păstrează propria listă.';
 
   @override
   String get detailMetadataYear => 'Anul lansării';
@@ -4021,8 +3869,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get detailMetadataStatus => 'Starea serialului';
 
   @override
-  String get detailMetadataStatusSubtitle =>
-      'Arată dacă serialul continuă, s-a încheiat sau revine';
+  String get detailMetadataStatusSubtitle => 'Arată dacă serialul continuă, s-a încheiat sau revine';
 
   @override
   String get detailMetadataGenres => 'Genuri';
@@ -4031,26 +3878,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String get detailMetadataSeerrAvailability => 'Disponibilitate Seerr';
 
   @override
-  String get detailMetadataSeerrAvailabilitySubtitle =>
-      'Arată starea cererii și a disponibilității media din Seerr';
+  String get detailMetadataSeerrAvailabilitySubtitle => 'Arată starea cererii și a disponibilității media din Seerr';
 
   @override
   String get detailMetadataUpcomingEpisodeDate => 'Episoade viitoare';
 
   @override
-  String get detailMetadataUpcomingEpisodeDateSubtitle =>
-      'Folosește Sonarr și TMDB pentru a arăta datele viitoarelor lansări';
+  String get detailMetadataUpcomingEpisodeDateSubtitle => 'Folosește Sonarr și TMDB pentru a arăta datele viitoarelor lansări';
 
   @override
   String get detailSections => 'Secțiuni';
 
   @override
-  String get detailSectionsDescription =>
-      'Alege ce secțiuni ale ecranului Detalii să fie afișate';
+  String get detailSectionsDescription => 'Alege ce secțiuni ale ecranului Detalii să fie afișate';
 
   @override
-  String get detailSectionsScreenDescription =>
-      'Apar doar secțiunile pe care stilul actual al ecranului de detalii le poate afișa. Dacă ascunzi o secțiune, va fi ascunsă în fiecare stil care o include.';
+  String get detailSectionsScreenDescription => 'Apar doar secțiunile pe care stilul actual al ecranului de detalii le poate afișa. Dacă ascunzi o secțiune, va fi ascunsă în fiecare stil care o include.';
 
   @override
   String get detailSectionGroupHeader => 'Antet';
@@ -4071,8 +3914,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get detailSectionLogo => 'Logo';
 
   @override
-  String get detailSectionLogoSubtitle =>
-      'Afișează titlul ca text când este dezactivat';
+  String get detailSectionLogoSubtitle => 'Afișează titlul ca text când este dezactivat';
 
   @override
   String get detailSectionTagline => 'Slogan';
@@ -4114,8 +3956,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get detailSectionMoreLikeThis => 'Mai multe similare';
 
   @override
-  String get detailSectionMoreLikeThisSubtitle =>
-      'Inclusiv albume și artiști similari';
+  String get detailSectionMoreLikeThisSubtitle => 'Inclusiv albume și artiști similari';
 
   @override
   String get detailSectionMoreEpisodes => 'Mai multe episoade';
@@ -4127,8 +3968,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get detailSectionMediaInfo => 'Informații media';
 
   @override
-  String get detailSectionMediaInfoSubtitle =>
-      'Fișier, fluxuri și verificare redare directă';
+  String get detailSectionMediaInfoSubtitle => 'Fișier, fluxuri și verificare redare directă';
 
   @override
   String get detailSectionSeerrGenresTags => 'Genuri și etichete';
@@ -4173,8 +4013,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get detailSectionPersonLinksSubtitle => 'IMDb, TMDB și rețele sociale';
 
   @override
-  String get detailSectionMinimalistFallbackSubtitle =>
-      'Afișat pe paginile pe care Minimalist le lasă stilului Spotlight';
+  String get detailSectionMinimalistFallbackSubtitle => 'Afișat pe paginile pe care Minimalist le lasă stilului Spotlight';
 
   @override
   String get detailSectionGuestAppearances => 'Apariții ca invitat';
@@ -4246,40 +4085,31 @@ class AppLocalizationsRo extends AppLocalizations {
   String get upcomingCalendars => 'Calendare cu lansări viitoare';
 
   @override
-  String get upcomingCalendarsDescription =>
-      'Alege ce afișează rândurile Radarr și Sonarr.';
+  String get upcomingCalendarsDescription => 'Alege ce afișează rândurile Radarr și Sonarr.';
 
   @override
-  String get radarrCalendarShowCinema =>
-      'Afișează lansările viitoare în cinematografe';
+  String get radarrCalendarShowCinema => 'Afișează lansările viitoare în cinematografe';
 
   @override
-  String get radarrCalendarShowDigital =>
-      'Afișează lansările viitoare în format digital';
+  String get radarrCalendarShowDigital => 'Afișează lansările viitoare în format digital';
 
   @override
-  String get radarrCalendarShowPhysical =>
-      'Afișează lansările viitoare pe suport fizic';
+  String get radarrCalendarShowPhysical => 'Afișează lansările viitoare pe suport fizic';
 
   @override
-  String get calendarShowReleaseDate =>
-      'Afișează data lansării pe ecranul Acasă';
+  String get calendarShowReleaseDate => 'Afișează data lansării pe ecranul Acasă';
 
   @override
-  String get radarrCalendarHideDownloaded =>
-      'Ascunde filmele aflate deja pe server';
+  String get radarrCalendarHideDownloaded => 'Ascunde filmele aflate deja pe server';
 
   @override
-  String get sonarrCalendarShowEpisodeInfo =>
-      'Afișează informațiile despre episod';
+  String get sonarrCalendarShowEpisodeInfo => 'Afișează informațiile despre episod';
 
   @override
-  String get sonarrCalendarHideDownloaded =>
-      'Ascunde episoadele aflate deja pe server';
+  String get sonarrCalendarHideDownloaded => 'Ascunde episoadele aflate deja pe server';
 
   @override
-  String get mergeRadarrSonarrCalendars =>
-      'Combină calendarele Sonarr și Radarr';
+  String get mergeRadarrSonarrCalendars => 'Combină calendarele Sonarr și Radarr';
 
   @override
   String get moveUp => 'Mută în sus';
@@ -4288,12 +4118,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get moveDown => 'Mută în jos';
 
   @override
-  String get buttonOrderHint =>
-      'Folosește săgețile pentru a schimba ordinea. Pe telecomandă, stânga și dreapta mută butonul evidențiat. Dezactivarea unui buton îl mută sub celelalte.';
+  String get buttonOrderHint => 'Folosește săgețile pentru a schimba ordinea. Pe telecomandă, stânga și dreapta mută butonul evidențiat. Dezactivarea unui buton îl mută sub celelalte.';
 
   @override
-  String get buttonShownInSyncPlayGroup =>
-      'Apare doar când ești într-o vizionare în grup';
+  String get buttonShownInSyncPlayGroup => 'Apare doar când ești într-o vizionare în grup';
 
   @override
   String get orientationLock => 'Blocare orientare';
@@ -4317,15 +4145,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get preferDefaultAudioTrack => 'Preferă pista audio implicită';
 
   @override
-  String get preferFileDefaultAudioTrackDescription =>
-      'Alege pista marcată ca implicită în fișier înainte de potrivirea limbilor.';
+  String get preferFileDefaultAudioTrackDescription => 'Alege pista marcată ca implicită în fișier înainte de potrivirea limbilor.';
 
   @override
   String get preferAudioDescription => 'Preferă pistele cu descriere audio';
 
   @override
-  String get preferAudioDescriptionDescription =>
-      'Preferă pistele cu descriere audio în locul celor normale.';
+  String get preferAudioDescriptionDescription => 'Preferă pistele cu descriere audio în locul celor normale.';
 
   @override
   String get autoServerDefault => 'Auto (implicit server)';
@@ -4394,26 +4220,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String get trueHdSupport => 'Suport TrueHD';
 
   @override
-  String get enableDtsPassthrough =>
-      'Transmite audio DTS în flux de biți doar către AVR; necesită suport din partea receiverului și o piesă sursă DTS';
+  String get enableDtsPassthrough => 'Transmite audio DTS în flux de biți doar către AVR; necesită suport din partea receiverului și o piesă sursă DTS';
 
   @override
   String get settingsAudioFallbackCodec => 'Codec audio de rezervă';
 
   @override
-  String get settingsAudioFallbackCodecDescription =>
-      'Selectează formatul țintă pentru transcodarea sunetului multicanal când fluxul sursă nu poate fi redat direct sau transmis direct (passthrough).';
+  String get settingsAudioFallbackCodecDescription => 'Selectează formatul țintă pentru transcodarea sunetului multicanal când fluxul sursă nu poate fi redat direct sau transmis direct (passthrough).';
 
   @override
   String get transcodeAudioCodecs => 'Codecuri audio de transcodat';
 
   @override
-  String get transcodeAudioCodecsDescription =>
-      'Serverul convertește conținutul audio aflat în aceste formate în loc să îl transmită ca atare.';
+  String get transcodeAudioCodecsDescription => 'Serverul convertește conținutul audio aflat în aceste formate în loc să îl transmită ca atare.';
 
   @override
-  String get settingsAudioFallbackCodecAuto =>
-      'Detectare automată\n(Recomandat)';
+  String get settingsAudioFallbackCodecAuto => 'Detectare automată\n(Recomandat)';
 
   @override
   String get settingsAudioFallbackCodecAac => 'AAC\n(Implicit)';
@@ -4437,12 +4259,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsMaxAudioChannels => 'Număr maxim de canale audio';
 
   @override
-  String get settingsMaxAudioChannelsDescription =>
-      'Configurează numărul maxim de canale al sistemului tău audio. Fluxurile multicanal care depășesc această limită vor fi reduse (downmix) sau transcodate.';
+  String get settingsMaxAudioChannelsDescription => 'Configurează numărul maxim de canale al sistemului tău audio. Fluxurile multicanal care depășesc această limită vor fi reduse (downmix) sau transcodate.';
 
   @override
-  String get settingsMaxAudioChannelsAuto =>
-      'Detectare automată\n(Implicit hardware)';
+  String get settingsMaxAudioChannelsAuto => 'Detectare automată\n(Implicit hardware)';
 
   @override
   String get settingsMaxAudioChannelsMono => '1.0 Mono';
@@ -4469,16 +4289,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsMaxAudioChannels7_1 => '7.1 Surround';
 
   @override
-  String get settingsAudioPassthroughAdvanced =>
-      'Transmitere directă (avansat)';
+  String get settingsAudioPassthroughAdvanced => 'Transmitere directă (avansat)';
 
   @override
-  String get settingsAudioCodecPassthrough =>
-      'Transmitere directă a codecurilor';
+  String get settingsAudioCodecPassthrough => 'Transmitere directă a codecurilor';
 
   @override
-  String get settingsAudioCodecPassthroughDescription =>
-      'Activează doar formatele acceptate de AVR sau de ieșirea HDMI.';
+  String get settingsAudioCodecPassthroughDescription => 'Activează doar formatele acceptate de AVR sau de ieșirea HDMI.';
 
   @override
   String get settingsAudioEac3Passthrough => 'EAC3 Passthrough';
@@ -4493,112 +4310,88 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsAudioPassthroughMode => 'Transmitere directă audio';
 
   @override
-  String get settingsAudioPassthroughModeDescription =>
-      'Modul în care sunetul surround comprimat ajunge la televizor sau la receiver.';
+  String get settingsAudioPassthroughModeDescription => 'Modul în care sunetul surround comprimat ajunge la televizor sau la receiver.';
 
   @override
   String get settingsAudioDelayDecoded => 'Decalaj audio (decodat)';
 
   @override
-  String get settingsAudioDelayDecodedDescription =>
-      'Se aplică fiecărui fișier video când acest dispozitiv decodează sunetul. Valorile negative redau sunetul mai devreme.';
+  String get settingsAudioDelayDecodedDescription => 'Se aplică fiecărui fișier video când acest dispozitiv decodează sunetul. Valorile negative redau sunetul mai devreme.';
 
   @override
-  String get settingsAudioDelayPassthrough =>
-      'Decalaj audio (transmitere directă)';
+  String get settingsAudioDelayPassthrough => 'Decalaj audio (transmitere directă)';
 
   @override
-  String get settingsAudioDelayPassthroughDescription =>
-      'Se aplică fiecărui fișier video când sunetul este transmis direct către TV sau receiver. Valorile negative redau sunetul mai devreme.';
+  String get settingsAudioDelayPassthroughDescription => 'Se aplică fiecărui fișier video când sunetul este transmis direct către TV sau receiver. Valorile negative redau sunetul mai devreme.';
 
   @override
-  String get settingsAudioPassthroughModeDisabled =>
-      'Dezactivat (decodare mereu pe acest dispozitiv)';
+  String get settingsAudioPassthroughModeDisabled => 'Dezactivat (decodare mereu pe acest dispozitiv)';
 
   @override
-  String get settingsAudioPassthroughModeAuto =>
-      'Automat (în funcție de suportul detectat al dispozitivului)';
+  String get settingsAudioPassthroughModeAuto => 'Automat (în funcție de suportul detectat al dispozitivului)';
 
   @override
-  String get settingsAudioPassthroughModeManual =>
-      'Manual (alege formatele de mai jos)';
+  String get settingsAudioPassthroughModeManual => 'Manual (alege formatele de mai jos)';
 
   @override
-  String get settingsAudioPassthroughSystemNote =>
-      'Dispozitivul tău Apple decide singur ce semnal audio ajunge nealterat la receiver. DTS și TrueHD sunt întotdeauna decodate mai întâi pe dispozitiv.';
+  String get settingsAudioPassthroughSystemNote => 'Dispozitivul tău Apple decide singur ce semnal audio ajunge nealterat la receiver. DTS și TrueHD sunt întotdeauna decodate mai întâi pe dispozitiv.';
 
   @override
   String get settingsAudioPassthroughOutput => 'Ieșire cu transmitere directă';
 
   @override
-  String get settingsAudioPassthroughOutputDescription =>
-      'Cine împachetează fluxurile de biți pentru legătura HDMI. Încearcă împachetatorul aplicației dacă transmiterea directă nu are sunet sau este defectuoasă pe acest dispozitiv.';
+  String get settingsAudioPassthroughOutputDescription => 'Cine împachetează fluxurile de biți pentru legătura HDMI. Încearcă împachetatorul aplicației dacă transmiterea directă nu are sunet sau este defectuoasă pe acest dispozitiv.';
 
   @override
-  String get settingsAudioPassthroughOutputPlatform =>
-      'Automat, împachetator de sistem (AudioTrack RAW)';
+  String get settingsAudioPassthroughOutputPlatform => 'Automat, împachetator de sistem (AudioTrack RAW)';
 
   @override
-  String get settingsAudioPassthroughOutputIec =>
-      'Împachetator al aplicației (AudioTrack IEC)';
+  String get settingsAudioPassthroughOutputIec => 'Împachetator al aplicației (AudioTrack IEC)';
 
   @override
   String get settingsAudioPassthroughOutputIecLabel => 'Aplicație (IEC)';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHd =>
-      'Împachetare din aplicație doar pentru TrueHD';
+  String get settingsAudioPassthroughOutputIecTrueHd => 'Împachetare din aplicație doar pentru TrueHD';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdLabel =>
-      'Aplicație (doar TrueHD)';
+  String get settingsAudioPassthroughOutputIecTrueHdLabel => 'Aplicație (doar TrueHD)';
 
   @override
-  String get settingsAudioPassthroughOutputPlatformHint =>
-      'Funcționează cu majoritatea televizoarelor și receiverelor. Începe cu această opțiune.';
+  String get settingsAudioPassthroughOutputPlatformHint => 'Funcționează cu majoritatea televizoarelor și receiverelor. Începe cu această opțiune.';
 
   @override
-  String get settingsAudioPassthroughOutputIecHint =>
-      'Încearcă această opțiune dacă transmiterea directă nu are sunet sau are întreruperi cu modul Automat.';
+  String get settingsAudioPassthroughOutputIecHint => 'Încearcă această opțiune dacă transmiterea directă nu are sunet sau are întreruperi cu modul Automat.';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdHint =>
-      'Încearcă această opțiune dacă TrueHD se redă fără Atmos cu modul Automat, dar alte formate nu pornesc cu împachetarea din aplicație.';
+  String get settingsAudioPassthroughOutputIecTrueHdHint => 'Încearcă această opțiune dacă TrueHD se redă fără Atmos cu modul Automat, dar alte formate nu pornesc cu împachetarea din aplicație.';
 
   @override
-  String get settingsAudioPassthroughFallback =>
-      'Decodare la transmitere directă fără sunet';
+  String get settingsAudioPassthroughFallback => 'Decodare la transmitere directă fără sunet';
 
   @override
-  String get settingsAudioPassthroughFallbackDescription =>
-      'Dacă ieșirea nu poate reda o pistă prin transmitere directă și rămâne fără sunet, decodeaz-o pe acest dispozitiv.';
+  String get settingsAudioPassthroughFallbackDescription => 'Dacă ieșirea nu poate reda o pistă prin transmitere directă și rămâne fără sunet, decodeaz-o pe acest dispozitiv.';
 
   @override
-  String get settingsDownmixToStereoDescription =>
-      'Mixează tot sunetul decodat în două canale.';
+  String get settingsDownmixToStereoDescription => 'Mixează tot sunetul decodat în două canale.';
 
   @override
-  String get settingsAudioEac3IncludesAtmos =>
-      'Transmite în flux de biți E-AC-3, inclusiv Dolby Atmos (JOC).';
+  String get settingsAudioEac3IncludesAtmos => 'Transmite în flux de biți E-AC-3, inclusiv Dolby Atmos (JOC).';
 
   @override
-  String get settingsAudioDtsHdIncludesDtsX =>
-      'Transmite în flux de biți DTS-HD, inclusiv DTS:X.';
+  String get settingsAudioDtsHdIncludesDtsX => 'Transmite în flux de biți DTS-HD, inclusiv DTS:X.';
 
   @override
-  String get settingsAudioTrueHdIncludesAtmos =>
-      'Transmite în flux de biți TrueHD, inclusiv Dolby Atmos.';
+  String get settingsAudioTrueHdIncludesAtmos => 'Transmite în flux de biți TrueHD, inclusiv Dolby Atmos.';
 
   @override
   String get settingsAudioTrueHdPassthrough => 'TrueHD Passthrough';
 
   @override
-  String get settingsDetectedAudioCapabilities =>
-      'Capabilități audio detectate';
+  String get settingsDetectedAudioCapabilities => 'Capabilități audio detectate';
 
   @override
-  String get settingsDetectedAudioCapabilitiesUnavailable =>
-      'Încă nu este disponibil un instantaneu al capabilităților la rulare.';
+  String get settingsDetectedAudioCapabilitiesUnavailable => 'Încă nu este disponibil un instantaneu al capabilităților la rulare.';
 
   @override
   String get settingsAudioRouteLabel => 'Traseu';
@@ -4648,22 +4441,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get enableCustomMpvConf => 'Activează mpv.conf personalizat';
 
   @override
-  String get applyMpvConfBeforePlayback =>
-      'Aplică un mpv.conf specificat de utilizator înainte de începerea redării';
+  String get applyMpvConfBeforePlayback => 'Aplică un mpv.conf specificat de utilizator înainte de începerea redării';
 
   @override
   String get unsafeAdvancedMpvOptions => 'Opțiuni avansate mpv nesigure';
 
   @override
-  String get unsafeMpvOptionsDescription =>
-      'Permite un set mai larg de opțiuni mpv. Poate afecta redarea.';
+  String get unsafeMpvOptionsDescription => 'Permite un set mai larg de opțiuni mpv. Poate afecta redarea.';
 
   @override
   String get hardwareDecoding => 'Decodare hardware';
 
   @override
-  String get hardwareDecodingSubtitle =>
-      'Poate îmbunătăți performanța, dar poate cauza probleme de redare pe unele dispozitive.';
+  String get hardwareDecodingSubtitle => 'Poate îmbunătăți performanța, dar poate cauza probleme de redare pe unele dispozitive.';
 
   @override
   String get nextUpAndQueuing => 'Următorul episod și coada';
@@ -4689,8 +4479,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get mediaQueuing => 'Coada media';
 
   @override
-  String get autoQueueNextEpisodes =>
-      'Pune automat în coadă episoadele următoare';
+  String get autoQueueNextEpisodes => 'Pune automat în coadă episoadele următoare';
 
   @override
   String get stillWatchingPrompt => 'Solicitarea „Încă vizionezi?”';
@@ -4731,8 +4520,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get customMpvConfPath => 'Calea personalizată mpv.conf';
 
   @override
-  String get notSetMpvConf =>
-      'Nesetat. BooPlayer va încerca un mpv.conf implicit în folderele aplicației/datelor.';
+  String get notSetMpvConf => 'Nesetat. BooPlayer va încerca un mpv.conf implicit în folderele aplicației/datelor.';
 
   @override
   String get selectMpvConf => 'Selectează mpv.conf';
@@ -4741,34 +4529,28 @@ class AppLocalizationsRo extends AppLocalizations {
   String get pathToMpvConf => '/path/to/mpv.conf';
 
   @override
-  String get subtitleStyleDescription =>
-      'Setările de stil (dimensiune, culoare, decalaj) se aplică subtitrărilor bazate pe text (SRT, VTT, TTML). Subtitrările ASS/SSA folosesc propriul stil încorporat, cu excepția cazului în care „Redare directă ASS/SSA” este dezactivată. Subtitrările bitmap (PGS, DVB, VobSub) nu pot fi restilizate.';
+  String get subtitleStyleDescription => 'Setările de stil (dimensiune, culoare, decalaj) se aplică subtitrărilor bazate pe text (SRT, VTT, TTML). Subtitrările ASS/SSA folosesc propriul stil încorporat, cu excepția cazului în care „Redare directă ASS/SSA” este dezactivată. Subtitrările bitmap (PGS, DVB, VobSub) nu pot fi restilizate.';
 
   @override
   String get defaultSubtitleLanguage => 'Limba implicită a subtitrărilor';
 
   @override
-  String get subtitleDownloadLanguages =>
-      'Limbi pentru descărcarea subtitrărilor';
+  String get subtitleDownloadLanguages => 'Limbi pentru descărcarea subtitrărilor';
 
   @override
-  String get subtitleDownloadLanguagesDescription =>
-      'Limbile căutate la descărcarea subtitrărilor, cel mult 5. Modul Automat caută o singură limbă, aleasă pe baza limbii implicite de subtitrare sau a fișierului video.';
+  String get subtitleDownloadLanguagesDescription => 'Limbile căutate la descărcarea subtitrărilor, cel mult 5. Modul Automat caută o singură limbă, aleasă pe baza limbii implicite de subtitrare sau a fișierului video.';
 
   @override
-  String get preferredSecondarySubtitleLanguage =>
-      'Limba preferată pentru subtitrarea secundară';
+  String get preferredSecondarySubtitleLanguage => 'Limba preferată pentru subtitrarea secundară';
 
   @override
-  String get secondarySubtitlesEnabledSubtitle =>
-      'Afișează simultan o a doua pistă de subtitrare. Meniul de subtitrări îți va cere apoi să alegi mai întâi pista principală sau pe cea secundară';
+  String get secondarySubtitlesEnabledSubtitle => 'Afișează simultan o a doua pistă de subtitrare. Meniul de subtitrări îți va cere apoi să alegi mai întâi pista principală sau pe cea secundară';
 
   @override
   String get defaultToNoSubtitles => 'Implicit fără subtitrări';
 
   @override
-  String get turnOffSubtitlesByDefault =>
-      'Dezactivează subtitrările în mod implicit';
+  String get turnOffSubtitlesByDefault => 'Dezactivează subtitrările în mod implicit';
 
   @override
   String get subtitleSize => 'Dimensiunea subtitrărilor';
@@ -4808,8 +4590,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get subtitleCustomization => 'Personalizarea subtitrărilor';
 
   @override
-  String get subtitleCustomizationDescription =>
-      'Personalizează aspectul subtitrărilor';
+  String get subtitleCustomizationDescription => 'Personalizează aspectul subtitrărilor';
 
   @override
   String get subtitleMode => 'Mod subtitrări';
@@ -4827,24 +4608,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get subtitleModeForced => 'Forțate';
 
   @override
-  String get subtitleModeFlaggedDescription =>
-      'Redă pistele marcate intern în metadatele fișierului media drept „implicite” sau „forțate”.';
+  String get subtitleModeFlaggedDescription => 'Redă pistele marcate intern în metadatele fișierului media drept „implicite” sau „forțate”.';
 
   @override
-  String get subtitleModeAlwaysDescription =>
-      'Încarcă și afișează automat subtitrările de fiecare dată când începe un videoclip.';
+  String get subtitleModeAlwaysDescription => 'Încarcă și afișează automat subtitrările de fiecare dată când începe un videoclip.';
 
   @override
-  String get subtitleModeForeignDescription =>
-      'Activează automat subtitrările dacă pista audio implicită este într-o limbă străină.';
+  String get subtitleModeForeignDescription => 'Activează automat subtitrările dacă pista audio implicită este într-o limbă străină.';
 
   @override
-  String get subtitleModeForcedDescription =>
-      'Încarcă doar subtitrările marcate explicit cu indicatorul de metadate „forțat”.';
+  String get subtitleModeForcedDescription => 'Încarcă doar subtitrările marcate explicit cu indicatorul de metadate „forțat”.';
 
   @override
-  String get subtitleModeNoneDescription =>
-      'Dezactivează complet încărcarea automată a subtitrărilor.';
+  String get subtitleModeNoneDescription => 'Dezactivează complet încărcarea automată a subtitrărilor.';
 
   @override
   String get fallbackSubtitleLanguage => 'Limbă de rezervă pentru subtitrări';
@@ -4950,8 +4726,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get resetGlobalProfileDescription =>
-      'Aceasta șterge toate profilurile salvate de pe server și readuce toate setările sincronizate de pe acest dispozitiv la valorile implicite.';
+  String get resetGlobalProfileDescription => 'Aceasta șterge toate profilurile salvate de pe server și readuce toate setările sincronizate de pe acest dispozitiv la valorile implicite.';
 
   @override
   String profileReset(String profile) {
@@ -4962,12 +4737,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get resetRatingsTitle => 'Resetezi evaluările?';
 
   @override
-  String get resetRatingsDescription =>
-      'Aceasta readuce toate setările evaluărilor la valorile implicite, inclusiv sursele afișate și ordinea în care apar.';
+  String get resetRatingsDescription => 'Aceasta readuce toate setările evaluărilor la valorile implicite, inclusiv sursele afișate și ordinea în care apar.';
 
   @override
-  String get ratingsReset =>
-      'Evaluările au fost resetate la valorile implicite.';
+  String get ratingsReset => 'Evaluările au fost resetate la valorile implicite.';
 
   @override
   String failedToResetProfile(String profile) {
@@ -4978,8 +4751,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get profileSyncHidden => 'Sincronizarea profilului este ascunsă';
 
   @override
-  String get enablePluginSyncDescription =>
-      'Activează Sincronizarea pluginului de server în setările pluginului pentru a afișa aici comenzile profilului.';
+  String get enablePluginSyncDescription => 'Activează Sincronizarea pluginului de server în setările pluginului pentru a afișa aici comenzile profilului.';
 
   @override
   String get quality => 'Calitate';
@@ -4997,15 +4769,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get tvOfflineDownloads => 'Activează descărcările offline';
 
   @override
-  String get tvOfflineDownloadsSubtitle =>
-      'Arată acțiunile de descărcare în paginile elementelor';
+  String get tvOfflineDownloadsSubtitle => 'Arată acțiunile de descărcare în paginile elementelor';
 
   @override
   String get reportDownloadsActivity => 'Afișează descărcările pe server';
 
   @override
-  String get reportDownloadsActivitySubtitle =>
-      'Permite administratorului serverului să vadă descărcările tale transcodate în panoul de control';
+  String get reportDownloadsActivitySubtitle => 'Permite administratorului serverului să vadă descărcările tale transcodate în panoul de control';
 
   @override
   String get onlyDownloadOnWifi => 'Descarcă doar când ești conectat la WiFi';
@@ -5032,15 +4802,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get sdCard => 'Card SD';
 
   @override
-  String get downloadLocationLimitedByAndroid =>
-      'Android permite aplicației BooPlayer să scrie doar în folderele proprii, iar acest dispozitiv nu are stocare detașabilă. Activează mai sus „Salvează în folderul Descărcări” pentru a păstra descărcările într-un loc accesibil și altor aplicații.';
+  String get downloadLocationLimitedByAndroid => 'Android permite aplicației BooPlayer să scrie doar în folderele proprii, iar acest dispozitiv nu are stocare detașabilă. Activează mai sus „Salvează în folderul Descărcări” pentru a păstra descărcările într-un loc accesibil și altor aplicații.';
 
   @override
   String get saveToDownloadsFolder => 'Salvează în folderul Descărcări';
 
   @override
-  String get downloadsVisibleToOtherApps =>
-      'Descărcări/Moonfin — vizibil pentru alte aplicații';
+  String get downloadsVisibleToOtherApps => 'Descărcări/Moonfin — vizibil pentru alte aplicații';
 
   @override
   String get dangerZone => 'Zonă periculoasă';
@@ -5055,33 +4823,28 @@ class AppLocalizationsRo extends AppLocalizations {
   String get changeDownloadLocation => 'Schimbă locația descărcărilor';
 
   @override
-  String get changeDownloadLocationDescription =>
-      'Descărcările noi vor fi salvate în folderul selectat. Descărcările existente rămân în locația lor actuală și pot fi gestionate din setările de stocare.';
+  String get changeDownloadLocationDescription => 'Descărcările noi vor fi salvate în folderul selectat. Descărcările existente rămân în locația lor actuală și pot fi gestionate din setările de stocare.';
 
   @override
   String get confirm => 'Confirmă';
 
   @override
-  String get cannotWriteToFolder =>
-      'Nu se poate scrie în folderul selectat. Alege altă locație sau acordă permisiuni de stocare.';
+  String get cannotWriteToFolder => 'Nu se poate scrie în folderul selectat. Alege altă locație sau acordă permisiuni de stocare.';
 
   @override
   String get saveToDownloadsFolderQuestion => 'Salvezi în folderul Descărcări?';
 
   @override
-  String get saveToDownloadsFolderDescription =>
-      'Fișierele media descărcate vor fi salvate în Descărcări/Moonfin pe dispozitivul tău. Aceste fișiere vor fi vizibile pentru alte aplicații, precum galeria sau playerul muzical.\n\nDescărcările existente rămân în locația lor actuală.';
+  String get saveToDownloadsFolderDescription => 'Fișierele media descărcate vor fi salvate în Descărcări/Moonfin pe dispozitivul tău. Aceste fișiere vor fi vizibile pentru alte aplicații, precum galeria sau playerul muzical.\n\nDescărcările existente rămân în locația lor actuală.';
 
   @override
-  String get transcodingTimeRemainingUnavailable =>
-      'Transcodare: timpul rămas nu este disponibil';
+  String get transcodingTimeRemainingUnavailable => 'Transcodare: timpul rămas nu este disponibil';
 
   @override
   String get enable => 'Activează';
 
   @override
-  String get clearAllDownloadsWarning =>
-      'Aceasta va șterge toate fișierele media descărcate și nu poate fi anulată.';
+  String get clearAllDownloadsWarning => 'Aceasta va șterge toate fișierele media descărcate și nu poate fi anulată.';
 
   @override
   String get clearAll => 'Șterge tot';
@@ -5111,19 +4874,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get showDownloadsButton => 'Arată butonul Descărcări';
 
   @override
-  String get showLibrariesInButton =>
-      'Afișează bibliotecile în bara de instrumente';
+  String get showLibrariesInButton => 'Afișează bibliotecile în bara de instrumente';
 
   @override
   String get showLibrariesIndividually => 'Afișează bibliotecile individual';
 
   @override
-  String get showLibrariesIndividuallySubtitle =>
-      'Afișează fiecare bibliotecă ca buton separat în bara de navigare, în locul meniului Biblioteci';
+  String get showLibrariesIndividuallySubtitle => 'Afișează fiecare bibliotecă ca buton separat în bara de navigare, în locul meniului Biblioteci';
 
   @override
-  String get navbarAlwaysExpanded =>
-      'Afișează mereu etichetele barei de navigare';
+  String get navbarAlwaysExpanded => 'Afișează mereu etichetele barei de navigare';
 
   @override
   String get showSeerrButton => 'Afișează butonul Seerr';
@@ -5189,22 +4949,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get overridePerLibrarySettings => 'Ignoră setările per bibliotecă';
 
   @override
-  String get applyImageTypeToAllLibraries =>
-      'Aplică tipul de imagine tuturor bibliotecilor';
+  String get applyImageTypeToAllLibraries => 'Aplică tipul de imagine tuturor bibliotecilor';
 
   @override
   String get multiServerLibraries => 'Biblioteci de pe mai multe servere';
 
   @override
-  String get showLibrariesFromAllServers =>
-      'Afișează bibliotecile de pe toate serverele conectate';
+  String get showLibrariesFromAllServers => 'Afișează bibliotecile de pe toate serverele conectate';
 
   @override
   String get mergeLibrariesByType => 'Combină bibliotecile de filme și seriale';
 
   @override
-  String get mergeLibrariesByTypeDescription =>
-      'Când bibliotecile multi-server sunt activate, afișează o bibliotecă Filme și o bibliotecă Seriale pentru toate serverele. Un titlu disponibil pe mai multe servere este listat o singură dată.';
+  String get mergeLibrariesByTypeDescription => 'Când bibliotecile multi-server sunt activate, afișează o bibliotecă Filme și o bibliotecă Seriale pentru toate serverele. Un titlu disponibil pe mai multe servere este listat o singură dată.';
 
   @override
   String mergedServerCount(int count) {
@@ -5230,15 +4987,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get hideWatchedInRecentRows => 'Ascunde vizionate';
 
   @override
-  String get hideWatchedInRecentRowsDescription =>
-      'Ascunde conținutul vizionat din rândurile Adăugate recent și Lansate recent de pe Acasă.';
+  String get hideWatchedInRecentRowsDescription => 'Ascunde conținutul vizionat din rândurile Adăugate recent și Lansate recent de pe Acasă.';
 
   @override
   String get mergeRecentRowsByType => 'Îmbină rândurile recente după tip';
 
   @override
-  String get mergeRecentRowsByTypeDescription =>
-      'Combină bibliotecile separate de același tip în rândurile „Adăugate recent” și „Lansate recent” de pe ecranul principal.';
+  String get mergeRecentRowsByTypeDescription => 'Combină bibliotecile separate de același tip în rândurile „Adăugate recent” și „Lansate recent” de pe ecranul principal.';
 
   @override
   String get libraryView => 'Vizualizarea bibliotecii';
@@ -5247,12 +5002,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get libraryStyle => 'Stilul bibliotecii video';
 
   @override
-  String get libraryStyleDescription =>
-      'Clasic este antetul original cu butoane pictogramă. Modern adună căutarea și butoanele cu etichetă pentru sortare, grupare și filtrare într-o singură bară. Ancorat mută comenzile și literele într-un panou lateral.';
+  String get libraryStyleDescription => 'Clasic este antetul original cu butoane pictogramă. Modern adună căutarea și butoanele cu etichetă pentru sortare, grupare și filtrare într-o singură bară. Ancorat mută comenzile și literele într-un panou lateral.';
 
   @override
-  String get libraryStyleDescriptionPhone =>
-      'Clasic este antetul original cu butoane pictogramă. Modern adaugă etichete pentru sortare, grupare și filtrare sub căutare. Ancorat păstrează comenzile într-o bară în partea de jos a ecranului.';
+  String get libraryStyleDescriptionPhone => 'Clasic este antetul original cu butoane pictogramă. Modern adaugă etichete pentru sortare, grupare și filtrare sub căutare. Ancorat păstrează comenzile într-o bară în partea de jos a ecranului.';
 
   @override
   String get libraryStyleClassic => 'Clasic';
@@ -5267,8 +5020,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get bookLibraryStyle => 'Stil bibliotecă de cărți';
 
   @override
-  String get bookLibraryStyleDescription =>
-      'Clasic păstrează rafturile originale sub un titlu recomandat. Sală de lectură pune în prim-plan ce citești, pe carduri mari. Librărie îți permite să răsfoiești întreaga bibliotecă într-o grilă.';
+  String get bookLibraryStyleDescription => 'Clasic păstrează rafturile originale sub un titlu recomandat. Sală de lectură pune în prim-plan ce citești, pe carduri mari. Librărie îți permite să răsfoiești întreaga bibliotecă într-o grilă.';
 
   @override
   String get bookLibraryStyleClassic => 'Clasic';
@@ -5283,8 +5035,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get musicLibraryStyle => 'Stilul bibliotecii muzicale';
 
   @override
-  String get musicLibraryStyleDescription =>
-      'Clasic păstrează rândurile originale sub un card „Reia ascultarea”. Acces rapid începe cu o grilă a albumelor și listelor tale de redare recente. Imersiv pune în prim-plan albumul pe care îl asculți.';
+  String get musicLibraryStyleDescription => 'Clasic păstrează rândurile originale sub un card „Reia ascultarea”. Acces rapid începe cu o grilă a albumelor și listelor tale de redare recente. Imersiv pune în prim-plan albumul pe care îl asculți.';
 
   @override
   String get musicLibraryStyleClassic => 'Clasic';
@@ -5352,30 +5103,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get groupItemsIntoCollections => 'Grupează elementele în colecții';
 
   @override
-  String get hideCollectionAssociatedItems =>
-      'Ascunde elementele bibliotecii asociate colecțiilor la navigarea prin biblioteci';
+  String get hideCollectionAssociatedItems => 'Ascunde elementele bibliotecii asociate colecțiilor la navigarea prin biblioteci';
 
   @override
-  String get groupItemsIntoCollectionsDialogTitle =>
-      'Notă privind gruparea bibliotecii';
+  String get groupItemsIntoCollectionsDialogTitle => 'Notă privind gruparea bibliotecii';
 
   @override
-  String get groupItemsIntoCollectionsDialogMessage =>
-      'Pentru a folosi această setare, asigură-te că setările de bibliotecă „Grupează filmele în colecții” și/sau „Grupează serialele în colecții” sunt activate în setările de afișare ale bibliotecii de pe serverul tău Jellyfin sau Emby.';
+  String get groupItemsIntoCollectionsDialogMessage => 'Pentru a folosi această setare, asigură-te că setările de bibliotecă „Grupează filmele în colecții” și/sau „Grupează serialele în colecții” sunt activate în setările de afișare ale bibliotecii de pe serverul tău Jellyfin sau Emby.';
 
   @override
   String get libraryVisibility => 'Vizibilitatea bibliotecilor';
 
   @override
-  String get libraryVisibilityDescription =>
-      'Comută vizibilitatea pe ecranul principal pentru fiecare bibliotecă. Repornește BooPlayer pentru ca modificările să aibă efect.';
+  String get libraryVisibilityDescription => 'Comută vizibilitatea pe ecranul principal pentru fiecare bibliotecă. Repornește BooPlayer pentru ca modificările să aibă efect.';
 
   @override
   String get showInNavigation => 'Afișează în navigare';
 
   @override
-  String get showInLatestMedia =>
-      'Afișează în conținutul adăugat/lansat recent';
+  String get showInLatestMedia => 'Afișează în conținutul adăugat/lansat recent';
 
   @override
   String get libraryOrder => 'Ordinea bibliotecilor';
@@ -5384,16 +5130,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get libraryOrderSubtitle => 'Alege ordinea bibliotecilor';
 
   @override
-  String get libraryOrderDescription =>
-      'Bibliotecile tale apar în această ordine în Conținutul meu, în rândurile cu adăugări recente și în bara de navigare. Ordinea este salvată în contul tău de pe server, așa că o vor folosi și celelalte aplicații în care te autentifici.';
+  String get libraryOrderDescription => 'Bibliotecile tale apar în această ordine în Conținutul meu, în rândurile cu adăugări recente și în bara de navigare. Ordinea este salvată în contul tău de pe server, așa că o vor folosi și celelalte aplicații în care te autentifici.';
 
   @override
-  String get libraryOrderTvHint =>
-      'Apasă stânga sau dreapta pentru a muta biblioteca evidențiată.';
+  String get libraryOrderTvHint => 'Apasă stânga sau dreapta pentru a muta biblioteca evidențiată.';
 
   @override
-  String get libraryOrderSaveFailed =>
-      'Nu s-a putut salva ordinea bibliotecilor';
+  String get libraryOrderSaveFailed => 'Nu s-a putut salva ordinea bibliotecilor';
 
   @override
   String get sourceLibraries => 'Biblioteci sursă';
@@ -5428,15 +5171,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get mediaBarMode => 'Stilul barei media';
 
   @override
-  String get mediaBarModeDescription =>
-      'Alege între diverse stiluri de bară media sau dezactiveaz-o';
+  String get mediaBarModeDescription => 'Alege între diverse stiluri de bară media sau dezactiveaz-o';
 
   @override
   String get peekHomeRows => 'Afișare parțială a rândurilor din Acasă';
 
   @override
-  String get peekHomeRowsDescription =>
-      'Afișează jumătatea superioară a primului rând în partea de jos a barei media';
+  String get peekHomeRowsDescription => 'Afișează jumătatea superioară a primului rând în partea de jos a barei media';
 
   @override
   String get mediaBarModeMoonfin => 'Moonfin';
@@ -5463,8 +5204,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get enableMediaBar => 'Activează bara media';
 
   @override
-  String get showFeaturedContentSlideshow =>
-      'Afișează pe ecranul principal un slideshow cu conținut recomandat';
+  String get showFeaturedContentSlideshow => 'Afișează pe ecranul principal un slideshow cu conținut recomandat';
 
   @override
   String get contentType => 'Tip de conținut';
@@ -5479,8 +5219,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get mediaBarSortOrder => 'Ordinea de sortare';
 
   @override
-  String get mediaBarSortOrderDescription =>
-      'Ordinea în care sunt afișate slide-urile selectate din bara media';
+  String get mediaBarSortOrderDescription => 'Ordinea în care sunt afișate slide-urile selectate din bara media';
 
   @override
   String get mediaBarSortDefault => 'Implicit din sursă';
@@ -5489,12 +5228,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get mediaBarSortRandom => 'Aleatoriu';
 
   @override
-  String get mediaBarSortDateAddedNewest =>
-      'Data adăugării (cele mai noi primele)';
+  String get mediaBarSortDateAddedNewest => 'Data adăugării (cele mai noi primele)';
 
   @override
-  String get mediaBarSortDateAddedOldest =>
-      'Data adăugării (cele mai vechi primele)';
+  String get mediaBarSortDateAddedOldest => 'Data adăugării (cele mai vechi primele)';
 
   @override
   String get mediaBarSortReleaseDateNewest => 'Data lansării (cele mai noi)';
@@ -5506,8 +5243,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get mediaBarNewReleaseBanner => 'Banner pentru lansări noi';
 
   @override
-  String get mediaBarNewReleaseDaysDescription =>
-      'Cât timp după difuzare un episod este considerat încă nou.';
+  String get mediaBarNewReleaseDaysDescription => 'Cât timp după difuzare un episod este considerat încă nou.';
 
   @override
   String get mediaBarNewSeries => 'Serial nou';
@@ -5531,8 +5267,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get mediaBarSourceNewReleasesAll => 'Lansări noi';
 
   @override
-  String get mediaBarNewReleaseBannerAllDescription =>
-      'Marchează serialele, sezoanele, episoadele și filmele noi.';
+  String get mediaBarNewReleaseBannerAllDescription => 'Marchează serialele, sezoanele, episoadele și filmele noi.';
 
   @override
   String get mediaBarNewReleaseKinds => 'Etichete';
@@ -5544,22 +5279,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get mediaBarNewMovieDays => 'Interval pentru film nou';
 
   @override
-  String get mediaBarNewMovieDaysDescription =>
-      'Cât timp rămâne nou un film după lansare. Filmele din cinematografe ajung adesea pe servere la ceva timp după lansare, așa că alege un interval mai lung decât pentru episoade.';
+  String get mediaBarNewMovieDaysDescription => 'Cât timp rămâne nou un film după lansare. Filmele din cinematografe ajung adesea pe servere la ceva timp după lansare, așa că alege un interval mai lung decât pentru episoade.';
 
   @override
   String get mediaBarNewMovieDetail => 'Afișează sloganul';
 
   @override
-  String get mediaBarNewMovieDetailDescription =>
-      'Sub „Film nou”, afișează sloganul filmului. Dacă nu există unul, rămâne doar eticheta.';
+  String get mediaBarNewMovieDetailDescription => 'Sub „Film nou”, afișează sloganul filmului. Dacă nu există unul, rămâne doar eticheta.';
 
   @override
   String get mediaBarFollowedFirst => 'Serialele urmărite primele';
 
   @override
-  String get mediaBarFollowedFirstDescription =>
-      'Serialele pe care le-ai început sau le-ai marcat ca favorite apar primele.';
+  String get mediaBarFollowedFirstDescription => 'Serialele pe care le-ai început sau le-ai marcat ca favorite apar primele.';
 
   @override
   String get moviesAndTvShows => 'Filme și seriale TV';
@@ -5592,15 +5324,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get trailerPreview => 'Previzualizare trailer';
 
   @override
-  String get autoPlayTrailers =>
-      'Redă automat trailerele în bara media după 3 secunde';
+  String get autoPlayTrailers => 'Redă automat trailerele în bara media după 3 secunde';
 
   @override
   String get trailerAudio => 'Sunet trailer';
 
   @override
-  String get enableTrailerAudio =>
-      'Activează sunetul pentru trailerele din bara media';
+  String get enableTrailerAudio => 'Activează sunetul pentru trailerele din bara media';
 
   @override
   String get trailerVolume => 'Volum trailere';
@@ -5612,8 +5342,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get trailerCaptions => 'Subtitrări pentru trailere';
 
   @override
-  String get trailerCaptionsDescription =>
-      'Afișează subtitrările pentru trailerele YouTube din bara media';
+  String get trailerCaptionsDescription => 'Afișează subtitrările pentru trailerele YouTube din bara media';
 
   @override
   String get episodePreview => 'Previzualizarea episodului';
@@ -5622,26 +5351,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String get mediaPreview => 'Previzualizare media';
 
   @override
-  String get episodePreviewDescription =>
-      'Redă o previzualizare inline de 30 de secunde pe cardurile focalizate, cu cursorul deasupra sau apăsate lung';
+  String get episodePreviewDescription => 'Redă o previzualizare inline de 30 de secunde pe cardurile focalizate, cu cursorul deasupra sau apăsate lung';
 
   @override
-  String get mediaPreviewDescription =>
-      'Redă o previzualizare inline de 30 de secunde pe cardurile focalizate, cu cursorul deasupra sau apăsate lung';
+  String get mediaPreviewDescription => 'Redă o previzualizare inline de 30 de secunde pe cardurile focalizate, cu cursorul deasupra sau apăsate lung';
 
   @override
   String get previewAudio => 'Previzualizare audio';
 
   @override
-  String get enablePreviewAudio =>
-      'Activează sunetul pentru previzualizările media';
+  String get enablePreviewAudio => 'Activează sunetul pentru previzualizările media';
 
   @override
   String get previewVolume => 'Volum previzualizări';
 
   @override
-  String get previewVolumeDescription =>
-      'Cât de tare se redau previzualizările media de pe carduri';
+  String get previewVolumeDescription => 'Cât de tare se redau previzualizările media de pe carduri';
 
   @override
   String get latestMedia => 'Conținut media adăugat recent';
@@ -5650,12 +5375,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get recentlyReleased => 'Lansate recent';
 
   @override
-  String get recentlyReleasedSeriesType =>
-      'Sortarea serialelor lansate recent după';
+  String get recentlyReleasedSeriesType => 'Sortarea serialelor lansate recent după';
 
   @override
-  String get recentlyReleasedSeriesTypeDescription =>
-      'Sortează rândurile Seriale lansate recent de pe ecranul principal după serial, ultimul sezon sau data difuzării ultimului episod';
+  String get recentlyReleasedSeriesTypeDescription => 'Sortează rândurile Seriale lansate recent de pe ecranul principal după serial, ultimul sezon sau data difuzării ultimului episod';
 
   @override
   String get myMedia => 'Media mea';
@@ -5688,27 +5411,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String get resetToDefaults => 'Resetează la valorile implicite';
 
   @override
-  String get homeRowPosterSize =>
-      'Dimensiunea posterelor din rândurile ecranului principal';
+  String get homeRowPosterSize => 'Dimensiunea posterelor din rândurile ecranului principal';
 
   @override
-  String get configureImageTypeForEachRow =>
-      'Configurează tipul de imagine pentru fiecare rând activat din ecranul principal';
+  String get configureImageTypeForEachRow => 'Configurează tipul de imagine pentru fiecare rând activat din ecranul principal';
 
   @override
-  String get mergeContinueWatchingAndNextUp =>
-      'Îmbină Continuă vizionarea și Următorul episod';
+  String get mergeContinueWatchingAndNextUp => 'Îmbină Continuă vizionarea și Următorul episod';
 
   @override
-  String get combineBothRows =>
-      'Combină ambele rânduri într-o singură secțiune a ecranului principal';
+  String get combineBothRows => 'Combină ambele rânduri într-o singură secțiune a ecranului principal';
 
   @override
   String get continueWatchingDefaultAction => 'Acțiune implicită';
 
   @override
-  String get continueWatchingDefaultActionDescription =>
-      'Ce se întâmplă când selectezi un titlu din „Continuă vizionarea” sau „Urmează”';
+  String get continueWatchingDefaultActionDescription => 'Ce se întâmplă când selectezi un titlu din „Continuă vizionarea” sau „Urmează”';
 
   @override
   String get goToDetailsScreen => 'Mergi la detalii';
@@ -5720,8 +5438,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get nextUpMaxDays => 'Numărul maxim de zile în „Urmează”';
 
   @override
-  String get nextUpMaxDaysDescription =>
-      'Cât timp rămâne un serial în „Urmează” după ultima vizionare';
+  String get nextUpMaxDaysDescription => 'Cât timp rămâne un serial în „Urmează” după ultima vizionare';
 
   @override
   String daysValue(int days) {
@@ -5732,15 +5449,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get fullScreenRows => 'Rânduri extinse pe ecranul principal';
 
   @override
-  String get fullScreenRowsDescription =>
-      'Limitează ecranul principal la un singur rând';
+  String get fullScreenRowsDescription => 'Limitează ecranul principal la un singur rând';
 
   @override
   String get homeRowsPadding => 'Spațierea rândurilor de pe ecranul principal';
 
   @override
-  String get homeRowsPaddingDescription =>
-      'Personalizează spațierea dintre rândurile din ecranul principal';
+  String get homeRowsPaddingDescription => 'Personalizează spațierea dintre rândurile din ecranul principal';
 
   @override
   String get homeRowsPaddingClassic => 'Spațiere rânduri Clasic';
@@ -5779,24 +5494,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get confirmExit => 'Confirmă ieșirea';
 
   @override
-  String get showConfirmationBeforeExiting =>
-      'Afișează confirmare înainte de ieșire';
+  String get showConfirmationBeforeExiting => 'Afișează confirmare înainte de ieșire';
 
   @override
-  String get blockContentWithRatings =>
-      'Blochează conținutul cu următoarele evaluări:';
+  String get blockContentWithRatings => 'Blochează conținutul cu următoarele evaluări:';
 
   @override
-  String get noContentRatingsFound =>
-      'Încă nu s-au găsit evaluări de conținut pe acest server.';
+  String get noContentRatingsFound => 'Încă nu s-au găsit evaluări de conținut pe acest server.';
 
   @override
-  String get couldNotLoadServerRatings =>
-      'Nu s-au putut încărca evaluările serverului. Se afișează numai evaluările salvate.';
+  String get couldNotLoadServerRatings => 'Nu s-au putut încărca evaluările serverului. Se afișează numai evaluările salvate.';
 
   @override
-  String get couldNotRefreshRatings =>
-      'Nu s-au putut reîmprospăta evaluările de pe server. Se afișează evaluările salvate.';
+  String get couldNotRefreshRatings => 'Nu s-au putut reîmprospăta evaluările de pe server. Se afișează evaluările salvate.';
 
   @override
   String get enablePinCode => 'Activează codul PIN';
@@ -5805,8 +5515,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get pinSynced => 'PIN sincronizat';
 
   @override
-  String get pinResetFailed =>
-      'Codul PIN de pe server nu a putut fi șters. Dacă este încă setat, roagă un administrator al serverului să îl elimine.';
+  String get pinResetFailed => 'Codul PIN de pe server nu a putut fi șters. Dacă este încă setat, roagă un administrator al serverului să îl elimine.';
 
   @override
   String get requirePinToAccess => 'Cere un PIN pentru accesarea contului';
@@ -5856,23 +5565,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get dimmingLevel => 'Nivel de estompare';
 
   @override
-  String get screensaverDuringAudio =>
-      'Afișează în timpul muzicii și cărților audio';
+  String get screensaverDuringAudio => 'Afișează în timpul muzicii și cărților audio';
 
   @override
-  String get screensaverDuringAudioDescription =>
-      'Permite pornirea economizorului de ecran în timpul redării audio, ca să nu rămână coperta pe ecran ore întregi.';
+  String get screensaverDuringAudioDescription => 'Permite pornirea economizorului de ecran în timpul redării audio, ca să nu rămână coperta pe ecran ore întregi.';
 
   @override
   String get sleepAfterIdle => 'Permite repausul televizorului după';
 
   @override
-  String get sleepAfterIdleDescriptionAndroid =>
-      'Închide Moonfin după acest interval fără nicio apăsare de buton, ca economizorul de ecran și temporizatorul de oprire ale televizorului să poată prelua controlul. Orice conținut pus pe pauză este oprit mai întâi, ca să-și păstreze punctul de reluare.';
+  String get sleepAfterIdleDescriptionAndroid => 'Închide Moonfin după acest interval fără nicio apăsare de buton, ca economizorul de ecran și temporizatorul de oprire ale televizorului să poată prelua controlul. Orice conținut pus pe pauză este oprit mai întâi, ca să-și păstreze punctul de reluare.';
 
   @override
-  String get sleepAfterIdleDescriptionAppleTv =>
-      'După această perioadă fără apăsarea unui buton, lasă Apple TV să folosească propriul economizor de ecran și setarea de repaus. Moonfin rămâne deschis, așa că reiei exact de unde ai rămas.';
+  String get sleepAfterIdleDescriptionAppleTv => 'După această perioadă fără apăsarea unui buton, lasă Apple TV să folosească propriul economizor de ecran și setarea de repaus. Moonfin rămâne deschis, așa că reiei exact de unde ai rămas.';
 
   @override
   String get maxAgeRating => 'Evaluare maximă de vârstă';
@@ -5892,8 +5597,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get onlyShowRatedContent => 'Afișează doar conținutul evaluat';
 
   @override
-  String get displayClockDuringScreensaver =>
-      'Afișează ceasul în timpul screensaverului';
+  String get displayClockDuringScreensaver => 'Afișează ceasul în timpul screensaverului';
 
   @override
   String get clockModeStatic => 'Static';
@@ -6002,11 +5706,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String watchingNowLiveSummaryToday(
-    String users,
-    String movies,
-    String shows,
-  ) {
+  String watchingNowLiveSummaryToday(String users, String movies, String shows) {
     return '$users au vizionat azi · Filme: $movies · Seriale: $shows';
   }
 
@@ -6017,29 +5717,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get ratingLabels => 'Etichete de evaluare';
 
   @override
-  String get showLabelsNextToIcons =>
-      'Afișează etichete lângă pictogramele de evaluare';
+  String get showLabelsNextToIcons => 'Afișează etichete lângă pictogramele de evaluare';
 
   @override
   String get ratingBadges => 'Insigne de evaluare';
 
   @override
-  String get showDecorativeBadges =>
-      'Afișează insigne decorative în spatele evaluărilor';
+  String get showDecorativeBadges => 'Afișează insigne decorative în spatele evaluărilor';
 
   @override
   String get episodeRatings => 'Evaluări ale episoadelor';
 
   @override
-  String get showRatingsOnEpisodes =>
-      'Afișează evaluări pentru episoadele individuale';
+  String get showRatingsOnEpisodes => 'Afișează evaluări pentru episoadele individuale';
 
   @override
   String get ratingSources => 'Surse de evaluare';
 
   @override
-  String get ratingSourcesDescription =>
-      'Activează și reordonează sursele de evaluare afișate în aplicație';
+  String get ratingSourcesDescription => 'Activează și reordonează sursele de evaluare afișate în aplicație';
 
   @override
   String get pluginDetected => 'Plugin detectat';
@@ -6048,8 +5744,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get pluginNotDetected => 'Pluginul nu a fost detectat';
 
   @override
-  String get pluginNotDetectedDescription =>
-      'Pluginul de server nu este detectat momentan. Setările locale folosesc în continuare valorile lor salvate sau valorile implicite încorporate.';
+  String get pluginNotDetectedDescription => 'Pluginul de server nu este detectat momentan. Setările locale folosesc în continuare valorile lor salvate sau valorile implicite încorporate.';
 
   @override
   String get moonbaseAddress => 'Adresa Moonbase';
@@ -6069,8 +5764,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get pluginSyncOff => 'Sincronizare oprită';
 
   @override
-  String get syncProfileDescription =>
-      'Acest dispozitiv se sincronizează cu profilul ales până când alegi altul.';
+  String get syncProfileDescription => 'Acest dispozitiv se sincronizează cu profilul ales până când alegi altul.';
 
   @override
   String get profileAppliesEverywhere => 'Se aplică peste tot';
@@ -6150,42 +5844,34 @@ class AppLocalizationsRo extends AppLocalizations {
   String get enableSeerr => 'Activează Seerr';
 
   @override
-  String get showSeerrInNavigation =>
-      'Arată Seerr în navigare (necesită pluginul de server)';
+  String get showSeerrInNavigation => 'Arată Seerr în navigare (necesită pluginul de server)';
 
   @override
-  String get seerrUnavailable =>
-      'Indisponibil deoarece suportul Seerr al pluginului de server este dezactivat.';
+  String get seerrUnavailable => 'Indisponibil deoarece suportul Seerr al pluginului de server este dezactivat.';
 
   @override
   String get nsfwFilter => 'Filtru NSFW';
 
   @override
-  String get hideAdultContent =>
-      'Ascunde conținutul pentru adulți din rezultate';
+  String get hideAdultContent => 'Ascunde conținutul pentru adulți din rezultate';
 
   @override
-  String get showMissingCollectionItems =>
-      'Arată elementele lipsă din colecții';
+  String get showMissingCollectionItems => 'Arată elementele lipsă din colecții';
 
   @override
-  String get showMissingCollectionItemsDesc =>
-      'Include elementele lipsă în paginile de colecții';
+  String get showMissingCollectionItemsDesc => 'Include elementele lipsă în paginile de colecții';
 
   @override
-  String get showSeerrAvailabilityBadges =>
-      'Arată insignele de disponibilitate Seerr';
+  String get showSeerrAvailabilityBadges => 'Arată insignele de disponibilitate Seerr';
 
   @override
-  String get showSeerrAvailabilityBadgesDescription =>
-      'Arată insignele de disponibilitate a sezoanelor în paginile de detalii media';
+  String get showSeerrAvailabilityBadgesDescription => 'Arată insignele de disponibilitate a sezoanelor în paginile de detalii media';
 
   @override
   String get seerrBadgeStyle => 'Stil insignă';
 
   @override
-  String get seerrBadgeStyleDescription =>
-      'Insigna pune punctul Seerr într-un colț. Bannerul afișează starea în partea de sus a afișului.';
+  String get seerrBadgeStyleDescription => 'Insigna pune punctul Seerr într-un colț. Bannerul afișează starea în partea de sus a afișului.';
 
   @override
   String get seerrBadgeStyleBadge => 'Insignă';
@@ -6197,41 +5883,37 @@ class AppLocalizationsRo extends AppLocalizations {
   String get seerrNotifyNewRequestsTitle => 'Notificări pentru cereri noi';
 
   @override
-  String get seerrNotifyNewRequestsSubtitle =>
-      'Anunță-mă când cineva trimite o cerere';
+  String get seerrNotifyNewRequestsSubtitle => 'Anunță-mă când cineva trimite o cerere';
 
   @override
   String get seerrNotifyLibraryAddedTitle => 'Actualizări ale cererilor';
 
   @override
-  String get seerrNotifyLibraryAddedSubtitle =>
-      'Aprobate, refuzate și adăugate în biblioteca ta';
+  String get seerrNotifyLibraryAddedSubtitle => 'Aprobate, refuzate și adăugate în biblioteca ta';
 
   @override
   String get seerrNotifyIssuesTitle => 'Actualizări ale problemelor';
 
   @override
-  String get seerrNotifyIssuesSubtitle =>
-      'Probleme noi, răspunsuri și rezolvări';
+  String get seerrNotifyIssuesSubtitle => 'Probleme noi, răspunsuri și rezolvări';
 
   @override
   String get seerrNotifyNewMediaTitle => 'Conținut media nou adăugat';
 
   @override
-  String get seerrNotifyNewMediaSubtitle =>
-      'Orice conținut nou adăugat în biblioteca serverului';
+  String get seerrNotifyNewMediaSubtitle => 'Orice conținut nou adăugat în biblioteca serverului';
 
   @override
   String get seerrTestNotification => 'Trimite notificare de test';
 
   @override
-  String get seerrTestNotificationDesc =>
-      'Verifică livrarea notificărilor push în aplicație și în fundal';
+  String get seerrTestNotificationDesc => 'Verifică livrarea notificărilor push în aplicație și în fundal';
 
   @override
   String seerrTestNotificationSentBody(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6246,12 +5928,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get seerrTestNotificationPushDisabled =>
-      'Notificarea în aplicație a fost trimisă. Notificările push ale serverului nu sunt activate.';
+  String get seerrTestNotificationPushDisabled => 'Notificarea în aplicație a fost trimisă. Notificările push ale serverului nu sunt activate.';
 
   @override
-  String get seerrTestNotificationFailed =>
-      'Nu s-a putut trimite notificarea de test';
+  String get seerrTestNotificationFailed => 'Nu s-a putut trimite notificarea de test';
 
   @override
   String get seerrPushServerStatus => 'Push server';
@@ -6269,12 +5949,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get notificationsTitle => 'Notificări';
 
   @override
-  String get notificationsSettingsSubtitle =>
-      'Alerte de la server, ore de liniște și istoric';
+  String get notificationsSettingsSubtitle => 'Alerte de la server, ore de liniște și istoric';
 
   @override
-  String get notificationsSeerrLink =>
-      'Alege ce alerte primești pentru cereri, probleme și bibliotecă';
+  String get notificationsSeerrLink => 'Alege ce alerte primești pentru cereri, probleme și bibliotecă';
 
   @override
   String get notificationsLibrarySection => 'Bibliotecă';
@@ -6283,22 +5961,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get notificationsNewEpisodes => 'Episoade noi';
 
   @override
-  String get notificationsNewEpisodesDescription =>
-      'Filmele trimit mereu notificări. Serialele urmărite sunt cele pe care le-ai adăugat la Favorite sau le-ai început.';
+  String get notificationsNewEpisodesDescription => 'Filmele trimit mereu notificări. Serialele urmărite sunt cele pe care le-ai adăugat la Favorite sau le-ai început.';
 
   @override
   String get notificationsNewEpisodesAll => 'Toate serialele';
 
   @override
-  String get notificationsNewEpisodesWatching =>
-      'Doar serialele pe care le urmăresc';
+  String get notificationsNewEpisodesWatching => 'Doar serialele pe care le urmăresc';
 
   @override
   String get notificationsRecordings => 'Înregistrări';
 
   @override
-  String get notificationsRecordingsSubtitle =>
-      'Când o înregistrare programată se finalizează sau eșuează';
+  String get notificationsRecordingsSubtitle => 'Când o înregistrare programată se finalizează sau eșuează';
 
   @override
   String get notificationsOtherSection => 'Altele';
@@ -6307,8 +5982,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get quietHours => 'Ore de liniște';
 
   @override
-  String get quietHoursSubtitle =>
-      'Reține notificările pe telefon și trimite un rezumat când se încheie';
+  String get quietHoursSubtitle => 'Reține notificările pe telefon și trimite un rezumat când se încheie';
 
   @override
   String get quietHoursStart => 'Începe la';
@@ -6323,6 +5997,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String notificationHistoryUnread(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6344,6 +6019,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String testNotificationSent(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6361,18 +6037,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String testNotificationRemoved(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          '$countString de dispozitive nu mai sunt înregistrate și au fost eliminate.',
-      few:
-          '$countString dispozitive nu mai sunt înregistrate și au fost eliminate.',
-      one:
-          '$countString dispozitiv nu mai este înregistrat și a fost eliminat.',
+      other: '$countString de dispozitive nu mai sunt înregistrate și au fost eliminate.',
+      few: '$countString dispozitive nu mai sunt înregistrate și au fost eliminate.',
+      one: '$countString dispozitiv nu mai este înregistrat și a fost eliminat.',
     );
     return '$_temp0';
   }
@@ -6381,6 +6055,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String testNotificationUnreachable(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6395,8 +6070,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get testNotificationNoDevices =>
-      'Notificarea în aplicație a fost trimisă. Niciun dispozitiv nu este înregistrat pentru notificări push.';
+  String get testNotificationNoDevices => 'Notificarea în aplicație a fost trimisă. Niciun dispozitiv nu este înregistrat pentru notificări push.';
 
   @override
   String get notificationChannelGeneral => 'General';
@@ -6434,12 +6108,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get discoverRows => 'Pagina de descoperire Seerr';
 
   @override
-  String get discoverRowsDescriptionPlugin =>
-      'Activează rândurile pe care vrei să le vezi pe pagina principală Seerr. Trage pentru a reordona. Ordinea personalizată se sincronizează cu Moonbase.';
+  String get discoverRowsDescriptionPlugin => 'Activează rândurile pe care vrei să le vezi pe pagina principală Seerr. Trage pentru a reordona. Ordinea personalizată se sincronizează cu Moonbase.';
 
   @override
-  String get discoverRowsDescription =>
-      'Activează rândurile pe care vrei să le vezi pe pagina principală Seerr. Trage pentru a reordona. Ordinea personalizată se sincronizează cu Moonbase.';
+  String get discoverRowsDescription => 'Activează rândurile pe care vrei să le vezi pe pagina principală Seerr. Trage pentru a reordona. Ordinea personalizată se sincronizează cu Moonbase.';
 
   @override
   String get enabled => 'Activat';
@@ -6468,35 +6140,28 @@ class AppLocalizationsRo extends AppLocalizations {
   String get checkForUpdatesNow => 'Verifică actualizările acum';
 
   @override
-  String get checksLatestDesktopRelease =>
-      'Verifică cea mai recentă versiune desktop pentru această platformă';
+  String get checksLatestDesktopRelease => 'Verifică cea mai recentă versiune desktop pentru această platformă';
 
   @override
   String get youAreUpToDate => 'Ești la zi.';
 
   @override
-  String get couldNotCheckForUpdates =>
-      'Nu s-au putut verifica actualizările acum.';
+  String get couldNotCheckForUpdates => 'Nu s-au putut verifica actualizările acum.';
 
   @override
-  String get noCompatibleUpdate =>
-      'Nu s-a găsit niciun pachet de actualizare compatibil pentru această platformă.';
+  String get noCompatibleUpdate => 'Nu s-a găsit niciun pachet de actualizare compatibil pentru această platformă.';
 
   @override
-  String get updateChecksNotSupported =>
-      'Verificarea actualizărilor nu este acceptată pe această platformă.';
+  String get updateChecksNotSupported => 'Verificarea actualizărilor nu este acceptată pe această platformă.';
 
   @override
-  String get updateNotificationsDisabled =>
-      'Notificările de actualizare sunt dezactivate.';
+  String get updateNotificationsDisabled => 'Notificările de actualizare sunt dezactivate.';
 
   @override
-  String get pleaseWaitBeforeChecking =>
-      'Te rugăm să aștepți înainte de a verifica din nou.';
+  String get pleaseWaitBeforeChecking => 'Te rugăm să aștepți înainte de a verifica din nou.';
 
   @override
-  String get latestUpdateAlreadyShown =>
-      'Cea mai recentă actualizare a fost deja afișată.';
+  String get latestUpdateAlreadyShown => 'Cea mai recentă actualizare a fost deja afișată.';
 
   @override
   String get updateAvailable => 'Actualizare disponibilă.';
@@ -6510,8 +6175,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get updateNotifications => 'Notificări de actualizare';
 
   @override
-  String get showWhenUpdatesAvailable =>
-      'Afișează când sunt disponibile actualizări';
+  String get showWhenUpdatesAvailable => 'Afișează când sunt disponibile actualizări';
 
   @override
   String updateAvailableTitle(String version) {
@@ -6525,8 +6189,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get downloadingUpdate => 'Se descarcă actualizarea...';
 
   @override
-  String get updateDownloadFailed =>
-      'Descărcarea actualizării a eșuat. Încearcă din nou.';
+  String get updateDownloadFailed => 'Descărcarea actualizării a eșuat. Încearcă din nou.';
 
   @override
   String get openReleasesPage => 'Deschide pagina de versiuni';
@@ -6535,16 +6198,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get navigation => 'Navigare';
 
   @override
-  String get watchedIndicatorsBackdrops =>
-      'Indicatori de vizionare, imagini de fundal';
+  String get watchedIndicatorsBackdrops => 'Indicatori de vizionare, imagini de fundal';
 
   @override
-  String get focusColorWatchedIndicatorsBackdrops =>
-      'Culoare de focalizare, indicatori de vizionare, imagini de fundal';
+  String get focusColorWatchedIndicatorsBackdrops => 'Culoare de focalizare, indicatori de vizionare, imagini de fundal';
 
   @override
-  String get navbarStyleToolbarAppearance =>
-      'Stilul barei de navigare, butoane din bara de instrumente, aspect';
+  String get navbarStyleToolbarAppearance => 'Stilul barei de navigare, butoane din bara de instrumente, aspect';
 
   @override
   String get featuredContentAppearance => 'Conținut recomandat, aspect';
@@ -6659,8 +6319,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get seerrGetDifferentReleaseFailed =>
-      'Nu s-a putut elimina descărcarea';
+  String get seerrGetDifferentReleaseFailed => 'Nu s-a putut elimina descărcarea';
 
   @override
   String itemsCount(int count) {
@@ -6745,8 +6404,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestRefused =>
-      'Cererea nu a fost eliminată. A fost reîncercată sau o parte din ea a sosit.';
+  String get removeFailedRequestRefused => 'Cererea nu a fost eliminată. A fost reîncercată sau o parte din ea a sosit.';
 
   @override
   String removeOthersFailedRequestForTitle(String title, String name) {
@@ -6754,12 +6412,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestError =>
-      'Cererea nu a putut fi eliminată. Încearcă din nou.';
+  String get removeFailedRequestError => 'Cererea nu a putut fi eliminată. Încearcă din nou.';
 
   @override
-  String get itemNotFoundInLibrary =>
-      'Elementul nu a fost găsit în biblioteca ta BooPlayer';
+  String get itemNotFoundInLibrary => 'Elementul nu a fost găsit în biblioteca ta BooPlayer';
 
   @override
   String get errorSearchingLibrary => 'Eroare la căutarea în bibliotecă';
@@ -6796,27 +6452,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String get allSeasons => 'Toate sezoanele';
 
   @override
-  String get seerrSeriesContinuing =>
-      'Serial în desfășurare · Sezoanele viitoare pot fi solicitate';
+  String get seerrSeriesContinuing => 'Serial în desfășurare · Sezoanele viitoare pot fi solicitate';
 
   @override
-  String get seerrSeriesMatchDescription =>
-      'Nu am putut potrivi automat acest serial. Alege-l pe cel corect mai jos.';
+  String get seerrSeriesMatchDescription => 'Nu am putut potrivi automat acest serial. Alege-l pe cel corect mai jos.';
 
   @override
-  String get seerrSeriesNoMatch =>
-      'Nu am găsit nicio potrivire pentru acest serial, așa că nu poate fi solicitat.';
+  String get seerrSeriesNoMatch => 'Nu am găsit nicio potrivire pentru acest serial, așa că nu poate fi solicitat.';
 
   @override
-  String get seerrSeriesMatchFailed =>
-      'Sonarr nu a găsit o potrivire pentru acest serial sau nu a putut fi contactat. Încearcă din nou sau verifică serialul în Seerr.';
+  String get seerrSeriesMatchFailed => 'Sonarr nu a găsit o potrivire pentru acest serial sau nu a putut fi contactat. Încearcă din nou sau verifică serialul în Seerr.';
 
   @override
   String get advancedOptions => 'Opțiuni avansate';
 
   @override
-  String get noServiceServersConfigured =>
-      'Nu au fost configurate servere de servicii';
+  String get noServiceServersConfigured => 'Nu au fost configurate servere de servicii';
 
   @override
   String get server => 'Server';
@@ -6890,8 +6541,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get requestErrorNoSeasons => 'Nu mai sunt sezoane de cerut';
 
   @override
-  String get requestErrorPermission =>
-      'Nu ai permisiunea de a face această cerere';
+  String get requestErrorPermission => 'Nu ai permisiunea de a face această cerere';
 
   @override
   String get seerrRequestsTitle => 'Cereri';
@@ -6968,8 +6618,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get issueDetailsOptional => 'Detalii (opțional)';
 
   @override
-  String get issueDetailsRequiredHint =>
-      'Descrie problema pentru a o raporta la „Altele”.';
+  String get issueDetailsRequiredHint => 'Descrie problema pentru a o raporta la „Altele”.';
 
   @override
   String issueDetailsTooLong(int max) {
@@ -6977,12 +6626,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get issueReportPrivate =>
-      'Doar tu și administratorii puteți vedea sesizarea ta.';
+  String get issueReportPrivate => 'Doar tu și administratorii puteți vedea sesizarea ta.';
 
   @override
-  String get issueReportSharedWithTracker =>
-      'Doar tu și administratorii puteți vedea sesizarea ta în Silo. Aceasta este trimisă, împreună cu numele tău, și către sistemul de urmărire a problemelor folosit de administratori.';
+  String get issueReportSharedWithTracker => 'Doar tu și administratorii puteți vedea sesizarea ta în Silo. Aceasta este trimisă, împreună cu numele tău, și către sistemul de urmărire a problemelor folosit de administratori.';
 
   @override
   String get issueReported => 'Problemă raportată';
@@ -7008,43 +6655,34 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get issueCommentSharedWithTracker =>
-      'Comentariile ajung și în sistemul de gestionare a problemelor folosit de administratorii serverului tău.';
+  String get issueCommentSharedWithTracker => 'Comentariile ajung și în sistemul de gestionare a problemelor folosit de administratorii serverului tău.';
 
   @override
   String get withdrawIssueAction => 'Retrage problema';
 
   @override
-  String get withdrawIssueConfirm =>
-      'Retragi această problemă? Raportul și comentariile tale vor fi șterse.';
+  String get withdrawIssueConfirm => 'Retragi această problemă? Raportul și comentariile tale vor fi șterse.';
 
   @override
-  String get deleteSiloIssueConfirm =>
-      'Ștergi această problemă? Rapoartele și cronologia ei vor fi șterse. Orice copie din sistemul de urmărire a problemelor se păstrează.';
+  String get deleteSiloIssueConfirm => 'Ștergi această problemă? Rapoartele și cronologia ei vor fi șterse. Orice copie din sistemul de urmărire a problemelor se păstrează.';
 
   @override
-  String get issueReportDisabled =>
-      'Raportarea problemelor este dezactivată pe acest server.';
+  String get issueReportDisabled => 'Raportarea problemelor este dezactivată pe acest server.';
 
   @override
-  String get issueReportUnavailable =>
-      'Acest titlu nu îți mai este disponibil.';
+  String get issueReportUnavailable => 'Acest titlu nu îți mai este disponibil.';
 
   @override
-  String get issueReportQuota =>
-      'Ai prea multe sesizări deschise. Poți raporta altele după ce unele sunt rezolvate.';
+  String get issueReportQuota => 'Ai prea multe sesizări deschise. Poți raporta altele după ce unele sunt rezolvate.';
 
   @override
-  String get issueReportLater =>
-      'Nu poți raporta alte probleme momentan. Încearcă din nou mai târziu.';
+  String get issueReportLater => 'Nu poți raporta alte probleme momentan. Încearcă din nou mai târziu.';
 
   @override
-  String get issueReportFailed =>
-      'Nu s-a putut raporta această problemă. Încearcă din nou.';
+  String get issueReportFailed => 'Nu s-a putut raporta această problemă. Încearcă din nou.';
 
   @override
-  String get issueActionFailed =>
-      'Nu s-a putut actualiza această problemă. Încearcă din nou.';
+  String get issueActionFailed => 'Nu s-a putut actualiza această problemă. Încearcă din nou.';
 
   @override
   String get whatsWrong => 'Care este problema?';
@@ -7342,44 +6980,37 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminExitTooltip => 'Ieși din Admin';
 
   @override
-  String get adminPremiereNoteLiveTv =>
-      'TV în direct necesită Emby Premiere. Fără acesta, serverul nu importă canale și nu înregistrează nimic.';
+  String get adminPremiereNoteLiveTv => 'TV în direct necesită Emby Premiere. Fără acesta, serverul nu importă canale și nu înregistrează nimic.';
 
   @override
-  String get adminPremiereNoteBackups =>
-      'Backup & Restore necesită Emby Premiere după încheierea perioadei de probă.';
+  String get adminPremiereNoteBackups => 'Backup & Restore necesită Emby Premiere după încheierea perioadei de probă.';
 
   @override
   String get adminGeneralRunAtStartup => 'Rulează serverul la pornire';
 
   @override
-  String get adminGeneralLaunchWebApp =>
-      'Deschide aplicația web într-un browser când pornește serverul';
+  String get adminGeneralLaunchWebApp => 'Deschide aplicația web într-un browser când pornește serverul';
 
   @override
   String get adminGeneralBannerText => 'Textul bannerului de pe ecranul Acasă';
 
   @override
-  String get adminGeneralBannerTextHelp =>
-      'Afișat tuturor utilizatorilor pe ecranul Acasă';
+  String get adminGeneralBannerTextHelp => 'Afișat tuturor utilizatorilor pe ecranul Acasă';
 
   @override
   String get adminGeneralSectionMaintenance => 'Mod de mentenanță';
 
   @override
-  String get adminGeneralMaintenanceMode =>
-      'Treci serverul în modul de mentenanță';
+  String get adminGeneralMaintenanceMode => 'Treci serverul în modul de mentenanță';
 
   @override
-  String get adminGeneralMaintenanceModeHelp =>
-      'Utilizatorii văd doar mesajul de mentenanță.';
+  String get adminGeneralMaintenanceModeHelp => 'Utilizatorii văd doar mesajul de mentenanță.';
 
   @override
   String get adminGeneralMaintenanceMessage => 'Mesaj de mentenanță';
 
   @override
-  String get adminGeneralMaintenanceMessageHelp =>
-      'Lasă câmpul gol pentru un mesaj general în limba fiecărui utilizator.';
+  String get adminGeneralMaintenanceMessageHelp => 'Lasă câmpul gol pentru un mesaj general în limba fiecărui utilizator.';
 
   @override
   String get adminGeneralSectionUpdates => 'Actualizări automate';
@@ -7388,12 +7019,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminGeneralAutoUpdate => 'Actualizează serverul automat';
 
   @override
-  String get adminGeneralAutoRestart =>
-      'Repornește automat pentru a aplica actualizările';
+  String get adminGeneralAutoRestart => 'Repornește automat pentru a aplica actualizările';
 
   @override
-  String get adminGeneralAutoRestartHelp =>
-      'Serverul repornește doar când nu există utilizatori activi.';
+  String get adminGeneralAutoRestartHelp => 'Serverul repornește doar când nu există utilizatori activi.';
 
   @override
   String adminTaskTriggerSystemEvent(String event) {
@@ -7401,16 +7030,13 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminPluginNeedsPremiere =>
-      'Necesită Emby Premiere după o perioadă de probă gratuită de 14 zile';
+  String get adminPluginNeedsPremiere => 'Necesită Emby Premiere după o perioadă de probă gratuită de 14 zile';
 
   @override
-  String get adminEmbyBackupsHelp =>
-      'Emby realizează copii de rezervă prin pluginul Backup & Restore.';
+  String get adminEmbyBackupsHelp => 'Emby realizează copii de rezervă prin pluginul Backup & Restore.';
 
   @override
-  String get adminEmbyBackupsNoPlugin =>
-      'Pluginul Backup & Restore nu este instalat. Instalează-l din catalogul de pluginuri pentru a face o copie de rezervă a acestui server.';
+  String get adminEmbyBackupsNoPlugin => 'Pluginul Backup & Restore nu este instalat. Instalează-l din catalogul de pluginuri pentru a face o copie de rezervă a acestui server.';
 
   @override
   String get adminEmbyBackupNow => 'Creează o copie de rezervă acum';
@@ -7435,57 +7061,46 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminEmbyRestoreServerId => 'Restaurează ID-ul serverului';
 
   @override
-  String get adminEmbyRestoreServerIdHelp =>
-      'Dezactivează această opțiune când restaurezi aceeași copie de rezervă pe mai multe servere.';
+  String get adminEmbyRestoreServerIdHelp => 'Dezactivează această opțiune când restaurezi aceeași copie de rezervă pe mai multe servere.';
 
   @override
-  String get adminEmbyRestoreShuttingDown =>
-      'Restaurarea s-a încheiat, iar serverul se oprește. Pornește-l din nou dacă nu repornește singur.';
+  String get adminEmbyRestoreShuttingDown => 'Restaurarea s-a încheiat, iar serverul se oprește. Pornește-l din nou dacă nu repornește singur.';
 
   @override
-  String get adminHiddenRemotely =>
-      'Ascunde din ecranele de autentificare la conectarea de la distanță';
+  String get adminHiddenRemotely => 'Ascunde din ecranele de autentificare la conectarea de la distanță';
 
   @override
-  String get adminHiddenFromUnusedDevices =>
-      'Ascunde din ecranele de autentificare pe dispozitivele pe care nu s-a autentificat niciodată';
+  String get adminHiddenFromUnusedDevices => 'Ascunde din ecranele de autentificare pe dispozitivele pe care nu s-a autentificat niciodată';
 
   @override
-  String get adminSimultaneousStreamLimitHelp =>
-      'Limitează numărul de videoclipuri pe care acest utilizator le poate reda simultan.';
+  String get adminSimultaneousStreamLimitHelp => 'Limitează numărul de videoclipuri pe care acest utilizator le poate reda simultan.';
 
   @override
   String get adminUnlimited => 'Nelimitat';
 
   @override
-  String get adminAutoRemoteQuality =>
-      'Calitate automată de la distanță (Mbps)';
+  String get adminAutoRemoteQuality => 'Calitate automată de la distanță (Mbps)';
 
   @override
-  String get adminAutoRemoteQualityHelp =>
-      'Folosită de la distanță când playerul este setat pe calitate automată. Lasă câmpul gol pentru detectare automată.';
+  String get adminAutoRemoteQualityHelp => 'Folosită de la distanță când playerul este setat pe calitate automată. Lasă câmpul gol pentru detectare automată.';
 
   @override
   String get adminAllowCameraUpload => 'Permite încărcarea de pe cameră';
 
   @override
-  String get adminAllowSubtitleDownloading =>
-      'Permite descărcarea subtitrărilor';
+  String get adminAllowSubtitleDownloading => 'Permite descărcarea subtitrărilor';
 
   @override
   String get adminAllowMediaConversion => 'Permite conversia media';
 
   @override
-  String get adminAllowSyncTranscoding =>
-      'Permite descărcări care necesită transcodare';
+  String get adminAllowSyncTranscoding => 'Permite descărcări care necesită transcodare';
 
   @override
-  String get adminAllowSharingPersonalItems =>
-      'Permite partajarea listelor de redare cu alți utilizatori';
+  String get adminAllowSharingPersonalItems => 'Permite partajarea listelor de redare cu alți utilizatori';
 
   @override
-  String get adminAllowPreferenceAccess =>
-      'Permite schimbarea propriei parole și a imaginii de profil';
+  String get adminAllowPreferenceAccess => 'Permite schimbarea propriei parole și a imaginii de profil';
 
   @override
   String get adminTagMode => 'Mod etichete';
@@ -7494,12 +7109,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminEmbyConnect => 'Emby Connect';
 
   @override
-  String get adminEmbyConnectUser =>
-      'Nume de utilizator sau e-mail Emby Connect';
+  String get adminEmbyConnectUser => 'Nume de utilizator sau e-mail Emby Connect';
 
   @override
-  String get adminEmbyConnectHelp =>
-      'Îi permite acestui utilizator să se autentifice din orice aplicație Emby fără să știe adresa serverului.';
+  String get adminEmbyConnectHelp => 'Îi permite acestui utilizator să se autentifice din orice aplicație Emby fără să știe adresa serverului.';
 
   @override
   String get adminEmbyConnectLink => 'Asociază';
@@ -7511,16 +7124,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminEmbyConnectLinked => 'Asociat cu Emby Connect';
 
   @override
-  String get adminEmbyConnectPending =>
-      'Invitația a fost trimisă. Asocierea se realizează după ce o acceptă.';
+  String get adminEmbyConnectPending => 'Invitația a fost trimisă. Asocierea se realizează după ce o acceptă.';
 
   @override
-  String get adminEmbyConnectUnlinked =>
-      'Asocierea cu Emby Connect a fost eliminată';
+  String get adminEmbyConnectUnlinked => 'Asocierea cu Emby Connect a fost eliminată';
 
   @override
-  String get adminEmbyConnectNotFound =>
-      'Nu există niciun cont Emby Connect cu acel nume de utilizator sau e-mail.';
+  String get adminEmbyConnectNotFound => 'Nu există niciun cont Emby Connect cu acel nume de utilizator sau e-mail.';
 
   @override
   String get adminLibImportPlaylists => 'Importă fișiere cu liste de redare';
@@ -7529,16 +7139,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibExcludeFromSearch => 'Exclude din căutarea globală';
 
   @override
-  String get adminLibForcedSubtitlesOnly =>
-      'Descarcă doar subtitrările forțate';
+  String get adminLibForcedSubtitlesOnly => 'Descarcă doar subtitrările forțate';
 
   @override
-  String get adminLibImportCollections =>
-      'Importă colecții din serviciile de descărcare a metadatelor';
+  String get adminLibImportCollections => 'Importă colecții din serviciile de descărcare a metadatelor';
 
   @override
-  String get adminLibThumbnailInterval =>
-      'Interval miniaturi de previzualizare';
+  String get adminLibThumbnailInterval => 'Interval miniaturi de previzualizare';
 
   @override
   String adminLibThumbnailEverySeconds(int count) {
@@ -7549,8 +7156,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibThumbnailAtChapters => 'La marcajele de capitol';
 
   @override
-  String get adminLibSaveThumbnailsWithMedia =>
-      'Salvează miniaturile de previzualizare în folderele media';
+  String get adminLibSaveThumbnailsWithMedia => 'Salvează miniaturile de previzualizare în folderele media';
 
   @override
   String get adminLibrarySectionMarkers => 'Marcaje de intro';
@@ -7559,15 +7165,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibIntroDetection => 'Detectează secvențele de intro';
 
   @override
-  String get adminLibIntroDetectionDuringScan =>
-      'Detectează secvențele de intro în timpul scanării bibliotecii';
+  String get adminLibIntroDetectionDuringScan => 'Detectează secvențele de intro în timpul scanării bibliotecii';
 
   @override
   String get adminProviderEmbyGuide => 'Date ghid TV Emby';
 
   @override
-  String get adminLiveTvEmbyGuideSelectLineup =>
-      'Selectează o grilă de canale. Dacă nu apare niciuna, verifică codul poștal. Grilele de canale necesită Emby Premiere.';
+  String get adminLiveTvEmbyGuideSelectLineup => 'Selectează o grilă de canale. Dacă nu apare niciuna, verifică codul poștal. Grilele de canale necesită Emby Premiere.';
 
   @override
   String get adminLiveTvWakeServer => 'Trezește serverul pentru înregistrări';
@@ -7576,19 +7180,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminDrawerLiveTvChannels => 'Canale TV în direct';
 
   @override
-  String get adminPageDescLiveTvChannels =>
-      'Activează sau dezactivează canalele și stabilește ordinea lor';
+  String get adminPageDescLiveTvChannels => 'Activează sau dezactivează canalele și stabilește ordinea lor';
 
   @override
-  String get adminLiveTvChannelsEmpty =>
-      'Nu există încă canale. Acestea apar aici după ce configurezi un tuner și serverul îi importă canalele.';
+  String get adminLiveTvChannelsEmpty => 'Nu există încă canale. Acestea apar aici după ce configurezi un tuner și serverul îi importă canalele.';
 
   @override
   String get adminTranscodingHwaAdvanced => 'Avansat';
 
   @override
-  String get adminTranscodingHwaHelp =>
-      'Modul avansat îți permite să alegi și să ordonezi codecurile hardware.';
+  String get adminTranscodingHwaHelp => 'Modul avansat îți permite să alegi și să ordonezi codecurile hardware.';
 
   @override
   String get adminTranscodingHwDecoders => 'Decodoare hardware preferate';
@@ -7597,95 +7198,76 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminTranscodingHwEncoders => 'Encodere hardware preferate';
 
   @override
-  String get adminTranscodingTempPathHelp =>
-      'Unde păstrează transcoderul fișierele de lucru. Lasă câmpul gol pentru a folosi folderul de date al serverului.';
+  String get adminTranscodingTempPathHelp => 'Unde păstrează transcoderul fișierele de lucru. Lasă câmpul gol pentru a folosi folderul de date al serverului.';
 
   @override
-  String get adminTranscodingThrottleHelp =>
-      'Încetinește transcodarea după ce se încarcă suficient în buffer, pentru a reduce utilizarea CPU.';
+  String get adminTranscodingThrottleHelp => 'Încetinește transcodarea după ce se încarcă suficient în buffer, pentru a reduce utilizarea CPU.';
 
   @override
-  String get adminTranscodingDownmixHelp =>
-      'Crește volumul la conversia audio către mai puține canale. Valoarea 1 păstrează volumul original.';
+  String get adminTranscodingDownmixHelp => 'Crește volumul la conversia audio către mai puține canale. Valoarea 1 păstrează volumul original.';
 
   @override
-  String get adminTranscodingFontExtraction =>
-      'Permite extragerea fonturilor în timp real';
+  String get adminTranscodingFontExtraction => 'Permite extragerea fonturilor în timp real';
 
   @override
   String get adminTranscodingMaxResolution => 'Rezoluție maximă de transcodare';
 
   @override
-  String get adminTranscodingMaxResolutionHelp =>
-      'O limită aplicată fiecărei transcodări, indiferent de calitatea solicitată de aplicație.';
+  String get adminTranscodingMaxResolutionHelp => 'O limită aplicată fiecărei transcodări, indiferent de calitatea solicitată de aplicație.';
 
   @override
-  String get adminTranscodingToneMapSoftware =>
-      'Maparea tonurilor la transcodarea software';
+  String get adminTranscodingToneMapSoftware => 'Maparea tonurilor la transcodarea software';
 
   @override
-  String get adminTranscodingToneMapHardware =>
-      'Maparea tonurilor la transcodarea hardware';
+  String get adminTranscodingToneMapHardware => 'Maparea tonurilor la transcodarea hardware';
 
   @override
-  String get adminTranscodingToneMapHelp =>
-      'Previne aspectul întunecat și șters al videoclipurilor HDR la transcodare.';
+  String get adminTranscodingToneMapHelp => 'Previne aspectul întunecat și șters al videoclipurilor HDR la transcodare.';
 
   @override
   String get adminNetworkingLocalAddress => 'Adresă IP locală';
 
   @override
-  String get adminNetworkingLocalAddressHelp =>
-      'Adresa locală pe care serverul o comunică aplicațiilor. Lasă câmpul gol pentru detectare automată.';
+  String get adminNetworkingLocalAddressHelp => 'Adresa locală pe care serverul o comunică aplicațiilor. Lasă câmpul gol pentru detectare automată.';
 
   @override
-  String get adminNetworkingBehindProxy =>
-      'HTTPS este gestionat de un proxy invers';
+  String get adminNetworkingBehindProxy => 'HTTPS este gestionat de un proxy invers';
 
   @override
   String get adminNetworkingExternalDomain => 'Domeniu extern';
 
   @override
-  String get adminNetworkingExternalDomainHelp =>
-      'Un domeniu sau un nume DNS dinamic pentru conexiuni de la distanță, fără protocol sau port. Este necesar pentru un certificat personalizat.';
+  String get adminNetworkingExternalDomainHelp => 'Un domeniu sau un nume DNS dinamic pentru conexiuni de la distanță, fără protocol sau port. Este necesar pentru un certificat personalizat.';
 
   @override
   String get adminNetworkingUpnp => 'Activează maparea automată a porturilor';
 
   @override
-  String get adminNetworkingUpnpHelp =>
-      'Încearcă să mapeze portul public la portul local prin UPnP. Unele routere nu acceptă această funcție.';
+  String get adminNetworkingUpnpHelp => 'Încearcă să mapeze portul public la portul local prin UPnP. Unele routere nu acceptă această funcție.';
 
   @override
-  String get adminNetworkingProxyHeaders =>
-      'Citește antetele proxy pentru adresele clienților';
+  String get adminNetworkingProxyHeaders => 'Citește antetele proxy pentru adresele clienților';
 
   @override
-  String get adminNetworkingProxyHeadersHelp =>
-      'Folosește antete precum X-Forwarded-For pentru a afla adresa fiecărui client. Activează această opțiune doar în spatele unui proxy invers.';
+  String get adminNetworkingProxyHeadersHelp => 'Folosește antete precum X-Forwarded-For pentru a afla adresa fiecărui client. Activează această opțiune doar în spatele unui proxy invers.';
 
   @override
-  String get adminNetworkingProxyHeadersRemote =>
-      'Doar când conțin adrese de la distanță';
+  String get adminNetworkingProxyHeadersRemote => 'Doar când conțin adrese de la distanță';
 
   @override
-  String get adminNetworkingIpv4Only =>
-      'Folosește IPv4 pentru cererile de ieșire';
+  String get adminNetworkingIpv4Only => 'Folosește IPv4 pentru cererile de ieșire';
 
   @override
-  String get adminNetworkingIpv4OnlyHelp =>
-      'Pentru situațiile în care furnizorii de metadate și alte servicii nu pot fi accesați prin IPv6.';
+  String get adminNetworkingIpv4OnlyHelp => 'Pentru situațiile în care furnizorii de metadate și alte servicii nu pot fi accesați prin IPv6.';
 
   @override
   String get adminOnePerLine => 'Câte o valoare pe linie';
 
   @override
-  String get adminStreamingStreamLimit =>
-      'Număr maxim de fluxuri video simultane';
+  String get adminStreamingStreamLimit => 'Număr maxim de fluxuri video simultane';
 
   @override
-  String get adminStreamingStreamLimitHelp =>
-      'Câte videoclipuri pot fi redate simultan pe server. 0 înseamnă fără limită.';
+  String get adminStreamingStreamLimitHelp => 'Câte videoclipuri pot fi redate simultan pe server. 0 înseamnă fără limită.';
 
   @override
   String get adminSyncJobsConversions => 'Sarcini de conversie';
@@ -7732,69 +7314,55 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminDrawerDatabase => 'Baza de date';
 
   @override
-  String get adminPageDescDatabase =>
-      'Dimensiunea și întreținerea memoriei cache';
+  String get adminPageDescDatabase => 'Dimensiunea și întreținerea memoriei cache';
 
   @override
-  String get adminDatabaseWarning =>
-      'Acestea sunt opțiuni avansate. Păstrează valorile implicite dacă nu ai un motiv să le schimbi.';
+  String get adminDatabaseWarning => 'Acestea sunt opțiuni avansate. Păstrează valorile implicite dacă nu ai un motiv să le schimbi.';
 
   @override
-  String get adminDatabaseCacheSize =>
-      'Dimensiunea memoriei cache pentru baza de date (MB)';
+  String get adminDatabaseCacheSize => 'Dimensiunea memoriei cache pentru baza de date (MB)';
 
   @override
-  String get adminDatabaseCacheSizeHelp =>
-      'Cât din fiecare fișier al bazei de date păstrează serverul în memorie. O valoare mai mare poate accelera serverul. Modificarea intră în vigoare după repornire.';
+  String get adminDatabaseCacheSizeHelp => 'Cât din fiecare fișier al bazei de date păstrează serverul în memorie. O valoare mai mare poate accelera serverul. Modificarea intră în vigoare după repornire.';
 
   @override
-  String get adminDatabaseOptimize =>
-      'Optimizează baza de date la oprirea serverului';
+  String get adminDatabaseOptimize => 'Optimizează baza de date la oprirea serverului';
 
   @override
-  String get adminDatabaseOptimizeHelp =>
-      'De obicei nu face nimic, dar din când în când rulează o analiză care îmbunătățește interogările serverului. Opririle pot dura mai mult.';
+  String get adminDatabaseOptimizeHelp => 'De obicei nu face nimic, dar din când în când rulează o analiză care îmbunătățește interogările serverului. Opririle pot dura mai mult.';
 
   @override
   String get adminDatabaseAnalysisLimit => 'Limită de rânduri pentru analiză';
 
   @override
-  String get adminDatabaseAnalysisLimitHelp =>
-      'Aproximativ câte rânduri din fiecare index citește etapa de optimizare. Mai multe rânduri dau rezultate mai bune, dar pot încetini oprirea.';
+  String get adminDatabaseAnalysisLimitHelp => 'Aproximativ câte rânduri din fiecare index citește etapa de optimizare. Mai multe rânduri dau rezultate mai bune, dar pot încetini oprirea.';
 
   @override
-  String get adminDatabaseVacuum =>
-      'Compactează baza de date la următoarea pornire';
+  String get adminDatabaseVacuum => 'Compactează baza de date la următoarea pornire';
 
   @override
-  String get adminDatabaseVacuumHelp =>
-      'Reconstruiește fișierul bazei de date ca să ocupe cât mai puțin spațiu, ceea ce poate îmbunătăți performanța. Serverul nu poate fi folosit cât timp rulează și nu afișează progresul, așa că nu îl închide forțat. Opțiunea se dezactivează automat după acea pornire.';
+  String get adminDatabaseVacuumHelp => 'Reconstruiește fișierul bazei de date ca să ocupe cât mai puțin spațiu, ceea ce poate îmbunătăți performanța. Serverul nu poate fi folosit cât timp rulează și nu afișează progresul, așa că nu îl închide forțat. Opțiunea se dezactivează automat după acea pornire.';
 
   @override
   String get adminDrawerCinemaIntros => 'Intro-uri de cinema';
 
   @override
-  String get adminPageDescCinemaIntros =>
-      'Trailere și intro-uri înainte de redare';
+  String get adminPageDescCinemaIntros => 'Trailere și intro-uri înainte de redare';
 
   @override
   String get adminCinemaIntrosPlayBefore => 'Redă intro-urile înainte de';
 
   @override
-  String get adminCinemaIntrosUpcoming =>
-      'Include trailere ale filmelor noi și viitoare';
+  String get adminCinemaIntrosUpcoming => 'Include trailere ale filmelor noi și viitoare';
 
   @override
-  String get adminCinemaIntrosOlder =>
-      'Include trailere ale filmelor mai vechi';
+  String get adminCinemaIntrosOlder => 'Include trailere ale filmelor mai vechi';
 
   @override
-  String get adminCinemaIntrosLibrary =>
-      'Include trailere ale filmelor din bibliotecile mele';
+  String get adminCinemaIntrosLibrary => 'Include trailere ale filmelor din bibliotecile mele';
 
   @override
-  String get adminCinemaIntrosLibraryHelp =>
-      'Necesită configurarea trailerelor locale.';
+  String get adminCinemaIntrosLibraryHelp => 'Necesită configurarea trailerelor locale.';
 
   @override
   String get adminCinemaIntrosCount => 'Număr de trailere de redat';
@@ -7803,20 +7371,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminCinemaIntrosParental => 'Control parental inteligent';
 
   @override
-  String get adminCinemaIntrosParentalHelp =>
-      'Alege doar trailere cu o clasificare egală sau inferioară conținutului vizionat.';
+  String get adminCinemaIntrosParentalHelp => 'Alege doar trailere cu o clasificare egală sau inferioară conținutului vizionat.';
 
   @override
-  String get adminCinemaIntrosUnwatchedOnly =>
-      'Redă intro-uri doar înainte de conținut nevizionat';
+  String get adminCinemaIntrosUnwatchedOnly => 'Redă intro-uri doar înainte de conținut nevizionat';
 
   @override
-  String get adminCinemaIntrosSimilarOnly =>
-      'Redă doar trailere similare cu conținutul vizionat';
+  String get adminCinemaIntrosSimilarOnly => 'Redă doar trailere similare cu conținutul vizionat';
 
   @override
-  String get adminCinemaIntrosSimilarOnlyHelp =>
-      'Pe baza genurilor, etichetelor, studiourilor comune și așa mai departe.';
+  String get adminCinemaIntrosSimilarOnlyHelp => 'Pe baza genurilor, etichetelor, studiourilor comune și așa mai departe.';
 
   @override
   String get adminCinemaIntrosCustom => 'Intro-uri personalizate';
@@ -7825,16 +7389,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminCinemaIntrosCustomPath => 'Folder cu intro-uri personalizate';
 
   @override
-  String get adminCinemaIntrosCustomPathHelp =>
-      'Un folder cu clipuri video. Unul este ales aleatoriu și este redat după trailere.';
+  String get adminCinemaIntrosCustomPathHelp => 'Un folder cu clipuri video. Unul este ales aleatoriu și este redat după trailere.';
 
   @override
-  String get adminCinemaIntrosCodecPath =>
-      'Folder cu intro-uri pentru codecuri';
+  String get adminCinemaIntrosCodecPath => 'Folder cu intro-uri pentru codecuri';
 
   @override
-  String get adminCinemaIntrosCodecPathHelp =>
-      'Un folder cu clipuri video. Cel al cărui nume de fișier corespunde codecului video, codecului audio, profilului audio sau unei etichete este redat înaintea conținutului principal.';
+  String get adminCinemaIntrosCodecPathHelp => 'Un folder cu clipuri video. Cel al cărui nume de fișier corespunde codecului video, codecului audio, profilului audio sau unei etichete este redat înaintea conținutului principal.';
 
   @override
   String get adminDrawerDlna => 'DLNA';
@@ -7846,68 +7407,58 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminDlnaPlayTo => 'Activează DLNA Play To';
 
   @override
-  String get adminDlnaPlayToHelp =>
-      'Emby poate găsi dispozitive din rețeaua ta și le poate controla de la distanță.';
+  String get adminDlnaPlayToHelp => 'Emby poate găsi dispozitive din rețeaua ta și le poate controla de la distanță.';
 
   @override
   String get adminDlnaServer => 'Activează serverul DLNA';
 
   @override
-  String get adminDlnaServerHelp =>
-      'Permite serverului să transmită conținut media către dispozitive DLNA.';
+  String get adminDlnaServerHelp => 'Permite serverului să transmită conținut media către dispozitive DLNA.';
 
   @override
   String get adminDlnaDefaultUser => 'Utilizator implicit';
 
   @override
-  String get adminDlnaDefaultUserHelp =>
-      'Utilizatorul ale cărui biblioteci sunt vizibile pe dispozitivele conectate. Un profil de dispozitiv poate suprascrie această setare.';
+  String get adminDlnaDefaultUserHelp => 'Utilizatorul ale cărui biblioteci sunt vizibile pe dispozitivele conectate. Un profil de dispozitiv poate suprascrie această setare.';
 
   @override
   String get adminDlnaDebugLog => 'Activează jurnalizarea de depanare DLNA';
 
   @override
-  String get adminDlnaDebugLogHelp =>
-      'Generează fișiere de jurnal mari. Activeaz-o doar în timpul depanării.';
+  String get adminDlnaDebugLogHelp => 'Generează fișiere de jurnal mari. Activeaz-o doar în timpul depanării.';
 
   @override
   String get adminDrawerCameraUpload => 'Încărcare de pe cameră';
 
   @override
-  String get adminPageDescCameraUpload =>
-      'Unde sunt salvate fotografiile de pe telefoane';
+  String get adminPageDescCameraUpload => 'Unde sunt salvate fotografiile de pe telefoane';
 
   @override
   String get adminCameraUploadPath => 'Folder pentru încărcarea de pe cameră';
 
   @override
-  String get adminCameraUploadPathHelp =>
-      'Lasă câmpul gol pentru a folosi folderul implicit. Un folder personalizat trebuie adăugat și ca bibliotecă.';
+  String get adminCameraUploadPathHelp => 'Lasă câmpul gol pentru a folosi folderul implicit. Un folder personalizat trebuie adăugat și ca bibliotecă.';
 
   @override
-  String get adminCameraUploadSubfolders =>
-      'Creează un subfolder pentru fiecare dispozitiv';
+  String get adminCameraUploadSubfolders => 'Creează un subfolder pentru fiecare dispozitiv';
 
   @override
   String get adminDrawerConversions => 'Conversii';
 
   @override
-  String get adminPageDescConversions =>
-      'Conținut media convertit și descărcări';
+  String get adminPageDescConversions => 'Conținut media convertit și descărcări';
 
   @override
   String get adminConversionsTempPath => 'Folder pentru fișiere temporare';
 
   @override
-  String get adminConversionsTempPathHelp =>
-      'Unde este păstrat conținutul media în timp ce este convertit.';
+  String get adminConversionsTempPathHelp => 'Unde este păstrat conținutul media în timp ce este convertit.';
 
   @override
   String get adminConversionsFullSpeed => 'Convertește la viteză maximă';
 
   @override
-  String get adminConversionsFullSpeedHelp =>
-      'Implicit, conversiile rulează încet pentru a menține încărcarea redusă.';
+  String get adminConversionsFullSpeedHelp => 'Implicit, conversiile rulează încet pentru a menține încărcarea redusă.';
 
   @override
   String get adminDrawerPremiere => 'Emby Premiere';
@@ -7922,8 +7473,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPremiereInactive => 'Acest server nu are o cheie Premiere.';
 
   @override
-  String get adminPremiereKeyInvalid =>
-      'O cheie este configurată, dar nu este activă. Este posibil să fie tastată greșit sau expirată.';
+  String get adminPremiereKeyInvalid => 'O cheie este configurată, dar nu este activă. Este posibil să fie tastată greșit sau expirată.';
 
   @override
   String get adminPremiereCurrentKey => 'Cheia curentă';
@@ -7932,8 +7482,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPremiereNewKey => 'Cheie nouă';
 
   @override
-  String get adminPremiereNewKeyHint =>
-      'Lipește cheia din e-mailul tău Emby Premiere.';
+  String get adminPremiereNewKeyHint => 'Lipește cheia din e-mailul tău Emby Premiere.';
 
   @override
   String get adminPremiereSaveKey => 'Salvează cheia';
@@ -7942,8 +7491,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPremiereRemoveKey => 'Elimină cheia';
 
   @override
-  String get adminPremiereKeyRejected =>
-      'Emby a salvat cheia, dar nu a acceptat-o.';
+  String get adminPremiereKeyRejected => 'Emby a salvat cheia, dar nu a acceptat-o.';
 
   @override
   String get adminPremiereLoadFailed => 'Nu s-a putut încărca starea Premiere';
@@ -7952,12 +7500,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get embyPremiereRequiredTitle => 'Necesită Emby Premiere';
 
   @override
-  String get embyPremiereRequiredBody =>
-      'Necesită un abonament Emby Premiere activ pe server.';
+  String get embyPremiereRequiredBody => 'Necesită un abonament Emby Premiere activ pe server.';
 
   @override
-  String get embyPremiereRequiredSaveBody =>
-      'Necesită un abonament Emby Premiere activ. Emby păstrează setarea, dar nu o va folosi până când Premiere devine activ.';
+  String get embyPremiereRequiredSaveBody => 'Necesită un abonament Emby Premiere activ. Emby păstrează setarea, dar nu o va folosi până când Premiere devine activ.';
 
   @override
   String get embyPremiereLearnMore => 'Află mai multe';
@@ -7969,8 +7515,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get embyPremiereEnterKey => 'Introdu cheia';
 
   @override
-  String get adminPremiereNote =>
-      'Necesită Emby Premiere. Serverul păstrează această setare, dar nu o va folosi până când Premiere devine activ.';
+  String get adminPremiereNote => 'Necesită Emby Premiere. Serverul păstrează această setare, dar nu o va folosi până când Premiere devine activ.';
 
   @override
   String adminExternalIdLabel(String name) {
@@ -7996,12 +7541,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminExternalIdTypeBook => 'Carte';
 
   @override
-  String get adminPlaybackHwAccelWarning =>
-      'Accelerarea hardware poate fi instabilă pe unele sisteme. Menține sistemul de operare și driverele video actualizate și setează această opțiune înapoi pe „Fără” dacă redarea video se oprește.';
+  String get adminPlaybackHwAccelWarning => 'Accelerarea hardware poate fi instabilă pe unele sisteme. Menține sistemul de operare și driverele video actualizate și setează această opțiune înapoi pe „Fără” dacă redarea video se oprește.';
 
   @override
-  String get adminLibMetadataChangeHelp =>
-      'Modificările setărilor de metadate se aplică conținutului nou. Pentru a actualiza conținutul existent, reîmprospătează-l din pagina sa de detalii sau reîmprospătează biblioteca.';
+  String get adminLibMetadataChangeHelp => 'Modificările setărilor de metadate se aplică conținutului nou. Pentru a actualiza conținutul existent, reîmprospătează-l din pagina sa de detalii sau reîmprospătează biblioteca.';
 
   @override
   String get adminLibFetcherSettings => 'Setări de preluare';
@@ -8015,12 +7558,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibFetchImages => 'Preia imagini';
 
   @override
-  String get adminLibMaxBackdrops =>
-      'Număr maxim de imagini de fundal per element';
+  String get adminLibMaxBackdrops => 'Număr maxim de imagini de fundal per element';
 
   @override
-  String get adminLibMinBackdropWidth =>
-      'Lățime minimă la descărcarea imaginii de fundal';
+  String get adminLibMinBackdropWidth => 'Lățime minimă la descărcarea imaginii de fundal';
 
   @override
   String get adminImageTypeArt => 'Clearart';
@@ -8041,8 +7582,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminActivityMediaDetails => 'Detalii media';
 
   @override
-  String get adminNetworkingOtherPublishedUriHint =>
-      'de ex. 192.168.1.0/24=http://192.168.1.5:8096';
+  String get adminNetworkingOtherPublishedUriHint => 'de ex. 192.168.1.0/24=http://192.168.1.5:8096';
 
   @override
   String get adminMetadataFieldOriginalLanguage => 'Limba originală';
@@ -8096,30 +7636,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminMetadataFieldAspectRatio => 'Raportul de aspect original';
 
   @override
-  String get adminMetadataFieldAirsBeforeSeason =>
-      'Se difuzează înainte de sezonul';
+  String get adminMetadataFieldAirsBeforeSeason => 'Se difuzează înainte de sezonul';
 
   @override
   String get adminMetadataFieldAirsAfterSeason => 'Se difuzează după sezonul';
 
   @override
-  String get adminMetadataFieldAirsBeforeEpisode =>
-      'Se difuzează înainte de episodul';
+  String get adminMetadataFieldAirsBeforeEpisode => 'Se difuzează înainte de episodul';
 
   @override
-  String get adminMetadataNamesHelp =>
-      'Separă mai multe nume cu punct și virgulă.';
+  String get adminMetadataNamesHelp => 'Separă mai multe nume cu punct și virgulă.';
 
   @override
   String get adminMetadataSectionRatings => 'Evaluări';
 
   @override
-  String get adminMetadataItemLocked =>
-      'Metadatele acestui element sunt blocate. Deblochează-le înainte de a-l identifica.';
+  String get adminMetadataItemLocked => 'Metadatele acestui element sunt blocate. Deblochează-le înainte de a-l identifica.';
 
   @override
-  String get adminMetadataNameOrIdRequired =>
-      'Introdu un nume sau un ID extern.';
+  String get adminMetadataNameOrIdRequired => 'Introdu un nume sau un ID extern.';
 
   @override
   String get adminLibMetadataReaders => 'Cititoare de metadate';
@@ -8136,42 +7671,34 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibEnableLibrary => 'Activează biblioteca';
 
   @override
-  String get adminLibEnableLibraryHelp =>
-      'Dezactivarea bibliotecii o ascunde din toate vizualizările utilizatorilor.';
+  String get adminLibEnableLibraryHelp => 'Dezactivarea bibliotecii o ascunde din toate vizualizările utilizatorilor.';
 
   @override
-  String get adminLibSaveLyricsWithMedia =>
-      'Salvează versurile în folderele media';
+  String get adminLibSaveLyricsWithMedia => 'Salvează versurile în folderele media';
 
   @override
-  String get adminLibUseCustomTagDelimiters =>
-      'Folosește un separator personalizat de etichete';
+  String get adminLibUseCustomTagDelimiters => 'Folosește un separator personalizat de etichete';
 
   @override
-  String get adminLibCustomTagDelimiters =>
-      'Separator personalizat de etichete';
+  String get adminLibCustomTagDelimiters => 'Separator personalizat de etichete';
 
   @override
-  String get adminLibCustomTagDelimitersHelp =>
-      'Caracterele considerate separatori între etichete.';
+  String get adminLibCustomTagDelimitersHelp => 'Caracterele considerate separatori între etichete.';
 
   @override
   String get adminLibDelimiterWhitelist => 'Listă albă de separatori';
 
   @override
-  String get adminLibDelimiterWhitelistHelp =>
-      'Elemente excluse de la separarea etichetelor, câte unul pe linie.';
+  String get adminLibDelimiterWhitelistHelp => 'Elemente excluse de la separarea etichetelor, câte unul pe linie.';
 
   @override
   String get adminLibDownloadLanguages => 'Limbi pentru descărcare';
 
   @override
-  String get adminLibraryFolderRequired =>
-      'Adaugă cel puțin un folder în această bibliotecă.';
+  String get adminLibraryFolderRequired => 'Adaugă cel puțin un folder în această bibliotecă.';
 
   @override
-  String get adminRenameLibraryWarning =>
-      'Redenumirea unei biblioteci duce la pierderea tuturor metadatelor ei. Continuă cu prudență.';
+  String get adminRenameLibraryWarning => 'Redenumirea unei biblioteci duce la pierderea tuturor metadatelor ei. Continuă cu prudență.';
 
   @override
   String adminDeleteLibraryConfirm(String name) {
@@ -8179,8 +7706,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminDeleteLibraryLocations =>
-      'Aceste locații media vor fi eliminate din bibliotecă:';
+  String get adminDeleteLibraryLocations => 'Aceste locații media vor fi eliminate din bibliotecă:';
 
   @override
   String get adminRefreshMode => 'Mod de reîmprospătare';
@@ -8192,12 +7718,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminRefreshModeMissing => 'Caută metadate lipsă';
 
   @override
-  String get adminReplaceTrickplayImages =>
-      'Înlocuiește imaginile trickplay existente';
+  String get adminReplaceTrickplayImages => 'Înlocuiește imaginile trickplay existente';
 
   @override
-  String get adminRefreshDialogHelp =>
-      'Metadatele sunt reîmprospătate pe baza setărilor și serviciilor de internet activate în panoul de control.';
+  String get adminRefreshDialogHelp => 'Metadatele sunt reîmprospătate pe baza setărilor și serviciilor de internet activate în panoul de control.';
 
   @override
   String adminActivityCount(String shown, String total) {
@@ -8235,15 +7759,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLiveTvDeleteTuner => 'Șterge dispozitivul tuner';
 
   @override
-  String get adminLiveTvDeleteTunerConfirm =>
-      'Sigur vrei să ștergi acest dispozitiv tuner?';
+  String get adminLiveTvDeleteTunerConfirm => 'Sigur vrei să ștergi acest dispozitiv tuner?';
 
   @override
   String get adminLiveTvDeleteProvider => 'Șterge furnizorul de ghid TV';
 
   @override
-  String get adminLiveTvDeleteProviderConfirm =>
-      'Sigur vrei să ștergi acest furnizor de ghid TV?';
+  String get adminLiveTvDeleteProviderConfirm => 'Sigur vrei să ștergi acest furnizor de ghid TV?';
 
   @override
   String get adminLiveTvProviderSaved => 'Furnizor de ghid TV salvat';
@@ -8261,8 +7783,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLiveTvNoTunerChannels => 'Nu au fost găsite canale pe tuner';
 
   @override
-  String get adminLiveTvXmltvPathHelp =>
-      'O cale sau un URL către un fișier XMLTV. Serverul îl citește și verifică dacă există actualizări. Ești responsabil de crearea și actualizarea fișierului.';
+  String get adminLiveTvXmltvPathHelp => 'O cale sau un URL către un fișier XMLTV. Serverul îl citește și verifică dacă există actualizări. Ești responsabil de crearea și actualizarea fișierului.';
 
   @override
   String adminLiveTvSdCreateAccount(String url) {
@@ -8276,23 +7797,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLiveTvSdLineup => 'Grilă de canale';
 
   @override
-  String get adminLiveTvSdSelectLineup =>
-      'Selectează o grilă de canale. Dacă nu apare niciuna în listă, verifică numele de utilizator, parola și codul poștal.';
+  String get adminLiveTvSdSelectLineup => 'Selectează o grilă de canale. Dacă nu apare niciuna în listă, verifică numele de utilizator, parola și codul poștal.';
 
   @override
-  String get adminLiveTvGuideDays =>
-      'Numărul de zile de descărcat pentru ghidul TV';
+  String get adminLiveTvGuideDays => 'Numărul de zile de descărcat pentru ghidul TV';
 
   @override
-  String get adminLiveTvGuideDaysHelp =>
-      'Mai multe zile îți permit să programezi mai din timp și să vezi mai multe programe, dar descărcarea durează mai mult. Opțiunea „Automat” alege o valoare în funcție de numărul de canale.';
+  String get adminLiveTvGuideDaysHelp => 'Mai multe zile îți permit să programezi mai din timp și să vezi mai multe programe, dar descărcarea durează mai mult. Opțiunea „Automat” alege o valoare în funcție de numărul de canale.';
 
   @override
   String get adminLiveTvRecordingPath => 'Cale implicită pentru înregistrări';
 
   @override
-  String get adminLiveTvRecordingPathHelp =>
-      'Unde sunt salvate înregistrările. Dacă este gol, se folosește folderul cu date de program al serverului.';
+  String get adminLiveTvRecordingPathHelp => 'Unde sunt salvate înregistrările. Dacă este gol, se folosește folderul cu date de program al serverului.';
 
   @override
   String get adminLiveTvStartWhenPossible => 'Începe când este posibil';
@@ -8310,8 +7827,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLiveTvSectionGuide => 'Date ghid TV';
 
   @override
-  String get adminLiveTvSectionDefaultRecording =>
-      'Setări implicite de înregistrare';
+  String get adminLiveTvSectionDefaultRecording => 'Setări implicite de înregistrare';
 
   @override
   String get adminLiveTvSectionMetadata => 'Metadate pentru înregistrări';
@@ -8334,15 +7850,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminDeleteFromAllLibraries => 'Toate bibliotecile';
 
   @override
-  String get adminUserDisabledBanner =>
-      'Acest utilizator este dezactivat. Oprește opțiunea „Dezactivat” din Permisiuni pentru a-i permite să se autentifice din nou.';
+  String get adminUserDisabledBanner => 'Acest utilizator este dezactivat. Oprește opțiunea „Dezactivat” din Permisiuni pentru a-i permite să se autentifice din nou.';
 
   @override
   String get adminNewPasswordEmpty => 'Parola nouă nu poate fi goală';
 
   @override
-  String get adminScheduleStartBeforeEnd =>
-      'Ora de început trebuie să fie înainte de ora de sfârșit';
+  String get adminScheduleStartBeforeEnd => 'Ora de început trebuie să fie înainte de ora de sfârșit';
 
   @override
   String get adminDashboardAlerts => 'Alerte';
@@ -8406,8 +7920,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminDeleteTaskTrigger => 'Șterge declanșatorul sarcinii';
 
   @override
-  String get adminDeleteTaskTriggerConfirm =>
-      'Sigur vrei să ștergi acest declanșator al sarcinii?';
+  String get adminDeleteTaskTriggerConfirm => 'Sigur vrei să ștergi acest declanșator al sarcinii?';
 
   @override
   String adminTaskTriggerEveryMinutes(String minutes) {
@@ -8433,12 +7946,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminTimeLimitHours => 'Limită de timp (ore)';
 
   @override
-  String get adminTranscodingDecodingFor =>
-      'Activează decodarea hardware pentru';
+  String get adminTranscodingDecodingFor => 'Activează decodarea hardware pentru';
 
   @override
-  String get adminTranscodingThreadCountHelp =>
-      'Numărul maxim de fire de execuție pe care le poate folosi o transcodare. Mai puține fire reduc utilizarea CPU, dar pot fi prea lente pentru o redare fluidă.';
+  String get adminTranscodingThreadCountHelp => 'Numărul maxim de fire de execuție pe care le poate folosi o transcodare. Mai puține fire reduc utilizarea CPU, dar pot fi prea lente pentru o redare fluidă.';
 
   @override
   String get adminTranscodingThreadMax => 'Maxim';
@@ -8447,15 +7958,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminTranscodingFfmpegPath => 'Cale FFmpeg';
 
   @override
-  String get adminTranscodingFfmpegPathHelp =>
-      'Instanța FFmpeg rulată de server. Se configurează pe server, nu aici.';
+  String get adminTranscodingFfmpegPathHelp => 'Instanța FFmpeg rulată de server. Se configurează pe server, nu aici.';
 
   @override
   String get adminTranscodingAudioSeek => 'Strategie de derulare audio';
 
   @override
-  String get adminTranscodingAudioSeekHelp =>
-      'Modul în care serverul gestionează semnalul audio când derulezi într-un flux HLS.';
+  String get adminTranscodingAudioSeekHelp => 'Modul în care serverul gestionează semnalul audio când derulezi într-un flux HLS.';
 
   @override
   String get adminTranscodingTrimCopiedAudio => 'Trunchiere audio copiat';
@@ -8464,20 +7973,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminTranscodingTranscodeAudio => 'Transcodare audio';
 
   @override
-  String get adminResumeMinAudiobookMinutes =>
-      'Prag minim de reluare pentru cărți audio (minute)';
+  String get adminResumeMinAudiobookMinutes => 'Prag minim de reluare pentru cărți audio (minute)';
 
   @override
-  String get adminResumeMinAudiobookHelp =>
-      'Cărțile audio oprite înainte de acest prag sunt considerate neascultate.';
+  String get adminResumeMinAudiobookHelp => 'Cărțile audio oprite înainte de acest prag sunt considerate neascultate.';
 
   @override
-  String get adminResumeAudiobookRemaining =>
-      'Minute rămase pentru reluarea cărții audio';
+  String get adminResumeAudiobookRemaining => 'Minute rămase pentru reluarea cărții audio';
 
   @override
-  String get adminResumeAudiobookRemainingHelp =>
-      'Cărțile audio oprite cu mai puțin de atâtea minute rămase sunt considerate ascultate.';
+  String get adminResumeAudiobookRemainingHelp => 'Cărțile audio oprite cu mai puțin de atâtea minute rămase sunt considerate ascultate.';
 
   @override
   String get adminBrandingSplashSection => 'Ecran de pornire';
@@ -8486,8 +7991,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminBrandingSectionWebClient => 'Client web';
 
   @override
-  String get adminBrandingSplashSizeHint =>
-      'Imaginile personalizate trebuie să aibă raportul de aspect 16x9 și o dimensiune minimă de 1920x1080.';
+  String get adminBrandingSplashSizeHint => 'Imaginile personalizate trebuie să aibă raportul de aspect 16x9 și o dimensiune minimă de 1920x1080.';
 
   @override
   String get adminNetworkingSectionServerAddress => 'Setări adresă server';
@@ -8496,8 +8000,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminNetworkingSectionHttps => 'Setări HTTPS';
 
   @override
-  String get adminNetworkingSectionRemoteAccess =>
-      'Setări acces de la distanță';
+  String get adminNetworkingSectionRemoteAccess => 'Setări acces de la distanță';
 
   @override
   String get adminNetworkingSectionIpProtocols => 'Protocoale IP';
@@ -8512,140 +8015,112 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminNetworkingLocalHttpPort => 'Număr port HTTP local';
 
   @override
-  String get adminNetworkingLocalHttpPortHelp =>
-      'Numărul portului TCP pentru serverul HTTP.';
+  String get adminNetworkingLocalHttpPortHelp => 'Numărul portului TCP pentru serverul HTTP.';
 
   @override
-  String get adminNetworkingEnableHttpsHelp =>
-      'Ascultă pe portul HTTPS. Pentru ca această setare să aibă efect, trebuie configurat și un certificat valid.';
+  String get adminNetworkingEnableHttpsHelp => 'Ascultă pe portul HTTPS. Pentru ca această setare să aibă efect, trebuie configurat și un certificat valid.';
 
   @override
   String get adminNetworkingLocalHttpsPort => 'Număr port HTTPS local';
 
   @override
-  String get adminNetworkingLocalHttpsPortHelp =>
-      'Numărul portului TCP pentru serverul HTTPS.';
+  String get adminNetworkingLocalHttpsPortHelp => 'Numărul portului TCP pentru serverul HTTPS.';
 
   @override
-  String get adminNetworkingBaseUrlHelp =>
-      'Adaugă un subdirector la URL-ul serverului, de exemplu https://example.com/jellyfin.';
+  String get adminNetworkingBaseUrlHelp => 'Adaugă un subdirector la URL-ul serverului, de exemplu https://example.com/jellyfin.';
 
   @override
   String get adminNetworkingBindAddress => 'Asociază cu adresa de rețea locală';
 
   @override
-  String get adminNetworkingBindAddressHelp =>
-      'Suprascrie adresa IP locală a serverului HTTP. Lasă câmpul gol pentru a se asocia cu toate adresele. Modificarea necesită repornire.';
+  String get adminNetworkingBindAddressHelp => 'Suprascrie adresa IP locală a serverului HTTP. Lasă câmpul gol pentru a se asocia cu toate adresele. Modificarea necesită repornire.';
 
   @override
-  String get adminNetworkingLanNetworksHelp =>
-      'Adrese IP sau intrări IP/mască de rețea pentru rețelele tratate drept locale în limitele de lățime de bandă și acces de la distanță. Lasă câmpul gol pentru a trata toate adresele RFC1918 drept locale.';
+  String get adminNetworkingLanNetworksHelp => 'Adrese IP sau intrări IP/mască de rețea pentru rețelele tratate drept locale în limitele de lățime de bandă și acces de la distanță. Lasă câmpul gol pentru a trata toate adresele RFC1918 drept locale.';
 
   @override
-  String get adminNetworkingKnownProxiesHelp =>
-      'Adrese IP sau nume de gazdă ale serverelor proxy din fața acestui server. Necesare pentru a citi antetele X-Forwarded-For. Modificarea necesită repornire.';
+  String get adminNetworkingKnownProxiesHelp => 'Adrese IP sau nume de gazdă ale serverelor proxy din fața acestui server. Necesare pentru a citi antetele X-Forwarded-For. Modificarea necesită repornire.';
 
   @override
-  String get adminNetworkingCustomCertPath =>
-      'Cale certificat SSL personalizat';
+  String get adminNetworkingCustomCertPath => 'Cale certificat SSL personalizat';
 
   @override
-  String get adminNetworkingCertPathHelp =>
-      'Calea către un fișier PKCS #12 cu certificat și cheie privată, pentru TLS pe un domeniu personalizat.';
+  String get adminNetworkingCertPathHelp => 'Calea către un fișier PKCS #12 cu certificat și cheie privată, pentru TLS pe un domeniu personalizat.';
 
   @override
-  String get adminNetworkingCertPasswordHelp =>
-      'Introdu parola dacă certificatul necesită una.';
+  String get adminNetworkingCertPasswordHelp => 'Introdu parola dacă certificatul necesită una.';
 
   @override
-  String get adminNetworkingAllowRemote =>
-      'Permite conexiunile de la distanță către acest server';
+  String get adminNetworkingAllowRemote => 'Permite conexiunile de la distanță către acest server';
 
   @override
-  String get adminNetworkingAllowRemoteHelp =>
-      'Când este dezactivat, toate conexiunile de la distanță sunt blocate.';
+  String get adminNetworkingAllowRemoteHelp => 'Când este dezactivat, toate conexiunile de la distanță sunt blocate.';
 
   @override
-  String get adminNetworkingRemoteIpFilterHelp =>
-      'Adrese IP sau intrări IP/mască de rețea ale rețelelor de la distanță. Lasă câmpul gol pentru a permite toate adresele de la distanță.';
+  String get adminNetworkingRemoteIpFilterHelp => 'Adrese IP sau intrări IP/mască de rețea ale rețelelor de la distanță. Lasă câmpul gol pentru a permite toate adresele de la distanță.';
 
   @override
-  String get adminNetworkingRemoteIpFilterMode =>
-      'Mod de filtrare a adreselor IP de la distanță';
+  String get adminNetworkingRemoteIpFilterMode => 'Mod de filtrare a adreselor IP de la distanță';
 
   @override
-  String get adminNetworkingPublicHttpPortHelp =>
-      'Portul public asociat cu portul HTTP local.';
+  String get adminNetworkingPublicHttpPortHelp => 'Portul public asociat cu portul HTTP local.';
 
   @override
-  String get adminNetworkingPublicHttpsPortHelp =>
-      'Portul public asociat cu portul HTTPS local.';
+  String get adminNetworkingPublicHttpsPortHelp => 'Portul public asociat cu portul HTTPS local.';
 
   @override
-  String get adminNetworkingAutoDiscoveryLabel =>
-      'Activează descoperirea automată';
+  String get adminNetworkingAutoDiscoveryLabel => 'Activează descoperirea automată';
 
   @override
-  String get adminNetworkingAutoDiscoveryHelp =>
-      'Permite aplicațiilor să găsească acest server pe portul UDP 7359.';
+  String get adminNetworkingAutoDiscoveryHelp => 'Permite aplicațiilor să găsească acest server pe portul UDP 7359.';
 
   @override
-  String get adminNetworkingSamePublishedUri =>
-      'Folosește același URI publicat al serverului pentru accesul intern și extern';
+  String get adminNetworkingSamePublishedUri => 'Folosește același URI publicat al serverului pentru accesul intern și extern';
 
   @override
   String get adminNetworkingPublishedUri => 'URI publicat al serverului';
 
   @override
-  String get adminNetworkingPublishedUriHelp =>
-      'Suprascrie URI-ul transmis de server, în funcție de interfață sau de adresa IP a clientului.';
+  String get adminNetworkingPublishedUriHelp => 'Suprascrie URI-ul transmis de server, în funcție de interfață sau de adresa IP a clientului.';
 
   @override
   String get adminNetworkingInternalUri => 'URI intern';
 
   @override
-  String get adminNetworkingInternalUriHelp =>
-      'URI-ul publicat al serverului pentru acces intern.';
+  String get adminNetworkingInternalUriHelp => 'URI-ul publicat al serverului pentru acces intern.';
 
   @override
   String get adminNetworkingExternalUri => 'URI extern';
 
   @override
-  String get adminNetworkingExternalUriHelp =>
-      'URI-ul publicat al serverului pentru acces extern.';
+  String get adminNetworkingExternalUriHelp => 'URI-ul publicat al serverului pentru acces extern.';
 
   @override
   String get adminNetworkingOtherPublishedUris => 'Alte URI-uri publicate';
 
   @override
-  String get adminNetworkingOtherPublishedUrisHelp =>
-      'URI-uri pentru o subrețea sau o interfață, scrise sub forma subrețea=URI.';
+  String get adminNetworkingOtherPublishedUrisHelp => 'URI-uri pentru o subrețea sau o interfață, scrise sub forma subrețea=URI.';
 
   @override
-  String get adminBackupsHelp =>
-      'Creează și restaurează instantanee ale serverului. Acestea pot include baza de date, metadatele, subtitrările și imaginile trickplay.';
+  String get adminBackupsHelp => 'Creează și restaurează instantanee ale serverului. Acestea pot include baza de date, metadatele, subtitrările și imaginile trickplay.';
 
   @override
-  String get adminBackupDisclaimer =>
-      'În funcție de dimensiunea bibliotecii, realizarea copiei de rezervă poate dura ceva timp.';
+  String get adminBackupDisclaimer => 'În funcție de dimensiunea bibliotecii, realizarea copiei de rezervă poate dura ceva timp.';
 
   @override
   String get adminBackupTasksWarningTitle => 'Sarcinile programate rulează';
 
   @override
-  String get adminBackupTasksWarning =>
-      'Oprește aceste sarcini sau așteaptă să se finalizeze înainte să creezi o copie de rezervă.';
+  String get adminBackupTasksWarning => 'Oprește aceste sarcini sau așteaptă să se finalizeze înainte să creezi o copie de rezervă.';
 
   @override
-  String get adminBackupArchiveNotFound =>
-      'Serverul nu a putut găsi această arhivă de rezervă.';
+  String get adminBackupArchiveNotFound => 'Serverul nu a putut găsi această arhivă de rezervă.';
 
   @override
   String get adminRestoreInProgress => 'Restaurare în curs';
 
   @override
-  String get adminRestoreWaitingForServer =>
-      'Se așteaptă revenirea serverului.';
+  String get adminRestoreWaitingForServer => 'Se așteaptă revenirea serverului.';
 
   @override
   String get adminRestoreSucceeded => 'Restaurare finalizată';
@@ -8660,8 +8135,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPluginInstallConfirmTitle => 'Confirmă instalarea pluginului';
 
   @override
-  String get adminPluginInstallDisclaimer =>
-      'Instalarea unui plugin terț implică riscuri. Poate conține cod instabil sau malițios și se poate modifica oricând. Instalează doar pluginuri de la autori în care ai încredere și asigură-te că știi ce pot face, cum ar fi să interogheze servicii externe, să încetinească scanările bibliotecii sau să adauge sarcini în fundal.';
+  String get adminPluginInstallDisclaimer => 'Instalarea unui plugin terț implică riscuri. Poate conține cod instabil sau malițios și se poate modifica oricând. Instalează doar pluginuri de la autori în care ai încredere și asigură-te că știi ce pot face, cum ar fi să interogheze servicii externe, să încetinească scanările bibliotecii sau să adauge sarcini în fundal.';
 
   @override
   String get adminGroupOverview => 'Prezentare generală';
@@ -8685,12 +8159,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPagesLabel => 'Pagini';
 
   @override
-  String get adminPageDescDashboard =>
-      'Starea serverului, sesiuni și activitate recentă';
+  String get adminPageDescDashboard => 'Starea serverului, sesiuni și activitate recentă';
 
   @override
-  String get adminPageDescAnalytics =>
-      'Dimensiunile bibliotecilor, codecuri și formate';
+  String get adminPageDescAnalytics => 'Dimensiunile bibliotecilor, codecuri și formate';
 
   @override
   String get adminPageDescActivity => 'Tot ce s-a întâmplat pe server';
@@ -8699,8 +8171,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPageDescTasks => 'Scanări, curățări și declanșatoarele lor';
 
   @override
-  String get adminPageDescLibraries =>
-      'Foldere, scanere și furnizori de metadate';
+  String get adminPageDescLibraries => 'Foldere, scanere și furnizori de metadate';
 
   @override
   String get adminPageDescDisplay => 'Cum apar bibliotecile pentru utilizatori';
@@ -8712,45 +8183,37 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPageDescNfo => 'Citirea și salvarea fișierelor Kodi NFO';
 
   @override
-  String get adminPageDescLiveTv =>
-      'Tunere, date pentru ghidul TV și înregistrări';
+  String get adminPageDescLiveTv => 'Tunere, date pentru ghidul TV și înregistrări';
 
   @override
-  String get adminPageDescTranscoding =>
-      'Accelerare hardware, codificatoare, mapare de tonuri';
+  String get adminPageDescTranscoding => 'Accelerare hardware, codificatoare, mapare de tonuri';
 
   @override
-  String get adminPageDescResume =>
-      'Când elementele sunt considerate începute sau redate';
+  String get adminPageDescResume => 'Când elementele sunt considerate începute sau redate';
 
   @override
   String get adminPageDescStreaming => 'Limită pentru rata de biți la distanță';
 
   @override
-  String get adminPageDescTrickplay =>
-      'Miniaturi de previzualizare la derulare';
+  String get adminPageDescTrickplay => 'Miniaturi de previzualizare la derulare';
 
   @override
   String get adminPageDescUsers => 'Conturi, acces și control parental';
 
   @override
-  String get adminPageDescDevices =>
-      'Dispozitivele autentificate și numele acestora';
+  String get adminPageDescDevices => 'Dispozitivele autentificate și numele acestora';
 
   @override
   String get adminPageDescApiKeys => 'Chei pentru aplicații și scripturi';
 
   @override
-  String get adminPageDescSettings =>
-      'Numele serverului, limba, căile, performanța';
+  String get adminPageDescSettings => 'Numele serverului, limba, căile, performanța';
 
   @override
-  String get adminPageDescBranding =>
-      'Mesaj de autentificare, CSS personalizat, ecran de pornire';
+  String get adminPageDescBranding => 'Mesaj de autentificare, CSS personalizat, ecran de pornire';
 
   @override
-  String get adminPageDescNetworking =>
-      'Porturi, HTTPS, LAN și acces la distanță';
+  String get adminPageDescNetworking => 'Porturi, HTTPS, LAN și acces la distanță';
 
   @override
   String get adminPageDescPlugins => 'Pluginuri instalate și catalog';
@@ -8759,8 +8222,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPageDescRepositories => 'De unde provin pluginurile';
 
   @override
-  String get adminPageDescBackups =>
-      'Creează și restaurează copii de rezervă ale serverului';
+  String get adminPageDescBackups => 'Creează și restaurează copii de rezervă ale serverului';
 
   @override
   String get adminPageDescLogs => 'Fișierele jurnal ale serverului';
@@ -8786,26 +8248,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLeaveTitle => 'Renunți la modificările nesalvate?';
 
   @override
-  String get adminLeaveMessage =>
-      'Modificările de pe această pagină nu au fost încă salvate.';
+  String get adminLeaveMessage => 'Modificările de pe această pagină nu au fost încă salvate.';
 
   @override
   String get adminKeepEditing => 'Continuă editarea';
 
   @override
-  String get adminDashboardLoadFailed =>
-      'Nu s-a putut încărca panoul de control';
+  String get adminDashboardLoadFailed => 'Nu s-a putut încărca panoul de control';
 
   @override
   String get adminMediaOverview => 'Prezentare generală a conținutului media';
 
   @override
-  String get adminMediaTotalsError =>
-      'Nu s-au putut încărca totalurile media ale serverului.';
+  String get adminMediaTotalsError => 'Nu s-au putut încărca totalurile media ale serverului.';
 
   @override
-  String get adminMediaOverviewSubtitle =>
-      'O privire rapidă asupra cât conținut se află pe acest server.';
+  String get adminMediaOverviewSubtitle => 'O privire rapidă asupra cât conținut se află pe acest server.';
 
   @override
   String adminPluginUpdatesAvailable(int count) {
@@ -8879,12 +8337,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminServerRebootInProgress =>
-      'Repornirea serverului este în curs';
+  String get adminServerRebootInProgress => 'Repornirea serverului este în curs';
 
   @override
-  String get adminServerRebootMessage =>
-      'Repornirea serverului este în curs, repornește BooPlayer';
+  String get adminServerRebootMessage => 'Repornirea serverului este în curs, repornește BooPlayer';
 
   @override
   String get adminActiveSessions => 'Sesiuni active';
@@ -8981,8 +8437,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminCustomName => 'Nume personalizat';
 
   @override
-  String get adminDeviceNameUpdated =>
-      'Numele dispozitivului a fost actualizat';
+  String get adminDeviceNameUpdated => 'Numele dispozitivului a fost actualizat';
 
   @override
   String adminDeviceUpdateFailed(String error) {
@@ -9107,12 +8562,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminAddPath => 'Adaugă o cale';
 
   @override
-  String get adminBrowseFilesystem =>
-      'Răsfoiește sistemul de fișiere al serverului:';
+  String get adminBrowseFilesystem => 'Răsfoiește sistemul de fișiere al serverului:';
 
   @override
-  String get adminPreferredMetadataLanguage =>
-      'Limba preferată pentru metadate';
+  String get adminPreferredMetadataLanguage => 'Limba preferată pentru metadate';
 
   @override
   String get adminMetadataLanguageHint => 'de ex. en, de, fr';
@@ -9136,8 +8589,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibMetadataSavers => 'Servicii de salvare a metadatelor';
 
   @override
-  String get adminLibSubtitleDownloaders =>
-      'Servicii de descărcare a subtitrărilor';
+  String get adminLibSubtitleDownloaders => 'Servicii de descărcare a subtitrărilor';
 
   @override
   String get adminLibLyricDownloaders => 'Servicii de descărcare a versurilor';
@@ -9153,8 +8605,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminLibNoDownloaders =>
-      'Acest server nu oferă servicii de descărcare pentru acest tip de bibliotecă.';
+  String get adminLibNoDownloaders => 'Acest server nu oferă servicii de descărcare pentru acest tip de bibliotecă.';
 
   @override
   String get adminLibrarySectionGeneral => 'General';
@@ -9184,15 +8635,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibRealtimeMonitor => 'Activează monitorizarea în timp real';
 
   @override
-  String get adminLibRealtimeMonitorHint =>
-      'Detectează modificările fișierelor și le procesează automat.';
+  String get adminLibRealtimeMonitorHint => 'Detectează modificările fișierelor și le procesează automat.';
 
   @override
   String get adminLibEnablePhotos => 'Afișează fotografiile';
 
   @override
-  String get adminLibSaveLocalMetadata =>
-      'Salvează imaginile în folderele media';
+  String get adminLibSaveLocalMetadata => 'Salvează imaginile în folderele media';
 
   @override
   String get adminLibRefreshInterval => 'Reîmprospătare automată a metadatelor';
@@ -9210,12 +8659,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibDisplaySection => 'Afișarea bibliotecii';
 
   @override
-  String get adminLibFolderView =>
-      'Afișează o vizualizare de foldere pentru folderele media simple';
+  String get adminLibFolderView => 'Afișează o vizualizare de foldere pentru folderele media simple';
 
   @override
-  String get adminLibSpecialsInSeasons =>
-      'Afișează episoadele speciale în sezoanele în care au fost difuzate';
+  String get adminLibSpecialsInSeasons => 'Afișează episoadele speciale în sezoanele în care au fost difuzate';
 
   @override
   String get adminLibGroupMovies => 'Grupează filmele în colecții';
@@ -9224,8 +8671,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibGroupShows => 'Grupează serialele în colecții';
 
   @override
-  String get adminLibExternalSuggestions =>
-      'Afișează conținut extern în sugestii';
+  String get adminLibExternalSuggestions => 'Afișează conținut extern în sugestii';
 
   @override
   String get adminLibDateAddedSection => 'Comportamentul datei adăugării';
@@ -9249,39 +8695,31 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibChaptersSection => 'Capitole';
 
   @override
-  String get adminLibDummyChapterDuration =>
-      'Durata capitolelor generate (secunde)';
+  String get adminLibDummyChapterDuration => 'Durata capitolelor generate (secunde)';
 
   @override
-  String get adminLibDummyChapterDurationHint =>
-      'Durata capitolelor generate pentru conținutul media care nu are capitole. Setează 0 pentru dezactivare.';
+  String get adminLibDummyChapterDurationHint => 'Durata capitolelor generate pentru conținutul media care nu are capitole. Setează 0 pentru dezactivare.';
 
   @override
-  String get adminLibChapterImageResolution =>
-      'Rezoluția imaginilor de capitol';
+  String get adminLibChapterImageResolution => 'Rezoluția imaginilor de capitol';
 
   @override
   String get adminLibNfoTitle => 'Setări NFO';
 
   @override
-  String get adminLibNfoHelp =>
-      'Metadatele NFO sunt compatibile cu Kodi și cu clienți similari. Setările se aplică tuturor bibliotecilor care salvează metadate NFO.';
+  String get adminLibNfoHelp => 'Metadatele NFO sunt compatibile cu Kodi și cu clienți similari. Setările se aplică tuturor bibliotecilor care salvează metadate NFO.';
 
   @override
-  String get adminLibKodiUser =>
-      'Utilizatorul pentru care se salvează datele de vizionare în fișierele NFO';
+  String get adminLibKodiUser => 'Utilizatorul pentru care se salvează datele de vizionare în fișierele NFO';
 
   @override
-  String get adminLibSaveImagePaths =>
-      'Salvează căile imaginilor în fișierele NFO';
+  String get adminLibSaveImagePaths => 'Salvează căile imaginilor în fișierele NFO';
 
   @override
-  String get adminLibPathSubstitution =>
-      'Activează substituția căilor pentru imaginile din fișierele NFO';
+  String get adminLibPathSubstitution => 'Activează substituția căilor pentru imaginile din fișierele NFO';
 
   @override
-  String get adminLibExtraThumbs =>
-      'Copiază imaginile extrafanart într-un folder extrathumbs';
+  String get adminLibExtraThumbs => 'Copiază imaginile extrafanart într-un folder extrathumbs';
 
   @override
   String get adminLibNone => 'Niciuna';
@@ -9295,16 +8733,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibEmbeddedTitles => 'Folosește titlurile încorporate';
 
   @override
-  String get adminLibEmbeddedExtrasTitles =>
-      'Folosește titlurile încorporate pentru materialele extra';
+  String get adminLibEmbeddedExtrasTitles => 'Folosește titlurile încorporate pentru materialele extra';
 
   @override
-  String get adminLibEmbeddedEpisodeInfos =>
-      'Folosește informațiile încorporate despre episoade';
+  String get adminLibEmbeddedEpisodeInfos => 'Folosește informațiile încorporate despre episoade';
 
   @override
-  String get adminLibAllowEmbeddedSubtitles =>
-      'Permite subtitrările încorporate';
+  String get adminLibAllowEmbeddedSubtitles => 'Permite subtitrările încorporate';
 
   @override
   String get adminLibEmbeddedAllowAll => 'Permite toate';
@@ -9319,58 +8754,46 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibEmbeddedAllowNone => 'Niciuna';
 
   @override
-  String get adminLibSkipIfEmbeddedSubs =>
-      'Omite descărcarea dacă există subtitrări încorporate';
+  String get adminLibSkipIfEmbeddedSubs => 'Omite descărcarea dacă există subtitrări încorporate';
 
   @override
-  String get adminLibSkipIfAudioMatches =>
-      'Omite descărcarea dacă pista audio corespunde limbii de descărcare';
+  String get adminLibSkipIfAudioMatches => 'Omite descărcarea dacă pista audio corespunde limbii de descărcare';
 
   @override
-  String get adminLibRequirePerfectMatch =>
-      'Necesită o potrivire perfectă a subtitrării';
+  String get adminLibRequirePerfectMatch => 'Necesită o potrivire perfectă a subtitrării';
 
   @override
-  String get adminLibSaveSubtitlesWithMedia =>
-      'Salvează subtitrările în folderele media';
+  String get adminLibSaveSubtitlesWithMedia => 'Salvează subtitrările în folderele media';
 
   @override
   String get adminLibChapterImageExtraction => 'Extrage imaginile de capitol';
 
   @override
-  String get adminLibChapterImagesDuringScan =>
-      'Extrage imaginile de capitol în timpul scanării bibliotecii';
+  String get adminLibChapterImagesDuringScan => 'Extrage imaginile de capitol în timpul scanării bibliotecii';
 
   @override
-  String get adminLibTrickplayExtraction =>
-      'Activează extragerea imaginilor Trickplay';
+  String get adminLibTrickplayExtraction => 'Activează extragerea imaginilor Trickplay';
 
   @override
-  String get adminLibTrickplayDuringScan =>
-      'Extrage imaginile Trickplay în timpul scanării bibliotecii';
+  String get adminLibTrickplayDuringScan => 'Extrage imaginile Trickplay în timpul scanării bibliotecii';
 
   @override
-  String get adminLibSaveTrickplayWithMedia =>
-      'Salvează imaginile Trickplay în folderele media';
+  String get adminLibSaveTrickplayWithMedia => 'Salvează imaginile Trickplay în folderele media';
 
   @override
-  String get adminLibAutomaticSeriesGrouping =>
-      'Îmbină automat serialele răspândite în mai multe foldere';
+  String get adminLibAutomaticSeriesGrouping => 'Îmbină automat serialele răspândite în mai multe foldere';
 
   @override
   String get adminLibSeasonZeroName => 'Numele afișat pentru sezonul zero';
 
   @override
-  String get adminLibLufsScan =>
-      'Activează scanarea LUFS pentru normalizarea audio';
+  String get adminLibLufsScan => 'Activează scanarea LUFS pentru normalizarea audio';
 
   @override
-  String get adminLibPreferNonstandardArtist =>
-      'Preferă eticheta non-standard pentru artiști';
+  String get adminLibPreferNonstandardArtist => 'Preferă eticheta non-standard pentru artiști';
 
   @override
-  String get adminLibAutoAddToCollection =>
-      'Adaugă automat filmele în colecții';
+  String get adminLibAutoAddToCollection => 'Adaugă automat filmele în colecții';
 
   @override
   String get adminLibraryNameRequired => 'Numele bibliotecii este obligatoriu';
@@ -9472,8 +8895,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get admin => 'Admin';
 
   @override
-  String get adminFullAccessWarning =>
-      'Administratorii au acces complet la server. Acordă cu precauție.';
+  String get adminFullAccessWarning => 'Administratorii au acces complet la server. Acordă cu precauție.';
 
   @override
   String get administrator => 'Administrator';
@@ -9494,8 +8916,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminAllowRemuxing => 'Permite remuxarea';
 
   @override
-  String get adminForceRemoteTranscoding =>
-      'Forțează transcodarea sursei la distanță';
+  String get adminForceRemoteTranscoding => 'Forțează transcodarea sursei la distanță';
 
   @override
   String get adminAllowContentDownloading => 'Permite descărcarea conținutului';
@@ -9504,12 +8925,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminAllowPublicSharing => 'Permite partajarea publică';
 
   @override
-  String get adminAllowRemoteControl =>
-      'Permite controlul de la distanță al altor utilizatori';
+  String get adminAllowRemoteControl => 'Permite controlul de la distanță al altor utilizatori';
 
   @override
-  String get adminAllowSharedDeviceControl =>
-      'Permite controlul partajat al dispozitivului';
+  String get adminAllowSharedDeviceControl => 'Permite controlul partajat al dispozitivului';
 
   @override
   String get adminAllowRemoteAccess => 'Permite accesul de la distanță';
@@ -9527,19 +8946,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminAllowLiveTvManagement => 'Permite gestionarea Live TV';
 
   @override
-  String get adminAllowCollectionManagement =>
-      'Permite gestionarea colecțiilor';
+  String get adminAllowCollectionManagement => 'Permite gestionarea colecțiilor';
 
   @override
-  String get adminAllowSubtitleManagement =>
-      'Permite gestionarea subtitrărilor';
+  String get adminAllowSubtitleManagement => 'Permite gestionarea subtitrărilor';
 
   @override
   String get adminAllowLyricManagement => 'Permite gestionarea versurilor';
 
   @override
-  String get adminEnableAllLibraryAccess =>
-      'Activează accesul la toate bibliotecile';
+  String get adminEnableAllLibraryAccess => 'Activează accesul la toate bibliotecile';
 
   @override
   String get adminChangePassword => 'Schimbă parola';
@@ -9569,8 +8985,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibraryAccess => 'Acces la bibliotecă';
 
   @override
-  String get adminEnableAllDevices =>
-      'Activează accesul la toate dispozitivele';
+  String get adminEnableAllDevices => 'Activează accesul la toate dispozitivele';
 
   @override
   String get adminEnableAllChannels => 'Activează accesul la toate canalele';
@@ -9582,15 +8997,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminMaxParentalRating => 'Clasificarea parentală maximă permisă';
 
   @override
-  String get adminMaxParentalRatingHint =>
-      'Conținutul cu o clasificare mai mare va fi ascuns pentru acest utilizator.';
+  String get adminMaxParentalRatingHint => 'Conținutul cu o clasificare mai mare va fi ascuns pentru acest utilizator.';
 
   @override
   String get adminParentalRatingNone => 'Niciuna';
 
   @override
-  String get adminBlockUnratedItems =>
-      'Blochează elementele fără clasificare sau cu clasificare nerecunoscută';
+  String get adminBlockUnratedItems => 'Blochează elementele fără clasificare sau cu clasificare nerecunoscută';
 
   @override
   String get adminUnratedBook => 'Cărți';
@@ -9617,8 +9030,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminAccessSchedules => 'Programe de acces';
 
   @override
-  String get adminAccessSchedulesHint =>
-      'Permite accesul doar în intervalele programate mai jos. Dacă nu este setat niciun program, accesul este permis toată ziua.';
+  String get adminAccessSchedulesHint => 'Permite accesul doar în intervalele programate mai jos. Dacă nu este setat niciun program, accesul este permis toată ziua.';
 
   @override
   String get adminAddSchedule => 'Adaugă program';
@@ -9666,15 +9078,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminAllowedTags => 'Etichete permise';
 
   @override
-  String get adminAllowedTagsHint =>
-      'Se afișează doar conținutul cu aceste etichete. Lasă gol pentru a permite tot conținutul.';
+  String get adminAllowedTagsHint => 'Se afișează doar conținutul cu aceste etichete. Lasă gol pentru a permite tot conținutul.';
 
   @override
   String get adminBlockedTags => 'Etichete blocate';
 
   @override
-  String get adminBlockedTagsHint =>
-      'Conținutul cu aceste etichete este ascuns pentru acest utilizator.';
+  String get adminBlockedTagsHint => 'Conținutul cu aceste etichete este ascuns pentru acest utilizator.';
 
   @override
   String get adminAddTag => 'Adaugă etichetă';
@@ -9686,19 +9096,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPasswordResetProvider => 'Furnizor pentru resetarea parolei';
 
   @override
-  String get adminLoginAttemptsBeforeLockout =>
-      'Numărul maxim de încercări eșuate de conectare înainte de blocare';
+  String get adminLoginAttemptsBeforeLockout => 'Numărul maxim de încercări eșuate de conectare înainte de blocare';
 
   @override
-  String get adminLoginAttemptsHint =>
-      'Setează 0 pentru valoarea implicită sau -1 pentru a dezactiva blocarea.';
+  String get adminLoginAttemptsHint => 'Setează 0 pentru valoarea implicită sau -1 pentru a dezactiva blocarea.';
 
   @override
   String get adminSyncPlayAccess => 'Acces SyncPlay';
 
   @override
-  String get adminSyncPlayCreateAndJoin =>
-      'Permite crearea grupurilor și alăturarea la ele';
+  String get adminSyncPlayCreateAndJoin => 'Permite crearea grupurilor și alăturarea la ele';
 
   @override
   String get adminSyncPlayJoin => 'Permite alăturarea la grupuri';
@@ -9707,12 +9114,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminSyncPlayNone => 'Fără acces';
 
   @override
-  String get adminContentDeletionFolders =>
-      'Permite ștergerea conținutului din';
+  String get adminContentDeletionFolders => 'Permite ștergerea conținutului din';
 
   @override
-  String get adminResetPasswordWarning =>
-      'Aceasta va elimina parola. Utilizatorul se va putea autentifica fără parolă.';
+  String get adminResetPasswordWarning => 'Aceasta va elimina parola. Utilizatorul se va putea autentifica fără parolă.';
 
   @override
   String adminServerReturnedHttp(int status) {
@@ -9744,8 +9149,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminApiKeyCreated => 'Cheia API a fost creată';
 
   @override
-  String get adminApiKeyCreatedNoToken =>
-      'Cheia a fost creată cu succes. Serverul nu a returnat tokenul. Verifică cheile API ale serverului.';
+  String get adminApiKeyCreatedNoToken => 'Cheia a fost creată cu succes. Serverul nu a returnat tokenul. Verifică cheile API ale serverului.';
 
   @override
   String get adminKeyCopied => 'Cheia a fost copiată în clipboard';
@@ -9756,8 +9160,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminKeyTokenMissing =>
-      'Tokenul cheii lipsește din răspunsul serverului';
+  String get adminKeyTokenMissing => 'Tokenul cheii lipsește din răspunsul serverului';
 
   @override
   String get adminRevokeApiKey => 'Revocă cheia API';
@@ -9825,8 +9228,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminBackupPathMissing =>
-      'Calea copiei de rezervă lipsește din răspunsul serverului';
+  String get adminBackupPathMissing => 'Calea copiei de rezervă lipsește din răspunsul serverului';
 
   @override
   String adminBackupManifest(String name) {
@@ -9850,8 +9252,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminBackupsLoadFailed =>
-      'Nu s-au putut încărca copiile de rezervă';
+  String get adminBackupsLoadFailed => 'Nu s-au putut încărca copiile de rezervă';
 
   @override
   String get adminCreateBackup => 'Creează o copie de rezervă';
@@ -9866,8 +9267,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get restore => 'Restaurează';
 
   @override
-  String get adminLogsLoadFailed =>
-      'Nu s-au putut încărca jurnalele serverului';
+  String get adminLogsLoadFailed => 'Nu s-au putut încărca jurnalele serverului';
 
   @override
   String get adminNoLogFiles => 'Nu s-au găsit fișiere jurnal';
@@ -9908,8 +9308,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminNoScheduledTasks => 'Nu s-au găsit activități programate';
 
   @override
-  String get adminNoTasksMatchFilter =>
-      'Nicio activitate nu se potrivește cu filtrul curent';
+  String get adminNoTasksMatchFilter => 'Nicio activitate nu se potrivește cu filtrul curent';
 
   @override
   String adminTaskStartFailed(String error) {
@@ -10002,8 +9401,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminNoPluginsMatchSearch =>
-      'Niciun plugin nu corespunde căutării tale';
+  String get adminNoPluginsMatchSearch => 'Niciun plugin nu corespunde căutării tale';
 
   @override
   String get adminNoPluginsInstalled => 'Nu există pluginuri instalate';
@@ -10019,8 +9417,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminNoPackagesMatchSearch =>
-      'Niciun pachet nu corespunde căutării tale';
+  String get adminNoPackagesMatchSearch => 'Niciun pachet nu corespunde căutării tale';
 
   @override
   String get adminNoPackagesAvailable => 'Nu există pachete disponibile';
@@ -10029,8 +9426,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminExperimentalIntegration => 'Integrare experimentală';
 
   @override
-  String get adminExperimentalWarning =>
-      'Integrarea setărilor pluginurilor este încă experimentală. Este posibil ca unele pagini de setări să nu se afișeze corect.';
+  String get adminExperimentalWarning => 'Integrarea setărilor pluginurilor este încă experimentală. Este posibil ca unele pagini de setări să nu se afișeze corect.';
 
   @override
   String get continueAction => 'Continuă';
@@ -10140,22 +9536,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminLibraryScanConcurrency => 'Concurența scanării bibliotecii';
 
   @override
-  String get adminParallelImageEncodingLimit =>
-      'Limita de codificare paralelă a imaginilor';
+  String get adminParallelImageEncodingLimit => 'Limita de codificare paralelă a imaginilor';
 
   @override
   String get adminSlowResponseThreshold => 'Prag de răspuns lent (ms)';
 
   @override
-  String get adminBrandingLoadFailed =>
-      'Nu s-au putut încărca setările de branding';
+  String get adminBrandingLoadFailed => 'Nu s-au putut încărca setările de branding';
 
   @override
   String get adminLoginDisclaimer => 'Mesaj de avertizare la autentificare';
 
   @override
-  String get adminLoginDisclaimerHint =>
-      'HTML afișat sub formularul de autentificare';
+  String get adminLoginDisclaimerHint => 'HTML afișat sub formularul de autentificare';
 
   @override
   String get adminCustomCss => 'CSS personalizat';
@@ -10167,23 +9560,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminEnableSplashScreen => 'Activează ecranul de întâmpinare';
 
   @override
-  String get adminStreamingLoadFailed =>
-      'Nu s-au putut încărca setările de streaming';
+  String get adminStreamingLoadFailed => 'Nu s-au putut încărca setările de streaming';
 
   @override
-  String get adminStreamingDescription =>
-      'Setează limite globale ale ratei de biți de streaming pentru conexiunile la distanță.';
+  String get adminStreamingDescription => 'Setează limite globale ale ratei de biți de streaming pentru conexiunile la distanță.';
 
   @override
-  String get adminRemoteBitrateLimitMbps =>
-      'Limita ratei de biți a clientului la distanță (Mbps)';
+  String get adminRemoteBitrateLimitMbps => 'Limita ratei de biți a clientului la distanță (Mbps)';
 
   @override
   String get adminLeaveEmptyForUnlimited => 'Lasă gol sau 0 pentru nelimitat';
 
   @override
-  String get adminPlaybackLoadFailed =>
-      'Nu s-au putut încărca setările de redare';
+  String get adminPlaybackLoadFailed => 'Nu s-au putut încărca setările de redare';
 
   @override
   String get adminHardwareAcceleration => 'Accelerare hardware';
@@ -10195,8 +9584,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminEnableHardwareEncoding => 'Activează codificarea hardware';
 
   @override
-  String get adminEnableHardwareDecoding =>
-      'Activează decodarea hardware pentru:';
+  String get adminEnableHardwareDecoding => 'Activează decodarea hardware pentru:';
 
   @override
   String get adminEncodingThreads => 'Fire de codificare';
@@ -10223,16 +9611,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminThrottleBuffering => 'Limitează tamponarea';
 
   @override
-  String get adminTrickplayLoadFailed =>
-      'Nu s-au putut încărca setările trickplay';
+  String get adminTrickplayLoadFailed => 'Nu s-au putut încărca setările trickplay';
 
   @override
-  String get adminEnableHardwareAcceleration =>
-      'Activează accelerarea hardware';
+  String get adminEnableHardwareAcceleration => 'Activează accelerarea hardware';
 
   @override
-  String get adminEnableKeyFrameExtraction =>
-      'Activează extragerea doar a cadrelor cheie';
+  String get adminEnableKeyFrameExtraction => 'Activează extragerea doar a cadrelor cheie';
 
   @override
   String get adminKeyFrameSubtitle => 'Mai rapid, dar precizie mai mică';
@@ -10262,56 +9647,46 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminTileHeight => 'Înălțimea plăcilor';
 
   @override
-  String get adminQualitySubtitle =>
-      'Valori mai mici = calitate mai bună, fișiere mai mari';
+  String get adminQualitySubtitle => 'Valori mai mici = calitate mai bună, fișiere mai mari';
 
   @override
   String get adminProcessThreads => 'Fire de procesare';
 
   @override
-  String get adminResumeLoadFailed =>
-      'Nu s-au putut încărca setările de reluare';
+  String get adminResumeLoadFailed => 'Nu s-au putut încărca setările de reluare';
 
   @override
-  String get adminResumeDescription =>
-      'Configurează când un conținut este marcat ca redat parțial sau redat complet.';
+  String get adminResumeDescription => 'Configurează când un conținut este marcat ca redat parțial sau redat complet.';
 
   @override
   String get adminMinResumePercentage => 'Procentul minim de reluare';
 
   @override
-  String get adminMinResumeSubtitle =>
-      'Conținutul trebuie redat peste acest procent pentru a salva progresul';
+  String get adminMinResumeSubtitle => 'Conținutul trebuie redat peste acest procent pentru a salva progresul';
 
   @override
   String get adminMaxResumePercentage => 'Procentul maxim de reluare';
 
   @override
-  String get adminMaxResumeSubtitle =>
-      'Conținutul este considerat redat complet după acest procent';
+  String get adminMaxResumeSubtitle => 'Conținutul este considerat redat complet după acest procent';
 
   @override
   String get adminMinResumeDuration => 'Durata minimă de reluare (secunde)';
 
   @override
-  String get adminMinResumeDurationSubtitle =>
-      'Elementele mai scurte decât aceasta nu pot fi reluate';
+  String get adminMinResumeDurationSubtitle => 'Elementele mai scurte decât aceasta nu pot fi reluate';
 
   @override
-  String get adminMinAudiobookResume =>
-      'Procentul minim de reluare a cărților audio';
+  String get adminMinAudiobookResume => 'Procentul minim de reluare a cărților audio';
 
   @override
-  String get adminMaxAudiobookResume =>
-      'Procentul maxim de reluare a cărților audio';
+  String get adminMaxAudiobookResume => 'Procentul maxim de reluare a cărților audio';
 
   @override
-  String get adminNetworkingLoadFailed =>
-      'Nu s-au putut încărca setările de rețea';
+  String get adminNetworkingLoadFailed => 'Nu s-au putut încărca setările de rețea';
 
   @override
-  String get adminNetworkingWarning =>
-      'Modificările la setările de rețea pot necesita repornirea serverului.';
+  String get adminNetworkingWarning => 'Modificările la setările de rețea pot necesita repornirea serverului.';
 
   @override
   String get adminEnableRemoteAccess => 'Activează accesul de la distanță';
@@ -10382,8 +9757,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminReplaceAllMetadata => 'Înlocuiește toate metadatele';
 
   @override
-  String get adminMetadataRefreshRequested =>
-      'A fost solicitată reîmprospătarea metadatelor';
+  String get adminMetadataRefreshRequested => 'A fost solicitată reîmprospătarea metadatelor';
 
   @override
   String adminMetadataRefreshFailed(String error) {
@@ -10419,8 +9793,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataEditorLoadFailed =>
-      'Nu s-a putut încărca editorul de metadate';
+  String get adminMetadataEditorLoadFailed => 'Nu s-a putut încărca editorul de metadate';
 
   @override
   String get adminNoPeopleEntries => 'Nicio intrare de persoane';
@@ -10502,12 +9875,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminTunerCount => 'Limita de conexiuni simultane';
 
   @override
-  String get adminTunerCountHelp =>
-      'Numărul maxim de fluxuri pe care tunerul le permite simultan. Setează 0 pentru nelimitat.';
+  String get adminTunerCountHelp => 'Numărul maxim de fluxuri pe care tunerul le permite simultan. Setează 0 pentru nelimitat.';
 
   @override
-  String get adminTunerFallbackBitrate =>
-      'Rata maximă de biți de rezervă pentru streaming';
+  String get adminTunerFallbackBitrate => 'Rata maximă de biți de rezervă pentru streaming';
 
   @override
   String get adminTunerImportFavoritesOnly => 'Importă doar canalele favorite';
@@ -10522,15 +9893,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminTunerAllowStreamSharing => 'Permite partajarea fluxurilor';
 
   @override
-  String get adminTunerEnableStreamLooping =>
-      'Activează redarea în buclă a fluxului';
+  String get adminTunerEnableStreamLooping => 'Activează redarea în buclă a fluxului';
 
   @override
   String get adminTunerIgnoreDts => 'Ignoră DTS';
 
   @override
-  String get adminTunerReadAtNativeFramerate =>
-      'Citește sursa la rata de cadre nativă';
+  String get adminTunerReadAtNativeFramerate => 'Citește sursa la rata de cadre nativă';
 
   @override
   String get adminProviderXmltv => 'XMLTV';
@@ -10548,8 +9917,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminXmltvMovieCategories => 'Categorii de filme';
 
   @override
-  String get adminXmltvCategoriesHelp =>
-      'Separă mai multe categorii cu o bară verticală.';
+  String get adminXmltvCategoriesHelp => 'Separă mai multe categorii cu o bară verticală.';
 
   @override
   String get adminXmltvKidsCategories => 'Categorii pentru copii';
@@ -10598,16 +9966,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminGuideDaysAuto => 'Automat';
 
   @override
-  String get adminRecordingPostProcessor =>
-      'Calea aplicației de post-procesare';
+  String get adminRecordingPostProcessor => 'Calea aplicației de post-procesare';
 
   @override
-  String get adminRecordingPostProcessorArgs =>
-      'Argumente pentru post-procesare';
+  String get adminRecordingPostProcessorArgs => 'Argumente pentru post-procesare';
 
   @override
-  String get adminSaveRecordingNfo =>
-      'Salvează metadatele NFO ale înregistrării';
+  String get adminSaveRecordingNfo => 'Salvează metadatele NFO ale înregistrării';
 
   @override
   String get adminSaveRecordingImages => 'Salvează imaginile înregistrării';
@@ -10624,8 +9989,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminLiveTvLoadFailed =>
-      'Nu s-a putut încărca administrarea Live TV';
+  String get adminLiveTvLoadFailed => 'Nu s-a putut încărca administrarea Live TV';
 
   @override
   String get adminTunerDevices => 'Tunere';
@@ -10637,31 +10001,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminGuideProviders => 'Furnizori de ghid';
 
   @override
-  String get adminGuideRefreshStarted =>
-      'Reîmprospătarea datelor ghidului a început';
+  String get adminGuideRefreshStarted => 'Reîmprospătarea datelor ghidului a început';
 
   @override
-  String get adminGuideRefreshUnavailable =>
-      'Sarcina de reîmprospătare a ghidului nu este disponibilă pe acest server.';
+  String get adminGuideRefreshUnavailable => 'Sarcina de reîmprospătare a ghidului nu este disponibilă pe acest server.';
 
   @override
-  String get adminNoListingProviders =>
-      'Nu au fost configurați furnizori de programe';
+  String get adminNoListingProviders => 'Nu au fost configurați furnizori de programe';
 
   @override
   String get adminSettingsSaved => 'Setările au fost salvate';
 
   @override
-  String get adminBackupsNotAvailable =>
-      'Copiile de rezervă nu sunt disponibile în această versiune de server.';
+  String get adminBackupsNotAvailable => 'Copiile de rezervă nu sunt disponibile în această versiune de server.';
 
   @override
-  String get adminRestoreWarning1 =>
-      'Restaurarea va înlocui TOATE datele actuale ale serverului cu datele din copia de rezervă.';
+  String get adminRestoreWarning1 => 'Restaurarea va înlocui TOATE datele actuale ale serverului cu datele din copia de rezervă.';
 
   @override
-  String get adminRestoreWarning2 =>
-      'Setările curente ale serverului, utilizatorii și datele bibliotecii vor fi suprascrise.';
+  String get adminRestoreWarning2 => 'Setările curente ale serverului, utilizatorii și datele bibliotecii vor fi suprascrise.';
 
   @override
   String get adminRestoreWarning3 => 'Serverul va reporni după restaurare.';
@@ -10784,8 +10142,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminMetadataDisplayOrderAired => 'Difuzat';
 
   @override
-  String get adminMetadataDisplayOrderOriginalAirDate =>
-      'Data difuzării originale';
+  String get adminMetadataDisplayOrderOriginalAirDate => 'Data difuzării originale';
 
   @override
   String get adminMetadataDisplayOrderAbsolute => 'Absolut';
@@ -10827,15 +10184,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminMetadataSettings => 'Setări metadate';
 
   @override
-  String get adminMetadataDownloadLanguage =>
-      'Limba preferată pentru descărcare';
+  String get adminMetadataDownloadLanguage => 'Limba preferată pentru descărcare';
 
   @override
   String get adminMetadataCountryRegion => 'Țară/Regiune';
 
   @override
-  String get adminMetadataInheritHelp =>
-      'Lasă pe Implicit pentru a moșteni setarea de la un element părinte sau de la server.';
+  String get adminMetadataInheritHelp => 'Lasă pe Implicit pentru a moșteni setarea de la un element părinte sau de la server.';
 
   @override
   String get adminMetadataField3DFormat => 'Format 3D';
@@ -10919,15 +10274,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminMetadataAirDays => 'Zile de difuzare';
 
   @override
-  String get adminMetadataLockItem =>
-      'Blochează acest element pentru a preveni modificările viitoare ale metadatelor';
+  String get adminMetadataLockItem => 'Blochează acest element pentru a preveni modificările viitoare ale metadatelor';
 
   @override
   String get adminMetadataEnabledFields => 'Câmpuri activate';
 
   @override
-  String get adminMetadataEnabledFieldsHelp =>
-      'Debifează un câmp pentru a-l bloca și a preveni modificarea datelor sale.';
+  String get adminMetadataEnabledFieldsHelp => 'Debifează un câmp pentru a-l bloca și a preveni modificarea datelor sale.';
 
   @override
   String get adminMetadataLockFieldName => 'Nume';
@@ -10945,8 +10298,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminMetadataLockFieldCast => 'Persoane';
 
   @override
-  String get adminMetadataLockFieldProductionLocations =>
-      'Locații de producție';
+  String get adminMetadataLockFieldProductionLocations => 'Locații de producție';
 
   @override
   String get adminMetadataLockFieldBirthLocation => 'Locul nașterii';
@@ -11029,8 +10381,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataImageReadFailed =>
-      'Nu s-a putut citi imaginea selectată';
+  String get adminMetadataImageReadFailed => 'Nu s-a putut citi imaginea selectată';
 
   @override
   String adminMetadataImageUploadFailed(String error) {
@@ -11043,8 +10394,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataDeleteImageContent =>
-      'Aceasta elimină imaginea curentă din element.';
+  String get adminMetadataDeleteImageContent => 'Aceasta elimină imaginea curentă din element.';
 
   @override
   String adminMetadataImageDeleteFailed(String error) {
@@ -11081,8 +10431,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPluginsRestartRequired => 'Repornire necesară';
 
   @override
-  String get adminPluginsNoSearchResults =>
-      'Niciun plugin nu corespunde căutării tale';
+  String get adminPluginsNoSearchResults => 'Niciun plugin nu corespunde căutării tale';
 
   @override
   String get adminPluginsNoneInstalled => 'Nu există pluginuri instalate';
@@ -11091,8 +10440,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPluginsNoneActive => 'Niciun plugin activ';
 
   @override
-  String get adminPluginsNoneRequireRestart =>
-      'Niciun plugin nu necesită repornirea serverului';
+  String get adminPluginsNoneRequireRestart => 'Niciun plugin nu necesită repornirea serverului';
 
   @override
   String adminPluginsUpdateAvailable(String version) {
@@ -11103,12 +10451,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPluginsUpdateAvailableGeneric => 'Actualizare disponibilă';
 
   @override
-  String get adminPluginsPendingRemoval =>
-      'În așteptarea eliminării după repornire';
+  String get adminPluginsPendingRemoval => 'În așteptarea eliminării după repornire';
 
   @override
-  String get adminPluginsChangesPending =>
-      'Modificări în așteptarea repornirii';
+  String get adminPluginsChangesPending => 'Modificări în așteptarea repornirii';
 
   @override
   String get adminPluginsEnable => 'Activează';
@@ -11125,8 +10471,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminPluginsCatalogNoSearchResults =>
-      'Niciun pachet nu corespunde căutării tale';
+  String get adminPluginsCatalogNoSearchResults => 'Niciun pachet nu corespunde căutării tale';
 
   @override
   String get adminPluginsCatalogEmpty => 'Nu există pachete disponibile';
@@ -11140,16 +10485,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPluginDetailExperimental => 'Integrare experimentală';
 
   @override
-  String get adminPluginDetailExperimentalContent =>
-      'Integrarea setărilor pluginurilor este încă experimentală. Este posibil ca unele câmpuri sau aspecte să nu se afișeze corect încă.';
+  String get adminPluginDetailExperimentalContent => 'Integrarea setărilor pluginurilor este încă experimentală. Este posibil ca unele câmpuri sau aspecte să nu se afișeze corect încă.';
 
   @override
-  String get adminPluginDetailToggle404 =>
-      'Nu s-a putut comuta starea pluginului. Serverul nu a găsit această versiune a pluginului. Încearcă să reîmprospătezi pluginurile, apoi reîncearcă.';
+  String get adminPluginDetailToggle404 => 'Nu s-a putut comuta starea pluginului. Serverul nu a găsit această versiune a pluginului. Încearcă să reîmprospătezi pluginurile, apoi reîncearcă.';
 
   @override
-  String get adminPluginDetailToggleDioError =>
-      'Nu s-a putut comuta starea pluginului. Verifică jurnalele serverului pentru detalii.';
+  String get adminPluginDetailToggleDioError => 'Nu s-a putut comuta starea pluginului. Verifică jurnalele serverului pentru detalii.';
 
   @override
   String adminPluginDetailSettingsTitle(String name) {
@@ -11172,24 +10514,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPluginDetailEnablePlugin => 'Activează pluginul';
 
   @override
-  String get adminPluginDetailRestartRequired =>
-      'Este necesară repornirea serverului pentru ca modificările să intre în vigoare.';
+  String get adminPluginDetailRestartRequired => 'Este necesară repornirea serverului pentru ca modificările să intre în vigoare.';
 
   @override
-  String get adminPluginDetailRemovalPending =>
-      'Acest plugin va fi eliminat după repornirea serverului.';
+  String get adminPluginDetailRemovalPending => 'Acest plugin va fi eliminat după repornirea serverului.';
 
   @override
-  String get adminPluginDetailMalfunctioned =>
-      'Acest plugin a avut o defecțiune și este posibil să nu funcționeze corect.';
+  String get adminPluginDetailMalfunctioned => 'Acest plugin a avut o defecțiune și este posibil să nu funcționeze corect.';
 
   @override
-  String get adminPluginDetailNotSupported =>
-      'Acest plugin nu este acceptat de versiunea curentă a serverului.';
+  String get adminPluginDetailNotSupported => 'Acest plugin nu este acceptat de versiunea curentă a serverului.';
 
   @override
-  String get adminPluginDetailSuperseded =>
-      'Acest plugin a fost înlocuit de o versiune mai nouă.';
+  String get adminPluginDetailSuperseded => 'Acest plugin a fost înlocuit de o versiune mai nouă.';
 
   @override
   String adminReposLoadFailed(String error) {
@@ -11216,8 +10553,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminReposEmpty => 'Nu au fost configurate depozite';
 
   @override
-  String get adminReposEmptySubtitle =>
-      'Adaugă un depozit pentru a răsfoi pluginurile disponibile';
+  String get adminReposEmptySubtitle => 'Adaugă un depozit pentru a răsfoi pluginurile disponibile';
 
   @override
   String get adminReposUnnamed => '(fără nume)';
@@ -11253,12 +10589,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminGeneralMetadataCountryHint => 'de ex. US, DE, FR';
 
   @override
-  String get adminGeneralLibraryScanConcurrency =>
-      'Concurența scanării bibliotecii';
+  String get adminGeneralLibraryScanConcurrency => 'Concurența scanării bibliotecii';
 
   @override
-  String get adminGeneralImageEncodingLimit =>
-      'Limita de codificare paralelă a imaginilor';
+  String get adminGeneralImageEncodingLimit => 'Limita de codificare paralelă a imaginilor';
 
   @override
   String get adminUnknownError => 'Eroare necunoscută';
@@ -11273,8 +10607,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminNetworkingTitle => 'Rețea';
 
   @override
-  String get adminNetworkingRestartWarning =>
-      'Modificările la setările de rețea pot necesita repornirea serverului.';
+  String get adminNetworkingRestartWarning => 'Modificările la setările de rețea pot necesita repornirea serverului.';
 
   @override
   String get adminNetworkingEnableHttps => 'Activează HTTPS';
@@ -11301,19 +10634,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminBrandingTitle => 'Branding';
 
   @override
-  String get adminBrandingLoginDisclaimer =>
-      'Mesaj de avertizare la autentificare';
+  String get adminBrandingLoginDisclaimer => 'Mesaj de avertizare la autentificare';
 
   @override
-  String get adminBrandingLoginDisclaimerHint =>
-      'HTML afișat sub formularul de autentificare';
+  String get adminBrandingLoginDisclaimerHint => 'HTML afișat sub formularul de autentificare';
 
   @override
   String get adminBrandingCustomCss => 'CSS personalizat';
 
   @override
-  String get adminBrandingCustomCssHint =>
-      'CSS personalizat aplicat interfeței web';
+  String get adminBrandingCustomCssHint => 'CSS personalizat aplicat interfeței web';
 
   @override
   String get adminBrandingEnableSplash => 'Activează ecranul de întâmpinare';
@@ -11322,12 +10652,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminBrandingSplashUpload => 'Încarcă o imagine';
 
   @override
-  String get adminBrandingSplashUploaded =>
-      'Ecranul de pornire a fost actualizat';
+  String get adminBrandingSplashUploaded => 'Ecranul de pornire a fost actualizat';
 
   @override
-  String get adminBrandingSplashUploadFailed =>
-      'Încărcarea ecranului de pornire a eșuat';
+  String get adminBrandingSplashUploadFailed => 'Încărcarea ecranului de pornire a eșuat';
 
   @override
   String get adminBrandingSplashDeleted => 'Ecranul de pornire a fost eliminat';
@@ -11348,12 +10676,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPlaybackQsvDevice => 'Dispozitiv QSV';
 
   @override
-  String get adminPlaybackEnhancedNvdec =>
-      'Activează decodorul NVDEC îmbunătățit';
+  String get adminPlaybackEnhancedNvdec => 'Activează decodorul NVDEC îmbunătățit';
 
   @override
-  String get adminPlaybackPreferNativeDecoder =>
-      'Preferă decodorul hardware nativ al sistemului';
+  String get adminPlaybackPreferNativeDecoder => 'Preferă decodorul hardware nativ al sistemului';
 
   @override
   String get adminPlaybackColorDepth10Hevc => 'Decodare HEVC pe 10 biți';
@@ -11362,12 +10688,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPlaybackColorDepth10Vp9 => 'Decodare VP9 pe 10 biți';
 
   @override
-  String get adminPlaybackColorDepth10HevcRext =>
-      'Decodare HEVC RExt pe 8/10 biți';
+  String get adminPlaybackColorDepth10HevcRext => 'Decodare HEVC RExt pe 8/10 biți';
 
   @override
-  String get adminPlaybackColorDepth12HevcRext =>
-      'Decodare HEVC RExt pe 12 biți';
+  String get adminPlaybackColorDepth12HevcRext => 'Decodare HEVC RExt pe 12 biți';
 
   @override
   String get adminPlaybackHwEncodingSection => 'Codare hardware';
@@ -11379,12 +10703,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPlaybackAllowAv1Encoding => 'Permite codarea AV1';
 
   @override
-  String get adminPlaybackIntelLowPowerH264 =>
-      'Activează codorul Intel H.264 cu consum redus';
+  String get adminPlaybackIntelLowPowerH264 => 'Activează codorul Intel H.264 cu consum redus';
 
   @override
-  String get adminPlaybackIntelLowPowerHevc =>
-      'Activează codorul Intel HEVC cu consum redus';
+  String get adminPlaybackIntelLowPowerHevc => 'Activează codorul Intel HEVC cu consum redus';
 
   @override
   String get adminPlaybackToneMapping => 'Tone mapping';
@@ -11396,8 +10718,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPlaybackEnableVppTonemapping => 'Activează tone mapping VPP';
 
   @override
-  String get adminPlaybackEnableVtTonemapping =>
-      'Activează tone mapping VideoToolbox';
+  String get adminPlaybackEnableVtTonemapping => 'Activează tone mapping VideoToolbox';
 
   @override
   String get adminPlaybackTonemappingAlgorithm => 'Algoritm de tone mapping';
@@ -11418,8 +10739,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPlaybackTonemappingParam => 'Parametru de tone mapping';
 
   @override
-  String get adminPlaybackVppTonemappingBrightness =>
-      'Luminozitate tone mapping VPP';
+  String get adminPlaybackVppTonemappingBrightness => 'Luminozitate tone mapping VPP';
 
   @override
   String get adminPlaybackVppTonemappingContrast => 'Contrast tone mapping VPP';
@@ -11437,8 +10757,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPlaybackDeinterlaceMethod => 'Metodă de deinterlațare';
 
   @override
-  String get adminPlaybackDeinterlaceDoubleRate =>
-      'Dublează rata de cadre la deinterlațare';
+  String get adminPlaybackDeinterlaceDoubleRate => 'Dublează rata de cadre la deinterlațare';
 
   @override
   String get adminPlaybackAudioSection => 'Audio';
@@ -11453,8 +10772,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPlaybackDownmixAlgorithm => 'Algoritm de downmix stereo';
 
   @override
-  String get adminPlaybackMaxMuxingQueue =>
-      'Dimensiunea maximă a cozii de multiplexare';
+  String get adminPlaybackMaxMuxingQueue => 'Dimensiunea maximă a cozii de multiplexare';
 
   @override
   String get adminPlaybackAutoOption => 'Auto';
@@ -11481,12 +10799,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminResumeAudiobooks => 'Cărți audio';
 
   @override
-  String get adminStreamingBitrateLimit =>
-      'Limita ratei de biți a clientului la distanță (Mbps)';
+  String get adminStreamingBitrateLimit => 'Limita ratei de biți a clientului la distanță (Mbps)';
 
   @override
-  String get adminStreamingBitrateLimitHint =>
-      'Lasă gol sau 0 pentru nelimitat';
+  String get adminStreamingBitrateLimitHint => 'Lasă gol sau 0 pentru nelimitat';
 
   @override
   String get adminTrickplayHwAccel => 'Activează accelerarea hardware';
@@ -11495,12 +10811,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminTrickplayHwEncoding => 'Activează codificarea hardware';
 
   @override
-  String get adminTrickplayKeyFrameOnly =>
-      'Activează extragerea doar a cadrelor cheie';
+  String get adminTrickplayKeyFrameOnly => 'Activează extragerea doar a cadrelor cheie';
 
   @override
-  String get adminTrickplayKeyFrameOnlySubtitle =>
-      'Mai rapid, dar precizie mai mică';
+  String get adminTrickplayKeyFrameOnlySubtitle => 'Mai rapid, dar precizie mai mică';
 
   @override
   String get adminTrickplayNonBlocking => 'Neblocant';
@@ -11533,8 +10847,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminTrickplayIntervalSubtitle => 'Cât de des se capturează cadre';
 
   @override
-  String get adminTrickplayWidthResolutionsHint =>
-      'Lățimi în pixeli separate prin virgulă (de ex. 320)';
+  String get adminTrickplayWidthResolutionsHint => 'Lățimi în pixeli separate prin virgulă (de ex. 320)';
 
   @override
   String get adminTrickplayQuality => 'Calitate';
@@ -11543,8 +10856,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminTrickplayQScale => 'Scala calității';
 
   @override
-  String get adminTrickplayQScaleSubtitle =>
-      'Valori mai mici = calitate mai bună, fișiere mai mari';
+  String get adminTrickplayQScaleSubtitle => 'Valori mai mici = calitate mai bună, fișiere mai mari';
 
   @override
   String get adminTrickplayJpegQuality => 'Calitate JPEG';
@@ -11556,8 +10868,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminTasksEmpty => 'Nu s-au găsit activități programate';
 
   @override
-  String get adminTasksNoFilterMatch =>
-      'Nicio activitate nu se potrivește cu filtrul curent';
+  String get adminTasksNoFilterMatch => 'Nicio activitate nu se potrivește cu filtrul curent';
 
   @override
   String get adminTaskCancelling => 'Se anulează...';
@@ -11689,8 +11000,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get adminTrickplayDescription =>
-      'Configurează generarea de imagini trickplay pentru miniaturile de previzualizare la derulare.';
+  String get adminTrickplayDescription => 'Configurează generarea de imagini trickplay pentru miniaturile de previzualizare la derulare.';
 
   @override
   String get adminNetworkingPublicHttpsPort => 'Port HTTPS public';
@@ -11708,8 +11018,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminNetworkingRequireHttps => 'Solicită HTTPS';
 
   @override
-  String get adminNetworkingRequireHttpsHint =>
-      'Redirecționează toate cererile la distanță către HTTPS. Nu are efect dacă serverul nu are un certificat valid.';
+  String get adminNetworkingRequireHttpsHint => 'Redirecționează toate cererile la distanță către HTTPS. Nu are efect dacă serverul nu are un certificat valid.';
 
   @override
   String get adminNetworkingCertPassword => 'Parola certificatului';
@@ -11733,8 +11042,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPlaybackAutomatic => '0 = automat';
 
   @override
-  String get adminPlaybackTranscodeTempPath =>
-      'Calea temporară pentru transcodare';
+  String get adminPlaybackTranscodeTempPath => 'Calea temporară pentru transcodare';
 
   @override
   String get adminPlaybackSegmentDeletion => 'Permite ștergerea segmentelor';
@@ -11749,29 +11057,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminPlaybackThrottleDelay => 'Întârziere de limitare (secunde)';
 
   @override
-  String get adminPlaybackEnableSubtitleExtraction =>
-      'Permite extragerea subtitrărilor în timp real';
+  String get adminPlaybackEnableSubtitleExtraction => 'Permite extragerea subtitrărilor în timp real';
 
   @override
   String get adminResumeMinPct => 'Procentul minim de reluare';
 
   @override
-  String get adminResumeMinPctSubtitle =>
-      'Conținutul trebuie redat peste acest procent pentru a salva progresul';
+  String get adminResumeMinPctSubtitle => 'Conținutul trebuie redat peste acest procent pentru a salva progresul';
 
   @override
   String get adminResumeMaxPct => 'Procentul maxim de reluare';
 
   @override
-  String get adminResumeMaxPctSubtitle =>
-      'Conținutul este considerat redat complet după acest procent';
+  String get adminResumeMaxPctSubtitle => 'Conținutul este considerat redat complet după acest procent';
 
   @override
   String get adminResumeMinDuration => 'Durata minimă de reluare (secunde)';
 
   @override
-  String get adminResumeMinDurationSubtitle =>
-      'Elementele mai scurte decât aceasta nu pot fi reluate';
+  String get adminResumeMinDurationSubtitle => 'Elementele mai scurte decât aceasta nu pot fi reluate';
 
   @override
   String get adminTrickplayScanBehavior => 'Comportamentul de scanare';
@@ -11795,8 +11099,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminMetadataDefault => 'Implicit';
 
   @override
-  String get adminMetadataContentTypeUpdated =>
-      'Tipul de conținut a fost actualizat';
+  String get adminMetadataContentTypeUpdated => 'Tipul de conținut a fost actualizat';
 
   @override
   String adminMetadataContentTypeFailed(String error) {
@@ -11807,8 +11110,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminGeneralSlowResponseThreshold => 'Prag de răspuns lent (ms)';
 
   @override
-  String get adminGeneralEnableSlowResponse =>
-      'Activează avertismentele privind răspunsurile lente';
+  String get adminGeneralEnableSlowResponse => 'Activează avertismentele privind răspunsurile lente';
 
   @override
   String get adminGeneralQuickConnect => 'Activează Quick Connect';
@@ -11863,15 +11165,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get syncPlayDisabledTitle => 'SyncPlay dezactivat';
 
   @override
-  String get syncPlayDisabledMessage =>
-      'Activează SyncPlay în Setări pentru a folosi redarea sincronizată.';
+  String get syncPlayDisabledMessage => 'Activează SyncPlay în Setări pentru a folosi redarea sincronizată.';
 
   @override
   String get syncPlayServerUnsupportedTitle => 'Server neacceptat';
 
   @override
-  String get syncPlayServerUnsupportedMessage =>
-      'SyncPlay necesită un server Jellyfin. Serverul curent nu îl acceptă.';
+  String get syncPlayServerUnsupportedMessage => 'SyncPlay necesită un server Jellyfin. Serverul curent nu îl acceptă.';
 
   @override
   String get syncPlayGroupFallbackName => 'Grup SyncPlay';
@@ -11895,26 +11195,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String get syncPlayIgnoreWait => 'Ignoră așteptarea';
 
   @override
-  String get syncPlayIgnoreWaitSubtitle =>
-      'Nu ține grupul pe loc cât timp acest dispozitiv încarcă în tampon';
+  String get syncPlayIgnoreWaitSubtitle => 'Nu ține grupul pe loc cât timp acest dispozitiv încarcă în tampon';
 
   @override
-  String get syncPlayContinueLocallyNoWait =>
-      'Continuă local fără a aștepta membrii lenți';
+  String get syncPlayContinueLocallyNoWait => 'Continuă local fără a aștepta membrii lenți';
 
   @override
   String get syncPlayRepeat => 'Repetă';
 
   @override
-  String get syncPlayRepeatSubtitle =>
-      'Repetă un singur element sau întreaga coadă de redare';
+  String get syncPlayRepeatSubtitle => 'Repetă un singur element sau întreaga coadă de redare';
 
   @override
   String get syncPlayRepeatOne => 'Unul';
 
   @override
-  String get syncPlayShuffleSubtitle =>
-      'Redă elementele din coada de redare în ordine sau aleatoriu';
+  String get syncPlayShuffleSubtitle => 'Redă elementele din coada de redare în ordine sau aleatoriu';
 
   @override
   String get syncPlayShuffleModeShuffled => 'Amestecat';
@@ -11934,16 +11230,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get syncPlayNothingQueued => 'încă nimic în coadă';
 
   @override
-  String get syncPlayOthersCanJoinHint =>
-      'Alți utilizatori se pot alătura din ecranul SyncPlay cât timp există acest grup.';
+  String get syncPlayOthersCanJoinHint => 'Alți utilizatori se pot alătura din ecranul SyncPlay cât timp există acest grup.';
 
   @override
-  String get syncPlaySyncCurrentQueue =>
-      'Sincronizează coada de redare curentă';
+  String get syncPlaySyncCurrentQueue => 'Sincronizează coada de redare curentă';
 
   @override
-  String get syncPlaySyncCurrentQueueSubtitle =>
-      'Înlocuiește coada grupului cu ceea ce se redă local';
+  String get syncPlaySyncCurrentQueueSubtitle => 'Înlocuiește coada grupului cu ceea ce se redă local';
 
   @override
   String get syncPlayLeaveGroup => 'Părăsește grupul';
@@ -11963,8 +11256,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get syncPlayCreateNewGroup => 'Creează un grup nou';
 
   @override
-  String get syncPlayCreateGroupSubtitle =>
-      'Vizionează împreună cu toți cei care se alătură';
+  String get syncPlayCreateGroupSubtitle => 'Vizionează împreună cu toți cei care se alătură';
 
   @override
   String get syncPlayGroupName => 'Numele grupului';
@@ -11987,19 +11279,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get syncPlayNoGroupsAvailable => 'Niciun grup disponibil';
 
   @override
-  String get syncPlayNoGroupsAvailableHint =>
-      'Grupurile create de alții pe acest server vor apărea aici.';
+  String get syncPlayNoGroupsAvailableHint => 'Grupurile create de alții pe acest server vor apărea aici.';
 
   @override
   String get syncPlayJoinGroupQuestion => 'Te alături grupului SyncPlay?';
 
   @override
-  String get syncPlayJoinGroupWarning =>
-      'Alăturarea la un grup SyncPlay poate înlocui coada ta curentă de redare. Continui?';
+  String get syncPlayJoinGroupWarning => 'Alăturarea la un grup SyncPlay poate înlocui coada ta curentă de redare. Continui?';
 
   @override
-  String get syncPlayJoinReplacesQueueNote =>
-      'Alăturarea la un grup poate înlocui coada de redare actuală.';
+  String get syncPlayJoinReplacesQueueNote => 'Alăturarea la un grup poate înlocui coada de redare actuală.';
 
   @override
   String get syncPlayJoin => 'Alătură-te';
@@ -12030,8 +11319,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get syncPlayAccessDeniedTitle => 'Acces SyncPlay refuzat';
 
   @override
-  String get syncPlayAccessDeniedMessage =>
-      'Nu ai acces la unul sau mai multe elemente din acest grup SyncPlay. Cere proprietarului grupului să verifice permisiunile bibliotecii sau alege altă coadă.';
+  String get syncPlayAccessDeniedMessage => 'Nu ai acces la unul sau mai multe elemente din acest grup SyncPlay. Cere proprietarului grupului să verifice permisiunile bibliotecii sau alege altă coadă.';
 
   @override
   String syncPlaySyncingPlaybackToGroup(String groupName) {
@@ -12042,12 +11330,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get voiceSearchUnavailable => 'Căutarea vocală nu este disponibilă.';
 
   @override
-  String get dolbyVisionDirectPlayFailedTitle =>
-      'Redarea directă Dolby Vision a eșuat';
+  String get dolbyVisionDirectPlayFailedTitle => 'Redarea directă Dolby Vision a eșuat';
 
   @override
-  String get dolbyVisionDirectPlayFailedMessage =>
-      'Redarea directă nu a putut porni pentru acest flux Dolby Vision. Reîncerci folosind transcodarea pe server?';
+  String get dolbyVisionDirectPlayFailedMessage => 'Redarea directă nu a putut porni pentru acest flux Dolby Vision. Reîncerci folosind transcodarea pe server?';
 
   @override
   String get retryWithTranscode => 'Reîncearcă cu transcodare';
@@ -12056,8 +11342,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get dolbyVisionNotSupportedTitle => 'Dolby Vision nu este acceptat';
 
   @override
-  String get dolbyVisionNotSupportedMessage =>
-      'Acest dispozitiv nu poate decoda direct conținutul Dolby Vision. Folosește varianta de rezervă HDR10 sau solicită transcodarea pe server.';
+  String get dolbyVisionNotSupportedMessage => 'Acest dispozitiv nu poate decoda direct conținutul Dolby Vision. Folosește varianta de rezervă HDR10 sau solicită transcodarea pe server.';
 
   @override
   String get rememberMyChoice => 'Ține minte alegerea mea';
@@ -12099,12 +11384,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get mediaBarError => 'Bara media nu s-a putut încărca';
 
   @override
-  String get offlineServerUnavailable =>
-      'Conectat la internet, dar serverul curent nu este disponibil.';
+  String get offlineServerUnavailable => 'Conectat la internet, dar serverul curent nu este disponibil.';
 
   @override
-  String get offlineNoInternet =>
-      'Ești offline. Este disponibil doar conținutul descărcat.';
+  String get offlineNoInternet => 'Ești offline. Este disponibil doar conținutul descărcat.';
 
   @override
   String get offlineFileNotAvailable => 'Fișierul nu este disponibil';
@@ -12125,8 +11408,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get serverUnreachableBannerTitle => 'Serverul nu poate fi contactat';
 
   @override
-  String get serverUnreachableBannerSubtitle =>
-      'Se redă din descărcări până revine serverul';
+  String get serverUnreachableBannerSubtitle => 'Se redă din descărcări până revine serverul';
 
   @override
   String get castGoogleCast => 'Google Cast';
@@ -12193,19 +11475,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get kidsMode => 'Modul copii';
 
   @override
-  String get kidsModeSubtitle =>
-      'Simplifică aplicația și blochează ieșirea cu un PIN';
+  String get kidsModeSubtitle => 'Simplifică aplicația și blochează ieșirea cu un PIN';
 
   @override
   String get kidsModeExit => 'Ieși din Modul copii';
 
   @override
-  String get kidsModeExitSubtitle =>
-      'Introdu PIN-ul pentru a restabili aplicația completă';
+  String get kidsModeExitSubtitle => 'Introdu PIN-ul pentru a restabili aplicația completă';
 
   @override
-  String get kidsModeNoPin =>
-      'Nu există niciun PIN pentru Modul Copii pe acest dispozitiv, așa că acesta rămâne activ. Ștergerea datelor aplicației îl dezactivează.';
+  String get kidsModeNoPin => 'Nu există niciun PIN pentru Modul Copii pe acest dispozitiv, așa că acesta rămâne activ. Ștergerea datelor aplicației îl dezactivează.';
 
   @override
   String get kidsShowsTitle => 'Serialele mele';
@@ -12228,8 +11507,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get kidsSpellTryAnother =>
-      'Încearcă altă literă sau alege ceva de aici';
+  String get kidsSpellTryAnother => 'Încearcă altă literă sau alege ceva de aici';
 
   @override
   String get kidsMoviesTitle => 'Filmele mele';
@@ -12254,8 +11532,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get kidsModeAskSubtitle =>
-      'Le trimite un mesaj ca să oprească Modul Copii';
+  String get kidsModeAskSubtitle => 'Le trimite un mesaj ca să oprească Modul Copii';
 
   @override
   String kidsModeAskOr(String first, String last) {
@@ -12278,8 +11555,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get kidsModeAskEnded =>
-      'Nimeni nu a răspuns. Poți întreba din nou mai târziu.';
+  String get kidsModeAskEnded => 'Nimeni nu a răspuns. Poți întreba din nou mai târziu.';
 
   @override
   String get kidsModeAskFailed => 'Mesajul nu a ajuns. Încearcă din nou.';
@@ -12313,8 +11589,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get kidsAskGone => 'Această solicitare s-a încheiat';
 
   @override
-  String get kidsAskInKidsMode =>
-      'Acest dispozitiv este în modul pentru copii, așa că un adult trebuie să răspundă de pe propriul dispozitiv.';
+  String get kidsAskInKidsMode => 'Acest dispozitiv este în modul pentru copii, așa că un adult trebuie să răspundă de pe propriul dispozitiv.';
 
   @override
   String kidsModePinToSwitchUser(String name) {
@@ -12348,32 +11623,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get pinBackspace => 'Backspace';
 
   @override
-  String get quickConnectAuthorized =>
-      'Cererea Quick Connect a fost autorizată.';
+  String get quickConnectAuthorized => 'Cererea Quick Connect a fost autorizată.';
 
   @override
-  String get quickConnectInvalidOrExpired =>
-      'Codul Quick Connect este invalid sau a expirat.';
+  String get quickConnectInvalidOrExpired => 'Codul Quick Connect este invalid sau a expirat.';
 
   @override
-  String get quickConnectNotSupported =>
-      'Quick Connect nu este acceptat pe acest server.';
+  String get quickConnectNotSupported => 'Quick Connect nu este acceptat pe acest server.';
 
   @override
-  String get quickConnectAuthorizeFailed =>
-      'Autorizarea codului Quick Connect a eșuat.';
+  String get quickConnectAuthorizeFailed => 'Autorizarea codului Quick Connect a eșuat.';
 
   @override
-  String get quickConnectDisabled =>
-      'Quick Connect este dezactivat pe acest server.';
+  String get quickConnectDisabled => 'Quick Connect este dezactivat pe acest server.';
 
   @override
-  String get quickConnectForbidden =>
-      'Contul tău nu poate autoriza această cerere Quick Connect.';
+  String get quickConnectForbidden => 'Contul tău nu poate autoriza această cerere Quick Connect.';
 
   @override
-  String get quickConnectNotFound =>
-      'Codul Quick Connect nu a fost găsit. Încearcă un cod nou.';
+  String get quickConnectNotFound => 'Codul Quick Connect nu a fost găsit. Încearcă un cod nou.';
 
   @override
   String quickConnectFailedWithMessage(String message) {
@@ -12421,12 +11689,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get noRemoteDevices =>
-      'Nu sunt disponibile dispozitive pentru redare la distanță.';
+  String get noRemoteDevices => 'Nu sunt disponibile dispozitive pentru redare la distanță.';
 
   @override
-  String get noRemoteDevicesIos =>
-      'Nu sunt disponibile dispozitive pentru redare la distanță.\n\nPe iOS, țintele AirPlay pot fi indisponibile în simulator.';
+  String get noRemoteDevicesIos => 'Nu sunt disponibile dispozitive pentru redare la distanță.\n\nPe iOS, țintele AirPlay pot fi indisponibile în simulator.';
 
   @override
   String get trackActionPlayNext => 'Redă următorul';
@@ -12473,8 +11739,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get trackActionDeletedFile => 'Fișier descărcat șters';
 
   @override
-  String get trackActionDeleteFileFailed =>
-      'Nu s-a putut șterge fișierul descărcat';
+  String get trackActionDeleteFileFailed => 'Nu s-a putut șterge fișierul descărcat';
 
   @override
   String get shuffleBy => 'Amestecă după';
@@ -12530,8 +11795,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get removeFromPlaylistFailed =>
-      'Nu s-a putut elimina din lista de redare';
+  String get removeFromPlaylistFailed => 'Nu s-a putut elimina din lista de redare';
 
   @override
   String get lyricsNotAvailable => 'Nu există versuri disponibile';
@@ -12543,8 +11807,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get playNext => 'Redă următorul';
 
   @override
-  String get stillWatchingContent =>
-      'Redarea a fost pusă pe pauză. Încă vizionezi?';
+  String get stillWatchingContent => 'Redarea a fost pusă pe pauză. Încă vizionezi?';
 
   @override
   String get stillWatchingStop => 'Oprește';
@@ -12561,8 +11824,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get liveTv => 'Live TV';
 
   @override
-  String get continueWatchingAndNextUp =>
-      'Continuă vizionarea și Următorul episod';
+  String get continueWatchingAndNextUp => 'Continuă vizionarea și Următorul episod';
 
   @override
   String downloadingBatchProgress(int current, int total, String fileName) {
@@ -12650,8 +11912,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get contextMenuGoToSeries => 'Mergi la serial';
 
   @override
-  String get contextMenuHideFromContinueWatching =>
-      'Ascunde din Continuă vizionarea';
+  String get contextMenuHideFromContinueWatching => 'Ascunde din Continuă vizionarea';
 
   @override
   String get contextMenuHideFromNextUp => 'Ascunde din „Urmează”';
@@ -12671,19 +11932,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get removeFromCollectionFailed => 'Nu s-a putut elimina din colecție';
 
   @override
-  String get settingsAdministrationSubtitle =>
-      'Accesează panoul de administrare al serverului';
+  String get settingsAdministrationSubtitle => 'Accesează panoul de administrare al serverului';
 
   @override
   String get settingsDynamicContent => 'Conținut dinamic';
 
   @override
-  String get settingsDynamicContentSubtitle =>
-      'Bara media și suprapuneri vizuale';
+  String get settingsDynamicContentSubtitle => 'Bara media și suprapuneri vizuale';
 
   @override
-  String get settingsAboutSubtitle =>
-      'Versiunea aplicației, informații juridice și mulțumiri';
+  String get settingsAboutSubtitle => 'Versiunea aplicației, informații juridice și mulțumiri';
 
   @override
   String get settingsSortServersBy => 'Sortează serverele după';
@@ -12695,16 +11953,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsAlphabetical => 'Alfabetic';
 
   @override
-  String get settingsAllowSelfSignedCerts =>
-      'Permite certificatele autosemnate';
+  String get settingsAllowSelfSignedCerts => 'Permite certificatele autosemnate';
 
   @override
-  String get settingsAllowSelfSignedCertsSubtitle =>
-      'Ai încredere în serverele care folosesc certificate TLS autosemnate sau emise de o autoritate privată. Activează doar pentru serverele pe care le controlezi. Această opțiune dezactivează validarea certificatelor pentru toate conexiunile.';
+  String get settingsAllowSelfSignedCertsSubtitle => 'Ai încredere în serverele care folosesc certificate TLS autosemnate sau emise de o autoritate privată. Activează doar pentru serverele pe care le controlezi. Această opțiune dezactivează validarea certificatelor pentru toate conexiunile.';
 
   @override
-  String get untrustedServerCertificate =>
-      'Certificatul acestui server nu este de încredere. Dacă este propriul tău server și folosește un certificat autosemnat sau privat, îl poți permite aici.';
+  String get untrustedServerCertificate => 'Certificatul acestui server nu este de încredere. Dacă este propriul tău server și folosește un certificat autosemnat sau privat, îl poți permite aici.';
 
   @override
   String get clientCertTitle => 'Certificat de client';
@@ -12724,39 +11979,31 @@ class AppLocalizationsRo extends AppLocalizations {
   String get clientCertStartUpload => 'Trimite de pe telefon';
 
   @override
-  String get clientCertUploadHint =>
-      'Scanează acest cod cu telefonul sau deschide adresa în browser, apoi alege fișierul și introdu parola acestuia.';
+  String get clientCertUploadHint => 'Scanează acest cod cu telefonul sau deschide adresa în browser, apoi alege fișierul și introdu parola acestuia.';
 
   @override
   String get clientCertStopUpload => 'Oprește așteptarea';
 
   @override
-  String get clientCertNoFileData =>
-      'Nu s-a putut citi fișierul. Încearcă din nou.';
+  String get clientCertNoFileData => 'Nu s-a putut citi fișierul. Încearcă din nou.';
 
   @override
-  String get clientCertPickFailed =>
-      'Nu s-a putut deschide selectorul de fișiere.';
+  String get clientCertPickFailed => 'Nu s-a putut deschide selectorul de fișiere.';
 
   @override
-  String get clientCertUploadFailed =>
-      'Nu s-a putut porni pagina de încărcare. Încearcă din nou.';
+  String get clientCertUploadFailed => 'Nu s-a putut porni pagina de încărcare. Încearcă din nou.';
 
   @override
-  String get clientCertNoSecureStorage =>
-      'Acest dispozitiv nu are spațiu de stocare securizat, așa că certificatul nu poate fi salvat. Pe Linux, instalează libsecret și încearcă din nou.';
+  String get clientCertNoSecureStorage => 'Acest dispozitiv nu are spațiu de stocare securizat, așa că certificatul nu poate fi salvat. Pe Linux, instalează libsecret și încearcă din nou.';
 
   @override
-  String get clientCertDecodeFailed =>
-      'Nu s-a putut citi fișierul ca certificat. Asigură-te că este în format .p12 sau .pfx.';
+  String get clientCertDecodeFailed => 'Nu s-a putut citi fișierul ca certificat. Asigură-te că este în format .p12 sau .pfx.';
 
   @override
-  String get clientCertWrongPassword =>
-      'Parola nu deblochează acest certificat.';
+  String get clientCertWrongPassword => 'Parola nu deblochează acest certificat.';
 
   @override
-  String get clientCertRequired =>
-      'Acest server necesită un certificat de client (mTLS). Adaugă unul pentru acest host ca să continui.';
+  String get clientCertRequired => 'Acest server necesită un certificat de client (mTLS). Adaugă unul pentru acest host ca să continui.';
 
   @override
   String clientCertExpired(String date) {
@@ -12770,8 +12017,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsClientCertificates => 'Certificate de client';
 
   @override
-  String get settingsClientCertificatesSubtitle =>
-      'Certificate pe care aplicația le prezintă serverelor care solicită un certificat (mTLS)';
+  String get settingsClientCertificatesSubtitle => 'Certificate pe care aplicația le prezintă serverelor care solicită un certificat (mTLS)';
 
   @override
   String get clientCertSubject => 'Subiect';
@@ -12788,15 +12034,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get clientCertAdd => 'Adaugă certificat';
 
   @override
-  String get clientCertAddHostPrompt =>
-      'Care host de server necesită un certificat?';
+  String get clientCertAddHostPrompt => 'Care host de server necesită un certificat?';
 
   @override
   String get itemBlockedByParentalControls => 'Acest lucru nu este disponibil';
 
   @override
-  String get blockedRatingsCeilingHint =>
-      'Blocarea unei evaluări blochează și tot ce este mai restrictiv decât ea.';
+  String get blockedRatingsCeilingHint => 'Blocarea unei evaluări blochează și tot ce este mai restrictiv decât ea.';
 
   @override
   String get blockedRatingsUnrankedSection => 'Se blochează doar pe sine';
@@ -12808,15 +12052,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsTwentyFourHourClock => 'Ceas de 24 de ore';
 
   @override
-  String get settingsTwentyFourHourClockSubtitle =>
-      'Folosește formatul de 24 de ore oriunde este afișat ceasul';
+  String get settingsTwentyFourHourClockSubtitle => 'Folosește formatul de 24 de ore oriunde este afișat ceasul';
 
   @override
   String get settingsDateFormat => 'Format dată';
 
   @override
-  String get settingsDateFormatDescription =>
-      'Alege între lună-zi, zi-lună sau formatul implicit regional pentru calendar și datele de lansare';
+  String get settingsDateFormatDescription => 'Alege între lună-zi, zi-lună sau formatul implicit regional pentru calendar și datele de lansare';
 
   @override
   String get dateFormatSystem => 'Implicit regional';
@@ -12828,40 +12070,31 @@ class AppLocalizationsRo extends AppLocalizations {
   String get dateFormatDayMonth => 'Zi / lună (10 nov.)';
 
   @override
-  String get settingsShowShuffleButtonInNavigation =>
-      'Afișează butonul de amestecare în bara de navigare';
+  String get settingsShowShuffleButtonInNavigation => 'Afișează butonul de amestecare în bara de navigare';
 
   @override
-  String get settingsShowGenresButtonInNavigation =>
-      'Afișează butonul de genuri în bara de navigare';
+  String get settingsShowGenresButtonInNavigation => 'Afișează butonul de genuri în bara de navigare';
 
   @override
-  String get settingsShowFavoritesButtonInNavigation =>
-      'Afișează butonul de favorite în bara de navigare';
+  String get settingsShowFavoritesButtonInNavigation => 'Afișează butonul de favorite în bara de navigare';
 
   @override
-  String get settingsShowLiveTvButtonInNavigation =>
-      'Arată butonul Live TV în bara de navigare când serverul are o bibliotecă Live TV';
+  String get settingsShowLiveTvButtonInNavigation => 'Arată butonul Live TV în bara de navigare când serverul are o bibliotecă Live TV';
 
   @override
-  String get settingsShowLibrariesButtonInNavigation =>
-      'Afișează butonul de biblioteci în bara de navigare';
+  String get settingsShowLibrariesButtonInNavigation => 'Afișează butonul de biblioteci în bara de navigare';
 
   @override
-  String get settingsShowSeerrButtonInNavigation =>
-      'Afișează butonul Seerr în bara de navigare';
+  String get settingsShowSeerrButtonInNavigation => 'Afișează butonul Seerr în bara de navigare';
 
   @override
-  String get settingsAlwaysExpandNavbarLabels =>
-      'Afișează mereu etichetele text în bara de navigare de sus';
+  String get settingsAlwaysExpandNavbarLabels => 'Afișează mereu etichetele text în bara de navigare de sus';
 
   @override
-  String get settingsLibraryVisibilitySubtitle =>
-      'Comută vizibilitatea pe ecranul principal pentru fiecare bibliotecă. Repornește BooPlayer pentru ca modificările să aibă efect.';
+  String get settingsLibraryVisibilitySubtitle => 'Comută vizibilitatea pe ecranul principal pentru fiecare bibliotecă. Repornește BooPlayer pentru ca modificările să aibă efect.';
 
   @override
-  String get settingsMediaBarAndLocalPreviews =>
-      'Bara media și previzualizările locale';
+  String get settingsMediaBarAndLocalPreviews => 'Bara media și previzualizările locale';
 
   @override
   String get settingsVisualOverlays => 'Suprapuneri vizuale';
@@ -12873,19 +12106,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get useNativeEmulator => 'Emulare nativă';
 
   @override
-  String get useNativeEmulatorSubtitle =>
-      'Joacă jocuri cu nuclee native în loc de playerul web EmulatorJS';
+  String get useNativeEmulatorSubtitle => 'Joacă jocuri cu nuclee native în loc de playerul web EmulatorJS';
 
   @override
   String get emulatorCores => 'Nuclee de emulator';
 
   @override
-  String get emulatorCoresSubtitle =>
-      'Descarcă sisteme pentru a juca jocuri nativ';
+  String get emulatorCoresSubtitle => 'Descarcă sisteme pentru a juca jocuri nativ';
 
   @override
-  String get emulatorCoresDescription =>
-      'Alege ce sisteme să instalezi. Nucleele sunt furnizate de proiectul libretro și permit rularea jocurilor nativ, în loc de o vizualizare în browser.';
+  String get emulatorCoresDescription => 'Alege ce sisteme să instalezi. Nucleele sunt furnizate de proiectul libretro și permit rularea jocurilor nativ, în loc de o vizualizare în browser.';
 
   @override
   String get emulatorCoreDownloading => 'Se descarcă';
@@ -12894,8 +12124,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get emulatorCoreUnavailable => 'Indisponibil pentru acest dispozitiv';
 
   @override
-  String get emulatorCoreDownloadFailed =>
-      'Nucleul nu a putut fi descărcat. Verifică conexiunea și încearcă din nou.';
+  String get emulatorCoreDownloadFailed => 'Nucleul nu a putut fi descărcat. Verifică conexiunea și încearcă din nou.';
 
   @override
   String emulatorCoreResetSettings(String system) {
@@ -12903,27 +12132,22 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get emulatorCoreSettingsReset =>
-      'Setările au fost resetate la valorile implicite.';
+  String get emulatorCoreSettingsReset => 'Setările au fost resetate la valorile implicite.';
 
   @override
-  String get emulatorCoreResetSettingsFailed =>
-      'Setările nu au putut fi resetate. Verifică conexiunea și încearcă din nou.';
+  String get emulatorCoreResetSettingsFailed => 'Setările nu au putut fi resetate. Verifică conexiunea și încearcă din nou.';
 
   @override
   String get downloadedGames => 'Jocuri descărcate';
 
   @override
-  String get downloadedGamesSubtitle =>
-      'Eliberează spațiul ocupat de fișierele jocurilor';
+  String get downloadedGamesSubtitle => 'Eliberează spațiul ocupat de fișierele jocurilor';
 
   @override
-  String get downloadedGamesDescription =>
-      'Jocurile sunt copiate pe acest dispozitiv înainte de a fi jucate. Elimină-le pe cele terminate pentru a elibera spațiu. Salvările rămân pe server și nu sunt șterse.';
+  String get downloadedGamesDescription => 'Jocurile sunt copiate pe acest dispozitiv înainte de a fi jucate. Elimină-le pe cele terminate pentru a elibera spațiu. Salvările rămân pe server și nu sunt șterse.';
 
   @override
-  String get downloadedGamesEmpty =>
-      'Niciun joc nu a fost descărcat încă pe acest dispozitiv.';
+  String get downloadedGamesEmpty => 'Niciun joc nu a fost descărcat încă pe acest dispozitiv.';
 
   @override
   String downloadedGamesTotal(int count, String size) {
@@ -12939,8 +12163,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get removeAllDownloadedGamesConfirm =>
-      'Elimini toate jocurile descărcate de pe acest dispozitiv? Se vor descărca din nou la următoarea jucare.';
+  String get removeAllDownloadedGamesConfirm => 'Elimini toate jocurile descărcate de pe acest dispozitiv? Se vor descărca din nou la următoarea jucare.';
 
   @override
   String get settingsHigh => 'Ridicată';
@@ -12952,15 +12175,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsCustomPath => 'Cale personalizată';
 
   @override
-  String get settingsEnterDownloadFolderPath =>
-      'Introdu calea folderului de descărcare';
+  String get settingsEnterDownloadFolderPath => 'Introdu calea folderului de descărcare';
 
   @override
   String get settingsConcurrentDownloads => 'Descărcări simultane';
 
   @override
-  String get settingsConcurrentDownloadsDescription =>
-      'Numărul maxim de elemente descărcate simultan.';
+  String get settingsConcurrentDownloadsDescription => 'Numărul maxim de elemente descărcate simultan.';
 
   @override
   String get settingsAppInfo => 'INFORMAȚII DESPRE APLICAȚIE';
@@ -12969,8 +12190,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsReportAnIssue => 'Raportează o problemă';
 
   @override
-  String get settingsReportAnIssueSubtitle =>
-      'Deschide instrumentul de urmărire a problemelor pe GitHub';
+  String get settingsReportAnIssueSubtitle => 'Deschide instrumentul de urmărire a problemelor pe GitHub';
 
   @override
   String get settingsJoinDiscord => 'Alătură-te pe Discord';
@@ -12985,8 +12205,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsSupportMoonfin => 'Susține Moonfin';
 
   @override
-  String get settingsSupportMoonfinSubtitle =>
-      'Donează o cafea dezvoltatorului';
+  String get settingsSupportMoonfinSubtitle => 'Donează o cafea dezvoltatorului';
 
   @override
   String get settingsLegal => 'LEGALE';
@@ -12995,41 +12214,34 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsLicenses => 'Licențe';
 
   @override
-  String get settingsOpenSourceLicenseNotices =>
-      'Notificări despre licențele open-source';
+  String get settingsOpenSourceLicenseNotices => 'Notificări despre licențele open-source';
 
   @override
   String get settingsPrivacyPolicy => 'Politica de confidențialitate';
 
   @override
-  String get settingsPrivacyPolicySubtitle =>
-      'Cum gestionează BooPlayer datele tale';
+  String get settingsPrivacyPolicySubtitle => 'Cum gestionează BooPlayer datele tale';
 
   @override
   String get settingsCheckForUpdates => 'Verifică actualizările';
 
   @override
-  String get settingsCheckForUpdatesSubtitle =>
-      'Verifică cea mai recentă versiune BooPlayer';
+  String get settingsCheckForUpdatesSubtitle => 'Verifică cea mai recentă versiune BooPlayer';
 
   @override
   String get settingsBoth => 'Ambele';
 
   @override
-  String get settingsShuffleContentTypeFilter =>
-      'Filtru de tip conținut pentru amestecare';
+  String get settingsShuffleContentTypeFilter => 'Filtru de tip conținut pentru amestecare';
 
   @override
-  String get settingsAudioPreferencesSubtitle =>
-      'Piese audio, procesare și opțiuni de transmitere directă';
+  String get settingsAudioPreferencesSubtitle => 'Piese audio, procesare și opțiuni de transmitere directă';
 
   @override
-  String get settingsAutomationAndQueueSubtitle =>
-      'Redare automată și secvențiere';
+  String get settingsAutomationAndQueueSubtitle => 'Redare automată și secvențiere';
 
   @override
-  String get settingsSyncplaySubtitle =>
-      'Logica de sincronizare pentru sesiunile de grup';
+  String get settingsSyncplaySubtitle => 'Logica de sincronizare pentru sesiunile de grup';
 
   @override
   String get settingsSkipIntrosAndOutros => 'Omiți introurile și genericele?';
@@ -13040,8 +12252,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get settingsMediaSegmentCountdown =>
-      'Numărătoare inversă pentru segmentele media';
+  String get settingsMediaSegmentCountdown => 'Numărătoare inversă pentru segmentele media';
 
   @override
   String get settingsProgressBar => 'Bară de progres';
@@ -13056,8 +12267,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsSkipButtonAutoHide => 'Ascunde automat butonul „Omite”';
 
   @override
-  String get settingsSkipButtonAutoHideDescription =>
-      'Închide automat butonul de omitere a introducerii și a genericului după câteva secunde.';
+  String get settingsSkipButtonAutoHideDescription => 'Închide automat butonul de omitere a introducerii și a genericului după câteva secunde.';
 
   @override
   String get settingsPromptUser => 'Întreabă utilizatorul';
@@ -13069,23 +12279,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsDoNothing => 'Nu face nimic';
 
   @override
-  String get settingsMaxBitrateDescription =>
-      'Limitează rata de biți a fluxului. Conținutul care depășește acest prag va fi transcodat pentru a se încadra.';
+  String get settingsMaxBitrateDescription => 'Limitează rata de biți a fluxului. Conținutul care depășește acest prag va fi transcodat pentru a se încadra.';
 
   @override
-  String get settingsMaxResolutionDescription =>
-      'Limitează rezoluția maximă pe care o va solicita playerul. Conținutul cu rezoluție mai mare va fi transcodat la o rezoluție mai mică.';
+  String get settingsMaxResolutionDescription => 'Limitează rezoluția maximă pe care o va solicita playerul. Conținutul cu rezoluție mai mare va fi transcodat la o rezoluție mai mică.';
 
   @override
-  String get settingsPlayerZoomDescription =>
-      'Cum să fie scalat videoclipul pentru a încăpea pe ecran.';
+  String get settingsPlayerZoomDescription => 'Cum să fie scalat videoclipul pentru a încăpea pe ecran.';
 
   @override
   String get settingsPlaybackEngineAndroidTv => 'Motor de redare (Android TV)';
 
   @override
-  String get settingsPlaybackEngineAndroidTvDescription =>
-      'Alege motorul de redare implicit pe dispozitivele Android TV. Modificările se aplică la următoarea sesiune de redare.';
+  String get settingsPlaybackEngineAndroidTvDescription => 'Alege motorul de redare implicit pe dispozitivele Android TV. Modificările se aplică la următoarea sesiune de redare.';
 
   @override
   String get settingsPlaybackEngineMedia3Recommended => 'Media3 (recomandat)';
@@ -13097,15 +12303,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsRedetectDisplay => 'Redetectează ecranul';
 
   @override
-  String get settingsRedetectDisplayDescription =>
-      'Întreabă din nou televizorul ce formate HDR acceptă. Folosește această opțiune dacă titlurile Dolby Vision sau HDR10 sunt transcodate după ce televizorul sau receiverul a fost pornit târziu.';
+  String get settingsRedetectDisplayDescription => 'Întreabă din nou televizorul ce formate HDR acceptă. Folosește această opțiune dacă titlurile Dolby Vision sau HDR10 sunt transcodate după ce televizorul sau receiverul a fost pornit târziu.';
 
   @override
   String get settingsDisplayIsSdr => 'Televizorul meu nu este HDR';
 
   @override
-  String get settingsDisplayIsSdrDescription =>
-      'Nu mai anunța suportul HDR pentru acest ecran. Folosește această opțiune doar dacă detectarea continuă să raporteze HDR pe care televizorul tău nu îl poate afișa de fapt.';
+  String get settingsDisplayIsSdrDescription => 'Nu mai anunța suportul HDR pentru acest ecran. Folosește această opțiune doar dacă detectarea continuă să raporteze HDR pe care televizorul tău nu îl poate afișa de fapt.';
 
   @override
   String settingsDisplayRedetected(String formats) {
@@ -13122,8 +12326,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsDolbyVisionFallback => 'Varianta de rezervă Dolby Vision';
 
   @override
-  String get settingsDolbyVisionFallbackDescription =>
-      'Comportamentul pentru titlurile Dolby Vision pe dispozitive fără decodare Dolby Vision.';
+  String get settingsDolbyVisionFallbackDescription => 'Comportamentul pentru titlurile Dolby Vision pe dispozitive fără decodare Dolby Vision.';
 
   @override
   String get settingsAskEachTime => 'Întreabă de fiecare dată';
@@ -13135,12 +12338,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsPreferServerTranscode => 'Preferă transcodarea pe server';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlay =>
-      'Redare directă Dolby Vision Profile 7';
+  String get settingsDolbyVisionProfile7DirectPlay => 'Redare directă Dolby Vision Profile 7';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlayDescription =>
-      'Stabilește dacă fluxurile cu strat de îmbunătățire Dolby Vision profil 7 se redau direct.';
+  String get settingsDolbyVisionProfile7DirectPlayDescription => 'Stabilește dacă fluxurile cu strat de îmbunătățire Dolby Vision profil 7 se redau direct.';
 
   @override
   String get settingsAutoAftkrtEnabled => 'Auto (AFTKRT activat)';
@@ -13149,20 +12350,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsEnabledOnThisDevice => 'Activat pe acest dispozitiv';
 
   @override
-  String get settingsDisabledPreferTranscode =>
-      'Dezactivat (prefer transcodare)';
+  String get settingsDisabledPreferTranscode => 'Dezactivat (prefer transcodare)';
 
   @override
-  String get settingsResumeRewindDescription =>
-      'La reluarea redării (din Continuă vizionarea sau dintr-o pagină a unui element media), cu câte secunde să se deruleze înapoi?';
+  String get settingsResumeRewindDescription => 'La reluarea redării (din Continuă vizionarea sau dintr-o pagină a unui element media), cu câte secunde să se deruleze înapoi?';
 
   @override
-  String get settingsUnpauseRewindDescription =>
-      'Când reiei redarea după apăsarea butonului de pauză, cu câte secunde să se deruleze înapoi?';
+  String get settingsUnpauseRewindDescription => 'Când reiei redarea după apăsarea butonului de pauză, cu câte secunde să se deruleze înapoi?';
 
   @override
-  String get settingsSkipBackLengthDescription =>
-      'Câte secunde să sară înapoi după apăsarea butonului de derulare înapoi.';
+  String get settingsSkipBackLengthDescription => 'Câte secunde să sară înapoi după apăsarea butonului de derulare înapoi.';
 
   @override
   String get settingsOneSecond => '1 secundă';
@@ -13177,44 +12374,37 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsSixtySeconds => '60 de secunde';
 
   @override
-  String get settingsSkipForwardLengthDescription =>
-      'Câte secunde să sară înainte după apăsarea butonului de derulare rapidă.';
+  String get settingsSkipForwardLengthDescription => 'Câte secunde să sară înainte după apăsarea butonului de derulare rapidă.';
 
   @override
   String get settingsHideControlsAfter => 'Ascunde comenzile după';
 
   @override
-  String get settingsHideControlsAfterDescription =>
-      'Cât timp rămân afișate comenzile playerului pe ecran după ultima apăsare de buton, atingere sau mișcare a mouse-ului.';
+  String get settingsHideControlsAfterDescription => 'Cât timp rămân afișate comenzile playerului pe ecran după ultima apăsare de buton, atingere sau mișcare a mouse-ului.';
 
   @override
   String get settingsHdrControlsDimming => 'Estompează comenzile în HDR';
 
   @override
-  String get settingsHdrControlsDimmingDescription =>
-      'Albul pare mult mai luminos lângă un video HDR, așa că comenzile playerului se estompează cu atât în timpul redării.';
+  String get settingsHdrControlsDimmingDescription => 'Albul pare mult mai luminos lângă un video HDR, așa că comenzile playerului se estompează cu atât în timpul redării.';
 
   @override
-  String get settingsBitstreamAc3ToExternalDecoder =>
-      'Transmite AC3 în flux de biți către un decodor extern';
+  String get settingsBitstreamAc3ToExternalDecoder => 'Transmite AC3 în flux de biți către un decodor extern';
 
   @override
   String get settingsCinemaMode => 'Mod cinema';
 
   @override
-  String get settingsCinemaModeSubtitle =>
-      'Redă trailere/prerolluri înainte de conținutul principal';
+  String get settingsCinemaModeSubtitle => 'Redă trailere/prerolluri înainte de conținutul principal';
 
   @override
   String get settingsCinemaModeEpisodes => 'Mod cinema pentru episoade';
 
   @override
-  String get settingsCinemaModeEpisodesSubtitle =>
-      'Redă și prerolluri înainte de episoadele de seriale';
+  String get settingsCinemaModeEpisodesSubtitle => 'Redă și prerolluri înainte de episoadele de seriale';
 
   @override
-  String get settingsNextUpDisplayDescription =>
-      'Extins afișează un card complet cu ilustrația și descrierea episodului. Minimal arată o suprapunere compactă cu numărătoare inversă. Dezactivat ascunde complet solicitarea.';
+  String get settingsNextUpDisplayDescription => 'Extins afișează un card complet cu ilustrația și descrierea episodului. Minimal arată o suprapunere compactă cu numărătoare inversă. Dezactivat ascunde complet solicitarea.';
 
   @override
   String get settingsShort => 'Scurtă';
@@ -13237,57 +12427,49 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsLiveTvDirect => 'Live TV direct';
 
   @override
-  String get settingsLiveTvDirectSubtitle =>
-      'Activează redarea directă pentru Live TV';
+  String get settingsLiveTvDirectSubtitle => 'Activează redarea directă pentru Live TV';
 
   @override
   String get settingsOpenGroups => 'Grupuri deschise';
 
   @override
-  String get settingsOpenGroupsSubtitle =>
-      'Creează, alătură-te sau gestionează grupuri SyncPlay';
+  String get settingsOpenGroupsSubtitle => 'Creează, alătură-te sau gestionează grupuri SyncPlay';
 
   @override
   String get settingsSyncplayEnabled => 'SyncPlay activat';
 
   @override
-  String get settingsSyncplayEnabledSubtitle =>
-      'Activează funcțiile de vizionare în grup';
+  String get settingsSyncplayEnabledSubtitle => 'Activează funcțiile de vizionare în grup';
 
   @override
   String get settingsSyncplayButton => 'Butonul SyncPlay';
 
   @override
-  String get settingsSyncplayButtonSubtitle =>
-      'Afișează butonul SyncPlay în bara de navigare';
+  String get settingsSyncplayButtonSubtitle => 'Afișează butonul SyncPlay în bara de navigare';
 
   @override
   String get settingsSyncplayAdvancedCorrection => 'Corecție avansată';
 
   @override
-  String get settingsSyncplayAdvancedCorrectionSubtitle =>
-      'Activează logica de sincronizare fină';
+  String get settingsSyncplayAdvancedCorrectionSubtitle => 'Activează logica de sincronizare fină';
 
   @override
   String get settingsSyncplaySyncCorrection => 'Corectare sincronizare';
 
   @override
-  String get settingsSyncplaySyncCorrectionSubtitle =>
-      'Ajustează automat redarea pentru a rămâne sincronizat';
+  String get settingsSyncplaySyncCorrectionSubtitle => 'Ajustează automat redarea pentru a rămâne sincronizat';
 
   @override
   String get settingsSyncplaySpeedToSync => 'Viteza de sincronizare';
 
   @override
-  String get settingsSyncplaySpeedToSyncSubtitle =>
-      'Folosește ajustarea vitezei de redare pentru sincronizare';
+  String get settingsSyncplaySpeedToSyncSubtitle => 'Folosește ajustarea vitezei de redare pentru sincronizare';
 
   @override
   String get settingsSyncplaySkipToSync => 'Sari la sincronizare';
 
   @override
-  String get settingsSyncplaySkipToSyncSubtitle =>
-      'Folosește derularea pentru sincronizare';
+  String get settingsSyncplaySkipToSyncSubtitle => 'Folosește derularea pentru sincronizare';
 
   @override
   String get settingsSyncplayMinimumSpeedDelay => 'Întârziere minimă de viteză';
@@ -13332,89 +12514,73 @@ class AppLocalizationsRo extends AppLocalizations {
   String get autoplayNextEpisode => 'Redarea automată a episodului următor';
 
   @override
-  String get autoplayNextEpisodeSubtitle =>
-      'Redă automat episodul următor când este disponibil.';
+  String get autoplayNextEpisodeSubtitle => 'Redă automat episodul următor când este disponibil.';
 
   @override
   String get skipSilenceTitle => 'Omite tăcerea';
 
   @override
-  String get skipSilenceSubtitle =>
-      'Omite automat segmentele audio silențioase atunci când este acceptat de flux.';
+  String get skipSilenceSubtitle => 'Omite automat segmentele audio silențioase atunci când este acceptat de flux.';
 
   @override
   String get allowExternalAudioEffectsTitle => 'Permite efecte audio externe';
 
   @override
-  String get allowExternalAudioEffectsSubtitle =>
-      'Permite aplicațiilor de egalizare și efecte (de ex. Wavelet) să se atașeze la sesiunile de redare Media3.';
+  String get allowExternalAudioEffectsSubtitle => 'Permite aplicațiilor de egalizare și efecte (de ex. Wavelet) să se atașeze la sesiunile de redare Media3.';
 
   @override
   String get disableTunnelingTitle => 'Dezactivează tunelarea';
 
   @override
-  String get disableTunnelingSubtitle =>
-      'Forțează redarea fără tunelare. Util pe dispozitive cu discontinuități audio/video la tunelare.';
+  String get disableTunnelingSubtitle => 'Forțează redarea fără tunelare. Util pe dispozitive cu discontinuități audio/video la tunelare.';
 
   @override
   String get enableTunnelingTitle => 'Activează tunelarea';
 
   @override
-  String get enableTunnelingSubtitle =>
-      'Opțiune avansată. Direcționează sunetul și imaginea printr-o cale hardware cuplată. Este dezactivată implicit deoarece provoacă întreruperi audio/video pe unele dispozitive.';
+  String get enableTunnelingSubtitle => 'Opțiune avansată. Direcționează sunetul și imaginea printr-o cale hardware cuplată. Este dezactivată implicit deoarece provoacă întreruperi audio/video pe unele dispozitive.';
 
   @override
-  String get mapDolbyVisionP7Title =>
-      'Redă mereu Dolby Vision profil 7 ca HDR10';
+  String get mapDolbyVisionP7Title => 'Redă mereu Dolby Vision profil 7 ca HDR10';
 
   @override
-  String get mapDolbyVisionP7Subtitle =>
-      'Omite conversia profilului 8 și convertește fluxurile Dolby Vision profil 7 în HEVC compatibil HDR10. Folosește această opțiune dacă fluxurile convertite arată greșit.';
+  String get mapDolbyVisionP7Subtitle => 'Omite conversia profilului 8 și convertește fluxurile Dolby Vision profil 7 în HEVC compatibil HDR10. Folosește această opțiune dacă fluxurile convertite arată greșit.';
 
   @override
-  String get stripDolbyVisionHdr10PlusTitle =>
-      'Redă Dolby Vision cu HDR10+ ca HDR10+';
+  String get stripDolbyVisionHdr10PlusTitle => 'Redă Dolby Vision cu HDR10+ ca HDR10+';
 
   @override
-  String get stripDolbyVisionHdr10PlusSubtitle =>
-      'Elimină stratul Dolby Vision din videoclipurile care au și HDR10+. Activează această opțiune dacă aceste videoclipuri se redau cu sunet, dar cu ecran negru.';
+  String get stripDolbyVisionHdr10PlusSubtitle => 'Elimină stratul Dolby Vision din videoclipurile care au și HDR10+. Activează această opțiune dacă aceste videoclipuri se redau cu sunet, dar cu ecran negru.';
 
   @override
-  String get subtitlesUseEmbeddedStyles =>
-      'Folosește stilurile de subtitrare încorporate';
+  String get subtitlesUseEmbeddedStyles => 'Folosește stilurile de subtitrare încorporate';
 
   @override
-  String get subtitlesUseEmbeddedStylesSubtitle =>
-      'Aplică culorile, fonturile și poziționarea încorporate în pista de subtitrare. Dezactivează pentru a folosi în schimb preferințele tale de stil pentru subtitrări.';
+  String get subtitlesUseEmbeddedStylesSubtitle => 'Aplică culorile, fonturile și poziționarea încorporate în pista de subtitrare. Dezactivează pentru a folosi în schimb preferințele tale de stil pentru subtitrări.';
 
   @override
-  String get subtitlesUseEmbeddedFontSizes =>
-      'Folosește dimensiunile de font încorporate în subtitrări';
+  String get subtitlesUseEmbeddedFontSizes => 'Folosește dimensiunile de font încorporate în subtitrări';
 
   @override
-  String get subtitlesUseEmbeddedFontSizesSubtitle =>
-      'Aplică indiciile de dimensiune a fontului încorporate în pista de subtitrare. Dezactivează pentru a folosi dimensiunea subtitrărilor din preferințele tale de stil.';
+  String get subtitlesUseEmbeddedFontSizesSubtitle => 'Aplică indiciile de dimensiune a fontului încorporate în pista de subtitrare. Dezactivează pentru a folosi dimensiunea subtitrărilor din preferințele tale de stil.';
 
   @override
   String get showMediaDetailsOnLibraryPage => 'Afișează detaliile media';
 
   @override
-  String get showMediaDetailsOnLibraryPageDescription =>
-      'Afișează detaliile elementului selectat în partea de sus a paginilor de bibliotecă.';
+  String get showMediaDetailsOnLibraryPageDescription => 'Afișează detaliile elementului selectat în partea de sus a paginilor de bibliotecă.';
 
   @override
   String get libraryCardTitles => 'Titluri sub afișe';
 
   @override
-  String get libraryCardTitlesDescription =>
-      'Afișează titlul și detaliile fiecărui element sub imagine în grilele din bibliotecă.';
+  String get libraryCardTitlesDescription => 'Afișează titlul și detaliile fiecărui element sub imagine în grilele din bibliotecă.';
 
   @override
   String get useDetailedSubHeadings => 'Folosește subtitluri detaliate';
 
   @override
-  String get useDetailedSubHeadingsDescription =>
-      'Afișează un subrând detaliat sau minimal în paginile bibliotecii.';
+  String get useDetailedSubHeadingsDescription => 'Afișează un subrând detaliat sau minimal în paginile bibliotecii.';
 
   @override
   String get savedThemesDeleteDialogTitle => 'Ștergi tema salvată?';
@@ -13428,19 +12594,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get themeStore => 'Magazin de teme';
 
   @override
-  String get themeStoreSubtitle =>
-      'Răsfoiește și salvează teme create de comunitate';
+  String get themeStoreSubtitle => 'Răsfoiește și salvează teme create de comunitate';
 
   @override
-  String get themeStoreDescription =>
-      'Salvează o temă pentru a o folosi ca pe celelalte teme salvate.';
+  String get themeStoreDescription => 'Salvează o temă pentru a o folosi ca pe celelalte teme salvate.';
 
   @override
   String get themeStoreEmpty => 'Momentan nu este disponibilă nicio temă.';
 
   @override
-  String get themeStoreLoadFailed =>
-      'Magazinul de teme nu a putut fi încărcat. Verifică conexiunea și încearcă din nou.';
+  String get themeStoreLoadFailed => 'Magazinul de teme nu a putut fi încărcat. Verifică conexiunea și încearcă din nou.';
 
   @override
   String get themeStoreSave => 'Salvează';
@@ -13452,12 +12615,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get themeStoreSaved => 'Salvată';
 
   @override
-  String get themeStoreInvalidMessage =>
-      'Această temă nu a putut fi încărcată.';
+  String get themeStoreInvalidMessage => 'Această temă nu a putut fi încărcată.';
 
   @override
-  String get themeStoreNetworkErrorMessage =>
-      'Nu s-a putut descărca această temă. Verifică conexiunea și încearcă din nou.';
+  String get themeStoreNetworkErrorMessage => 'Nu s-a putut descărca această temă. Verifică conexiunea și încearcă din nou.';
 
   @override
   String themeStoreSavedMessage(String themeName) {
@@ -13478,12 +12639,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get savedThemesTitle => 'Teme salvate';
 
   @override
-  String get savedThemesEmpty =>
-      'Nu au fost găsite teme salvate pentru acest server.';
+  String get savedThemesEmpty => 'Nu au fost găsite teme salvate pentru acest server.';
 
   @override
-  String get savedThemesListDescription =>
-      'Teme de pe server și cele salvate din Magazinul de teme. Doar temele din Magazinul de teme pot fi șterse de aici.';
+  String get savedThemesListDescription => 'Teme de pe server și cele salvate din Magazinul de teme. Doar temele din Magazinul de teme pot fi șterse de aici.';
 
   @override
   String savedThemesCurrentThemeId(String themeId) {
@@ -13494,8 +12653,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get savedThemesDeleteTooltip => 'Șterge tema salvată';
 
   @override
-  String get savedThemesManageSubtitle =>
-      'Gestionează temele de plugin descărcate pe acest dispozitiv';
+  String get savedThemesManageSubtitle => 'Gestionează temele de plugin descărcate pe acest dispozitiv';
 
   @override
   String get themePreview => 'Previzualizare';
@@ -13548,8 +12706,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get themeEditor => 'Editor de teme';
 
   @override
-  String get themeEditorSubtitle =>
-      'Deschide editorul de teme Moonfin în browser';
+  String get themeEditorSubtitle => 'Deschide editorul de teme Moonfin în browser';
 
   @override
   String get homeScreen => 'Ecran principal';
@@ -13573,41 +12730,34 @@ class AppLocalizationsRo extends AppLocalizations {
   String get rowsType => 'Tipul rândului';
 
   @override
-  String get rowsTypeDescription =>
-      'Modul Clasic păstrează tipul de imagine și suprapunerea cu informații pentru fiecare rând. Modul Modern folosește rânduri de la portret la fundal.';
+  String get rowsTypeDescription => 'Modul Clasic păstrează tipul de imagine și suprapunerea cu informații pentru fiecare rând. Modul Modern folosește rânduri de la portret la fundal.';
 
   @override
   String get modernCardsOnMyMediaRow => 'Carduri moderne în rândul Media mea';
 
   @override
-  String get modernCardsOnMyMediaRowDescription =>
-      'Afișează postere personalizabile care se extind la focalizare. Dezactivează pentru a afișa mereu miniatura orizontală.';
+  String get modernCardsOnMyMediaRowDescription => 'Afișează postere personalizabile care se extind la focalizare. Dezactivează pentru a afișa mereu miniatura orizontală.';
 
   @override
   String get homeRowsAllRows => 'Toate rândurile';
 
   @override
-  String get homeRowsAllRowsTypeDescription =>
-      'Rândurile setate pe „Urmează toate rândurile” folosesc această setare';
+  String get homeRowsAllRowsTypeDescription => 'Rândurile setate pe „Urmează toate rândurile” folosesc această setare';
 
   @override
-  String get homeRowsAllRowsImageTypeDescription =>
-      'Imaginea cardului pentru rândurile setate pe „Urmează toate rândurile”';
+  String get homeRowsAllRowsImageTypeDescription => 'Imaginea cardului pentru rândurile setate pe „Urmează toate rândurile”';
 
   @override
   String get homeRowTypeCarouselDescription => 'Panou cu detalii sub rând';
 
   @override
-  String get homeRowTypeModernDescription =>
-      'Linie scurtă de informații sub card';
+  String get homeRowTypeModernDescription => 'Linie scurtă de informații sub card';
 
   @override
-  String get homeRowTypeClassicDescription =>
-      'Alege un tip de imagine, cu detalii în partea de sus a ecranului Acasă';
+  String get homeRowTypeClassicDescription => 'Alege un tip de imagine, cu detalii în partea de sus a ecranului Acasă';
 
   @override
-  String get homeRowTypeClassicPlainDescription =>
-      'Cardurile își păstrează forma, fără detalii';
+  String get homeRowTypeClassicPlainDescription => 'Cardurile își păstrează forma, fără detalii';
 
   @override
   String get homeRowFollowAllRows => 'Urmează toate rândurile';
@@ -13629,20 +12779,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get homeRowDetailsOff => 'Detalii dezactivate';
 
   @override
-  String get homeRowDetailsCarouselDescription =>
-      'Afișează detaliile elementului selectat în panoul de sub rând';
+  String get homeRowDetailsCarouselDescription => 'Afișează detaliile elementului selectat în panoul de sub rând';
 
   @override
-  String get homeRowDetailsModernDescription =>
-      'Afișează evaluările și descrierea elementului selectat sub card';
+  String get homeRowDetailsModernDescription => 'Afișează evaluările și descrierea elementului selectat sub card';
 
   @override
-  String get homeRowDetailsClassicDescription =>
-      'Afișează detaliile elementului selectat în partea de sus a ecranului Acasă';
+  String get homeRowDetailsClassicDescription => 'Afișează detaliile elementului selectat în partea de sus a ecranului Acasă';
 
   @override
-  String get homeRowImageTypeDescription =>
-      'Imaginea cardului pentru acest rând';
+  String get homeRowImageTypeDescription => 'Imaginea cardului pentru acest rând';
 
   @override
   String get homeRowOptions => 'Opțiuni';
@@ -13651,16 +12797,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get homeRowShowOnHome => 'Afișează pe Acasă';
 
   @override
-  String get homeRowMusicNote =>
-      'Rândurile de muzică păstrează copertele pătrate și nu afișează niciodată detalii, așa că „Carusel”, „Tip de imagine” și „Detalii” nu sunt disponibile aici.';
+  String get homeRowMusicNote => 'Rândurile de muzică păstrează copertele pătrate și nu afișează niciodată detalii, așa că „Carusel”, „Tip de imagine” și „Detalii” nu sunt disponibile aici.';
 
   @override
-  String get homeRowMyMediaNote =>
-      '„Media mea” își păstrează dalele de bibliotecă și nu afișează niciodată detalii, așa că „Carusel”, „Tip de imagine” și „Detalii” nu sunt disponibile aici.';
+  String get homeRowMyMediaNote => '„Media mea” își păstrează dalele de bibliotecă și nu afișează niciodată detalii, așa că „Carusel”, „Tip de imagine” și „Detalii” nu sunt disponibile aici.';
 
   @override
-  String get homeRowMergedNextUpNote =>
-      'Combinat cu „Continuă vizionarea”, care stabilește aspectul acestui rând.';
+  String get homeRowMergedNextUpNote => 'Combinat cu „Continuă vizionarea”, care stabilește aspectul acestui rând.';
 
   @override
   String get sortOrder => 'Ordinea de sortare';
@@ -13675,76 +12818,64 @@ class AppLocalizationsRo extends AppLocalizations {
   String get displayFavoritesRows => 'Afișează rândurile cu favorite';
 
   @override
-  String get displayFavoritesRowsSubtitle =>
-      'Afișează filmele și serialele favorite, precum și celelalte rânduri cu favorite, în secțiunile ecranului principal.';
+  String get displayFavoritesRowsSubtitle => 'Afișează filmele și serialele favorite, precum și celelalte rânduri cu favorite, în secțiunile ecranului principal.';
 
   @override
   String get favoritesRowSorting => 'Sortarea rândurilor cu favorite';
 
   @override
-  String get favoritesRowSortingDescription =>
-      'Sortează rândurile Favorite după data adăugării, data lansării, alfabetic și după alte criterii.';
+  String get favoritesRowSortingDescription => 'Sortează rândurile Favorite după data adăugării, data lansării, alfabetic și după alte criterii.';
 
   @override
-  String get favoritesRowSortOrderDescription =>
-      'Sortează rândurile Favorite în ordine crescătoare sau descrescătoare.';
+  String get favoritesRowSortOrderDescription => 'Sortează rândurile Favorite în ordine crescătoare sau descrescătoare.';
 
   @override
   String get displayCollectionsRows => 'Afișează rândurile cu colecții';
 
   @override
-  String get displayCollectionsRowsSubtitle =>
-      'Afișează rândurile cu colecții în secțiunile ecranului principal.';
+  String get displayCollectionsRowsSubtitle => 'Afișează rândurile cu colecții în secțiunile ecranului principal.';
 
   @override
   String get collectionsRowSorting => 'Sortarea rândurilor cu colecții';
 
   @override
-  String get collectionsRowSortingDescription =>
-      'Sortează rândurile Colecții după data adăugării, data lansării, alfabetic și după alte criterii.';
+  String get collectionsRowSortingDescription => 'Sortează rândurile Colecții după data adăugării, data lansării, alfabetic și după alte criterii.';
 
   @override
-  String get collectionsRowSortOrderDescription =>
-      'Sortează rândurile Colecții în ordine crescătoare sau descrescătoare.';
+  String get collectionsRowSortOrderDescription => 'Sortează rândurile Colecții în ordine crescătoare sau descrescătoare.';
 
   @override
   String get collectionsRowShowEpisodes => 'Arată episoadele individuale';
 
   @override
-  String get collectionsRowShowEpisodesSubtitle =>
-      'Extinde serialele pentru a afișa fiecare episod separat.';
+  String get collectionsRowShowEpisodesSubtitle => 'Extinde serialele pentru a afișa fiecare episod separat.';
 
   @override
   String get displayGenresRows => 'Afișează rândurile cu genuri';
 
   @override
-  String get displayGenresRowsSubtitle =>
-      'Afișează rândurile cu genuri în secțiunile ecranului principal.';
+  String get displayGenresRowsSubtitle => 'Afișează rândurile cu genuri în secțiunile ecranului principal.';
 
   @override
   String get genresRowSorting => 'Sortarea rândurilor cu genuri';
 
   @override
-  String get genresRowSortingDescription =>
-      'Sortează rândurile Genuri după data adăugării, data lansării, alfabetic și după alte criterii.';
+  String get genresRowSortingDescription => 'Sortează rândurile Genuri după data adăugării, data lansării, alfabetic și după alte criterii.';
 
   @override
-  String get genresRowSortOrderDescription =>
-      'Sortează rândurile Genuri în ordine crescătoare sau descrescătoare.';
+  String get genresRowSortOrderDescription => 'Sortează rândurile Genuri în ordine crescătoare sau descrescătoare.';
 
   @override
   String get genresRowItems => 'Elementele rândurilor cu genuri';
 
   @override
-  String get genresRowItemsDescription =>
-      'Arată filme, seriale sau ambele în rândurile Genuri.';
+  String get genresRowItemsDescription => 'Arată filme, seriale sau ambele în rândurile Genuri.';
 
   @override
   String get displayStudiosRows => 'Afișează rândul Studiouri';
 
   @override
-  String get displayStudiosRowsSubtitle =>
-      'Arată rândul Studiouri în secțiunile ecranului principal.';
+  String get displayStudiosRowsSubtitle => 'Arată rândul Studiouri în secțiunile ecranului principal.';
 
   @override
   String get sinceYouWatched => 'Pentru că ai vizionat';
@@ -13763,19 +12894,16 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get displaySinceYouWatchedRows =>
-      'Afișează rândurile „Pentru că ai vizionat”';
+  String get displaySinceYouWatchedRows => 'Afișează rândurile „Pentru că ai vizionat”';
 
   @override
-  String get displaySinceYouWatchedRowsSubtitle =>
-      'Afișează și personalizează rândurile „Pentru că ai vizionat” în secțiunile ecranului Acasă.';
+  String get displaySinceYouWatchedRowsSubtitle => 'Afișează și personalizează rândurile „Pentru că ai vizionat” în secțiunile ecranului Acasă.';
 
   @override
   String get sinceYouWatchedSource => 'Sursa recomandărilor';
 
   @override
-  String get sinceYouWatchedSourceDescription =>
-      'Alege sursa recomandărilor (algoritmul local personalizat „BooPlayer recomandă”, „Serverul recomandă” de pe serverul tău media sau indicatorii de similaritate TMDb. Notă: recomandările online necesită integrarea cu Seerr).';
+  String get sinceYouWatchedSourceDescription => 'Alege sursa recomandărilor (algoritmul local personalizat „BooPlayer recomandă”, „Serverul recomandă” de pe serverul tău media sau indicatorii de similaritate TMDb. Notă: recomandările online necesită integrarea cu Seerr).';
 
   @override
   String get sinceYouWatchedSourceLocal => 'Recomandări BooPlayer';
@@ -13790,15 +12918,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get sinceYouWatchedSourceType => 'Tip sursă';
 
   @override
-  String get sinceYouWatchedSourceTypeDescription =>
-      'Alege tipul de elemente recomandate';
+  String get sinceYouWatchedSourceTypeDescription => 'Alege tipul de elemente recomandate';
 
   @override
   String get sinceYouWatchedSourceItem => 'Element sursă';
 
   @override
-  String get sinceYouWatchedSourceItemDescription =>
-      'Alege elementul sursă pe baza căruia se fac recomandările';
+  String get sinceYouWatchedSourceItemDescription => 'Alege elementul sursă pe baza căruia se fac recomandările';
 
   @override
   String get sinceYouWatchedRecentlyWatched => 'Vizionate recent';
@@ -13807,34 +12933,28 @@ class AppLocalizationsRo extends AppLocalizations {
   String get sinceYouWatchedNumRows => 'Număr de rânduri de adăugat';
 
   @override
-  String get sinceYouWatchedNumRowsDescription =>
-      'Alege câte rânduri „Pentru că ai vizionat” să fie afișate (1-5)';
+  String get sinceYouWatchedNumRowsDescription => 'Alege câte rânduri „Pentru că ai vizionat” să fie afișate (1-5)';
 
   @override
-  String get sinceYouWatchedIncludeWatched =>
-      'Include titlurile vizionate anterior';
+  String get sinceYouWatchedIncludeWatched => 'Include titlurile vizionate anterior';
 
   @override
-  String get sinceYouWatchedIncludeWatchedSubtitle =>
-      'Include elementele vizionate în recomandări';
+  String get sinceYouWatchedIncludeWatchedSubtitle => 'Include elementele vizionate în recomandări';
 
   @override
   String get studiosRowSorting => 'Sortarea rândului Studiouri';
 
   @override
-  String get studiosRowSortingDescription =>
-      'Rândul Studiouri după nume, adăugate recent și altele.';
+  String get studiosRowSortingDescription => 'Rândul Studiouri după nume, adăugate recent și altele.';
 
   @override
-  String get studiosRowSortOrderDescription =>
-      'Alege ordinea de sortare crescătoare sau descrescătoare.';
+  String get studiosRowSortOrderDescription => 'Alege ordinea de sortare crescătoare sau descrescătoare.';
 
   @override
   String get selectStudiosToInclude => 'Selectează studiourile de inclus';
 
   @override
-  String get selectStudiosToIncludeDescription =>
-      'Selectează ce studiouri să fie incluse în rândul de pe ecranul principal.';
+  String get selectStudiosToIncludeDescription => 'Selectează ce studiouri să fie incluse în rândul de pe ecranul principal.';
 
   @override
   String get selectAllStudios => 'Selectează tot';
@@ -13864,44 +12984,37 @@ class AppLocalizationsRo extends AppLocalizations {
   String get displayPlaylistsRows => 'Afișează rândurile cu liste de redare';
 
   @override
-  String get displayPlaylistsRowsSubtitle =>
-      'Afișează rândurile cu liste de redare în secțiunile ecranului principal.';
+  String get displayPlaylistsRowsSubtitle => 'Afișează rândurile cu liste de redare în secțiunile ecranului principal.';
 
   @override
   String get playlistsRowSorting => 'Sortarea rândurilor cu liste de redare';
 
   @override
-  String get playlistsRowSortingDescription =>
-      'Sortează rândurile Liste de redare după data adăugării, data lansării, alfabetic și după alte criterii.';
+  String get playlistsRowSortingDescription => 'Sortează rândurile Liste de redare după data adăugării, data lansării, alfabetic și după alte criterii.';
 
   @override
-  String get playlistsRowSortOrderDescription =>
-      'Sortează rândurile Liste de redare în ordine crescătoare sau descrescătoare.';
+  String get playlistsRowSortOrderDescription => 'Sortează rândurile Liste de redare în ordine crescătoare sau descrescătoare.';
 
   @override
   String get playlistsRowShowEpisodes => 'Arată episoadele individuale';
 
   @override
-  String get playlistsRowShowEpisodesSubtitle =>
-      'Extinde serialele pentru a afișa fiecare episod separat.';
+  String get playlistsRowShowEpisodesSubtitle => 'Extinde serialele pentru a afișa fiecare episod separat.';
 
   @override
   String get displayAudioRows => 'Afișează rândurile audio';
 
   @override
-  String get displayAudioRowsSubtitle =>
-      'Afișează rândurile audio în secțiunile ecranului principal.';
+  String get displayAudioRowsSubtitle => 'Afișează rândurile audio în secțiunile ecranului principal.';
 
   @override
   String get audioRowsSorting => 'Sortarea rândurilor audio';
 
   @override
-  String get audioRowsSortingDescription =>
-      'Sortează rândurile Audio după data adăugării, data lansării, alfabetic și după alte criterii.';
+  String get audioRowsSortingDescription => 'Sortează rândurile Audio după data adăugării, data lansării, alfabetic și după alte criterii.';
 
   @override
-  String get audioRowsSortOrderDescription =>
-      'Sortează rândurile Audio în ordine crescătoare sau descrescătoare.';
+  String get audioRowsSortOrderDescription => 'Sortează rândurile Audio în ordine crescătoare sau descrescătoare.';
 
   @override
   String get sorting => 'Sortare';
@@ -13910,34 +13023,28 @@ class AppLocalizationsRo extends AppLocalizations {
   String get imdbRowsSorting => 'Sortare rânduri IMDb';
 
   @override
-  String get imdbRowsSortingDescription =>
-      'Sortează rândurile IMDb după nume, data lansării, evaluare și altele.';
+  String get imdbRowsSortingDescription => 'Sortează rândurile IMDb după nume, data lansării, evaluare și altele.';
 
   @override
-  String get imdbRowsSortOrderDescription =>
-      'Sortează rândurile IMDb în ordine crescătoare sau descrescătoare.';
+  String get imdbRowsSortOrderDescription => 'Sortează rândurile IMDb în ordine crescătoare sau descrescătoare.';
 
   @override
   String get tmdbRowsSorting => 'Sortare rânduri TMDB';
 
   @override
-  String get tmdbRowsSortingDescription =>
-      'Sortează rândurile TMDB după nume, data lansării, evaluare și altele.';
+  String get tmdbRowsSortingDescription => 'Sortează rândurile TMDB după nume, data lansării, evaluare și altele.';
 
   @override
-  String get tmdbRowsSortOrderDescription =>
-      'Sortează rândurile TMDB în ordine crescătoare sau descrescătoare.';
+  String get tmdbRowsSortOrderDescription => 'Sortează rândurile TMDB în ordine crescătoare sau descrescătoare.';
 
   @override
   String get seerrRowsSorting => 'Sortare rânduri Seerr';
 
   @override
-  String get seerrRowsSortingDescription =>
-      'Sortează rândurile Seerr după nume, data lansării, evaluare și altele.';
+  String get seerrRowsSortingDescription => 'Sortează rândurile Seerr după nume, data lansării, evaluare și altele.';
 
   @override
-  String get seerrRowsSortOrderDescription =>
-      'Sortează rândurile Seerr în ordine crescătoare sau descrescătoare.';
+  String get seerrRowsSortOrderDescription => 'Sortează rândurile Seerr în ordine crescătoare sau descrescătoare.';
 
   @override
   String get externalRowSortDefault => 'Implicit (ordinea din listă)';
@@ -13982,19 +13089,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get mpvConfiguration => 'Configurare MPV';
 
   @override
-  String get cardSize =>
-      'Dimensiunea cardurilor din rândurile ecranului principal';
+  String get cardSize => 'Dimensiunea cardurilor din rândurile ecranului principal';
 
   @override
   String get externalPlayerApp => 'Aplicație de player extern';
 
   @override
-  String get externalPlayerAppDescription =>
-      'Setează un player extern pentru a activa opțiunea de redare la apăsare lungă';
+  String get externalPlayerAppDescription => 'Setează un player extern pentru a activa opțiunea de redare la apăsare lungă';
 
   @override
-  String get externalPlayerAskEachTimeSubtitle =>
-      'Afișează selectorul de aplicații la începerea redării.';
+  String get externalPlayerAskEachTimeSubtitle => 'Afișează selectorul de aplicații la începerea redării.';
 
   @override
   String get loadingInstalledPlayers => 'Se încarcă playerele instalate...';
@@ -14027,12 +13131,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get alwaysOn => 'Întotdeauna activ.';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplay =>
-      'Înlocuiește „Omite genericul” cu afișarea „Urmează”';
+  String get replaceSkipOutroWithNextUpDisplay => 'Înlocuiește „Omite genericul” cu afișarea „Urmează”';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplaySubtitle =>
-      'Afișează suprapunerea „Urmează” în locul butonului „Omite genericul”.';
+  String get replaceSkipOutroWithNextUpDisplaySubtitle => 'Afișează suprapunerea „Urmează” în locul butonului „Omite genericul”.';
 
   @override
   String get playerRouting => 'Direcționarea playerului';
@@ -14041,81 +13143,67 @@ class AppLocalizationsRo extends AppLocalizations {
   String get preferSoftwareDecoders => 'Preferă decodoarele software';
 
   @override
-  String get preferSoftwareDecodersSubtitle =>
-      'Folosește FFmpeg (audio) și libgav1 (AV1) înaintea decodoarelor hardware. Dezactivează dacă transmiterea directă a sunetului prin HDMI nu funcționează.';
+  String get preferSoftwareDecodersSubtitle => 'Folosește FFmpeg (audio) și libgav1 (AV1) înaintea decodoarelor hardware. Dezactivează dacă transmiterea directă a sunetului prin HDMI nu funcționează.';
 
   @override
-  String get hevcSoftwareDirectPlay =>
-      'Redare directă HEVC (decodare software)';
+  String get hevcSoftwareDirectPlay => 'Redare directă HEVC (decodare software)';
 
   @override
-  String get hevcSoftwareDirectPlaySubtitle =>
-      'Redă conținut HEVC până la 1080p direct din fișierul original, în loc să ceri serverului să îl transcodeze. Acest Apple TV îl decodează software, așa că fișierele solicitante pe 10 biți sau cu rată de biți mare pot sacada.';
+  String get hevcSoftwareDirectPlaySubtitle => 'Redă conținut HEVC până la 1080p direct din fișierul original, în loc să ceri serverului să îl transcodeze. Acest Apple TV îl decodează software, așa că fișierele solicitante pe 10 biți sau cu rată de biți mare pot sacada.';
 
   @override
-  String get av1SoftwareUhdDirectPlay =>
-      'Redare directă 4K AV1 (decodare software)';
+  String get av1SoftwareUhdDirectPlay => 'Redare directă 4K AV1 (decodare software)';
 
   @override
-  String get av1SoftwareUhdDirectPlaySubtitle =>
-      'Redă conținut AV1 peste 1080p, inclusiv HDR10, din fișierul original, în loc să ceri serverului să îl transcodeze. Acest dispozitiv decodează AV1 software, așa că fișierele 4K solicitante sau cu rată de biți mare pot sacada.';
+  String get av1SoftwareUhdDirectPlaySubtitle => 'Redă conținut AV1 peste 1080p, inclusiv HDR10, din fișierul original, în loc să ceri serverului să îl transcodeze. Acest dispozitiv decodează AV1 software, așa că fișierele 4K solicitante sau cu rată de biți mare pot sacada.';
 
   @override
   String get cadenceSlowdown => 'Redare fluentă la 24 fps pe un TV de 60 Hz';
 
   @override
-  String get cadenceSlowdownSubtitle =>
-      'Când potrivirea ratei de cadre este dezactivată, redă videoclipurile la 24 fps cu 0,1% mai lent, ca să se încadreze pe TV fără cadre pierdute. Nu se folosește când sunetul este transmis direct către un receiver.';
+  String get cadenceSlowdownSubtitle => 'Când potrivirea ratei de cadre este dezactivată, redă videoclipurile la 24 fps cu 0,1% mai lent, ca să se încadreze pe TV fără cadre pierdute. Nu se folosește când sunetul este transmis direct către un receiver.';
 
   @override
   String get upscaleLowResolutionVideo => 'Mărește rezoluția video sub 1080p';
 
   @override
-  String get upscaleLowResolutionVideoSubtitle =>
-      'Crește claritatea videoclipurilor SD și 720p pentru a se potrivi ecranului tău. Necesită iOS, tvOS sau macOS 26 și consumă mai multă energie. HDR și Dolby Vision se redau ca de obicei.';
+  String get upscaleLowResolutionVideoSubtitle => 'Crește claritatea videoclipurilor SD și 720p pentru a se potrivi ecranului tău. Necesită iOS, tvOS sau macOS 26 și consumă mai multă energie. HDR și Dolby Vision se redau ca de obicei.';
 
   @override
   String get upscaleFullHdVideo => 'Mărește rezoluția video 1080p';
 
   @override
-  String get upscaleFullHdVideoSubtitle =>
-      'Crește claritatea videoclipurilor 1080p pe ecrane de peste 1080p, precum un TV 4K. Necesită iOS, tvOS sau macOS 26 și consumă mai multă energie. Pe Apple TV, Dolby Atmos în Dolby Digital Plus se redă ca sunet surround standard.';
+  String get upscaleFullHdVideoSubtitle => 'Crește claritatea videoclipurilor 1080p pe ecrane de peste 1080p, precum un TV 4K. Necesită iOS, tvOS sau macOS 26 și consumă mai multă energie. Pe Apple TV, Dolby Atmos în Dolby Digital Plus se redă ca sunet surround standard.';
 
   @override
-  String get upscaleAnimationLineArt =>
-      'Mărește rezoluția pentru anime (desen liniar)';
+  String get upscaleAnimationLineArt => 'Mărește rezoluția pentru anime (desen liniar)';
 
   @override
-  String get upscaleAnimationLineArtSubtitle =>
-      'Folosește un algoritm de scalare creat pentru animație desenată pe serialele animate și pe orice titlu din genul Anime, până la 1080p. Necesită iOS, tvOS sau macOS 26 și consumă mai multă energie.';
+  String get upscaleAnimationLineArtSubtitle => 'Folosește un algoritm de scalare creat pentru animație desenată pe serialele animate și pe orice titlu din genul Anime, până la 1080p. Necesită iOS, tvOS sau macOS 26 și consumă mai multă energie.';
 
   @override
   String get hdrToneMapping => 'Mapare de tonuri HDR';
 
   @override
-  String get hdrToneMappingDescription =>
-      'Setează această valoare la luminozitatea maximă a ecranului tău, iar titlurile HDR10 masterizate la o luminozitate mai mare vor fi adaptate prin mapare de tonuri în BooPlayer, nu de către ecran. Necesită tvOS sau macOS 26. Dolby Vision și HDR10+ se redau ca de obicei. Pe Apple TV, Dolby Atmos în Dolby Digital Plus se redă ca sunet surround standard.';
+  String get hdrToneMappingDescription => 'Setează această valoare la luminozitatea maximă a ecranului tău, iar titlurile HDR10 masterizate la o luminozitate mai mare vor fi adaptate prin mapare de tonuri în BooPlayer, nu de către ecran. Necesită tvOS sau macOS 26. Dolby Vision și HDR10+ se redau ca de obicei. Pe Apple TV, Dolby Atmos în Dolby Digital Plus se redă ca sunet surround standard.';
 
   @override
   String get binauralHeadphones => 'Audio binaural pentru căști';
 
   @override
-  String get binauralHeadphonesSubtitle =>
-      'Redă sunetul 5.1 și 7.1 ca stereo 3D, astfel încât sunetul surround să te înconjoare. Se folosește doar cât timp sunt conectate căștile.';
+  String get binauralHeadphonesSubtitle => 'Redă sunetul 5.1 și 7.1 ca stereo 3D, astfel încât sunetul surround să te înconjoare. Se folosește doar cât timp sunt conectate căștile.';
 
   @override
   String get atmosSpeakerLayout => 'Configurație difuzoare Atmos';
 
   @override
-  String get atmosSpeakerLayoutDescription =>
-      'Păstrează Dolby Atmos la videoclipurile pe care Apple TV le decodează singur, cum ar fi AV1. Alege configurația difuzoarelor pentru receiverul sau soundbarul tău ori lasă opțiunea dezactivată dacă nu suportă Atmos.';
+  String get atmosSpeakerLayoutDescription => 'Păstrează Dolby Atmos la videoclipurile pe care Apple TV le decodează singur, cum ar fi AV1. Alege configurația difuzoarelor pentru receiverul sau soundbarul tău ori lasă opțiunea dezactivată dacă nu suportă Atmos.';
 
   @override
   String get loudnessTarget => 'Nivel țintă de sonoritate';
 
   @override
-  String get loudnessTargetDescription =>
-      'Aduce filmele și serialele mixate mai încet la o sonoritate uniformă. Nu scade niciodată volumul. Cât timp este activ, Atmos se redă ca sunet surround standard, iar transmiterea directă este dezactivată.';
+  String get loudnessTargetDescription => 'Aduce filmele și serialele mixate mai încet la o sonoritate uniformă. Nu scade niciodată volumul. Cât timp este activ, Atmos se redă ca sunet surround standard, iar transmiterea directă este dezactivată.';
 
   @override
   String get loudnessTargetStandard => 'Standard (-24 LUFS)';
@@ -14127,8 +13215,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get bufferAhead => 'Preîncărcare în avans';
 
   @override
-  String get bufferAheadDescription =>
-      'Cât de mult se încarcă în avans un videoclip în timpul redării. O valoare mai mare ajută pe o conexiune slabă, dar ocupă mai mult spațiu de stocare. Conținutul TV în direct și videoclipurile transcodate nu sunt afectate.';
+  String get bufferAheadDescription => 'Cât de mult se încarcă în avans un videoclip în timpul redării. O valoare mai mare ajută pe o conexiune slabă, dar ocupă mai mult spațiu de stocare. Conținutul TV în direct și videoclipurile transcodate nu sunt afectate.';
 
   @override
   String get bufferAheadWholeVideo => 'Întregul videoclip';
@@ -14137,26 +13224,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String get cadenceTipTitle => 'Activează potrivirea ratei de cadre';
 
   @override
-  String get cadenceTipMessage =>
-      'Acest videoclip nu poate fi redat fluid la rata actuală de reîmprospătare a televizorului. Pe Apple TV, deschide Setări > Video și audio > Potrivire conținut și activează Potrivire rată de cadre.';
+  String get cadenceTipMessage => 'Acest videoclip nu poate fi redat fluid la rata actuală de reîmprospătare a televizorului. Pe Apple TV, deschide Setări > Video și audio > Potrivire conținut și activează Potrivire rată de cadre.';
 
   @override
-  String get cadenceTipSlowdownHint =>
-      'Sau activează Redare fluidă 24 fps pe un televizor de 60 Hz în BooPlayer, la Redare > Calitate și decodare.';
+  String get cadenceTipSlowdownHint => 'Sau activează Redare fluidă 24 fps pe un televizor de 60 Hz în BooPlayer, la Redare > Calitate și decodare.';
 
   @override
   String get useExternalPlayer => 'Folosește mereu playerul extern';
 
   @override
-  String get useExternalPlayerSubtitle =>
-      'Deschide redarea video în aplicația externă selectată, pe Android TV.';
+  String get useExternalPlayerSubtitle => 'Deschide redarea video în aplicația externă selectată, pe Android TV.';
 
   @override
   String get externalPlayerLiveTvOnly => 'Doar TV în direct';
 
   @override
-  String get externalPlayerLiveTvOnlySubtitle =>
-      'Folosește playerul extern pentru TV în direct și păstrează restul în playerul integrat.';
+  String get externalPlayerLiveTvOnlySubtitle => 'Folosește playerul extern pentru TV în direct și păstrează restul în playerul integrat.';
 
   @override
   String get automaticQueuing => 'Adăugare automată în coadă';
@@ -14165,52 +13248,43 @@ class AppLocalizationsRo extends AppLocalizations {
   String get preferSdhSubtitles => 'Preferă subtitrările SDH';
 
   @override
-  String get preferSdhSubtitlesSubtitle =>
-      'Prioritizează pistele de subtitrare SDH/CC la selectarea automată.';
+  String get preferSdhSubtitlesSubtitle => 'Prioritizează pistele de subtitrare SDH/CC la selectarea automată.';
 
   @override
   String get preferTextSubtitles => 'Preferă subtitrările text';
 
   @override
-  String get preferTextSubtitlesSubtitle =>
-      'Prioritizează subtitrările bazate pe text (SRT, VTT) față de formatele bazate pe imagine (PGS, VobSub).';
+  String get preferTextSubtitlesSubtitle => 'Prioritizează subtitrările bazate pe text (SRT, VTT) față de formatele bazate pe imagine (PGS, VobSub).';
 
   @override
   String get preferExternalSubtitles => 'Preferă subtitrările externe';
 
   @override
-  String get preferExternalSubtitlesSubtitle =>
-      'Prioritizează fișierele externe de subtitrare față de pistele încorporate.';
+  String get preferExternalSubtitlesSubtitle => 'Prioritizează fișierele externe de subtitrare față de pistele încorporate.';
 
   @override
   String get rewindSubtitles => 'Subtitrări la derulare scurtă înapoi';
 
   @override
-  String get rewindSubtitlesDescription =>
-      'Când subtitrările sunt dezactivate, derularea înapoi cu cel mult 30 de secunde le afișează până când redarea revine la momentul inițial.';
+  String get rewindSubtitlesDescription => 'Când subtitrările sunt dezactivate, derularea înapoi cu cel mult 30 de secunde le afișează până când redarea revine la momentul inițial.';
 
   @override
   String get quickSubtitleToggle => 'Comutare rapidă a subtitrărilor';
 
   @override
-  String get quickSubtitleToggleDescriptionTv =>
-      'Apasă Sus cât timp comenzile sunt ascunse sau apasă scurt butonul CC de pe telecomandă pentru a activa sau dezactiva subtitrările. Ține apăsat pe CC pentru a alege o pistă.';
+  String get quickSubtitleToggleDescriptionTv => 'Apasă Sus cât timp comenzile sunt ascunse sau apasă scurt butonul CC de pe telecomandă pentru a activa sau dezactiva subtitrările. Ține apăsat pe CC pentru a alege o pistă.';
 
   @override
-  String get quickSubtitleToggleDescriptionMobile =>
-      'Atinge butonul de subtitrare pentru a activa sau dezactiva subtitrările. Ține-l apăsat pentru a alege o pistă.';
+  String get quickSubtitleToggleDescriptionMobile => 'Atinge butonul de subtitrare pentru a activa sau dezactiva subtitrările. Ține-l apăsat pentru a alege o pistă.';
 
   @override
-  String get quickSubtitleToggleDescriptionDesktop =>
-      'Apasă C sau dă clic pe butonul de subtitrare pentru a activa sau dezactiva subtitrările. Ține apăsat pe buton pentru a alege o pistă.';
+  String get quickSubtitleToggleDescriptionDesktop => 'Apasă C sau dă clic pe butonul de subtitrare pentru a activa sau dezactiva subtitrările. Ține apăsat pe buton pentru a alege o pistă.';
 
   @override
-  String get quickSubtitleToggleToast =>
-      'Notificare la comutarea subtitrărilor';
+  String get quickSubtitleToggleToast => 'Notificare la comutarea subtitrărilor';
 
   @override
-  String get quickSubtitleToggleToastDescription =>
-      'Afișează o notificare scurtă la comutarea rapidă a subtitrărilor.';
+  String get quickSubtitleToggleToastDescription => 'Afișează o notificare scurtă la comutarea rapidă a subtitrărilor.';
 
   @override
   String get playerSubtitlesOff => 'Subtitrări: dezactivate';
@@ -14230,24 +13304,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get webDiagnosticsTitle => 'Diagnosticare web BooPlayer';
 
   @override
-  String get webDiagnosticsIntro =>
-      'Folosește această pagină pentru a diagnostica problemele de conectivitate ale browserului (CORS, conținut mixt și setări de descoperire).';
+  String get webDiagnosticsIntro => 'Folosește această pagină pentru a diagnostica problemele de conectivitate ale browserului (CORS, conținut mixt și setări de descoperire).';
 
   @override
-  String get webDiagnosticsDetectedMixedContentFailure =>
-      'A fost detectată o eroare de conținut mixt';
+  String get webDiagnosticsDetectedMixedContentFailure => 'A fost detectată o eroare de conținut mixt';
 
   @override
-  String get webDiagnosticsDetectedCorsPreflightFailure =>
-      'A fost detectată o eroare CORS/preflight';
+  String get webDiagnosticsDetectedCorsPreflightFailure => 'A fost detectată o eroare CORS/preflight';
 
   @override
-  String get webDiagnosticsMixedContentFailureBody =>
-      'BooPlayer a detectat o pagină HTTPS care încearcă să apeleze un URL de server HTTP. Browserele blochează această cerere înainte să ajungă la server.';
+  String get webDiagnosticsMixedContentFailureBody => 'BooPlayer a detectat o pagină HTTPS care încearcă să apeleze un URL de server HTTP. Browserele blochează această cerere înainte să ajungă la server.';
 
   @override
-  String get webDiagnosticsCorsFailureBody =>
-      'BooPlayer a detectat o eroare de cerere la nivel de browser, cauzată de obicei de lipsa antetelor CORS sau preflight de pe serverul media.';
+  String get webDiagnosticsCorsFailureBody => 'BooPlayer a detectat o eroare de cerere la nivel de browser, cauzată de obicei de lipsa antetelor CORS sau preflight de pe serverul media.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -14260,8 +13329,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get webDiagnosticsCurrentRuntimeContext =>
-      'Contextul curent de execuție';
+  String get webDiagnosticsCurrentRuntimeContext => 'Contextul curent de execuție';
 
   @override
   String get webDiagnosticsOrigin => 'Origine';
@@ -14291,46 +13359,37 @@ class AppLocalizationsRo extends AppLocalizations {
   String get webDiagnosticsMixedContent => 'Conținut mixt';
 
   @override
-  String get webDiagnosticsMixedContentDetected =>
-      'Această pagină este încărcată prin HTTPS, dar unul sau mai multe URL-uri configurate folosesc HTTP. Browserele blochează apelurile către API-uri HTTP din pagini HTTPS.';
+  String get webDiagnosticsMixedContentDetected => 'Această pagină este încărcată prin HTTPS, dar unul sau mai multe URL-uri configurate folosesc HTTP. Browserele blochează apelurile către API-uri HTTP din pagini HTTPS.';
 
   @override
-  String get webDiagnosticsMixedContentFix =>
-      'Soluție: servește serverul media sau endpointul proxy prin HTTPS ori încarcă BooPlayer prin HTTP doar în rețele locale de încredere.';
+  String get webDiagnosticsMixedContentFix => 'Soluție: servește serverul media sau endpointul proxy prin HTTPS ori încarcă BooPlayer prin HTTP doar în rețele locale de încredere.';
 
   @override
-  String get webDiagnosticsNoMixedContentDetected =>
-      'Nu a fost detectată nicio configurație evidentă de conținut mixt în setările curente de execuție.';
+  String get webDiagnosticsNoMixedContentDetected => 'Nu a fost detectată nicio configurație evidentă de conținut mixt în setările curente de execuție.';
 
   @override
   String get webDiagnosticsCorsChecklist => 'Listă de verificare CORS';
 
   @override
-  String get webDiagnosticsCorsChecklistItem1 =>
-      '• Permite originea browserului în Access-Control-Allow-Origin.';
+  String get webDiagnosticsCorsChecklistItem1 => '• Permite originea browserului în Access-Control-Allow-Origin.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem2 =>
-      '• Include Authorization, X-Emby-Authorization și X-Emby-Token în Access-Control-Allow-Headers.';
+  String get webDiagnosticsCorsChecklistItem2 => '• Include Authorization, X-Emby-Authorization și X-Emby-Token în Access-Control-Allow-Headers.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem3 =>
-      '• Expune Content-Range și Accept-Ranges pentru streaming și derulare.';
+  String get webDiagnosticsCorsChecklistItem3 => '• Expune Content-Range și Accept-Ranges pentru streaming și derulare.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem4 =>
-      '• Returnează 204 la cererile preflight OPTIONS.';
+  String get webDiagnosticsCorsChecklistItem4 => '• Returnează 204 la cererile preflight OPTIONS.';
 
   @override
-  String get webDiagnosticsHeaderSnippetTitle =>
-      'Exemplu de fragment de antet (stil nginx)';
+  String get webDiagnosticsHeaderSnippetTitle => 'Exemplu de fragment de antet (stil nginx)';
 
   @override
   String get note => 'Notă';
 
   @override
-  String get webDiagnosticsNonWebNote =>
-      'Această rută de diagnosticare este destinată versiunilor web. Dacă o vezi pe altă platformă, este posibil ca aceste verificări să nu se aplice.';
+  String get webDiagnosticsNonWebNote => 'Această rută de diagnosticare este destinată versiunilor web. Dacă o vezi pe altă platformă, este posibil ca aceste verificări să nu se aplice.';
 
   @override
   String get backToServerSelect => 'Înapoi la selectarea serverului';
@@ -14339,12 +13398,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get signOutAllUsers => 'Deconectează toți utilizatorii';
 
   @override
-  String get voiceSearchPermissionPermanentlyDenied =>
-      'Permisiunea pentru microfon este refuzată definitiv. Activeaz-o din setările sistemului.';
+  String get voiceSearchPermissionPermanentlyDenied => 'Permisiunea pentru microfon este refuzată definitiv. Activeaz-o din setările sistemului.';
 
   @override
-  String get voiceSearchPermissionRequired =>
-      'Căutarea vocală necesită permisiunea pentru microfon.';
+  String get voiceSearchPermissionRequired => 'Căutarea vocală necesită permisiunea pentru microfon.';
 
   @override
   String get voiceSearchNoMatch => 'Nu am înțeles. Încearcă din nou.';
@@ -14356,31 +13413,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get voiceSearchMicrophoneError => 'Eroare de microfon.';
 
   @override
-  String get voiceSearchNeedsInternet =>
-      'Căutarea vocală necesită conexiune la internet.';
+  String get voiceSearchNeedsInternet => 'Căutarea vocală necesită conexiune la internet.';
 
   @override
-  String get voiceSearchServiceBusy =>
-      'Serviciul vocal este ocupat. Încearcă din nou.';
+  String get voiceSearchServiceBusy => 'Serviciul vocal este ocupat. Încearcă din nou.';
 
   @override
-  String get microphonePermissionPermanentlyDenied =>
-      'Permisiunea pentru microfon este refuzată definitiv.';
+  String get microphonePermissionPermanentlyDenied => 'Permisiunea pentru microfon este refuzată definitiv.';
 
   @override
-  String get microphonePermissionDenied =>
-      'Permisiunea pentru microfon este refuzată.';
+  String get microphonePermissionDenied => 'Permisiunea pentru microfon este refuzată.';
 
   @override
-  String get speechRecognitionUnavailable =>
-      'Recunoașterea vocală nu este disponibilă pe acest dispozitiv.';
+  String get speechRecognitionUnavailable => 'Recunoașterea vocală nu este disponibilă pe acest dispozitiv.';
 
   @override
   String get openIosRoutePicker => 'Deschide selectorul de rute iOS';
 
   @override
-  String get airPlayRoutePickerUnavailable =>
-      'Selectorul de rute AirPlay nu este disponibil pe acest dispozitiv.';
+  String get airPlayRoutePickerUnavailable => 'Selectorul de rute AirPlay nu este disponibil pe acest dispozitiv.';
 
   @override
   String get videos => 'Videoclipuri';
@@ -14449,12 +13500,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get watchPartyLetEveryoneVote => 'Permite tuturor să voteze filmele';
 
   @override
-  String get watchPartyVoteHelp =>
-      'Adaugă filme pentru votul tuturor, apoi redă filmul dorit. Episoadele TV rămân la alegerea ta.';
+  String get watchPartyVoteHelp => 'Adaugă filme pentru votul tuturor, apoi redă filmul dorit. Episoadele TV rămân la alegerea ta.';
 
   @override
-  String get watchPartyGuestVoteHelp =>
-      'Votează ce vrei să vizionezi. Gazda redă unul dintre titluri.';
+  String get watchPartyGuestVoteHelp => 'Votează ce vrei să vizionezi. Gazda redă unul dintre titluri.';
 
   @override
   String get watchPartySearchMovies => 'Caută filme';
@@ -14490,16 +13539,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get watchPartyStart => 'Începe o vizionare în grup';
 
   @override
-  String get watchPartyPickTitle =>
-      'Deschide un titlu și alege „Vizionează în grup” pentru a selecta ce vizionează toată lumea.';
+  String get watchPartyPickTitle => 'Deschide un titlu și alege „Vizionează în grup” pentru a selecta ce vizionează toată lumea.';
 
   @override
-  String get watchPartyWaitingForHost =>
-      'Se așteaptă ca gazda să aleagă un titlu.';
+  String get watchPartyWaitingForHost => 'Se așteaptă ca gazda să aleagă un titlu.';
 
   @override
-  String get watchPartyShareCode =>
-      'Ceilalți se alătură cu acest cod din ecranul Watch Party.';
+  String get watchPartyShareCode => 'Ceilalți se alătură cu acest cod din ecranul Watch Party.';
 
   @override
   String get watchPartyReconnecting => 'Se reconectează...';
@@ -14524,12 +13570,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get watchPartyResumeEarliest =>
-      'Cel mai timpuriu moment atins de cineva de aici.';
+  String get watchPartyResumeEarliest => 'Cel mai timpuriu moment atins de cineva de aici.';
 
   @override
-  String get watchPartyResumeYours =>
-      'De unde ai rămas. Toată lumea începe de acolo.';
+  String get watchPartyResumeYours => 'De unde ai rămas. Toată lumea începe de acolo.';
 
   @override
   String watchPartyResumeNotStarted(int count) {
@@ -14570,16 +13614,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get watchPartyStartWith => 'Începe vizionările în grup cu';
 
   @override
-  String get watchPartyServiceMoonbaseHint =>
-      'Chat, reacții și votare. Funcționează pe Moonbase.';
+  String get watchPartyServiceMoonbaseHint => 'Chat, reacții și votare. Funcționează pe Moonbase.';
 
   @override
-  String get watchPartyServiceSyncPlayHint =>
-      'Funcția proprie Jellyfin. Prietenii din alte aplicații Jellyfin se pot alătura.';
+  String get watchPartyServiceSyncPlayHint => 'Funcția proprie Jellyfin. Prietenii din alte aplicații Jellyfin se pot alătura.';
 
   @override
-  String get watchPartyServiceNote =>
-      'Te poți alătura camerelor de ambele tipuri. Aceasta alege doar ce pornești tu.';
+  String get watchPartyServiceNote => 'Te poți alătura camerelor de ambele tipuri. Aceasta alege doar ce pornești tu.';
 
   @override
   String get watchPartyDuringParty => 'În timpul petrecerii';
@@ -14588,15 +13629,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get watchPartyChatOverlay => 'Afișează chatul peste video';
 
   @override
-  String get watchPartyChatOverlaySubtitle =>
-      'Mesajele noi apar timp de câteva secunde';
+  String get watchPartyChatOverlaySubtitle => 'Mesajele noi apar timp de câteva secunde';
 
   @override
   String get watchPartyAlerts => 'Alerte pentru sesiuni';
 
   @override
-  String get watchPartyAlertsSubtitle =>
-      'Anunță-mă când cineva de pe acest server pornește una';
+  String get watchPartyAlertsSubtitle => 'Anunță-mă când cineva de pe acest server pornește una';
 
   @override
   String get watchPartyJoinWithCode => 'Intră cu un cod';
@@ -14610,16 +13649,13 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get watchPartyRoomsHint =>
-      'Ai nevoie de acces la element pentru a te alătura. O cameră se închide când pleacă ultima persoană.';
+  String get watchPartyRoomsHint => 'Ai nevoie de acces la element pentru a te alătura. O cameră se închide când pleacă ultima persoană.';
 
   @override
-  String get watchPartyRoomsEmpty =>
-      'Sesiunile de vizionare disponibile apar aici. Ai primit un cod de la cineva? Alege Alătură-te cu un cod.';
+  String get watchPartyRoomsEmpty => 'Sesiunile de vizionare disponibile apar aici. Ai primit un cod de la cineva? Alege Alătură-te cu un cod.';
 
   @override
-  String get watchPartyPasteHint =>
-      'Poți și să lipești un link de invitație aici. Pe telefon, linkul deschide BooPlayer direct în petrecere.';
+  String get watchPartyPasteHint => 'Poți și să lipești un link de invitație aici. Pe telefon, linkul deschide BooPlayer direct în petrecere.';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -14645,20 +13681,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get watchPartyVotingNow => 'Se votează ce vizionăm';
 
   @override
-  String get watchPartyNeedsMoonbase =>
-      'Sesiunile de vizionare în grup necesită Moonbase pe acest server';
+  String get watchPartyNeedsMoonbase => 'Sesiunile de vizionare în grup necesită Moonbase pe acest server';
 
   @override
-  String get watchPartyNeedsMoonbaseHint =>
-      'Roagă administratorul serverului să instaleze pluginul Moonbase. Pe Jellyfin, SyncPlay funcționează în continuare fără el.';
+  String get watchPartyNeedsMoonbaseHint => 'Roagă administratorul serverului să instaleze pluginul Moonbase. Pe Jellyfin, SyncPlay funcționează în continuare fără el.';
 
   @override
-  String get watchPartyWrongPin =>
-      'Codul PIN nu a funcționat. Încearcă din nou.';
+  String get watchPartyWrongPin => 'Codul PIN nu a funcționat. Încearcă din nou.';
 
   @override
-  String get watchPartyTooManyTries =>
-      'Prea multe încercări. Așteaptă un minut.';
+  String get watchPartyTooManyTries => 'Prea multe încercări. Așteaptă un minut.';
 
   @override
   String get watchPartyFull => 'Această sesiune este plină.';
@@ -14676,19 +13708,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get watchPartyYours => 'Sesiunea ta de vizionare în grup';
 
   @override
-  String get watchPartyInviteHint =>
-      'Lipește-l în orice chat. Deschide o pagină pe acest server cu butonul „Deschide în BooPlayer”.';
+  String get watchPartyInviteHint => 'Lipește-l în orice chat. Deschide o pagină pe acest server cu butonul „Deschide în BooPlayer”.';
 
   @override
   String get watchPartySendInvite => 'Trimite invitația';
 
   @override
-  String get watchPartyScanInvite =>
-      'Scanează cu telefonul pentru a obține linkul de invitație, apoi trimite-l de acolo. Sau distribuie pur și simplu codul.';
+  String get watchPartyScanInvite => 'Scanează cu telefonul pentru a obține linkul de invitație, apoi trimite-l de acolo. Sau distribuie pur și simplu codul.';
 
   @override
-  String get watchPartyStartsTogether =>
-      'Redarea așteaptă playerul fiecăruia, cel mult 10 secunde, apoi numără invers 3, 2, 1.';
+  String get watchPartyStartsTogether => 'Redarea așteaptă playerul fiecăruia, cel mult 10 secunde, apoi numără invers 3, 2, 1.';
 
   @override
   String get watchPartyStatusInSync => 'Sincronizat';
@@ -14775,12 +13804,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get watchPartyToastEveryoneControls =>
-      'Acum toți pot controla redarea';
+  String get watchPartyToastEveryoneControls => 'Acum toți pot controla redarea';
 
   @override
-  String get watchPartyToastHostControls =>
-      'Acum doar gazda controlează redarea';
+  String get watchPartyToastHostControls => 'Acum doar gazda controlează redarea';
 
   @override
   String get watchPartyOnlyHostControls => 'Doar gazda poate controla redarea.';
@@ -14848,15 +13875,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get watchPartyEveryoneControls => 'Toți pot controla redarea';
 
   @override
-  String get watchPartyEveryoneControlsHint =>
-      'Oricine poate reda, pune pe pauză și sări înainte';
+  String get watchPartyEveryoneControlsHint => 'Oricine poate reda, pune pe pauză și sări înainte';
 
   @override
   String get watchPartyRoomPin => 'PIN-ul camerei';
 
   @override
-  String get watchPartyRoomPinHint =>
-      'Solicită un PIN înainte ca cineva să se alăture';
+  String get watchPartyRoomPinHint => 'Solicită un PIN înainte ca cineva să se alăture';
 
   @override
   String get watchPartyPinDigits => 'Între 4 și 8 cifre';
@@ -14887,8 +13912,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get watchPartyFirstOnHome =>
-      'Apare prima în Vizionări în grup, pe ecranul Acasă';
+  String get watchPartyFirstOnHome => 'Apare prima în Vizionări în grup, pe ecranul Acasă';
 
   @override
   String watchPartyAddServerQuestion(String address) {
@@ -14905,8 +13929,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementBadges => 'Insigne de realizări';
 
   @override
-  String get achievementBadgesSubtitle =>
-      'Insigne, ranguri și misiuni obținute din ce vizionezi';
+  String get achievementBadgesSubtitle => 'Insigne, ranguri și misiuni obținute din ce vizionezi';
 
   @override
   String get achievementsBadges => 'Insigne';
@@ -14920,8 +13943,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementsUnlockToasts => 'Notificări de deblocare';
 
   @override
-  String get achievementsUnlockToastsSubtitle =>
-      'Afișează o notificare când deblochezi o insignă';
+  String get achievementsUnlockToastsSubtitle => 'Afișează o notificare când deblochezi o insignă';
 
   @override
   String get achievementsUnlockedNotification => 'Realizare deblocată';
@@ -14955,8 +13977,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementsLeaderboard => 'Clasament';
 
   @override
-  String get achievementsLeaderboardSubtitle =>
-      'Cum te compari cu alți utilizatori de pe acest server';
+  String get achievementsLeaderboardSubtitle => 'Cum te compari cu alți utilizatori de pe acest server';
 
   @override
   String get achievementsRecap => 'Rezumat';
@@ -15044,19 +14065,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementsRerollOffer => 'Schimbă acest set cu altul';
 
   @override
-  String get achievementsRerollSpentDaily =>
-      'Folosit azi, revine la miezul nopții UTC';
+  String get achievementsRerollSpentDaily => 'Folosit azi, revine la miezul nopții UTC';
 
   @override
-  String get achievementsRerollSpentWeekly =>
-      'Folosit săptămâna aceasta, revine luni (UTC)';
+  String get achievementsRerollSpentWeekly => 'Folosit săptămâna aceasta, revine luni (UTC)';
 
   @override
   String get achievementsRerollConfirm => 'Schimbi aceste misiuni?';
 
   @override
-  String get achievementsRerollConfirmBody =>
-      'Ai o reînnoire zilnică și una săptămânală, iar aceasta o consumă.';
+  String get achievementsRerollConfirmBody => 'Ai o reînnoire zilnică și una săptămânală, iar aceasta o consumă.';
 
   @override
   String get achievementsRerollFailed => 'Nu s-au putut schimba misiunile.';
@@ -15065,8 +14083,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementsSuggested => 'Elemente sugerate de vizionat';
 
   @override
-  String get achievementsNoSuggestions =>
-      'Nimic de sugerat pentru această insignă.';
+  String get achievementsNoSuggestions => 'Nimic de sugerat pentru această insignă.';
 
   @override
   String get achievementsProgressLabel => 'Progres';
@@ -15075,15 +14092,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementsLoadout => 'Echipament';
 
   @override
-  String get achievementsLoadoutSubtitle =>
-      'Scorul de cheltuit și bonusurile deținute';
+  String get achievementsLoadoutSubtitle => 'Scorul de cheltuit și bonusurile deținute';
 
   @override
   String get achievementsAppearance => 'Aspect';
 
   @override
-  String get achievementsAppearanceSubtitle =>
-      'Avatarul și titlul de pe profilul tău';
+  String get achievementsAppearanceSubtitle => 'Avatarul și titlul de pe profilul tău';
 
   @override
   String get achievementsAvatars => 'Avatare';
@@ -15103,12 +14118,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get achievementsAppearanceEmpty =>
-      'Acest server nu are avatare sau titluri de purtat.';
+  String get achievementsAppearanceEmpty => 'Acest server nu are avatare sau titluri de purtat.';
 
   @override
-  String get achievementsAppearanceFailed =>
-      'Nu s-a putut schimba aspectul profilului.';
+  String get achievementsAppearanceFailed => 'Nu s-a putut schimba aspectul profilului.';
 
   @override
   String get achievementsPowerUps => 'Bonusuri';
@@ -15117,8 +14130,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementsStats => 'Statistici';
 
   @override
-  String get achievementsStatsSubtitle =>
-      'Recordurile tale și cum se descurcă serverul';
+  String get achievementsStatsSubtitle => 'Recordurile tale și cum se descurcă serverul';
 
   @override
   String get achievementsStatsWatched => 'Vizionate';
@@ -15157,16 +14169,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementsStatRewatches => 'Revizionări';
 
   @override
-  String get achievementsStatBestWatchStreak =>
-      'Cea mai lungă serie de vizionări';
+  String get achievementsStatBestWatchStreak => 'Cea mai lungă serie de vizionări';
 
   @override
-  String get achievementsStatBestLoginStreak =>
-      'Cea mai lungă serie de autentificări';
+  String get achievementsStatBestLoginStreak => 'Cea mai lungă serie de autentificări';
 
   @override
-  String get achievementsStatMostEpisodes =>
-      'Cele mai multe episoade într-o zi';
+  String get achievementsStatMostEpisodes => 'Cele mai multe episoade într-o zi';
 
   @override
   String get achievementsStatMostMovies => 'Cele mai multe filme într-o zi';
@@ -15231,8 +14240,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementsShop => 'Magazin';
 
   @override
-  String get achievementsShopSubtitle =>
-      'Cheltuiește scor pe mai multe bonusuri';
+  String get achievementsShopSubtitle => 'Cheltuiește scor pe mai multe bonusuri';
 
   @override
   String achievementsShopPack(String name, int count) {
@@ -15246,8 +14254,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementsBuyConfirm => 'Cumperi asta?';
 
   @override
-  String get achievementsBuyConfirmBody =>
-      'Se scade direct din banca ta de scor.';
+  String get achievementsBuyConfirmBody => 'Se scade direct din banca ta de scor.';
 
   @override
   String get achievementsBuyFailed => 'Nu s-a putut cumpăra.';
@@ -15259,22 +14266,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementsBoost => 'Bonus XP';
 
   @override
-  String get achievementsBoostBody =>
-      'Dublează scorul timp de o oră. Dacă îl folosești din nou, ora se reia.';
+  String get achievementsBoostBody => 'Dublează scorul timp de o oră. Dacă îl folosești din nou, ora se reia.';
 
   @override
   String get achievementsDoubleCredit => 'Credit dublu';
 
   @override
-  String get achievementsDoubleCreditBody =>
-      'Următorul titlu pe care îl termini contează dublu pentru insigne.';
+  String get achievementsDoubleCreditBody => 'Următorul titlu pe care îl termini contează dublu pentru insigne.';
 
   @override
   String get achievementsStreakFreeze => 'Înghețarea seriei';
 
   @override
-  String get achievementsStreakFreezeBody =>
-      'Acoperă o zi ratată. Poți păstra doar una.';
+  String get achievementsStreakFreezeBody => 'Acoperă o zi ratată. Poți păstra doar una.';
 
   @override
   String achievementsPowerUpHeld(int count) {
@@ -15333,22 +14337,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get achievementsTopActors => 'Cei mai vizionați actori';
 
   @override
-  String get achievementsLoadFailed =>
-      'Nu s-au putut încărca realizările tale.';
+  String get achievementsLoadFailed => 'Nu s-au putut încărca realizările tale.';
 
   @override
   String get friends => 'Prieteni';
 
   @override
-  String get friendsSubtitle =>
-      'Vezi cine este online și discută cu persoanele de pe acest server';
+  String get friendsSubtitle => 'Vezi cine este online și discută cu persoanele de pe acest server';
 
   @override
   String get friendsShowButton => 'Afișează butonul Prieteni';
 
   @override
-  String get friendsShowButtonSubtitle =>
-      'Prieteni și chat din pluginul Achievement Badges';
+  String get friendsShowButtonSubtitle => 'Prieteni și chat din pluginul Achievement Badges';
 
   @override
   String get friendsMessages => 'Mesaje';
@@ -15401,8 +14402,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get friendsOffline => 'Offline';
 
   @override
-  String get friendsNone =>
-      'Încă nu ai prieteni. Adaugă persoane de pe acest server ca să le vezi aici.';
+  String get friendsNone => 'Încă nu ai prieteni. Adaugă persoane de pe acest server ca să le vezi aici.';
 
   @override
   String friendsWatching(String title) {
@@ -15420,12 +14420,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get friendsLoadFailed =>
-      'Nu s-a putut încărca acest conținut. Verifică conexiunea și încearcă din nou.';
+  String get friendsLoadFailed => 'Nu s-a putut încărca acest conținut. Verifică conexiunea și încearcă din nou.';
 
   @override
-  String get friendsActionFailed =>
-      'Nu a funcționat. Încearcă din nou peste puțin timp.';
+  String get friendsActionFailed => 'Nu a funcționat. Încearcă din nou peste puțin timp.';
 
   @override
   String get friendsIncoming => 'Așteaptă răspunsul tău';
@@ -15519,29 +14517,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get friendsHideNowPlaying => 'Ascunde ce vizionez';
 
   @override
-  String get friendsHideNowPlayingSubtitle =>
-      'Prietenii te văd în continuare online, dar nu și ce vizionezi';
+  String get friendsHideNowPlayingSubtitle => 'Prietenii te văd în continuare online, dar nu și ce vizionezi';
 
   @override
   String get friendsHideLastWatched => 'Ascunde ultimul titlu vizionat';
 
   @override
-  String get friendsHideLastWatchedSubtitle =>
-      'Prietenii nu vor vedea ce ai vizionat ultima dată cât timp ești offline';
+  String get friendsHideLastWatchedSubtitle => 'Prietenii nu vor vedea ce ai vizionat ultima dată cât timp ești offline';
 
   @override
   String get friendsMessageNotifications => 'Notificări pentru mesaje';
 
   @override
-  String get friendsMessageNotificationsSubtitle =>
-      'Afișează un banner când un prieten îți trimite un mesaj';
+  String get friendsMessageNotificationsSubtitle => 'Afișează un banner când un prieten îți trimite un mesaj';
 
   @override
   String get friendsMuteDuringPlayback => 'Dezactivează în timpul redării';
 
   @override
-  String get friendsMuteDuringPlaybackSubtitle =>
-      'Fără bannere de mesaje când rulează un videoclip sau un joc';
+  String get friendsMuteDuringPlaybackSubtitle => 'Fără bannere de mesaje când rulează un videoclip sau un joc';
 
   @override
   String get friendsSaveFailed => 'Nu s-au putut salva setările.';
@@ -15556,8 +14550,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get chatNewGroup => 'Grup nou';
 
   @override
-  String get chatNewGroupSubtitle =>
-      'Conversează cu mai mulți prieteni simultan';
+  String get chatNewGroupSubtitle => 'Conversează cu mai mulți prieteni simultan';
 
   @override
   String get chatNone => 'Încă nu există mesaje.';
@@ -15613,8 +14606,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get chatClear => 'Golește conversația';
 
   @override
-  String get chatClearBody =>
-      'Ștergi toate mesajele din această conversație pentru toți participanții?';
+  String get chatClearBody => 'Ștergi toate mesajele din această conversație pentru toți participanții?';
 
   @override
   String get chatGroupInfo => 'Informații despre grup';
@@ -15659,8 +14651,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get chatLeave => 'Părăsește grupul';
 
   @override
-  String get chatLeaveBody =>
-      'Ieși din acest grup? Va trebui să te adauge cineva din nou ca să revii.';
+  String get chatLeaveBody => 'Ieși din acest grup? Va trebui să te adauge cineva din nou ca să revii.';
 
   @override
   String get chatCreate => 'Creează grup';
@@ -15677,20 +14668,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get chatImageTooLarge => 'Imaginea depășește 8 MB.';
 
   @override
-  String get chatImageUnsupported =>
-      'Pot fi trimise doar imagini PNG, JPEG, GIF și WebP.';
+  String get chatImageUnsupported => 'Pot fi trimise doar imagini PNG, JPEG, GIF și WebP.';
 
   @override
-  String get embeddedBrowserNotAvailable =>
-      'Browserul încorporat nu este disponibil pe această platformă.';
+  String get embeddedBrowserNotAvailable => 'Browserul încorporat nu este disponibil pe această platformă.';
 
   @override
-  String get adminRestartServerConfirmation =>
-      'Sigur vrei să repornești serverul?';
+  String get adminRestartServerConfirmation => 'Sigur vrei să repornești serverul?';
 
   @override
-  String get adminShutdownServerConfirmation =>
-      'Sigur vrei să oprești serverul? Va trebui să îl repornești manual.';
+  String get adminShutdownServerConfirmation => 'Sigur vrei să oprești serverul? Va trebui să îl repornești manual.';
 
   @override
   String get internal => 'Intern';
@@ -15705,15 +14692,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminNoUsersFound => 'Niciun utilizator găsit';
 
   @override
-  String get adminNoUsersMatchSearch =>
-      'Niciun utilizator nu corespunde căutării';
+  String get adminNoUsersMatchSearch => 'Niciun utilizator nu corespunde căutării';
 
   @override
   String get adminNoDevicesFound => 'Niciun dispozitiv găsit';
 
   @override
-  String get adminNoDevicesMatchCurrentFilters =>
-      'Niciun dispozitiv nu corespunde filtrelor curente';
+  String get adminNoDevicesMatchCurrentFilters => 'Niciun dispozitiv nu corespunde filtrelor curente';
 
   @override
   String get remoteAccess => 'Acces la distanță';
@@ -15722,12 +14707,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get localOnly => 'Doar local';
 
   @override
-  String get adminMediaAnalyticsLoadFailed =>
-      'Nu s-au putut încărca analizele media';
+  String get adminMediaAnalyticsLoadFailed => 'Nu s-au putut încărca analizele media';
 
   @override
-  String get analyticsCombinedAcrossLibraries =>
-      'Analitice combinate din toate bibliotecile media.';
+  String get analyticsCombinedAcrossLibraries => 'Analitice combinate din toate bibliotecile media.';
 
   @override
   String get analyticsTopArtists => 'Top artiști';
@@ -15751,8 +14734,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get analyticsNoIndexedMediaTotals =>
-      'Nu sunt încă disponibile totaluri de conținut media indexat pentru această selecție.';
+  String get analyticsNoIndexedMediaTotals => 'Nu sunt încă disponibile totaluri de conținut media indexat pentru această selecție.';
 
   @override
   String get analyticsLibraryDetails => 'Detalii despre bibliotecă';
@@ -15761,8 +14743,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get analyticsLibraryBreakdown => 'Detalierea bibliotecilor';
 
   @override
-  String get analyticsNoLibrariesAvailable =>
-      'Nu este disponibilă nicio bibliotecă.';
+  String get analyticsNoLibrariesAvailable => 'Nu este disponibilă nicio bibliotecă.';
 
   @override
   String get analyticsLibraryShare => 'Ponderea elementelor după bibliotecă';
@@ -15803,8 +14784,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminServerPathWeb => 'Web';
 
   @override
-  String get adminNoServerPathsReturned =>
-      'Acest server nu a returnat nicio cale.';
+  String get adminNoServerPathsReturned => 'Acest server nu a returnat nicio cale.';
 
   @override
   String adminPercentUsed(int percent) {
@@ -15864,8 +14844,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get noReadableBookEndpointAvailable =>
-      'Nu este disponibil niciun endpoint de citire pentru carte';
+  String get noReadableBookEndpointAvailable => 'Nu este disponibil niciun endpoint de citire pentru carte';
 
   @override
   String unsupportedComicArchiveFormat(String extension) {
@@ -15873,26 +14852,22 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get cbrExtractionPluginUnavailable =>
-      'Pluginul de extragere CBR nu este disponibil pe această platformă.';
+  String get cbrExtractionPluginUnavailable => 'Pluginul de extragere CBR nu este disponibil pe această platformă.';
 
   @override
   String get failedToExtractCbrArchive => 'Extragerea arhivei .cbr a eșuat.';
 
   @override
-  String get cb7ExtractionUnavailable =>
-      'Extragerea CB7 nu este disponibilă pe această platformă.';
+  String get cb7ExtractionUnavailable => 'Extragerea CB7 nu este disponibilă pe această platformă.';
 
   @override
-  String get cb7ExtractionPluginUnavailable =>
-      'Pluginul de extragere CB7 nu este disponibil pe această platformă.';
+  String get cb7ExtractionPluginUnavailable => 'Pluginul de extragere CB7 nu este disponibil pe această platformă.';
 
   @override
   String get autoHdrSwitching => 'Comutare automată HDR';
 
   @override
-  String get autoHdrSwitchingDescription =>
-      'Activează automat HDR la redarea videoclipurilor HDR și restabilește modul de afișare la ieșire.';
+  String get autoHdrSwitchingDescription => 'Activează automat HDR la redarea videoclipurilor HDR și restabilește modul de afișare la ieșire.';
 
   @override
   String get whenFullscreen => 'Pe ecran complet';
@@ -15907,8 +14882,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get clearAllArtworkButton => 'Ștergi toate ilustrațiile?';
 
   @override
-  String get clearAllArtworkWarning =>
-      'Sigur vrei să ștergi toate ilustrațiile descărcate?';
+  String get clearAllArtworkWarning => 'Sigur vrei să ștergi toate ilustrațiile descărcate?';
 
   @override
   String get confirmClear => 'Confirmă ștergerea';
@@ -15925,8 +14899,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get resolutionLabel => 'Rezoluție: ';
 
   @override
-  String get onlyShowInterfaceLanguage =>
-      'Afișează doar ilustrațiile în limba interfeței';
+  String get onlyShowInterfaceLanguage => 'Afișează doar ilustrațiile în limba interfeței';
 
   @override
   String get confirmClearAll => 'Confirmați ștergerea tuturor';
@@ -16186,8 +15159,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get audiobookDelete => 'Șterge';
 
   @override
-  String get subtitlePreferencesDescription =>
-      'Modifică modurile de subtitrare, limbile implicite, aspectul și opțiunile de randare.';
+  String get subtitlePreferencesDescription => 'Modifică modurile de subtitrare, limbile implicite, aspectul și opțiunile de randare.';
 
   @override
   String get subtitleRendering => 'Randarea subtitrărilor';
@@ -16208,30 +15180,24 @@ class AppLocalizationsRo extends AppLocalizations {
   String get groupMultipleRoles => 'Grupează rolurile multiple';
 
   @override
-  String get libraryWriteAccessWarningTitle =>
-      'Avertisment privind accesul de scriere în bibliotecă';
+  String get libraryWriteAccessWarningTitle => 'Avertisment privind accesul de scriere în bibliotecă';
 
   @override
   String get libraryWriteAccessHowToFix => 'Cum poți rezolva:';
 
   @override
-  String get libraryWriteAccessFixSteps =>
-      '1. Acordă permisiuni de scriere utilizatorului serviciului Jellyfin (de ex. jellyfin sau PUID/PGID din Docker) pentru folderele bibliotecii media de pe server.\n\n2. Sau accesează panoul de control Jellyfin -> Biblioteci, editează această bibliotecă și dezactivează „Salvează ilustrațiile în folderele media” pentru a stoca ilustrațiile în baza de date internă a Jellyfin.';
+  String get libraryWriteAccessFixSteps => '1. Acordă permisiuni de scriere utilizatorului serviciului Jellyfin (de ex. jellyfin sau PUID/PGID din Docker) pentru folderele bibliotecii media de pe server.\n\n2. Sau accesează panoul de control Jellyfin -> Biblioteci, editează această bibliotecă și dezactivează „Salvează ilustrațiile în folderele media” pentru a stoca ilustrațiile în baza de date internă a Jellyfin.';
 
   @override
   String get dismiss => 'Închide';
 
   @override
-  String libraryWriteAccessProactiveBody(
-    String libraryName,
-    String failedPath,
-  ) {
+  String libraryWriteAccessProactiveBody(String libraryName, String failedPath) {
     return 'Biblioteca ta „$libraryName” este configurată să salveze ilustrațiile direct în folderele media (opțiunea „Salvează ilustrațiile în folderele media” este activată). Totuși, Jellyfin a testat accesul de scriere și nu are permisiunea de a scrie fișiere în acest director:\n\n$failedPath';
   }
 
   @override
-  String get libraryWriteAccessReactiveBody =>
-      'Se pare că Jellyfin nu a reușit să actualizeze ilustrația. Biblioteca ta este configurată să salveze ilustrațiile direct în folderele media (opțiunea „Salvează ilustrațiile în folderele media” este activată). Această eroare apare de obicei atunci când procesul serverului Jellyfin nu are permisiunea de a scrie fișiere în directoarele tale media.';
+  String get libraryWriteAccessReactiveBody => 'Se pare că Jellyfin nu a reușit să actualizeze ilustrația. Biblioteca ta este configurată să salveze ilustrațiile direct în folderele media (opțiunea „Salvează ilustrațiile în folderele media” este activată). Această eroare apare de obicei atunci când procesul serverului Jellyfin nu are permisiunea de a scrie fișiere în directoarele tale media.';
 
   @override
   String get replay => 'Redă din nou';
@@ -16260,8 +15226,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get checkingDirectPlay =>
-      'Se verifică suportul pentru redare directă...';
+  String get checkingDirectPlay => 'Se verifică suportul pentru redare directă...';
 
   @override
   String get directPlayCapabilityLabel => 'Suport pentru redare directă: ';
@@ -16270,60 +15235,46 @@ class AppLocalizationsRo extends AppLocalizations {
   String get forced => 'Forțat';
 
   @override
-  String get transcodeContainerNotSupported =>
-      'Formatul containerului nu este acceptat de player.';
+  String get transcodeContainerNotSupported => 'Formatul containerului nu este acceptat de player.';
 
   @override
-  String get transcodeVideoCodecNotSupported =>
-      'Codecul video nu este acceptat.';
+  String get transcodeVideoCodecNotSupported => 'Codecul video nu este acceptat.';
 
   @override
-  String get transcodeAudioCodecNotSupported =>
-      'Codecul audio nu este acceptat.';
+  String get transcodeAudioCodecNotSupported => 'Codecul audio nu este acceptat.';
 
   @override
-  String get transcodeSubtitleCodecNotSupported =>
-      'Formatul subtitrării nu este acceptat (necesită încorporare în imagine).';
+  String get transcodeSubtitleCodecNotSupported => 'Formatul subtitrării nu este acceptat (necesită încorporare în imagine).';
 
   @override
-  String get transcodeAudioProfileNotSupported =>
-      'Profilul audio nu este acceptat.';
+  String get transcodeAudioProfileNotSupported => 'Profilul audio nu este acceptat.';
 
   @override
-  String get transcodeVideoProfileNotSupported =>
-      'Profilul video nu este acceptat.';
+  String get transcodeVideoProfileNotSupported => 'Profilul video nu este acceptat.';
 
   @override
-  String get transcodeVideoLevelNotSupported =>
-      'Nivelul video nu este acceptat.';
+  String get transcodeVideoLevelNotSupported => 'Nivelul video nu este acceptat.';
 
   @override
-  String get transcodeVideoResolutionNotSupported =>
-      'Rezoluția video nu este acceptată de acest dispozitiv.';
+  String get transcodeVideoResolutionNotSupported => 'Rezoluția video nu este acceptată de acest dispozitiv.';
 
   @override
-  String get transcodeVideoBitDepthNotSupported =>
-      'Adâncimea de biți video nu este acceptată.';
+  String get transcodeVideoBitDepthNotSupported => 'Adâncimea de biți video nu este acceptată.';
 
   @override
-  String get transcodeVideoFramerateNotSupported =>
-      'Rata de cadre video nu este acceptată.';
+  String get transcodeVideoFramerateNotSupported => 'Rata de cadre video nu este acceptată.';
 
   @override
-  String get transcodeContainerBitrateExceedsLimit =>
-      'Rata de biți a fișierului depășește limita de streaming a playerului.';
+  String get transcodeContainerBitrateExceedsLimit => 'Rata de biți a fișierului depășește limita de streaming a playerului.';
 
   @override
-  String get transcodeVideoBitrateExceedsLimit =>
-      'Rata de biți video depășește limita de streaming.';
+  String get transcodeVideoBitrateExceedsLimit => 'Rata de biți video depășește limita de streaming.';
 
   @override
-  String get transcodeAudioBitrateExceedsLimit =>
-      'Rata de biți audio depășește limita de streaming.';
+  String get transcodeAudioBitrateExceedsLimit => 'Rata de biți audio depășește limita de streaming.';
 
   @override
-  String get transcodeAudioChannelsNotSupported =>
-      'Numărul de canale audio nu este acceptat.';
+  String get transcodeAudioChannelsNotSupported => 'Numărul de canale audio nu este acceptat.';
 
   @override
   String transcodeAudioCodecWithCodec(String codec) {
@@ -16341,24 +15292,19 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get transcodeAudioChannelsHint =>
-      'Sfat: Ajustează „Numărul maxim de canale audio” sau reducerea multicanal în setările Audio.';
+  String get transcodeAudioChannelsHint => 'Sfat: Ajustează „Numărul maxim de canale audio” sau reducerea multicanal în setările Audio.';
 
   @override
-  String get transcodeSubtitleBurnInAssDisabled =>
-      'Subtitrările ASS/SSA necesită transcodare deoarece redarea directă este dezactivată.';
+  String get transcodeSubtitleBurnInAssDisabled => 'Subtitrările ASS/SSA necesită transcodare deoarece redarea directă este dezactivată.';
 
   @override
-  String get transcodeSubtitleBurnInAssHint =>
-      'Sfat: Activează „Redare directă ASS/SSA” în setările de Redare pentru a reda direct, fără transcodare.';
+  String get transcodeSubtitleBurnInAssHint => 'Sfat: Activează „Redare directă ASS/SSA” în setările de Redare pentru a reda direct, fără transcodare.';
 
   @override
-  String get transcodeSubtitleBurnInPgsDisabled =>
-      'Subtitrările PGS necesită transcodare deoarece redarea directă este dezactivată.';
+  String get transcodeSubtitleBurnInPgsDisabled => 'Subtitrările PGS necesită transcodare deoarece redarea directă este dezactivată.';
 
   @override
-  String get transcodeSubtitleBurnInPgsHint =>
-      'Sfat: Activează „Redare directă PGS” în setările de Redare pentru a reda direct, fără transcodare.';
+  String get transcodeSubtitleBurnInPgsHint => 'Sfat: Activează „Redare directă PGS” în setările de Redare pentru a reda direct, fără transcodare.';
 
   @override
   String transcodeSubtitleNotSupportedWithCodec(String codec) {
@@ -16366,84 +15312,62 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String transcodeBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return 'Rata de biți a fișierului ($fileBitrate) depășește limita de streaming configurată ($maxBitrate).';
   }
 
   @override
-  String transcodeServerBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeServerBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return 'Rata de biți a fișierului ($fileBitrate) depășește limita de streaming setată pe server ($maxBitrate).';
   }
 
   @override
-  String get transcodeBitrateHint =>
-      'Sfat: Mărește „Rata maximă de biți” în setările de Redare pentru a permite streamingul direct.';
+  String get transcodeBitrateHint => 'Sfat: Mărește „Rata maximă de biți” în setările de Redare pentru a permite streamingul direct.';
 
   @override
-  String get transcodeResolutionHint =>
-      'Sfat: Mărește „Rezoluția maximă” în setările de Redare pentru a permite streamingul direct.';
+  String get transcodeResolutionHint => 'Sfat: Mărește „Rezoluția maximă” în setările de Redare pentru a permite streamingul direct.';
 
   @override
-  String get transcodeVideoRangeNotSupported =>
-      'Gama dinamică video (de ex. Dolby Vision / HDR) nu este acceptată de acest ecran.';
+  String get transcodeVideoRangeNotSupported => 'Gama dinamică video (de ex. Dolby Vision / HDR) nu este acceptată de acest ecran.';
 
   @override
-  String get transcodeDolbyVisionProfile7ElDisabled =>
-      'Redarea directă a stratului de îmbunătățire Dolby Vision Profile 7 este dezactivată.';
+  String get transcodeDolbyVisionProfile7ElDisabled => 'Redarea directă a stratului de îmbunătățire Dolby Vision Profile 7 este dezactivată.';
 
   @override
-  String get transcodeDolbyVisionProfile7ElHint =>
-      'Sfat: Activează „Redare directă Dolby Vision Profile 7” în setările de Redare dacă ecranul tău o acceptă.';
+  String get transcodeDolbyVisionProfile7ElHint => 'Sfat: Activează „Redare directă Dolby Vision Profile 7” în setările de Redare dacă ecranul tău o acceptă.';
 
   @override
-  String get transcodeDolbyVisionFallbackPreferenceTranscode =>
-      'Conform setărilor utilizatorului, se preferă transcodarea pentru varianta de rezervă Dolby Vision.';
+  String get transcodeDolbyVisionFallbackPreferenceTranscode => 'Conform setărilor utilizatorului, se preferă transcodarea pentru varianta de rezervă Dolby Vision.';
 
   @override
-  String get transcodeDolbyVisionFallbackHint =>
-      'Sfat: Setează „Varianta de rezervă Dolby Vision” la „Redă ca HDR10” în setările de Redare pentru a evita transcodarea.';
+  String get transcodeDolbyVisionFallbackHint => 'Sfat: Setează „Varianta de rezervă Dolby Vision” la „Redă ca HDR10” în setările de Redare pentru a evita transcodarea.';
 
   @override
-  String get transcodeDisplayReportsNoHdr =>
-      'Ecranul conectat nu raportează suport pentru HDR sau Dolby Vision.';
+  String get transcodeDisplayReportsNoHdr => 'Ecranul conectat nu raportează suport pentru HDR sau Dolby Vision.';
 
   @override
-  String get transcodeDisplayLacksHdr10ForFallback =>
-      'Ecranul conectat nu are suportul HDR10 necesar pentru varianta de rezervă Dolby Vision.';
+  String get transcodeDisplayLacksHdr10ForFallback => 'Ecranul conectat nu are suportul HDR10 necesar pentru varianta de rezervă Dolby Vision.';
 
   @override
-  String get transcodeAudioSampleRateNotSupported =>
-      'Frecvența de eșantionare audio nu este acceptată.';
+  String get transcodeAudioSampleRateNotSupported => 'Frecvența de eșantionare audio nu este acceptată.';
 
   @override
-  String get transcodeAudioBitDepthNotSupported =>
-      'Adâncimea de biți audio nu este acceptată.';
+  String get transcodeAudioBitDepthNotSupported => 'Adâncimea de biți audio nu este acceptată.';
 
   @override
-  String get transcodeRefFramesNotSupported =>
-      'Cadrele de referință video depășesc limitele playerului.';
+  String get transcodeRefFramesNotSupported => 'Cadrele de referință video depășesc limitele playerului.';
 
   @override
-  String get transcodeAnamorphicVideoNotSupported =>
-      'Videoclipul anamorfic nu este acceptat.';
+  String get transcodeAnamorphicVideoNotSupported => 'Videoclipul anamorfic nu este acceptat.';
 
   @override
-  String get transcodeInterlacedVideoNotSupported =>
-      'Videoclipul întrețesut nu este acceptat.';
+  String get transcodeInterlacedVideoNotSupported => 'Videoclipul întrețesut nu este acceptat.';
 
   @override
-  String get transcodeSecondaryAudioNotSupported =>
-      'Fluxul audio secundar necesită transcodare.';
+  String get transcodeSecondaryAudioNotSupported => 'Fluxul audio secundar necesită transcodare.';
 
   @override
-  String get transcodeDirectPlayError =>
-      'Redarea directă nu este acceptată pentru acest format media.';
+  String get transcodeDirectPlayError => 'Redarea directă nu este acceptată pentru acest format media.';
 
   @override
   String get sortServerOrder => 'Ordinea serverului';
@@ -16499,8 +15423,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get impellerRendering => 'Motor de randare (Impeller)';
 
   @override
-  String get impellerRenderingSubtitle =>
-      'Impeller este motorul GPU modern al Flutter, pentru animații mai fluide și mai puține sacadări. Pe unele TV box-uri și plăci grafice mai vechi poate provoca artefacte sau imagine neagră; dezactivează-l dacă observi astfel de probleme. Opțiunea Automat alege cea mai bună valoare implicită pentru dispozitivul tău. Repornește BooPlayer pentru a aplica modificarea.';
+  String get impellerRenderingSubtitle => 'Impeller este motorul GPU modern al Flutter, pentru animații mai fluide și mai puține sacadări. Pe unele TV box-uri și plăci grafice mai vechi poate provoca artefacte sau imagine neagră; dezactivează-l dacă observi astfel de probleme. Opțiunea Automat alege cea mai bună valoare implicită pentru dispozitivul tău. Repornește BooPlayer pentru a aplica modificarea.';
 
   @override
   String get impellerAuto => 'Automat';
@@ -16515,8 +15438,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get impellerRestartTitle => 'Repornire necesară';
 
   @override
-  String get impellerRestartMessage =>
-      'BooPlayer trebuie repornit pentru a schimba motorul de randare. Închide aplicația acum, apoi redeschide-o pentru a aplica modificarea.';
+  String get impellerRestartMessage => 'BooPlayer trebuie repornit pentru a schimba motorul de randare. Închide aplicația acum, apoi redeschide-o pentru a aplica modificarea.';
 
   @override
   String get impellerCloseNow => 'Închide aplicația acum';
@@ -16528,8 +15450,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get adminRefreshAllLibraries => 'Reîmprospătează toate bibliotecile';
 
   @override
-  String get adminRepoSortDateOldest =>
-      'Data adăugării (cele mai vechi primele)';
+  String get adminRepoSortDateOldest => 'Data adăugării (cele mai vechi primele)';
 
   @override
   String get adminRepoSortDateNewest => 'Data adăugării (cele mai noi primele)';
@@ -16564,8 +15485,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get imdbLowestRatedMovies => 'Filme cu cel mai mic scor IMDb';
 
   @override
-  String get imdbTopEnglishMovies =>
-      'Cele mai bine cotate filme în engleză pe IMDb';
+  String get imdbTopEnglishMovies => 'Cele mai bine cotate filme în engleză pe IMDb';
 
   @override
   String get addToWatchlist => 'Adaugă în lista de vizionare';
@@ -16574,8 +15494,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get removeFromWatchlist => 'Elimină din lista de vizionare';
 
   @override
-  String get watchlistUpdateFailed =>
-      'Nu s-a putut actualiza lista de vizionare';
+  String get watchlistUpdateFailed => 'Nu s-a putut actualiza lista de vizionare';
 
   @override
   String get adminSearchParameters => 'Parametri de căutare';
@@ -16626,8 +15545,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get videoPlaylistsSection => 'Liste de redare video';
 
   @override
-  String get musicVideoPlaylistsSection =>
-      'Liste de redare cu videoclipuri muzicale';
+  String get musicVideoPlaylistsSection => 'Liste de redare cu videoclipuri muzicale';
 
   @override
   String get audioPlaylistsSection => 'Liste de redare audio';
@@ -16651,8 +15569,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get playbackTimeDisplay => 'Timpul barei de progres';
 
   @override
-  String get settingsPlaybackTimeDisplayDescription =>
-      'Alege ce etichete de timp apar în jurul barei de progres a redării.';
+  String get settingsPlaybackTimeDisplayDescription => 'Alege ce etichete de timp apar în jurul barei de progres a redării.';
 
   @override
   String get playbackTimeTotal => 'Durată totală';
@@ -16673,8 +15590,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get playbackTimeMusicSection => 'Player muzical';
 
   @override
-  String get playbackTimeSlotDescription =>
-      'Alege ce se afișează aici sau ascunde.';
+  String get playbackTimeSlotDescription => 'Alege ce se afișează aici sau ascunde.';
 
   @override
   String get playbackTimeAboveBarLeft => 'Deasupra barei, stânga';
@@ -16695,8 +15611,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get playbackTimeBelowBarRight => 'Sub bară, dreapta';
 
   @override
-  String get settingsMusicPlaybackTimeDescription =>
-      'Alege ce se afișează în partea dreaptă a barei de progres pentru muzică.';
+  String get settingsMusicPlaybackTimeDescription => 'Alege ce se afișează în partea dreaptă a barei de progres pentru muzică.';
 
   @override
   String get groupByTitle => 'Grupează după';
@@ -16877,8 +15792,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get subtitleHdrSeparate => 'Stil HDR separat';
 
   @override
-  String get subtitleHdrSeparateSubtitle =>
-      'Albul este mult mai luminos în HDR decât în SDR, așa că un stil mai estompat aici evită strălucirea excesivă';
+  String get subtitleHdrSeparateSubtitle => 'Albul este mult mai luminos în HDR decât în SDR, așa că un stil mai estompat aici evită strălucirea excesivă';
 
   @override
   String get subtitleBold => 'Text aldin';
@@ -16890,8 +15804,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get subtitleFont => 'Font';
 
   @override
-  String get subtitleFontDescription =>
-      'Fonturile se descarcă din Google Fonts prima dată când le alegi';
+  String get subtitleFontDescription => 'Fonturile se descarcă din Google Fonts prima dată când le alegi';
 
   @override
   String subtitleFontDownloadFailed(String font) {
@@ -16914,116 +15827,94 @@ class AppLocalizationsRo extends AppLocalizations {
   String get scrollSensitivity => 'Sensibilitatea derulării';
 
   @override
-  String get scrollSensitivitySubtitle =>
-      'Cât derulează un clic al rotiței mouse-ului';
+  String get scrollSensitivitySubtitle => 'Cât derulează un clic al rotiței mouse-ului';
 
   @override
   String get mediaDetailsAndSpoilers => 'Detaliile media și spoilerele';
 
   @override
-  String get openTrailersExternally =>
-      'Deschide trailerele într-o aplicație externă';
+  String get openTrailersExternally => 'Deschide trailerele într-o aplicație externă';
 
   @override
-  String get openTrailersExternallySubtitle =>
-      'Trailerele se deschid în aplicația YouTube sau în browser, nu în playerul încorporat';
+  String get openTrailersExternallySubtitle => 'Trailerele se deschid în aplicația YouTube sau în browser, nu în playerul încorporat';
 
   @override
-  String get hideDetailsMediaDescription =>
-      'Ascunde descrierea media din pagina de detalii';
+  String get hideDetailsMediaDescription => 'Ascunde descrierea media din pagina de detalii';
 
   @override
-  String get hideDetailsMediaDescriptionSubtitle =>
-      'Ascunde textul descriptiv al filmului sau episodului.';
+  String get hideDetailsMediaDescriptionSubtitle => 'Ascunde textul descriptiv al filmului sau episodului.';
 
   @override
-  String get toggleMediaDescriptionVisibility =>
-      'Comutare vizibilitate descrieri media';
+  String get toggleMediaDescriptionVisibility => 'Comutare vizibilitate descrieri media';
 
   @override
-  String get toggleMediaDescriptionVisibilityDescription =>
-      'Ascunde descrierile media de pe diferite pagini de detalii.';
+  String get toggleMediaDescriptionVisibilityDescription => 'Ascunde descrierile media de pe diferite pagini de detalii.';
 
   @override
-  String get mediaDescriptionVisibilityTitle =>
-      'Vizibilitatea descrierilor media';
+  String get mediaDescriptionVisibilityTitle => 'Vizibilitatea descrierilor media';
 
   @override
   String get hideMediaDescriptionMovie => 'Pagini de filme';
 
   @override
-  String get hideMediaDescriptionMovieSubtitle =>
-      'Ascunde descrierile pe paginile de detalii ale filmelor';
+  String get hideMediaDescriptionMovieSubtitle => 'Ascunde descrierile pe paginile de detalii ale filmelor';
 
   @override
   String get hideMediaDescriptionShow => 'Pagini de seriale';
 
   @override
-  String get hideMediaDescriptionShowSubtitle =>
-      'Ascunde descrierile pe paginile de detalii ale serialelor';
+  String get hideMediaDescriptionShowSubtitle => 'Ascunde descrierile pe paginile de detalii ale serialelor';
 
   @override
   String get hideMediaDescriptionSeason => 'Pagini de sezoane';
 
   @override
-  String get hideMediaDescriptionSeasonSubtitle =>
-      'Ascunde descrierile pe paginile de detalii ale sezoanelor';
+  String get hideMediaDescriptionSeasonSubtitle => 'Ascunde descrierile pe paginile de detalii ale sezoanelor';
 
   @override
   String get hideMediaDescriptionEpisode => 'Pagini de episoade';
 
   @override
-  String get hideMediaDescriptionEpisodeSubtitle =>
-      'Ascunde descrierile pe paginile de detalii ale episoadelor, în listele de episoade ale sezoanelor și în panoul playerului';
+  String get hideMediaDescriptionEpisodeSubtitle => 'Ascunde descrierile pe paginile de detalii ale episoadelor, în listele de episoade ale sezoanelor și în panoul playerului';
 
   @override
   String get hideMediaDescriptionBoxSet => 'Pagini de colecții';
 
   @override
-  String get hideMediaDescriptionBoxSetSubtitle =>
-      'Ascunde descrierile pe paginile de colecții și seturi';
+  String get hideMediaDescriptionBoxSetSubtitle => 'Ascunde descrierile pe paginile de colecții și seturi';
 
   @override
-  String get detailUseSeriesThumbnails =>
-      'Folosește miniaturile serialului în pagina de detalii';
+  String get detailUseSeriesThumbnails => 'Folosește miniaturile serialului în pagina de detalii';
 
   @override
-  String get detailUseSeriesThumbnailsSubtitle =>
-      'Înlocuiește toate miniaturile din pagina de detalii clasică cu miniatura serialului';
+  String get detailUseSeriesThumbnailsSubtitle => 'Înlocuiește toate miniaturile din pagina de detalii clasică cu miniatura serialului';
 
   @override
-  String get minimalistEpisodeDetails =>
-      'Detalii episoade în stilul Minimalist';
+  String get minimalistEpisodeDetails => 'Detalii episoade în stilul Minimalist';
 
   @override
-  String get minimalistEpisodeDetailsSubtitle =>
-      'Afișează descrierea, durata și progresul fiecărui episod pe cardurile de episoade din stilul Minimalist.';
+  String get minimalistEpisodeDetailsSubtitle => 'Afișează descrierea, durata și progresul fiecărui episod pe cardurile de episoade din stilul Minimalist.';
 
   @override
-  String get hideHomeMediaDescription =>
-      'Ascunde descrierea media din pagina de detalii';
+  String get hideHomeMediaDescription => 'Ascunde descrierea media din pagina de detalii';
 
   @override
-  String get hideHomeMediaDescriptionSubtitle =>
-      'Ascunde textul descriptiv al filmului sau episodului.';
+  String get hideHomeMediaDescriptionSubtitle => 'Ascunde textul descriptiv al filmului sau episodului.';
 
   @override
   String get hideHomeWatchProgress => 'Ascunde progresul vizionării';
 
   @override
-  String get hideHomeWatchProgressSubtitle =>
-      'Ascunde bara de progres de pe afișele titlurilor pe care ai început să le vizionezi.';
+  String get hideHomeWatchProgressSubtitle => 'Ascunde bara de progres de pe afișele titlurilor pe care ai început să le vizionezi.';
 
   @override
   String get hideHomeUnwatchedCount => 'Ascunde numărul de titluri nevizionate';
 
   @override
-  String get hideHomeUnwatchedCountSubtitle =>
-      'Ascunde insigna care arată câte episoade au mai rămas de vizionat.';
+  String get hideHomeUnwatchedCountSubtitle => 'Ascunde insigna care arată câte episoade au mai rămas de vizionat.';
 
   @override
-  String get continueWatchingAndNextUpHeader =>
-      'Continuă vizionarea și Următorul episod';
+  String get continueWatchingAndNextUpHeader => 'Continuă vizionarea și Următorul episod';
 
   @override
   String get setupSkip => 'Omite configurarea';
@@ -17032,15 +15923,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get setupNavbarQuestion => 'Unde ar trebui să meargă navigarea?';
 
   @override
-  String get setupMediaBarQuestion =>
-      'Cum ar trebui să arate partea de sus a ecranului principal?';
+  String get setupMediaBarQuestion => 'Cum ar trebui să arate partea de sus a ecranului principal?';
 
   @override
   String get setupHomeRowsQuestion => 'Cum ar trebui să arate rândurile tale?';
 
   @override
-  String get setupDetailQuestion =>
-      'Cum ar trebui să arate un film sau un serial când îl deschizi?';
+  String get setupDetailQuestion => 'Cum ar trebui să arate un film sau un serial când îl deschizi?';
 
   @override
   String get setupTourQuestion => 'Ești gata. Iată ce mai găsești aici.';
@@ -17058,78 +15947,67 @@ class AppLocalizationsRo extends AppLocalizations {
   String get setupStyleModern => 'Modern';
 
   @override
-  String get setupRowsClassicHint =>
-      'Compact. Mai multe rânduri pe ecran deodată.';
+  String get setupRowsClassicHint => 'Compact. Mai multe rânduri pe ecran deodată.';
 
   @override
   String get setupRowsModernHint => 'Carduri mai mari cu titlurile dedesubt.';
 
   @override
-  String get setupRowsCarouselHint =>
-      'Afișe cu un panou mare de detalii dedesubt.';
+  String get setupRowsCarouselHint => 'Afișe cu un panou mare de detalii dedesubt.';
 
   @override
   String get setupDetailClassicHint => 'Totul centrat într-o singură coloană.';
 
   @override
-  String get setupDetailModernHint =>
-      'Cinematic, cu file pentru distribuție și bonusuri.';
+  String get setupDetailModernHint => 'Cinematic, cu file pentru distribuție și bonusuri.';
 
   @override
   String get setupStyleSpotlight => 'Spotlight';
 
   @override
-  String get setupDetailSpotlightHint =>
-      'Cu accent pe imaginea principală, cu carduri pop-up pentru distribuție și bonusuri.';
+  String get setupDetailSpotlightHint => 'Cu accent pe imaginea principală, cu carduri pop-up pentru distribuție și bonusuri.';
 
   @override
   String get setupStyleNouveau => 'Nouveau';
 
   @override
-  String get setupDetailNouveauHint =>
-      'Pe tot ecranul, cu secțiunile așezate una sub alta, în loc de file.';
+  String get setupDetailNouveauHint => 'Pe tot ecranul, cu secțiunile așezate una sub alta, în loc de file.';
 
   @override
   String get setupStyleMinimalist => 'Minimalist';
 
   @override
-  String get setupDetailMinimalistHint =>
-      'Ilustrații, un singur buton de redare și episoadele.';
+  String get setupDetailMinimalistHint => 'Ilustrații, un singur buton de redare și episoadele.';
 
   @override
   String get setupStyleStage => 'Scenă';
 
   @override
-  String get setupDetailStageHint =>
-      'Afișul în prim-plan, cu butonul de redare dedesubt și detaliile alături.';
+  String get setupDetailStageHint => 'Afișul în prim-plan, cu butonul de redare dedesubt și detaliile alături.';
 
   @override
   String get setupStylePremiere => 'Premieră';
 
   @override
-  String get setupDetailPremiereHint =>
-      'Titlul centrat peste o imagine de fundal pe tot ecranul, cu restul mai jos în pagină.';
+  String get setupDetailPremiereHint => 'Titlul centrat peste o imagine de fundal pe tot ecranul, cu restul mai jos în pagină.';
 
   @override
   String get setupStyleQuickLook => 'Previzualizare rapidă';
 
   @override
-  String get setupDetailQuickLookHint =>
-      'Un panou peste ecranul curent, cu redare și detalii esențiale, iar pagina completă e la o apăsare distanță.';
+  String get setupDetailQuickLookHint => 'Un panou peste ecranul curent, cu redare și detalii esențiale, iar pagina completă e la o apăsare distanță.';
 
   @override
   String get setupStyleFrost => 'Sticlă mată';
 
   @override
-  String get setupDetailFrostHint =>
-      'Titlul într-o fereastră cu efect de sticlă peste imaginea estompată, cu filele sub butoane.';
+  String get setupDetailFrostHint => 'Titlul într-o fereastră cu efect de sticlă peste imaginea estompată, cu filele sub butoane.';
 
   @override
   String get setupStyleMarquee => 'Marquee';
 
   @override
-  String get setupDetailMarqueeHint =>
-      'File iluminate deasupra titlului, un bilet pentru redare și fiecare parte a paginii în propria filă.';
+  String get setupDetailMarqueeHint => 'File iluminate deasupra titlului, un bilet pentru redare și fiecare parte a paginii în propria filă.';
 
   @override
   String get marqueeNowShowing => 'Acum rulează';
@@ -17248,16 +16126,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get setupSidebarStyleQuestion => 'Cum să arate bara laterală?';
 
   @override
-  String get setupNavbarStyleDockHint =>
-      'O pilulă plutitoare cu etichete sub fiecare filă.';
+  String get setupNavbarStyleDockHint => 'O pilulă plutitoare cu etichete sub fiecare filă.';
 
   @override
-  String get setupNavbarStyleSplitHint =>
-      'Căutarea are propriul buton, iar bara se micșorează în timp ce derulezi.';
+  String get setupNavbarStyleSplitHint => 'Căutarea are propriul buton, iar bara se micșorează în timp ce derulezi.';
 
   @override
-  String get setupNavbarStyleStripHint =>
-      'O bară pe toată lățimea, de-a lungul marginii de jos.';
+  String get setupNavbarStyleStripHint => 'O bară pe toată lățimea, de-a lungul marginii de jos.';
 
   @override
   String get setupPickALook => 'Alege un aspect';
@@ -17289,31 +16164,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get setupMoonbaseTitle => 'Adaugă Moonbase pe serverul tău';
 
   @override
-  String get setupMoonbaseHint =>
-      'Un plugin gratuit pentru server care deblochează mai multe funcții în BooPlayer';
+  String get setupMoonbaseHint => 'Un plugin gratuit pentru server care deblochează mai multe funcții în BooPlayer';
 
   @override
-  String get setupMoonbaseIntro =>
-      'Moonbase este gratuit și rulează pe serverul tău. Cu el, BooPlayer primește:';
+  String get setupMoonbaseIntro => 'Moonbase este gratuit și rulează pe serverul tău. Cu el, BooPlayer primește:';
 
   @override
-  String get setupMoonbaseAskAdmin =>
-      'Doar un administrator de server îl poate instala. Trimite-i acest link.';
+  String get setupMoonbaseAskAdmin => 'Doar un administrator de server îl poate instala. Trimite-i acest link.';
 
   @override
-  String get setupMoonbaseManualSteps =>
-      'Instalarea necesită câțiva pași pe server. Îi găsești pe toți la acest link.';
+  String get setupMoonbaseManualSteps => 'Instalarea necesită câțiva pași pe server. Îi găsești pe toți la acest link.';
 
   @override
   String get setupMoonbaseInstalling => 'Se instalează Moonbase...';
 
   @override
-  String get setupMoonbaseInstalled =>
-      'Moonbase este instalat. Se activează la repornirea serverului, ceea ce va opri orice redare în curs.';
+  String get setupMoonbaseInstalled => 'Moonbase este instalat. Se activează la repornirea serverului, ceea ce va opri orice redare în curs.';
 
   @override
-  String get setupMoonbaseRestarting =>
-      'Serverul repornește. Moonbase se activează imediat ce revine.';
+  String get setupMoonbaseRestarting => 'Serverul repornește. Moonbase se activează imediat ce revine.';
 
   @override
   String get moonbaseFeatureSync => 'Setări sincronizate pe dispozitivele tale';
@@ -17322,8 +16191,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get moonbaseFeatureRatings => 'Evaluări suplimentare și recenzii TMDB';
 
   @override
-  String get moonbaseFeatureRows =>
-      'Rânduri personalizate din listele tale favorite';
+  String get moonbaseFeatureRows => 'Rânduri personalizate din listele tale favorite';
 
   @override
   String get moonbaseFeatureGames => 'Jocuri retro cu salvări sincronizate';
@@ -17332,12 +16200,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get moonbaseFeatureCalendar => 'Un calendar cu ce urmează să apară';
 
   @override
-  String get moonbaseFeatureCollections =>
-      'Propria ta ordine pentru fiecare colecție';
+  String get moonbaseFeatureCollections => 'Propria ta ordine pentru fiecare colecție';
 
   @override
-  String get moonbaseFeatureMessages =>
-      'Mesaje de la administratorul serverului';
+  String get moonbaseFeatureMessages => 'Mesaje de la administratorul serverului';
 
   @override
   String setupMoonbaseInstallFailed(String error) {
@@ -17345,47 +16211,37 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get setupTvHint =>
-      'Sus și jos pentru previzualizare · OK pentru a selecta · Înapoi de două ori pentru a omite';
+  String get setupTvHint => 'Sus și jos pentru previzualizare · OK pentru a selecta · Înapoi de două ori pentru a omite';
 
   @override
   String get setupNavbarTopHint => 'File în partea de sus a ecranului.';
 
   @override
-  String get setupNavbarLeftHint =>
-      'O bară subțire de pictograme pe partea stângă.';
+  String get setupNavbarLeftHint => 'O bară subțire de pictograme pe partea stângă.';
 
   @override
-  String get setupNavbarBottomHint =>
-      'File de-a lungul marginii de jos, la îndemâna degetului mare.';
+  String get setupNavbarBottomHint => 'File de-a lungul marginii de jos, la îndemâna degetului mare.';
 
   @override
-  String get setupMediaBarMoonfinHint =>
-      'Imagine mare cu titlul, detaliile și descrierea suprapuse.';
+  String get setupMediaBarMoonfinHint => 'Imagine mare cu titlul, detaliile și descrierea suprapuse.';
 
   @override
-  String get setupMediaBarMakdHint =>
-      'Imagine mare cu logo-ul titlului în prim-plan.';
+  String get setupMediaBarMakdHint => 'Imagine mare cu logo-ul titlului în prim-plan.';
 
   @override
-  String get setupMediaBarBookshelfHint =>
-      'Titluri așezate pe raft ca niște cotoare de carte, cu cel evidențiat întors cu fața.';
+  String get setupMediaBarBookshelfHint => 'Titluri așezate pe raft ca niște cotoare de carte, cu cel evidențiat întors cu fața.';
 
   @override
-  String get setupMediaBarGalleryHint =>
-      'Titlul evidențiat este extins, cu următoarele câteva aliniate lângă el.';
+  String get setupMediaBarGalleryHint => 'Titlul evidențiat este extins, cu următoarele câteva aliniate lângă el.';
 
   @override
-  String get setupMediaBarBannerHint =>
-      'Un banner mai îngust deasupra rândurilor, astfel încât încap mai multe pe ecran.';
+  String get setupMediaBarBannerHint => 'Un banner mai îngust deasupra rândurilor, astfel încât încap mai multe pe ecran.';
 
   @override
-  String get setupMediaBarAyaHint =>
-      'Imaginea în prim-plan, într-un panou încadrat, cu rândurile tale chiar dedesubt.';
+  String get setupMediaBarAyaHint => 'Imaginea în prim-plan, într-un panou încadrat, cu rândurile tale chiar dedesubt.';
 
   @override
-  String get setupMediaBarOffHint =>
-      'Fără secțiune principală. Ecranul Acasă se deschide direct cu rândurile tale.';
+  String get setupMediaBarOffHint => 'Fără secțiune principală. Ecranul Acasă se deschide direct cu rândurile tale.';
 
   @override
   String get runSetupAgain => 'Rulează din nou configurarea';
@@ -17403,22 +16259,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get serverMessagesShowButton => 'Arată butonul de mesaje';
 
   @override
-  String get serverMessagesShowButtonSubtitle =>
-      'Adaugă un buton în meniu pentru mesajele trimise de administratorul serverului';
+  String get serverMessagesShowButtonSubtitle => 'Adaugă un buton în meniu pentru mesajele trimise de administratorul serverului';
 
   @override
   String get showBookDiscoverTab => 'Arată descoperirea în biblioteca de cărți';
 
   @override
-  String get showBookDiscoverTabDescription =>
-      'Răsfoiește titluri din Open Library și LibriVox în bibliotecile tale de cărți și cărți audio';
+  String get showBookDiscoverTabDescription => 'Răsfoiește titluri din Open Library și LibriVox în bibliotecile tale de cărți și cărți audio';
 
   @override
   String get bookFoldersAsSeries => 'Tratează dosarele cu cărți ca serii';
 
   @override
-  String get bookFoldersAsSeriesDescription =>
-      'Tratează dosarele cu cărți ca serii, în loc să te bazezi pe metadatele fiecărei cărți în parte';
+  String get bookFoldersAsSeriesDescription => 'Tratează dosarele cu cărți ca serii, în loc să te bazezi pe metadatele fiecărei cărți în parte';
 
   @override
   String get autoDownloadNewEpisodes => 'Descarcă automat episoadele noi';
@@ -17445,16 +16298,13 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadTranscodedForegroundNote =>
-      'Calitățile transcodate se descarcă doar cât timp BooPlayer este deschis. Calitatea originală se descarcă și în fundal.';
+  String get autoDownloadTranscodedForegroundNote => 'Calitățile transcodate se descarcă doar cât timp BooPlayer este deschis. Calitatea originală se descarcă și în fundal.';
 
   @override
-  String get autoDownloadTranscodedRunningNote =>
-      'Descărcările transcodate nu pot fi reluate după o întrerupere și pornesc de la capăt. Calitatea originală poate fi reluată.';
+  String get autoDownloadTranscodedRunningNote => 'Descărcările transcodate nu pot fi reluate după o întrerupere și pornesc de la capăt. Calitatea originală poate fi reluată.';
 
   @override
-  String get autoDownloadForegroundOnly =>
-      'Se descarcă doar cât timp BooPlayer este deschis';
+  String get autoDownloadForegroundOnly => 'Se descarcă doar cât timp BooPlayer este deschis';
 
   @override
   String get autoDownloadQualityTitle => 'Calitatea descărcării automate';
@@ -17476,8 +16326,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get smartDownloadsEnable => 'Descarcă următoarele episoade';
 
   @override
-  String get smartDownloadsEnableDescription =>
-      'Când termini un episod pe orice dispozitiv, BooPlayer le descarcă pe următoarele. Episoadele descărcate de BooPlayer sunt șterse după vizionare.';
+  String get smartDownloadsEnableDescription => 'Când termini un episod pe orice dispozitiv, BooPlayer le descarcă pe următoarele. Episoadele descărcate de BooPlayer sunt șterse după vizionare.';
 
   @override
   String get smartDownloadsKeepReady => 'Episoade de păstrat descărcate';
@@ -17495,8 +16344,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get smartDownloadsKeepReadyLowered =>
-      'Episoadele deja descărcate rămân pe dispozitiv. Noul număr se aplică descărcărilor viitoare.';
+  String get smartDownloadsKeepReadyLowered => 'Episoadele deja descărcate rămân pe dispozitiv. Noul număr se aplică descărcărilor viitoare.';
 
   @override
   String get autoDownloadSection => 'Descărcări automate';
@@ -17505,8 +16353,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get autoDownloadEnable => 'Activează descărcările automate';
 
   @override
-  String get autoDownloadEnableSubtitle =>
-      'Descarcă episoadele noi ale serialelor pe care le urmărești. Episoadele existente pot fi descărcate în continuare manual.';
+  String get autoDownloadEnableSubtitle => 'Descarcă episoadele noi ale serialelor pe care le urmărești. Episoadele existente pot fi descărcate în continuare manual.';
 
   @override
   String get autoDownloadKeepUnwatched => 'Păstrează episoadele nevizionate';
@@ -17518,15 +16365,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get autoDownloadDelete => 'Șterge episoadele descărcate';
 
   @override
-  String get autoDownloadDeleteFollowedSubtitle =>
-      'Când să fie eliminate episoadele descărcate pentru serialele pe care le urmărești, după vizionare';
+  String get autoDownloadDeleteFollowedSubtitle => 'Când să fie eliminate episoadele descărcate pentru serialele pe care le urmărești, după vizionare';
 
   @override
   String get removeWatchedDownloads => 'Elimină descărcările vizionate';
 
   @override
-  String get removeWatchedDownloadsSubtitle =>
-      'Când să fie eliminate episoadele și filmele descărcate de tine. Vor fi eliminate doar cele vizionate după activarea acestei opțiuni';
+  String get removeWatchedDownloadsSubtitle => 'Când să fie eliminate episoadele și filmele descărcate de tine. Vor fi eliminate doar cele vizionate după activarea acestei opțiuni';
 
   @override
   String get removeWatchedAsk => 'Întreabă-mă';
@@ -17546,8 +16391,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get keepDownloaded => 'Păstrează descărcarea';
 
   @override
-  String get keepDownloadedSubtitle =>
-      'Nu elimina niciodată automat după vizionare';
+  String get keepDownloadedSubtitle => 'Nu elimina niciodată automat după vizionare';
 
   @override
   String get autoDownloadDeleteNever => 'Niciodată';
@@ -17565,16 +16409,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get autoDownloadBackgroundRefresh => 'Verifică în fundal';
 
   @override
-  String get autoDownloadBackgroundRefreshSubtitle =>
-      'Permite sistemului să verifice periodic dacă există episoade noi cât timp BooPlayer este închis';
+  String get autoDownloadBackgroundRefreshSubtitle => 'Permite sistemului să verifice periodic dacă există episoade noi cât timp BooPlayer este închis';
 
   @override
-  String get autoDownloadBackgroundRefreshDenied =>
-      'Reîmprospătarea aplicațiilor în fundal este dezactivată pentru BooPlayer. Activeaz-o în Setările iOS.';
+  String get autoDownloadBackgroundRefreshDenied => 'Reîmprospătarea aplicațiilor în fundal este dezactivată pentru BooPlayer. Activeaz-o în Setările iOS.';
 
   @override
-  String get autoDownloadBackgroundRestrictedAndroid =>
-      'Utilizarea în fundal este restricționată pentru BooPlayer în Setările Android.';
+  String get autoDownloadBackgroundRestrictedAndroid => 'Utilizarea în fundal este restricționată pentru BooPlayer în Setările Android.';
 
   @override
   String get autoDownloadCheckNow => 'Verifică acum';
@@ -17607,8 +16448,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get autoDownloadFollowedSeries => 'Seriale urmărite';
 
   @override
-  String get autoDownloadNoSubscriptions =>
-      'Deschide un serial și alege „Descarcă automat episoadele noi” din meniul său de descărcare';
+  String get autoDownloadNoSubscriptions => 'Deschide un serial și alege „Descarcă automat episoadele noi” din meniul său de descărcare';
 
   @override
   String get autoDownloadRemove => 'Nu mai urmări';
@@ -17633,11 +16473,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String downloadNotificationTransfer(
-    String name,
-    String progress,
-    String timeRemaining,
-  ) {
+  String downloadNotificationTransfer(String name, String progress, String timeRemaining) {
     return '$name — $progress · $timeRemaining';
   }
 
@@ -17701,8 +16537,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get serverMessagesNotificationReceived => 'Mesaj primit';
 
   @override
-  String get downloadStorageLimitReached =>
-      'Limita de stocare a fost atinsă. Eliberează spațiu sau mărește limita.';
+  String get downloadStorageLimitReached => 'Limita de stocare a fost atinsă. Eliberează spațiu sau mărește limita.';
 
   @override
   String downloadNotEnoughStorage(String needed, String free) {
@@ -17710,8 +16545,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadStorageFullTitle =>
-      'Spațiu de stocare insuficient pentru episoadele noi';
+  String get autoDownloadStorageFullTitle => 'Spațiu de stocare insuficient pentru episoadele noi';
 
   @override
   String autoDownloadStorageFullBody(int count, String name, String size) {
@@ -17729,23 +16563,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get pageTransitions => 'Tranziții între pagini';
 
   @override
-  String get pageTransitionsSubtitle =>
-      'Ajustează durata estompării la navigarea între pagini';
+  String get pageTransitionsSubtitle => 'Ajustează durata estompării la navigarea între pagini';
 
   @override
   String get navigationSpeed => 'Viteza de navigare';
 
   @override
-  String get navigationSpeedSubtitle =>
-      'Ajustează cât de repede se mută indicatorul de focalizare între elemente și rânduri';
+  String get navigationSpeedSubtitle => 'Ajustează cât de repede se mută indicatorul de focalizare între elemente și rânduri';
 
   @override
-  String get modernCardsTransitionSpeed =>
-      'Viteza tranziției cardurilor moderne';
+  String get modernCardsTransitionSpeed => 'Viteza tranziției cardurilor moderne';
 
   @override
-  String get modernCardsTransitionSpeedSubtitle =>
-      'Ajustează viteza animației la extinderea cardurilor moderne focalizate';
+  String get modernCardsTransitionSpeedSubtitle => 'Ajustează viteza animației la extinderea cardurilor moderne focalizate';
 
   @override
   String get animationSpeedExtraSlow => 'Foarte lentă';
@@ -17775,12 +16605,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get pageTransitionFadeLong => 'Estompare lungă';
 
   @override
-  String get siriRemoteSwipeSensitivity =>
-      'Sensibilitatea glisării pe touchpad';
+  String get siriRemoteSwipeSensitivity => 'Sensibilitatea glisării pe touchpad';
 
   @override
-  String get siriRemoteSwipeSensitivityDescription =>
-      'Cât se mută focalizarea la fiecare glisare pe touchpadul telecomenzii Siri Remote';
+  String get siriRemoteSwipeSensitivityDescription => 'Cât se mută focalizarea la fiecare glisare pe touchpadul telecomenzii Siri Remote';
 
   @override
   String get appleTvHomeScreen => 'Ecranul principal Apple TV';
@@ -17789,8 +16617,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get topShelf => 'Top Shelf';
 
   @override
-  String get topShelfDescription =>
-      'Ce afișează ecranul principal Apple TV deasupra pictogramei BooPlayer atunci când este selectată. Această setare rămâne pe acest dispozitiv.';
+  String get topShelfDescription => 'Ce afișează ecranul principal Apple TV deasupra pictogramei BooPlayer atunci când este selectată. Această setare rămâne pe acest dispozitiv.';
 
   @override
   String get topShelfLatestMedia => 'Conținut recent';
@@ -17799,12 +16626,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get topShelfAppBanner => 'Banner BooPlayer';
 
   @override
-  String get keepVideoClearOfDynamicIsland =>
-      'Ține videoclipul departe de Dynamic Island';
+  String get keepVideoClearOfDynamicIsland => 'Ține videoclipul departe de Dynamic Island';
 
   @override
-  String get keepVideoClearOfDynamicIslandDescription =>
-      'În orientarea peisaj, carcasa camerei acoperă o margine a ecranului. Această opțiune ține imaginea la distanță de ea, ceea ce schimbă ceva doar pentru videoclipurile suficient de late încât să ajungă acolo.';
+  String get keepVideoClearOfDynamicIslandDescription => 'În orientarea peisaj, carcasa camerei acoperă o margine a ecranului. Această opțiune ține imaginea la distanță de ea, ceea ce schimbă ceva doar pentru videoclipurile suficient de late încât să ajungă acolo.';
 
   @override
   String get bottomNavbarStyle => 'Stilul barei de jos';
@@ -17822,8 +16647,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get bottomNavbarTabs => 'Filele barei de jos';
 
   @override
-  String get bottomNavbarTabsDescription =>
-      'Fixează până la 3 file între Acasă și Tu. Restul se găsesc în meniul Tu.';
+  String get bottomNavbarTabsDescription => 'Fixează până la 3 file între Acasă și Tu. Restul se găsesc în meniul Tu.';
 
   @override
   String get bottomNavbarTabsAutomatic => 'Automat';
@@ -17838,19 +16662,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get bottomNavbarTabsReset => 'Resetează la Automat';
 
   @override
-  String get bottomNavbarTabsLimit =>
-      'Poți fixa cel mult 3 file. Elimină una pentru a fixa alta.';
+  String get bottomNavbarTabsLimit => 'Poți fixa cel mult 3 file. Elimină una pentru a fixa alta.';
 
   @override
   String get bottomNavbarTabTurnedOff => 'Dezactivat la Butoane';
 
   @override
-  String get bottomNavbarSplitSearchNote =>
-      'În stilul Împărțit, Căutarea are întotdeauna propriul buton.';
+  String get bottomNavbarSplitSearchNote => 'În stilul Împărțit, Căutarea are întotdeauna propriul buton.';
 
   @override
-  String get bottomNavbarButtonsNote =>
-      'Acestea stabilesc ce file poți fixa în bara de jos și ce apare în meniul Tu.';
+  String get bottomNavbarButtonsNote => 'Acestea stabilesc ce file poți fixa în bara de jos și ce apare în meniul Tu.';
 
   @override
   String get navYou => 'Tu';
@@ -17859,8 +16680,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get cinemaSkipPrerolls => 'Buton de omitere în modul Cinema';
 
   @override
-  String get cinemaSkipPrerollsDescription =>
-      'Afișează un buton „Sari peste” în timpul trailerelor, reclamelor și altor clipuri introductive din modul Cinema.';
+  String get cinemaSkipPrerollsDescription => 'Afișează un buton „Sari peste” în timpul trailerelor, reclamelor și altor clipuri introductive din modul Cinema.';
 
   @override
   String get detailsPage => 'Pagina de detalii';
@@ -17875,8 +16695,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsSync => 'Sincronizarea setărilor';
 
   @override
-  String get settingsSyncSubtitle =>
-      'Sincronizare plugin Moonbase și profiluri de personalizare';
+  String get settingsSyncSubtitle => 'Sincronizare plugin Moonbase și profiluri de personalizare';
 
   @override
   String get navigationBar => 'Bara de navigare';
@@ -17888,12 +16707,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get arrangeRows => 'Aranjează rândurile';
 
   @override
-  String get arrangeRowsSubtitle =>
-      'Activează sau dezactivează rândurile și mută-le cu Stânga și Dreapta';
+  String get arrangeRowsSubtitle => 'Activează sau dezactivează rândurile și mută-le cu Stânga și Dreapta';
 
   @override
-  String get homeRowsSubtitle =>
-      'Activează sau dezactivează rândurile și schimbă-le ordinea';
+  String get homeRowsSubtitle => 'Activează sau dezactivează rândurile și schimbă-le ordinea';
 
   @override
   String get rowOptions => 'Opțiuni pentru rânduri';
@@ -17911,8 +16728,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get qualityAndDecoding => 'Calitate și decodare';
 
   @override
-  String get qualityAndDecodingSubtitle =>
-      'Rată de biți, rezoluție, decodare, HDR și Dolby Vision';
+  String get qualityAndDecodingSubtitle => 'Rată de biți, rezoluție, decodare, HDR și Dolby Vision';
 
   @override
   String get skippingAndAutoplay => 'Omitere și redare automată';
@@ -17921,56 +16737,43 @@ class AppLocalizationsRo extends AppLocalizations {
   String get advancedPlayback => 'Redare avansată';
 
   @override
-  String get advancedPlaybackSubtitle =>
-      'Direcționare player, playere externe și mpv';
+  String get advancedPlaybackSubtitle => 'Direcționare player, playere externe și mpv';
 
   @override
-  String get advancedPlaybackOpenInExternalPlayer =>
-      'Deschide în playerul extern';
+  String get advancedPlaybackOpenInExternalPlayer => 'Deschide în playerul extern';
 
   @override
-  String get advancedPlaybackTranscodeHigh =>
-      'Transcodează fluxul: calitate ridicată (1080p)';
+  String get advancedPlaybackTranscodeHigh => 'Transcodează fluxul: calitate ridicată (1080p)';
 
   @override
-  String get advancedPlaybackTranscodeMedium =>
-      'Transcodează fluxul: calitate medie (720p)';
+  String get advancedPlaybackTranscodeMedium => 'Transcodează fluxul: calitate medie (720p)';
 
   @override
-  String get advancedPlaybackTranscodeLow =>
-      'Transcodează fluxul: calitate scăzută (480p)';
+  String get advancedPlaybackTranscodeLow => 'Transcodează fluxul: calitate scăzută (480p)';
 
   @override
-  String get settingsAccountSubtitle =>
-      'Autentificare, cod PIN, modul pentru copii, control parental și sincronizarea setărilor';
+  String get settingsAccountSubtitle => 'Autentificare, cod PIN, modul pentru copii, control parental și sincronizarea setărilor';
 
   @override
-  String get settingsGeneralSubtitle =>
-      'Limbă, ceas, introducere și performanță';
+  String get settingsGeneralSubtitle => 'Limbă, ceas, introducere și performanță';
 
   @override
-  String get settingsAppearanceSubtitle =>
-      'Navigare, ecranul Acasă, biblioteci, pagina de detalii și teme';
+  String get settingsAppearanceSubtitle => 'Navigare, ecranul Acasă, biblioteci, pagina de detalii și teme';
 
   @override
-  String get settingsHomeScreenSubtitle =>
-      'Rânduri, bară media, aspect și surse externe';
+  String get settingsHomeScreenSubtitle => 'Rânduri, bară media, aspect și surse externe';
 
   @override
-  String get settingsLibrariesEntrySubtitle =>
-      'Vizibilitatea, ordinea și paginile bibliotecilor';
+  String get settingsLibrariesEntrySubtitle => 'Vizibilitatea, ordinea și paginile bibliotecilor';
 
   @override
-  String get settingsDetailsPageSubtitle =>
-      'Aspect, butoane, secțiuni, evaluări și muzică tematică';
+  String get settingsDetailsPageSubtitle => 'Aspect, butoane, secțiuni, evaluări și muzică tematică';
 
   @override
-  String get settingsPlaybackSubtitle =>
-      'Player, calitate, audio, subtitrări, omitere și petreceri de vizionare';
+  String get settingsPlaybackSubtitle => 'Player, calitate, audio, subtitrări, omitere și petreceri de vizionare';
 
   @override
-  String get settingsStorageSubtitle =>
-      'Descărcări, locația de stocare și memoria cache de imagini';
+  String get settingsStorageSubtitle => 'Descărcări, locația de stocare și memoria cache de imagini';
 
   @override
   String get settingsServicesSubtitle => 'Seerr și insigne de realizări';
@@ -18021,16 +16824,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsAudioOutputSection => 'Ieșire audio';
 
   @override
-  String get settingsPassthroughSettingsSection =>
-      'Setări pentru transmitere directă';
+  String get settingsPassthroughSettingsSection => 'Setări pentru transmitere directă';
 
   @override
-  String get settingsSeerrHomePageRowsSection =>
-      'Rândurile Seerr de pe pagina principală';
+  String get settingsSeerrHomePageRowsSection => 'Rândurile Seerr de pe pagina principală';
 
   @override
-  String get settingsSavedCustomHomeRowsSection =>
-      'Rânduri personalizate salvate pentru Acasă';
+  String get settingsSavedCustomHomeRowsSection => 'Rânduri personalizate salvate pentru Acasă';
 
   @override
   String get settingsRewatchSection => 'Revizionare';
@@ -18039,15 +16839,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get favoritesSwitchViewSection => 'Schimbă vizualizarea';
 
   @override
-  String get playerSettingsSubtitle =>
-      'Comenzi, derulare, butoanele playerului și previzualizare la derulare';
+  String get playerSettingsSubtitle => 'Comenzi, derulare, butoanele playerului și previzualizare la derulare';
 
   @override
   String get siloPasswordChangeTitle => 'Alege o parolă nouă';
 
   @override
-  String get siloPasswordChangeMessage =>
-      'Acest cont are o parolă temporară. Alege una nouă pentru a finaliza autentificarea.';
+  String get siloPasswordChangeMessage => 'Acest cont are o parolă temporară. Alege una nouă pentru a finaliza autentificarea.';
 
   @override
   String get siloPasswordChangeNew => 'Parolă nouă';
@@ -18077,20 +16875,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get siloPasswordChangeMismatch => 'Parolele nu coincid';
 
   @override
-  String get siloPasswordChangeSameAsTemporary =>
-      'Alege o parolă diferită de cea temporară';
+  String get siloPasswordChangeSameAsTemporary => 'Alege o parolă diferită de cea temporară';
 
   @override
-  String get siloPasswordChangeFailed =>
-      'Nu s-a putut schimba parola. Încearcă din nou.';
+  String get siloPasswordChangeFailed => 'Nu s-a putut schimba parola. Încearcă din nou.';
 
   @override
-  String get siloPasswordChangeUnavailable =>
-      'Acest cont are o parolă temporară, iar acest server nu permite schimbarea ei aici. Schimb-o în aplicația web Silo, apoi autentifică-te din nou.';
+  String get siloPasswordChangeUnavailable => 'Acest cont are o parolă temporară, iar acest server nu permite schimbarea ei aici. Schimb-o în aplicația web Silo, apoi autentifică-te din nou.';
 
   @override
-  String get siloPasswordChangedSignInAgain =>
-      'Parola ta a fost schimbată. Autentifică-te cu noua parolă.';
+  String get siloPasswordChangedSignInAgain => 'Parola ta a fost schimbată. Autentifică-te cu noua parolă.';
 
   @override
   String get siloServerRowSubtitle => 'De pe serverul tău';
@@ -18126,8 +16920,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get playlistNoMatchingTracks =>
-      'Nicio pistă nu corespunde filtrelor active';
+  String get playlistNoMatchingTracks => 'Nicio pistă nu corespunde filtrelor active';
 
   @override
   String get librarySortPlaylistOrder => 'Ordinea listei de redare';
@@ -18184,8 +16977,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get shuffleBackdrops => 'Amestecare imagini de fundal';
 
   @override
-  String get shuffleBackdropsDescription =>
-      'Afișează imaginile de fundal în ordinea serverului sau în ordine aleatorie';
+  String get shuffleBackdropsDescription => 'Afișează imaginile de fundal în ordinea serverului sau în ordine aleatorie';
 
   @override
   String get backdropDuration => 'Durata imaginii de fundal';
@@ -18212,8 +17004,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get playbackInfoWhy => 'Motiv';
 
   @override
-  String get playbackInfoServerCompatibilityCheck =>
-      'Verificare compatibilitate server';
+  String get playbackInfoServerCompatibilityCheck => 'Verificare compatibilitate server';
 
   @override
   String get playbackInfoBitrateUnavailable => 'Rată de biți indisponibilă';
@@ -18264,25 +17055,18 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String playbackInfoResolutionConverted(
-    String name,
-    String size,
-    String source,
-  ) {
+  String playbackInfoResolutionConverted(String name, String size, String source) {
     return '$name ($size, convertit din $source)';
   }
 
   @override
-  String get playbackInfoNoteDirectPlay =>
-      'Se redă fișierul original ca atare.';
+  String get playbackInfoNoteDirectPlay => 'Se redă fișierul original ca atare.';
 
   @override
-  String get playbackInfoNoteDirectStream =>
-      'Serverul reîmpachetează fișierul fără a-l converti.';
+  String get playbackInfoNoteDirectStream => 'Serverul reîmpachetează fișierul fără a-l converti.';
 
   @override
-  String get playbackInfoNoteLiveRelay =>
-      'Serverul retransmite canalul fără să-l convertească.';
+  String get playbackInfoNoteLiveRelay => 'Serverul retransmite canalul fără să-l convertească.';
 
   @override
   String playbackInfoFrameRateFrom(String rate, String source) {
@@ -18338,36 +17122,28 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoNoteTranscodeVideo =>
-      'Serverul convertește imaginea pentru a putea fi redată pe acest dispozitiv.';
+  String get playbackInfoNoteTranscodeVideo => 'Serverul convertește imaginea pentru a putea fi redată pe acest dispozitiv.';
 
   @override
-  String get playbackInfoNoteTranscodeAudio =>
-      'Serverul convertește sunetul pentru a putea fi redat pe acest dispozitiv.';
+  String get playbackInfoNoteTranscodeAudio => 'Serverul convertește sunetul pentru a putea fi redat pe acest dispozitiv.';
 
   @override
-  String get playbackInfoNoteTranscodeBoth =>
-      'Serverul convertește imaginea și sunetul pentru a putea fi redate pe acest dispozitiv.';
+  String get playbackInfoNoteTranscodeBoth => 'Serverul convertește imaginea și sunetul pentru a putea fi redate pe acest dispozitiv.';
 
   @override
-  String get playbackInfoNoteTranscodeUnknown =>
-      'Serverul convertește acest fișier pentru a putea fi redat pe acest dispozitiv.';
+  String get playbackInfoNoteTranscodeUnknown => 'Serverul convertește acest fișier pentru a putea fi redat pe acest dispozitiv.';
 
   @override
-  String get playbackInfoNoteTranscodeVideoBitrate =>
-      'Serverul convertește fluxul video pentru a rămâne sub limita de streaming.';
+  String get playbackInfoNoteTranscodeVideoBitrate => 'Serverul convertește fluxul video pentru a rămâne sub limita de streaming.';
 
   @override
-  String get playbackInfoNoteTranscodeAudioBitrate =>
-      'Serverul convertește fluxul audio pentru a rămâne sub limita de streaming.';
+  String get playbackInfoNoteTranscodeAudioBitrate => 'Serverul convertește fluxul audio pentru a rămâne sub limita de streaming.';
 
   @override
-  String get playbackInfoNoteTranscodeBothBitrate =>
-      'Serverul convertește fluxurile video și audio pentru a rămâne sub limita de streaming.';
+  String get playbackInfoNoteTranscodeBothBitrate => 'Serverul convertește fluxurile video și audio pentru a rămâne sub limita de streaming.';
 
   @override
-  String get playbackInfoNoteTranscodeUnknownBitrate =>
-      'Serverul convertește acest fișier pentru a rămâne sub limita de streaming.';
+  String get playbackInfoNoteTranscodeUnknownBitrate => 'Serverul convertește acest fișier pentru a rămâne sub limita de streaming.';
 
   @override
   String get playbackInfoNoteOffline => 'Se redă o copie descărcată.';
@@ -18376,24 +17152,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get playbackInfoWhyForced => 'Transcodarea este forțată în setări';
 
   @override
-  String get playbackInfoWhyBitrate =>
-      'Rata de biți depășește limita de streaming';
+  String get playbackInfoWhyBitrate => 'Rata de biți depășește limita de streaming';
 
   @override
-  String get playbackInfoWhyContainer =>
-      'Acest dispozitiv nu poate reda acest tip de fișier';
+  String get playbackInfoWhyContainer => 'Acest dispozitiv nu poate reda acest tip de fișier';
 
   @override
-  String get playbackInfoWhyVideo =>
-      'Acest dispozitiv nu poate reda acest format video';
+  String get playbackInfoWhyVideo => 'Acest dispozitiv nu poate reda acest format video';
 
   @override
-  String get playbackInfoWhyHdr =>
-      'Acest dispozitiv nu poate afișa acest format HDR';
+  String get playbackInfoWhyHdr => 'Acest dispozitiv nu poate afișa acest format HDR';
 
   @override
-  String get playbackInfoWhyAudio =>
-      'Acest dispozitiv nu poate reda acest format audio';
+  String get playbackInfoWhyAudio => 'Acest dispozitiv nu poate reda acest format audio';
 
   @override
   String get playbackInfoWhySubtitles => 'Subtitrările sunt imprimate în video';
@@ -18447,12 +17218,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoWhyInterlaced =>
-      'Acest dispozitiv nu poate reda conținut video întrețesut';
+  String get playbackInfoWhyInterlaced => 'Acest dispozitiv nu poate reda conținut video întrețesut';
 
   @override
-  String get playbackInfoWhyAnamorphic =>
-      'Acest dispozitiv nu poate reda conținut video anamorfic';
+  String get playbackInfoWhyAnamorphic => 'Acest dispozitiv nu poate reda conținut video anamorfic';
 
   @override
   String playbackInfoWhyHdrName(String range) {
@@ -18485,12 +17254,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoWhyAudioExternal =>
-      'Pista audio este într-un fișier separat';
+  String get playbackInfoWhyAudioExternal => 'Pista audio este într-un fișier separat';
 
   @override
-  String get playbackInfoWhySecondaryAudio =>
-      'Acest dispozitiv poate reda doar prima pistă audio';
+  String get playbackInfoWhySecondaryAudio => 'Acest dispozitiv poate reda doar prima pistă audio';
 
   @override
   String playbackInfoWhySubtitleFormat(String format) {
@@ -18516,8 +17283,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get playerTransportPosition => 'Butoane de redare';
 
   @override
-  String get playerTransportPositionDescription =>
-      'Afișează butoanele de redare, salt și derulare în centrul imaginii sau ancorate în bara de jos';
+  String get playerTransportPositionDescription => 'Afișează butoanele de redare, salt și derulare în centrul imaginii sau ancorate în bara de jos';
 
   @override
   String get playerTransportOnScreen => 'Pe ecran';
@@ -18565,23 +17331,18 @@ class AppLocalizationsRo extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       minutes,
       locale: localeName,
-      other:
-          'Această difuzare a început acum $minutes de minute, așa că înregistrarea va rata începutul.',
-      few:
-          'Această difuzare a început acum $minutes minute, așa că înregistrarea va rata începutul.',
-      one:
-          'Această difuzare a început acum $minutes minut, așa că înregistrarea va rata începutul.',
+      other: 'Această difuzare a început acum $minutes de minute, așa că înregistrarea va rata începutul.',
+      few: 'Această difuzare a început acum $minutes minute, așa că înregistrarea va rata începutul.',
+      one: 'Această difuzare a început acum $minutes minut, așa că înregistrarea va rata începutul.',
     );
     return '$_temp0';
   }
 
   @override
-  String get recordPromptAlsoRecordLater =>
-      'Vrei să înregistrezi și difuzarea viitoare pentru o înregistrare completă?';
+  String get recordPromptAlsoRecordLater => 'Vrei să înregistrezi și difuzarea viitoare pentru o înregistrare completă?';
 
   @override
-  String get recordPromptSearchLater =>
-      'Vrei să înregistrezi automat și o difuzare viitoare, imediat ce este găsită, pentru o înregistrare completă?';
+  String get recordPromptSearchLater => 'Vrei să înregistrezi automat și o difuzare viitoare, imediat ce este găsită, pentru o înregistrare completă?';
 
   @override
   String get recordPromptNow => 'Acum';
@@ -18602,12 +17363,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get recordPromptUncertainMatch =>
-      'Identificat doar după titlu și descriere. Verifică dacă este același program.';
+  String get recordPromptUncertainMatch => 'Identificat doar după titlu și descriere. Verifică dacă este același program.';
 
   @override
-  String get recordPromptDescriptionsDiffer =>
-      'Descrierile diferă, așa că este posibil să fie un alt program.';
+  String get recordPromptDescriptionsDiffer => 'Descrierile diferă, așa că este posibil să fie un alt program.';
 
   @override
   String recordPromptSameEpisode(int season, int episode) {
@@ -18615,8 +17374,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get recordPromptAlreadyScheduled =>
-      'Deja programat pentru înregistrare';
+  String get recordPromptAlreadyScheduled => 'Deja programat pentru înregistrare';
 
   @override
   String get recordPromptTomorrow => 'Mâine';
@@ -18641,20 +17399,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get recordLaterShowingOnly => 'Înregistrează doar o difuzare viitoare';
 
   @override
-  String get laterShowingOnlyRequested =>
-      'Difuzarea viitoare va fi înregistrată.';
+  String get laterShowingOnlyRequested => 'Difuzarea viitoare va fi înregistrată.';
 
   @override
-  String get unableToRequestLaterShowingOnly =>
-      'Nu s-a putut solicita difuzarea viitoare, așa că nu se va înregistra nimic.';
+  String get unableToRequestLaterShowingOnly => 'Nu s-a putut solicita difuzarea viitoare, așa că nu se va înregistra nimic.';
 
   @override
-  String get laterShowingRequested =>
-      'Înregistrarea a început. Va fi înregistrată și o difuzare viitoare.';
+  String get laterShowingRequested => 'Înregistrarea a început. Va fi înregistrată și o difuzare viitoare.';
 
   @override
-  String get unableToRequestLaterShowing =>
-      'Înregistrarea a început, dar nu s-a putut solicita o difuzare viitoare.';
+  String get unableToRequestLaterShowing => 'Înregistrarea a început, dar nu s-a putut solicita o difuzare viitoare.';
 
   @override
   String get siloCodeSignIn => 'Autentificare cu cod';
@@ -18665,12 +17419,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get siloCodeSignInInstructionNoLink =>
-      'Introdu acest cod în Silo, pe un dispozitiv unde ești autentificat:';
+  String get siloCodeSignInInstructionNoLink => 'Introdu acest cod în Silo, pe un dispozitiv unde ești autentificat:';
 
   @override
-  String get siloCodeSignInOpened =>
-      'Cod găsit. Aprobă autentificarea pe celălalt dispozitiv.';
+  String get siloCodeSignInOpened => 'Cod găsit. Aprobă autentificarea pe celălalt dispozitiv.';
 
   @override
   String get siloCodeSignInDenied => 'Această autentificare a fost refuzată.';
@@ -18679,12 +17431,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get siloCodeSignInNewCode => 'Obține un cod nou';
 
   @override
-  String get siloCodeSignInOff =>
-      'Autentificarea cu cod este dezactivată pe acest server.';
+  String get siloCodeSignInOff => 'Autentificarea cu cod este dezactivată pe acest server.';
 
   @override
-  String get siloCodeSignInPasswordChangeRequired =>
-      'Acest cont are o parolă temporară. Autentifică-te o dată cu parola pentru a o înlocui.';
+  String get siloCodeSignInPasswordChangeRequired => 'Acest cont are o parolă temporară. Autentifică-te o dată cu parola pentru a o înlocui.';
 
   @override
   String get siloApproveSignIn => 'Aprobă o autentificare';
@@ -18696,12 +17446,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get siloApproveSignInApprove => 'Aprobă';
 
   @override
-  String get siloApproveSignInDone =>
-      'Aprobat. Celălalt dispozitiv se autentifică.';
+  String get siloApproveSignInDone => 'Aprobat. Celălalt dispozitiv se autentifică.';
 
   @override
-  String get siloApproveSignInNoRequest =>
-      'Nu există nicio autentificare în așteptare cu acest cod. Verifică-l sau obține un cod nou pe celălalt dispozitiv.';
+  String get siloApproveSignInNoRequest => 'Nu există nicio autentificare în așteptare cu acest cod. Verifică-l sau obține un cod nou pe celălalt dispozitiv.';
 
   @override
   String get siloNativeOfferTitle => 'Conectare directă la Silo?';
@@ -18718,16 +17466,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get siloNativeOfferKeep => 'Păstrează Jellyfin';
 
   @override
-  String get siloAppUpdateRequired =>
-      'Acest server Silo necesită o versiune mai nouă de Moonfin. Actualizează Moonfin pentru a-l folosi.';
+  String get siloAppUpdateRequired => 'Acest server Silo necesită o versiune mai nouă de Moonfin. Actualizează Moonfin pentru a-l folosi.';
 
   @override
-  String get siloServerUpdateRequired =>
-      'Acest server Silo este prea vechi pentru această versiune de Moonfin. Actualizează Silo pentru a-l folosi.';
+  String get siloServerUpdateRequired => 'Acest server Silo este prea vechi pentru această versiune de Moonfin. Actualizează Silo pentru a-l folosi.';
 
   @override
-  String get siloTooManyAttempts =>
-      'Prea multe încercări. Încearcă din nou mai târziu.';
+  String get siloTooManyAttempts => 'Prea multe încercări. Încearcă din nou mai târziu.';
 
   @override
   String siloTooManyAttemptsWait(String wait) {
@@ -18735,8 +17480,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get siloServerBusy =>
-      'Serverul este ocupat sau încă pornește. Încearcă din nou mai târziu.';
+  String get siloServerBusy => 'Serverul este ocupat sau încă pornește. Încearcă din nou mai târziu.';
 
   @override
   String siloServerBusyWait(String wait) {
@@ -18768,20 +17512,16 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get siloPlaybackUnavailable =>
-      'Redarea nu este disponibilă pe acest server Silo.';
+  String get siloPlaybackUnavailable => 'Redarea nu este disponibilă pe acest server Silo.';
 
   @override
-  String get siloPlaybackUpdateRequired =>
-      'Acest server Silo necesită o versiune mai nouă de Moonfin pentru redare.';
+  String get siloPlaybackUpdateRequired => 'Acest server Silo necesită o versiune mai nouă de Moonfin pentru redare.';
 
   @override
-  String get siloPlaybackEndedOnServer =>
-      'Redarea a fost oprită pe serverul Silo.';
+  String get siloPlaybackEndedOnServer => 'Redarea a fost oprită pe serverul Silo.';
 
   @override
-  String get siloPlaybackStoppedOnServer =>
-      'Redarea a fost oprită pe serverul Silo.';
+  String get siloPlaybackStoppedOnServer => 'Redarea a fost oprită pe serverul Silo.';
 
   @override
   String siloPinTitle(String name) {
@@ -18801,8 +17541,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get siloPinWrong => 'Codul PIN este incorect.';
 
   @override
-  String get siloPinLocked =>
-      'Prea multe coduri PIN greșite. Încearcă din nou mai târziu.';
+  String get siloPinLocked => 'Prea multe coduri PIN greșite. Încearcă din nou mai târziu.';
 
   @override
   String siloPinLockedWait(String wait) {
@@ -18810,8 +17549,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get siloPinFailed =>
-      'Codul PIN nu a putut fi verificat. Încearcă din nou.';
+  String get siloPinFailed => 'Codul PIN nu a putut fi verificat. Încearcă din nou.';
 
   @override
   String trailerCount(int count) {
@@ -18837,15 +17575,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get rommAccount => 'Cont RomM';
 
   @override
-  String get rommAccountIntro =>
-      'Asociază-ți contul RomM pentru a juca din propria bibliotecă RomM și a-ți păstra salvările în RomM.';
+  String get rommAccountIntro => 'Asociază-ți contul RomM pentru a juca din propria bibliotecă RomM și a-ți păstra salvările în RomM.';
 
   @override
   String get rommLinkAccount => 'Asociază contul RomM';
 
   @override
-  String get rommLinkInstructions =>
-      'Autentifică-te în RomM și introdu acest cod pentru a-ți asocia contul.';
+  String get rommLinkInstructions => 'Autentifică-te în RomM și introdu acest cod pentru a-ți asocia contul.';
 
   @override
   String rommLinkScanOrVisit(String url) {
@@ -18856,8 +17592,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get rommOpen => 'Deschide RomM';
 
   @override
-  String get rommWaitingForApproval =>
-      'Se așteaptă aprobarea codului în RomM...';
+  String get rommWaitingForApproval => 'Se așteaptă aprobarea codului în RomM...';
 
   @override
   String rommLinkedAs(String username) {
@@ -18868,22 +17603,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get rommLinked => 'Contul tău RomM este asociat.';
 
   @override
-  String get rommUnlinkNote =>
-      'Dezasocierea împiedică BooPlayer să îți mai folosească cheia RomM. Cheia rămâne în RomM până când o elimini din tokenurile API de acolo.';
+  String get rommUnlinkNote => 'Dezasocierea împiedică BooPlayer să îți mai folosească cheia RomM. Cheia rămâne în RomM până când o elimini din tokenurile API de acolo.';
 
   @override
   String get rommUnlink => 'Dezasociază';
 
   @override
-  String get rommLinkExpired =>
-      'Codul a expirat înainte de a fi aprobat. Reia asocierea pentru a obține unul nou.';
+  String get rommLinkExpired => 'Codul a expirat înainte de a fi aprobat. Reia asocierea pentru a obține unul nou.';
 
   @override
   String get rommLinkDenied => 'Asocierea a fost refuzată în RomM.';
 
   @override
-  String get rommUnreachable =>
-      'BooPlayer nu a putut contacta RomM. Încearcă din nou în câteva momente.';
+  String get rommUnreachable => 'BooPlayer nu a putut contacta RomM. Încearcă din nou în câteva momente.';
 
   @override
   String get rommNotAvailable => 'Acest server nu are o bibliotecă RomM.';
@@ -18913,12 +17645,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get readOnTmdb => 'Citește pe TMDB';
 
   @override
-  String get embyOnlyAddServerSubtitle =>
-      'With your Emby Connect account, or by address';
+  String get embyOnlyAddServerSubtitle => 'With your Emby Connect account, or by address';
 
   @override
-  String get embyOnlyAddressChoice =>
-      'An Emby server on your network or online';
+  String get embyOnlyAddressChoice => 'An Emby server on your network or online';
 
   @override
   String get embyOnlyDetectNote => 'Works with Emby servers.';
@@ -18929,27 +17659,22 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get addServerButtonSubtitle =>
-      'După adresă sau cu un cont Plex ori Emby Connect';
+  String get addServerButtonSubtitle => 'După adresă sau cu un cont Plex ori Emby Connect';
 
   @override
   String get addServerChooseHow => 'Alege cum vrei să te conectezi.';
 
   @override
-  String get addServerAddressChoice =>
-      'Jellyfin, Emby sau Silo în rețeaua ta sau online';
+  String get addServerAddressChoice => 'Jellyfin, Emby sau Silo în rețeaua ta sau online';
 
   @override
-  String get addServerPlexChoice =>
-      'Folosește contul tău Plex pentru a-i găsi serverele';
+  String get addServerPlexChoice => 'Folosește contul tău Plex pentru a-i găsi serverele';
 
   @override
-  String get addServerAddressHelp =>
-      'Aceeași adresă pe care ai deschide-o în browser, inclusiv portul.';
+  String get addServerAddressHelp => 'Aceeași adresă pe care ai deschide-o în browser, inclusiv portul.';
 
   @override
-  String get addServerDetectNote =>
-      'Funcționează cu Jellyfin, Emby și Silo. O adresă Plex deschide autentificarea Plex.';
+  String get addServerDetectNote => 'Funcționează cu Jellyfin, Emby și Silo. O adresă Plex deschide autentificarea Plex.';
 
   @override
   String addServerChecking(String address) {
@@ -18957,15 +17682,13 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get addServerUnreachableDetail =>
-      'Verifică adresa și portul și asigură-te că serverul rulează.';
+  String get addServerUnreachableDetail => 'Verifică adresa și portul și asigură-te că serverul rulează.';
 
   @override
   String get addServerFound => 'Server găsit';
 
   @override
-  String get addServerFoundNote =>
-      'Continuă pentru a alege cine se autentifică.';
+  String get addServerFoundNote => 'Continuă pentru a alege cine se autentifică.';
 
   @override
   String get addServerUseDifferentAddress => 'Folosește altă adresă';
@@ -19067,8 +17790,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get musicMixRediscover => 'Redescoperă';
 
   @override
-  String get musicMixRediscoverSubtitle =>
-      'Favorite pe care nu le-ai ascultat recent';
+  String get musicMixRediscoverSubtitle => 'Favorite pe care nu le-ai ascultat recent';
 
   @override
   String get musicSortMostAlbums => 'Cele mai multe albume';
@@ -19146,34 +17868,22 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return 'Pentru a vedea Albume, Artiști sau Liste de redare audio pe ecranul Acasă, activează mai întâi $setting. Apoi mergi la Rânduri, deschide $group sub $disabled și activează una dintre secțiuni.';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRows(
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRows(String group, String disabled) {
     return 'Rândul Colecții este dezactivat. Pentru a-l afișa, mergi la Rânduri, deschide $group sub $disabled și activează-l.';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return 'Pentru a vedea rândul Colecții în Acasă, activează mai întâi $setting. Apoi mergi la Rânduri, deschide $group sub $disabled și activează-l.';
   }
 
   @override
-  String get settingsPreviewRowsOffInKidsMode =>
-      'Modul Copii ascunde aceste rânduri de pe ecranul Acasă, așa că aceste setări nu îl modifică.';
+  String get settingsPreviewRowsOffInKidsMode => 'Modul Copii ascunde aceste rânduri de pe ecranul Acasă, așa că aceste setări nu îl modifică.';
 
   @override
   String settingsPreviewNeedsRowInRows(String disabled) {
@@ -19186,24 +17896,19 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get settingsPreviewKeptOffByKidsMode =>
-      'Modul Copii ascunde acest element de pe ecranul Acasă';
+  String get settingsPreviewKeptOffByKidsMode => 'Modul Copii ascunde acest element de pe ecranul Acasă';
 
   @override
-  String get settingsPreviewAudioRowsEmpty =>
-      'Nu există muzică de afișat, așa că Acasă omite aceste rânduri.';
+  String get settingsPreviewAudioRowsEmpty => 'Nu există muzică de afișat, așa că Acasă omite aceste rânduri.';
 
   @override
-  String get settingsPreviewRowsEmpty =>
-      'Nu este nimic de afișat în aceste rânduri, așa că nu apar pe ecranul Acasă.';
+  String get settingsPreviewRowsEmpty => 'Nu este nimic de afișat în aceste rânduri, așa că nu apar pe ecranul Acasă.';
 
   @override
-  String get settingsPreviewCollectionsEmpty =>
-      'Nu există colecții de afișat, așa că Acasă omite acest rând.';
+  String get settingsPreviewCollectionsEmpty => 'Nu există colecții de afișat, așa că Acasă omite acest rând.';
 
   @override
-  String get settingsPreviewShowEpisodesNote =>
-      'Această opțiune schimbă doar rândurile pentru o singură colecție adăugată în Rânduri. Rândul Colecții rămâne la fel.';
+  String get settingsPreviewShowEpisodesNote => 'Această opțiune schimbă doar rândurile pentru o singură colecție adăugată în Rânduri. Rândul Colecții rămâne la fel.';
 
   @override
   String get settingsPreviewSaved => 'Salvată';
@@ -19223,8 +17928,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get showCalendarButton => 'Afișează butonul Calendar';
 
   @override
-  String get showCalendarButtonSubtitle =>
-      'Afișează calendarul episoadelor și al filmelor viitoare în bara de navigare';
+  String get showCalendarButtonSubtitle => 'Afișează calendarul episoadelor și al filmelor viitoare în bara de navigare';
 
   @override
   String get calendarFullCalendar => 'Calendar complet';
@@ -19307,23 +18011,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get calendarMovieDetails => 'Detalii film';
 
   @override
-  String get calendarProblemAdminsOnly =>
-      'Pe acest server, calendarul este limitat la administratori.';
+  String get calendarProblemAdminsOnly => 'Pe acest server, calendarul este limitat la administratori.';
 
   @override
-  String get calendarProblemNeedsSeerr =>
-      'Un administrator trebuie să se autentifice în Seerr din BooPlayer înainte să se poată încărca calendarul.';
+  String get calendarProblemNeedsSeerr => 'Un administrator trebuie să se autentifice în Seerr din BooPlayer înainte să se poată încărca calendarul.';
 
   @override
-  String get calendarProblemNotConfigured =>
-      'Încă nu este asociat niciun server Sonarr sau Radarr.';
+  String get calendarProblemNotConfigured => 'Încă nu este asociat niciun server Sonarr sau Radarr.';
 
   @override
   String get calendarProblemFailed => 'Nu s-a putut încărca calendarul.';
 
   @override
-  String get calendarSettingsSubtitle =>
-      'Stil, filtre și acțiuni pentru calendar';
+  String get calendarSettingsSubtitle => 'Stil, filtre și acțiuni pentru calendar';
 
   @override
   String get calendarSettingsView => 'Vizualizare';
@@ -19332,8 +18032,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get calendarSettingsStyle => 'Stil calendar';
 
   @override
-  String get calendarSettingsStyleDescription =>
-      'Ce deschide butonul Calendar. Luna întreagă este la un singur buton distanță în ambele variante.';
+  String get calendarSettingsStyleDescription => 'Ce deschide butonul Calendar. Luna întreagă este la un singur buton distanță în ambele variante.';
 
   @override
   String get calendarSettingsStyleAgenda => 'Agendă';
@@ -19351,8 +18050,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get calendarSettingsScope => 'Arată';
 
   @override
-  String get calendarSettingsScopeDescription =>
-      'Serialele mele păstrează serialele adăugate la favorite sau pe care ai început să le vizionezi';
+  String get calendarSettingsScopeDescription => 'Serialele mele păstrează serialele adăugate la favorite sau pe care ai început să le vizionezi';
 
   @override
   String get calendarSettingsScopeEverything => 'Tot';
@@ -19364,29 +18062,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get calendarSettingsUnmonitored => 'Include titluri nemonitorizate';
 
   @override
-  String get calendarSettingsUnmonitoredSubtitle =>
-      'Afișează inclusiv episoadele și filmele care nu sunt setate pentru descărcare în Sonarr și Radarr';
+  String get calendarSettingsUnmonitoredSubtitle => 'Afișează inclusiv episoadele și filmele care nu sunt setate pentru descărcare în Sonarr și Radarr';
 
   @override
   String get calendarSettingsSpecials => 'Speciale';
 
   @override
-  String get calendarSettingsSpecialsSubtitle =>
-      'Episoadele din sezonul 0, precum bonusuri și ediții speciale de sărbători';
+  String get calendarSettingsSpecialsSubtitle => 'Episoadele din sezonul 0, precum bonusuri și ediții speciale de sărbători';
 
   @override
   String get calendarSettingsBadges => 'Etichete pentru premiere și finale';
 
   @override
-  String get calendarSettingsBadgesSubtitle =>
-      'Marchează premierele, finalele și sezoanele noi';
+  String get calendarSettingsBadgesSubtitle => 'Marchează premierele, finalele și sezoanele noi';
 
   @override
   String get calendarSettingsColorBy => 'Colorează după';
 
   @override
-  String get calendarSettingsColorByDescription =>
-      'Tipul deosebește episoadele de filme. Starea arată ce ai în bibliotecă, ce urmează sau ce lipsește.';
+  String get calendarSettingsColorByDescription => 'Tipul deosebește episoadele de filme. Starea arată ce ai în bibliotecă, ce urmează sau ce lipsește.';
 
   @override
   String get calendarSettingsColorByType => 'Tip';
@@ -19395,15 +18089,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get calendarSettingsImageType => 'Imagine card';
 
   @override
-  String get calendarSettingsImageTypeDescription =>
-      'Imaginea de pe rândurile Numărătoare inversă';
+  String get calendarSettingsImageTypeDescription => 'Imaginea de pe rândurile Numărătoare inversă';
 
   @override
   String get calendarSettingsSpoilerSafe => 'Fără spoilere';
 
   @override
-  String get calendarSettingsSpoilerSafeSubtitle =>
-      'Ascunde titlurile și imaginile episoadelor la serialele pe care nu le-ai ajuns din urmă';
+  String get calendarSettingsSpoilerSafeSubtitle => 'Ascunde titlurile și imaginile episoadelor la serialele pe care nu le-ai ajuns din urmă';
 
   @override
   String get calendarSettingsActions => 'Acțiuni';
@@ -19412,8 +18104,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get calendarSettingsSelectAction => 'Selectarea unui element';
 
   @override
-  String get calendarSettingsSelectActionDescription =>
-      'Ce se întâmplă când apeși OK sau atingi un element deja aflat în bibliotecă';
+  String get calendarSettingsSelectActionDescription => 'Ce se întâmplă când apeși OK sau atingi un element deja aflat în bibliotecă';
 
   @override
   String get calendarSettingsSelectDetails => 'Deschide detaliile';
@@ -19425,29 +18116,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get calendarSettingsRequestButton => 'Butonul „Solicită”';
 
   @override
-  String get calendarSettingsRequestButtonSubtitle =>
-      'Afișează butonul de cerere Seerr pentru filmele și sezoanele lipsă';
+  String get calendarSettingsRequestButtonSubtitle => 'Afișează butonul de cerere Seerr pentru filmele și sezoanele lipsă';
 
   @override
   String get calendarSettingsReminders => 'Mementouri';
 
   @override
-  String get calendarSettingsRemindersSubtitle =>
-      'Afișează butonul „Amintește-mi”, care trimite o notificare când un titlu ajunge în bibliotecă';
+  String get calendarSettingsRemindersSubtitle => 'Afișează butonul „Amintește-mi”, care trimite o notificare când un titlu ajunge în bibliotecă';
 
   @override
   String get calendarRowSeeAll => 'Card „Vezi tot”';
 
   @override
-  String get calendarRowSeeAllSubtitle =>
-      'Încheie rândurile de lansări viitoare cu un card care deschide calendarul';
+  String get calendarRowSeeAllSubtitle => 'Încheie rândurile de lansări viitoare cu un card care deschide calendarul';
 
   @override
   String get showNextAirDate => 'Data următoarei difuzări la final';
 
   @override
-  String get showNextAirDateSubtitle =>
-      'Când următorul episod nu este încă în bibliotecă, cardul de la finalul episodului afișează când se difuzează';
+  String get showNextAirDateSubtitle => 'Când următorul episod nu este încă în bibliotecă, cardul de la finalul episodului afișează când se difuzează';
 
   @override
   String get afterHoursTitle => 'After Hours';
@@ -19514,8 +18201,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursArcade => 'Arcade';
 
   @override
-  String get afterHoursLandscapeNote =>
-      'Se rotește pe orizontală în timpul jocului';
+  String get afterHoursLandscapeNote => 'Se rotește pe orizontală în timpul jocului';
 
   @override
   String get afterHoursTouch => 'Tactil';
@@ -19536,20 +18222,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursBufferRun => 'Fuga de buffering';
 
   @override
-  String get afterHoursBufferRunGenre =>
-      'Cursă infinită cu gravitație inversată';
+  String get afterHoursBufferRunGenre => 'Cursă infinită cu gravitație inversată';
 
   @override
-  String get afterHoursBufferRunPitch =>
-      'Alergătorul din ecranul de încărcare are în sfârșit o destinație. La dublu salt, gravitația îl întoarce pe tavan.';
+  String get afterHoursBufferRunPitch => 'Alergătorul din ecranul de încărcare are în sfârșit o destinație. La dublu salt, gravitația îl întoarce pe tavan.';
 
   @override
-  String get afterHoursBufferRunRemote =>
-      'OK sare; din nou în aer schimbă partea. Jos alunecă. Pe tavan, Sus și Jos se inversează.';
+  String get afterHoursBufferRunRemote => 'OK sare; din nou în aer schimbă partea. Jos alunecă. Pe tavan, Sus și Jos se inversează.';
 
   @override
-  String get afterHoursBufferRunTouch =>
-      'Atinge ca să sari, repetă în aer ca să te întorci. Glisează spre partea ta ca să aluneci.';
+  String get afterHoursBufferRunTouch => 'Atinge ca să sari, repetă în aer ca să te întorci. Glisează spre partea ta ca să aluneci.';
 
   @override
   String get afterHoursFastForward => 'Derulare rapidă';
@@ -19558,16 +18240,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursFastForwardGenre => 'Cursă pe trei benzi';
 
   @override
-  String get afterHoursFastForwardPitch =>
-      'O cursă pe trei culoare din foaier. Sari peste obstacolele joase și ține minte că niciun cărucior cu popcorn nu se dă la o parte pentru nimeni.';
+  String get afterHoursFastForwardPitch => 'O cursă pe trei culoare din foaier. Sari peste obstacolele joase și ține minte că niciun cărucior cu popcorn nu se dă la o parte pentru nimeni.';
 
   @override
-  String get afterHoursFastForwardRemote =>
-      'Cu Sus și Jos schimbi banda. Cu OK sari.';
+  String get afterHoursFastForwardRemote => 'Cu Sus și Jos schimbi banda. Cu OK sari.';
 
   @override
-  String get afterHoursFastForwardTouch =>
-      'Glisează sus sau jos ca să schimbi culoarul. Atinge ca să sari.';
+  String get afterHoursFastForwardTouch => 'Glisează sus sau jos ca să schimbi culoarul. Atinge ca să sari.';
 
   @override
   String get afterHoursCableCrawl => 'Serpentina HDMI';
@@ -19576,12 +18255,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursCableCrawlGenre => 'Joc tip șarpe pe grilă';
 
   @override
-  String get afterHoursCableCrawlPitch =>
-      'Ghidează un cablu HDMI prin spatele comodei TV și conectează-l la semnal. Fiecare bară îl lungește.';
+  String get afterHoursCableCrawlPitch => 'Ghidează un cablu HDMI prin spatele comodei TV și conectează-l la semnal. Fiecare bară îl lungește.';
 
   @override
-  String get afterHoursCableCrawlRemote =>
-      'Cu săgețile virezi. Cablul nu se oprește niciodată.';
+  String get afterHoursCableCrawlRemote => 'Cu săgețile virezi. Cablul nu se oprește niciodată.';
 
   @override
   String get afterHoursCableCrawlTouch => 'Glisează ca să virezi.';
@@ -19593,8 +18270,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursCaseStackGenre => 'Stivuire cu un singur buton';
 
   @override
-  String get afterHoursCaseStackPitch =>
-      'Construiește un turn de carcase Blu-ray înalt cât un raft, fiecare fiind un titlu din biblioteca ta. Ce depășește marginea se taie, așa că așază-le la fix.';
+  String get afterHoursCaseStackPitch => 'Construiește un turn de carcase Blu-ray înalt cât un raft, fiecare fiind un titlu din biblioteca ta. Ce depășește marginea se taie, așa că așază-le la fix.';
 
   @override
   String get afterHoursCaseStackRemote => 'OK lasă carcasa să cadă.';
@@ -19609,12 +18285,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursPixelPurgeGenre => 'Joc cu paletă și blocuri';
 
   @override
-  String get afterHoursPixelPurgePitch =>
-      'O codare slabă a umplut imaginea cu artefacte pătrățoase, iar acestea coboară puțin câte puțin în fiecare secundă. Respinge butonul de redare cu bara de derulare ca să le elimini înainte să ajungă la ea.';
+  String get afterHoursPixelPurgePitch => 'O codare slabă a umplut imaginea cu artefacte pătrățoase, iar acestea coboară puțin câte puțin în fiecare secundă. Respinge butonul de redare cu bara de derulare ca să le elimini înainte să ajungă la ea.';
 
   @override
-  String get afterHoursPixelPurgeRemote =>
-      'Stânga și Dreapta mută bara de derulare. Mingea pornește singură.';
+  String get afterHoursPixelPurgeRemote => 'Stânga și Dreapta mută bara de derulare. Mingea pornește singură.';
 
   @override
   String get afterHoursPixelPurgeTouch => 'Trage ca să muți bara de derulare.';
@@ -19647,36 +18321,31 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursCastLagBat => 'Liliac de lag';
 
   @override
-  String get afterHoursCastLagBatLine =>
-      'Vine în picaj la nivelul capului. Alunecă pe sub el.';
+  String get afterHoursCastLagBatLine => 'Vine în picaj la nivelul capului. Alunecă pe sub el.';
 
   @override
   String get afterHoursCastGremlin => 'Gremlin static';
 
   @override
-  String get afterHoursCastGremlinLine =>
-      'Țopăie pe podea sau tavan spre tine. Sari peste el.';
+  String get afterHoursCastGremlinLine => 'Țopăie pe podea sau tavan spre tine. Sari peste el.';
 
   @override
   String get afterHoursCastCable => 'Colac de cablu';
 
   @override
-  String get afterHoursCastCableLine =>
-      'Jos pe podea sau pe tavan. Sari peste el.';
+  String get afterHoursCastCableLine => 'Jos pe podea sau pe tavan. Sari peste el.';
 
   @override
   String get afterHoursCastBanner => 'Banner de buffering';
 
   @override
-  String get afterHoursCastBannerLine =>
-      'Alunecă pe sub semn. Stâlpul e zid pe partea cealaltă.';
+  String get afterHoursCastBannerLine => 'Alunecă pe sub semn. Stâlpul e zid pe partea cealaltă.';
 
   @override
   String get afterHoursCastSkipIntro => 'Sari peste intro';
 
   @override
-  String get afterHoursCastSkipIntroLine =>
-      'Trei secunde de sprint care sparge orice.';
+  String get afterHoursCastSkipIntroLine => 'Trei secunde de sprint care sparge orice.';
 
   @override
   String get afterHoursCastPopcorn => 'Popcorn';
@@ -19685,29 +18354,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursCastRollingReel => 'Rolă scăpată';
 
   @override
-  String get afterHoursCastRollingReelLine =>
-      'Se rostogolește pe banda ta mai repede. Sari peste ea.';
+  String get afterHoursCastRollingReelLine => 'Se rostogolește pe banda ta mai repede. Sari peste ea.';
 
   @override
   String get afterHoursCastUsher => 'Plasator';
 
   @override
-  String get afterHoursCastUsherLine =>
-      'Vine spre tine și schimbă banda o dată.';
+  String get afterHoursCastUsherLine => 'Vine spre tine și schimbă banda o dată.';
 
   @override
   String get afterHoursCastVelvetRope => 'Cordon de catifea';
 
   @override
-  String get afterHoursCastVelvetRopeLine =>
-      'Jos. Sari peste el sau schimbă banda.';
+  String get afterHoursCastVelvetRopeLine => 'Jos. Sari peste el sau schimbă banda.';
 
   @override
   String get afterHoursCastPopcornCart => 'Cărucior de popcorn';
 
   @override
-  String get afterHoursCastPopcornCartLine =>
-      'Prea înalt de sărit. Schimbă banda.';
+  String get afterHoursCastPopcornCartLine => 'Prea înalt de sărit. Schimbă banda.';
 
   @override
   String get afterHoursCastFrontRowPass => 'Acces primul rând';
@@ -19716,8 +18381,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursCastMagnet => 'Magnet';
 
   @override
-  String get afterHoursCastMagnetLine =>
-      'Atrage bilete de pe toate benzile timp de opt secunde.';
+  String get afterHoursCastMagnetLine => 'Atrage bilete de pe toate benzile timp de opt secunde.';
 
   @override
   String get afterHoursCastTicket => 'Bilet';
@@ -19738,29 +18402,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursCastStatic => 'Static';
 
   @override
-  String get afterHoursCastStaticLine =>
-      'Celulă moartă. Apare una la fiecare al treilea semnal.';
+  String get afterHoursCastStaticLine => 'Celulă moartă. Apare una la fiecare al treilea semnal.';
 
   @override
   String get afterHoursCastBrick => 'Alimentator';
 
   @override
-  String get afterHoursCastBrickLine =>
-      'Un bloc de 2 pe 2 la fiecare al cincilea semnal.';
+  String get afterHoursCastBrickLine => 'Un bloc de 2 pe 2 la fiecare al cincilea semnal.';
 
   @override
   String get afterHoursCastGhost => 'Fantomă';
 
   @override
-  String get afterHoursCastGhostLine =>
-      'Treci prin orice cinci secunde, cu excepția marginii.';
+  String get afterHoursCastGhostLine => 'Treci prin orice cinci secunde, cu excepția marginii.';
 
   @override
   String get afterHoursCastSnip => 'Foarfecă';
 
   @override
-  String get afterHoursCastSnipLine =>
-      'Taie cablul în jumătate pentru puncte bonus.';
+  String get afterHoursCastSnipLine => 'Taie cablul în jumătate pentru puncte bonus.';
 
   @override
   String get afterHoursCastSignal => 'Semnal';
@@ -19772,43 +18432,37 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursCastShelfCat => 'Pisică de raft';
 
   @override
-  String get afterHoursCastShelfCatLine =>
-      'Lovește o carcasă când vine; aceea alunecă mai repede.';
+  String get afterHoursCastShelfCatLine => 'Lovește o carcasă când vine; aceea alunecă mai repede.';
 
   @override
   String get afterHoursCastBluCase => 'Carcasă Blu-ray';
 
   @override
-  String get afterHoursCastBluCaseLine =>
-      'Un titlu din biblioteca ta. Ce depășește se taie.';
+  String get afterHoursCastBluCaseLine => 'Un titlu din biblioteca ta. Ce depășește se taie.';
 
   @override
   String get afterHoursCastSteelbook => 'Carcasă Steelbook';
 
   @override
-  String get afterHoursCastSteelbookLine =>
-      'Fiecare a zecea carcasă. Alunecă mult mai repede.';
+  String get afterHoursCastSteelbookLine => 'Fiecare a zecea carcasă. Alunecă mult mai repede.';
 
   @override
   String get afterHoursCastPerfect => 'Așezare perfectă';
 
   @override
-  String get afterHoursCastPerfectLine =>
-      'Potrivește-o exact și turnul devine puțin mai lat.';
+  String get afterHoursCastPerfectLine => 'Potrivește-o exact și turnul devine puțin mai lat.';
 
   @override
   String get afterHoursCastBoxSet => 'Box set';
 
   @override
-  String get afterHoursCastBoxSetLine =>
-      'Trei așezări perfecte la rând o fac mult mai lată.';
+  String get afterHoursCastBoxSetLine => 'Trei așezări perfecte la rând o fac mult mai lată.';
 
   @override
   String get afterHoursCastDeadPixel => 'Pixel mort';
 
   @override
-  String get afterHoursCastDeadPixelLine =>
-      'Cade din blocuri sparte. Prins, scurtează bara de derulare.';
+  String get afterHoursCastDeadPixelLine => 'Cade din blocuri sparte. Prins, scurtează bara de derulare.';
 
   @override
   String get afterHoursCastMacroblock => 'Macrobloc';
@@ -19820,34 +18474,28 @@ class AppLocalizationsRo extends AppLocalizations {
   String get afterHoursCastKeyframe => 'Cadru-cheie';
 
   @override
-  String get afterHoursCastKeyframeLine =>
-      'Rezistă la trei lovituri și lasă un bonus.';
+  String get afterHoursCastKeyframeLine => 'Rezistă la trei lovituri și lasă un bonus.';
 
   @override
-  String get afterHoursCastHdrLine =>
-      'O bară de derulare de două ori mai lată, opt secunde.';
+  String get afterHoursCastHdrLine => 'O bară de derulare de două ori mai lată, opt secunde.';
 
   @override
   String get afterHoursCastBufferNet => 'Buffer';
 
   @override
-  String get afterHoursCastBufferNetLine =>
-      'O plasă sub bara de derulare care salvează o ratare.';
+  String get afterHoursCastBufferNetLine => 'O plasă sub bara de derulare care salvează o ratare.';
 
   @override
-  String get afterHoursBufferRunCardTouch =>
-      'Atinge pentru salt, repetă în aer ca să schimbi partea. Glisează spre ea ca să aluneci.';
+  String get afterHoursBufferRunCardTouch => 'Atinge pentru salt, repetă în aer ca să schimbi partea. Glisează spre ea ca să aluneci.';
 
   @override
-  String get afterHoursPixelPurgeCardRemote =>
-      'Stânga și Dreapta mișcă bara de derulare.';
+  String get afterHoursPixelPurgeCardRemote => 'Stânga și Dreapta mișcă bara de derulare.';
 
   @override
   String get remoteMediaNotificationTitle => 'Notificare de redare la distanță';
 
   @override
-  String get remoteMediaNotificationSubtitle =>
-      'Afișează controalele media ale sistemului când vizionezi pe alt dispozitiv';
+  String get remoteMediaNotificationSubtitle => 'Afișează controalele media ale sistemului când vizionezi pe alt dispozitiv';
 
   @override
   String get remoteActivityWatching => 'Se vizionează pe BooPlayer';
@@ -19859,8 +18507,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get clickpadSeeking => 'Permite derularea din Clickpad';
 
   @override
-  String get clickpadSeekingDescription =>
-      'Când poți derula cu Stânga, Dreapta și glisările pe suprafața tactilă. Altfel, prima apăsare sau glisare afișează controalele.';
+  String get clickpadSeekingDescription => 'Când poți derula cu Stânga, Dreapta și glisările pe suprafața tactilă. Altfel, prima apăsare sau glisare afișează controalele.';
 
   @override
   String get clickpadSeekingControlsVisible => 'Când controalele sunt afișate';
@@ -19884,12 +18531,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get topNavbarStyleClassicHint => 'Bara standard';
 
   @override
-  String get topNavbarStyleTablineHint =>
-      'File text cu subliniere, fără capsulă';
+  String get topNavbarStyleTablineHint => 'File text cu subliniere, fără capsulă';
 
   @override
-  String get topNavbarStyleAtlasHint =>
-      'Filele deschid un panou cu scurtături și imagini';
+  String get topNavbarStyleAtlasHint => 'Filele deschid un panou cu scurtături și imagini';
 
   @override
   String get sidebarStyle => 'Stil bară laterală';
@@ -19910,8 +18555,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get sidebarStyleReelHint => 'O roată care parcurge destinațiile';
 
   @override
-  String get sidebarStyleMosaicHint =>
-      'Un panou de dale cu imagini ale bibliotecilor';
+  String get sidebarStyleMosaicHint => 'Un panou de dale cu imagini ale bibliotecilor';
 
   @override
   String navContinueIn(String section) {
@@ -19927,8 +18571,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get navOpenMenu => 'Deschide meniul';
 
   @override
-  String get navReelSwipeHint =>
-      'Glisează ca să îl rotești, atinge mijlocul ca să deschizi';
+  String get navReelSwipeHint => 'Glisează ca să îl rotești, atinge mijlocul ca să deschizi';
 
   @override
   String siloSectionBecauseYouEnjoy(String genres) {
@@ -19950,8 +18593,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get siloSectionHiddenGems => 'Comori ascunse';
 
   @override
-  String get siloSectionHighlyRatedInLibrary =>
-      'Foarte bine evaluate în biblioteca ta';
+  String get siloSectionHighlyRatedInLibrary => 'Foarte bine evaluate în biblioteca ta';
 
   @override
   String get siloSectionNextInYourSeries => 'Urmează în serialele tale';
@@ -19963,19 +18605,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get siloSectionPopularOnServer => 'Populare pe acest server';
 
   @override
-  String get siloSectionProfilesLikeYouEnjoyed =>
-      'Apreciate de profiluri similare';
+  String get siloSectionProfilesLikeYouEnjoyed => 'Apreciate de profiluri similare';
 
   @override
   String get siloSectionRandomPicks => 'Alese aleatoriu';
 
   @override
-  String get siloSectionRecentlyAddedAudiobooks =>
-      'Cărți audio adăugate recent';
+  String get siloSectionRecentlyAddedAudiobooks => 'Cărți audio adăugate recent';
 
   @override
-  String get siloSectionRecentlyAddedEbooks =>
-      'Cărți electronice adăugate recent';
+  String get siloSectionRecentlyAddedEbooks => 'Cărți electronice adăugate recent';
 
   @override
   String siloSectionRecentlyAddedIn(String library) {
@@ -19992,12 +18631,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get siloSectionRecentlyAddedTv => 'Seriale adăugate recent';
 
   @override
-  String get siloSectionRecentlyReleasedAudiobooks =>
-      'Cărți audio lansate recent';
+  String get siloSectionRecentlyReleasedAudiobooks => 'Cărți audio lansate recent';
 
   @override
-  String get siloSectionRecentlyReleasedEbooks =>
-      'Cărți electronice lansate recent';
+  String get siloSectionRecentlyReleasedEbooks => 'Cărți electronice lansate recent';
 
   @override
   String siloSectionRecentlyReleasedEpisodesIn(String library) {
@@ -20037,12 +18674,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get siloSectionSeasonalChristmasHallmark => 'Crăciun în stil Hallmark';
 
   @override
-  String get siloSectionSeasonalChristmasRomcoms =>
-      'Comedii romantice de Crăciun';
+  String get siloSectionSeasonalChristmasRomcoms => 'Comedii romantice de Crăciun';
 
   @override
-  String get siloSectionSeasonalFamilyMovieNightFavorites =>
-      'Favoritele familiei';
+  String get siloSectionSeasonalFamilyMovieNightFavorites => 'Favoritele familiei';
 
   @override
   String get siloSectionSeasonalFamilyMovieNight => 'Seară de film în familie';
@@ -20066,16 +18701,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get siloSectionSeasonalNewYearFavorites => 'Filme de Anul Nou';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningCartoons =>
-      'Desene animate de sâmbătă dimineața';
+  String get siloSectionSeasonalSaturdayMorningCartoons => 'Desene animate de sâmbătă dimineața';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningModern =>
-      'Favorite de sâmbătă dimineața';
+  String get siloSectionSeasonalSaturdayMorningModern => 'Favorite de sâmbătă dimineața';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningNineties =>
-      'Dimineți de sâmbătă din anii \'90';
+  String get siloSectionSeasonalSaturdayMorningNineties => 'Dimineți de sâmbătă din anii \'90';
 
   @override
   String get siloSectionSeasonalStPatricksIrishFilm => 'Filme irlandeze';
@@ -20093,27 +18725,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String get siloSectionSeasonalSummerNostalgia => 'Nostalgie de vară';
 
   @override
-  String get siloSectionSeasonalThanksgivingFavorites =>
-      'Filme de Ziua Recunoștinței';
+  String get siloSectionSeasonalThanksgivingFavorites => 'Filme de Ziua Recunoștinței';
 
   @override
-  String get siloSectionSeasonalThanksgivingFeelGood =>
-      'Favorite de bună dispoziție';
+  String get siloSectionSeasonalThanksgivingFeelGood => 'Favorite de bună dispoziție';
 
   @override
-  String get siloSectionSeasonalValentinesFavorites =>
-      'Favorite de Ziua Îndrăgostiților';
+  String get siloSectionSeasonalValentinesFavorites => 'Favorite de Ziua Îndrăgostiților';
 
   @override
-  String get siloSectionSeasonalValentinesLoveStories =>
-      'Povești clasice de dragoste';
+  String get siloSectionSeasonalValentinesLoveStories => 'Povești clasice de dragoste';
 
   @override
   String get siloSectionSeasonalValentinesRomanticDramas => 'Drame romantice';
 
   @override
-  String get siloSectionSeasonalValentinesRomcoms =>
-      'Comedii romantice de Ziua Îndrăgostiților';
+  String get siloSectionSeasonalValentinesRomcoms => 'Comedii romantice de Ziua Îndrăgostiților';
 
   @override
   String get siloSectionSeasonalPicks => 'Recomandări de sezon';
@@ -20151,8 +18778,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get myRecordings => 'Înregistrările mele';
 
   @override
-  String get myRecordingsEmpty =>
-      'Înregistrările pe care le programezi vor apărea aici.';
+  String get myRecordingsEmpty => 'Înregistrările pe care le programezi vor apărea aici.';
 
   @override
   String get addToMyRecordings => 'Adaugă în Înregistrările mele';
@@ -20161,8 +18787,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get addedToMyRecordings => 'Adăugat în Înregistrările mele';
 
   @override
-  String get addSeriesToMyRecordings =>
-      'Adaugă serialul la înregistrările mele';
+  String get addSeriesToMyRecordings => 'Adaugă serialul la înregistrările mele';
 
   @override
   String ownerRecordingOne(String name) {
@@ -20223,10 +18848,8 @@ class AppLocalizationsRo extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          'Și alți $count de utilizatori au acest program în „Înregistrările mele”. Anularea îl oprește pentru toată lumea.',
-      few:
-          'Și alți $count utilizatori au acest program în „Înregistrările mele”. Anularea îl oprește pentru toată lumea.',
+      other: 'Și alți $count de utilizatori au acest program în „Înregistrările mele”. Anularea îl oprește pentru toată lumea.',
+      few: 'Și alți $count utilizatori au acest program în „Înregistrările mele”. Anularea îl oprește pentru toată lumea.',
       one: 'Și un alt utilizator are acest program în „Înregistrările mele”. Anularea îl oprește pentru toată lumea.',
     );
     return '$_temp0';
@@ -20247,10 +18870,8 @@ class AppLocalizationsRo extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          'Și alți $count de utilizatori au acest program în „Înregistrările mele”. Ștergerea îl elimină pentru toată lumea.',
-      few:
-          'Și alți $count utilizatori au acest program în „Înregistrările mele”. Ștergerea îl elimină pentru toată lumea.',
+      other: 'Și alți $count de utilizatori au acest program în „Înregistrările mele”. Ștergerea îl elimină pentru toată lumea.',
+      few: 'Și alți $count utilizatori au acest program în „Înregistrările mele”. Ștergerea îl elimină pentru toată lumea.',
       one: 'Și un alt utilizator are acest program în „Înregistrările mele”. Ștergerea îl elimină pentru toată lumea.',
     );
     return '$_temp0';
@@ -20266,8 +18887,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get sharedDeleteForEveryone => 'Șterge pentru toată lumea';
 
   @override
-  String get sharedSeriesChange =>
-      'Și alți utilizatori înregistrează acest serial. Modificările se aplică tuturor.';
+  String get sharedSeriesChange => 'Și alți utilizatori înregistrează acest serial. Modificările se aplică tuturor.';
 
   @override
   String get sharedKeepAsIs => 'Păstrează așa';
@@ -20279,12 +18899,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get showOriginalTitle => 'Afișare titlu original';
 
   @override
-  String get showOriginalTitleDetailsDescription =>
-      'Afișează titlul original pe paginile de detalii când diferă de titlul localizat';
+  String get showOriginalTitleDetailsDescription => 'Afișează titlul original pe paginile de detalii când diferă de titlul localizat';
 
   @override
-  String get showOriginalTitleLibraryDescription =>
-      'Afișează titlul original la elementele din bibliotecă când diferă de titlul localizat';
+  String get showOriginalTitleLibraryDescription => 'Afișează titlul original la elementele din bibliotecă când diferă de titlul localizat';
 
   @override
   String get originalTitleModeOff => 'Oprit';
@@ -20456,8 +19074,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String shufflePickMovieCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20472,8 +19089,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String shufflePickShowCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20488,8 +19104,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String shufflePickTitleCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20506,16 +19121,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get shufflePickLibraryTitle => 'Din ce bibliotecă?';
 
   @override
-  String get shufflePickLibrarySubMovies =>
-      'Sunt afișate doar bibliotecile cu filme.';
+  String get shufflePickLibrarySubMovies => 'Sunt afișate doar bibliotecile cu filme.';
 
   @override
-  String get shufflePickLibrarySubShows =>
-      'Sunt afișate doar bibliotecile cu seriale.';
+  String get shufflePickLibrarySubShows => 'Sunt afișate doar bibliotecile cu seriale.';
 
   @override
-  String get shufflePickLibrarySubBoth =>
-      'Sunt afișate doar bibliotecile cu filme sau seriale.';
+  String get shufflePickLibrarySubBoth => 'Sunt afișate doar bibliotecile cu filme sau seriale.';
 
   @override
   String get shufflePickAllLibraries => 'Toate bibliotecile';
@@ -20563,8 +19175,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get shufflePickSeenTitle => 'L-ai mai văzut?';
 
   @override
-  String get shufflePickSeenSub =>
-      'Alege ceva nou sau revino la un vechi favorit.';
+  String get shufflePickSeenSub => 'Alege ceva nou sau revino la un vechi favorit.';
 
   @override
   String get shufflePickSomethingNew => 'Ceva nou';
@@ -20585,8 +19196,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get shufflePickProgressTitle => 'Ceva nou sau continui vizionarea?';
 
   @override
-  String get shufflePickProgressSub =>
-      'Începe un serial nou sau reia unul deja început.';
+  String get shufflePickProgressSub => 'Începe un serial nou sau reia unul deja început.';
 
   @override
   String get shufflePickStartNew => 'Începe ceva nou';
@@ -20617,12 +19227,9 @@ class AppLocalizationsRo extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          'Nimic nu s-a potrivit cu toate răspunsurile, așa că această recomandare ignoră răspunsurile pentru $answers.',
-      few:
-          'Nimic nu s-a potrivit cu toate răspunsurile, așa că această recomandare ignoră răspunsurile pentru $answers.',
-      one:
-          'Nimic nu s-a potrivit cu toate răspunsurile, așa că această recomandare ignoră răspunsul pentru $answers.',
+      other: 'Nimic nu s-a potrivit cu toate răspunsurile, așa că această recomandare ignoră răspunsurile pentru $answers.',
+      few: 'Nimic nu s-a potrivit cu toate răspunsurile, așa că această recomandare ignoră răspunsurile pentru $answers.',
+      one: 'Nimic nu s-a potrivit cu toate răspunsurile, așa că această recomandare ignoră răspunsul pentru $answers.',
     );
     return '$_temp0';
   }
@@ -20661,8 +19268,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String shufflePickCount(int current, int total) {
-    final intl.NumberFormat totalNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20700,8 +19306,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get subtitleSyncOriginalTiming => 'Temporizare originală';
 
   @override
-  String get subtitleSyncHint =>
-      'Serverul ascultă pista audio și ajustează subtitrările ca să se potrivească. Pentru un videoclip lung, poate dura câteva minute.';
+  String get subtitleSyncHint => 'Serverul ascultă pista audio și ajustează subtitrările ca să se potrivească. Pentru un videoclip lung, poate dura câteva minute.';
 
   @override
   String get subtitleSyncQueued => 'Se așteaptă serverul';
@@ -20713,39 +19318,31 @@ class AppLocalizationsRo extends AppLocalizations {
   String get subtitleSyncMatching => 'Se sincronizează subtitrările';
 
   @override
-  String get subtitleSyncAlreadySynced =>
-      'Subtitrările se potrivesc deja cu pista audio.';
+  String get subtitleSyncAlreadySynced => 'Subtitrările se potrivesc deja cu pista audio.';
 
   @override
-  String get subtitleSyncNoMatch =>
-      'Aceste subtitrări nu se potrivesc cu pista audio. Probabil sunt pentru o altă versiune.';
+  String get subtitleSyncNoMatch => 'Aceste subtitrări nu se potrivesc cu pista audio. Probabil sunt pentru o altă versiune.';
 
   @override
-  String get subtitleSyncNoAudio =>
-      'Serverul nu poate citi pista audio a acestui videoclip.';
+  String get subtitleSyncNoAudio => 'Serverul nu poate citi pista audio a acestui videoclip.';
 
   @override
-  String get subtitleSyncUnavailable =>
-      'Serverul nu poate sincroniza subtitrările acum. Încearcă din nou mai târziu.';
+  String get subtitleSyncUnavailable => 'Serverul nu poate sincroniza subtitrările acum. Încearcă din nou mai târziu.';
 
   @override
-  String get subtitleSyncChanged =>
-      'Subtitrările s-au modificat în timp ce erau sincronizate. Încearcă din nou.';
+  String get subtitleSyncChanged => 'Subtitrările s-au modificat în timp ce erau sincronizate. Încearcă din nou.';
 
   @override
   String get subtitleSyncFailed => 'Subtitrările nu au putut fi sincronizate.';
 
   @override
-  String get subtitleSyncResetDone =>
-      'Temporizarea originală a fost restabilită.';
+  String get subtitleSyncResetDone => 'Temporizarea originală a fost restabilită.';
 
   @override
-  String get subtitleSyncError =>
-      'Nu s-a putut accesa sincronizarea subtitrărilor de pe server.';
+  String get subtitleSyncError => 'Nu s-a putut accesa sincronizarea subtitrărilor de pe server.';
 
   @override
-  String get subtitleSyncForbidden =>
-      'Acest cont nu poate sincroniza subtitrările.';
+  String get subtitleSyncForbidden => 'Acest cont nu poate sincroniza subtitrările.';
 
   @override
   String subtitleSyncSynced(String offset) {
@@ -20753,8 +19350,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get subtitleSyncStillRunning =>
-      'Serverul încă sincronizează. Noua temporizare va apărea data viitoare când se încarcă subtitrările.';
+  String get subtitleSyncStillRunning => 'Serverul încă sincronizează. Noua temporizare va apărea data viitoare când se încarcă subtitrările.';
 
   @override
   String get favoriteMoviesRow => 'Filme favorite';
@@ -20793,49 +19389,40 @@ class AppLocalizationsRo extends AppLocalizations {
   String get tmdbListsSubtitle => 'Sortează rândurile cu clasamente TMDB.';
 
   @override
-  String get tmdbListsNeedsKey =>
-      'Cheia API TMDB trebuie configurată în setările Moonbase pentru a folosi această funcție.';
+  String get tmdbListsNeedsKey => 'Cheia API TMDB trebuie configurată în setările Moonbase pentru a folosi această funcție.';
 
   @override
   String get seerrRowsTitle => 'Rânduri Seerr';
 
   @override
-  String get seerrRowsSubtitle =>
-      'Configurează rândurile de descoperire Seerr.';
+  String get seerrRowsSubtitle => 'Configurează rândurile de descoperire Seerr.';
 
   @override
   String get customRowsTitle => 'Rânduri personalizate';
 
   @override
-  String get customRowsSubtitle =>
-      'AVANSAT: Configurează rânduri personalizate pe ecranul principal din diverse surse.';
+  String get customRowsSubtitle => 'AVANSAT: Configurează rânduri personalizate pe ecranul principal din diverse surse.';
 
   @override
   String get mediaTypeBadgesTitle => 'Insigne pentru tipul media';
 
   @override
-  String get mediaTypeBadgesSubtitle =>
-      'Afișează etichetele FILM / SERIAL pe cardurile din rândurile externe de pe Acasă';
+  String get mediaTypeBadgesSubtitle => 'Afișează etichetele FILM / SERIAL pe cardurile din rândurile externe de pe Acasă';
 
   @override
-  String get refreshCustomRowsTitle =>
-      'Reîmprospătează rândurile personalizate';
+  String get refreshCustomRowsTitle => 'Reîmprospătează rândurile personalizate';
 
   @override
-  String get refreshCustomRowsSubtitle =>
-      'Forțează o actualizare completă a memoriei cache pentru rândurile personalizate.';
+  String get refreshCustomRowsSubtitle => 'Forțează o actualizare completă a memoriei cache pentru rândurile personalizate.';
 
   @override
-  String get refreshCustomRowsProgressTitle =>
-      'Se reîmprospătează rândurile personalizate';
+  String get refreshCustomRowsProgressTitle => 'Se reîmprospătează rândurile personalizate';
 
   @override
-  String get refreshCustomRowsProgressBody =>
-      'Se reîmprospătează rândurile personalizate și se actualizează memoria cache...';
+  String get refreshCustomRowsProgressBody => 'Se reîmprospătează rândurile personalizate și se actualizează memoria cache...';
 
   @override
-  String get refreshCustomRowsDone =>
-      'Rândurile personalizate au fost reîmprospătate.';
+  String get refreshCustomRowsDone => 'Rândurile personalizate au fost reîmprospătate.';
 
   @override
   String refreshCustomRowsFailed(String detail) {
@@ -20849,12 +19436,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get displayRewatchRow => 'Afișează rândul Revizionare';
 
   @override
-  String get displayRewatchRowSubtitle =>
-      'Arată rândul Revizionare în secțiunile ecranului principal';
+  String get displayRewatchRowSubtitle => 'Arată rândul Revizionare în secțiunile ecranului principal';
 
   @override
-  String get rewatchSortDescription =>
-      'Alege metoda de sortare pentru elementele finalizate';
+  String get rewatchSortDescription => 'Alege metoda de sortare pentru elementele finalizate';
 
   @override
   String get rewatchSortRecentlyWatched => 'Vizionate recent';
@@ -20866,22 +19451,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get rewatchIncludeMovies => 'Include filmele';
 
   @override
-  String get rewatchIncludeMoviesSubtitle =>
-      'Arată filmele vizionate în rândul Revizionare';
+  String get rewatchIncludeMoviesSubtitle => 'Arată filmele vizionate în rândul Revizionare';
 
   @override
   String get rewatchIncludeShows => 'Include serialele';
 
   @override
-  String get rewatchIncludeShowsSubtitle =>
-      'Arată serialele vizionate în rândul Revizionare';
+  String get rewatchIncludeShowsSubtitle => 'Arată serialele vizionate în rândul Revizionare';
 
   @override
   String get rewatchIncludeCollections => 'Include colecțiile';
 
   @override
-  String get rewatchIncludeCollectionsSubtitle =>
-      'Arată colecțiile vizionate în rândul Revizionare';
+  String get rewatchIncludeCollectionsSubtitle => 'Arată colecțiile vizionate în rândul Revizionare';
 
   @override
   String get homeRowKindCollections => 'Rând de colecții';
@@ -20901,23 +19483,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get homeRowKindAudio => 'Rând audio';
 
   @override
-  String get stillWatchingPromptDescription =>
-      'Solicită continuarea vizionării după X episoade consecutive.';
+  String get stillWatchingPromptDescription => 'Solicită continuarea vizionării după X episoade consecutive.';
 
   @override
-  String get audioRedetectTitle =>
-      'Redetectează și aplică setările recomandate';
+  String get audioRedetectTitle => 'Redetectează și aplică setările recomandate';
 
   @override
-  String get audioRedetectSubtitle =>
-      'Rulează din nou detectarea audio și revino la setările recomandate.';
+  String get audioRedetectSubtitle => 'Rulează din nou detectarea audio și revino la setările recomandate.';
 
   @override
   String get detailScreenStyleAmber => 'Amber';
 
   @override
-  String get setupDetailAmberHint =>
-      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+  String get setupDetailAmberHint => 'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
 
   @override
   String get themeAmber => 'Amber';
@@ -20961,8 +19539,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get exploreSearchEverything =>
-      'Search everything, with people and episodes';
+  String get exploreSearchEverything => 'Search everything, with people and episodes';
 
   @override
   String get playerCaptionSleep => 'Sleep';
@@ -21008,12 +19585,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get playerTroubleGeneric => 'The player couldn\'t open this file.';
 
   @override
-  String get playerTroubleNothingCame =>
-      'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
+  String get playerTroubleNothingCame => 'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
 
   @override
-  String get playerTroubleServerRefused =>
-      'The server wouldn\'t send this file.';
+  String get playerTroubleServerRefused => 'The server wouldn\'t send this file.';
 
   @override
   String playerTroubleLower(String rate) {
@@ -21074,8 +19649,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get artworkForEveryone => 'Use for everyone';
 
   @override
-  String get artworkForEveryoneNote =>
-      'This replaces the picture on the server for everyone who uses it.';
+  String get artworkForEveryoneNote => 'This replaces the picture on the server for everyone who uses it.';
 
   @override
   String get artworkShared => 'The picture is on the server now';
@@ -21175,8 +19749,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get calendarCaughtUp => 'You haven\'t missed a thing';
 
   @override
-  String get calendarFollowNothing =>
-      'Shows you watch or add to your list turn up here with the dates of their next episodes';
+  String get calendarFollowNothing => 'Shows you watch or add to your list turn up here with the dates of their next episodes';
 
   @override
   String get calendarFindShow => 'Find a title';
@@ -21271,8 +19844,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get arabicTitles => 'Arabic titles, posters and logos';
 
   @override
-  String get arabicTitlesNote =>
-      'Shows the Arabic ones a movie or show has. Library names stay as they are.';
+  String get arabicTitlesNote => 'Shows the Arabic ones a movie or show has. Library names stay as they are.';
 
   @override
   String get orbitTitle => 'Orbit';
@@ -21335,8 +19907,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get showDownloadProgress => 'Show download progress';
 
   @override
-  String get showDownloadProgressSubtitle =>
-      'A small pill above the tabs while something downloads';
+  String get showDownloadProgressSubtitle => 'A small pill above the tabs while something downloads';
 
   @override
   String get hideDownloadProgress => 'Hide until the next download';
@@ -21351,15 +19922,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get downloadKeepOpenTitle => 'Download in progress';
 
   @override
-  String get downloadKeepOpenBody =>
-      'Stay in the app for a faster download. Closing it stops the download.';
+  String get downloadKeepOpenBody => 'Stay in the app for a faster download. Closing it stops the download.';
 
   @override
   String get downloadStoppedTitle => 'Download stopped';
 
   @override
-  String get downloadStoppedBody =>
-      'The download stopped because the app was closed';
+  String get downloadStoppedBody => 'The download stopped because the app was closed';
 
   @override
   String get waitGamesPlay => 'Play while it downloads';
@@ -21415,12 +19984,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get searchRecent => 'Recent searches';
 
   @override
-  String get artworkNoSources =>
-      'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
+  String get artworkNoSources => 'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
 
   @override
-  String get artworkNoOthers =>
-      'The sources have no other pictures for this title';
+  String get artworkNoOthers => 'The sources have no other pictures for this title';
 
   @override
   String get viewerNameTitle => 'What should we call you?';
@@ -21526,4 +20093,64 @@ class AppLocalizationsRo extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get arabicArtCheck => 'Check Arabic posters';
+
+  @override
+  String get arabicArtCheckNote => 'Asks your server about a few titles and shows what it answered.';
+
+  @override
+  String get arabicArtCheckStart => 'Start';
+
+  @override
+  String get arabicArtCheckAgain => 'Check again';
+
+  @override
+  String get arabicArtCheckCopy => 'Copy the result';
+
+  @override
+  String get arabicArtCheckCopied => 'Result copied';
+
+  @override
+  String arabicArtCheckProgress(int done, int total) {
+    return '$done of $total';
+  }
+
+  @override
+  String get arabicArtCheckContents => 'The copied result has the names of the titles below. It has no server address and no account name.';
+
+  @override
+  String get arabicArtCheckOff => 'Arabic titles and posters are turned off in Appearance.';
+
+  @override
+  String arabicArtCheckWorking(int count, int total) {
+    return 'Your server has Arabic posters for $count of $total titles, and they can be shown.';
+  }
+
+  @override
+  String get arabicArtCheckBlocked => 'Your server has Arabic posters, but this device couldn\'t load the picture. The network may be blocking its source.';
+
+  @override
+  String get arabicArtCheckNone => 'The picture sources answered, but had no Arabic poster for these titles.';
+
+  @override
+  String get arabicArtCheckNoPictures => 'Your server found no pictures at all. It may not be able to reach its picture sources, or they\'re turned off for the library.';
+
+  @override
+  String get arabicArtCheckRefused => 'Your server doesn\'t let this account look for pictures.';
+
+  @override
+  String get arabicArtCheckUnreachable => 'Your server didn\'t answer.';
+
+  @override
+  String get arabicArtCheckNoTitles => 'There are no movies or shows to check.';
+
+  @override
+  String arabicArtCheckLine(int arabic, int total) {
+    return 'Arabic $arabic of $total';
+  }
+
+  @override
+  String get arabicArtCheckLineFailed => 'No answer';
 }

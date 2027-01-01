@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -81,16 +80,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get email => 'E-mail';
 
   @override
-  String get quickConnectInstruction =>
-      'Indtast denne kode på din servers web-dashboard:';
+  String get quickConnectInstruction => 'Indtast denne kode på din servers web-dashboard:';
 
   @override
-  String get quickConnectScanHint =>
-      'Eller scan denne med en telefon, der er logget ind på din server';
+  String get quickConnectScanHint => 'Eller scan denne med en telefon, der er logget ind på din server';
 
   @override
-  String get quickConnectTapOrScanHint =>
-      'Tryk for at godkende i din browser, eller scan den med en anden enhed';
+  String get quickConnectTapOrScanHint => 'Tryk for at godkende i din browser, eller scan den med en anden enhed';
 
   @override
   String get timesUpTitle => 'Tiden er gået';
@@ -142,8 +138,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get loginFailed => 'Login mislykkedes';
 
   @override
-  String get loginForbidden =>
-      'Denne konto kan ikke logge ind lige nu. Den kan være uden for sine tilladte tidsrum, låst eller deaktiveret. Prøv igen senere, eller spørg en administrator.';
+  String get loginForbidden => 'Denne konto kan ikke logge ind lige nu. Den kan være uden for sine tilladte tidsrum, låst eller deaktiveret. Prøv igen senere, eller spørg en administrator.';
 
   @override
   String quickConnectUnavailable(String detail) {
@@ -206,8 +201,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get avatarPickerTitle => 'Vælg en avatar';
 
   @override
-  String get avatarPickerSubtitle =>
-      'Dette bliver dit profilbillede på denne server.';
+  String get avatarPickerSubtitle => 'Dette bliver dit profilbillede på denne server.';
 
   @override
   String get avatarPickerPeople => 'Personer';
@@ -257,8 +251,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get noneFound => 'Ingen fundet';
 
   @override
-  String get unableToConnectToServer =>
-      'Kan ikke oprette forbindelse til serveren';
+  String get unableToConnectToServer => 'Kan ikke oprette forbindelse til serveren';
 
   @override
   String get addServer => 'Tilføj server';
@@ -293,12 +286,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get connect => 'Forbind';
 
   @override
-  String get secureStorageUnavailable =>
-      'Sikker opbevaring er ikke tilgængelig';
+  String get secureStorageUnavailable => 'Sikker opbevaring er ikke tilgængelig';
 
   @override
-  String get secureStorageUnavailableMessage =>
-      'BooPlayer kunne ikke få adgang til din systemnøglering. Login kan fortsætte, men sikker token-opbevaring er muligvis ikke tilgængelig, før nøgleringen er låst op.';
+  String get secureStorageUnavailableMessage => 'BooPlayer kunne ikke få adgang til din systemnøglering. Login kan fortsætte, men sikker token-opbevaring er muligvis ikke tilgængelig, før nøgleringen er låst op.';
 
   @override
   String get ok => 'OK';
@@ -310,8 +301,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get detailScreenStyle => 'Detaljeskærmens stil';
 
   @override
-  String get detailScreenStyleSubtitle =>
-      'Klassisk er det oprindelige centrerede BooPlayer-layout. Moderne er et responsivt, filmisk layout.';
+  String get detailScreenStyleSubtitle => 'Klassisk er det oprindelige centrerede BooPlayer-layout. Moderne er et responsivt, filmisk layout.';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -567,29 +557,25 @@ class AppLocalizationsDa extends AppLocalizations {
   String get expandedTabs => 'Udvidede faneblade';
 
   @override
-  String get expandedTabsSubtitle =>
-      'Vis automatisk indholdet, når du bladrer gennem faneblade. Slå fra for at åbne og lukke hvert faneblad manuelt.';
+  String get expandedTabsSubtitle => 'Vis automatisk indholdet, når du bladrer gennem faneblade. Slå fra for at åbne og lukke hvert faneblad manuelt.';
 
   @override
   String get showTechnicalDetails => 'Vis tekniske detaljer?';
 
   @override
-  String get showTechnicalDetailsSubtitle =>
-      'Vis codec, opløsning og streamoplysninger i banneroversigten';
+  String get showTechnicalDetailsSubtitle => 'Vis codec, opløsning og streamoplysninger i banneroversigten';
 
   @override
   String get detailShowFullDate => 'Vis fuld dato';
 
   @override
-  String get detailShowFullDateSubtitle =>
-      'Vis den fulde udgivelses- eller sendedato i stedet for kun årstallet på detaljesider';
+  String get detailShowFullDateSubtitle => 'Vis den fulde udgivelses- eller sendedato i stedet for kun årstallet på detaljesider';
 
   @override
   String get recommendationSystem => 'Anbefalingssystem';
 
   @override
-  String get recommendationSystemSubtitle =>
-      'Brug BooPlayer Anbefaler-algoritmen til dit lokale bibliotek eller TMDb\'s lighedsmålinger online. Bemærk: Onlineanbefalinger kræver Seerr-integration.';
+  String get recommendationSystemSubtitle => 'Brug BooPlayer Anbefaler-algoritmen til dit lokale bibliotek eller TMDb\'s lighedsmålinger online. Bemærk: Onlineanbefalinger kræver Seerr-integration.';
 
   @override
   String get recommendationSystemMoonfin => 'BooPlayer Anbefaler';
@@ -604,19 +590,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get recommendationSystemHybrid => 'Hybrid';
 
   @override
-  String get recommendationsApplyParentalRatingCap =>
-      'Begræns efter aldersgrænse?';
+  String get recommendationsApplyParentalRatingCap => 'Begræns efter aldersgrænse?';
 
   @override
-  String get recommendationsApplyParentalRatingCapSubtitle =>
-      'Begræns forslag fra BooPlayer Anbefaler efter målmediets aldersgrænse';
+  String get recommendationsApplyParentalRatingCapSubtitle => 'Begræns forslag fra BooPlayer Anbefaler efter målmediets aldersgrænse';
 
   @override
   String get interfaceStyle => 'Grænsefladestil';
 
   @override
-  String get interfaceStyleSubtitle =>
-      'Automatisk tilpasser sig din enhed. Vælg Apple eller Material for at fastlåse et udseende.';
+  String get interfaceStyleSubtitle => 'Automatisk tilpasser sig din enhed. Vælg Apple eller Material for at fastlåse et udseende.';
 
   @override
   String get appIcon => 'App-ikon';
@@ -658,8 +641,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get appIconStarlight => 'Stjernelys';
 
   @override
-  String get appIconAndroidCloses =>
-      'BooPlayer lukker for at skifte ikon. Åbn appen igen fra det nye ikon.';
+  String get appIconAndroidCloses => 'BooPlayer lukker for at skifte ikon. Åbn appen igen fra det nye ikon.';
 
   @override
   String get interfaceStyleAutomatic => 'Automatisk';
@@ -674,8 +656,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get interfaceLayout => 'Brugerfladelayout';
 
   @override
-  String get interfaceLayoutSubtitle =>
-      'Tilsidesæt det registrerede layout, hvis denne enhed genkendes forkert. Genstart BooPlayer, for at ændringerne træder i kraft.';
+  String get interfaceLayoutSubtitle => 'Tilsidesæt det registrerede layout, hvis denne enhed genkendes forkert. Genstart BooPlayer, for at ændringerne træder i kraft.';
 
   @override
   String get interfaceLayoutAutomatic => 'Automatisk';
@@ -696,8 +677,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get oledMode => 'OLED Tilstand';
 
   @override
-  String get oledModeSubtitle =>
-      'Dybere sort og forbedre illustrationer. Virker bedst på OLED skærme.';
+  String get oledModeSubtitle => 'Dybere sort og forbedre illustrationer. Virker bedst på OLED skærme.';
 
   @override
   String get oledModeSubtle => 'Fin';
@@ -706,8 +686,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get oledModeVivid => 'Levende';
 
   @override
-  String get glassQualitySubtitle =>
-      'Auto vælger den bedste glaseffekt til denne enhed. Fuld fremtvinger ægte sløring; Reduceret bruger et let glas, der sparer GPU-strøm.';
+  String get glassQualitySubtitle => 'Auto vælger den bedste glaseffekt til denne enhed. Fuld fremtvinger ægte sløring; Reduceret bruger et let glas, der sparer GPU-strøm.';
 
   @override
   String get glassQualityAuto => 'Auto';
@@ -722,8 +701,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get performanceMode => 'Ydeevne';
 
   @override
-  String get performanceModeSubtitle =>
-      'Automatisk måler denne enhed og skruer ned på enheder med begrænset hukommelse, så der gemmes færre billeder i hukommelsen, og trailere vises som stillbilleder. Træder fuldt i kraft ved næste start.';
+  String get performanceModeSubtitle => 'Automatisk måler denne enhed og skruer ned på enheder med begrænset hukommelse, så der gemmes færre billeder i hukommelsen, og trailere vises som stillbilleder. Træder fuldt i kraft ved næste start.';
 
   @override
   String get performanceModeAuto => 'Automatisk';
@@ -738,8 +716,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get rendererMode => 'Renderer';
 
   @override
-  String get rendererModeSubtitle =>
-      'Automatisk bruger Impeller på enheder, hvor grafikken kører Impeller flydende, og Skia alle andre steder. Vælg Skia, hvis animationer eller video ser forkert ud. Træder i kraft ved næste start.';
+  String get rendererModeSubtitle => 'Automatisk bruger Impeller på enheder, hvor grafikken kører Impeller flydende, og Skia alle andre steder. Vælg Skia, hvis animationer eller video ser forkert ud. Træder i kraft ved næste start.';
 
   @override
   String get rendererModeAuto => 'Automatisk';
@@ -748,26 +725,22 @@ class AppLocalizationsDa extends AppLocalizations {
   String get rendererModeSkia => 'Skia';
 
   @override
-  String get trailerPreviewHeldBack =>
-      'Slået fra, fordi Ydeevne er sat til Reduceret på denne enhed';
+  String get trailerPreviewHeldBack => 'Slået fra, fordi Ydeevne er sat til Reduceret på denne enhed';
 
   @override
-  String get settingsAppearanceThemeSubtitle =>
-      'Skift mellem BooPlayer og Neon Pulse uden at genstarte appen';
+  String get settingsAppearanceThemeSubtitle => 'Skift mellem BooPlayer og Neon Pulse uden at genstarte appen';
 
   @override
   String get customThemeTitle => 'Brugerdefineret tema';
 
   @override
-  String get customThemeSubtitle =>
-      'Brugerdefinerede temaer ændrer visuelle elementer i hele Moonfin. Vælg en af disse muligheder, der passer til din stil.';
+  String get customThemeSubtitle => 'Brugerdefinerede temaer ændrer visuelle elementer i hele Moonfin. Vælg en af disse muligheder, der passer til din stil.';
 
   @override
   String get keyboardStyle => 'Tastaturstil';
 
   @override
-  String get keyboardStyleDescription =>
-      'Indbygget bruger dit tv\'s eget tastatur. Klassisk er det oprindelige Moonfin-tastatur. Glas er et frostet panel med større taster. Fastgjort fylder bunden af skærmen og viser det, du skriver, over tasterne.';
+  String get keyboardStyleDescription => 'Indbygget bruger dit tv\'s eget tastatur. Klassisk er det oprindelige Moonfin-tastatur. Glas er et frostet panel med større taster. Fastgjort fylder bunden af skærmen og viser det, du skriver, over tasterne.';
 
   @override
   String get keyboardStyleNative => 'Indbygget';
@@ -797,36 +770,31 @@ class AppLocalizationsDa extends AppLocalizations {
   String get gamepadNavigation => 'Gamepad-navigation';
 
   @override
-  String get gamepadNavigationDescription =>
-      'Lad en tilsluttet spilcontroller flytte fokus og vælge elementer';
+  String get gamepadNavigationDescription => 'Lad en tilsluttet spilcontroller flytte fokus og vælge elementer';
 
   @override
   String get themeMoonfin => 'Moonfin';
 
   @override
-  String get themeMoonfinSubtitle =>
-      'Det nuværende Moonfin-udseende, som alle vil komme til at elske';
+  String get themeMoonfinSubtitle => 'Det nuværende Moonfin-udseende, som alle vil komme til at elske';
 
   @override
   String get themeNeonPulse => 'Neonpuls';
 
   @override
-  String get themeNeonPulseSubtitle =>
-      'Synthwave-styling med magenta glød, cyan tekst og stærkere kromkontrast';
+  String get themeNeonPulseSubtitle => 'Synthwave-styling med magenta glød, cyan tekst og stærkere kromkontrast';
 
   @override
   String get themeGlass => 'Glas';
 
   @override
-  String get themeGlassSubtitle =>
-      'Flydende glas-design med en glidende gradientbaggrund, frostede overflader og Apple-blå accentfarve';
+  String get themeGlassSubtitle => 'Flydende glas-design med en glidende gradientbaggrund, frostede overflader og Apple-blå accentfarve';
 
   @override
   String get theme8BitHero => '8-bit-helt';
 
   @override
-  String get theme8BitHeroSubtitle =>
-      'Retro pixelart-design med en fed palet, kantede rammer, hårde slagskygger og en pixelskrifttype';
+  String get theme8BitHeroSubtitle => 'Retro pixelart-design med en fed palet, kantede rammer, hårde slagskygger og en pixelskrifttype';
 
   @override
   String get embyConnectSignInSubtitle => 'Log ind med din Emby Connect-konto';
@@ -841,31 +809,25 @@ class AppLocalizationsDa extends AppLocalizations {
   String get tryAgain => 'Prøv igen';
 
   @override
-  String get noLinkedServers =>
-      'Ingen servere knyttet til denne Emby Connect-konto';
+  String get noLinkedServers => 'Ingen servere knyttet til denne Emby Connect-konto';
 
   @override
-  String get invalidEmbyConnectCredentials =>
-      'Ugyldige Emby Connect-legitimationsoplysninger';
+  String get invalidEmbyConnectCredentials => 'Ugyldige Emby Connect-legitimationsoplysninger';
 
   @override
-  String get invalidEmbyConnectLogin =>
-      'Ugyldigt Emby Connect brugernavn eller adgangskode';
+  String get invalidEmbyConnectLogin => 'Ugyldigt Emby Connect brugernavn eller adgangskode';
 
   @override
-  String get embyConnectExchangeNotSupported =>
-      'Serveren understøtter ikke Emby Connect-udveksling';
+  String get embyConnectExchangeNotSupported => 'Serveren understøtter ikke Emby Connect-udveksling';
 
   @override
-  String get embyConnectNetworkError =>
-      'Netværksfejl under kontakt til Emby Connect eller den valgte server';
+  String get embyConnectNetworkError => 'Netværksfejl under kontakt til Emby Connect eller den valgte server';
 
   @override
   String get signInWithPlex => 'Log ind med Plex';
 
   @override
-  String get plexLinkInstructions =>
-      'Gå til plex.tv/link på en hvilken som helst enhed, og indtast denne kode';
+  String get plexLinkInstructions => 'Gå til plex.tv/link på en hvilken som helst enhed, og indtast denne kode';
 
   @override
   String get plexOpenLink => 'Åbn plex.tv/link';
@@ -892,8 +854,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get noReachableAddress => 'Ingen tilgængelig adresse angivet';
 
   @override
-  String get invalidServerExchangeResponse =>
-      'Ugyldigt svar fra serverudvekslingsslutpunkt';
+  String get invalidServerExchangeResponse => 'Ugyldigt svar fra serverudvekslingsslutpunkt';
 
   @override
   String unableToConnectTo(String target) {
@@ -943,8 +904,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get gameEmulatorSettings => 'Emulatorindstillinger';
 
   @override
-  String get gameNoCoreOptions =>
-      'Denne kerne har ingen justerbare indstillinger.';
+  String get gameNoCoreOptions => 'Denne kerne har ingen justerbare indstillinger.';
 
   @override
   String get gameHoldToOpenMenu => 'Hold nede for at åbne menuen';
@@ -962,19 +922,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get gameSavingBeforeExit => 'Gemmer…';
 
   @override
-  String get gameSaveFailedStillPlaying =>
-      'Kunne ikke gemme status. Spillet fortsætter.';
+  String get gameSaveFailedStillPlaying => 'Kunne ikke gemme status. Spillet fortsætter.';
 
   @override
-  String get gamePlaybackUnsupported =>
-      'Spil understøttes endnu ikke på denne enhed.';
+  String get gamePlaybackUnsupported => 'Spil understøttes endnu ikke på denne enhed.';
 
   @override
   String get noHomeRowsLoaded => 'Ingen Hjem-rækker kunne indlæses';
 
   @override
-  String get noHomeRowsHint =>
-      'Prøv at opdatere eller reducere aktive Hjem-sektioner.';
+  String get noHomeRowsHint => 'Prøv at opdatere eller reducere aktive Hjem-sektioner.';
 
   @override
   String get retryHomeRows => 'Genindlæs Hjem-rækkerne';
@@ -1234,8 +1191,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get pickUpAgain => 'Saml op igen';
 
   @override
-  String get bookHighlightsDescription =>
-      'Dine bøger med højdepunkter, favoritter eller læsefremskridt.';
+  String get bookHighlightsDescription => 'Dine bøger med højdepunkter, favoritter eller læsefremskridt.';
 
   @override
   String get handPickedFromLibrary => 'Håndplukket fra dit bibliotek.';
@@ -1244,19 +1200,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get handPickedFromListeningQueue => 'Håndplukket fra din lyttekø.';
 
   @override
-  String get booksWithHighlights =>
-      'Bøger med højdepunkter, favoritter eller læsefremskridt.';
+  String get booksWithHighlights => 'Bøger med højdepunkter, favoritter eller læsefremskridt.';
 
   @override
-  String get jumpBackNarration =>
-      'Hop tilbage til fortælling uden at gå på jagt efter dit sted.';
+  String get jumpBackNarration => 'Hop tilbage til fortælling uden at gå på jagt efter dit sted.';
 
   @override
   String get unreadBooksReady => 'Ulæste bøger klar til den næste stille time.';
 
   @override
-  String get quickAccessFavorites =>
-      'Hurtig adgang til de bøger, du bliver ved med at vende tilbage til.';
+  String get quickAccessFavorites => 'Hurtig adgang til de bøger, du bliver ved med at vende tilbage til.';
 
   @override
   String get searchAudiobooks => 'Søg lydbøger';
@@ -1324,8 +1277,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get noBookmarkedItems => 'Ingen bogmærkede varer endnu';
 
   @override
-  String get nothingMatchesSection =>
-      'Intet matcher dette afsnit endnu. Prøv en anden fane, eller kom tilbage, når bibliotekssynkroniseringen er afsluttet.';
+  String get nothingMatchesSection => 'Intet matcher dette afsnit endnu. Prøv en anden fane, eller kom tilbage, når bibliotekssynkroniseringen er afsluttet.';
 
   @override
   String get audiobooks => 'Lydbøger';
@@ -1404,8 +1356,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get noBooksFound => 'Ingen bøger fundet for denne forfatter.';
 
   @override
-  String get noBooksFoundDescription =>
-      'Dette bibliotek indeholder endnu ingen bøger, lydbøger eller tegneserier.';
+  String get noBooksFoundDescription => 'Dette bibliotek indeholder endnu ingen bøger, lydbøger eller tegneserier.';
 
   @override
   String bookPercentRead(int percent) {
@@ -1436,8 +1387,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get overview => 'Oversigt';
 
   @override
-  String get noLibrivoxDescription =>
-      'Ingen beskrivelse leveret af LibriVox for denne titel endnu.';
+  String get noLibrivoxDescription => 'Ingen beskrivelse leveret af LibriVox for denne titel endnu.';
 
   @override
   String get readers => 'Læsere';
@@ -1468,8 +1418,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get noOpenLibraryOverview =>
-      'Der er endnu ingen tilgængelig oversigt fra Open Library for denne titel.';
+  String get noOpenLibraryOverview => 'Der er endnu ingen tilgængelig oversigt fra Open Library for denne titel.';
 
   @override
   String get subjects => 'Emner';
@@ -1576,16 +1525,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get authorDetails => 'Forfatterdetaljer';
 
   @override
-  String get noOverviewAvailable =>
-      'Ingen oversigt tilgængelig for denne titel endnu.';
+  String get noOverviewAvailable => 'Ingen oversigt tilgængelig for denne titel endnu.';
 
   @override
-  String get noBiographyAvailable =>
-      'Ingen biografi tilgængelig for denne forfatter.';
+  String get noBiographyAvailable => 'Ingen biografi tilgængelig for denne forfatter.';
 
   @override
-  String get unableToLoadAuthorDetails =>
-      'Kan ikke indlæse forfatteroplysninger lige nu.';
+  String get unableToLoadAuthorDetails => 'Kan ikke indlæse forfatteroplysninger lige nu.';
 
   @override
   String published(int year) {
@@ -1767,8 +1713,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get deletePlaylist => 'Slet afspilningsliste';
 
   @override
-  String get deletePlaylistMessage =>
-      'Vil du slette denne afspilningsliste fra serveren?';
+  String get deletePlaylistMessage => 'Vil du slette denne afspilningsliste fra serveren?';
 
   @override
   String get deleteItemMessage => 'Vil du slette dette element fra serveren?';
@@ -1802,8 +1747,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get downloadedTracksDeleted => 'Downloadede numre slettet';
 
   @override
-  String get downloadedTracksDeleteFailed =>
-      'Nogle downloadede numre kunne ikke slettes';
+  String get downloadedTracksDeleteFailed => 'Nogle downloadede numre kunne ikke slettes';
 
   @override
   String get noTracksLoaded => 'Ingen spor indlæst';
@@ -1850,8 +1794,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get downloadSubtitlesLabel => 'Download undertekster...';
 
   @override
-  String get searchOpenSubtitlesPlugin =>
-      'Søg ved hjælp af OpenSubtitles plugin';
+  String get searchOpenSubtitlesPlugin => 'Søg ved hjælp af OpenSubtitles plugin';
 
   @override
   String get downloadSubtitles => 'Download undertekster';
@@ -1874,8 +1817,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get subtitleDownloadedPending =>
-      'Undertekster downloadet. Det kan tage et øjeblik at dukke op, mens Jellyfin opdaterer elementet.';
+  String get subtitleDownloadedPending => 'Undertekster downloadet. Det kan tage et øjeblik at dukke op, mens Jellyfin opdaterer elementet.';
 
   @override
   String noRemoteSubtitlesFound(String language) {
@@ -1942,8 +1884,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get downloadScopeLoading => 'Indlæser elementer...';
 
   @override
-  String get downloadScopeLoadFailed =>
-      'Kunne ikke indlæse elementer til download';
+  String get downloadScopeLoadFailed => 'Kunne ikke indlæse elementer til download';
 
   @override
   String downloadEstimateTotal(String size) {
@@ -2197,8 +2138,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get trailerTimedOut => 'Traileren fik timeout under indlæsning.';
 
   @override
-  String get playbackFailedForTrailer =>
-      'Afspilning mislykkedes for denne trailer.';
+  String get playbackFailedForTrailer => 'Afspilning mislykkedes for denne trailer.';
 
   @override
   String photoCountOf(int current, int total) {
@@ -2206,8 +2146,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get castingUnavailableOffline =>
-      'Casting er ikke tilgængelig under offlineafspilning.';
+  String get castingUnavailableOffline => 'Casting er ikke tilgængelig under offlineafspilning.';
 
   @override
   String castActionFailed(String label, String error) {
@@ -2358,12 +2297,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get keyboardShortcutsTitle => 'Tastaturgenveje';
 
   @override
-  String get keyboardShortcutsSubtitle =>
-      'Genvejstaster til appen, videoafspilleren og læseren';
+  String get keyboardShortcutsSubtitle => 'Genvejstaster til appen, videoafspilleren og læseren';
 
   @override
-  String get keyboardShortcutsPlayerHint =>
-      'Tryk på ? eller F1, mens en video afspilles, for at se denne liste uden at forlade afspilleren.';
+  String get keyboardShortcutsPlayerHint => 'Tryk på ? eller F1, mens en video afspilles, for at se denne liste uden at forlade afspilleren.';
 
   @override
   String get keyboardShortcutsSectionApp => 'Overalt';
@@ -2375,15 +2312,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get keyboardShortcutsSectionPlayer => 'Videoafspiller';
 
   @override
-  String get keyboardShortcutsSectionPlayerScope =>
-      'Mens en video er åben, afspilles eller er sat på pause';
+  String get keyboardShortcutsSectionPlayerScope => 'Mens en video er åben, afspilles eller er sat på pause';
 
   @override
   String get keyboardShortcutsSectionReader => 'Bog- og tegneserielæser';
 
   @override
-  String get keyboardShortcutsSectionReaderScope =>
-      'Mens du læser en bog eller tegneserie';
+  String get keyboardShortcutsSectionReaderScope => 'Mens du læser en bog eller tegneserie';
 
   @override
   String get keyNameArrowKeys => 'Piletaster';
@@ -2446,8 +2381,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get shortcutPlayPause => 'Afspil eller sæt på pause';
 
   @override
-  String get shortcutShowControlsOrPlayPause =>
-      'Vis betjeningsknapper, eller afspil/sæt på pause, hvis de vises';
+  String get shortcutShowControlsOrPlayPause => 'Vis betjeningsknapper, eller afspil/sæt på pause, hvis de vises';
 
   @override
   String get shortcutSeekBack => 'Spol tilbage (hold nede for større spring)';
@@ -2483,8 +2417,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get shortcutRecropBlackBars => 'Beskær sorte bjælker igen';
 
   @override
-  String get shortcutLeaveFullscreenOrStop =>
-      'Afslut fuld skærm, eller stop, hvis du ikke er i fuld skærm';
+  String get shortcutLeaveFullscreenOrStop => 'Afslut fuld skærm, eller stop, hvis du ikke er i fuld skærm';
 
   @override
   String get shortcutHideControls => 'Skjul betjeningsknapper';
@@ -2499,8 +2432,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get shortcutPreviousItem => 'Forrige element';
 
   @override
-  String get shortcutSkipSegment =>
-      'Spring intro eller rulletekster over, når muligheden vises';
+  String get shortcutSkipSegment => 'Spring intro eller rulletekster over, når muligheden vises';
 
   @override
   String get shortcutShowShortcuts => 'Vis denne liste';
@@ -2566,8 +2498,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get videoRenderer => 'Videorenderer';
 
   @override
-  String get videoRendererDescription =>
-      'Separat vindue giver de mest flydende bevægelser og sender HDR uændret til skærmen. Prøv en anden indstilling, hvis der opstår problemer med videoen.';
+  String get videoRendererDescription => 'Separat vindue giver de mest flydende bevægelser og sender HDR uændret til skærmen. Prøv en anden indstilling, hvis der opstår problemer med videoen.';
 
   @override
   String get videoRendererNativeWindow => 'Separat vindue (anbefalet)';
@@ -2604,15 +2535,13 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get epubUnavailableOnPlatform =>
-      'EPUB-gengivelse i appen er endnu ikke tilgængelig på denne platform.';
+  String get epubUnavailableOnPlatform => 'EPUB-gengivelse i appen er endnu ikke tilgængelig på denne platform.';
 
   @override
   String get bookReadingUnavailableTitle => 'Bøger kan ikke læses på Apple TV';
 
   @override
-  String get bookReadingUnavailableMessage =>
-      'Åbn den i BooPlayer på en telefon, tablet eller computer for at læse den. Lydbøger kan stadig afspilles her.';
+  String get bookReadingUnavailableMessage => 'Åbn den i BooPlayer på en telefon, tablet eller computer for at læse den. Lydbøger kan stadig afspilles her.';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -2620,8 +2549,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get embeddedRenderingUnavailable =>
-      'Integreret dokumentgengivelse er ikke tilgængelig på denne platform.';
+  String get embeddedRenderingUnavailable => 'Integreret dokumentgengivelse er ikke tilgængelig på denne platform.';
 
   @override
   String get couldNotOpenExternalViewer => 'Kunne ikke åbne ekstern fremviser.';
@@ -2642,12 +2570,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get noBookmarksYet =>
-      'Ingen bogmærker endnu.\nTryk på bogmærkeikonet, mens du læser for at gemme din position.';
+  String get noBookmarksYet => 'Ingen bogmærker endnu.\nTryk på bogmærkeikonet, mens du læser for at gemme din position.';
 
   @override
-  String get noTableOfContentsAvailable =>
-      'Ingen indholdsfortegnelse tilgængelig';
+  String get noTableOfContentsAvailable => 'Ingen indholdsfortegnelse tilgængelig';
 
   @override
   String pageLabel(int number) {
@@ -2749,8 +2675,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get reloadReaderPlatformHint =>
-      'Brug Reload Reader efter skift til et understøttet platformsmål (Android, iOS, macOS).';
+  String get reloadReaderPlatformHint => 'Brug Reload Reader efter skift til et understøttet platformsmål (Android, iOS, macOS).';
 
   @override
   String get openExternally => 'Åbn eksternt';
@@ -2832,8 +2757,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get addedToFavoriteChannels => 'Tilføjet til foretrukne kanaler';
 
   @override
-  String get failedToUpdateFavoriteChannel =>
-      'Det lykkedes ikke at opdatere favoritkanalen';
+  String get failedToUpdateFavoriteChannel => 'Det lykkedes ikke at opdatere favoritkanalen';
 
   @override
   String get unfavoriteChannel => 'Uforetrukken kanal';
@@ -2850,12 +2774,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get noUpcomingSeriesRecording =>
-      'Serieoptagelsen er planlagt, men tv-guiden har ingen kommende afsnit';
+  String get noUpcomingSeriesRecording => 'Serieoptagelsen er planlagt, men tv-guiden har ingen kommende afsnit';
 
   @override
-  String get seriesRecordingSkipsShowing =>
-      'Serieoptagelsen springer denne udsendelse over';
+  String get seriesRecordingSkipsShowing => 'Serieoptagelsen springer denne udsendelse over';
 
   @override
   String get seriesRecordingEpisodesQuestion => 'Hvilke afsnit skal optages?';
@@ -2864,23 +2786,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get seriesRecordingAllEpisodes => 'Alle episoder';
 
   @override
-  String get seriesRecordingAllEpisodesDescription =>
-      'Alle udsendelser, inkl. genudsendelser';
+  String get seriesRecordingAllEpisodesDescription => 'Alle udsendelser, inkl. genudsendelser';
 
   @override
-  String get seriesRecordingNotRecordedEpisodes =>
-      'Afsnit, der ikke allerede er optaget';
+  String get seriesRecordingNotRecordedEpisodes => 'Afsnit, der ikke allerede er optaget';
 
   @override
-  String get seriesRecordingNotRecordedEpisodesDescription =>
-      'Springer afsnit over, der allerede findes i dit bibliotek, og optager hvert afsnit én gang';
+  String get seriesRecordingNotRecordedEpisodesDescription => 'Springer afsnit over, der allerede findes i dit bibliotek, og optager hvert afsnit én gang';
 
   @override
   String get seriesRecordingNewEpisodesOnly => 'Kun nye afsnit';
 
   @override
-  String get seriesRecordingNewEpisodesOnlyDescription =>
-      'Kun førstegangsudsendelser, ingen genudsendelser';
+  String get seriesRecordingNewEpisodesOnlyDescription => 'Kun førstegangsudsendelser, ingen genudsendelser';
 
   @override
   String get seriesRecordingSettings => 'Serieindstillinger';
@@ -2889,8 +2807,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get seriesRecordingUpdated => 'Serieoptagelse opdateret';
 
   @override
-  String get failedToUpdateSeriesRecording =>
-      'Kunne ikke opdatere serieoptagelse';
+  String get failedToUpdateSeriesRecording => 'Kunne ikke opdatere serieoptagelse';
 
   @override
   String get recordCurrentEpisode => 'Optag dette afsnit';
@@ -2923,8 +2840,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get seriesRecordingCancelled => 'Serieoptagelse annulleret';
 
   @override
-  String get unableToCreateSeriesRecording =>
-      'Kunne ikke oprette serieoptagelse';
+  String get unableToCreateSeriesRecording => 'Kunne ikke oprette serieoptagelse';
 
   @override
   String get watch => 'Se';
@@ -2936,8 +2852,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get liveTvWatchFromStart => 'Se fra starten';
 
   @override
-  String get liveTvRecordingFromStartPrompt =>
-      'Dette program bliver optaget, så du kan se det fra begyndelsen.';
+  String get liveTvRecordingFromStartPrompt => 'Dette program bliver optaget, så du kan se det fra begyndelsen.';
 
   @override
   String get close => 'Luk';
@@ -2948,12 +2863,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get playbackStreamLost =>
-      'Afspilningen stoppede og kunne ikke genoptages.';
+  String get playbackStreamLost => 'Afspilningen stoppede og kunne ikke genoptages.';
 
   @override
-  String get playbackVideoUnsupported =>
-      'Denne enhed kan ikke afspille videoformatet. Prøv en ekstern afspiller.';
+  String get playbackVideoUnsupported => 'Denne enhed kan ikke afspille videoformatet. Prøv en ekstern afspiller.';
 
   @override
   String liveReconnecting(int attempt, int total) {
@@ -3010,8 +2923,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get failedToCancelRecording => 'Optagelsen kunne ikke annulleres';
 
   @override
-  String get failedToLoadSeriesRecordings =>
-      'Serieoptagelser kunne ikke indlæses';
+  String get failedToLoadSeriesRecordings => 'Serieoptagelser kunne ikke indlæses';
 
   @override
   String get noSeriesRecordings => 'Ingen serieoptagelser';
@@ -3020,8 +2932,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get cancelSeriesRecording => 'Annuller serieoptagelse';
 
   @override
-  String get cancelSeriesRecordingQuestion =>
-      'Vil du annullere serieoptagelse?';
+  String get cancelSeriesRecordingQuestion => 'Vil du annullere serieoptagelse?';
 
   @override
   String stopRecordingName(String name) {
@@ -3029,8 +2940,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get failedToCancelSeriesRecording =>
-      'Serieoptagelsen kunne ikke annulleres';
+  String get failedToCancelSeriesRecording => 'Serieoptagelsen kunne ikke annulleres';
 
   @override
   String get searchThisLibrary => 'Søg i dette bibliotek...';
@@ -3233,8 +3143,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get savedMediaNoDownloads => 'Intet gemt endnu';
 
   @override
-  String get savedMediaNoDownloadsDetail =>
-      'Downloads, du starter, vises her og kan afspilles uden forbindelse.';
+  String get savedMediaNoDownloadsDetail => 'Downloads, du starter, vises her og kan afspilles uden forbindelse.';
 
   @override
   String get savedMediaNoActiveDownloads => 'Ingen aktive downloads lige nu';
@@ -3298,8 +3207,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get deleteAllDownloads => 'Slet alle downloads';
 
   @override
-  String get deleteAllDownloadsWarning =>
-      'Dette vil fjerne alle downloadede mediefiler og kan ikke fortrydes.';
+  String get deleteAllDownloadsWarning => 'Dette vil fjerne alle downloadede mediefiler og kan ikke fortrydes.';
 
   @override
   String get deleteAll => 'Slet alle';
@@ -3348,8 +3256,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get parentalControls => 'Forældrekontrol';
 
   @override
-  String get contentRatingRestrictions =>
-      'Indholdsklassificeringsbegrænsninger';
+  String get contentRatingRestrictions => 'Indholdsklassificeringsbegrænsninger';
 
   @override
   String get bitRateResolutionBehavior => 'Bitrate, opløsning, adfærd';
@@ -3382,8 +3289,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get administration => 'Administration';
 
   @override
-  String get serverSettingsUsersLibraries =>
-      'Serverindstillinger, brugere, biblioteker';
+  String get serverSettingsUsersLibraries => 'Serverindstillinger, brugere, biblioteker';
 
   @override
   String get customization => 'Tilpasning';
@@ -3398,8 +3304,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get pluginAndRequests => 'Plugin og anmodninger';
 
   @override
-  String get customizeAccountPlaybackInterface =>
-      'Tilpas konto, afspilning og grænsefladeadfærd';
+  String get customizeAccountPlaybackInterface => 'Tilpas konto, afspilning og grænsefladeadfærd';
 
   @override
   String optionsCount(int count) {
@@ -3422,8 +3327,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get showPosterLabels => 'Plakatetiketter';
 
   @override
-  String get showPosterLabelsSubtitle =>
-      'Vis mærkater på plakater, f.eks. 4K eller HDR.';
+  String get showPosterLabelsSubtitle => 'Vis mærkater på plakater, f.eks. 4K eller HDR.';
 
   @override
   String get always => 'Altid';
@@ -3447,22 +3351,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get desktopUiScale => 'Desktop UI-skala';
 
   @override
-  String get scaleFocusedCards =>
-      'Skala fokuserede eller svævende kort og fliser';
+  String get scaleFocusedCards => 'Skala fokuserede eller svævende kort og fliser';
 
   @override
   String get seriesThumbnails => 'Serie miniaturebilleder';
 
   @override
-  String get seriesThumbnailsDescription =>
-      'Kun episoder: brug serieillustrationer, der matcher hver række billedtype';
+  String get seriesThumbnailsDescription => 'Kun episoder: brug serieillustrationer, der matcher hver række billedtype';
 
   @override
   String get homeRowInfoOverlay => 'Hjem Række Info Overlay';
 
   @override
-  String get showTitleMetadataOnHomeRows =>
-      'Vis titel og metadata, når du gennemser hjemmerækker';
+  String get showTitleMetadataOnHomeRows => 'Vis titel og metadata, når du gennemser hjemmerækker';
 
   @override
   String get clockDisplay => 'Ur Display';
@@ -3477,19 +3378,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get seasonalEffects => 'Sæsoneffekter';
 
   @override
-  String get seasonalEffectsDescription =>
-      'Visuelle effekter og sæsonbestemte dekorationer';
+  String get seasonalEffectsDescription => 'Visuelle effekter og sæsonbestemte dekorationer';
 
   @override
   String get loadingAnimation => 'Indlæsningsanimation';
 
   @override
-  String get loadingAnimationDescription =>
-      'Tilpas de indlæsningsanimationer, der bruges i hele BooPlayer';
+  String get loadingAnimationDescription => 'Tilpas de indlæsningsanimationer, der bruges i hele BooPlayer';
 
   @override
-  String get loadingAnimationConfiguration =>
-      'Konfiguration af indlæsningsanimation';
+  String get loadingAnimationConfiguration => 'Konfiguration af indlæsningsanimation';
 
   @override
   String get loadingAnimationImage => 'Billede';
@@ -3621,19 +3519,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get seasonalFollower => 'Fokusfølger';
 
   @override
-  String get seasonalFollowerDescription =>
-      'En højtidsfigur, f.eks. halloweens planchette, følger det, du vælger på Hjem';
+  String get seasonalFollowerDescription => 'En højtidsfigur, f.eks. halloweens planchette, følger det, du vælger på Hjem';
 
   @override
-  String get seasonalFollowerPointerDescription =>
-      'En højtidsfigur, som f.eks. halloweens planchette, erstatter musemarkøren på Hjem';
+  String get seasonalFollowerPointerDescription => 'En højtidsfigur, som f.eks. halloweens planchette, erstatter musemarkøren på Hjem';
 
   @override
   String get seasonalRow => 'Sæsonrække';
 
   @override
-  String get seasonalRowDescription =>
-      'Vis en række med højtidsfilm fra dit bibliotek, med forslag fra Seerr, når de er tilgængelige.';
+  String get seasonalRowDescription => 'Vis en række med højtidsfilm fra dit bibliotek, med forslag fra Seerr, når de er tilgængelige.';
 
   @override
   String get seasonalRowSubtitle => 'Sæsonaktuelt';
@@ -3657,15 +3552,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get seasonalRowHolidays => 'Højtider';
 
   @override
-  String get seasonalRowHolidaysHint =>
-      'Fjern markeringen ved en højtid for at skjule dens række.';
+  String get seasonalRowHolidaysHint => 'Fjern markeringen ved en højtid for at skjule dens række.';
 
   @override
   String get seasonalRowAllYear => 'Vis hele året';
 
   @override
-  String get seasonalRowAllYearDescription =>
-      'Vis også en højtidsrække uden for højtidsdatoerne, med en ny valgt højtid hver dag.';
+  String get seasonalRowAllYearDescription => 'Vis også en højtidsrække uden for højtidsdatoerne, med en ny valgt højtid hver dag.';
 
   @override
   String get holidayNewYear => 'Nytår';
@@ -3709,15 +3602,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get themeMusicOnHomeRows => 'Temamusik på Home Rows';
 
   @override
-  String get playWhenBrowsingHomeScreen =>
-      'Spil, når du browser på startskærmen';
+  String get playWhenBrowsingHomeScreen => 'Spil, når du browser på startskærmen';
 
   @override
   String get loopThemeMusic => 'Gentag temamusik';
 
   @override
-  String get loopThemeMusicSubtitle =>
-      'Gentag nummeret i stedet for at afspille det én gang';
+  String get loopThemeMusicSubtitle => 'Gentag nummeret i stedet for at afspille det én gang';
 
   @override
   String get detailsBackgroundBlur => 'Detaljer Baggrundssløring';
@@ -3746,8 +3637,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsScrollWheelAction => 'Scrollhjul';
 
   @override
-  String get settingsScrollWheelActionDescription =>
-      'Vælg hvad der sker når der scrolles på musens hjul.';
+  String get settingsScrollWheelActionDescription => 'Vælg hvad der sker når der scrolles på musens hjul.';
 
   @override
   String get scrollWheelActionOff => 'Fra';
@@ -3771,8 +3661,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get cropBlackBars => 'Beskær sorte bjælker';
 
   @override
-  String get settingsCropBlackBarsDescription =>
-      'Registrer indkodede letterbox-bjælker, når afspilningen starter, beskær dem, og fyld derefter skærmen. Beskær igen fra afspillerens zoomknap.';
+  String get settingsCropBlackBarsDescription => 'Registrer indkodede letterbox-bjælker, når afspilningen starter, beskær dem, og fyld derefter skærmen. Beskær igen fra afspillerens zoomknap.';
 
   @override
   String get cropBlackBarsRecropInterval => 'Beskæringsinterval';
@@ -3784,8 +3673,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get cropBlackBarsEverySecond => 'Hvert sekund';
 
   @override
-  String get settingsCropBlackBarsIntervalDescription =>
-      'Følg ændringer i billedformatet under afspilning.';
+  String get settingsCropBlackBarsIntervalDescription => 'Følg ændringer i billedformatet under afspilning.';
 
   @override
   String get playerRecroppingBlackBars => 'Beskærer sorte bjælker igen';
@@ -3797,8 +3685,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get playerNoBlackBarsFound => 'Ingen sorte bjælker fundet';
 
   @override
-  String get playerBlackBarsNotDetected =>
-      'Kunne ikke registrere sorte bjælker. Prøv igen i en lysere scene';
+  String get playerBlackBarsNotDetected => 'Kunne ikke registrere sorte bjælker. Prøv igen i en lysere scene';
 
   @override
   String get stretch => 'Strække';
@@ -3825,8 +3712,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get trickPlay => 'Trickspil';
 
   @override
-  String get showPreviewThumbnailsWhenSeeking =>
-      'Vis forhåndsvisningsminiaturer, når du søger';
+  String get showPreviewThumbnailsWhenSeeking => 'Vis forhåndsvisningsminiaturer, når du søger';
 
   @override
   String get trickplayDisplayStyleSingle => 'Enkelt miniaturebillede';
@@ -3838,8 +3724,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get trickplayModeFull => 'Fuld skærm';
 
   @override
-  String get trickplaySettingsPreviewHint =>
-      'Træk skyderen for at forhåndsvise spoling';
+  String get trickplaySettingsPreviewHint => 'Træk skyderen for at forhåndsvise spoling';
 
   @override
   String get trickplayPreviewScale => 'Størrelse på forhåndsvisning';
@@ -3851,57 +3736,49 @@ class AppLocalizationsDa extends AppLocalizations {
   String get trickplayFollowScrubPosition => 'Følg spoleposition';
 
   @override
-  String get trickplayFollowScrubPositionSubtitle =>
-      'Forhåndsvisningen glider langs tidslinjen, mens du spoler, i stedet for at forblive centreret';
+  String get trickplayFollowScrubPositionSubtitle => 'Forhåndsvisningen glider langs tidslinjen, mens du spoler, i stedet for at forblive centreret';
 
   @override
   String get trickplayPauseWhileScrubbing => 'Sæt på pause under spoling';
 
   @override
-  String get trickplayPauseWhileScrubbingSubtitle =>
-      'Afspilningen sættes på pause, mens du spoler, og fortsætter, når du trykker på Afspil. Slå dette fra for at fortsætte afspilningen og hoppe direkte til det nye tidspunkt';
+  String get trickplayPauseWhileScrubbingSubtitle => 'Afspilningen sættes på pause, mens du spoler, og fortsætter, når du trykker på Afspil. Slå dette fra for at fortsætte afspilningen og hoppe direkte til det nye tidspunkt';
 
   @override
   String get showDescriptionOnPause => 'Vis beskrivelse på pause';
 
   @override
-  String get dimVideoShowOverview =>
-      'Dæmp video, og vis oversigtstekst, mens den er sat på pause';
+  String get dimVideoShowOverview => 'Dæmp video, og vis oversigtstekst, mens den er sat på pause';
 
   @override
   String get showChapterMarkers => 'Kapitelmærker';
 
   @override
-  String get showChapterMarkersDescription =>
-      'Markér, hvor hvert kapitel starter på søgelinjen';
+  String get showChapterMarkersDescription => 'Markér, hvor hvert kapitel starter på søgelinjen';
 
   @override
   String get osdLockButton => 'OSD-låseknap';
 
   @override
-  String get osdLockButtonDescription =>
-      'Vis en låseknap, der blokerer berøringsinput, indtil der trykkes længe';
+  String get osdLockButtonDescription => 'Vis en låseknap, der blokerer berøringsinput, indtil der trykkes længe';
 
   @override
   String get playerSwipeGestures => 'Stryg for lydstyrke og lysstyrke';
 
   @override
-  String get playerSwipeGesturesDescription =>
-      'Stryg op eller ned på afspilleren for at ændre lysstyrke til venstre og lydstyrke til højre';
+  String get playerSwipeGesturesDescription => 'Stryg op eller ned på afspilleren for at ændre lysstyrke til venstre og lydstyrke til højre';
 
   @override
   String get playerSwipeSeek => 'Stryg for at spole';
 
   @override
-  String get playerSwipeSeekDescription =>
-      'Stryg til venstre eller højre på afspilleren for at spole tilbage eller frem, mens betjeningsknapperne er skjult';
+  String get playerSwipeSeekDescription => 'Stryg til venstre eller højre på afspilleren for at spole tilbage eller frem, mens betjeningsknapperne er skjult';
 
   @override
   String get invertGestureIndicators => 'Omvendte gestusindikatorer';
 
   @override
-  String get invertGestureIndicatorsDescription =>
-      'Vis indikatorer for lysstyrke og lydstyrke på samme eller modsatte side af skærmen i forhold til strygebevægelsen';
+  String get invertGestureIndicatorsDescription => 'Vis indikatorer for lysstyrke og lydstyrke på samme eller modsatte side af skærmen i forhold til strygebevægelsen';
 
   @override
   String get gestureIndicatorSame => 'Samme';
@@ -3916,30 +3793,25 @@ class AppLocalizationsDa extends AppLocalizations {
   String get osdButtonsDescription => 'Vælg, hvilke knapper afspilleren viser';
 
   @override
-  String get osdButtonsSectionDescription =>
-      'Afspilningsknapper vises altid. Alt nedenfor bestemmer du selv, og hver enhedstype har sin egen liste.';
+  String get osdButtonsSectionDescription => 'Afspilningsknapper vises altid. Alt nedenfor bestemmer du selv, og hver enhedstype har sin egen liste.';
 
   @override
   String get detailButtons => 'Handlingsknapper';
 
   @override
-  String get detailButtonsDescription =>
-      'Vælg, hvilke knapper detaljeskærmen viser';
+  String get detailButtonsDescription => 'Vælg, hvilke knapper detaljeskærmen viser';
 
   @override
-  String get detailButtonsSectionDescription =>
-      'Afspil er altid først, og de låste knapper vises altid. Alt andet bestemmer du selv, og hver enhedstype har sin egen liste.';
+  String get detailButtonsSectionDescription => 'Afspil er altid først, og de låste knapper vises altid. Alt andet bestemmer du selv, og hver enhedstype har sin egen liste.';
 
   @override
   String get actionButtonsOnScreen => 'Handlingsknapper på skærmen';
 
   @override
-  String get actionButtonsOnScreenDescription =>
-      'Tilpas, hvor mange handlingsknapper der vises, før resten samles i menuen Flere handlinger.';
+  String get actionButtonsOnScreenDescription => 'Tilpas, hvor mange handlingsknapper der vises, før resten samles i menuen Flere handlinger.';
 
   @override
-  String get actionButtonsOnScreenCappedDescription =>
-      'Stage viser højst 5 knapper, Quick Look 6 og Frost 5 eller 6 afhængigt af skærmen. Resten ligger under Mere.';
+  String get actionButtonsOnScreenCappedDescription => 'Stage viser højst 5 knapper, Quick Look 6 og Frost 5 eller 6 afhængigt af skærmen. Resten ligger under Mere.';
 
   @override
   String get actionButtonsOnScreenAuto => 'Automatisk (temastandard)';
@@ -3954,12 +3826,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get detailMetadata => 'Metadatarække';
 
   @override
-  String get detailMetadataDescription =>
-      'Vælg, hvilke metadata detaljeskærmen viser, og i hvilken rækkefølge';
+  String get detailMetadataDescription => 'Vælg, hvilke metadata detaljeskærmen viser, og i hvilken rækkefølge';
 
   @override
-  String get detailMetadataSectionDescription =>
-      'Slå metadataelementer til eller fra, og bestem rækkefølgen på detaljeskærmen. Hver enhedstype har sin egen liste.';
+  String get detailMetadataSectionDescription => 'Slå metadataelementer til eller fra, og bestem rækkefølgen på detaljeskærmen. Hver enhedstype har sin egen liste.';
 
   @override
   String get detailMetadataYear => 'Udgivelsesår';
@@ -3974,8 +3844,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get detailMetadataStatus => 'Seriestatus';
 
   @override
-  String get detailMetadataStatusSubtitle =>
-      'Viser, om serien fortsætter, er afsluttet eller vender tilbage';
+  String get detailMetadataStatusSubtitle => 'Viser, om serien fortsætter, er afsluttet eller vender tilbage';
 
   @override
   String get detailMetadataGenres => 'Genrer';
@@ -3984,26 +3853,22 @@ class AppLocalizationsDa extends AppLocalizations {
   String get detailMetadataSeerrAvailability => 'Seerr-tilgængelighed';
 
   @override
-  String get detailMetadataSeerrAvailabilitySubtitle =>
-      'Viser status for anmodninger og tilgængelighed fra Seerr';
+  String get detailMetadataSeerrAvailabilitySubtitle => 'Viser status for anmodninger og tilgængelighed fra Seerr';
 
   @override
   String get detailMetadataUpcomingEpisodeDate => 'Kommende afsnit';
 
   @override
-  String get detailMetadataUpcomingEpisodeDateSubtitle =>
-      'Bruger Sonarr og TMDB til at vise kommende udgivelsesdatoer';
+  String get detailMetadataUpcomingEpisodeDateSubtitle => 'Bruger Sonarr og TMDB til at vise kommende udgivelsesdatoer';
 
   @override
   String get detailSections => 'Sektioner';
 
   @override
-  String get detailSectionsDescription =>
-      'Vælg, hvilke dele af detaljeskærmen der skal vises';
+  String get detailSectionsDescription => 'Vælg, hvilke dele af detaljeskærmen der skal vises';
 
   @override
-  String get detailSectionsScreenDescription =>
-      'Kun de sektioner, som den aktuelle stil for detaljeskærmen kan vise, er med på listen. Hvis du skjuler en, skjules den i alle stile, der har den.';
+  String get detailSectionsScreenDescription => 'Kun de sektioner, som den aktuelle stil for detaljeskærmen kan vise, er med på listen. Hvis du skjuler en, skjules den i alle stile, der har den.';
 
   @override
   String get detailSectionGroupHeader => 'Sidehoved';
@@ -4024,8 +3889,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get detailSectionLogo => 'Logo';
 
   @override
-  String get detailSectionLogoSubtitle =>
-      'Viser titlen som tekst, når den er slået fra';
+  String get detailSectionLogoSubtitle => 'Viser titlen som tekst, når den er slået fra';
 
   @override
   String get detailSectionTagline => 'Tagline';
@@ -4067,8 +3931,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get detailSectionMoreLikeThis => 'Mere som dette';
 
   @override
-  String get detailSectionMoreLikeThisSubtitle =>
-      'Også lignende album og kunstnere';
+  String get detailSectionMoreLikeThisSubtitle => 'Også lignende album og kunstnere';
 
   @override
   String get detailSectionMoreEpisodes => 'Flere afsnit';
@@ -4080,8 +3943,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get detailSectionMediaInfo => 'Medieinfo';
 
   @override
-  String get detailSectionMediaInfoSubtitle =>
-      'Fil, streams og tjek af direkte afspilning';
+  String get detailSectionMediaInfoSubtitle => 'Fil, streams og tjek af direkte afspilning';
 
   @override
   String get detailSectionSeerrGenresTags => 'Genrer og tags';
@@ -4126,8 +3988,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get detailSectionPersonLinksSubtitle => 'IMDb, TMDB og sociale medier';
 
   @override
-  String get detailSectionMinimalistFallbackSubtitle =>
-      'Vises på sider, som Minimalist overlader til Spotlight';
+  String get detailSectionMinimalistFallbackSubtitle => 'Vises på sider, som Minimalist overlader til Spotlight';
 
   @override
   String get detailSectionGuestAppearances => 'Gæsteoptrædener';
@@ -4198,8 +4059,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get upcomingCalendars => 'Kommende kalendere';
 
   @override
-  String get upcomingCalendarsDescription =>
-      'Vælg, hvad Radarr- og Sonarr-rækkerne skal vise.';
+  String get upcomingCalendarsDescription => 'Vælg, hvad Radarr- og Sonarr-rækkerne skal vise.';
 
   @override
   String get radarrCalendarShowCinema => 'Vis kommende biografpremierer';
@@ -4214,19 +4074,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get calendarShowReleaseDate => 'Vis udgivelsesdato på Hjem';
 
   @override
-  String get radarrCalendarHideDownloaded =>
-      'Skjul film, der allerede er på serveren';
+  String get radarrCalendarHideDownloaded => 'Skjul film, der allerede er på serveren';
 
   @override
   String get sonarrCalendarShowEpisodeInfo => 'Vis afsnitsoplysninger';
 
   @override
-  String get sonarrCalendarHideDownloaded =>
-      'Skjul afsnit, der allerede er på serveren';
+  String get sonarrCalendarHideDownloaded => 'Skjul afsnit, der allerede er på serveren';
 
   @override
-  String get mergeRadarrSonarrCalendars =>
-      'Slå Sonarr- og Radarr-kalendere sammen';
+  String get mergeRadarrSonarrCalendars => 'Slå Sonarr- og Radarr-kalendere sammen';
 
   @override
   String get moveUp => 'Flyt op';
@@ -4235,12 +4092,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get moveDown => 'Flyt ned';
 
   @override
-  String get buttonOrderHint =>
-      'Brug pilene til at ændre rækkefølgen. På en fjernbetjening flytter venstre og højre den markerede knap. Slår du én fra, flyttes den ned under resten.';
+  String get buttonOrderHint => 'Brug pilene til at ændre rækkefølgen. På en fjernbetjening flytter venstre og højre den markerede knap. Slår du én fra, flyttes den ned under resten.';
 
   @override
-  String get buttonShownInSyncPlayGroup =>
-      'Vises kun, når du er med i en gruppevisning';
+  String get buttonShownInSyncPlayGroup => 'Vises kun, når du er med i en gruppevisning';
 
   @override
   String get orientationLock => 'Retningslås';
@@ -4264,15 +4119,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get preferDefaultAudioTrack => 'Foretræk standardlydspor';
 
   @override
-  String get preferFileDefaultAudioTrackDescription =>
-      'Vælg det spor, filen markerer som standard, før der matches sprog.';
+  String get preferFileDefaultAudioTrackDescription => 'Vælg det spor, filen markerer som standard, før der matches sprog.';
 
   @override
   String get preferAudioDescription => 'Foretræk synstolkningsspor';
 
   @override
-  String get preferAudioDescriptionDescription =>
-      'Foretræk synstolkningsspor frem for normale spor.';
+  String get preferAudioDescriptionDescription => 'Foretræk synstolkningsspor frem for normale spor.';
 
   @override
   String get autoServerDefault => 'Auto (serverstandard)';
@@ -4341,26 +4194,22 @@ class AppLocalizationsDa extends AppLocalizations {
   String get trueHdSupport => 'TrueHD-understøttelse';
 
   @override
-  String get enableDtsPassthrough =>
-      'Bitstream DTS-lyd kun til AVR; kræver modtagerunderstøttelse og DTS-kildespor';
+  String get enableDtsPassthrough => 'Bitstream DTS-lyd kun til AVR; kræver modtagerunderstøttelse og DTS-kildespor';
 
   @override
   String get settingsAudioFallbackCodec => 'Reservecodec for lyd';
 
   @override
-  String get settingsAudioFallbackCodecDescription =>
-      'Vælg det format, flerkanalslyd skal transkodes til, når kildestrømmen hverken kan afspilles direkte eller sendes igennem.';
+  String get settingsAudioFallbackCodecDescription => 'Vælg det format, flerkanalslyd skal transkodes til, når kildestrømmen hverken kan afspilles direkte eller sendes igennem.';
 
   @override
   String get transcodeAudioCodecs => 'Lydcodecs til transkodning';
 
   @override
-  String get transcodeAudioCodecsDescription =>
-      'Serveren konverterer lyd i disse formater i stedet for at sende den uændret.';
+  String get transcodeAudioCodecsDescription => 'Serveren konverterer lyd i disse formater i stedet for at sende den uændret.';
 
   @override
-  String get settingsAudioFallbackCodecAuto =>
-      'Registrér automatisk\n(anbefales)';
+  String get settingsAudioFallbackCodecAuto => 'Registrér automatisk\n(anbefales)';
 
   @override
   String get settingsAudioFallbackCodecAac => 'AAC\n(standard)';
@@ -4384,12 +4233,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsMaxAudioChannels => 'Maks. antal lydkanaler';
 
   @override
-  String get settingsMaxAudioChannelsDescription =>
-      'Angiv det maksimale antal kanaler i dit lydanlæg. Flerkanalsstrømme, der overskrider denne grænse, bliver downmixet eller transkodet.';
+  String get settingsMaxAudioChannelsDescription => 'Angiv det maksimale antal kanaler i dit lydanlæg. Flerkanalsstrømme, der overskrider denne grænse, bliver downmixet eller transkodet.';
 
   @override
-  String get settingsMaxAudioChannelsAuto =>
-      'Registrér automatisk\n(hardwarestandard)';
+  String get settingsMaxAudioChannelsAuto => 'Registrér automatisk\n(hardwarestandard)';
 
   @override
   String get settingsMaxAudioChannelsMono => '1.0 Mono';
@@ -4422,8 +4269,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsAudioCodecPassthrough => 'Codec-passthrough';
 
   @override
-  String get settingsAudioCodecPassthroughDescription =>
-      'Aktiver kun formater, som din AVR eller HDMI-vask understøtter.';
+  String get settingsAudioCodecPassthroughDescription => 'Aktiver kun formater, som din AVR eller HDMI-vask understøtter.';
 
   @override
   String get settingsAudioEac3Passthrough => 'EAC3-passthrough';
@@ -4438,98 +4284,79 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsAudioPassthroughMode => 'Gennemløb';
 
   @override
-  String get settingsAudioPassthroughModeDescription =>
-      'Hvordan komprimeret surroundlyd sendes til dit tv eller din receiver.';
+  String get settingsAudioPassthroughModeDescription => 'Hvordan komprimeret surroundlyd sendes til dit tv eller din receiver.';
 
   @override
   String get settingsAudioDelayDecoded => 'Lydforsinkelse (afkodet)';
 
   @override
-  String get settingsAudioDelayDecodedDescription =>
-      'Bruges på alle videoer, når denne enhed afkoder lyden. Negativ værdi afspiller lyden tidligere.';
+  String get settingsAudioDelayDecodedDescription => 'Bruges på alle videoer, når denne enhed afkoder lyden. Negativ værdi afspiller lyden tidligere.';
 
   @override
   String get settingsAudioDelayPassthrough => 'Lydforsinkelse (passthrough)';
 
   @override
-  String get settingsAudioDelayPassthroughDescription =>
-      'Bruges på alle videoer, når lyden sendes som passthrough til dit tv eller din receiver. Negativ værdi afspiller lyden tidligere.';
+  String get settingsAudioDelayPassthroughDescription => 'Bruges på alle videoer, når lyden sendes som passthrough til dit tv eller din receiver. Negativ værdi afspiller lyden tidligere.';
 
   @override
-  String get settingsAudioPassthroughModeDisabled =>
-      'Deaktiveret (afkod altid på denne enhed)';
+  String get settingsAudioPassthroughModeDisabled => 'Deaktiveret (afkod altid på denne enhed)';
 
   @override
-  String get settingsAudioPassthroughModeAuto =>
-      'Automatisk (følg enhedens registrerede understøttelse)';
+  String get settingsAudioPassthroughModeAuto => 'Automatisk (følg enhedens registrerede understøttelse)';
 
   @override
-  String get settingsAudioPassthroughModeManual =>
-      'Manuel (vælg formater nedenfor)';
+  String get settingsAudioPassthroughModeManual => 'Manuel (vælg formater nedenfor)';
 
   @override
-  String get settingsAudioPassthroughSystemNote =>
-      'Din Apple-enhed bestemmer selv, hvilken lyd der når uændret frem til din receiver. DTS og TrueHD afkodes altid på enheden først.';
+  String get settingsAudioPassthroughSystemNote => 'Din Apple-enhed bestemmer selv, hvilken lyd der når uændret frem til din receiver. DTS og TrueHD afkodes altid på enheden først.';
 
   @override
   String get settingsAudioPassthroughOutput => 'Passthrough-output';
 
   @override
-  String get settingsAudioPassthroughOutputDescription =>
-      'Afgør, hvad der pakker bitstreams til HDMI-forbindelsen. Prøv appens pakker, hvis passthrough er uden lyd eller ustabil på denne enhed.';
+  String get settingsAudioPassthroughOutputDescription => 'Afgør, hvad der pakker bitstreams til HDMI-forbindelsen. Prøv appens pakker, hvis passthrough er uden lyd eller ustabil på denne enhed.';
 
   @override
-  String get settingsAudioPassthroughOutputPlatform =>
-      'Automatisk, systemets pakker (AudioTrack RAW)';
+  String get settingsAudioPassthroughOutputPlatform => 'Automatisk, systemets pakker (AudioTrack RAW)';
 
   @override
-  String get settingsAudioPassthroughOutputIec =>
-      'Appens pakker (AudioTrack IEC)';
+  String get settingsAudioPassthroughOutputIec => 'Appens pakker (AudioTrack IEC)';
 
   @override
   String get settingsAudioPassthroughOutputIecLabel => 'App (IEC)';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHd =>
-      'Appens pakker kun til TrueHD';
+  String get settingsAudioPassthroughOutputIecTrueHd => 'Appens pakker kun til TrueHD';
 
   @override
   String get settingsAudioPassthroughOutputIecTrueHdLabel => 'App (kun TrueHD)';
 
   @override
-  String get settingsAudioPassthroughOutputPlatformHint =>
-      'Virker med de fleste tv\'er og receivere. Start her.';
+  String get settingsAudioPassthroughOutputPlatformHint => 'Virker med de fleste tv\'er og receivere. Start her.';
 
   @override
-  String get settingsAudioPassthroughOutputIecHint =>
-      'Prøv denne, hvis passthrough er uden lyd eller ustabil med Automatisk.';
+  String get settingsAudioPassthroughOutputIecHint => 'Prøv denne, hvis passthrough er uden lyd eller ustabil med Automatisk.';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdHint =>
-      'Prøv denne, hvis TrueHD afspilles uden Atmos med Automatisk, men andre formater ikke vil starte med appens pakker.';
+  String get settingsAudioPassthroughOutputIecTrueHdHint => 'Prøv denne, hvis TrueHD afspilles uden Atmos med Automatisk, men andre formater ikke vil starte med appens pakker.';
 
   @override
   String get settingsAudioPassthroughFallback => 'Afkod passthrough uden lyd';
 
   @override
-  String get settingsAudioPassthroughFallbackDescription =>
-      'Hvis outputtet ikke kan afspille et passthrough-spor og forbliver uden lyd, afkodes det på denne enhed i stedet.';
+  String get settingsAudioPassthroughFallbackDescription => 'Hvis outputtet ikke kan afspille et passthrough-spor og forbliver uden lyd, afkodes det på denne enhed i stedet.';
 
   @override
-  String get settingsDownmixToStereoDescription =>
-      'Miks al afkodet lyd ned til to kanaler.';
+  String get settingsDownmixToStereoDescription => 'Miks al afkodet lyd ned til to kanaler.';
 
   @override
-  String get settingsAudioEac3IncludesAtmos =>
-      'Send E-AC-3 som bitstream, inklusive Dolby Atmos (JOC).';
+  String get settingsAudioEac3IncludesAtmos => 'Send E-AC-3 som bitstream, inklusive Dolby Atmos (JOC).';
 
   @override
-  String get settingsAudioDtsHdIncludesDtsX =>
-      'Send DTS-HD som bitstream, inklusive DTS:X.';
+  String get settingsAudioDtsHdIncludesDtsX => 'Send DTS-HD som bitstream, inklusive DTS:X.';
 
   @override
-  String get settingsAudioTrueHdIncludesAtmos =>
-      'Send TrueHD som bitstream, inklusive Dolby Atmos.';
+  String get settingsAudioTrueHdIncludesAtmos => 'Send TrueHD som bitstream, inklusive Dolby Atmos.';
 
   @override
   String get settingsAudioTrueHdPassthrough => 'TrueHD-passthrough';
@@ -4538,8 +4365,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsDetectedAudioCapabilities => 'Detekteret lydkapacitet';
 
   @override
-  String get settingsDetectedAudioCapabilitiesUnavailable =>
-      'Der er endnu ikke et øjebliksbillede af runtime-kapacitet tilgængelig.';
+  String get settingsDetectedAudioCapabilitiesUnavailable => 'Der er endnu ikke et øjebliksbillede af runtime-kapacitet tilgængelig.';
 
   @override
   String get settingsAudioRouteLabel => 'Rute';
@@ -4589,22 +4415,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get enableCustomMpvConf => 'Aktiver Custom mpv.conf';
 
   @override
-  String get applyMpvConfBeforePlayback =>
-      'Anvend en brugerspecificeret mpv.conf før afspilning starter';
+  String get applyMpvConfBeforePlayback => 'Anvend en brugerspecificeret mpv.conf før afspilning starter';
 
   @override
   String get unsafeAdvancedMpvOptions => 'Usikre avancerede mpv-indstillinger';
 
   @override
-  String get unsafeMpvOptionsDescription =>
-      'Tillad et bredere sæt af mpv-indstillinger. Kan bryde afspilningsadfærd.';
+  String get unsafeMpvOptionsDescription => 'Tillad et bredere sæt af mpv-indstillinger. Kan bryde afspilningsadfærd.';
 
   @override
   String get hardwareDecoding => 'Hardware afkodning';
 
   @override
-  String get hardwareDecodingSubtitle =>
-      'Kan forbedre ydeevnen, men kan forårsage afspilningsproblemer på nogle enheder.';
+  String get hardwareDecodingSubtitle => 'Kan forbedre ydeevnen, men kan forårsage afspilningsproblemer på nogle enheder.';
 
   @override
   String get nextUpAndQueuing => 'Næste op & i kø';
@@ -4671,8 +4494,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get customMpvConfPath => 'Brugerdefineret mpv.conf-sti';
 
   @override
-  String get notSetMpvConf =>
-      'Ikke indstillet. BooPlayer vil prøve en standard mpv.conf i app/data-mapper.';
+  String get notSetMpvConf => 'Ikke indstillet. BooPlayer vil prøve en standard mpv.conf i app/data-mapper.';
 
   @override
   String get selectMpvConf => 'Vælg mpv.conf';
@@ -4681,8 +4503,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get pathToMpvConf => '/sti/til/mpv.conf';
 
   @override
-  String get subtitleStyleDescription =>
-      'Stilindstillinger (størrelse, farve, offset) gælder for tekstbaserede undertekster (SRT, VTT, TTML). ASS/SSA-undertekster bruger deres egen indlejrede stil, medmindre \"ASS/SSA Direct Play\" er slået fra. Bitmap-undertekster (PGS, DVB, VobSub) kan ikke ændres.';
+  String get subtitleStyleDescription => 'Stilindstillinger (størrelse, farve, offset) gælder for tekstbaserede undertekster (SRT, VTT, TTML). ASS/SSA-undertekster bruger deres egen indlejrede stil, medmindre \"ASS/SSA Direct Play\" er slået fra. Bitmap-undertekster (PGS, DVB, VobSub) kan ikke ændres.';
 
   @override
   String get defaultSubtitleLanguage => 'Standardsprog for undertekster';
@@ -4691,16 +4512,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get subtitleDownloadLanguages => 'Sprog til download af undertekster';
 
   @override
-  String get subtitleDownloadLanguagesDescription =>
-      'Sprog, der søges efter ved download af undertekster, op til 5. Auto søger efter ét sprog valgt ud fra dit standardsprog for undertekster eller videoen.';
+  String get subtitleDownloadLanguagesDescription => 'Sprog, der søges efter ved download af undertekster, op til 5. Auto søger efter ét sprog valgt ud fra dit standardsprog for undertekster eller videoen.';
 
   @override
-  String get preferredSecondarySubtitleLanguage =>
-      'Foretrukket sekundært undertekstsprog';
+  String get preferredSecondarySubtitleLanguage => 'Foretrukket sekundært undertekstsprog';
 
   @override
-  String get secondarySubtitlesEnabledSubtitle =>
-      'Vis et ekstra undertekstspor samtidig. Undertekstmenuen spørger derefter først, om du vil vælge det primære eller sekundære spor';
+  String get secondarySubtitlesEnabledSubtitle => 'Vis et ekstra undertekstspor samtidig. Undertekstmenuen spørger derefter først, om du vil vælge det primære eller sekundære spor';
 
   @override
   String get defaultToNoSubtitles => 'Standard til Ingen undertekster';
@@ -4746,8 +4564,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get subtitleCustomization => 'Tilpasning af undertekster';
 
   @override
-  String get subtitleCustomizationDescription =>
-      'Tilpas undertekstens udseende';
+  String get subtitleCustomizationDescription => 'Tilpas undertekstens udseende';
 
   @override
   String get subtitleMode => 'Underteksttilstand';
@@ -4765,24 +4582,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get subtitleModeForced => 'Tvungen';
 
   @override
-  String get subtitleModeFlaggedDescription =>
-      'Afspiller spor, der i mediefilens metadata er markeret som \"default\" eller \"forced\".';
+  String get subtitleModeFlaggedDescription => 'Afspiller spor, der i mediefilens metadata er markeret som \"default\" eller \"forced\".';
 
   @override
-  String get subtitleModeAlwaysDescription =>
-      'Indlæser og viser automatisk undertekster, hver gang en video starter.';
+  String get subtitleModeAlwaysDescription => 'Indlæser og viser automatisk undertekster, hver gang en video starter.';
 
   @override
-  String get subtitleModeForeignDescription =>
-      'Slår automatisk undertekster til, hvis standardlydsporet er på et fremmedsprog.';
+  String get subtitleModeForeignDescription => 'Slår automatisk undertekster til, hvis standardlydsporet er på et fremmedsprog.';
 
   @override
-  String get subtitleModeForcedDescription =>
-      'Indlæser kun undertekster, der udtrykkeligt er mærket med det tvungne metadataflag.';
+  String get subtitleModeForcedDescription => 'Indlæser kun undertekster, der udtrykkeligt er mærket med det tvungne metadataflag.';
 
   @override
-  String get subtitleModeNoneDescription =>
-      'Deaktiverer automatisk indlæsning af undertekster fuldstændigt.';
+  String get subtitleModeNoneDescription => 'Deaktiverer automatisk indlæsning af undertekster fuldstændigt.';
 
   @override
   String get fallbackSubtitleLanguage => 'Reservesprog for undertekster';
@@ -4791,8 +4603,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get subtitleStream => 'Undertekststrøm';
 
   @override
-  String get subtitlePreviewText =>
-      'Den hurtige brune ræv hopper over den dovne hund';
+  String get subtitlePreviewText => 'Den hurtige brune ræv hopper over den dovne hund';
 
   @override
   String get verticalOffset => 'Lodret offset';
@@ -4889,8 +4700,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get resetGlobalProfileDescription =>
-      'Dette sletter alle gemte profiler fra serveren og nulstiller alle synkroniserede indstillinger på denne enhed til standardværdierne.';
+  String get resetGlobalProfileDescription => 'Dette sletter alle gemte profiler fra serveren og nulstiller alle synkroniserede indstillinger på denne enhed til standardværdierne.';
 
   @override
   String profileReset(String profile) {
@@ -4901,8 +4711,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get resetRatingsTitle => 'Nulstil bedømmelser?';
 
   @override
-  String get resetRatingsDescription =>
-      'Dette nulstiller alle indstillinger for bedømmelser til standardværdierne, herunder hvilke kilder der vises og deres rækkefølge.';
+  String get resetRatingsDescription => 'Dette nulstiller alle indstillinger for bedømmelser til standardværdierne, herunder hvilke kilder der vises og deres rækkefølge.';
 
   @override
   String get ratingsReset => 'Bedømmelser er nulstillet til standardværdierne.';
@@ -4916,8 +4725,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get profileSyncHidden => 'Profilsynkronisering skjult';
 
   @override
-  String get enablePluginSyncDescription =>
-      'Aktiver Server Plugin Sync i Plugin-indstillinger for at vise profilkontrolelementer her.';
+  String get enablePluginSyncDescription => 'Aktiver Server Plugin Sync i Plugin-indstillinger for at vise profilkontrolelementer her.';
 
   @override
   String get quality => 'Kvalitet';
@@ -4935,15 +4743,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get tvOfflineDownloads => 'Aktiver offlinedownloads';
 
   @override
-  String get tvOfflineDownloadsSubtitle =>
-      'Vis downloadmuligheder på detaljesider';
+  String get tvOfflineDownloadsSubtitle => 'Vis downloadmuligheder på detaljesider';
 
   @override
   String get reportDownloadsActivity => 'Vis downloads på serveren';
 
   @override
-  String get reportDownloadsActivitySubtitle =>
-      'Lad serveradministratoren se dine transkodede downloads i kontrolpanelet';
+  String get reportDownloadsActivitySubtitle => 'Lad serveradministratoren se dine transkodede downloads i kontrolpanelet';
 
   @override
   String get onlyDownloadOnWifi => 'Download kun, når du er tilsluttet WiFi';
@@ -4970,15 +4776,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get sdCard => 'SD-kort';
 
   @override
-  String get downloadLocationLimitedByAndroid =>
-      'Android lader kun BooPlayer skrive til sine egne mapper, og denne enhed har intet flytbart lager. Slå Gem i mappen Downloads til ovenfor for at gemme downloads et sted, som andre apps har adgang til.';
+  String get downloadLocationLimitedByAndroid => 'Android lader kun BooPlayer skrive til sine egne mapper, og denne enhed har intet flytbart lager. Slå Gem i mappen Downloads til ovenfor for at gemme downloads et sted, som andre apps har adgang til.';
 
   @override
   String get saveToDownloadsFolder => 'Gem i mappen Downloads';
 
   @override
-  String get downloadsVisibleToOtherApps =>
-      'Downloads/Moonfin — synlig for andre apps';
+  String get downloadsVisibleToOtherApps => 'Downloads/Moonfin — synlig for andre apps';
 
   @override
   String get dangerZone => 'Farezone';
@@ -4993,34 +4797,28 @@ class AppLocalizationsDa extends AppLocalizations {
   String get changeDownloadLocation => 'Skift downloadplacering';
 
   @override
-  String get changeDownloadLocationDescription =>
-      'Nye downloads vil blive gemt i den valgte mappe. Eksisterende downloads forbliver på deres nuværende placering og kan administreres fra lagerindstillinger.';
+  String get changeDownloadLocationDescription => 'Nye downloads vil blive gemt i den valgte mappe. Eksisterende downloads forbliver på deres nuværende placering og kan administreres fra lagerindstillinger.';
 
   @override
   String get confirm => 'Bekræfte';
 
   @override
-  String get cannotWriteToFolder =>
-      'Kan ikke skrive til den valgte mappe. Vælg en anden placering, eller giv lagertilladelser.';
+  String get cannotWriteToFolder => 'Kan ikke skrive til den valgte mappe. Vælg en anden placering, eller giv lagertilladelser.';
 
   @override
-  String get saveToDownloadsFolderQuestion =>
-      'Vil du gemme i mappen Downloads?';
+  String get saveToDownloadsFolderQuestion => 'Vil du gemme i mappen Downloads?';
 
   @override
-  String get saveToDownloadsFolderDescription =>
-      'Downloadede medier vil blive gemt i Downloads/Moonfin på din enhed. Disse filer vil være synlige for andre apps, såsom dit galleri eller din musikafspiller.\n\nEksisterende downloads forbliver på deres nuværende placering.';
+  String get saveToDownloadsFolderDescription => 'Downloadede medier vil blive gemt i Downloads/Moonfin på din enhed. Disse filer vil være synlige for andre apps, såsom dit galleri eller din musikafspiller.\n\nEksisterende downloads forbliver på deres nuværende placering.';
 
   @override
-  String get transcodingTimeRemainingUnavailable =>
-      'Transkodning: Resterende tid ikke tilgængelig';
+  String get transcodingTimeRemainingUnavailable => 'Transkodning: Resterende tid ikke tilgængelig';
 
   @override
   String get enable => 'Aktiver';
 
   @override
-  String get clearAllDownloadsWarning =>
-      'Dette vil slette alle downloadede medier og kan ikke fortrydes.';
+  String get clearAllDownloadsWarning => 'Dette vil slette alle downloadede medier og kan ikke fortrydes.';
 
   @override
   String get clearAll => 'Ryd alle';
@@ -5056,8 +4854,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get showLibrariesIndividually => 'Vis biblioteker separat';
 
   @override
-  String get showLibrariesIndividuallySubtitle =>
-      'Vis hvert bibliotek som sin egen knap i navigationslinjen i stedet for i menuen Biblioteker';
+  String get showLibrariesIndividuallySubtitle => 'Vis hvert bibliotek som sin egen knap i navigationslinjen i stedet for i menuen Biblioteker';
 
   @override
   String get navbarAlwaysExpanded => 'Udvid altid navigationslinjens etiketter';
@@ -5123,26 +4920,22 @@ class AppLocalizationsDa extends AppLocalizations {
   String get bannerLabel => 'Banner';
 
   @override
-  String get overridePerLibrarySettings =>
-      'Tilsidesæt indstillingerne pr. bibliotek';
+  String get overridePerLibrarySettings => 'Tilsidesæt indstillingerne pr. bibliotek';
 
   @override
-  String get applyImageTypeToAllLibraries =>
-      'Anvend billedtype på alle biblioteker';
+  String get applyImageTypeToAllLibraries => 'Anvend billedtype på alle biblioteker';
 
   @override
   String get multiServerLibraries => 'Multi-Server biblioteker';
 
   @override
-  String get showLibrariesFromAllServers =>
-      'Vis biblioteker fra alle tilsluttede servere';
+  String get showLibrariesFromAllServers => 'Vis biblioteker fra alle tilsluttede servere';
 
   @override
   String get mergeLibrariesByType => 'Flet biblioteker for film og serier';
 
   @override
-  String get mergeLibrariesByTypeDescription =>
-      'Når biblioteker fra flere servere er slået til, vises ét bibliotek for film og ét for serier på tværs af alle servere. En titel, der findes på flere servere, vises kun én gang.';
+  String get mergeLibrariesByTypeDescription => 'Når biblioteker fra flere servere er slået til, vises ét bibliotek for film og ét for serier på tværs af alle servere. En titel, der findes på flere servere, vises kun én gang.';
 
   @override
   String mergedServerCount(int count) {
@@ -5166,15 +4959,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get hideWatchedInRecentRows => 'Skjul sete';
 
   @override
-  String get hideWatchedInRecentRowsDescription =>
-      'Skjul set indhold fra rækkerne Senest tilføjet og Senest udgivet på Hjem.';
+  String get hideWatchedInRecentRowsDescription => 'Skjul set indhold fra rækkerne Senest tilføjet og Senest udgivet på Hjem.';
 
   @override
   String get mergeRecentRowsByType => 'Flet seneste rækker efter type';
 
   @override
-  String get mergeRecentRowsByTypeDescription =>
-      'Kombiner separate biblioteker af samme type i rækkerne „Senest tilføjet“ og „Senest udgivet“ på hjemmeskærmen.';
+  String get mergeRecentRowsByTypeDescription => 'Kombiner separate biblioteker af samme type i rækkerne „Senest tilføjet“ og „Senest udgivet“ på hjemmeskærmen.';
 
   @override
   String get libraryView => 'Biblioteksvisning';
@@ -5183,12 +4974,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get libraryStyle => 'Stil for videobibliotek';
 
   @override
-  String get libraryStyleDescription =>
-      'Klassisk er det oprindelige sidehoved med ikonknapper. Moderne samler søgning samt sorterings-, grupperings- og filterknapper med tekst i én bjælke. Fastgjort flytter betjeningen og bogstaverne over i et sidepanel.';
+  String get libraryStyleDescription => 'Klassisk er det oprindelige sidehoved med ikonknapper. Moderne samler søgning samt sorterings-, grupperings- og filterknapper med tekst i én bjælke. Fastgjort flytter betjeningen og bogstaverne over i et sidepanel.';
 
   @override
-  String get libraryStyleDescriptionPhone =>
-      'Klassisk er det oprindelige sidehoved med ikonknapper. Moderne tilføjer sorterings-, grupperings- og filterknapper med tekst under søgefeltet. Fastgjort samler betjeningen i en bjælke nederst på skærmen.';
+  String get libraryStyleDescriptionPhone => 'Klassisk er det oprindelige sidehoved med ikonknapper. Moderne tilføjer sorterings-, grupperings- og filterknapper med tekst under søgefeltet. Fastgjort samler betjeningen i en bjælke nederst på skærmen.';
 
   @override
   String get libraryStyleClassic => 'Klassisk';
@@ -5203,8 +4992,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get bookLibraryStyle => 'Stil for bogbibliotek';
 
   @override
-  String get bookLibraryStyleDescription =>
-      'Klassisk er de oprindelige hylder under en fremhævet titel. Læsesal lægger ud med det, du læser, på store kort. Boghandel viser hele biblioteket i et gitter.';
+  String get bookLibraryStyleDescription => 'Klassisk er de oprindelige hylder under en fremhævet titel. Læsesal lægger ud med det, du læser, på store kort. Boghandel viser hele biblioteket i et gitter.';
 
   @override
   String get bookLibraryStyleClassic => 'Klassisk';
@@ -5219,8 +5007,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get musicLibraryStyle => 'Stil for musikbibliotek';
 
   @override
-  String get musicLibraryStyleDescription =>
-      'Klassisk er de oprindelige rækker under kortet „Fortsæt, hvor du slap“. Hurtig adgang starter med et gitter af dine seneste album og afspilningslister. Fordybende lægger ud med det album, du lytter til.';
+  String get musicLibraryStyleDescription => 'Klassisk er de oprindelige rækker under kortet „Fortsæt, hvor du slap“. Hurtig adgang starter med et gitter af dine seneste album og afspilningslister. Fordybende lægger ud med det album, du lytter til.';
 
   @override
   String get musicLibraryStyleClassic => 'Klassisk';
@@ -5286,23 +5073,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get groupItemsIntoCollections => 'Gruppér elementer i samlinger';
 
   @override
-  String get hideCollectionAssociatedItems =>
-      'Skjul biblioteksemner, der hører til en samling, når du gennemser biblioteker';
+  String get hideCollectionAssociatedItems => 'Skjul biblioteksemner, der hører til en samling, når du gennemser biblioteker';
 
   @override
-  String get groupItemsIntoCollectionsDialogTitle =>
-      'Bemærkning om biblioteksgruppering';
+  String get groupItemsIntoCollectionsDialogTitle => 'Bemærkning om biblioteksgruppering';
 
   @override
-  String get groupItemsIntoCollectionsDialogMessage =>
-      'For at bruge denne indstilling skal du sikre dig, at biblioteksindstillingerne \"Gruppér film i samlinger\" og/eller \"Gruppér serier i samlinger\" er slået til under dit biblioteks visningsindstillinger på din Jellyfin- eller Emby-server.';
+  String get groupItemsIntoCollectionsDialogMessage => 'For at bruge denne indstilling skal du sikre dig, at biblioteksindstillingerne \"Gruppér film i samlinger\" og/eller \"Gruppér serier i samlinger\" er slået til under dit biblioteks visningsindstillinger på din Jellyfin- eller Emby-server.';
 
   @override
   String get libraryVisibility => 'Bibliotekets synlighed';
 
   @override
-  String get libraryVisibilityDescription =>
-      'Skift startsidesynlighed pr. bibliotek. Genstart BooPlayer for at ændringerne træder i kraft.';
+  String get libraryVisibilityDescription => 'Skift startsidesynlighed pr. bibliotek. Genstart BooPlayer for at ændringerne træder i kraft.';
 
   @override
   String get showInNavigation => 'Vis i navigation';
@@ -5317,12 +5100,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get libraryOrderSubtitle => 'Vælg rækkefølgen på dine biblioteker';
 
   @override
-  String get libraryOrderDescription =>
-      'Dine biblioteker vises i denne rækkefølge under Mine medier, rækkerne med senest tilføjede og i navigationslinjen. Rækkefølgen gemmes på din serverkonto, så andre apps, du logger ind i, også bruger den.';
+  String get libraryOrderDescription => 'Dine biblioteker vises i denne rækkefølge under Mine medier, rækkerne med senest tilføjede og i navigationslinjen. Rækkefølgen gemmes på din serverkonto, så andre apps, du logger ind i, også bruger den.';
 
   @override
-  String get libraryOrderTvHint =>
-      'Tryk til venstre eller højre for at flytte det markerede bibliotek.';
+  String get libraryOrderTvHint => 'Tryk til venstre eller højre for at flytte det markerede bibliotek.';
 
   @override
   String get libraryOrderSaveFailed => 'Kunne ikke gemme biblioteksrækkefølgen';
@@ -5360,15 +5141,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get mediaBarMode => 'Mediebar stil';
 
   @override
-  String get mediaBarModeDescription =>
-      'Vælg mellem forskellige medielinjestilarter, eller slå medielinjen fra';
+  String get mediaBarModeDescription => 'Vælg mellem forskellige medielinjestilarter, eller slå medielinjen fra';
 
   @override
   String get peekHomeRows => 'Lad rækker titte frem på Hjem';
 
   @override
-  String get peekHomeRowsDescription =>
-      'Vis den øverste halvdel af første række langs bunden af mediebjælken';
+  String get peekHomeRowsDescription => 'Vis den øverste halvdel af første række langs bunden af mediebjælken';
 
   @override
   String get mediaBarModeMoonfin => 'Moonfin';
@@ -5395,8 +5174,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get enableMediaBar => 'Aktiver Media Bar';
 
   @override
-  String get showFeaturedContentSlideshow =>
-      'Vis slideshow med fremhævet indhold hjemme';
+  String get showFeaturedContentSlideshow => 'Vis slideshow med fremhævet indhold hjemme';
 
   @override
   String get contentType => 'Indholdstype';
@@ -5411,8 +5189,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get mediaBarSortOrder => 'Sorteringsrækkefølge';
 
   @override
-  String get mediaBarSortOrderDescription =>
-      'Rækkefølgen, som valgte slides i mediebjælken vises i';
+  String get mediaBarSortOrderDescription => 'Rækkefølgen, som valgte slides i mediebjælken vises i';
 
   @override
   String get mediaBarSortDefault => 'Kildens standard';
@@ -5436,8 +5213,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get mediaBarNewReleaseBanner => 'Banner for nye udgivelser';
 
   @override
-  String get mediaBarNewReleaseDaysDescription =>
-      'Hvor længe et afsnit stadig tæller som nyt, efter det er sendt.';
+  String get mediaBarNewReleaseDaysDescription => 'Hvor længe et afsnit stadig tæller som nyt, efter det er sendt.';
 
   @override
   String get mediaBarNewSeries => 'Ny serie';
@@ -5461,8 +5237,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get mediaBarSourceNewReleasesAll => 'Nye udgivelser';
 
   @override
-  String get mediaBarNewReleaseBannerAllDescription =>
-      'Markér nye serier, sæsoner, afsnit og film.';
+  String get mediaBarNewReleaseBannerAllDescription => 'Markér nye serier, sæsoner, afsnit og film.';
 
   @override
   String get mediaBarNewReleaseKinds => 'Mærkater';
@@ -5474,22 +5249,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get mediaBarNewMovieDays => 'Tidsrum for nye film';
 
   @override
-  String get mediaBarNewMovieDaysDescription =>
-      'Hvor længe en film regnes som ny efter udgivelsen. Biograffilm kommer ofte på serverne et stykke tid efter premieren, så vælg et længere tidsrum end for afsnit.';
+  String get mediaBarNewMovieDaysDescription => 'Hvor længe en film regnes som ny efter udgivelsen. Biograffilm kommer ofte på serverne et stykke tid efter premieren, så vælg et længere tidsrum end for afsnit.';
 
   @override
   String get mediaBarNewMovieDetail => 'Vis tagline';
 
   @override
-  String get mediaBarNewMovieDetailDescription =>
-      'Vis filmens tagline under Ny film. Hvis filmen ikke har en, vises mærkatet alene.';
+  String get mediaBarNewMovieDetailDescription => 'Vis filmens tagline under Ny film. Hvis filmen ikke har en, vises mærkatet alene.';
 
   @override
   String get mediaBarFollowedFirst => 'Fulgte serier først';
 
   @override
-  String get mediaBarFollowedFirstDescription =>
-      'Serier, du er begyndt på eller har markeret som favorit, kommer først.';
+  String get mediaBarFollowedFirstDescription => 'Serier, du er begyndt på eller har markeret som favorit, kommer først.';
 
   @override
   String get moviesAndTvShows => 'Film og tv-serier';
@@ -5522,8 +5294,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get trailerPreview => 'Forhåndsvisning af trailer';
 
   @override
-  String get autoPlayTrailers =>
-      'Afspil trailere automatisk i mediebjælken efter 3 sekunder';
+  String get autoPlayTrailers => 'Afspil trailere automatisk i mediebjælken efter 3 sekunder';
 
   @override
   String get trailerAudio => 'Trailerlyd';
@@ -5535,15 +5306,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get trailerVolume => 'Lydstyrke for trailere';
 
   @override
-  String get trailerVolumeDescription =>
-      'Hvor højt trailere afspilles i mediebjælken';
+  String get trailerVolumeDescription => 'Hvor højt trailere afspilles i mediebjælken';
 
   @override
   String get trailerCaptions => 'Undertekster til trailere';
 
   @override
-  String get trailerCaptionsDescription =>
-      'Vis undertekster på YouTube-trailere';
+  String get trailerCaptionsDescription => 'Vis undertekster på YouTube-trailere';
 
   @override
   String get episodePreview => 'Forhåndsvisning af episode';
@@ -5552,26 +5321,22 @@ class AppLocalizationsDa extends AppLocalizations {
   String get mediaPreview => 'Medie-forhåndsvisning';
 
   @override
-  String get episodePreviewDescription =>
-      'Spil en 30-sekunders indlejret forhåndsvisning på fokuserede, svævende eller langtrykte kort';
+  String get episodePreviewDescription => 'Spil en 30-sekunders indlejret forhåndsvisning på fokuserede, svævende eller langtrykte kort';
 
   @override
-  String get mediaPreviewDescription =>
-      'Spil en 30-sekunders indlejret forhåndsvisning på fokuserede, svævende eller langtrykte kort';
+  String get mediaPreviewDescription => 'Spil en 30-sekunders indlejret forhåndsvisning på fokuserede, svævende eller langtrykte kort';
 
   @override
   String get previewAudio => 'Forhåndsvisning af lyd';
 
   @override
-  String get enablePreviewAudio =>
-      'Aktiver lyd for forhåndsvisning af trailer og episode';
+  String get enablePreviewAudio => 'Aktiver lyd for forhåndsvisning af trailer og episode';
 
   @override
   String get previewVolume => 'Lydstyrke for forhåndsvisning';
 
   @override
-  String get previewVolumeDescription =>
-      'Lydstyrken for forhåndsvisninger på kort';
+  String get previewVolumeDescription => 'Lydstyrken for forhåndsvisninger på kort';
 
   @override
   String get latestMedia => 'Seneste medier';
@@ -5583,8 +5348,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get recentlyReleasedSeriesType => 'Sortering af nyligt udgivne serier';
 
   @override
-  String get recentlyReleasedSeriesTypeDescription =>
-      'Sorter rækkerne for nyligt udgivne serier efter serie, seneste sæson eller sendedato for seneste afsnit';
+  String get recentlyReleasedSeriesTypeDescription => 'Sorter rækkerne for nyligt udgivne serier efter serie, seneste sæson eller sendedato for seneste afsnit';
 
   @override
   String get myMedia => 'Mine medier';
@@ -5620,23 +5384,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get homeRowPosterSize => 'Hjemmerække plakatstørrelse';
 
   @override
-  String get configureImageTypeForEachRow =>
-      'Konfigurer billedtype for hver aktiveret startrække';
+  String get configureImageTypeForEachRow => 'Konfigurer billedtype for hver aktiveret startrække';
 
   @override
-  String get mergeContinueWatchingAndNextUp =>
-      'Flet Fortsæt med at se og Næste';
+  String get mergeContinueWatchingAndNextUp => 'Flet Fortsæt med at se og Næste';
 
   @override
-  String get combineBothRows =>
-      'Kombiner begge rækker til en enkelt hjemmesektion';
+  String get combineBothRows => 'Kombiner begge rækker til en enkelt hjemmesektion';
 
   @override
   String get continueWatchingDefaultAction => 'Standardhandling';
 
   @override
-  String get continueWatchingDefaultActionDescription =>
-      'Hvad der sker, når du vælger et element i Fortsæt med at se eller Næste';
+  String get continueWatchingDefaultActionDescription => 'Hvad der sker, når du vælger et element i Fortsæt med at se eller Næste';
 
   @override
   String get goToDetailsScreen => 'Gå til detaljer';
@@ -5648,8 +5408,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get nextUpMaxDays => 'Maks. dage i Næste';
 
   @override
-  String get nextUpMaxDaysDescription =>
-      'Hvor længe en serie vises under Næste, efter du sidst har set den';
+  String get nextUpMaxDaysDescription => 'Hvor længe en serie vises under Næste, efter du sidst har set den';
 
   @override
   String daysValue(int days) {
@@ -5660,15 +5419,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get fullScreenRows => 'Udvidede rækker på startskærmen';
 
   @override
-  String get fullScreenRowsDescription =>
-      'Begræns startskærmen til én række pr. skærm';
+  String get fullScreenRowsDescription => 'Begræns startskærmen til én række pr. skærm';
 
   @override
   String get homeRowsPadding => 'Rækkeafstand';
 
   @override
-  String get homeRowsPaddingDescription =>
-      'Tilpas afstanden mellem rækkerne på Hjem';
+  String get homeRowsPaddingDescription => 'Tilpas afstanden mellem rækkerne på Hjem';
 
   @override
   String get homeRowsPaddingClassic => 'Afstand for klassiske rækker';
@@ -5707,24 +5464,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get confirmExit => 'Bekræft Afslut';
 
   @override
-  String get showConfirmationBeforeExiting =>
-      'Vis bekræftelse, før du forlader';
+  String get showConfirmationBeforeExiting => 'Vis bekræftelse, før du forlader';
 
   @override
-  String get blockContentWithRatings =>
-      'Bloker indhold med følgende klassificeringer:';
+  String get blockContentWithRatings => 'Bloker indhold med følgende klassificeringer:';
 
   @override
-  String get noContentRatingsFound =>
-      'Ingen indholdsklassificeringer blev fundet på denne server endnu.';
+  String get noContentRatingsFound => 'Ingen indholdsklassificeringer blev fundet på denne server endnu.';
 
   @override
-  String get couldNotLoadServerRatings =>
-      'Kunne ikke indlæse servervurderinger. Viser kun gemte bedømmelser.';
+  String get couldNotLoadServerRatings => 'Kunne ikke indlæse servervurderinger. Viser kun gemte bedømmelser.';
 
   @override
-  String get couldNotRefreshRatings =>
-      'Kunne ikke opdatere vurderinger fra serveren. Viser gemte bedømmelser.';
+  String get couldNotRefreshRatings => 'Kunne ikke opdatere vurderinger fra serveren. Viser gemte bedømmelser.';
 
   @override
   String get enablePinCode => 'Aktiver PIN-kode';
@@ -5733,12 +5485,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get pinSynced => 'PIN synkroniseret';
 
   @override
-  String get pinResetFailed =>
-      'PIN-koden på serveren kunne ikke nulstilles. Hvis den stadig er angivet, skal du bede en serveradministrator om at fjerne den.';
+  String get pinResetFailed => 'PIN-koden på serveren kunne ikke nulstilles. Hvis den stadig er angivet, skal du bede en serveradministrator om at fjerne den.';
 
   @override
-  String get requirePinToAccess =>
-      'Kræv en pinkode for at få adgang til din konto';
+  String get requirePinToAccess => 'Kræv en pinkode for at få adgang til din konto';
 
   @override
   String get changePin => 'Skift pinkode';
@@ -5788,19 +5538,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get screensaverDuringAudio => 'Vis under musik og lydbøger';
 
   @override
-  String get screensaverDuringAudioDescription =>
-      'Lad pauseskærmen starte, mens der afspilles lyd, så coveret ikke står på skærmen i timevis.';
+  String get screensaverDuringAudioDescription => 'Lad pauseskærmen starte, mens der afspilles lyd, så coveret ikke står på skærmen i timevis.';
 
   @override
   String get sleepAfterIdle => 'Lad tv\'et gå i dvale efter';
 
   @override
-  String get sleepAfterIdleDescriptionAndroid =>
-      'Luk Moonfin efter så lang tid uden knaptryk, så dit tv\'s egen pauseskærm og dvaletimer kan overtage. Alt på pause stoppes først, så du kan fortsætte, hvor du slap.';
+  String get sleepAfterIdleDescriptionAndroid => 'Luk Moonfin efter så lang tid uden knaptryk, så dit tv\'s egen pauseskærm og dvaletimer kan overtage. Alt på pause stoppes først, så du kan fortsætte, hvor du slap.';
 
   @override
-  String get sleepAfterIdleDescriptionAppleTv =>
-      'Efter denne tid uden knaptryk overlades skærmen til dit Apple TV\'s egen pauseskærm og dvaleindstilling. Moonfin forbliver åben, så du fortsætter præcis, hvor du slap.';
+  String get sleepAfterIdleDescriptionAppleTv => 'Efter denne tid uden knaptryk overlades skærmen til dit Apple TV\'s egen pauseskærm og dvaleindstilling. Moonfin forbliver åben, så du fortsætter præcis, hvor du slap.';
 
   @override
   String get maxAgeRating => 'Max aldersvurdering';
@@ -5929,11 +5676,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String watchingNowLiveSummaryToday(
-    String users,
-    String movies,
-    String shows,
-  ) {
+  String watchingNowLiveSummaryToday(String users, String movies, String shows) {
     return '$users så med i dag · $movies film · $shows serier';
   }
 
@@ -5962,8 +5705,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get ratingSources => 'Bedømmelseskilder';
 
   @override
-  String get ratingSourcesDescription =>
-      'Aktiver og omarranger de vurderingskilder, der vises i hele appen';
+  String get ratingSourcesDescription => 'Aktiver og omarranger de vurderingskilder, der vises i hele appen';
 
   @override
   String get pluginDetected => 'Plugin fundet';
@@ -5972,8 +5714,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get pluginNotDetected => 'Plugin ikke fundet';
 
   @override
-  String get pluginNotDetectedDescription =>
-      'Server-plugin er ikke fundet i øjeblikket. Lokale indstillinger bruger stadig deres gemte værdier eller indbyggede standarder.';
+  String get pluginNotDetectedDescription => 'Server-plugin er ikke fundet i øjeblikket. Lokale indstillinger bruger stadig deres gemte værdier eller indbyggede standarder.';
 
   @override
   String get moonbaseAddress => 'Moonbase-adresse';
@@ -5993,8 +5734,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get pluginSyncOff => 'Synkronisering fra';
 
   @override
-  String get syncProfileDescription =>
-      'Denne enhed synkroniserer med den profil, du vælger, indtil du vælger en anden.';
+  String get syncProfileDescription => 'Denne enhed synkroniserer med den profil, du vælger, indtil du vælger en anden.';
 
   @override
   String get profileAppliesEverywhere => 'Gælder overalt';
@@ -6074,12 +5814,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get enableSeerr => 'Aktiver Seerr';
 
   @override
-  String get showSeerrInNavigation =>
-      'Vis Seerr i navigation (kræver serverplugin)';
+  String get showSeerrInNavigation => 'Vis Seerr i navigation (kræver serverplugin)';
 
   @override
-  String get seerrUnavailable =>
-      'Ikke tilgængelig, fordi serverplugin Seerr-understøttelse er deaktiveret.';
+  String get seerrUnavailable => 'Ikke tilgængelig, fordi serverplugin Seerr-understøttelse er deaktiveret.';
 
   @override
   String get nsfwFilter => 'NSFW filter';
@@ -6088,27 +5826,22 @@ class AppLocalizationsDa extends AppLocalizations {
   String get hideAdultContent => 'Skjul voksenindhold i resultater';
 
   @override
-  String get showMissingCollectionItems =>
-      'Vis manglende elementer i samlinger';
+  String get showMissingCollectionItems => 'Vis manglende elementer i samlinger';
 
   @override
-  String get showMissingCollectionItemsDesc =>
-      'Medtag manglende elementer på samlingssider';
+  String get showMissingCollectionItemsDesc => 'Medtag manglende elementer på samlingssider';
 
   @override
-  String get showSeerrAvailabilityBadges =>
-      'Vis tilgængelighedsbadges fra Seerr';
+  String get showSeerrAvailabilityBadges => 'Vis tilgængelighedsbadges fra Seerr';
 
   @override
-  String get showSeerrAvailabilityBadgesDescription =>
-      'Vis Seerr-status på plakater og sæsoner i hele appen';
+  String get showSeerrAvailabilityBadgesDescription => 'Vis Seerr-status på plakater og sæsoner i hele appen';
 
   @override
   String get seerrBadgeStyle => 'Badgestil';
 
   @override
-  String get seerrBadgeStyleDescription =>
-      'Badge viser Seerrs prik i et hjørne. Banner viser statussen øverst på plakaten.';
+  String get seerrBadgeStyleDescription => 'Badge viser Seerrs prik i et hjørne. Banner viser statussen øverst på plakaten.';
 
   @override
   String get seerrBadgeStyleBadge => 'Badge';
@@ -6120,15 +5853,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get seerrNotifyNewRequestsTitle => 'Notifikationer om nye anmodninger';
 
   @override
-  String get seerrNotifyNewRequestsSubtitle =>
-      'Giv mig besked, når nogen sender en anmodning';
+  String get seerrNotifyNewRequestsSubtitle => 'Giv mig besked, når nogen sender en anmodning';
 
   @override
   String get seerrNotifyLibraryAddedTitle => 'Opdateringer om anmodninger';
 
   @override
-  String get seerrNotifyLibraryAddedSubtitle =>
-      'Godkendt, afvist og tilføjet til dit bibliotek';
+  String get seerrNotifyLibraryAddedSubtitle => 'Godkendt, afvist og tilføjet til dit bibliotek';
 
   @override
   String get seerrNotifyIssuesTitle => 'Opdateringer om problemer';
@@ -6140,20 +5871,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get seerrNotifyNewMediaTitle => 'Nye medier tilføjet';
 
   @override
-  String get seerrNotifyNewMediaSubtitle =>
-      'Alt nyt, der tilføjes til serverbiblioteket';
+  String get seerrNotifyNewMediaSubtitle => 'Alt nyt, der tilføjes til serverbiblioteket';
 
   @override
   String get seerrTestNotification => 'Send testnotifikation';
 
   @override
-  String get seerrTestNotificationDesc =>
-      'Kontroller levering af push-notifikationer i appen og i baggrunden';
+  String get seerrTestNotificationDesc => 'Kontroller levering af push-notifikationer i appen og i baggrunden';
 
   @override
   String seerrTestNotificationSentBody(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6167,8 +5897,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get seerrTestNotificationPushDisabled =>
-      'Notifikation i appen er sendt. Push-notifikationer på serveren er ikke aktiveret.';
+  String get seerrTestNotificationPushDisabled => 'Notifikation i appen er sendt. Push-notifikationer på serveren er ikke aktiveret.';
 
   @override
   String get seerrTestNotificationFailed => 'Kunne ikke sende testnotifikation';
@@ -6189,12 +5918,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get notificationsTitle => 'Notifikationer';
 
   @override
-  String get notificationsSettingsSubtitle =>
-      'Meddelelser fra din server, stilletid og historik';
+  String get notificationsSettingsSubtitle => 'Meddelelser fra din server, stilletid og historik';
 
   @override
-  String get notificationsSeerrLink =>
-      'Vælg, hvilke notifikationer om anmodninger, problemer og biblioteket du vil modtage';
+  String get notificationsSeerrLink => 'Vælg, hvilke notifikationer om anmodninger, problemer og biblioteket du vil modtage';
 
   @override
   String get notificationsLibrarySection => 'Bibliotek';
@@ -6203,8 +5930,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get notificationsNewEpisodes => 'Nye afsnit';
 
   @override
-  String get notificationsNewEpisodesDescription =>
-      'Film sender altid notifikationer. Serier, du ser, er dem, du har markeret som favorit eller er begyndt på.';
+  String get notificationsNewEpisodesDescription => 'Film sender altid notifikationer. Serier, du ser, er dem, du har markeret som favorit eller er begyndt på.';
 
   @override
   String get notificationsNewEpisodesAll => 'Alle serier';
@@ -6216,8 +5942,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get notificationsRecordings => 'Optagelser';
 
   @override
-  String get notificationsRecordingsSubtitle =>
-      'Når en planlagt optagelse er færdig eller mislykkes';
+  String get notificationsRecordingsSubtitle => 'Når en planlagt optagelse er færdig eller mislykkes';
 
   @override
   String get notificationsOtherSection => 'Andre';
@@ -6226,8 +5951,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get quietHours => 'Stilletid';
 
   @override
-  String get quietHoursSubtitle =>
-      'Sæt telefonnotifikationer på pause, og send én samlet oversigt, når stilletiden slutter';
+  String get quietHoursSubtitle => 'Sæt telefonnotifikationer på pause, og send én samlet oversigt, når stilletiden slutter';
 
   @override
   String get quietHoursStart => 'Starter';
@@ -6242,6 +5966,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String notificationHistoryUnread(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6262,6 +5987,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String testNotificationSent(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6278,14 +6004,14 @@ class AppLocalizationsDa extends AppLocalizations {
   String testNotificationRemoved(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          '$countString enheder er ikke længere registreret og blev fjernet.',
+      other: '$countString enheder er ikke længere registreret og blev fjernet.',
       one: '1 enhed er ikke længere registreret og blev fjernet.',
     );
     return '$_temp0';
@@ -6295,6 +6021,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String testNotificationUnreachable(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6308,8 +6035,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get testNotificationNoDevices =>
-      'Notifikation i appen er sendt. Ingen enheder er registreret til push-notifikationer.';
+  String get testNotificationNoDevices => 'Notifikation i appen er sendt. Ingen enheder er registreret til push-notifikationer.';
 
   @override
   String get notificationChannelGeneral => 'Generelt';
@@ -6347,12 +6073,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get discoverRows => 'Seerr-opdagelsesside';
 
   @override
-  String get discoverRowsDescriptionPlugin =>
-      'Aktiver de rækker, du vil se på Seerr-hovedsiden. Træk for at omarrangere. Den tilpassede rækkefølge synkroniseres med Moonbase.';
+  String get discoverRowsDescriptionPlugin => 'Aktiver de rækker, du vil se på Seerr-hovedsiden. Træk for at omarrangere. Den tilpassede rækkefølge synkroniseres med Moonbase.';
 
   @override
-  String get discoverRowsDescription =>
-      'Aktiver de rækker, du vil se på Seerr-hovedsiden. Træk for at omarrangere. Den tilpassede rækkefølge synkroniseres med Moonbase.';
+  String get discoverRowsDescription => 'Aktiver de rækker, du vil se på Seerr-hovedsiden. Træk for at omarrangere. Den tilpassede rækkefølge synkroniseres med Moonbase.';
 
   @override
   String get enabled => 'Aktiveret';
@@ -6381,34 +6105,28 @@ class AppLocalizationsDa extends AppLocalizations {
   String get checkForUpdatesNow => 'Søg efter opdateringer nu';
 
   @override
-  String get checksLatestDesktopRelease =>
-      'Kontrollerer seneste desktop-udgivelse for denne platform';
+  String get checksLatestDesktopRelease => 'Kontrollerer seneste desktop-udgivelse for denne platform';
 
   @override
   String get youAreUpToDate => 'Du er opdateret.';
 
   @override
-  String get couldNotCheckForUpdates =>
-      'Kunne ikke søge efter opdateringer lige nu.';
+  String get couldNotCheckForUpdates => 'Kunne ikke søge efter opdateringer lige nu.';
 
   @override
-  String get noCompatibleUpdate =>
-      'Der blev ikke fundet nogen kompatibel opdateringspakke til denne platform.';
+  String get noCompatibleUpdate => 'Der blev ikke fundet nogen kompatibel opdateringspakke til denne platform.';
 
   @override
-  String get updateChecksNotSupported =>
-      'Opdateringstjek understøttes ikke på denne platform.';
+  String get updateChecksNotSupported => 'Opdateringstjek understøttes ikke på denne platform.';
 
   @override
-  String get updateNotificationsDisabled =>
-      'Opdateringsmeddelelser er deaktiveret.';
+  String get updateNotificationsDisabled => 'Opdateringsmeddelelser er deaktiveret.';
 
   @override
   String get pleaseWaitBeforeChecking => 'Vent venligst, før du tjekker igen.';
 
   @override
-  String get latestUpdateAlreadyShown =>
-      'Seneste opdatering blev allerede vist.';
+  String get latestUpdateAlreadyShown => 'Seneste opdatering blev allerede vist.';
 
   @override
   String get updateAvailable => 'Opdatering tilgængelig.';
@@ -6422,8 +6140,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get updateNotifications => 'Opdater meddelelser';
 
   @override
-  String get showWhenUpdatesAvailable =>
-      'Vis, når opdateringer er tilgængelige';
+  String get showWhenUpdatesAvailable => 'Vis, når opdateringer er tilgængelige';
 
   @override
   String updateAvailableTitle(String version) {
@@ -6437,8 +6154,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get downloadingUpdate => 'Downloader opdatering...';
 
   @override
-  String get updateDownloadFailed =>
-      'Download af opdatering mislykkedes. Prøv venligst igen.';
+  String get updateDownloadFailed => 'Download af opdatering mislykkedes. Prøv venligst igen.';
 
   @override
   String get openReleasesPage => 'Åbn udgivelsessiden';
@@ -6450,12 +6166,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get watchedIndicatorsBackdrops => 'Overvågede indikatorer, baggrunde';
 
   @override
-  String get focusColorWatchedIndicatorsBackdrops =>
-      'Fokusfarve, overvågede indikatorer, baggrunde';
+  String get focusColorWatchedIndicatorsBackdrops => 'Fokusfarve, overvågede indikatorer, baggrunde';
 
   @override
-  String get navbarStyleToolbarAppearance =>
-      'Navbar stil, værktøjslinje knapper, udseende';
+  String get navbarStyleToolbarAppearance => 'Navbar stil, værktøjslinje knapper, udseende';
 
   @override
   String get featuredContentAppearance => 'Udvalgt indhold, udseende';
@@ -6655,8 +6369,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestRefused =>
-      'Anmodningen blev ikke fjernet. Den blev forsøgt igen, eller en del af den er modtaget.';
+  String get removeFailedRequestRefused => 'Anmodningen blev ikke fjernet. Den blev forsøgt igen, eller en del af den er modtaget.';
 
   @override
   String removeOthersFailedRequestForTitle(String title, String name) {
@@ -6664,12 +6377,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestError =>
-      'Kunne ikke fjerne anmodningen. Prøv igen.';
+  String get removeFailedRequestError => 'Kunne ikke fjerne anmodningen. Prøv igen.';
 
   @override
-  String get itemNotFoundInLibrary =>
-      'Element blev ikke fundet i dit BooPlayer-bibliotek';
+  String get itemNotFoundInLibrary => 'Element blev ikke fundet i dit BooPlayer-bibliotek';
 
   @override
   String get errorSearchingLibrary => 'Fejl ved søgning i bibliotek';
@@ -6706,20 +6417,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get allSeasons => 'Alle årstider';
 
   @override
-  String get seerrSeriesContinuing =>
-      'Serien fortsætter · Du kan anmode om fremtidige sæsoner';
+  String get seerrSeriesContinuing => 'Serien fortsætter · Du kan anmode om fremtidige sæsoner';
 
   @override
-  String get seerrSeriesMatchDescription =>
-      'Vi kunne ikke matche denne serie automatisk. Vælg den rigtige herunder.';
+  String get seerrSeriesMatchDescription => 'Vi kunne ikke matche denne serie automatisk. Vælg den rigtige herunder.';
 
   @override
-  String get seerrSeriesNoMatch =>
-      'Vi kunne ikke finde et match til denne serie, så du kan ikke anmode om den.';
+  String get seerrSeriesNoMatch => 'Vi kunne ikke finde et match til denne serie, så du kan ikke anmode om den.';
 
   @override
-  String get seerrSeriesMatchFailed =>
-      'Sonarr kunne ikke finde et match til denne serie, eller tjenesten kunne ikke kontaktes. Prøv igen, eller tjek serien på Seerr.';
+  String get seerrSeriesMatchFailed => 'Sonarr kunne ikke finde et match til denne serie, eller tjenesten kunne ikke kontaktes. Prøv igen, eller tjek serien på Seerr.';
 
   @override
   String get advancedOptions => 'Avancerede indstillinger';
@@ -6799,8 +6506,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get requestErrorNoSeasons => 'Der er ikke flere sæsoner at anmode om';
 
   @override
-  String get requestErrorPermission =>
-      'Du har ikke tilladelse til at foretage denne anmodning';
+  String get requestErrorPermission => 'Du har ikke tilladelse til at foretage denne anmodning';
 
   @override
   String get seerrRequestsTitle => 'Anmodninger';
@@ -6877,8 +6583,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get issueDetailsOptional => 'Detaljer (valgfrit)';
 
   @override
-  String get issueDetailsRequiredHint =>
-      'Beskriv problemet for at rapportere det under Andet.';
+  String get issueDetailsRequiredHint => 'Beskriv problemet for at rapportere det under Andet.';
 
   @override
   String issueDetailsTooLong(int max) {
@@ -6886,12 +6591,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get issueReportPrivate =>
-      'Kun du og administratorerne kan se din rapport.';
+  String get issueReportPrivate => 'Kun du og administratorerne kan se din rapport.';
 
   @override
-  String get issueReportSharedWithTracker =>
-      'Kun du og administratorerne kan se din rapport i Silo. Den sendes også med dit navn til det system, administratorerne bruger til at håndtere problemer.';
+  String get issueReportSharedWithTracker => 'Kun du og administratorerne kan se din rapport i Silo. Den sendes også med dit navn til det system, administratorerne bruger til at håndtere problemer.';
 
   @override
   String get issueReported => 'Problem rapporteret';
@@ -6916,43 +6619,34 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get issueCommentSharedWithTracker =>
-      'Kommentarer sendes også til det system, din servers administratorer bruger til at håndtere problemer.';
+  String get issueCommentSharedWithTracker => 'Kommentarer sendes også til det system, din servers administratorer bruger til at håndtere problemer.';
 
   @override
   String get withdrawIssueAction => 'Træk problem tilbage';
 
   @override
-  String get withdrawIssueConfirm =>
-      'Vil du trække dette problem tilbage? Din rapport og dine kommentarer bliver slettet.';
+  String get withdrawIssueConfirm => 'Vil du trække dette problem tilbage? Din rapport og dine kommentarer bliver slettet.';
 
   @override
-  String get deleteSiloIssueConfirm =>
-      'Slet dette problem? Tilhørende rapporter og tidslinje bliver slettet. En eventuel kopi i problemsporingen bevares.';
+  String get deleteSiloIssueConfirm => 'Slet dette problem? Tilhørende rapporter og tidslinje bliver slettet. En eventuel kopi i problemsporingen bevares.';
 
   @override
-  String get issueReportDisabled =>
-      'Problemrapportering er slået fra på denne server.';
+  String get issueReportDisabled => 'Problemrapportering er slået fra på denne server.';
 
   @override
-  String get issueReportUnavailable =>
-      'Denne titel er ikke længere tilgængelig for dig.';
+  String get issueReportUnavailable => 'Denne titel er ikke længere tilgængelig for dig.';
 
   @override
-  String get issueReportQuota =>
-      'Du har for mange åbne problemer. Du kan rapportere flere, når nogle af dem er løst.';
+  String get issueReportQuota => 'Du har for mange åbne problemer. Du kan rapportere flere, når nogle af dem er løst.';
 
   @override
-  String get issueReportLater =>
-      'Du kan ikke rapportere flere problemer lige nu. Prøv igen senere.';
+  String get issueReportLater => 'Du kan ikke rapportere flere problemer lige nu. Prøv igen senere.';
 
   @override
-  String get issueReportFailed =>
-      'Kunne ikke rapportere dette problem. Prøv igen.';
+  String get issueReportFailed => 'Kunne ikke rapportere dette problem. Prøv igen.';
 
   @override
-  String get issueActionFailed =>
-      'Kunne ikke opdatere dette problem. Prøv igen.';
+  String get issueActionFailed => 'Kunne ikke opdatere dette problem. Prøv igen.';
 
   @override
   String get whatsWrong => 'Hvad er der galt?';
@@ -7250,44 +6944,37 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminExitTooltip => 'Afslut Admin';
 
   @override
-  String get adminPremiereNoteLiveTv =>
-      'Live-tv kræver Emby Premiere. Uden Emby Premiere importerer serveren hverken kanaler eller optager noget.';
+  String get adminPremiereNoteLiveTv => 'Live-tv kræver Emby Premiere. Uden Emby Premiere importerer serveren hverken kanaler eller optager noget.';
 
   @override
-  String get adminPremiereNoteBackups =>
-      'Backup & Restore kræver Emby Premiere, når prøveperioden udløber.';
+  String get adminPremiereNoteBackups => 'Backup & Restore kræver Emby Premiere, når prøveperioden udløber.';
 
   @override
   String get adminGeneralRunAtStartup => 'Kør serveren ved opstart';
 
   @override
-  String get adminGeneralLaunchWebApp =>
-      'Åbn webappen i en browser, når serveren starter';
+  String get adminGeneralLaunchWebApp => 'Åbn webappen i en browser, når serveren starter';
 
   @override
   String get adminGeneralBannerText => 'Bannertekst på startskærmen';
 
   @override
-  String get adminGeneralBannerTextHelp =>
-      'Vises for alle brugere på deres startskærm';
+  String get adminGeneralBannerTextHelp => 'Vises for alle brugere på deres startskærm';
 
   @override
   String get adminGeneralSectionMaintenance => 'Vedligeholdelsestilstand';
 
   @override
-  String get adminGeneralMaintenanceMode =>
-      'Sæt serveren i vedligeholdelsestilstand';
+  String get adminGeneralMaintenanceMode => 'Sæt serveren i vedligeholdelsestilstand';
 
   @override
-  String get adminGeneralMaintenanceModeHelp =>
-      'Brugerne ser kun vedligeholdelsesbeskeden.';
+  String get adminGeneralMaintenanceModeHelp => 'Brugerne ser kun vedligeholdelsesbeskeden.';
 
   @override
   String get adminGeneralMaintenanceMessage => 'Vedligeholdelsesbesked';
 
   @override
-  String get adminGeneralMaintenanceMessageHelp =>
-      'Lad feltet stå tomt for at vise en generel besked på hver brugers sprog.';
+  String get adminGeneralMaintenanceMessageHelp => 'Lad feltet stå tomt for at vise en generel besked på hver brugers sprog.';
 
   @override
   String get adminGeneralSectionUpdates => 'Automatiske opdateringer';
@@ -7296,12 +6983,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminGeneralAutoUpdate => 'Opdater serveren automatisk';
 
   @override
-  String get adminGeneralAutoRestart =>
-      'Genstart automatisk for at installere opdateringer';
+  String get adminGeneralAutoRestart => 'Genstart automatisk for at installere opdateringer';
 
   @override
-  String get adminGeneralAutoRestartHelp =>
-      'Serveren genstarter kun, når ingen brugere er aktive.';
+  String get adminGeneralAutoRestartHelp => 'Serveren genstarter kun, når ingen brugere er aktive.';
 
   @override
   String adminTaskTriggerSystemEvent(String event) {
@@ -7309,16 +6994,13 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get adminPluginNeedsPremiere =>
-      'Kræver Emby Premiere efter en 14 dages gratis prøveperiode';
+  String get adminPluginNeedsPremiere => 'Kræver Emby Premiere efter en 14 dages gratis prøveperiode';
 
   @override
-  String get adminEmbyBackupsHelp =>
-      'Emby sikkerhedskopierer via sit Backup & Restore-plugin.';
+  String get adminEmbyBackupsHelp => 'Emby sikkerhedskopierer via sit Backup & Restore-plugin.';
 
   @override
-  String get adminEmbyBackupsNoPlugin =>
-      'Pluginnet Backup & Restore er ikke installeret. Installer det fra pluginkataloget for at sikkerhedskopiere denne server.';
+  String get adminEmbyBackupsNoPlugin => 'Pluginnet Backup & Restore er ikke installeret. Installer det fra pluginkataloget for at sikkerhedskopiere denne server.';
 
   @override
   String get adminEmbyBackupNow => 'Sikkerhedskopier nu';
@@ -7343,23 +7025,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminEmbyRestoreServerId => 'Gendan server-id';
 
   @override
-  String get adminEmbyRestoreServerIdHelp =>
-      'Slå dette fra, når du gendanner den samme sikkerhedskopi på mere end én server.';
+  String get adminEmbyRestoreServerIdHelp => 'Slå dette fra, når du gendanner den samme sikkerhedskopi på mere end én server.';
 
   @override
-  String get adminEmbyRestoreShuttingDown =>
-      'Gendannelsen er færdig, og serveren lukker ned. Start den igen, hvis den ikke genstarter af sig selv.';
+  String get adminEmbyRestoreShuttingDown => 'Gendannelsen er færdig, og serveren lukker ned. Start den igen, hvis den ikke genstarter af sig selv.';
 
   @override
   String get adminHiddenRemotely => 'Skjul på loginskærme ved fjernforbindelse';
 
   @override
-  String get adminHiddenFromUnusedDevices =>
-      'Skjul på loginskærme på enheder, hvor brugeren aldrig har logget ind';
+  String get adminHiddenFromUnusedDevices => 'Skjul på loginskærme på enheder, hvor brugeren aldrig har logget ind';
 
   @override
-  String get adminSimultaneousStreamLimitHelp =>
-      'Begrænser, hvor mange videoer denne bruger kan afspille på samme tid.';
+  String get adminSimultaneousStreamLimitHelp => 'Begrænser, hvor mange videoer denne bruger kan afspille på samme tid.';
 
   @override
   String get adminUnlimited => 'Ubegrænset';
@@ -7368,8 +7046,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminAutoRemoteQuality => 'Automatisk fjernkvalitet (Mbps)';
 
   @override
-  String get adminAutoRemoteQualityHelp =>
-      'Bruges ved fjernforbindelse, når afspilleren er indstillet til automatisk kvalitet. Lad feltet stå tomt for at registrere det automatisk.';
+  String get adminAutoRemoteQualityHelp => 'Bruges ved fjernforbindelse, når afspilleren er indstillet til automatisk kvalitet. Lad feltet stå tomt for at registrere det automatisk.';
 
   @override
   String get adminAllowCameraUpload => 'Tillad upload fra kamera';
@@ -7381,16 +7058,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminAllowMediaConversion => 'Tillad mediekonvertering';
 
   @override
-  String get adminAllowSyncTranscoding =>
-      'Tillad downloads, der kræver transkodning';
+  String get adminAllowSyncTranscoding => 'Tillad downloads, der kræver transkodning';
 
   @override
-  String get adminAllowSharingPersonalItems =>
-      'Tillad deling af afspilningslister med andre brugere';
+  String get adminAllowSharingPersonalItems => 'Tillad deling af afspilningslister med andre brugere';
 
   @override
-  String get adminAllowPreferenceAccess =>
-      'Tillad ændring af egen adgangskode og profilbillede';
+  String get adminAllowPreferenceAccess => 'Tillad ændring af egen adgangskode og profilbillede';
 
   @override
   String get adminTagMode => 'Tag-tilstand';
@@ -7402,8 +7076,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminEmbyConnectUser => 'Brugernavn eller e-mail til Emby Connect';
 
   @override
-  String get adminEmbyConnectHelp =>
-      'Gør det muligt for denne bruger at logge ind fra enhver Emby-app uden at kende serveradressen.';
+  String get adminEmbyConnectHelp => 'Gør det muligt for denne bruger at logge ind fra enhver Emby-app uden at kende serveradressen.';
 
   @override
   String get adminEmbyConnectLink => 'Tilknyt';
@@ -7415,15 +7088,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminEmbyConnectLinked => 'Tilknyttet Emby Connect';
 
   @override
-  String get adminEmbyConnectPending =>
-      'Invitation sendt. Tilknytningen oprettes, når den accepteres.';
+  String get adminEmbyConnectPending => 'Invitation sendt. Tilknytningen oprettes, når den accepteres.';
 
   @override
   String get adminEmbyConnectUnlinked => 'Tilknytning til Emby Connect fjernet';
 
   @override
-  String get adminEmbyConnectNotFound =>
-      'Der findes ingen Emby Connect-konto med det brugernavn eller den e-mail.';
+  String get adminEmbyConnectNotFound => 'Der findes ingen Emby Connect-konto med det brugernavn eller den e-mail.';
 
   @override
   String get adminLibImportPlaylists => 'Importer filer med afspilningslister';
@@ -7435,12 +7106,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibForcedSubtitlesOnly => 'Download kun tvungne undertekster';
 
   @override
-  String get adminLibImportCollections =>
-      'Importer samlinger fra metadata-downloadere';
+  String get adminLibImportCollections => 'Importer samlinger fra metadata-downloadere';
 
   @override
-  String get adminLibThumbnailInterval =>
-      'Interval for miniaturebilleder til forhåndsvisning';
+  String get adminLibThumbnailInterval => 'Interval for miniaturebilleder til forhåndsvisning';
 
   @override
   String adminLibThumbnailEverySeconds(int count) {
@@ -7451,8 +7120,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibThumbnailAtChapters => 'Ved kapitelmarkører';
 
   @override
-  String get adminLibSaveThumbnailsWithMedia =>
-      'Gem miniaturebilleder til forhåndsvisning i mediemapper';
+  String get adminLibSaveThumbnailsWithMedia => 'Gem miniaturebilleder til forhåndsvisning i mediemapper';
 
   @override
   String get adminLibrarySectionMarkers => 'Intromarkører';
@@ -7461,15 +7129,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibIntroDetection => 'Registrer introer';
 
   @override
-  String get adminLibIntroDetectionDuringScan =>
-      'Registrer introer under biblioteksscanningen';
+  String get adminLibIntroDetectionDuringScan => 'Registrer introer under biblioteksscanningen';
 
   @override
   String get adminProviderEmbyGuide => 'Emby-guidedata';
 
   @override
-  String get adminLiveTvEmbyGuideSelectLineup =>
-      'Vælg en kanalliste. Hvis der ikke vises nogen, skal du tjekke postnummeret. Kanallister kræver Emby Premiere.';
+  String get adminLiveTvEmbyGuideSelectLineup => 'Vælg en kanalliste. Hvis der ikke vises nogen, skal du tjekke postnummeret. Kanallister kræver Emby Premiere.';
 
   @override
   String get adminLiveTvWakeServer => 'Væk serveren til optagelser';
@@ -7478,19 +7144,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminDrawerLiveTvChannels => 'Live-tv-kanaler';
 
   @override
-  String get adminPageDescLiveTvChannels =>
-      'Slå kanaler til og fra, og vælg deres rækkefølge';
+  String get adminPageDescLiveTvChannels => 'Slå kanaler til og fra, og vælg deres rækkefølge';
 
   @override
-  String get adminLiveTvChannelsEmpty =>
-      'Ingen kanaler endnu. De vises her, når en tuner er sat op, og serveren har importeret dens kanaler.';
+  String get adminLiveTvChannelsEmpty => 'Ingen kanaler endnu. De vises her, når en tuner er sat op, og serveren har importeret dens kanaler.';
 
   @override
   String get adminTranscodingHwaAdvanced => 'Fremskreden';
 
   @override
-  String get adminTranscodingHwaHelp =>
-      'Med Avanceret kan du vælge hardware-codecs og deres rækkefølge.';
+  String get adminTranscodingHwaHelp => 'Med Avanceret kan du vælge hardware-codecs og deres rækkefølge.';
 
   @override
   String get adminTranscodingHwDecoders => 'Foretrukne hardware-dekodere';
@@ -7499,84 +7162,67 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminTranscodingHwEncoders => 'Foretrukne hardware-encodere';
 
   @override
-  String get adminTranscodingTempPathHelp =>
-      'Her gemmer transkoderen sine arbejdsfiler. Lad feltet stå tomt for at bruge serverens datamappe.';
+  String get adminTranscodingTempPathHelp => 'Her gemmer transkoderen sine arbejdsfiler. Lad feltet stå tomt for at bruge serverens datamappe.';
 
   @override
-  String get adminTranscodingThrottleHelp =>
-      'Sænker hastigheden på transkodningen, når der er bufret nok, for at mindske CPU-forbruget.';
+  String get adminTranscodingThrottleHelp => 'Sænker hastigheden på transkodningen, når der er bufret nok, for at mindske CPU-forbruget.';
 
   @override
-  String get adminTranscodingDownmixHelp =>
-      'Hæver lydstyrken, når lyden nedmikses. 1 bevarer den oprindelige lydstyrke.';
+  String get adminTranscodingDownmixHelp => 'Hæver lydstyrken, når lyden nedmikses. 1 bevarer den oprindelige lydstyrke.';
 
   @override
-  String get adminTranscodingFontExtraction =>
-      'Tillad løbende udtrækning af skrifttyper';
+  String get adminTranscodingFontExtraction => 'Tillad løbende udtrækning af skrifttyper';
 
   @override
-  String get adminTranscodingMaxResolution =>
-      'Maks. opløsning ved transkodning';
+  String get adminTranscodingMaxResolution => 'Maks. opløsning ved transkodning';
 
   @override
-  String get adminTranscodingMaxResolutionHelp =>
-      'En grænse for al transkodning, uanset hvilken kvalitet appen beder om.';
+  String get adminTranscodingMaxResolutionHelp => 'En grænse for al transkodning, uanset hvilken kvalitet appen beder om.';
 
   @override
-  String get adminTranscodingToneMapSoftware =>
-      'Tone mapping ved software-transkodning';
+  String get adminTranscodingToneMapSoftware => 'Tone mapping ved software-transkodning';
 
   @override
-  String get adminTranscodingToneMapHardware =>
-      'Tone mapping ved hardware-transkodning';
+  String get adminTranscodingToneMapHardware => 'Tone mapping ved hardware-transkodning';
 
   @override
-  String get adminTranscodingToneMapHelp =>
-      'Forhindrer, at HDR-video ser mørk og udvasket ud, når den transkodes.';
+  String get adminTranscodingToneMapHelp => 'Forhindrer, at HDR-video ser mørk og udvasket ud, når den transkodes.';
 
   @override
   String get adminNetworkingLocalAddress => 'Lokal IP-adresse';
 
   @override
-  String get adminNetworkingLocalAddressHelp =>
-      'Den lokale adresse, som serveren oplyser til apps. Lad feltet stå tomt for at registrere den automatisk.';
+  String get adminNetworkingLocalAddressHelp => 'Den lokale adresse, som serveren oplyser til apps. Lad feltet stå tomt for at registrere den automatisk.';
 
   @override
-  String get adminNetworkingBehindProxy =>
-      'HTTPS håndteres af en reverse proxy';
+  String get adminNetworkingBehindProxy => 'HTTPS håndteres af en reverse proxy';
 
   @override
   String get adminNetworkingExternalDomain => 'Eksternt domæne';
 
   @override
-  String get adminNetworkingExternalDomainHelp =>
-      'Et domæne eller dynamisk DNS-navn til fjernforbindelser uden protokol eller port. Et brugerdefineret certifikat kræver det.';
+  String get adminNetworkingExternalDomainHelp => 'Et domæne eller dynamisk DNS-navn til fjernforbindelser uden protokol eller port. Et brugerdefineret certifikat kræver det.';
 
   @override
   String get adminNetworkingUpnp => 'Aktiver automatisk portmapping';
 
   @override
-  String get adminNetworkingUpnpHelp =>
-      'Forsøger at mappe den offentlige port til den lokale port via UPnP. Nogle routere understøtter det ikke.';
+  String get adminNetworkingUpnpHelp => 'Forsøger at mappe den offentlige port til den lokale port via UPnP. Nogle routere understøtter det ikke.';
 
   @override
-  String get adminNetworkingProxyHeaders =>
-      'Læs proxy-headere for at finde klientadresser';
+  String get adminNetworkingProxyHeaders => 'Læs proxy-headere for at finde klientadresser';
 
   @override
-  String get adminNetworkingProxyHeadersHelp =>
-      'Bruger headere som X-Forwarded-For til at finde hver klients adresse. Slå kun dette til bag en reverse proxy.';
+  String get adminNetworkingProxyHeadersHelp => 'Bruger headere som X-Forwarded-For til at finde hver klients adresse. Slå kun dette til bag en reverse proxy.';
 
   @override
-  String get adminNetworkingProxyHeadersRemote =>
-      'Kun når de indeholder fjernadresser';
+  String get adminNetworkingProxyHeadersRemote => 'Kun når de indeholder fjernadresser';
 
   @override
   String get adminNetworkingIpv4Only => 'Brug IPv4 til udgående anmodninger';
 
   @override
-  String get adminNetworkingIpv4OnlyHelp =>
-      'Bruges, hvis metadataudbydere og andre tjenester ikke kan nås via IPv6.';
+  String get adminNetworkingIpv4OnlyHelp => 'Bruges, hvis metadataudbydere og andre tjenester ikke kan nås via IPv6.';
 
   @override
   String get adminOnePerLine => 'Én pr. linje';
@@ -7585,8 +7231,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminStreamingStreamLimit => 'Maks. samtidige videostreams';
 
   @override
-  String get adminStreamingStreamLimitHelp =>
-      'Hvor mange videoer der kan afspilles samtidig på tværs af serveren. 0 betyder ingen grænse.';
+  String get adminStreamingStreamLimitHelp => 'Hvor mange videoer der kan afspilles samtidig på tværs af serveren. 0 betyder ingen grænse.';
 
   @override
   String get adminSyncJobsConversions => 'Konverteringsjob';
@@ -7635,37 +7280,31 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPageDescDatabase => 'Cachestørrelse og vedligeholdelse';
 
   @override
-  String get adminDatabaseWarning =>
-      'Dette er avancerede indstillinger. Lad dem stå på standardværdierne, medmindre du har en grund til at ændre dem.';
+  String get adminDatabaseWarning => 'Dette er avancerede indstillinger. Lad dem stå på standardværdierne, medmindre du har en grund til at ændre dem.';
 
   @override
   String get adminDatabaseCacheSize => 'Cachestørrelse for database (MB)';
 
   @override
-  String get adminDatabaseCacheSizeHelp =>
-      'Hvor meget af hver databasefil serveren gemmer i hukommelsen. Mere kan gøre serveren hurtigere. Træder i kraft efter genstart.';
+  String get adminDatabaseCacheSizeHelp => 'Hvor meget af hver databasefil serveren gemmer i hukommelsen. Mere kan gøre serveren hurtigere. Træder i kraft efter genstart.';
 
   @override
-  String get adminDatabaseOptimize =>
-      'Optimer databasen, når serveren lukker ned';
+  String get adminDatabaseOptimize => 'Optimer databasen, når serveren lukker ned';
 
   @override
-  String get adminDatabaseOptimizeHelp =>
-      'Som regel gør det intet, men indimellem køres en analyse, som hjælper serverens forespørgsler. Nedlukninger kan tage længere tid.';
+  String get adminDatabaseOptimizeHelp => 'Som regel gør det intet, men indimellem køres en analyse, som hjælper serverens forespørgsler. Nedlukninger kan tage længere tid.';
 
   @override
   String get adminDatabaseAnalysisLimit => 'Rækkegrænse for analyse';
 
   @override
-  String get adminDatabaseAnalysisLimitHelp =>
-      'Cirka hvor mange rækker i hvert indeks optimeringen læser. Flere rækker fungerer bedre, men kan gøre nedlukninger langsommere.';
+  String get adminDatabaseAnalysisLimitHelp => 'Cirka hvor mange rækker i hvert indeks optimeringen læser. Flere rækker fungerer bedre, men kan gøre nedlukninger langsommere.';
 
   @override
   String get adminDatabaseVacuum => 'Kør vacuum på databasen ved næste opstart';
 
   @override
-  String get adminDatabaseVacuumHelp =>
-      'Genopbygger databasefilen, så den fylder mindst muligt, hvilket kan forbedre ydeevnen. Serveren kan ikke bruges, mens det kører, og viser ikke noget fremskridt, så tving den ikke til at lukke. Indstillingen slår sig selv fra igen efter den opstart.';
+  String get adminDatabaseVacuumHelp => 'Genopbygger databasefilen, så den fylder mindst muligt, hvilket kan forbedre ydeevnen. Serveren kan ikke bruges, mens det kører, og viser ikke noget fremskridt, så tving den ikke til at lukke. Indstillingen slår sig selv fra igen efter den opstart.';
 
   @override
   String get adminDrawerCinemaIntros => 'Biografintroer';
@@ -7677,19 +7316,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminCinemaIntrosPlayBefore => 'Afspil introer før';
 
   @override
-  String get adminCinemaIntrosUpcoming =>
-      'Medtag trailere fra nye og kommende film';
+  String get adminCinemaIntrosUpcoming => 'Medtag trailere fra nye og kommende film';
 
   @override
   String get adminCinemaIntrosOlder => 'Medtag trailere fra ældre film';
 
   @override
-  String get adminCinemaIntrosLibrary =>
-      'Medtag trailere fra film i mine biblioteker';
+  String get adminCinemaIntrosLibrary => 'Medtag trailere fra film i mine biblioteker';
 
   @override
-  String get adminCinemaIntrosLibraryHelp =>
-      'Kræver, at lokale trailere er sat op.';
+  String get adminCinemaIntrosLibraryHelp => 'Kræver, at lokale trailere er sat op.';
 
   @override
   String get adminCinemaIntrosCount => 'Antal trailere, der skal afspilles';
@@ -7698,38 +7334,31 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminCinemaIntrosParental => 'Smart forældrekontrol';
 
   @override
-  String get adminCinemaIntrosParentalHelp =>
-      'Vælger kun trailere med samme eller lavere aldersgrænse end det, der ses.';
+  String get adminCinemaIntrosParentalHelp => 'Vælger kun trailere med samme eller lavere aldersgrænse end det, der ses.';
 
   @override
-  String get adminCinemaIntrosUnwatchedOnly =>
-      'Afspil kun introer før uset indhold';
+  String get adminCinemaIntrosUnwatchedOnly => 'Afspil kun introer før uset indhold';
 
   @override
-  String get adminCinemaIntrosSimilarOnly =>
-      'Afspil kun trailere, der minder om det, der ses';
+  String get adminCinemaIntrosSimilarOnly => 'Afspil kun trailere, der minder om det, der ses';
 
   @override
-  String get adminCinemaIntrosSimilarOnlyHelp =>
-      'Baseret på fælles genrer, tags, studier osv.';
+  String get adminCinemaIntrosSimilarOnlyHelp => 'Baseret på fælles genrer, tags, studier osv.';
 
   @override
   String get adminCinemaIntrosCustom => 'Brugerdefinerede introer';
 
   @override
-  String get adminCinemaIntrosCustomPath =>
-      'Mappe til brugerdefinerede introer';
+  String get adminCinemaIntrosCustomPath => 'Mappe til brugerdefinerede introer';
 
   @override
-  String get adminCinemaIntrosCustomPathHelp =>
-      'En mappe med videoer. Én vælges tilfældigt og afspilles efter trailerne.';
+  String get adminCinemaIntrosCustomPathHelp => 'En mappe med videoer. Én vælges tilfældigt og afspilles efter trailerne.';
 
   @override
   String get adminCinemaIntrosCodecPath => 'Mappe til codec-introer';
 
   @override
-  String get adminCinemaIntrosCodecPathHelp =>
-      'En mappe med videoer. Én, hvis filnavn matcher video-codec, lyd-codec, lydprofil eller et tag, afspilles før hovedfilmen.';
+  String get adminCinemaIntrosCodecPathHelp => 'En mappe med videoer. Én, hvis filnavn matcher video-codec, lyd-codec, lydprofil eller et tag, afspilles før hovedfilmen.';
 
   @override
   String get adminDrawerDlna => 'DLNA';
@@ -7741,29 +7370,25 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminDlnaPlayTo => 'Aktiver DLNA Play To';
 
   @override
-  String get adminDlnaPlayToHelp =>
-      'Emby kan finde enheder på dit netværk og fjernstyre dem.';
+  String get adminDlnaPlayToHelp => 'Emby kan finde enheder på dit netværk og fjernstyre dem.';
 
   @override
   String get adminDlnaServer => 'Aktiver DLNA-serveren';
 
   @override
-  String get adminDlnaServerHelp =>
-      'Gør det muligt for serveren at streame medier til DLNA-enheder.';
+  String get adminDlnaServerHelp => 'Gør det muligt for serveren at streame medier til DLNA-enheder.';
 
   @override
   String get adminDlnaDefaultUser => 'Standardbruger';
 
   @override
-  String get adminDlnaDefaultUserHelp =>
-      'Hvilken brugers biblioteker tilsluttede enheder kan se. En enhedsprofil kan tilsidesætte dette.';
+  String get adminDlnaDefaultUserHelp => 'Hvilken brugers biblioteker tilsluttede enheder kan se. En enhedsprofil kan tilsidesætte dette.';
 
   @override
   String get adminDlnaDebugLog => 'Aktiver DLNA-debuglogning';
 
   @override
-  String get adminDlnaDebugLogHelp =>
-      'Opretter store logfiler. Slå det kun til under fejlfinding.';
+  String get adminDlnaDebugLogHelp => 'Opretter store logfiler. Slå det kun til under fejlfinding.';
 
   @override
   String get adminDrawerCameraUpload => 'Kameraupload';
@@ -7775,12 +7400,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminCameraUploadPath => 'Mappe til kameraupload';
 
   @override
-  String get adminCameraUploadPathHelp =>
-      'Lad feltet stå tomt for at bruge standardmappen. En brugerdefineret mappe skal også tilføjes som et bibliotek.';
+  String get adminCameraUploadPathHelp => 'Lad feltet stå tomt for at bruge standardmappen. En brugerdefineret mappe skal også tilføjes som et bibliotek.';
 
   @override
-  String get adminCameraUploadSubfolders =>
-      'Opret en undermappe til hver enhed';
+  String get adminCameraUploadSubfolders => 'Opret en undermappe til hver enhed';
 
   @override
   String get adminDrawerConversions => 'Konverteringer';
@@ -7792,15 +7415,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminConversionsTempPath => 'Mappe til midlertidige filer';
 
   @override
-  String get adminConversionsTempPathHelp =>
-      'Her gemmes medier, mens de konverteres.';
+  String get adminConversionsTempPathHelp => 'Her gemmes medier, mens de konverteres.';
 
   @override
   String get adminConversionsFullSpeed => 'Konverter med fuld hastighed';
 
   @override
-  String get adminConversionsFullSpeedHelp =>
-      'Konverteringer kører som standard langsomt for at holde belastningen nede.';
+  String get adminConversionsFullSpeedHelp => 'Konverteringer kører som standard langsomt for at holde belastningen nede.';
 
   @override
   String get adminDrawerPremiere => 'Emby Premiere';
@@ -7815,8 +7436,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPremiereInactive => 'Denne server har ingen Premiere-nøgle.';
 
   @override
-  String get adminPremiereKeyInvalid =>
-      'Der er angivet en nøgle, men den er ikke aktiv. Den er muligvis tastet forkert eller udløbet.';
+  String get adminPremiereKeyInvalid => 'Der er angivet en nøgle, men den er ikke aktiv. Den er muligvis tastet forkert eller udløbet.';
 
   @override
   String get adminPremiereCurrentKey => 'Nuværende nøgle';
@@ -7825,8 +7445,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPremiereNewKey => 'Ny nøgle';
 
   @override
-  String get adminPremiereNewKeyHint =>
-      'Indsæt nøglen fra din e-mail fra Emby Premiere.';
+  String get adminPremiereNewKeyHint => 'Indsæt nøglen fra din e-mail fra Emby Premiere.';
 
   @override
   String get adminPremiereSaveKey => 'Gem nøgle';
@@ -7835,8 +7454,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPremiereRemoveKey => 'Fjern nøgle';
 
   @override
-  String get adminPremiereKeyRejected =>
-      'Emby gemte nøglen, men accepterede den ikke.';
+  String get adminPremiereKeyRejected => 'Emby gemte nøglen, men accepterede den ikke.';
 
   @override
   String get adminPremiereLoadFailed => 'Kunne ikke indlæse Premiere-status';
@@ -7845,12 +7463,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get embyPremiereRequiredTitle => 'Emby Premiere påkrævet';
 
   @override
-  String get embyPremiereRequiredBody =>
-      'Dette kræver et aktivt Emby Premiere-abonnement på serveren.';
+  String get embyPremiereRequiredBody => 'Dette kræver et aktivt Emby Premiere-abonnement på serveren.';
 
   @override
-  String get embyPremiereRequiredSaveBody =>
-      'Dette kræver et aktivt Emby Premiere-abonnement. Emby beholder indstillingen, men bruger den ikke, før Premiere er aktiv.';
+  String get embyPremiereRequiredSaveBody => 'Dette kræver et aktivt Emby Premiere-abonnement. Emby beholder indstillingen, men bruger den ikke, før Premiere er aktiv.';
 
   @override
   String get embyPremiereLearnMore => 'Læs mere';
@@ -7862,8 +7478,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get embyPremiereEnterKey => 'Indtast nøgle';
 
   @override
-  String get adminPremiereNote =>
-      'Kræver Emby Premiere. Serveren beholder denne indstilling, men bruger den ikke, før Premiere er aktiv.';
+  String get adminPremiereNote => 'Kræver Emby Premiere. Serveren beholder denne indstilling, men bruger den ikke, før Premiere er aktiv.';
 
   @override
   String adminExternalIdLabel(String name) {
@@ -7889,12 +7504,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminExternalIdTypeBook => 'Bog';
 
   @override
-  String get adminPlaybackHwAccelWarning =>
-      'Hardwareacceleration kan være ustabil på nogle systemer. Hold operativsystemet og videodriverne opdateret, og sæt dette tilbage til Ingen, hvis videoen holder op med at afspille.';
+  String get adminPlaybackHwAccelWarning => 'Hardwareacceleration kan være ustabil på nogle systemer. Hold operativsystemet og videodriverne opdateret, og sæt dette tilbage til Ingen, hvis videoen holder op med at afspille.';
 
   @override
-  String get adminLibMetadataChangeHelp =>
-      'Ændringer i metadataindstillinger gælder for nyt indhold. For at opdatere eksisterende indhold skal du opdatere det fra dets detaljeside eller opdatere biblioteket.';
+  String get adminLibMetadataChangeHelp => 'Ændringer i metadataindstillinger gælder for nyt indhold. For at opdatere eksisterende indhold skal du opdatere det fra dets detaljeside eller opdatere biblioteket.';
 
   @override
   String get adminLibFetcherSettings => 'Henterindstillinger';
@@ -7908,12 +7521,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibFetchImages => 'Hent billeder';
 
   @override
-  String get adminLibMaxBackdrops =>
-      'Maksimalt antal baggrundsbilleder pr. element';
+  String get adminLibMaxBackdrops => 'Maksimalt antal baggrundsbilleder pr. element';
 
   @override
-  String get adminLibMinBackdropWidth =>
-      'Mindste bredde for download af baggrundsbilleder';
+  String get adminLibMinBackdropWidth => 'Mindste bredde for download af baggrundsbilleder';
 
   @override
   String get adminImageTypeArt => 'Clearart';
@@ -7934,8 +7545,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminActivityMediaDetails => 'Mediedetaljer';
 
   @override
-  String get adminNetworkingOtherPublishedUriHint =>
-      'f.eks. 192.168.1.0/24=http://192.168.1.5:8096';
+  String get adminNetworkingOtherPublishedUriHint => 'f.eks. 192.168.1.0/24=http://192.168.1.5:8096';
 
   @override
   String get adminMetadataFieldOriginalLanguage => 'Originalsprog';
@@ -8004,12 +7614,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminMetadataSectionRatings => 'Bedømmelser';
 
   @override
-  String get adminMetadataItemLocked =>
-      'Metadata for dette element er låst. Lås det op, før du identificerer det.';
+  String get adminMetadataItemLocked => 'Metadata for dette element er låst. Lås det op, før du identificerer det.';
 
   @override
-  String get adminMetadataNameOrIdRequired =>
-      'Indtast et navn eller et eksternt id.';
+  String get adminMetadataNameOrIdRequired => 'Indtast et navn eller et eksternt id.';
 
   @override
   String get adminLibMetadataReaders => 'Metadatalæsere';
@@ -8026,40 +7634,34 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibEnableLibrary => 'Aktiver biblioteket';
 
   @override
-  String get adminLibEnableLibraryHelp =>
-      'Deaktivering af biblioteket skjuler det i alle brugervisninger.';
+  String get adminLibEnableLibraryHelp => 'Deaktivering af biblioteket skjuler det i alle brugervisninger.';
 
   @override
   String get adminLibSaveLyricsWithMedia => 'Gem sangtekster i mediemapper';
 
   @override
-  String get adminLibUseCustomTagDelimiters =>
-      'Brug brugerdefineret tag-afgrænser';
+  String get adminLibUseCustomTagDelimiters => 'Brug brugerdefineret tag-afgrænser';
 
   @override
   String get adminLibCustomTagDelimiters => 'Brugerdefineret tag-afgrænser';
 
   @override
-  String get adminLibCustomTagDelimitersHelp =>
-      'Tegn, der skal behandles som afgrænsere til at adskille tags.';
+  String get adminLibCustomTagDelimitersHelp => 'Tegn, der skal behandles som afgrænsere til at adskille tags.';
 
   @override
   String get adminLibDelimiterWhitelist => 'Hvidliste for afgrænsere';
 
   @override
-  String get adminLibDelimiterWhitelistHelp =>
-      'Elementer, der skal udelades fra tag-opdeling, ét pr. linje.';
+  String get adminLibDelimiterWhitelistHelp => 'Elementer, der skal udelades fra tag-opdeling, ét pr. linje.';
 
   @override
   String get adminLibDownloadLanguages => 'Sprog til download';
 
   @override
-  String get adminLibraryFolderRequired =>
-      'Tilføj mindst én mappe til dette bibliotek.';
+  String get adminLibraryFolderRequired => 'Tilføj mindst én mappe til dette bibliotek.';
 
   @override
-  String get adminRenameLibraryWarning =>
-      'Hvis du omdøber et bibliotek, går alle dets metadata tabt. Fortsæt med forsigtighed.';
+  String get adminRenameLibraryWarning => 'Hvis du omdøber et bibliotek, går alle dets metadata tabt. Fortsæt med forsigtighed.';
 
   @override
   String adminDeleteLibraryConfirm(String name) {
@@ -8067,8 +7669,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get adminDeleteLibraryLocations =>
-      'Disse medieplaceringer fjernes fra biblioteket:';
+  String get adminDeleteLibraryLocations => 'Disse medieplaceringer fjernes fra biblioteket:';
 
   @override
   String get adminRefreshMode => 'Opdateringstilstand';
@@ -8080,12 +7681,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminRefreshModeMissing => 'Søg efter manglende metadata';
 
   @override
-  String get adminReplaceTrickplayImages =>
-      'Erstat eksisterende trickplay-billeder';
+  String get adminReplaceTrickplayImages => 'Erstat eksisterende trickplay-billeder';
 
   @override
-  String get adminRefreshDialogHelp =>
-      'Metadata opdateres ud fra de indstillinger og internettjenester, der er aktiveret i kontrolpanelet.';
+  String get adminRefreshDialogHelp => 'Metadata opdateres ud fra de indstillinger og internettjenester, der er aktiveret i kontrolpanelet.';
 
   @override
   String adminActivityCount(String shown, String total) {
@@ -8123,15 +7722,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLiveTvDeleteTuner => 'Slet tunerenhed';
 
   @override
-  String get adminLiveTvDeleteTunerConfirm =>
-      'Er du sikker på, at du vil slette denne tunerenhed?';
+  String get adminLiveTvDeleteTunerConfirm => 'Er du sikker på, at du vil slette denne tunerenhed?';
 
   @override
   String get adminLiveTvDeleteProvider => 'Slet udbyder af tv-guide';
 
   @override
-  String get adminLiveTvDeleteProviderConfirm =>
-      'Er du sikker på, at du vil slette denne udbyder af tv-guide?';
+  String get adminLiveTvDeleteProviderConfirm => 'Er du sikker på, at du vil slette denne udbyder af tv-guide?';
 
   @override
   String get adminLiveTvProviderSaved => 'Udbyder af tv-guide gemt';
@@ -8149,8 +7746,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLiveTvNoTunerChannels => 'Ingen tunerkanaler fundet';
 
   @override
-  String get adminLiveTvXmltvPathHelp =>
-      'En sti eller URL til en XMLTV-fil. Serveren læser den og kontrollerer den for opdateringer. Du er selv ansvarlig for at oprette og opdatere filen.';
+  String get adminLiveTvXmltvPathHelp => 'En sti eller URL til en XMLTV-fil. Serveren læser den og kontrollerer den for opdateringer. Du er selv ansvarlig for at oprette og opdatere filen.';
 
   @override
   String adminLiveTvSdCreateAccount(String url) {
@@ -8164,23 +7760,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLiveTvSdLineup => 'Kanaloversigt';
 
   @override
-  String get adminLiveTvSdSelectLineup =>
-      'Vælg en kanaloversigt. Hvis der ikke vises nogen, skal du kontrollere dit brugernavn, din adgangskode og dit postnummer.';
+  String get adminLiveTvSdSelectLineup => 'Vælg en kanaloversigt. Hvis der ikke vises nogen, skal du kontrollere dit brugernavn, din adgangskode og dit postnummer.';
 
   @override
-  String get adminLiveTvGuideDays =>
-      'Antal dages tv-guidedata, der skal downloades';
+  String get adminLiveTvGuideDays => 'Antal dages tv-guidedata, der skal downloades';
 
   @override
-  String get adminLiveTvGuideDaysHelp =>
-      'Flere dage gør det muligt at planlægge længere frem og se flere programoversigter, men det tager længere tid at downloade. Automatisk vælger en værdi ud fra antallet af kanaler.';
+  String get adminLiveTvGuideDaysHelp => 'Flere dage gør det muligt at planlægge længere frem og se flere programoversigter, men det tager længere tid at downloade. Automatisk vælger en værdi ud fra antallet af kanaler.';
 
   @override
   String get adminLiveTvRecordingPath => 'Standardsti til optagelser';
 
   @override
-  String get adminLiveTvRecordingPathHelp =>
-      'Her gemmes optagelserne. Hvis feltet er tomt, bruges serverens programdatamappe.';
+  String get adminLiveTvRecordingPathHelp => 'Her gemmes optagelserne. Hvis feltet er tomt, bruges serverens programdatamappe.';
 
   @override
   String get adminLiveTvStartWhenPossible => 'Start, når det er muligt';
@@ -8198,8 +7790,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLiveTvSectionGuide => 'Tv-guidedata';
 
   @override
-  String get adminLiveTvSectionDefaultRecording =>
-      'Standardindstillinger for optagelser';
+  String get adminLiveTvSectionDefaultRecording => 'Standardindstillinger for optagelser';
 
   @override
   String get adminLiveTvSectionMetadata => 'Metadata for optagelser';
@@ -8222,15 +7813,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminDeleteFromAllLibraries => 'Alle biblioteker';
 
   @override
-  String get adminUserDisabledBanner =>
-      'Denne bruger er deaktiveret. Slå Deaktiveret fra under Tilladelser for at lade brugeren logge ind igen.';
+  String get adminUserDisabledBanner => 'Denne bruger er deaktiveret. Slå Deaktiveret fra under Tilladelser for at lade brugeren logge ind igen.';
 
   @override
   String get adminNewPasswordEmpty => 'Ny adgangskode må ikke være tom';
 
   @override
-  String get adminScheduleStartBeforeEnd =>
-      'Starttidspunktet skal være før sluttidspunktet';
+  String get adminScheduleStartBeforeEnd => 'Starttidspunktet skal være før sluttidspunktet';
 
   @override
   String get adminDashboardAlerts => 'Underretninger';
@@ -8294,8 +7883,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminDeleteTaskTrigger => 'Slet opgaveudløser';
 
   @override
-  String get adminDeleteTaskTriggerConfirm =>
-      'Er du sikker på, at du vil slette denne opgaveudløser?';
+  String get adminDeleteTaskTriggerConfirm => 'Er du sikker på, at du vil slette denne opgaveudløser?';
 
   @override
   String adminTaskTriggerEveryMinutes(String minutes) {
@@ -8324,8 +7912,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminTranscodingDecodingFor => 'Aktiver hardwareafkodning for';
 
   @override
-  String get adminTranscodingThreadCountHelp =>
-      'Det maksimale antal tråde, en transkodning kan bruge. Færre tråde reducerer CPU-forbruget, men det kan være for langsomt til jævn afspilning.';
+  String get adminTranscodingThreadCountHelp => 'Det maksimale antal tråde, en transkodning kan bruge. Færre tråde reducerer CPU-forbruget, men det kan være for langsomt til jævn afspilning.';
 
   @override
   String get adminTranscodingThreadMax => 'Max';
@@ -8334,15 +7921,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminTranscodingFfmpegPath => 'FFmpeg-sti';
 
   @override
-  String get adminTranscodingFfmpegPathHelp =>
-      'Den FFmpeg, som serveren kører. Den indstilles på serveren, ikke her.';
+  String get adminTranscodingFfmpegPathHelp => 'Den FFmpeg, som serveren kører. Den indstilles på serveren, ikke her.';
 
   @override
   String get adminTranscodingAudioSeek => 'Spolestrategi for lyd';
 
   @override
-  String get adminTranscodingAudioSeekHelp =>
-      'Hvordan serveren håndterer lyd, når du spoler i en HLS-stream.';
+  String get adminTranscodingAudioSeekHelp => 'Hvordan serveren håndterer lyd, når du spoler i en HLS-stream.';
 
   @override
   String get adminTranscodingTrimCopiedAudio => 'Trim kopieret lyd';
@@ -8351,20 +7936,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminTranscodingTranscodeAudio => 'Transkod lyd';
 
   @override
-  String get adminResumeMinAudiobookMinutes =>
-      'Minimumstid for at fortsætte lydbog (minutter)';
+  String get adminResumeMinAudiobookMinutes => 'Minimumstid for at fortsætte lydbog (minutter)';
 
   @override
-  String get adminResumeMinAudiobookHelp =>
-      'Lydbøger, der stoppes før dette tidspunkt, tæller som uafspillede.';
+  String get adminResumeMinAudiobookHelp => 'Lydbøger, der stoppes før dette tidspunkt, tæller som uafspillede.';
 
   @override
-  String get adminResumeAudiobookRemaining =>
-      'Resterende minutter for at fortsætte lydbog';
+  String get adminResumeAudiobookRemaining => 'Resterende minutter for at fortsætte lydbog';
 
   @override
-  String get adminResumeAudiobookRemainingHelp =>
-      'Lydbøger, der stoppes med mindre end dette antal minutter tilbage, tæller som afspillede.';
+  String get adminResumeAudiobookRemainingHelp => 'Lydbøger, der stoppes med mindre end dette antal minutter tilbage, tæller som afspillede.';
 
   @override
   String get adminBrandingSplashSection => 'Opstartsskærm';
@@ -8373,19 +7954,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminBrandingSectionWebClient => 'Webklient';
 
   @override
-  String get adminBrandingSplashSizeHint =>
-      'Brugerdefinerede billeder bør have et billedformat på 16x9 og en minimumsstørrelse på 1920x1080.';
+  String get adminBrandingSplashSizeHint => 'Brugerdefinerede billeder bør have et billedformat på 16x9 og en minimumsstørrelse på 1920x1080.';
 
   @override
-  String get adminNetworkingSectionServerAddress =>
-      'Indstillinger for serveradresse';
+  String get adminNetworkingSectionServerAddress => 'Indstillinger for serveradresse';
 
   @override
   String get adminNetworkingSectionHttps => 'HTTPS-indstillinger';
 
   @override
-  String get adminNetworkingSectionRemoteAccess =>
-      'Indstillinger for fjernadgang';
+  String get adminNetworkingSectionRemoteAccess => 'Indstillinger for fjernadgang';
 
   @override
   String get adminNetworkingSectionIpProtocols => 'IP-protokoller';
@@ -8394,148 +7972,118 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminNetworkingSectionDiscovery => 'Netværksregistrering';
 
   @override
-  String get adminNetworkingSectionFirewall =>
-      'Firewall- og proxyindstillinger';
+  String get adminNetworkingSectionFirewall => 'Firewall- og proxyindstillinger';
 
   @override
   String get adminNetworkingLocalHttpPort => 'Lokalt HTTP-portnummer';
 
   @override
-  String get adminNetworkingLocalHttpPortHelp =>
-      'TCP-portnummeret til HTTP-serveren.';
+  String get adminNetworkingLocalHttpPortHelp => 'TCP-portnummeret til HTTP-serveren.';
 
   @override
-  String get adminNetworkingEnableHttpsHelp =>
-      'Lyt på HTTPS-porten. Der skal også være angivet et gyldigt certifikat, for at dette træder i kraft.';
+  String get adminNetworkingEnableHttpsHelp => 'Lyt på HTTPS-porten. Der skal også være angivet et gyldigt certifikat, for at dette træder i kraft.';
 
   @override
   String get adminNetworkingLocalHttpsPort => 'Lokalt HTTPS-portnummer';
 
   @override
-  String get adminNetworkingLocalHttpsPortHelp =>
-      'TCP-portnummeret til HTTPS-serveren.';
+  String get adminNetworkingLocalHttpsPortHelp => 'TCP-portnummeret til HTTPS-serveren.';
 
   @override
-  String get adminNetworkingBaseUrlHelp =>
-      'Tilføjer en undermappe til serverens URL, for eksempel https://example.com/jellyfin.';
+  String get adminNetworkingBaseUrlHelp => 'Tilføjer en undermappe til serverens URL, for eksempel https://example.com/jellyfin.';
 
   @override
   String get adminNetworkingBindAddress => 'Bind til lokal netværksadresse';
 
   @override
-  String get adminNetworkingBindAddressHelp =>
-      'Tilsidesætter HTTP-serverens lokale IP-adresse. Lad feltet stå tomt for at binde til alle adresser. Ændringen kræver en genstart.';
+  String get adminNetworkingBindAddressHelp => 'Tilsidesætter HTTP-serverens lokale IP-adresse. Lad feltet stå tomt for at binde til alle adresser. Ændringen kræver en genstart.';
 
   @override
-  String get adminNetworkingLanNetworksHelp =>
-      'IP-adresser eller IP/netmaske-angivelser for netværk, der behandles som lokale i forbindelse med båndbredde- og fjernadgangsgrænser. Lad feltet stå tomt for at behandle alle RFC1918-adresser som lokale.';
+  String get adminNetworkingLanNetworksHelp => 'IP-adresser eller IP/netmaske-angivelser for netværk, der behandles som lokale i forbindelse med båndbredde- og fjernadgangsgrænser. Lad feltet stå tomt for at behandle alle RFC1918-adresser som lokale.';
 
   @override
-  String get adminNetworkingKnownProxiesHelp =>
-      'IP-adresser eller værtsnavne på de proxyer, der står foran denne server. Nødvendigt for at læse X-Forwarded-For-headere. Ændringen kræver en genstart.';
+  String get adminNetworkingKnownProxiesHelp => 'IP-adresser eller værtsnavne på de proxyer, der står foran denne server. Nødvendigt for at læse X-Forwarded-For-headere. Ændringen kræver en genstart.';
 
   @override
-  String get adminNetworkingCustomCertPath =>
-      'Sti til brugerdefineret SSL-certifikat';
+  String get adminNetworkingCustomCertPath => 'Sti til brugerdefineret SSL-certifikat';
 
   @override
-  String get adminNetworkingCertPathHelp =>
-      'Sti til en PKCS #12-fil med et certifikat og en privat nøgle til TLS på et brugerdefineret domæne.';
+  String get adminNetworkingCertPathHelp => 'Sti til en PKCS #12-fil med et certifikat og en privat nøgle til TLS på et brugerdefineret domæne.';
 
   @override
-  String get adminNetworkingCertPasswordHelp =>
-      'Indtast adgangskoden, hvis dit certifikat kræver en.';
+  String get adminNetworkingCertPasswordHelp => 'Indtast adgangskoden, hvis dit certifikat kræver en.';
 
   @override
-  String get adminNetworkingAllowRemote =>
-      'Tillad fjernforbindelser til denne server';
+  String get adminNetworkingAllowRemote => 'Tillad fjernforbindelser til denne server';
 
   @override
-  String get adminNetworkingAllowRemoteHelp =>
-      'Når den er slået fra, blokeres alle fjernforbindelser.';
+  String get adminNetworkingAllowRemoteHelp => 'Når den er slået fra, blokeres alle fjernforbindelser.';
 
   @override
-  String get adminNetworkingRemoteIpFilterHelp =>
-      'IP-adresser eller IP/netmaske-angivelser for fjernnetværk. Lad feltet stå tomt for at tillade alle fjernadresser.';
+  String get adminNetworkingRemoteIpFilterHelp => 'IP-adresser eller IP/netmaske-angivelser for fjernnetværk. Lad feltet stå tomt for at tillade alle fjernadresser.';
 
   @override
-  String get adminNetworkingRemoteIpFilterMode =>
-      'Filtertilstand for eksterne IP-adresser';
+  String get adminNetworkingRemoteIpFilterMode => 'Filtertilstand for eksterne IP-adresser';
 
   @override
-  String get adminNetworkingPublicHttpPortHelp =>
-      'Den offentlige port, der er knyttet til den lokale HTTP-port.';
+  String get adminNetworkingPublicHttpPortHelp => 'Den offentlige port, der er knyttet til den lokale HTTP-port.';
 
   @override
-  String get adminNetworkingPublicHttpsPortHelp =>
-      'Den offentlige port, der er knyttet til den lokale HTTPS-port.';
+  String get adminNetworkingPublicHttpsPortHelp => 'Den offentlige port, der er knyttet til den lokale HTTPS-port.';
 
   @override
-  String get adminNetworkingAutoDiscoveryLabel =>
-      'Aktiver automatisk registrering';
+  String get adminNetworkingAutoDiscoveryLabel => 'Aktiver automatisk registrering';
 
   @override
-  String get adminNetworkingAutoDiscoveryHelp =>
-      'Giver apps mulighed for at finde denne server på UDP-port 7359.';
+  String get adminNetworkingAutoDiscoveryHelp => 'Giver apps mulighed for at finde denne server på UDP-port 7359.';
 
   @override
-  String get adminNetworkingSamePublishedUri =>
-      'Brug den samme offentliggjorte server-URI til intern og ekstern adgang';
+  String get adminNetworkingSamePublishedUri => 'Brug den samme offentliggjorte server-URI til intern og ekstern adgang';
 
   @override
   String get adminNetworkingPublishedUri => 'Offentliggjort server-URI';
 
   @override
-  String get adminNetworkingPublishedUriHelp =>
-      'Tilsidesætter den URI, serveren oplyser, baseret på grænsefladen eller klientens IP-adresse.';
+  String get adminNetworkingPublishedUriHelp => 'Tilsidesætter den URI, serveren oplyser, baseret på grænsefladen eller klientens IP-adresse.';
 
   @override
   String get adminNetworkingInternalUri => 'Intern URI';
 
   @override
-  String get adminNetworkingInternalUriHelp =>
-      'Offentliggjort server-URI til intern adgang.';
+  String get adminNetworkingInternalUriHelp => 'Offentliggjort server-URI til intern adgang.';
 
   @override
   String get adminNetworkingExternalUri => 'Ekstern URI';
 
   @override
-  String get adminNetworkingExternalUriHelp =>
-      'Offentliggjort server-URI til ekstern adgang.';
+  String get adminNetworkingExternalUriHelp => 'Offentliggjort server-URI til ekstern adgang.';
 
   @override
-  String get adminNetworkingOtherPublishedUris =>
-      'Andre offentliggjorte URI\'er';
+  String get adminNetworkingOtherPublishedUris => 'Andre offentliggjorte URI\'er';
 
   @override
-  String get adminNetworkingOtherPublishedUrisHelp =>
-      'URI\'er for et enkelt undernet eller en grænseflade, skrevet som subnet=URI.';
+  String get adminNetworkingOtherPublishedUrisHelp => 'URI\'er for et enkelt undernet eller en grænseflade, skrevet som subnet=URI.';
 
   @override
-  String get adminBackupsHelp =>
-      'Opret og gendan snapshots af din server. De kan omfatte databasen, metadata, undertekster og trickplay-billeder.';
+  String get adminBackupsHelp => 'Opret og gendan snapshots af din server. De kan omfatte databasen, metadata, undertekster og trickplay-billeder.';
 
   @override
-  String get adminBackupDisclaimer =>
-      'Afhængigt af størrelsen på dit bibliotek kan sikkerhedskopieringen tage et stykke tid.';
+  String get adminBackupDisclaimer => 'Afhængigt af størrelsen på dit bibliotek kan sikkerhedskopieringen tage et stykke tid.';
 
   @override
   String get adminBackupTasksWarningTitle => 'Planlagte opgaver kører';
 
   @override
-  String get adminBackupTasksWarning =>
-      'Stop disse opgaver, eller vent, til de er færdige, før du opretter en sikkerhedskopi.';
+  String get adminBackupTasksWarning => 'Stop disse opgaver, eller vent, til de er færdige, før du opretter en sikkerhedskopi.';
 
   @override
-  String get adminBackupArchiveNotFound =>
-      'Serveren kunne ikke finde denne sikkerhedskopi.';
+  String get adminBackupArchiveNotFound => 'Serveren kunne ikke finde denne sikkerhedskopi.';
 
   @override
   String get adminRestoreInProgress => 'Gendannelse i gang';
 
   @override
-  String get adminRestoreWaitingForServer =>
-      'Venter på, at serveren er klar igen.';
+  String get adminRestoreWaitingForServer => 'Venter på, at serveren er klar igen.';
 
   @override
   String get adminRestoreSucceeded => 'Gendannelse fuldført';
@@ -8550,8 +8098,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPluginInstallConfirmTitle => 'Bekræft installation af plugin';
 
   @override
-  String get adminPluginInstallDisclaimer =>
-      'Installation af et tredjepartsplugin indebærer risici. Det kan indeholde ustabil eller skadelig kode og kan ændre sig når som helst. Installer kun plugins fra udviklere, du stoler på, og vær opmærksom på, hvad de kan gøre, for eksempel sende forespørgsler til eksterne tjenester, gøre scanninger af biblioteket langsommere eller tilføje baggrundsarbejde.';
+  String get adminPluginInstallDisclaimer => 'Installation af et tredjepartsplugin indebærer risici. Det kan indeholde ustabil eller skadelig kode og kan ændre sig når som helst. Installer kun plugins fra udviklere, du stoler på, og vær opmærksom på, hvad de kan gøre, for eksempel sende forespørgsler til eksterne tjenester, gøre scanninger af biblioteket langsommere eller tilføje baggrundsarbejde.';
 
   @override
   String get adminGroupOverview => 'Oversigt';
@@ -8575,12 +8122,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPagesLabel => 'Sider';
 
   @override
-  String get adminPageDescDashboard =>
-      'Servertilstand, sessioner og seneste aktivitet';
+  String get adminPageDescDashboard => 'Servertilstand, sessioner og seneste aktivitet';
 
   @override
-  String get adminPageDescAnalytics =>
-      'Biblioteksstørrelser, codecs og formater';
+  String get adminPageDescAnalytics => 'Biblioteksstørrelser, codecs og formater';
 
   @override
   String get adminPageDescActivity => 'Alt, hvad der er sket på serveren';
@@ -8604,26 +8149,22 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPageDescLiveTv => 'Tunere, tv-guidedata og optagelser';
 
   @override
-  String get adminPageDescTranscoding =>
-      'Hardwareacceleration, encodere, tonemapping';
+  String get adminPageDescTranscoding => 'Hardwareacceleration, encodere, tonemapping';
 
   @override
-  String get adminPageDescResume =>
-      'Hvornår elementer tæller som påbegyndte eller afspillede';
+  String get adminPageDescResume => 'Hvornår elementer tæller som påbegyndte eller afspillede';
 
   @override
   String get adminPageDescStreaming => 'Bitrategrænse for fjernadgang';
 
   @override
-  String get adminPageDescTrickplay =>
-      'Miniaturebilleder til forhåndsvisning ved spoling';
+  String get adminPageDescTrickplay => 'Miniaturebilleder til forhåndsvisning ved spoling';
 
   @override
   String get adminPageDescUsers => 'Konti, adgang og forældrekontrol';
 
   @override
-  String get adminPageDescDevices =>
-      'Enheder, der er logget ind, og deres navne';
+  String get adminPageDescDevices => 'Enheder, der er logget ind, og deres navne';
 
   @override
   String get adminPageDescApiKeys => 'Nøgler til apps og scripts';
@@ -8632,8 +8173,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPageDescSettings => 'Servernavn, sprog, stier, ydeevne';
 
   @override
-  String get adminPageDescBranding =>
-      'Loginbesked, brugerdefineret CSS, opstartsskærm';
+  String get adminPageDescBranding => 'Loginbesked, brugerdefineret CSS, opstartsskærm';
 
   @override
   String get adminPageDescNetworking => 'Porte, HTTPS, LAN og fjernadgang';
@@ -8645,8 +8185,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPageDescRepositories => 'Hvor plugins kommer fra';
 
   @override
-  String get adminPageDescBackups =>
-      'Opret og gendan sikkerhedskopier af serveren';
+  String get adminPageDescBackups => 'Opret og gendan sikkerhedskopier af serveren';
 
   @override
   String get adminPageDescLogs => 'Serverens logfiler';
@@ -8672,15 +8211,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLeaveTitle => 'Kassér ikke-gemte ændringer?';
 
   @override
-  String get adminLeaveMessage =>
-      'Ændringerne på denne side er ikke gemt endnu.';
+  String get adminLeaveMessage => 'Ændringerne på denne side er ikke gemt endnu.';
 
   @override
   String get adminKeepEditing => 'Fortsæt med at redigere';
 
   @override
-  String get adminDashboardLoadFailed =>
-      'Betjeningspanelet kunne ikke indlæses';
+  String get adminDashboardLoadFailed => 'Betjeningspanelet kunne ikke indlæses';
 
   @override
   String get adminMediaOverview => 'Medieoversigt';
@@ -8689,8 +8226,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminMediaTotalsError => 'Kunne ikke indlæse servermedietotaler.';
 
   @override
-  String get adminMediaOverviewSubtitle =>
-      'En hurtig læsning om, hvor meget indhold der er på denne server.';
+  String get adminMediaOverviewSubtitle => 'En hurtig læsning om, hvor meget indhold der er på denne server.';
 
   @override
   String adminPluginUpdatesAvailable(int count) {
@@ -8767,8 +8303,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminServerRebootInProgress => 'Servergenstart er i gang';
 
   @override
-  String get adminServerRebootMessage =>
-      'Servergenstart er i gang. Genstart venligst BooPlayer';
+  String get adminServerRebootMessage => 'Servergenstart er i gang. Genstart venligst BooPlayer';
 
   @override
   String get adminActiveSessions => 'Aktive sessioner';
@@ -9033,8 +8568,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get adminLibNoDownloaders =>
-      'Denne server har ingen downloadere til denne bibliotekstype.';
+  String get adminLibNoDownloaders => 'Denne server har ingen downloadere til denne bibliotekstype.';
 
   @override
   String get adminLibrarySectionGeneral => 'Generelt';
@@ -9064,8 +8598,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibRealtimeMonitor => 'Aktivér overvågning i realtid';
 
   @override
-  String get adminLibRealtimeMonitorHint =>
-      'Registrér filændringer, og behandl dem automatisk.';
+  String get adminLibRealtimeMonitorHint => 'Registrér filændringer, og behandl dem automatisk.';
 
   @override
   String get adminLibEnablePhotos => 'Vis fotos';
@@ -9089,12 +8622,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibDisplaySection => 'Biblioteksvisning';
 
   @override
-  String get adminLibFolderView =>
-      'Vis en mappevisning med almindelige mediemapper';
+  String get adminLibFolderView => 'Vis en mappevisning med almindelige mediemapper';
 
   @override
-  String get adminLibSpecialsInSeasons =>
-      'Vis specialafsnit i de sæsoner, de blev sendt i';
+  String get adminLibSpecialsInSeasons => 'Vis specialafsnit i de sæsoner, de blev sendt i';
 
   @override
   String get adminLibGroupMovies => 'Gruppér film i samlinger';
@@ -9127,12 +8658,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibChaptersSection => 'Kapitler';
 
   @override
-  String get adminLibDummyChapterDuration =>
-      'Varighed af dummy-kapitler (sekunder)';
+  String get adminLibDummyChapterDuration => 'Varighed af dummy-kapitler (sekunder)';
 
   @override
-  String get adminLibDummyChapterDurationHint =>
-      'Længden på kapitler, der genereres til medier uden kapitler. Sæt til 0 for at deaktivere.';
+  String get adminLibDummyChapterDurationHint => 'Længden på kapitler, der genereres til medier uden kapitler. Sæt til 0 for at deaktivere.';
 
   @override
   String get adminLibChapterImageResolution => 'Opløsning for kapitelbilleder';
@@ -9141,8 +8670,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibNfoTitle => 'NFO-indstillinger';
 
   @override
-  String get adminLibNfoHelp =>
-      'NFO-metadata er kompatible med Kodi og lignende klienter. Indstillingerne gælder for alle biblioteker, der gemmer NFO-metadata.';
+  String get adminLibNfoHelp => 'NFO-metadata er kompatible med Kodi og lignende klienter. Indstillingerne gælder for alle biblioteker, der gemmer NFO-metadata.';
 
   @override
   String get adminLibKodiUser => 'Bruger, hvis visningsdata gemmes i NFO-filer';
@@ -9151,12 +8679,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibSaveImagePaths => 'Gem billedstier i NFO-filer';
 
   @override
-  String get adminLibPathSubstitution =>
-      'Aktivér stierstatning for billedstier i NFO-filer';
+  String get adminLibPathSubstitution => 'Aktivér stierstatning for billedstier i NFO-filer';
 
   @override
-  String get adminLibExtraThumbs =>
-      'Kopiér extrafanart-billeder til en extrathumbs-mappe';
+  String get adminLibExtraThumbs => 'Kopiér extrafanart-billeder til en extrathumbs-mappe';
 
   @override
   String get adminLibNone => 'Ingen';
@@ -9170,12 +8696,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibEmbeddedTitles => 'Brug indlejrede titler';
 
   @override
-  String get adminLibEmbeddedExtrasTitles =>
-      'Brug indlejrede titler til ekstramateriale';
+  String get adminLibEmbeddedExtrasTitles => 'Brug indlejrede titler til ekstramateriale';
 
   @override
-  String get adminLibEmbeddedEpisodeInfos =>
-      'Brug indlejrede episodeoplysninger';
+  String get adminLibEmbeddedEpisodeInfos => 'Brug indlejrede episodeoplysninger';
 
   @override
   String get adminLibAllowEmbeddedSubtitles => 'Tillad indlejrede undertekster';
@@ -9193,42 +8717,34 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibEmbeddedAllowNone => 'Ingen';
 
   @override
-  String get adminLibSkipIfEmbeddedSubs =>
-      'Spring download over, hvis der findes indlejrede undertekster';
+  String get adminLibSkipIfEmbeddedSubs => 'Spring download over, hvis der findes indlejrede undertekster';
 
   @override
-  String get adminLibSkipIfAudioMatches =>
-      'Spring download over, hvis lydsporet matcher downloadsproget';
+  String get adminLibSkipIfAudioMatches => 'Spring download over, hvis lydsporet matcher downloadsproget';
 
   @override
   String get adminLibRequirePerfectMatch => 'Kræv et perfekt undertekstmatch';
 
   @override
-  String get adminLibSaveSubtitlesWithMedia =>
-      'Gem undertekster i mediemapperne';
+  String get adminLibSaveSubtitlesWithMedia => 'Gem undertekster i mediemapperne';
 
   @override
   String get adminLibChapterImageExtraction => 'Udtræk kapitelbilleder';
 
   @override
-  String get adminLibChapterImagesDuringScan =>
-      'Udtræk kapitelbilleder under biblioteksscanningen';
+  String get adminLibChapterImagesDuringScan => 'Udtræk kapitelbilleder under biblioteksscanningen';
 
   @override
-  String get adminLibTrickplayExtraction =>
-      'Aktivér udtrækning af trickplay-billeder';
+  String get adminLibTrickplayExtraction => 'Aktivér udtrækning af trickplay-billeder';
 
   @override
-  String get adminLibTrickplayDuringScan =>
-      'Udtræk trickplay-billeder under biblioteksscanningen';
+  String get adminLibTrickplayDuringScan => 'Udtræk trickplay-billeder under biblioteksscanningen';
 
   @override
-  String get adminLibSaveTrickplayWithMedia =>
-      'Gem trickplay-billeder i mediemapperne';
+  String get adminLibSaveTrickplayWithMedia => 'Gem trickplay-billeder i mediemapperne';
 
   @override
-  String get adminLibAutomaticSeriesGrouping =>
-      'Flet automatisk serier, der er fordelt over flere mapper';
+  String get adminLibAutomaticSeriesGrouping => 'Flet automatisk serier, der er fordelt over flere mapper';
 
   @override
   String get adminLibSeasonZeroName => 'Visningsnavn for sæson nul';
@@ -9237,12 +8753,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibLufsScan => 'Aktivér LUFS-scanning til lydnormalisering';
 
   @override
-  String get adminLibPreferNonstandardArtist =>
-      'Foretræk ikke-standardiseret artists-tag';
+  String get adminLibPreferNonstandardArtist => 'Foretræk ikke-standardiseret artists-tag';
 
   @override
-  String get adminLibAutoAddToCollection =>
-      'Tilføj automatisk film til samlinger';
+  String get adminLibAutoAddToCollection => 'Tilføj automatisk film til samlinger';
 
   @override
   String get adminLibraryNameRequired => 'Bibliotekets navn er påkrævet';
@@ -9344,8 +8858,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get admin => 'Admin';
 
   @override
-  String get adminFullAccessWarning =>
-      'Administratorer har fuld adgang til serveren. Giv med forsigtighed.';
+  String get adminFullAccessWarning => 'Administratorer har fuld adgang til serveren. Giv med forsigtighed.';
 
   @override
   String get administrator => 'Administrator';
@@ -9375,8 +8888,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminAllowPublicSharing => 'Tillad offentlig deling';
 
   @override
-  String get adminAllowRemoteControl =>
-      'Tillad fjernbetjening af andre brugere';
+  String get adminAllowRemoteControl => 'Tillad fjernbetjening af andre brugere';
 
   @override
   String get adminAllowSharedDeviceControl => 'Tillad delt enhedskontrol';
@@ -9400,15 +8912,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminAllowCollectionManagement => 'Tillad samlingsstyring';
 
   @override
-  String get adminAllowSubtitleManagement =>
-      'Tillad administration af undertekster';
+  String get adminAllowSubtitleManagement => 'Tillad administration af undertekster';
 
   @override
   String get adminAllowLyricManagement => 'Tillad tekststyring';
 
   @override
-  String get adminEnableAllLibraryAccess =>
-      'Aktiver adgang til alle biblioteker';
+  String get adminEnableAllLibraryAccess => 'Aktiver adgang til alle biblioteker';
 
   @override
   String get adminChangePassword => 'Skift adgangskode';
@@ -9450,15 +8960,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminMaxParentalRating => 'Højest tilladte aldersgrænse';
 
   @override
-  String get adminMaxParentalRatingHint =>
-      'Indhold med en højere aldersgrænse skjules for denne bruger.';
+  String get adminMaxParentalRatingHint => 'Indhold med en højere aldersgrænse skjules for denne bruger.';
 
   @override
   String get adminParentalRatingNone => 'Ingen';
 
   @override
-  String get adminBlockUnratedItems =>
-      'Blokér emner uden eller med ukendte aldersoplysninger';
+  String get adminBlockUnratedItems => 'Blokér emner uden eller med ukendte aldersoplysninger';
 
   @override
   String get adminUnratedBook => 'Bøger';
@@ -9485,8 +8993,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminAccessSchedules => 'Adgangsplaner';
 
   @override
-  String get adminAccessSchedulesHint =>
-      'Tillad kun adgang i de planlagte tidsrum nedenfor. Der er adgang hele døgnet, når der ikke er angivet en plan.';
+  String get adminAccessSchedulesHint => 'Tillad kun adgang i de planlagte tidsrum nedenfor. Der er adgang hele døgnet, når der ikke er angivet en plan.';
 
   @override
   String get adminAddSchedule => 'Tilføj plan';
@@ -9534,15 +9041,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminAllowedTags => 'Tilladte tags';
 
   @override
-  String get adminAllowedTagsHint =>
-      'Kun indhold med disse tags vises. Lad feltet stå tomt for at tillade alt.';
+  String get adminAllowedTagsHint => 'Kun indhold med disse tags vises. Lad feltet stå tomt for at tillade alt.';
 
   @override
   String get adminBlockedTags => 'Blokerede tags';
 
   @override
-  String get adminBlockedTagsHint =>
-      'Indhold med disse tags skjules for denne bruger.';
+  String get adminBlockedTagsHint => 'Indhold med disse tags skjules for denne bruger.';
 
   @override
   String get adminAddTag => 'Tilføj tag';
@@ -9551,23 +9056,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminAuthProvider => 'Godkendelsesudbyder';
 
   @override
-  String get adminPasswordResetProvider =>
-      'Udbyder til nulstilling af adgangskode';
+  String get adminPasswordResetProvider => 'Udbyder til nulstilling af adgangskode';
 
   @override
-  String get adminLoginAttemptsBeforeLockout =>
-      'Maksimalt antal mislykkede loginforsøg før låsning';
+  String get adminLoginAttemptsBeforeLockout => 'Maksimalt antal mislykkede loginforsøg før låsning';
 
   @override
-  String get adminLoginAttemptsHint =>
-      'Sæt til 0 for standardværdien, eller -1 for at deaktivere låsning.';
+  String get adminLoginAttemptsHint => 'Sæt til 0 for standardværdien, eller -1 for at deaktivere låsning.';
 
   @override
   String get adminSyncPlayAccess => 'SyncPlay-adgang';
 
   @override
-  String get adminSyncPlayCreateAndJoin =>
-      'Tillad oprettelse af og deltagelse i grupper';
+  String get adminSyncPlayCreateAndJoin => 'Tillad oprettelse af og deltagelse i grupper';
 
   @override
   String get adminSyncPlayJoin => 'Tillad deltagelse i grupper';
@@ -9579,8 +9080,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminContentDeletionFolders => 'Tillad sletning af indhold fra';
 
   @override
-  String get adminResetPasswordWarning =>
-      'Dette vil fjerne adgangskoden. Brugeren vil være i stand til at logge på uden adgangskode.';
+  String get adminResetPasswordWarning => 'Dette vil fjerne adgangskoden. Brugeren vil være i stand til at logge på uden adgangskode.';
 
   @override
   String adminServerReturnedHttp(int status) {
@@ -9612,8 +9112,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminApiKeyCreated => 'API-nøgle oprettet';
 
   @override
-  String get adminApiKeyCreatedNoToken =>
-      'Nøglen er oprettet. Serveren returnerede ikke tokenet. Tjek server API-nøgler.';
+  String get adminApiKeyCreatedNoToken => 'Nøglen er oprettet. Serveren returnerede ikke tokenet. Tjek server API-nøgler.';
 
   @override
   String get adminKeyCopied => 'Nøglen er kopieret til udklipsholderen';
@@ -9772,8 +9271,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminNoScheduledTasks => 'Ingen planlagte opgaver fundet';
 
   @override
-  String get adminNoTasksMatchFilter =>
-      'Ingen opgaver matcher det aktuelle filter';
+  String get adminNoTasksMatchFilter => 'Ingen opgaver matcher det aktuelle filter';
 
   @override
   String adminTaskStartFailed(String error) {
@@ -9891,8 +9389,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminExperimentalIntegration => 'Eksperimentel integration';
 
   @override
-  String get adminExperimentalWarning =>
-      'Integration af plugin-indstillinger er stadig eksperimentel. Nogle indstillingssider gengives muligvis ikke korrekt.';
+  String get adminExperimentalWarning => 'Integration af plugin-indstillinger er stadig eksperimentel. Nogle indstillingssider gengives muligvis ikke korrekt.';
 
   @override
   String get continueAction => 'Fortsætte';
@@ -10002,15 +9499,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminLibraryScanConcurrency => 'Biblioteksscanning samtidighed';
 
   @override
-  String get adminParallelImageEncodingLimit =>
-      'Grænse for kodning af parallelle billeder';
+  String get adminParallelImageEncodingLimit => 'Grænse for kodning af parallelle billeder';
 
   @override
   String get adminSlowResponseThreshold => 'Tærskel for langsom respons (ms)';
 
   @override
-  String get adminBrandingLoadFailed =>
-      'Brandingindstillingerne kunne ikke indlæses';
+  String get adminBrandingLoadFailed => 'Brandingindstillingerne kunne ikke indlæses';
 
   @override
   String get adminLoginDisclaimer => 'Login ansvarsfraskrivelse';
@@ -10022,31 +9517,25 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminCustomCss => 'Brugerdefineret CSS';
 
   @override
-  String get adminCustomCssHint =>
-      'Brugerdefineret CSS anvendt på webgrænsefladen';
+  String get adminCustomCssHint => 'Brugerdefineret CSS anvendt på webgrænsefladen';
 
   @override
   String get adminEnableSplashScreen => 'Aktiver splash screen';
 
   @override
-  String get adminStreamingLoadFailed =>
-      'Kunne ikke indlæse streamingindstillinger';
+  String get adminStreamingLoadFailed => 'Kunne ikke indlæse streamingindstillinger';
 
   @override
-  String get adminStreamingDescription =>
-      'Indstil globale streamingbithastighedsgrænser for fjernforbindelser.';
+  String get adminStreamingDescription => 'Indstil globale streamingbithastighedsgrænser for fjernforbindelser.';
 
   @override
-  String get adminRemoteBitrateLimitMbps =>
-      'Ekstern klientbithastighedsgrænse (Mbps)';
+  String get adminRemoteBitrateLimitMbps => 'Ekstern klientbithastighedsgrænse (Mbps)';
 
   @override
-  String get adminLeaveEmptyForUnlimited =>
-      'Lad være tom eller 0 for ubegrænset';
+  String get adminLeaveEmptyForUnlimited => 'Lad være tom eller 0 for ubegrænset';
 
   @override
-  String get adminPlaybackLoadFailed =>
-      'Kunne ikke indlæse afspilningsindstillinger';
+  String get adminPlaybackLoadFailed => 'Kunne ikke indlæse afspilningsindstillinger';
 
   @override
   String get adminHardwareAcceleration => 'Hardwareacceleration';
@@ -10085,15 +9574,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminThrottleBuffering => 'Gasspjældbuffring';
 
   @override
-  String get adminTrickplayLoadFailed =>
-      'Kunne ikke indlæse trickplay-indstillinger';
+  String get adminTrickplayLoadFailed => 'Kunne ikke indlæse trickplay-indstillinger';
 
   @override
   String get adminEnableHardwareAcceleration => 'Aktiver hardwareacceleration';
 
   @override
-  String get adminEnableKeyFrameExtraction =>
-      'Aktiver kun udtræk af nøgleramme';
+  String get adminEnableKeyFrameExtraction => 'Aktiver kun udtræk af nøgleramme';
 
   @override
   String get adminKeyFrameSubtitle => 'Hurtigere men lavere nøjagtighed';
@@ -10123,8 +9610,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminTileHeight => 'Flisehøjde';
 
   @override
-  String get adminQualitySubtitle =>
-      'Lavere værdier = bedre kvalitet, større filer';
+  String get adminQualitySubtitle => 'Lavere værdier = bedre kvalitet, større filer';
 
   @override
   String get adminProcessThreads => 'Bearbejd tråde';
@@ -10133,46 +9619,37 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminResumeLoadFailed => 'Kunne ikke indlæse CV-indstillinger';
 
   @override
-  String get adminResumeDescription =>
-      'Konfigurer, hvornår indhold skal markeres som delvist afspillet eller fuldt afspillet.';
+  String get adminResumeDescription => 'Konfigurer, hvornår indhold skal markeres som delvist afspillet eller fuldt afspillet.';
 
   @override
   String get adminMinResumePercentage => 'Minimum cv-procent';
 
   @override
-  String get adminMinResumeSubtitle =>
-      'Indhold skal afspilles over denne procentdel for at gemme fremskridt';
+  String get adminMinResumeSubtitle => 'Indhold skal afspilles over denne procentdel for at gemme fremskridt';
 
   @override
   String get adminMaxResumePercentage => 'Maksimal genoptagelsesprocent';
 
   @override
-  String get adminMaxResumeSubtitle =>
-      'Indhold betragtes som fuldt afspillet efter denne procentdel';
+  String get adminMaxResumeSubtitle => 'Indhold betragtes som fuldt afspillet efter denne procentdel';
 
   @override
-  String get adminMinResumeDuration =>
-      'Minimum genoptagelsesvarighed (sekunder)';
+  String get adminMinResumeDuration => 'Minimum genoptagelsesvarighed (sekunder)';
 
   @override
-  String get adminMinResumeDurationSubtitle =>
-      'Elementer, der er kortere end dette, kan ikke genoptages';
+  String get adminMinResumeDurationSubtitle => 'Elementer, der er kortere end dette, kan ikke genoptages';
 
   @override
-  String get adminMinAudiobookResume =>
-      'Minimumsprocent for genoptagelse af lydbog';
+  String get adminMinAudiobookResume => 'Minimumsprocent for genoptagelse af lydbog';
 
   @override
-  String get adminMaxAudiobookResume =>
-      'Maksimal procentdel for genoptagelse af lydbøger';
+  String get adminMaxAudiobookResume => 'Maksimal procentdel for genoptagelse af lydbøger';
 
   @override
-  String get adminNetworkingLoadFailed =>
-      'Netværksindstillinger kunne ikke indlæses';
+  String get adminNetworkingLoadFailed => 'Netværksindstillinger kunne ikke indlæses';
 
   @override
-  String get adminNetworkingWarning =>
-      'Ændringer af netværksindstillinger kan kræve en genstart af serveren.';
+  String get adminNetworkingWarning => 'Ændringer af netværksindstillinger kan kræve en genstart af serveren.';
 
   @override
   String get adminEnableRemoteAccess => 'Aktiver fjernadgang';
@@ -10279,8 +9756,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataEditorLoadFailed =>
-      'Kunne ikke indlæse metadata-editor';
+  String get adminMetadataEditorLoadFailed => 'Kunne ikke indlæse metadata-editor';
 
   @override
   String get adminNoPeopleEntries => 'Ingen personer indtastninger';
@@ -10362,12 +9838,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminTunerCount => 'Grænse for samtidige forbindelser';
 
   @override
-  String get adminTunerCountHelp =>
-      'Det maksimale antal streams, tuneren tillader samtidigt. Sæt til 0 for ubegrænset.';
+  String get adminTunerCountHelp => 'Det maksimale antal streams, tuneren tillader samtidigt. Sæt til 0 for ubegrænset.';
 
   @override
-  String get adminTunerFallbackBitrate =>
-      'Maksimal streamingbitrate som reserve';
+  String get adminTunerFallbackBitrate => 'Maksimal streamingbitrate som reserve';
 
   @override
   String get adminTunerImportFavoritesOnly => 'Importér kun favoritkanaler';
@@ -10388,8 +9862,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminTunerIgnoreDts => 'Ignorér DTS';
 
   @override
-  String get adminTunerReadAtNativeFramerate =>
-      'Læs input med den oprindelige billedhastighed';
+  String get adminTunerReadAtNativeFramerate => 'Læs input med den oprindelige billedhastighed';
 
   @override
   String get adminProviderXmltv => 'XMLTV';
@@ -10407,8 +9880,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminXmltvMovieCategories => 'Filmkategorier';
 
   @override
-  String get adminXmltvCategoriesHelp =>
-      'Adskil flere kategorier med en lodret streg.';
+  String get adminXmltvCategoriesHelp => 'Adskil flere kategorier med en lodret streg.';
 
   @override
   String get adminXmltvKidsCategories => 'Børnekategorier';
@@ -10460,8 +9932,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminRecordingPostProcessor => 'Sti til efterbehandlingsprogram';
 
   @override
-  String get adminRecordingPostProcessorArgs =>
-      'Argumenter til efterbehandling';
+  String get adminRecordingPostProcessorArgs => 'Argumenter til efterbehandling';
 
   @override
   String get adminSaveRecordingNfo => 'Gem NFO-metadata for optagelser';
@@ -10481,8 +9952,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get adminLiveTvLoadFailed =>
-      'Direkte tv-administration kunne ikke indlæses';
+  String get adminLiveTvLoadFailed => 'Direkte tv-administration kunne ikke indlæses';
 
   @override
   String get adminTunerDevices => 'Tuner enheder';
@@ -10497,8 +9967,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminGuideRefreshStarted => 'Opdatering af programdata er startet';
 
   @override
-  String get adminGuideRefreshUnavailable =>
-      'Opgaven til opdatering af programoversigten er ikke tilgængelig på denne server.';
+  String get adminGuideRefreshUnavailable => 'Opgaven til opdatering af programoversigten er ikke tilgængelig på denne server.';
 
   @override
   String get adminNoListingProviders => 'Ingen listeudbydere konfigureret';
@@ -10507,16 +9976,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminSettingsSaved => 'Indstillinger gemt';
 
   @override
-  String get adminBackupsNotAvailable =>
-      'Sikkerhedskopier er ikke tilgængelige på denne server build.';
+  String get adminBackupsNotAvailable => 'Sikkerhedskopier er ikke tilgængelige på denne server build.';
 
   @override
-  String get adminRestoreWarning1 =>
-      'Gendannelse erstatter ALLE nuværende serverdata med backupdataene.';
+  String get adminRestoreWarning1 => 'Gendannelse erstatter ALLE nuværende serverdata med backupdataene.';
 
   @override
-  String get adminRestoreWarning2 =>
-      'Aktuelle serverindstillinger, brugere og biblioteksdata vil blive overskrevet.';
+  String get adminRestoreWarning2 => 'Aktuelle serverindstillinger, brugere og biblioteksdata vil blive overskrevet.';
 
   @override
   String get adminRestoreWarning3 => 'Serveren genstarter efter gendannelse.';
@@ -10687,8 +10153,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminMetadataCountryRegion => 'Land/område';
 
   @override
-  String get adminMetadataInheritHelp =>
-      'Lad denne stå på Standard for at arve indstillingen fra et overordnet element eller fra serverens standardværdi.';
+  String get adminMetadataInheritHelp => 'Lad denne stå på Standard for at arve indstillingen fra et overordnet element eller fra serverens standardværdi.';
 
   @override
   String get adminMetadataField3DFormat => '3D-format';
@@ -10772,15 +10237,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminMetadataAirDays => 'Sendedage';
 
   @override
-  String get adminMetadataLockItem =>
-      'Lås dette element for at forhindre fremtidige metadataændringer';
+  String get adminMetadataLockItem => 'Lås dette element for at forhindre fremtidige metadataændringer';
 
   @override
   String get adminMetadataEnabledFields => 'Aktiverede felter';
 
   @override
-  String get adminMetadataEnabledFieldsHelp =>
-      'Fjern markeringen i et felt for at låse det og forhindre, at dets data ændres.';
+  String get adminMetadataEnabledFieldsHelp => 'Fjern markeringen i et felt for at låse det og forhindre, at dets data ændres.';
 
   @override
   String get adminMetadataLockFieldName => 'Navn';
@@ -10881,8 +10344,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataImageReadFailed =>
-      'Kunne ikke læse det valgte billede';
+  String get adminMetadataImageReadFailed => 'Kunne ikke læse det valgte billede';
 
   @override
   String adminMetadataImageUploadFailed(String error) {
@@ -10895,8 +10357,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataDeleteImageContent =>
-      'Dette fjerner det aktuelle billede fra elementet.';
+  String get adminMetadataDeleteImageContent => 'Dette fjerner det aktuelle billede fra elementet.';
 
   @override
   String adminMetadataImageDeleteFailed(String error) {
@@ -10942,8 +10403,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPluginsNoneActive => 'Ingen aktive plugins';
 
   @override
-  String get adminPluginsNoneRequireRestart =>
-      'Ingen plugins kræver genstart af serveren';
+  String get adminPluginsNoneRequireRestart => 'Ingen plugins kræver genstart af serveren';
 
   @override
   String adminPluginsUpdateAvailable(String version) {
@@ -10974,8 +10434,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get adminPluginsCatalogNoSearchResults =>
-      'Ingen pakker matcher din søgning';
+  String get adminPluginsCatalogNoSearchResults => 'Ingen pakker matcher din søgning';
 
   @override
   String get adminPluginsCatalogEmpty => 'Ingen tilgængelige pakker';
@@ -10989,16 +10448,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPluginDetailExperimental => 'Eksperimentel integration';
 
   @override
-  String get adminPluginDetailExperimentalContent =>
-      'Integration af plugin-indstillinger er stadig eksperimentel. Nogle felter eller layout gengives muligvis ikke korrekt endnu.';
+  String get adminPluginDetailExperimentalContent => 'Integration af plugin-indstillinger er stadig eksperimentel. Nogle felter eller layout gengives muligvis ikke korrekt endnu.';
 
   @override
-  String get adminPluginDetailToggle404 =>
-      'Kunne ikke skifte plugin. Serveren kunne ikke finde denne plugin-version. Prøv at opdatere plugins, og prøv derefter igen.';
+  String get adminPluginDetailToggle404 => 'Kunne ikke skifte plugin. Serveren kunne ikke finde denne plugin-version. Prøv at opdatere plugins, og prøv derefter igen.';
 
   @override
-  String get adminPluginDetailToggleDioError =>
-      'Kunne ikke skifte plugin. Tjek venligst serverlogfiler for detaljer.';
+  String get adminPluginDetailToggleDioError => 'Kunne ikke skifte plugin. Tjek venligst serverlogfiler for detaljer.';
 
   @override
   String adminPluginDetailSettingsTitle(String name) {
@@ -11021,24 +10477,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPluginDetailEnablePlugin => 'Aktiver plugin';
 
   @override
-  String get adminPluginDetailRestartRequired =>
-      'En servergenstart er påkrævet for at ændringer kan træde i kraft.';
+  String get adminPluginDetailRestartRequired => 'En servergenstart er påkrævet for at ændringer kan træde i kraft.';
 
   @override
-  String get adminPluginDetailRemovalPending =>
-      'Dette plugin vil blive fjernet efter genstart af serveren.';
+  String get adminPluginDetailRemovalPending => 'Dette plugin vil blive fjernet efter genstart af serveren.';
 
   @override
-  String get adminPluginDetailMalfunctioned =>
-      'Dette plugin har defekt og fungerer muligvis ikke korrekt.';
+  String get adminPluginDetailMalfunctioned => 'Dette plugin har defekt og fungerer muligvis ikke korrekt.';
 
   @override
-  String get adminPluginDetailNotSupported =>
-      'Dette plugin understøttes ikke af den aktuelle serverversion.';
+  String get adminPluginDetailNotSupported => 'Dette plugin understøttes ikke af den aktuelle serverversion.';
 
   @override
-  String get adminPluginDetailSuperseded =>
-      'Dette plugin er blevet afløst af en nyere version.';
+  String get adminPluginDetailSuperseded => 'Dette plugin er blevet afløst af en nyere version.';
 
   @override
   String adminReposLoadFailed(String error) {
@@ -11065,8 +10516,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminReposEmpty => 'Ingen lagre konfigureret';
 
   @override
-  String get adminReposEmptySubtitle =>
-      'Tilføj et lager for at gennemse tilgængelige plugins';
+  String get adminReposEmptySubtitle => 'Tilføj et lager for at gennemse tilgængelige plugins';
 
   @override
   String get adminReposUnnamed => '(unavngivet)';
@@ -11102,12 +10552,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminGeneralMetadataCountryHint => 'f.eks. USA, DE, FR';
 
   @override
-  String get adminGeneralLibraryScanConcurrency =>
-      'Biblioteksscanning samtidighed';
+  String get adminGeneralLibraryScanConcurrency => 'Biblioteksscanning samtidighed';
 
   @override
-  String get adminGeneralImageEncodingLimit =>
-      'Grænse for kodning af parallelle billeder';
+  String get adminGeneralImageEncodingLimit => 'Grænse for kodning af parallelle billeder';
 
   @override
   String get adminUnknownError => 'Ukendt fejl';
@@ -11122,8 +10570,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminNetworkingTitle => 'Netværk';
 
   @override
-  String get adminNetworkingRestartWarning =>
-      'Ændringer af netværksindstillinger kan kræve en genstart af serveren.';
+  String get adminNetworkingRestartWarning => 'Ændringer af netværksindstillinger kan kræve en genstart af serveren.';
 
   @override
   String get adminNetworkingEnableHttps => 'Aktiver HTTPS';
@@ -11153,15 +10600,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminBrandingLoginDisclaimer => 'Login ansvarsfraskrivelse';
 
   @override
-  String get adminBrandingLoginDisclaimerHint =>
-      'HTML vist under login-formularen';
+  String get adminBrandingLoginDisclaimerHint => 'HTML vist under login-formularen';
 
   @override
   String get adminBrandingCustomCss => 'Brugerdefineret CSS';
 
   @override
-  String get adminBrandingCustomCssHint =>
-      'Brugerdefineret CSS anvendt på webgrænsefladen';
+  String get adminBrandingCustomCssHint => 'Brugerdefineret CSS anvendt på webgrænsefladen';
 
   @override
   String get adminBrandingEnableSplash => 'Aktiver splash screen';
@@ -11173,8 +10618,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminBrandingSplashUploaded => 'Velkomstskærmen er opdateret';
 
   @override
-  String get adminBrandingSplashUploadFailed =>
-      'Velkomstskærmen kunne ikke uploades';
+  String get adminBrandingSplashUploadFailed => 'Velkomstskærmen kunne ikke uploades';
 
   @override
   String get adminBrandingSplashDeleted => 'Velkomstskærmen er fjernet';
@@ -11198,8 +10642,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPlaybackEnhancedNvdec => 'Aktivér forbedret NVDEC-dekoder';
 
   @override
-  String get adminPlaybackPreferNativeDecoder =>
-      'Foretræk systemets oprindelige hardwaredekoder';
+  String get adminPlaybackPreferNativeDecoder => 'Foretræk systemets oprindelige hardwaredekoder';
 
   @override
   String get adminPlaybackColorDepth10Hevc => '10-bit HEVC-dekodning';
@@ -11208,8 +10651,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPlaybackColorDepth10Vp9 => '10-bit VP9-dekodning';
 
   @override
-  String get adminPlaybackColorDepth10HevcRext =>
-      'HEVC RExt 8/10-bit-dekodning';
+  String get adminPlaybackColorDepth10HevcRext => 'HEVC RExt 8/10-bit-dekodning';
 
   @override
   String get adminPlaybackColorDepth12HevcRext => 'HEVC RExt 12-bit-dekodning';
@@ -11224,12 +10666,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPlaybackAllowAv1Encoding => 'Tillad AV1-kodning';
 
   @override
-  String get adminPlaybackIntelLowPowerH264 =>
-      'Aktivér Intels strømbesparende H.264-encoder';
+  String get adminPlaybackIntelLowPowerH264 => 'Aktivér Intels strømbesparende H.264-encoder';
 
   @override
-  String get adminPlaybackIntelLowPowerHevc =>
-      'Aktivér Intels strømbesparende HEVC-encoder';
+  String get adminPlaybackIntelLowPowerHevc => 'Aktivér Intels strømbesparende HEVC-encoder';
 
   @override
   String get adminPlaybackToneMapping => 'Tone mapping';
@@ -11241,8 +10681,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPlaybackEnableVppTonemapping => 'Aktivér VPP-tone mapping';
 
   @override
-  String get adminPlaybackEnableVtTonemapping =>
-      'Aktivér VideoToolbox-tone mapping';
+  String get adminPlaybackEnableVtTonemapping => 'Aktivér VideoToolbox-tone mapping';
 
   @override
   String get adminPlaybackTonemappingAlgorithm => 'Algoritme til tone mapping';
@@ -11263,12 +10702,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPlaybackTonemappingParam => 'Parameter for tone mapping';
 
   @override
-  String get adminPlaybackVppTonemappingBrightness =>
-      'Lysstyrke for VPP-tone mapping';
+  String get adminPlaybackVppTonemappingBrightness => 'Lysstyrke for VPP-tone mapping';
 
   @override
-  String get adminPlaybackVppTonemappingContrast =>
-      'Kontrast for VPP-tone mapping';
+  String get adminPlaybackVppTonemappingContrast => 'Kontrast for VPP-tone mapping';
 
   @override
   String get adminPlaybackEncoderPreset => 'Forudindstilling for encoder';
@@ -11283,8 +10720,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPlaybackDeinterlaceMethod => 'Deinterlacing-metode';
 
   @override
-  String get adminPlaybackDeinterlaceDoubleRate =>
-      'Fordobl billedhastigheden ved deinterlacing';
+  String get adminPlaybackDeinterlaceDoubleRate => 'Fordobl billedhastigheden ved deinterlacing';
 
   @override
   String get adminPlaybackAudioSection => 'Lyd';
@@ -11326,12 +10762,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminResumeAudiobooks => 'Lydbøger';
 
   @override
-  String get adminStreamingBitrateLimit =>
-      'Ekstern klientbithastighedsgrænse (Mbps)';
+  String get adminStreamingBitrateLimit => 'Ekstern klientbithastighedsgrænse (Mbps)';
 
   @override
-  String get adminStreamingBitrateLimitHint =>
-      'Lad være tom eller 0 for ubegrænset';
+  String get adminStreamingBitrateLimitHint => 'Lad være tom eller 0 for ubegrænset';
 
   @override
   String get adminTrickplayHwAccel => 'Aktiver hardwareacceleration';
@@ -11343,8 +10777,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminTrickplayKeyFrameOnly => 'Aktiver kun udtræk af nøgleramme';
 
   @override
-  String get adminTrickplayKeyFrameOnlySubtitle =>
-      'Hurtigere men lavere nøjagtighed';
+  String get adminTrickplayKeyFrameOnlySubtitle => 'Hurtigere men lavere nøjagtighed';
 
   @override
   String get adminTrickplayNonBlocking => 'Ikke-blokerende';
@@ -11374,12 +10807,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminTrickplayInterval => 'Interval (ms)';
 
   @override
-  String get adminTrickplayIntervalSubtitle =>
-      'Hvor ofte skal man fange billeder';
+  String get adminTrickplayIntervalSubtitle => 'Hvor ofte skal man fange billeder';
 
   @override
-  String get adminTrickplayWidthResolutionsHint =>
-      'Kommaseparerede pixelbredder (f.eks. 320)';
+  String get adminTrickplayWidthResolutionsHint => 'Kommaseparerede pixelbredder (f.eks. 320)';
 
   @override
   String get adminTrickplayQuality => 'Kvalitet';
@@ -11388,8 +10819,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminTrickplayQScale => 'Kvalitets skala';
 
   @override
-  String get adminTrickplayQScaleSubtitle =>
-      'Lavere værdier = bedre kvalitet, større filer';
+  String get adminTrickplayQScaleSubtitle => 'Lavere værdier = bedre kvalitet, større filer';
 
   @override
   String get adminTrickplayJpegQuality => 'JPEG kvalitet';
@@ -11401,8 +10831,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminTasksEmpty => 'Ingen planlagte opgaver fundet';
 
   @override
-  String get adminTasksNoFilterMatch =>
-      'Ingen opgaver matcher det aktuelle filter';
+  String get adminTasksNoFilterMatch => 'Ingen opgaver matcher det aktuelle filter';
 
   @override
   String get adminTaskCancelling => 'Annullerer...';
@@ -11533,8 +10962,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get adminTrickplayDescription =>
-      'Konfigurer generering af trickplay-billeder til miniaturebilleder for søgeeksempler.';
+  String get adminTrickplayDescription => 'Konfigurer generering af trickplay-billeder til miniaturebilleder for søgeeksempler.';
 
   @override
   String get adminNetworkingPublicHttpsPort => 'Offentlig HTTPS-port';
@@ -11552,8 +10980,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminNetworkingRequireHttps => 'Kræv HTTPS';
 
   @override
-  String get adminNetworkingRequireHttpsHint =>
-      'Omdiriger alle fjernforespørgsler til HTTPS. Har ingen effekt, hvis serveren ikke har et gyldigt certifikat.';
+  String get adminNetworkingRequireHttpsHint => 'Omdiriger alle fjernforespørgsler til HTTPS. Har ingen effekt, hvis serveren ikke har et gyldigt certifikat.';
 
   @override
   String get adminNetworkingCertPassword => 'Adgangskode til certifikat';
@@ -11589,34 +11016,28 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminPlaybackThrottleBuffering => 'Gasspjældbuffring';
 
   @override
-  String get adminPlaybackThrottleDelay =>
-      'Forsinkelse for throttling (sekunder)';
+  String get adminPlaybackThrottleDelay => 'Forsinkelse for throttling (sekunder)';
 
   @override
-  String get adminPlaybackEnableSubtitleExtraction =>
-      'Tillad udtrækning af undertekster undervejs';
+  String get adminPlaybackEnableSubtitleExtraction => 'Tillad udtrækning af undertekster undervejs';
 
   @override
   String get adminResumeMinPct => 'Minimum cv-procent';
 
   @override
-  String get adminResumeMinPctSubtitle =>
-      'Indhold skal afspilles over denne procentdel for at gemme fremskridt';
+  String get adminResumeMinPctSubtitle => 'Indhold skal afspilles over denne procentdel for at gemme fremskridt';
 
   @override
   String get adminResumeMaxPct => 'Maksimal genoptagelsesprocent';
 
   @override
-  String get adminResumeMaxPctSubtitle =>
-      'Indhold betragtes som fuldt afspillet efter denne procentdel';
+  String get adminResumeMaxPctSubtitle => 'Indhold betragtes som fuldt afspillet efter denne procentdel';
 
   @override
-  String get adminResumeMinDuration =>
-      'Minimum genoptagelsesvarighed (sekunder)';
+  String get adminResumeMinDuration => 'Minimum genoptagelsesvarighed (sekunder)';
 
   @override
-  String get adminResumeMinDurationSubtitle =>
-      'Elementer, der er kortere end dette, kan ikke genoptages';
+  String get adminResumeMinDurationSubtitle => 'Elementer, der er kortere end dette, kan ikke genoptages';
 
   @override
   String get adminTrickplayScanBehavior => 'Scan adfærd';
@@ -11648,12 +11069,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get adminGeneralSlowResponseThreshold =>
-      'Tærskel for langsom respons (ms)';
+  String get adminGeneralSlowResponseThreshold => 'Tærskel for langsom respons (ms)';
 
   @override
-  String get adminGeneralEnableSlowResponse =>
-      'Aktivér advarsler om langsomme svar';
+  String get adminGeneralEnableSlowResponse => 'Aktivér advarsler om langsomme svar';
 
   @override
   String get adminGeneralQuickConnect => 'Aktivér Quick Connect';
@@ -11708,15 +11127,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get syncPlayDisabledTitle => 'SyncPlay deaktiveret';
 
   @override
-  String get syncPlayDisabledMessage =>
-      'Aktiver SyncPlay i Indstillinger for at bruge synkroniseret afspilning.';
+  String get syncPlayDisabledMessage => 'Aktiver SyncPlay i Indstillinger for at bruge synkroniseret afspilning.';
 
   @override
   String get syncPlayServerUnsupportedTitle => 'Serveren understøttes ikke';
 
   @override
-  String get syncPlayServerUnsupportedMessage =>
-      'SyncPlay kræver en Jellyfin-server. Den aktuelle server understøtter det ikke.';
+  String get syncPlayServerUnsupportedMessage => 'SyncPlay kræver en Jellyfin-server. Den aktuelle server understøtter det ikke.';
 
   @override
   String get syncPlayGroupFallbackName => 'SyncPlay gruppe';
@@ -11739,12 +11156,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get syncPlayIgnoreWait => 'Ignorer vent';
 
   @override
-  String get syncPlayIgnoreWaitSubtitle =>
-      'Hold ikke gruppen oppe, mens denne enhed buffer';
+  String get syncPlayIgnoreWaitSubtitle => 'Hold ikke gruppen oppe, mens denne enhed buffer';
 
   @override
-  String get syncPlayContinueLocallyNoWait =>
-      'Fortsæt lokalt uden at vente på langsomme medlemmer';
+  String get syncPlayContinueLocallyNoWait => 'Fortsæt lokalt uden at vente på langsomme medlemmer';
 
   @override
   String get syncPlayRepeat => 'Gentage';
@@ -11756,8 +11171,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get syncPlayRepeatOne => 'En';
 
   @override
-  String get syncPlayShuffleSubtitle =>
-      'Afspil køen i rækkefølge eller blandet';
+  String get syncPlayShuffleSubtitle => 'Afspil køen i rækkefølge eller blandet';
 
   @override
   String get syncPlayShuffleModeShuffled => 'Blandet';
@@ -11777,16 +11191,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get syncPlayNothingQueued => 'intet i kø endnu';
 
   @override
-  String get syncPlayOthersCanJoinHint =>
-      'Andre kan deltage fra deres SyncPlay-skærm, så længe denne gruppe findes.';
+  String get syncPlayOthersCanJoinHint => 'Andre kan deltage fra deres SyncPlay-skærm, så længe denne gruppe findes.';
 
   @override
-  String get syncPlaySyncCurrentQueue =>
-      'Synkroniser den aktuelle afspilningskø';
+  String get syncPlaySyncCurrentQueue => 'Synkroniser den aktuelle afspilningskø';
 
   @override
-  String get syncPlaySyncCurrentQueueSubtitle =>
-      'Udskift gruppekøen med det, der spiller lokalt';
+  String get syncPlaySyncCurrentQueueSubtitle => 'Udskift gruppekøen med det, der spiller lokalt';
 
   @override
   String get syncPlayLeaveGroup => 'Forlad gruppen';
@@ -11829,19 +11240,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get syncPlayNoGroupsAvailable => 'Ingen tilgængelige grupper';
 
   @override
-  String get syncPlayNoGroupsAvailableHint =>
-      'Grupper, som andre opretter på denne server, vises her.';
+  String get syncPlayNoGroupsAvailableHint => 'Grupper, som andre opretter på denne server, vises her.';
 
   @override
   String get syncPlayJoinGroupQuestion => 'Vil du deltage i SyncPlay-gruppen?';
 
   @override
-  String get syncPlayJoinGroupWarning =>
-      'Tilmelding til en SyncPlay-gruppe kan erstatte din nuværende afspilningskø. Fortsætte?';
+  String get syncPlayJoinGroupWarning => 'Tilmelding til en SyncPlay-gruppe kan erstatte din nuværende afspilningskø. Fortsætte?';
 
   @override
-  String get syncPlayJoinReplacesQueueNote =>
-      'Hvis du deltager i en gruppe, kan din nuværende afspilningskø blive erstattet.';
+  String get syncPlayJoinReplacesQueueNote => 'Hvis du deltager i en gruppe, kan din nuværende afspilningskø blive erstattet.';
 
   @override
   String get syncPlayJoin => 'Deltag';
@@ -11872,8 +11280,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get syncPlayAccessDeniedTitle => 'SyncPlay-adgang nægtet';
 
   @override
-  String get syncPlayAccessDeniedMessage =>
-      'Du har ikke adgang til et eller flere elementer i denne SyncPlay-gruppe. Bed gruppeejeren om at bekræfte bibliotekstilladelser eller vælge en anden kø.';
+  String get syncPlayAccessDeniedMessage => 'Du har ikke adgang til et eller flere elementer i denne SyncPlay-gruppe. Bed gruppeejeren om at bekræfte bibliotekstilladelser eller vælge en anden kø.';
 
   @override
   String syncPlaySyncingPlaybackToGroup(String groupName) {
@@ -11884,12 +11291,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get voiceSearchUnavailable => 'Stemmesøgning er ikke tilgængelig.';
 
   @override
-  String get dolbyVisionDirectPlayFailedTitle =>
-      'Dolby Vision Direct Play mislykkedes';
+  String get dolbyVisionDirectPlayFailedTitle => 'Dolby Vision Direct Play mislykkedes';
 
   @override
-  String get dolbyVisionDirectPlayFailedMessage =>
-      'Direkte afspilning kunne ikke starte for denne Dolby Vision-stream. Prøv igen at bruge servertranscode?';
+  String get dolbyVisionDirectPlayFailedMessage => 'Direkte afspilning kunne ikke starte for denne Dolby Vision-stream. Prøv igen at bruge servertranscode?';
 
   @override
   String get retryWithTranscode => 'Prøv igen med omkodning';
@@ -11898,8 +11303,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get dolbyVisionNotSupportedTitle => 'Dolby Vision understøttes ikke';
 
   @override
-  String get dolbyVisionNotSupportedMessage =>
-      'Denne enhed kan ikke afkode Dolby Vision-indhold direkte. Brug HDR10 fallback eller anmod om serveromkodning.';
+  String get dolbyVisionNotSupportedMessage => 'Denne enhed kan ikke afkode Dolby Vision-indhold direkte. Brug HDR10 fallback eller anmod om serveromkodning.';
 
   @override
   String get rememberMyChoice => 'Husk mit valg';
@@ -11940,12 +11344,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get mediaBarError => 'Mediebjælken kunne ikke indlæses';
 
   @override
-  String get offlineServerUnavailable =>
-      'Forbundet til internettet, men den aktuelle server er ikke tilgængelig.';
+  String get offlineServerUnavailable => 'Forbundet til internettet, men den aktuelle server er ikke tilgængelig.';
 
   @override
-  String get offlineNoInternet =>
-      'Du er offline. Kun downloadet indhold er tilgængeligt.';
+  String get offlineNoInternet => 'Du er offline. Kun downloadet indhold er tilgængeligt.';
 
   @override
   String get offlineFileNotAvailable => 'Filen er ikke tilgængelig';
@@ -11963,12 +11365,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get offlineBannerSubtitle => 'Viser dine downloads';
 
   @override
-  String get serverUnreachableBannerTitle =>
-      'Kan ikke få forbindelse til din server';
+  String get serverUnreachableBannerTitle => 'Kan ikke få forbindelse til din server';
 
   @override
-  String get serverUnreachableBannerSubtitle =>
-      'Afspiller fra downloads, indtil den er tilbage';
+  String get serverUnreachableBannerSubtitle => 'Afspiller fra downloads, indtil den er tilbage';
 
   @override
   String get castGoogleCast => 'Google Cast';
@@ -12035,19 +11435,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get kidsMode => 'Børnetilstand';
 
   @override
-  String get kidsModeSubtitle =>
-      'Gør appen enklere og kræv PIN-kode for at forlade tilstanden';
+  String get kidsModeSubtitle => 'Gør appen enklere og kræv PIN-kode for at forlade tilstanden';
 
   @override
   String get kidsModeExit => 'Forlad børnetilstand';
 
   @override
-  String get kidsModeExitSubtitle =>
-      'Indtast din PIN-kode for at gendanne hele appen';
+  String get kidsModeExitSubtitle => 'Indtast din PIN-kode for at gendanne hele appen';
 
   @override
-  String get kidsModeNoPin =>
-      'Der er ingen PIN-kode til Børnetilstand på denne enhed, så Børnetilstand forbliver slået til. Du kan slå den fra ved at rydde appens data.';
+  String get kidsModeNoPin => 'Der er ingen PIN-kode til Børnetilstand på denne enhed, så Børnetilstand forbliver slået til. Du kan slå den fra ved at rydde appens data.';
 
   @override
   String get kidsShowsTitle => 'Mine serier';
@@ -12070,8 +11467,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get kidsSpellTryAnother =>
-      'Prøv et andet bogstav eller vælg en af dem her';
+  String get kidsSpellTryAnother => 'Prøv et andet bogstav eller vælg en af dem her';
 
   @override
   String get kidsMoviesTitle => 'Mine film';
@@ -12096,8 +11492,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get kidsModeAskSubtitle =>
-      'Sender dem en besked om at slå Børnetilstand fra';
+  String get kidsModeAskSubtitle => 'Sender dem en besked om at slå Børnetilstand fra';
 
   @override
   String kidsModeAskOr(String first, String last) {
@@ -12154,8 +11549,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get kidsAskGone => 'Denne forespørgsel er afsluttet';
 
   @override
-  String get kidsAskInKidsMode =>
-      'Denne enhed er i børnetilstand, så en voksen skal svare på sin egen enhed.';
+  String get kidsAskInKidsMode => 'Denne enhed er i børnetilstand, så en voksen skal svare på sin egen enhed.';
 
   @override
   String kidsModePinToSwitchUser(String name) {
@@ -12192,28 +11586,22 @@ class AppLocalizationsDa extends AppLocalizations {
   String get quickConnectAuthorized => 'Quick Connect-anmodning godkendt.';
 
   @override
-  String get quickConnectInvalidOrExpired =>
-      'Quick Connect-koden er ugyldig eller udløbet.';
+  String get quickConnectInvalidOrExpired => 'Quick Connect-koden er ugyldig eller udløbet.';
 
   @override
-  String get quickConnectNotSupported =>
-      'Quick Connect understøttes ikke på denne server.';
+  String get quickConnectNotSupported => 'Quick Connect understøttes ikke på denne server.';
 
   @override
-  String get quickConnectAuthorizeFailed =>
-      'Kunne ikke godkende Quick Connect-koden.';
+  String get quickConnectAuthorizeFailed => 'Kunne ikke godkende Quick Connect-koden.';
 
   @override
-  String get quickConnectDisabled =>
-      'Quick Connect er deaktiveret på denne server.';
+  String get quickConnectDisabled => 'Quick Connect er deaktiveret på denne server.';
 
   @override
-  String get quickConnectForbidden =>
-      'Din konto kan ikke godkende denne Quick Connect-anmodning.';
+  String get quickConnectForbidden => 'Din konto kan ikke godkende denne Quick Connect-anmodning.';
 
   @override
-  String get quickConnectNotFound =>
-      'Quick Connect-koden blev ikke fundet. Prøv en ny kode.';
+  String get quickConnectNotFound => 'Quick Connect-koden blev ikke fundet. Prøv en ny kode.';
 
   @override
   String quickConnectFailedWithMessage(String message) {
@@ -12264,8 +11652,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get noRemoteDevices => 'Ingen tilgængelige fjernafspilningsenheder.';
 
   @override
-  String get noRemoteDevicesIos =>
-      'Ingen tilgængelige fjernafspilningsenheder.\n\nPå iOS kan AirPlay-mål være utilgængelige i simulatoren.';
+  String get noRemoteDevicesIos => 'Ingen tilgængelige fjernafspilningsenheder.\n\nPå iOS kan AirPlay-mål være utilgængelige i simulatoren.';
 
   @override
   String get trackActionPlayNext => 'Spil Næste';
@@ -12312,8 +11699,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get trackActionDeletedFile => 'Slettet downloadet fil';
 
   @override
-  String get trackActionDeleteFileFailed =>
-      'Den downloadede fil kunne ikke slettes';
+  String get trackActionDeleteFileFailed => 'Den downloadede fil kunne ikke slettes';
 
   @override
   String get shuffleBy => 'Bland ved';
@@ -12369,8 +11755,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get removeFromPlaylistFailed =>
-      'Kunne ikke fjerne fra afspilningslisten';
+  String get removeFromPlaylistFailed => 'Kunne ikke fjerne fra afspilningslisten';
 
   @override
   String get lyricsNotAvailable => 'Ingen tilgængelige sangtekster';
@@ -12382,8 +11767,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get playNext => 'Spil Næste';
 
   @override
-  String get stillWatchingContent =>
-      'Afspilningen er blevet sat på pause. Ser du stadig?';
+  String get stillWatchingContent => 'Afspilningen er blevet sat på pause. Ser du stadig?';
 
   @override
   String get stillWatchingStop => 'Stop';
@@ -12488,8 +11872,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get contextMenuGoToSeries => 'Gå til serie';
 
   @override
-  String get contextMenuHideFromContinueWatching =>
-      'Skjul fra Fortsæt med at se';
+  String get contextMenuHideFromContinueWatching => 'Skjul fra Fortsæt med at se';
 
   @override
   String get contextMenuHideFromNextUp => 'Skjul fra Næste op';
@@ -12509,19 +11892,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get removeFromCollectionFailed => 'Kunne ikke fjerne fra samlingen';
 
   @override
-  String get settingsAdministrationSubtitle =>
-      'Få adgang til serveradministrationspanelet';
+  String get settingsAdministrationSubtitle => 'Få adgang til serveradministrationspanelet';
 
   @override
   String get settingsDynamicContent => 'Dynamisk indhold';
 
   @override
-  String get settingsDynamicContentSubtitle =>
-      'Media Bar og visuelle overlejringer';
+  String get settingsDynamicContentSubtitle => 'Media Bar og visuelle overlejringer';
 
   @override
-  String get settingsAboutSubtitle =>
-      'Appversion, juridiske oplysninger og kreditter';
+  String get settingsAboutSubtitle => 'Appversion, juridiske oplysninger og kreditter';
 
   @override
   String get settingsSortServersBy => 'Sorter servere efter';
@@ -12533,16 +11913,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsAlphabetical => 'Alfabetisk';
 
   @override
-  String get settingsAllowSelfSignedCerts =>
-      'Tillad selvsignerede certifikater';
+  String get settingsAllowSelfSignedCerts => 'Tillad selvsignerede certifikater';
 
   @override
-  String get settingsAllowSelfSignedCertsSubtitle =>
-      'Stol på servere, der bruger selvsignerede TLS-certifikater eller certifikater fra en privat CA. Aktivér kun for servere, du selv kontrollerer. Dette deaktiverer certifikatvalidering for alle forbindelser.';
+  String get settingsAllowSelfSignedCertsSubtitle => 'Stol på servere, der bruger selvsignerede TLS-certifikater eller certifikater fra en privat CA. Aktivér kun for servere, du selv kontrollerer. Dette deaktiverer certifikatvalidering for alle forbindelser.';
 
   @override
-  String get untrustedServerCertificate =>
-      'Denne servers certifikat er ikke betroet. Hvis det er din egen server, og den bruger et selvsigneret eller privat certifikat, kan du tillade det her.';
+  String get untrustedServerCertificate => 'Denne servers certifikat er ikke betroet. Hvis det er din egen server, og den bruger et selvsigneret eller privat certifikat, kan du tillade det her.';
 
   @override
   String get clientCertTitle => 'Klientcertifikat';
@@ -12562,8 +11939,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get clientCertStartUpload => 'Send fra telefon';
 
   @override
-  String get clientCertUploadHint =>
-      'Scan denne kode med din telefon, eller åbn adressen i telefonens browser, vælg derefter filen, og indtast dens adgangskode.';
+  String get clientCertUploadHint => 'Scan denne kode med din telefon, eller åbn adressen i telefonens browser, vælg derefter filen, og indtast dens adgangskode.';
 
   @override
   String get clientCertStopUpload => 'Stop med at vente';
@@ -12575,24 +11951,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get clientCertPickFailed => 'Filvælgeren kunne ikke åbnes.';
 
   @override
-  String get clientCertUploadFailed =>
-      'Uploadsiden kunne ikke startes. Prøv igen.';
+  String get clientCertUploadFailed => 'Uploadsiden kunne ikke startes. Prøv igen.';
 
   @override
-  String get clientCertNoSecureStorage =>
-      'Denne enhed har intet sikkert lager, så certifikatet kan ikke gemmes. På Linux skal du installere libsecret og prøve igen.';
+  String get clientCertNoSecureStorage => 'Denne enhed har intet sikkert lager, så certifikatet kan ikke gemmes. På Linux skal du installere libsecret og prøve igen.';
 
   @override
-  String get clientCertDecodeFailed =>
-      'Filen kunne ikke læses som et certifikat. Sørg for, at det er en .p12- eller .pfx-fil.';
+  String get clientCertDecodeFailed => 'Filen kunne ikke læses som et certifikat. Sørg for, at det er en .p12- eller .pfx-fil.';
 
   @override
-  String get clientCertWrongPassword =>
-      'Adgangskoden låser ikke dette certifikat op.';
+  String get clientCertWrongPassword => 'Adgangskoden låser ikke dette certifikat op.';
 
   @override
-  String get clientCertRequired =>
-      'Denne server kræver et klientcertifikat (mTLS). Tilføj et til denne vært for at fortsætte.';
+  String get clientCertRequired => 'Denne server kræver et klientcertifikat (mTLS). Tilføj et til denne vært for at fortsætte.';
 
   @override
   String clientCertExpired(String date) {
@@ -12606,8 +11977,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsClientCertificates => 'Klientcertifikater';
 
   @override
-  String get settingsClientCertificatesSubtitle =>
-      'Certifikater, som denne app præsenterer for servere, der kræver et (mTLS)';
+  String get settingsClientCertificatesSubtitle => 'Certifikater, som denne app præsenterer for servere, der kræver et (mTLS)';
 
   @override
   String get clientCertSubject => 'Emne';
@@ -12624,15 +11994,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get clientCertAdd => 'Tilføj certifikat';
 
   @override
-  String get clientCertAddHostPrompt =>
-      'Hvilken servervært kræver et certifikat?';
+  String get clientCertAddHostPrompt => 'Hvilken servervært kræver et certifikat?';
 
   @override
   String get itemBlockedByParentalControls => 'Dette er ikke tilgængeligt';
 
   @override
-  String get blockedRatingsCeilingHint =>
-      'Når du blokerer en aldersgrænse, blokeres alt med en højere aldersgrænse også.';
+  String get blockedRatingsCeilingHint => 'Når du blokerer en aldersgrænse, blokeres alt med en højere aldersgrænse også.';
 
   @override
   String get blockedRatingsUnrankedSection => 'Blokerer kun sig selv';
@@ -12644,15 +12012,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsTwentyFourHourClock => '24-timers ur';
 
   @override
-  String get settingsTwentyFourHourClockSubtitle =>
-      'Brug 24-timers tidsformatering, uanset hvor uret vises';
+  String get settingsTwentyFourHourClockSubtitle => 'Brug 24-timers tidsformatering, uanset hvor uret vises';
 
   @override
   String get settingsDateFormat => 'Datoformat';
 
   @override
-  String get settingsDateFormatDescription =>
-      'Vælg mellem måned-dag, dag-måned eller lokal standard for kalender- og udgivelsesdatoer';
+  String get settingsDateFormatDescription => 'Vælg mellem måned-dag, dag-måned eller lokal standard for kalender- og udgivelsesdatoer';
 
   @override
   String get dateFormatSystem => 'Lokal standard';
@@ -12664,40 +12030,31 @@ class AppLocalizationsDa extends AppLocalizations {
   String get dateFormatDayMonth => 'Dag / måned (10. nov.)';
 
   @override
-  String get settingsShowShuffleButtonInNavigation =>
-      'Vis blandeknappen i navigationslinjen';
+  String get settingsShowShuffleButtonInNavigation => 'Vis blandeknappen i navigationslinjen';
 
   @override
-  String get settingsShowGenresButtonInNavigation =>
-      'Vis genreknappen i navigationslinjen';
+  String get settingsShowGenresButtonInNavigation => 'Vis genreknappen i navigationslinjen';
 
   @override
-  String get settingsShowFavoritesButtonInNavigation =>
-      'Vis knappen Favoritter i navigationslinjen';
+  String get settingsShowFavoritesButtonInNavigation => 'Vis knappen Favoritter i navigationslinjen';
 
   @override
-  String get settingsShowLiveTvButtonInNavigation =>
-      'Vis knappen Live-tv i navigationslinjen, når serveren har et live-tv-bibliotek';
+  String get settingsShowLiveTvButtonInNavigation => 'Vis knappen Live-tv i navigationslinjen, når serveren har et live-tv-bibliotek';
 
   @override
-  String get settingsShowLibrariesButtonInNavigation =>
-      'Vis biblioteksknappen i navigationslinjen';
+  String get settingsShowLibrariesButtonInNavigation => 'Vis biblioteksknappen i navigationslinjen';
 
   @override
-  String get settingsShowSeerrButtonInNavigation =>
-      'Vis Seerr-knappen i navigationslinjen';
+  String get settingsShowSeerrButtonInNavigation => 'Vis Seerr-knappen i navigationslinjen';
 
   @override
-  String get settingsAlwaysExpandNavbarLabels =>
-      'Vis altid tekstetiketter i den øverste navigationslinje';
+  String get settingsAlwaysExpandNavbarLabels => 'Vis altid tekstetiketter i den øverste navigationslinje';
 
   @override
-  String get settingsLibraryVisibilitySubtitle =>
-      'Skift startsidesynlighed pr. bibliotek. Genstart BooPlayer for at ændringerne træder i kraft.';
+  String get settingsLibraryVisibilitySubtitle => 'Skift startsidesynlighed pr. bibliotek. Genstart BooPlayer for at ændringerne træder i kraft.';
 
   @override
-  String get settingsMediaBarAndLocalPreviews =>
-      'Mediebar og lokale forhåndsvisninger';
+  String get settingsMediaBarAndLocalPreviews => 'Mediebar og lokale forhåndsvisninger';
 
   @override
   String get settingsVisualOverlays => 'Visuelle overlejringer';
@@ -12709,19 +12066,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get useNativeEmulator => 'Nativ emulering';
 
   @override
-  String get useNativeEmulatorSubtitle =>
-      'Kør spil med native kerner i stedet for EmulatorJS-webafspilleren';
+  String get useNativeEmulatorSubtitle => 'Kør spil med native kerner i stedet for EmulatorJS-webafspilleren';
 
   @override
   String get emulatorCores => 'Emulatorkerner';
 
   @override
-  String get emulatorCoresSubtitle =>
-      'Download systemer for at køre spil nativt';
+  String get emulatorCoresSubtitle => 'Download systemer for at køre spil nativt';
 
   @override
-  String get emulatorCoresDescription =>
-      'Vælg, hvilke systemer der skal installeres. Kernerne leveres af libretro-projektet og lader spillene køre nativt i stedet for i en browservisning.';
+  String get emulatorCoresDescription => 'Vælg, hvilke systemer der skal installeres. Kernerne leveres af libretro-projektet og lader spillene køre nativt i stedet for i en browservisning.';
 
   @override
   String get emulatorCoreDownloading => 'Henter';
@@ -12730,8 +12084,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get emulatorCoreUnavailable => 'Ikke tilgængelig til denne enhed';
 
   @override
-  String get emulatorCoreDownloadFailed =>
-      'Kernen kunne ikke downloades. Tjek din forbindelse, og prøv igen.';
+  String get emulatorCoreDownloadFailed => 'Kernen kunne ikke downloades. Tjek din forbindelse, og prøv igen.';
 
   @override
   String emulatorCoreResetSettings(String system) {
@@ -12739,12 +12092,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get emulatorCoreSettingsReset =>
-      'Indstillingerne er nulstillet til standard.';
+  String get emulatorCoreSettingsReset => 'Indstillingerne er nulstillet til standard.';
 
   @override
-  String get emulatorCoreResetSettingsFailed =>
-      'Indstillingerne kunne ikke nulstilles. Tjek din forbindelse, og prøv igen.';
+  String get emulatorCoreResetSettingsFailed => 'Indstillingerne kunne ikke nulstilles. Tjek din forbindelse, og prøv igen.';
 
   @override
   String get downloadedGames => 'Downloadede spil';
@@ -12753,12 +12104,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get downloadedGamesSubtitle => 'Frigør plads, der bruges af spilfiler';
 
   @override
-  String get downloadedGamesDescription =>
-      'Spil kopieres til denne enhed, før de spilles. Fjern dem, du er færdig med, for at frigøre plads. Gemmedata beholdes på serveren og slettes ikke.';
+  String get downloadedGamesDescription => 'Spil kopieres til denne enhed, før de spilles. Fjern dem, du er færdig med, for at frigøre plads. Gemmedata beholdes på serveren og slettes ikke.';
 
   @override
-  String get downloadedGamesEmpty =>
-      'Der er ikke downloadet nogen spil til denne enhed endnu.';
+  String get downloadedGamesEmpty => 'Der er ikke downloadet nogen spil til denne enhed endnu.';
 
   @override
   String downloadedGamesTotal(int count, String size) {
@@ -12774,8 +12123,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get removeAllDownloadedGamesConfirm =>
-      'Fjern alle downloadede spil fra denne enhed? De downloades igen næste gang, du spiller dem.';
+  String get removeAllDownloadedGamesConfirm => 'Fjern alle downloadede spil fra denne enhed? De downloades igen næste gang, du spiller dem.';
 
   @override
   String get settingsHigh => 'Høj';
@@ -12793,8 +12141,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsConcurrentDownloads => 'Samtidige downloads';
 
   @override
-  String get settingsConcurrentDownloadsDescription =>
-      'Maksimalt antal elementer at downloade på én gang.';
+  String get settingsConcurrentDownloadsDescription => 'Maksimalt antal elementer at downloade på én gang.';
 
   @override
   String get settingsAppInfo => 'APPOPLYSNINGER';
@@ -12818,8 +12165,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsSupportMoonfin => 'Støt Moonfin';
 
   @override
-  String get settingsSupportMoonfinSubtitle =>
-      'Doner en kop kaffe til udvikleren';
+  String get settingsSupportMoonfinSubtitle => 'Doner en kop kaffe til udvikleren';
 
   @override
   String get settingsLegal => 'JURIDISK';
@@ -12828,22 +12174,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsLicenses => 'Licenser';
 
   @override
-  String get settingsOpenSourceLicenseNotices =>
-      'Open source-licensmeddelelser';
+  String get settingsOpenSourceLicenseNotices => 'Open source-licensmeddelelser';
 
   @override
   String get settingsPrivacyPolicy => 'Privatlivspolitik';
 
   @override
-  String get settingsPrivacyPolicySubtitle =>
-      'Hvordan BooPlayer håndterer dine data';
+  String get settingsPrivacyPolicySubtitle => 'Hvordan BooPlayer håndterer dine data';
 
   @override
   String get settingsCheckForUpdates => 'Se efter opdateringer';
 
   @override
-  String get settingsCheckForUpdatesSubtitle =>
-      'Se efter den seneste BooPlayer-udgivelse';
+  String get settingsCheckForUpdatesSubtitle => 'Se efter den seneste BooPlayer-udgivelse';
 
   @override
   String get settingsBoth => 'Begge';
@@ -12852,16 +12195,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsShuffleContentTypeFilter => 'Bland indholdstypefilter';
 
   @override
-  String get settingsAudioPreferencesSubtitle =>
-      'Muligheder for lydspor, behandling og passthrough';
+  String get settingsAudioPreferencesSubtitle => 'Muligheder for lydspor, behandling og passthrough';
 
   @override
-  String get settingsAutomationAndQueueSubtitle =>
-      'Automatisk afspilning og sekventering';
+  String get settingsAutomationAndQueueSubtitle => 'Automatisk afspilning og sekventering';
 
   @override
-  String get settingsSyncplaySubtitle =>
-      'Synkroniseringslogik til gruppesessioner';
+  String get settingsSyncplaySubtitle => 'Synkroniseringslogik til gruppesessioner';
 
   @override
   String get settingsSkipIntrosAndOutros => 'Springe introer og outros over?';
@@ -12884,12 +12224,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsNone => 'Ingen';
 
   @override
-  String get settingsSkipButtonAutoHide =>
-      'Skjul knappen „Spring over“ automatisk';
+  String get settingsSkipButtonAutoHide => 'Skjul knappen „Spring over“ automatisk';
 
   @override
-  String get settingsSkipButtonAutoHideDescription =>
-      'Skjul automatisk knappen til at springe intro og outro over efter et par sekunder.';
+  String get settingsSkipButtonAutoHideDescription => 'Skjul automatisk knappen til at springe intro og outro over efter et par sekunder.';
 
   @override
   String get settingsPromptUser => 'Spørg bruger';
@@ -12901,23 +12239,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsDoNothing => 'Gør ingenting';
 
   @override
-  String get settingsMaxBitrateDescription =>
-      'Begræns streaming-bithastigheden. Indhold over denne tærskel vil blive omkodet, så det passer.';
+  String get settingsMaxBitrateDescription => 'Begræns streaming-bithastigheden. Indhold over denne tærskel vil blive omkodet, så det passer.';
 
   @override
-  String get settingsMaxResolutionDescription =>
-      'Begræns den maksimale opløsning, som spilleren vil anmode om. Indhold i højere opløsning vil blive omkodet ned.';
+  String get settingsMaxResolutionDescription => 'Begræns den maksimale opløsning, som spilleren vil anmode om. Indhold i højere opløsning vil blive omkodet ned.';
 
   @override
-  String get settingsPlayerZoomDescription =>
-      'Hvordan video skal skaleres, så den passer til skærmen.';
+  String get settingsPlayerZoomDescription => 'Hvordan video skal skaleres, så den passer til skærmen.';
 
   @override
   String get settingsPlaybackEngineAndroidTv => 'Afspilningsmotor (Android TV)';
 
   @override
-  String get settingsPlaybackEngineAndroidTvDescription =>
-      'Vælg standardafspilningsmotoren på Android TV-enheder. Ændringer gælder for den næste afspilningssession.';
+  String get settingsPlaybackEngineAndroidTvDescription => 'Vælg standardafspilningsmotoren på Android TV-enheder. Ændringer gælder for den næste afspilningssession.';
 
   @override
   String get settingsPlaybackEngineMedia3Recommended => 'Media3 (anbefales)';
@@ -12929,15 +12263,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsRedetectDisplay => 'Registrer skærm igen';
 
   @override
-  String get settingsRedetectDisplayDescription =>
-      'Spørg tv\'et igen, hvilke HDR-formater det understøtter. Brug dette, hvis titler i Dolby Vision eller HDR10 bliver transkodet, efter at tv\'et eller receiveren blev tændt sent.';
+  String get settingsRedetectDisplayDescription => 'Spørg tv\'et igen, hvilke HDR-formater det understøtter. Brug dette, hvis titler i Dolby Vision eller HDR10 bliver transkodet, efter at tv\'et eller receiveren blev tændt sent.';
 
   @override
   String get settingsDisplayIsSdr => 'Mit tv understøtter ikke HDR';
 
   @override
-  String get settingsDisplayIsSdrDescription =>
-      'Stop med at rapportere HDR-understøttelse for denne skærm. Brug kun dette, hvis registreringen bliver ved med at rapportere HDR, som dit tv faktisk ikke kan vise.';
+  String get settingsDisplayIsSdrDescription => 'Stop med at rapportere HDR-understøttelse for denne skærm. Brug kun dette, hvis registreringen bliver ved med at rapportere HDR, som dit tv faktisk ikke kan vise.';
 
   @override
   String settingsDisplayRedetected(String formats) {
@@ -12954,8 +12286,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsDolbyVisionFallback => 'Dolby Vision-reserve';
 
   @override
-  String get settingsDolbyVisionFallbackDescription =>
-      'Adfærd for Dolby Vision-titler på enheder uden Dolby Vision-afkodning.';
+  String get settingsDolbyVisionFallbackDescription => 'Adfærd for Dolby Vision-titler på enheder uden Dolby Vision-afkodning.';
 
   @override
   String get settingsAskEachTime => 'Spørg hver gang';
@@ -12967,12 +12298,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsPreferServerTranscode => 'Foretrækker servertranskodning';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlay =>
-      'Dolby Vision Profile 7 Direkte afspilning';
+  String get settingsDolbyVisionProfile7DirectPlay => 'Dolby Vision Profile 7 Direkte afspilning';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlayDescription =>
-      'Styrer, om Dolby Vision-profil 7-streams med forbedringslag skal dirigere afspilning.';
+  String get settingsDolbyVisionProfile7DirectPlayDescription => 'Styrer, om Dolby Vision-profil 7-streams med forbedringslag skal dirigere afspilning.';
 
   @override
   String get settingsAutoAftkrtEnabled => 'Automatisk';
@@ -12984,16 +12313,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsDisabledPreferTranscode => 'Fra';
 
   @override
-  String get settingsResumeRewindDescription =>
-      'Når du genoptager afspilningen (fra Fortsæt med at se eller en side med medieelementer), hvor mange sekunder skal der spoles tilbage?';
+  String get settingsResumeRewindDescription => 'Når du genoptager afspilningen (fra Fortsæt med at se eller en side med medieelementer), hvor mange sekunder skal der spoles tilbage?';
 
   @override
-  String get settingsUnpauseRewindDescription =>
-      'Når du genoptager afspilningen efter at have trykket på pauseknappen, hvor mange sekunder skal der så spoles tilbage?';
+  String get settingsUnpauseRewindDescription => 'Når du genoptager afspilningen efter at have trykket på pauseknappen, hvor mange sekunder skal der så spoles tilbage?';
 
   @override
-  String get settingsSkipBackLengthDescription =>
-      'Hvor mange sekunder der skal springes tilbage efter at have trykket på tilbagespolingsknappen.';
+  String get settingsSkipBackLengthDescription => 'Hvor mange sekunder der skal springes tilbage efter at have trykket på tilbagespolingsknappen.';
 
   @override
   String get settingsOneSecond => '1 sekund';
@@ -13008,26 +12334,22 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsSixtySeconds => '60 sekunder';
 
   @override
-  String get settingsSkipForwardLengthDescription =>
-      'Hvor mange sekunder der skal springes frem efter at have trykket på hurtig frem-knappen.';
+  String get settingsSkipForwardLengthDescription => 'Hvor mange sekunder der skal springes frem efter at have trykket på hurtig frem-knappen.';
 
   @override
   String get settingsHideControlsAfter => 'Skjul kontrolelementer efter';
 
   @override
-  String get settingsHideControlsAfterDescription =>
-      'Hvor længe afspillerens betjeningselementer bliver på skærmen efter sidste knaptryk, berøring eller musebevægelse.';
+  String get settingsHideControlsAfterDescription => 'Hvor længe afspillerens betjeningselementer bliver på skærmen efter sidste knaptryk, berøring eller musebevægelse.';
 
   @override
   String get settingsHdrControlsDimming => 'Dæmp kontrolelementer i HDR';
 
   @override
-  String get settingsHdrControlsDimmingDescription =>
-      'Hvidt ser langt lysere ud ved siden af HDR-video, så afspillerens kontrolelementer dæmpes med dette niveau under afspilning.';
+  String get settingsHdrControlsDimmingDescription => 'Hvidt ser langt lysere ud ved siden af HDR-video, så afspillerens kontrolelementer dæmpes med dette niveau under afspilning.';
 
   @override
-  String get settingsBitstreamAc3ToExternalDecoder =>
-      'Bitstream AC3 til ekstern dekoder';
+  String get settingsBitstreamAc3ToExternalDecoder => 'Bitstream AC3 til ekstern dekoder';
 
   @override
   String get settingsCinemaMode => 'Biograftilstand';
@@ -13039,12 +12361,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsCinemaModeEpisodes => 'Biograftilstand for afsnit';
 
   @override
-  String get settingsCinemaModeEpisodesSubtitle =>
-      'Afspil også forfilm før tv-afsnit';
+  String get settingsCinemaModeEpisodesSubtitle => 'Afspil også forfilm før tv-afsnit';
 
   @override
-  String get settingsNextUpDisplayDescription =>
-      'Udvidet viser et fuldt kort med episodeillustrationer og beskrivelse. Minimal viser en kompakt nedtællingsoverlejring. Deaktiveret skjuler prompten helt.';
+  String get settingsNextUpDisplayDescription => 'Udvidet viser et fuldt kort med episodeillustrationer og beskrivelse. Minimal viser en kompakt nedtællingsoverlejring. Deaktiveret skjuler prompten helt.';
 
   @override
   String get settingsShort => 'Kort';
@@ -13067,65 +12387,55 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsLiveTvDirect => 'Direkte direkte tv';
 
   @override
-  String get settingsLiveTvDirectSubtitle =>
-      'Aktiver direkte afspilning til live-tv';
+  String get settingsLiveTvDirectSubtitle => 'Aktiver direkte afspilning til live-tv';
 
   @override
   String get settingsOpenGroups => 'Åbne grupper';
 
   @override
-  String get settingsOpenGroupsSubtitle =>
-      'Opret, deltag eller administrer SyncPlay-grupper';
+  String get settingsOpenGroupsSubtitle => 'Opret, deltag eller administrer SyncPlay-grupper';
 
   @override
   String get settingsSyncplayEnabled => 'SyncPlay aktiveret';
 
   @override
-  String get settingsSyncplayEnabledSubtitle =>
-      'Aktiver gruppevisningsfunktioner';
+  String get settingsSyncplayEnabledSubtitle => 'Aktiver gruppevisningsfunktioner';
 
   @override
   String get settingsSyncplayButton => 'SyncPlay-knap';
 
   @override
-  String get settingsSyncplayButtonSubtitle =>
-      'Vis knappen SyncPlay på navigationslinjen';
+  String get settingsSyncplayButtonSubtitle => 'Vis knappen SyncPlay på navigationslinjen';
 
   @override
   String get settingsSyncplayAdvancedCorrection => 'Avanceret korrektion';
 
   @override
-  String get settingsSyncplayAdvancedCorrectionSubtitle =>
-      'Aktiver finkornet synkroniseringslogik';
+  String get settingsSyncplayAdvancedCorrectionSubtitle => 'Aktiver finkornet synkroniseringslogik';
 
   @override
   String get settingsSyncplaySyncCorrection => 'Synkroniseringskorrektion';
 
   @override
-  String get settingsSyncplaySyncCorrectionSubtitle =>
-      'Juster automatisk afspilning for at forblive synkroniseret';
+  String get settingsSyncplaySyncCorrectionSubtitle => 'Juster automatisk afspilning for at forblive synkroniseret';
 
   @override
   String get settingsSyncplaySpeedToSync => 'Hastighed til synkronisering';
 
   @override
-  String get settingsSyncplaySpeedToSyncSubtitle =>
-      'Brug justering af afspilningshastighed til at synkronisere';
+  String get settingsSyncplaySpeedToSyncSubtitle => 'Brug justering af afspilningshastighed til at synkronisere';
 
   @override
   String get settingsSyncplaySkipToSync => 'Spring til synkronisering';
 
   @override
-  String get settingsSyncplaySkipToSyncSubtitle =>
-      'Brug søge til at synkronisere';
+  String get settingsSyncplaySkipToSyncSubtitle => 'Brug søge til at synkronisere';
 
   @override
-  String get settingsSyncplayMinimumSpeedDelay =>
-      'Minimum hastighedsforsinkelse';
+  String get settingsSyncplayMinimumSpeedDelay => 'Minimum hastighedsforsinkelse';
 
   @override
-  String get settingsSyncplayMaximumSpeedDelay =>
-      'Maksimal hastighedsforsinkelse';
+  String get settingsSyncplayMaximumSpeedDelay => 'Maksimal hastighedsforsinkelse';
 
   @override
   String get settingsSyncplaySpeedDuration => 'Hastighed Varighed';
@@ -13164,87 +12474,73 @@ class AppLocalizationsDa extends AppLocalizations {
   String get autoplayNextEpisode => 'Autoplay næste afsnit';
 
   @override
-  String get autoplayNextEpisodeSubtitle =>
-      'Afspil automatisk næste afsnit, når det er tilgængeligt.';
+  String get autoplayNextEpisodeSubtitle => 'Afspil automatisk næste afsnit, når det er tilgængeligt.';
 
   @override
   String get skipSilenceTitle => 'Spring stilheden over';
 
   @override
-  String get skipSilenceSubtitle =>
-      'Spring automatisk tavse lydsegmenter over, når det understøttes af streamen.';
+  String get skipSilenceSubtitle => 'Spring automatisk tavse lydsegmenter over, når det understøttes af streamen.';
 
   @override
   String get allowExternalAudioEffectsTitle => 'Tillad eksterne lydeffekter';
 
   @override
-  String get allowExternalAudioEffectsSubtitle =>
-      'Tillad equalizer- og effektapps (f.eks. Wavelet) at knytte til Media3 afspilningssessioner.';
+  String get allowExternalAudioEffectsSubtitle => 'Tillad equalizer- og effektapps (f.eks. Wavelet) at knytte til Media3 afspilningssessioner.';
 
   @override
   String get disableTunnelingTitle => 'Deaktiver tunneling';
 
   @override
-  String get disableTunnelingSubtitle =>
-      'Tving ikke-tunneleret afspilning. Nyttig på enheder med tunnellyd/video-afbrydelser.';
+  String get disableTunnelingSubtitle => 'Tving ikke-tunneleret afspilning. Nyttig på enheder med tunnellyd/video-afbrydelser.';
 
   @override
   String get enableTunnelingTitle => 'Aktivér tunneling';
 
   @override
-  String get enableTunnelingSubtitle =>
-      'Avanceret. Sender lyd og video gennem en koblet hardwaresti. Slået fra som standard, fordi det giver udfald i lyd og video på nogle enheder.';
+  String get enableTunnelingSubtitle => 'Avanceret. Sender lyd og video gennem en koblet hardwaresti. Slået fra som standard, fordi det giver udfald i lyd og video på nogle enheder.';
 
   @override
   String get mapDolbyVisionP7Title => 'Kort Dolby Vision profil 7 til HEVC';
 
   @override
-  String get mapDolbyVisionP7Subtitle =>
-      'Afspil Dolby Vision profil 7-streams som HDR10-kompatibel HEVC på ikke-DV-enheder.';
+  String get mapDolbyVisionP7Subtitle => 'Afspil Dolby Vision profil 7-streams som HDR10-kompatibel HEVC på ikke-DV-enheder.';
 
   @override
-  String get stripDolbyVisionHdr10PlusTitle =>
-      'Afspil Dolby Vision med HDR10+ som HDR10+';
+  String get stripDolbyVisionHdr10PlusTitle => 'Afspil Dolby Vision med HDR10+ som HDR10+';
 
   @override
-  String get stripDolbyVisionHdr10PlusSubtitle =>
-      'Fjern Dolby Vision-laget fra videoer, der også har HDR10+. Slå dette til, hvis sådanne videoer afspilles med lyd, men sort skærm.';
+  String get stripDolbyVisionHdr10PlusSubtitle => 'Fjern Dolby Vision-laget fra videoer, der også har HDR10+. Slå dette til, hvis sådanne videoer afspilles med lyd, men sort skærm.';
 
   @override
   String get subtitlesUseEmbeddedStyles => 'Brug indlejrede undertekststile';
 
   @override
-  String get subtitlesUseEmbeddedStylesSubtitle =>
-      'Anvend farver, skrifttyper og positionering indlejret i undertekstsporet. Deaktiver for at bruge dine præferencer for billedtekststil i stedet.';
+  String get subtitlesUseEmbeddedStylesSubtitle => 'Anvend farver, skrifttyper og positionering indlejret i undertekstsporet. Deaktiver for at bruge dine præferencer for billedtekststil i stedet.';
 
   @override
-  String get subtitlesUseEmbeddedFontSizes =>
-      'Brug indlejrede undertekstskriftstørrelser';
+  String get subtitlesUseEmbeddedFontSizes => 'Brug indlejrede undertekstskriftstørrelser';
 
   @override
-  String get subtitlesUseEmbeddedFontSizesSubtitle =>
-      'Anvend tip til skriftstørrelse, der er indlejret i undertekstsporet. Deaktiver for at bruge undertekststørrelsen fra dine stilpræferencer.';
+  String get subtitlesUseEmbeddedFontSizesSubtitle => 'Anvend tip til skriftstørrelse, der er indlejret i undertekstsporet. Deaktiver for at bruge undertekststørrelsen fra dine stilpræferencer.';
 
   @override
   String get showMediaDetailsOnLibraryPage => 'Vis mediedetaljer';
 
   @override
-  String get showMediaDetailsOnLibraryPageDescription =>
-      'Vis detaljer om det valgte emne øverst på bibliotekssider.';
+  String get showMediaDetailsOnLibraryPageDescription => 'Vis detaljer om det valgte emne øverst på bibliotekssider.';
 
   @override
   String get libraryCardTitles => 'Titler under plakater';
 
   @override
-  String get libraryCardTitlesDescription =>
-      'Vis hvert elements titel og detaljer under billedet i biblioteksgitteret.';
+  String get libraryCardTitlesDescription => 'Vis hvert elements titel og detaljer under billedet i biblioteksgitteret.';
 
   @override
   String get useDetailedSubHeadings => 'Brug detaljerede underoverskrifter';
 
   @override
-  String get useDetailedSubHeadingsDescription =>
-      'Vis detaljeret eller minimal underrække på bibliotekssider.';
+  String get useDetailedSubHeadingsDescription => 'Vis detaljeret eller minimal underrække på bibliotekssider.';
 
   @override
   String get savedThemesDeleteDialogTitle => 'Vil du slette gemt tema?';
@@ -13261,15 +12557,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get themeStoreSubtitle => 'Gennemse og gem temaer fra fællesskabet';
 
   @override
-  String get themeStoreDescription =>
-      'Gem et tema for at bruge det ligesom dine andre gemte temaer.';
+  String get themeStoreDescription => 'Gem et tema for at bruge det ligesom dine andre gemte temaer.';
 
   @override
   String get themeStoreEmpty => 'Der er ingen temaer tilgængelige lige nu.';
 
   @override
-  String get themeStoreLoadFailed =>
-      'Temabutikken kunne ikke indlæses. Tjek din forbindelse, og prøv igen.';
+  String get themeStoreLoadFailed => 'Temabutikken kunne ikke indlæses. Tjek din forbindelse, og prøv igen.';
 
   @override
   String get themeStoreSave => 'Gem';
@@ -13284,8 +12578,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get themeStoreInvalidMessage => 'Dette tema kunne ikke indlæses.';
 
   @override
-  String get themeStoreNetworkErrorMessage =>
-      'Kunne ikke downloade dette tema. Tjek din forbindelse, og prøv igen.';
+  String get themeStoreNetworkErrorMessage => 'Kunne ikke downloade dette tema. Tjek din forbindelse, og prøv igen.';
 
   @override
   String themeStoreSavedMessage(String themeName) {
@@ -13306,12 +12599,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get savedThemesTitle => 'Gemte temaer';
 
   @override
-  String get savedThemesEmpty =>
-      'Der blev ikke fundet nogen gemte temaer for denne server.';
+  String get savedThemesEmpty => 'Der blev ikke fundet nogen gemte temaer for denne server.';
 
   @override
-  String get savedThemesListDescription =>
-      'Temaer fra din server og dem, du har gemt fra temabutikken. Kun temaer fra temabutikken kan slettes her.';
+  String get savedThemesListDescription => 'Temaer fra din server og dem, du har gemt fra temabutikken. Kun temaer fra temabutikken kan slettes her.';
 
   @override
   String savedThemesCurrentThemeId(String themeId) {
@@ -13322,8 +12613,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get savedThemesDeleteTooltip => 'Slet gemt tema';
 
   @override
-  String get savedThemesManageSubtitle =>
-      'Administrer downloadede plugin-temaer på denne enhed';
+  String get savedThemesManageSubtitle => 'Administrer downloadede plugin-temaer på denne enhed';
 
   @override
   String get themePreview => 'Forhåndsvisning';
@@ -13400,26 +12690,22 @@ class AppLocalizationsDa extends AppLocalizations {
   String get rowsType => 'Rækketype';
 
   @override
-  String get rowsTypeDescription =>
-      'Classic beholder billedtype og infooverlejring pr. række. Moderne bruger portræt-til-bagtæppe rækker.';
+  String get rowsTypeDescription => 'Classic beholder billedtype og infooverlejring pr. række. Moderne bruger portræt-til-bagtæppe rækker.';
 
   @override
   String get modernCardsOnMyMediaRow => 'Moderne kort i rækken Mine medier';
 
   @override
-  String get modernCardsOnMyMediaRowDescription =>
-      'Vis tilpasselige plakater, der udvider sig ved fokus. Deaktiver for altid at vise et liggende miniaturebillede.';
+  String get modernCardsOnMyMediaRowDescription => 'Vis tilpasselige plakater, der udvider sig ved fokus. Deaktiver for altid at vise et liggende miniaturebillede.';
 
   @override
   String get homeRowsAllRows => 'Alle rækker';
 
   @override
-  String get homeRowsAllRowsTypeDescription =>
-      'Rækker, der er indstillet til „Følg alle rækker“, bruger dette';
+  String get homeRowsAllRowsTypeDescription => 'Rækker, der er indstillet til „Følg alle rækker“, bruger dette';
 
   @override
-  String get homeRowsAllRowsImageTypeDescription =>
-      'Kortbillede for rækker, der er indstillet til „Følg alle rækker“';
+  String get homeRowsAllRowsImageTypeDescription => 'Kortbillede for rækker, der er indstillet til „Følg alle rækker“';
 
   @override
   String get homeRowTypeCarouselDescription => 'Detaljepanel under rækken';
@@ -13428,12 +12714,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get homeRowTypeModernDescription => 'Kort infolinje under kortet';
 
   @override
-  String get homeRowTypeClassicDescription =>
-      'Vælg en billedtype, detaljer øverst på Hjem';
+  String get homeRowTypeClassicDescription => 'Vælg en billedtype, detaljer øverst på Hjem';
 
   @override
-  String get homeRowTypeClassicPlainDescription =>
-      'Kortene beholder deres form, ingen detaljer';
+  String get homeRowTypeClassicPlainDescription => 'Kortene beholder deres form, ingen detaljer';
 
   @override
   String get homeRowFollowAllRows => 'Følg Alle rækker';
@@ -13455,16 +12739,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get homeRowDetailsOff => 'Detaljer fra';
 
   @override
-  String get homeRowDetailsCarouselDescription =>
-      'Vis detaljer for det markerede element i panelet under rækken';
+  String get homeRowDetailsCarouselDescription => 'Vis detaljer for det markerede element i panelet under rækken';
 
   @override
-  String get homeRowDetailsModernDescription =>
-      'Vis bedømmelser og beskrivelse for det markerede element under kortet';
+  String get homeRowDetailsModernDescription => 'Vis bedømmelser og beskrivelse for det markerede element under kortet';
 
   @override
-  String get homeRowDetailsClassicDescription =>
-      'Vis detaljer for det markerede element øverst på Hjem';
+  String get homeRowDetailsClassicDescription => 'Vis detaljer for det markerede element øverst på Hjem';
 
   @override
   String get homeRowImageTypeDescription => 'Kortbillede til denne række';
@@ -13476,16 +12757,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get homeRowShowOnHome => 'Vis på Hjem';
 
   @override
-  String get homeRowMusicNote =>
-      'Musikrækker beholder kvadratiske covers og viser aldrig detaljer, så Karrusel, Billedtype og Detaljer tilbydes ikke her.';
+  String get homeRowMusicNote => 'Musikrækker beholder kvadratiske covers og viser aldrig detaljer, så Karrusel, Billedtype og Detaljer tilbydes ikke her.';
 
   @override
-  String get homeRowMyMediaNote =>
-      'Mine medier beholder sine biblioteksfelter og viser aldrig detaljer, så Karrusel, Billedtype og Detaljer tilbydes ikke her.';
+  String get homeRowMyMediaNote => 'Mine medier beholder sine biblioteksfelter og viser aldrig detaljer, så Karrusel, Billedtype og Detaljer tilbydes ikke her.';
 
   @override
-  String get homeRowMergedNextUpNote =>
-      'Slået sammen med Fortsæt med at se, som bestemmer denne rækkes udseende.';
+  String get homeRowMergedNextUpNote => 'Slået sammen med Fortsæt med at se, som bestemmer denne rækkes udseende.';
 
   @override
   String get sortOrder => 'Sorteringsrækkefølge';
@@ -13500,44 +12778,37 @@ class AppLocalizationsDa extends AppLocalizations {
   String get displayFavoritesRows => 'Vis favoritrækker';
 
   @override
-  String get displayFavoritesRowsSubtitle =>
-      'Vis favoritfilm, -serier og andre favoritrækker i hjemmesektioner.';
+  String get displayFavoritesRowsSubtitle => 'Vis favoritfilm, -serier og andre favoritrækker i hjemmesektioner.';
 
   @override
   String get favoritesRowSorting => 'Sortering af favoritrækker';
 
   @override
-  String get favoritesRowSortingDescription =>
-      'Sorter favoritrækker efter tilføjet dato, udgivelsesdato, alfabetisk og mere.';
+  String get favoritesRowSortingDescription => 'Sorter favoritrækker efter tilføjet dato, udgivelsesdato, alfabetisk og mere.';
 
   @override
-  String get favoritesRowSortOrderDescription =>
-      'Sorter favoritrækker i stigende eller faldende rækkefølge.';
+  String get favoritesRowSortOrderDescription => 'Sorter favoritrækker i stigende eller faldende rækkefølge.';
 
   @override
   String get displayCollectionsRows => 'Vis samlingsrækker';
 
   @override
-  String get displayCollectionsRowsSubtitle =>
-      'Vis samlingsrækker i startsektioner.';
+  String get displayCollectionsRowsSubtitle => 'Vis samlingsrækker i startsektioner.';
 
   @override
   String get collectionsRowSorting => 'Sortering af samlinger';
 
   @override
-  String get collectionsRowSortingDescription =>
-      'Sorter samlingsrækker efter tilføjet dato, udgivelsesdato, alfabetisk og mere.';
+  String get collectionsRowSortingDescription => 'Sorter samlingsrækker efter tilføjet dato, udgivelsesdato, alfabetisk og mere.';
 
   @override
-  String get collectionsRowSortOrderDescription =>
-      'Sorter samlingsrækker i stigende eller faldende rækkefølge.';
+  String get collectionsRowSortOrderDescription => 'Sorter samlingsrækker i stigende eller faldende rækkefølge.';
 
   @override
   String get collectionsRowShowEpisodes => 'Vis enkelte afsnit';
 
   @override
-  String get collectionsRowShowEpisodesSubtitle =>
-      'Udvid tv-serier for at vise hvert afsnit separat.';
+  String get collectionsRowShowEpisodesSubtitle => 'Udvid tv-serier for at vise hvert afsnit separat.';
 
   @override
   String get displayGenresRows => 'Vis genrerrækker';
@@ -13549,19 +12820,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get genresRowSorting => 'Genrer Rækkesortering';
 
   @override
-  String get genresRowSortingDescription =>
-      'Sorter genrerrækker efter tilføjet dato, udgivelsesdato, alfabetisk og mere.';
+  String get genresRowSortingDescription => 'Sorter genrerrækker efter tilføjet dato, udgivelsesdato, alfabetisk og mere.';
 
   @override
-  String get genresRowSortOrderDescription =>
-      'Sorter genrerækker i stigende eller faldende rækkefølge.';
+  String get genresRowSortOrderDescription => 'Sorter genrerækker i stigende eller faldende rækkefølge.';
 
   @override
   String get genresRowItems => 'Genrer Rækkeelementer';
 
   @override
-  String get genresRowItemsDescription =>
-      'Vis film, serier eller begge i genrerækker.';
+  String get genresRowItemsDescription => 'Vis film, serier eller begge i genrerækker.';
 
   @override
   String get displayStudiosRows => 'Vis studierække';
@@ -13589,15 +12857,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get displaySinceYouWatchedRows => 'Vis »Fordi du så«-rækker';
 
   @override
-  String get displaySinceYouWatchedRowsSubtitle =>
-      'Vis og tilpas »Fordi du så«-rækker i Hjem-sektioner.';
+  String get displaySinceYouWatchedRowsSubtitle => 'Vis og tilpas »Fordi du så«-rækker i Hjem-sektioner.';
 
   @override
   String get sinceYouWatchedSource => 'Anbefalingskilde';
 
   @override
-  String get sinceYouWatchedSourceDescription =>
-      'Vælg anbefalingskilde (den lokale algoritme i BooPlayer anbefaler, Server anbefaler fra din medieserver eller TMDb\'s lighedsmålinger. Bemærk: Onlineanbefalinger kræver Seerr-integration).';
+  String get sinceYouWatchedSourceDescription => 'Vælg anbefalingskilde (den lokale algoritme i BooPlayer anbefaler, Server anbefaler fra din medieserver eller TMDb\'s lighedsmålinger. Bemærk: Onlineanbefalinger kræver Seerr-integration).';
 
   @override
   String get sinceYouWatchedSourceLocal => 'BooPlayer Anbefaler';
@@ -13612,15 +12878,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get sinceYouWatchedSourceType => 'Kildetype';
 
   @override
-  String get sinceYouWatchedSourceTypeDescription =>
-      'Vælg, hvilken type elementer der skal anbefales';
+  String get sinceYouWatchedSourceTypeDescription => 'Vælg, hvilken type elementer der skal anbefales';
 
   @override
   String get sinceYouWatchedSourceItem => 'Kildeelement';
 
   @override
-  String get sinceYouWatchedSourceItemDescription =>
-      'Vælg, hvilket kildeelement anbefalingerne skal baseres på';
+  String get sinceYouWatchedSourceItemDescription => 'Vælg, hvilket kildeelement anbefalingerne skal baseres på';
 
   @override
   String get sinceYouWatchedRecentlyWatched => 'Senest set';
@@ -13629,33 +12893,28 @@ class AppLocalizationsDa extends AppLocalizations {
   String get sinceYouWatchedNumRows => 'Antal rækker, der skal tilføjes';
 
   @override
-  String get sinceYouWatchedNumRowsDescription =>
-      'Vælg, hvor mange »Fordi du så«-rækker der skal vises (1-5)';
+  String get sinceYouWatchedNumRowsDescription => 'Vælg, hvor mange »Fordi du så«-rækker der skal vises (1-5)';
 
   @override
   String get sinceYouWatchedIncludeWatched => 'Medtag tidligere sete';
 
   @override
-  String get sinceYouWatchedIncludeWatchedSubtitle =>
-      'Medtag sete elementer i anbefalinger';
+  String get sinceYouWatchedIncludeWatchedSubtitle => 'Medtag sete elementer i anbefalinger';
 
   @override
   String get studiosRowSorting => 'Sortering af studierække';
 
   @override
-  String get studiosRowSortingDescription =>
-      'Studierække efter navn, senest tilføjet m.m.';
+  String get studiosRowSortingDescription => 'Studierække efter navn, senest tilføjet m.m.';
 
   @override
-  String get studiosRowSortOrderDescription =>
-      'Vælg stigende eller faldende sorteringsrækkefølge.';
+  String get studiosRowSortOrderDescription => 'Vælg stigende eller faldende sorteringsrækkefølge.';
 
   @override
   String get selectStudiosToInclude => 'Vælg studier, der skal inkluderes';
 
   @override
-  String get selectStudiosToIncludeDescription =>
-      'Vælg, hvilke studier der skal inkluderes i rækken på Hjem.';
+  String get selectStudiosToIncludeDescription => 'Vælg, hvilke studier der skal inkluderes i rækken på Hjem.';
 
   @override
   String get selectAllStudios => 'Vælg alle';
@@ -13685,44 +12944,37 @@ class AppLocalizationsDa extends AppLocalizations {
   String get displayPlaylistsRows => 'Vis afspilningslisterækker';
 
   @override
-  String get displayPlaylistsRowsSubtitle =>
-      'Vis afspilningslisterækker i startskærmens sektioner.';
+  String get displayPlaylistsRowsSubtitle => 'Vis afspilningslisterækker i startskærmens sektioner.';
 
   @override
   String get playlistsRowSorting => 'Sortering af afspilningslisterækker';
 
   @override
-  String get playlistsRowSortingDescription =>
-      'Sortér afspilningslisterækker efter tilføjelsesdato, udgivelsesdato, alfabetisk og mere.';
+  String get playlistsRowSortingDescription => 'Sortér afspilningslisterækker efter tilføjelsesdato, udgivelsesdato, alfabetisk og mere.';
 
   @override
-  String get playlistsRowSortOrderDescription =>
-      'Sorter rækker med afspilningslister i stigende eller faldende rækkefølge.';
+  String get playlistsRowSortOrderDescription => 'Sorter rækker med afspilningslister i stigende eller faldende rækkefølge.';
 
   @override
   String get playlistsRowShowEpisodes => 'Vis enkelte afsnit';
 
   @override
-  String get playlistsRowShowEpisodesSubtitle =>
-      'Udvid tv-serier for at vise hvert afsnit separat.';
+  String get playlistsRowShowEpisodesSubtitle => 'Udvid tv-serier for at vise hvert afsnit separat.';
 
   @override
   String get displayAudioRows => 'Vis lydrækker';
 
   @override
-  String get displayAudioRowsSubtitle =>
-      'Vis lydrækker i startskærmens sektioner.';
+  String get displayAudioRowsSubtitle => 'Vis lydrækker i startskærmens sektioner.';
 
   @override
   String get audioRowsSorting => 'Sortering af lydrækker';
 
   @override
-  String get audioRowsSortingDescription =>
-      'Sortér lydrækker efter tilføjelsesdato, udgivelsesdato, alfabetisk og mere.';
+  String get audioRowsSortingDescription => 'Sortér lydrækker efter tilføjelsesdato, udgivelsesdato, alfabetisk og mere.';
 
   @override
-  String get audioRowsSortOrderDescription =>
-      'Sorter lydrækker i stigende eller faldende rækkefølge.';
+  String get audioRowsSortOrderDescription => 'Sorter lydrækker i stigende eller faldende rækkefølge.';
 
   @override
   String get sorting => 'Sortering';
@@ -13731,34 +12983,28 @@ class AppLocalizationsDa extends AppLocalizations {
   String get imdbRowsSorting => 'Sortering af IMDb-rækker';
 
   @override
-  String get imdbRowsSortingDescription =>
-      'Sorter IMDb-rækker efter navn, udgivelsesdato, bedømmelse m.m.';
+  String get imdbRowsSortingDescription => 'Sorter IMDb-rækker efter navn, udgivelsesdato, bedømmelse m.m.';
 
   @override
-  String get imdbRowsSortOrderDescription =>
-      'Sorter IMDb-rækker i stigende eller faldende rækkefølge.';
+  String get imdbRowsSortOrderDescription => 'Sorter IMDb-rækker i stigende eller faldende rækkefølge.';
 
   @override
   String get tmdbRowsSorting => 'Sortering af TMDB-rækker';
 
   @override
-  String get tmdbRowsSortingDescription =>
-      'Sorter TMDB-rækker efter navn, udgivelsesdato, bedømmelse m.m.';
+  String get tmdbRowsSortingDescription => 'Sorter TMDB-rækker efter navn, udgivelsesdato, bedømmelse m.m.';
 
   @override
-  String get tmdbRowsSortOrderDescription =>
-      'Sorter TMDB-rækker i stigende eller faldende rækkefølge.';
+  String get tmdbRowsSortOrderDescription => 'Sorter TMDB-rækker i stigende eller faldende rækkefølge.';
 
   @override
   String get seerrRowsSorting => 'Sortering af Seerr-rækker';
 
   @override
-  String get seerrRowsSortingDescription =>
-      'Sorter Seerr-rækker efter navn, udgivelsesdato, bedømmelse m.m.';
+  String get seerrRowsSortingDescription => 'Sorter Seerr-rækker efter navn, udgivelsesdato, bedømmelse m.m.';
 
   @override
-  String get seerrRowsSortOrderDescription =>
-      'Sorter Seerr-rækker i stigende eller faldende rækkefølge.';
+  String get seerrRowsSortOrderDescription => 'Sorter Seerr-rækker i stigende eller faldende rækkefølge.';
 
   @override
   String get externalRowSortDefault => 'Standard (listerækkefølge)';
@@ -13809,12 +13055,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get externalPlayerApp => 'Ekstern afspiller app';
 
   @override
-  String get externalPlayerAppDescription =>
-      'Vælg en ekstern afspiller for at aktivere afspilning ved langt tryk';
+  String get externalPlayerAppDescription => 'Vælg en ekstern afspiller for at aktivere afspilning ved langt tryk';
 
   @override
-  String get externalPlayerAskEachTimeSubtitle =>
-      'Vis appvælgeren, når afspilningen starter.';
+  String get externalPlayerAskEachTimeSubtitle => 'Vis appvælgeren, når afspilningen starter.';
 
   @override
   String get loadingInstalledPlayers => 'Indlæser installerede afspillere...';
@@ -13847,12 +13091,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get alwaysOn => 'Altid tændt.';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplay =>
-      'Erstat Skip Outro med Next Up Display';
+  String get replaceSkipOutroWithNextUpDisplay => 'Erstat Skip Outro med Next Up Display';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplaySubtitle =>
-      'Vis Next Up-overlejringen i stedet for knappen Spring Outro over.';
+  String get replaceSkipOutroWithNextUpDisplaySubtitle => 'Vis Next Up-overlejringen i stedet for knappen Spring Outro over.';
 
   @override
   String get playerRouting => 'Spillerruting';
@@ -13861,80 +13103,67 @@ class AppLocalizationsDa extends AppLocalizations {
   String get preferSoftwareDecoders => 'Foretrækker softwaredekodere';
 
   @override
-  String get preferSoftwareDecodersSubtitle =>
-      'Brug FFmpeg (lyd) og libgav1 (AV1) før hardwaredekodere. Deaktiver, hvis HDMI-lydgennemstrømningen bryder.';
+  String get preferSoftwareDecodersSubtitle => 'Brug FFmpeg (lyd) og libgav1 (AV1) før hardwaredekodere. Deaktiver, hvis HDMI-lydgennemstrømningen bryder.';
 
   @override
-  String get hevcSoftwareDirectPlay =>
-      'Direkte afspilning af HEVC (softwareafkodning)';
+  String get hevcSoftwareDirectPlay => 'Direkte afspilning af HEVC (softwareafkodning)';
 
   @override
-  String get hevcSoftwareDirectPlaySubtitle =>
-      'Afspil HEVC op til 1080p fra originalfilen i stedet for at bede serveren om at transkode den. Dette Apple TV afkoder HEVC i software, så tunge 10-bit-filer eller filer med høj bitrate kan hakke.';
+  String get hevcSoftwareDirectPlaySubtitle => 'Afspil HEVC op til 1080p fra originalfilen i stedet for at bede serveren om at transkode den. Dette Apple TV afkoder HEVC i software, så tunge 10-bit-filer eller filer med høj bitrate kan hakke.';
 
   @override
-  String get av1SoftwareUhdDirectPlay =>
-      'Direkte afspilning af 4K AV1 (softwareafkodning)';
+  String get av1SoftwareUhdDirectPlay => 'Direkte afspilning af 4K AV1 (softwareafkodning)';
 
   @override
-  String get av1SoftwareUhdDirectPlaySubtitle =>
-      'Afspil AV1 over 1080p, inklusive HDR10, fra originalfilen i stedet for at bede serveren om at transkode den. Denne enhed afkoder AV1 i software, så tunge 4K-filer eller filer med høj bitrate kan hakke.';
+  String get av1SoftwareUhdDirectPlaySubtitle => 'Afspil AV1 over 1080p, inklusive HDR10, fra originalfilen i stedet for at bede serveren om at transkode den. Denne enhed afkoder AV1 i software, så tunge 4K-filer eller filer med høj bitrate kan hakke.';
 
   @override
   String get cadenceSlowdown => 'Jævn 24 fps-afspilning på et 60 Hz-tv';
 
   @override
-  String get cadenceSlowdownSubtitle =>
-      'Når Tilpas billedfrekvens er slået fra, afspilles 24 fps-video 0,1 % langsommere, så den passer til tv\'et uden tabte billeder. Bruges ikke, når lyden sendes via passthrough til en receiver.';
+  String get cadenceSlowdownSubtitle => 'Når Tilpas billedfrekvens er slået fra, afspilles 24 fps-video 0,1 % langsommere, så den passer til tv\'et uden tabte billeder. Bruges ikke, når lyden sendes via passthrough til en receiver.';
 
   @override
   String get upscaleLowResolutionVideo => 'Opskaler video under 1080p';
 
   @override
-  String get upscaleLowResolutionVideoSubtitle =>
-      'Gør SD- og 720p-video skarpere, så den passer til din skærm. Kræver iOS, tvOS eller macOS 26 og bruger mere strøm. HDR og Dolby Vision afspilles som normalt.';
+  String get upscaleLowResolutionVideoSubtitle => 'Gør SD- og 720p-video skarpere, så den passer til din skærm. Kræver iOS, tvOS eller macOS 26 og bruger mere strøm. HDR og Dolby Vision afspilles som normalt.';
 
   @override
   String get upscaleFullHdVideo => 'Opskaler 1080p-video';
 
   @override
-  String get upscaleFullHdVideoSubtitle =>
-      'Gør 1080p-video skarpere på skærme over 1080p, f.eks. et 4K-tv. Kræver iOS, tvOS eller macOS 26 og bruger mere strøm. På Apple TV afspilles Dolby Atmos i Dolby Digital Plus som almindelig surroundlyd.';
+  String get upscaleFullHdVideoSubtitle => 'Gør 1080p-video skarpere på skærme over 1080p, f.eks. et 4K-tv. Kræver iOS, tvOS eller macOS 26 og bruger mere strøm. På Apple TV afspilles Dolby Atmos i Dolby Digital Plus som almindelig surroundlyd.';
 
   @override
   String get upscaleAnimationLineArt => 'Opskaler anime (stregtegning)';
 
   @override
-  String get upscaleAnimationLineArtSubtitle =>
-      'Bruger en opskalering tilpasset tegnet animation til animerede serier og alt i genren Anime op til 1080p. Kræver iOS, tvOS eller macOS 26 og bruger mere strøm.';
+  String get upscaleAnimationLineArtSubtitle => 'Bruger en opskalering tilpasset tegnet animation til animerede serier og alt i genren Anime op til 1080p. Kræver iOS, tvOS eller macOS 26 og bruger mere strøm.';
 
   @override
   String get hdrToneMapping => 'HDR-tonemapping';
 
   @override
-  String get hdrToneMappingDescription =>
-      'Indstil den til din skærms maksimale lysstyrke, så HDR10-titler, der er masteret lysere, bliver tonemappet til den i BooPlayer i stedet for af skærmen. Kræver tvOS eller macOS 26. Dolby Vision og HDR10+ afspilles som normalt. På Apple TV afspilles Dolby Atmos i Dolby Digital Plus som almindelig surroundlyd.';
+  String get hdrToneMappingDescription => 'Indstil den til din skærms maksimale lysstyrke, så HDR10-titler, der er masteret lysere, bliver tonemappet til den i BooPlayer i stedet for af skærmen. Kræver tvOS eller macOS 26. Dolby Vision og HDR10+ afspilles som normalt. På Apple TV afspilles Dolby Atmos i Dolby Digital Plus som almindelig surroundlyd.';
 
   @override
   String get binauralHeadphones => 'Binaural lyd til hovedtelefoner';
 
   @override
-  String get binauralHeadphonesSubtitle =>
-      'Afspiller 5.1- og 7.1-lyd som 3D-stereo, så surroundlyden opleves hele vejen rundt om dig. Bruges kun, når der er tilsluttet hovedtelefoner.';
+  String get binauralHeadphonesSubtitle => 'Afspiller 5.1- og 7.1-lyd som 3D-stereo, så surroundlyden opleves hele vejen rundt om dig. Bruges kun, når der er tilsluttet hovedtelefoner.';
 
   @override
   String get atmosSpeakerLayout => 'Atmos-højttaleropsætning';
 
   @override
-  String get atmosSpeakerLayoutDescription =>
-      'Bevarer Dolby Atmos på videoer, som Apple TV selv afkoder, f.eks. AV1. Vælg højttaleropsætningen for din receiver eller soundbar, eller lad den være slået fra, hvis den ikke understøtter Atmos.';
+  String get atmosSpeakerLayoutDescription => 'Bevarer Dolby Atmos på videoer, som Apple TV selv afkoder, f.eks. AV1. Vælg højttaleropsætningen for din receiver eller soundbar, eller lad den være slået fra, hvis den ikke understøtter Atmos.';
 
   @override
   String get loudnessTarget => 'Lydniveaumål';
 
   @override
-  String get loudnessTargetDescription =>
-      'Hæver svagt miksede film og serier til et jævnt lydniveau. Der skrues aldrig ned for noget. Når det er slået til, afspilles Atmos som almindelig surroundlyd, og passthrough er slået fra.';
+  String get loudnessTargetDescription => 'Hæver svagt miksede film og serier til et jævnt lydniveau. Der skrues aldrig ned for noget. Når det er slået til, afspilles Atmos som almindelig surroundlyd, og passthrough er slået fra.';
 
   @override
   String get loudnessTargetStandard => 'Standard (-24 LUFS)';
@@ -13946,8 +13175,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get bufferAhead => 'Buffer fremad';
 
   @override
-  String get bufferAheadDescription =>
-      'Hvor langt frem en video indlæses, mens den afspilles. Mere hjælper på en svag forbindelse, men bruger mere lagerplads. Live-tv og transkodede videoer påvirkes ikke.';
+  String get bufferAheadDescription => 'Hvor langt frem en video indlæses, mens den afspilles. Mere hjælper på en svag forbindelse, men bruger mere lagerplads. Live-tv og transkodede videoer påvirkes ikke.';
 
   @override
   String get bufferAheadWholeVideo => 'Hele videoen';
@@ -13956,26 +13184,22 @@ class AppLocalizationsDa extends AppLocalizations {
   String get cadenceTipTitle => 'Slå Tilpas billedfrekvens til';
 
   @override
-  String get cadenceTipMessage =>
-      'Denne video kan ikke afspilles jævnt med dit tv\'s nuværende opdateringshastighed. Åbn Indstillinger > Video og lyd > Tilpas til indhold på dit Apple TV, og slå Tilpas billedfrekvens til.';
+  String get cadenceTipMessage => 'Denne video kan ikke afspilles jævnt med dit tv\'s nuværende opdateringshastighed. Åbn Indstillinger > Video og lyd > Tilpas til indhold på dit Apple TV, og slå Tilpas billedfrekvens til.';
 
   @override
-  String get cadenceTipSlowdownHint =>
-      'Eller slå Jævn 24 fps-afspilning på et 60 Hz-tv til i BooPlayer under Afspilning > Kvalitet og afkodning.';
+  String get cadenceTipSlowdownHint => 'Eller slå Jævn 24 fps-afspilning på et 60 Hz-tv til i BooPlayer under Afspilning > Kvalitet og afkodning.';
 
   @override
   String get useExternalPlayer => 'Brug ekstern afspiller';
 
   @override
-  String get useExternalPlayerSubtitle =>
-      'Åbn videoafspilning i din valgte eksterne app på Android TV.';
+  String get useExternalPlayerSubtitle => 'Åbn videoafspilning i din valgte eksterne app på Android TV.';
 
   @override
   String get externalPlayerLiveTvOnly => 'Kun live-tv';
 
   @override
-  String get externalPlayerLiveTvOnlySubtitle =>
-      'Brug den eksterne afspiller til live-tv, og behold alt andet i den indbyggede afspiller.';
+  String get externalPlayerLiveTvOnlySubtitle => 'Brug den eksterne afspiller til live-tv, og behold alt andet i den indbyggede afspiller.';
 
   @override
   String get automaticQueuing => 'Automatisk kø';
@@ -13984,52 +13208,43 @@ class AppLocalizationsDa extends AppLocalizations {
   String get preferSdhSubtitles => 'Foretrækker SDH undertekster';
 
   @override
-  String get preferSdhSubtitlesSubtitle =>
-      'Prioriter SDH/CC-undertekstspor ved automatisk valg.';
+  String get preferSdhSubtitlesSubtitle => 'Prioriter SDH/CC-undertekstspor ved automatisk valg.';
 
   @override
   String get preferTextSubtitles => 'Foretræk tekstundertekster';
 
   @override
-  String get preferTextSubtitlesSubtitle =>
-      'Prioriter tekstbaserede undertekster (SRT, VTT) frem for billedbaserede formater (PGS, VobSub).';
+  String get preferTextSubtitlesSubtitle => 'Prioriter tekstbaserede undertekster (SRT, VTT) frem for billedbaserede formater (PGS, VobSub).';
 
   @override
   String get preferExternalSubtitles => 'Foretræk eksterne undertekster';
 
   @override
-  String get preferExternalSubtitlesSubtitle =>
-      'Prioriter eksterne undertekstfiler frem for indlejrede spor.';
+  String get preferExternalSubtitlesSubtitle => 'Prioriter eksterne undertekstfiler frem for indlejrede spor.';
 
   @override
   String get rewindSubtitles => 'Undertekster ved kort tilbagespoling';
 
   @override
-  String get rewindSubtitlesDescription =>
-      'Når undertekster er slået fra, vises de, hvis du spoler op til 30 sekunder tilbage, indtil afspilningen når frem igen.';
+  String get rewindSubtitlesDescription => 'Når undertekster er slået fra, vises de, hvis du spoler op til 30 sekunder tilbage, indtil afspilningen når frem igen.';
 
   @override
   String get quickSubtitleToggle => 'Hurtigt skift af undertekster';
 
   @override
-  String get quickSubtitleToggleDescriptionTv =>
-      'Tryk op, mens betjeningen er skjult, eller tryk kort på CC-knappen på fjernbetjeningen for at slå undertekster til og fra. Hold CC inde for at vælge et spor.';
+  String get quickSubtitleToggleDescriptionTv => 'Tryk op, mens betjeningen er skjult, eller tryk kort på CC-knappen på fjernbetjeningen for at slå undertekster til og fra. Hold CC inde for at vælge et spor.';
 
   @override
-  String get quickSubtitleToggleDescriptionMobile =>
-      'Tryk på undertekstknappen for at slå undertekster til og fra. Hold den inde for at vælge et spor.';
+  String get quickSubtitleToggleDescriptionMobile => 'Tryk på undertekstknappen for at slå undertekster til og fra. Hold den inde for at vælge et spor.';
 
   @override
-  String get quickSubtitleToggleDescriptionDesktop =>
-      'Tryk på C, eller klik på undertekstknappen for at slå undertekster til og fra. Hold knappen inde for at vælge et spor.';
+  String get quickSubtitleToggleDescriptionDesktop => 'Tryk på C, eller klik på undertekstknappen for at slå undertekster til og fra. Hold knappen inde for at vælge et spor.';
 
   @override
-  String get quickSubtitleToggleToast =>
-      'Notifikation ved skift af undertekster';
+  String get quickSubtitleToggleToast => 'Notifikation ved skift af undertekster';
 
   @override
-  String get quickSubtitleToggleToastDescription =>
-      'Vis en kort notifikation ved hurtigt skift af undertekster.';
+  String get quickSubtitleToggleToastDescription => 'Vis en kort notifikation ved hurtigt skift af undertekster.';
 
   @override
   String get playerSubtitlesOff => 'Undertekster: Fra';
@@ -14049,24 +13264,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get webDiagnosticsTitle => 'BooPlayer Webdiagnostik';
 
   @override
-  String get webDiagnosticsIntro =>
-      'Brug denne side til at diagnosticere problemer med browserforbindelse (CORS, blandet indhold og indstillinger for opdagelse).';
+  String get webDiagnosticsIntro => 'Brug denne side til at diagnosticere problemer med browserforbindelse (CORS, blandet indhold og indstillinger for opdagelse).';
 
   @override
-  String get webDiagnosticsDetectedMixedContentFailure =>
-      'Detekteret blandet indholdsfejl';
+  String get webDiagnosticsDetectedMixedContentFailure => 'Detekteret blandet indholdsfejl';
 
   @override
-  String get webDiagnosticsDetectedCorsPreflightFailure =>
-      'Detekteret CORS/Preflight-fejl';
+  String get webDiagnosticsDetectedCorsPreflightFailure => 'Detekteret CORS/Preflight-fejl';
 
   @override
-  String get webDiagnosticsMixedContentFailureBody =>
-      'BooPlayer registrerede en HTTPS-side, der forsøgte at kalde en HTTP-server-URL. Browsere blokerer denne anmodning, før den når din server.';
+  String get webDiagnosticsMixedContentFailureBody => 'BooPlayer registrerede en HTTPS-side, der forsøgte at kalde en HTTP-server-URL. Browsere blokerer denne anmodning, før den når din server.';
 
   @override
-  String get webDiagnosticsCorsFailureBody =>
-      'BooPlayer har registreret en anmodningsfejl på browserniveau, der almindeligvis er forårsaget af manglende CORS eller preflight-headers på medieserveren.';
+  String get webDiagnosticsCorsFailureBody => 'BooPlayer har registreret en anmodningsfejl på browserniveau, der almindeligvis er forårsaget af manglende CORS eller preflight-headers på medieserveren.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -14109,46 +13319,37 @@ class AppLocalizationsDa extends AppLocalizations {
   String get webDiagnosticsMixedContent => 'Blandet indhold';
 
   @override
-  String get webDiagnosticsMixedContentDetected =>
-      'Denne side indlæses via HTTPS, men en eller flere konfigurerede URL\'er er HTTP. Browsere blokerer HTTPS-sider fra at kalde HTTP API\'er.';
+  String get webDiagnosticsMixedContentDetected => 'Denne side indlæses via HTTPS, men en eller flere konfigurerede URL\'er er HTTP. Browsere blokerer HTTPS-sider fra at kalde HTTP API\'er.';
 
   @override
-  String get webDiagnosticsMixedContentFix =>
-      'Fix: server din medieserver eller proxy-slutpunkt via HTTPS, eller indlæs kun BooPlayer over HTTP på betroede lokale netværk.';
+  String get webDiagnosticsMixedContentFix => 'Fix: server din medieserver eller proxy-slutpunkt via HTTPS, eller indlæs kun BooPlayer over HTTP på betroede lokale netværk.';
 
   @override
-  String get webDiagnosticsNoMixedContentDetected =>
-      'Ingen åbenlys konfiguration af blandet indhold fundet fra aktuelle runtime-indstillinger.';
+  String get webDiagnosticsNoMixedContentDetected => 'Ingen åbenlys konfiguration af blandet indhold fundet fra aktuelle runtime-indstillinger.';
 
   @override
   String get webDiagnosticsCorsChecklist => 'CORS tjekliste';
 
   @override
-  String get webDiagnosticsCorsChecklistItem1 =>
-      '• Tillad browserens oprindelse i Access-Control-Allow-Origin.';
+  String get webDiagnosticsCorsChecklistItem1 => '• Tillad browserens oprindelse i Access-Control-Allow-Origin.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem2 =>
-      '• Inkluder autorisation, X-Emby-Authorization og X-Emby-Token i Access-Control-Allow-Headers.';
+  String get webDiagnosticsCorsChecklistItem2 => '• Inkluder autorisation, X-Emby-Authorization og X-Emby-Token i Access-Control-Allow-Headers.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem3 =>
-      '• Eksponer Content-Range og Accept-Ranges for streaming og søgeadfærd.';
+  String get webDiagnosticsCorsChecklistItem3 => '• Eksponer Content-Range og Accept-Ranges for streaming og søgeadfærd.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem4 =>
-      '• Returner 204 til OPTIONS preflight-anmodninger.';
+  String get webDiagnosticsCorsChecklistItem4 => '• Returner 204 til OPTIONS preflight-anmodninger.';
 
   @override
-  String get webDiagnosticsHeaderSnippetTitle =>
-      'Eksempel på overskriftsstykke (nginx-stil)';
+  String get webDiagnosticsHeaderSnippetTitle => 'Eksempel på overskriftsstykke (nginx-stil)';
 
   @override
   String get note => 'Bemærk';
 
   @override
-  String get webDiagnosticsNonWebNote =>
-      'Denne diagnosticeringsrute er beregnet til webbuilds. Hvis du ser dette på en anden platform, gælder disse kontroller muligvis ikke.';
+  String get webDiagnosticsNonWebNote => 'Denne diagnosticeringsrute er beregnet til webbuilds. Hvis du ser dette på en anden platform, gælder disse kontroller muligvis ikke.';
 
   @override
   String get backToServerSelect => 'Tilbage til server Vælg';
@@ -14157,12 +13358,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get signOutAllUsers => 'Log ud af alle brugere';
 
   @override
-  String get voiceSearchPermissionPermanentlyDenied =>
-      'Mikrofontilladelse afvises permanent. Aktiver det i systemindstillinger.';
+  String get voiceSearchPermissionPermanentlyDenied => 'Mikrofontilladelse afvises permanent. Aktiver det i systemindstillinger.';
 
   @override
-  String get voiceSearchPermissionRequired =>
-      'Mikrofontilladelse er påkrævet for stemmesøgning.';
+  String get voiceSearchPermissionRequired => 'Mikrofontilladelse er påkrævet for stemmesøgning.';
 
   @override
   String get voiceSearchNoMatch => 'Fangede det ikke. Prøv igen.';
@@ -14180,22 +13379,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get voiceSearchServiceBusy => 'Taletjenesten er optaget. Prøv igen.';
 
   @override
-  String get microphonePermissionPermanentlyDenied =>
-      'Mikrofontilladelse afvises permanent.';
+  String get microphonePermissionPermanentlyDenied => 'Mikrofontilladelse afvises permanent.';
 
   @override
   String get microphonePermissionDenied => 'Mikrofontilladelse er nægtet.';
 
   @override
-  String get speechRecognitionUnavailable =>
-      'Talegenkendelse er ikke tilgængelig på denne enhed.';
+  String get speechRecognitionUnavailable => 'Talegenkendelse er ikke tilgængelig på denne enhed.';
 
   @override
   String get openIosRoutePicker => 'Åbn iOS-rutevælgeren';
 
   @override
-  String get airPlayRoutePickerUnavailable =>
-      'AirPlay rutevælger er ikke tilgængelig på denne enhed.';
+  String get airPlayRoutePickerUnavailable => 'AirPlay rutevælger er ikke tilgængelig på denne enhed.';
 
   @override
   String get videos => 'Videoer';
@@ -14264,12 +13460,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get watchPartyLetEveryoneVote => 'Lad alle stemme om film';
 
   @override
-  String get watchPartyVoteHelp =>
-      'Tilføj film, som alle kan stemme om, og afspil den, du vil se. Tv-afsnit vælger du stadig selv.';
+  String get watchPartyVoteHelp => 'Tilføj film, som alle kan stemme om, og afspil den, du vil se. Tv-afsnit vælger du stadig selv.';
 
   @override
-  String get watchPartyGuestVoteHelp =>
-      'Stem på det, du vil se. Værten afspiller én.';
+  String get watchPartyGuestVoteHelp => 'Stem på det, du vil se. Værten afspiller én.';
 
   @override
   String get watchPartySearchMovies => 'Søg efter film';
@@ -14304,15 +13498,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get watchPartyStart => 'Start en fællesvisning';
 
   @override
-  String get watchPartyPickTitle =>
-      'Åbn en titel, og vælg Se med gruppen for at bestemme, hvad alle skal se.';
+  String get watchPartyPickTitle => 'Åbn en titel, og vælg Se med gruppen for at bestemme, hvad alle skal se.';
 
   @override
   String get watchPartyWaitingForHost => 'Venter på, at værten vælger noget.';
 
   @override
-  String get watchPartyShareCode =>
-      'Andre deltager med denne kode fra deres Watch Party-skærm.';
+  String get watchPartyShareCode => 'Andre deltager med denne kode fra deres Watch Party-skærm.';
 
   @override
   String get watchPartyReconnecting => 'Genopretter forbindelse...';
@@ -14337,8 +13529,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get watchPartyResumeEarliest =>
-      'Det tidligste tidspunkt, nogen her er nået til.';
+  String get watchPartyResumeEarliest => 'Det tidligste tidspunkt, nogen her er nået til.';
 
   @override
   String get watchPartyResumeYours => 'Hvor du slap. Alle starter derfra.';
@@ -14358,8 +13549,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get watchPartyBackToLobby => 'Tilbage til lobbyen';
 
   @override
-  String get watchPartyGuestsCanPause =>
-      'Gæster kan afspille og sætte på pause';
+  String get watchPartyGuestsCanPause => 'Gæster kan afspille og sætte på pause';
 
   @override
   String get watchPartyEnd => 'Afslut for alle';
@@ -14382,16 +13572,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get watchPartyStartWith => 'Start fællesvisninger med';
 
   @override
-  String get watchPartyServiceMoonbaseHint =>
-      'Chat, reaktioner og afstemning. Kører på Moonbase.';
+  String get watchPartyServiceMoonbaseHint => 'Chat, reaktioner og afstemning. Kører på Moonbase.';
 
   @override
-  String get watchPartyServiceSyncPlayHint =>
-      'Jellyfins egen løsning. Venner i andre Jellyfin-apps kan deltage.';
+  String get watchPartyServiceSyncPlayHint => 'Jellyfins egen løsning. Venner i andre Jellyfin-apps kan deltage.';
 
   @override
-  String get watchPartyServiceNote =>
-      'Du kan deltage i begge typer rum. Dette vælger kun, hvad du selv starter.';
+  String get watchPartyServiceNote => 'Du kan deltage i begge typer rum. Dette vælger kun, hvad du selv starter.';
 
   @override
   String get watchPartyDuringParty => 'Under en fællesvisning';
@@ -14400,15 +13587,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get watchPartyChatOverlay => 'Vis chat over videoen';
 
   @override
-  String get watchPartyChatOverlaySubtitle =>
-      'Nye beskeder vises i et par sekunder';
+  String get watchPartyChatOverlaySubtitle => 'Nye beskeder vises i et par sekunder';
 
   @override
   String get watchPartyAlerts => 'Notifikationer om fællesvisning';
 
   @override
-  String get watchPartyAlertsSubtitle =>
-      'Giv mig besked, når nogen på denne server starter en';
+  String get watchPartyAlertsSubtitle => 'Giv mig besked, når nogen på denne server starter en';
 
   @override
   String get watchPartyJoinWithCode => 'Deltag med en kode';
@@ -14422,16 +13607,13 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get watchPartyRoomsHint =>
-      'Du skal have adgang til elementet for at deltage. Et rum lukker, når den sidste person forlader det.';
+  String get watchPartyRoomsHint => 'Du skal have adgang til elementet for at deltage. Et rum lukker, når den sidste person forlader det.';
 
   @override
-  String get watchPartyRoomsEmpty =>
-      'Fællesvisninger, du kan se med i, vises her. Har du fået en kode fra nogen? Vælg Deltag med en kode.';
+  String get watchPartyRoomsEmpty => 'Fællesvisninger, du kan se med i, vises her. Har du fået en kode fra nogen? Vælg Deltag med en kode.';
 
   @override
-  String get watchPartyPasteHint =>
-      'Du kan også indsætte et invitationslink her. På en telefon åbner linket BooPlayer direkte i fællesvisningen.';
+  String get watchPartyPasteHint => 'Du kan også indsætte et invitationslink her. På en telefon åbner linket BooPlayer direkte i fællesvisningen.';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -14456,12 +13638,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get watchPartyVotingNow => 'Afstemning om, hvad der skal ses';
 
   @override
-  String get watchPartyNeedsMoonbase =>
-      'Fællesvisninger kræver Moonbase på denne server';
+  String get watchPartyNeedsMoonbase => 'Fællesvisninger kræver Moonbase på denne server';
 
   @override
-  String get watchPartyNeedsMoonbaseHint =>
-      'Bed den, der administrerer serveren, om at installere Moonbase-pluginnet. På Jellyfin fungerer SyncPlay stadig uden det.';
+  String get watchPartyNeedsMoonbaseHint => 'Bed den, der administrerer serveren, om at installere Moonbase-pluginnet. På Jellyfin fungerer SyncPlay stadig uden det.';
 
   @override
   String get watchPartyWrongPin => 'PIN-koden virkede ikke. Prøv igen.';
@@ -14485,19 +13665,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get watchPartyYours => 'Din fællesvisning';
 
   @override
-  String get watchPartyInviteHint =>
-      'Indsæt det i en hvilken som helst chat. Det åbner en side på denne server med knappen »Åbn i BooPlayer«.';
+  String get watchPartyInviteHint => 'Indsæt det i en hvilken som helst chat. Det åbner en side på denne server med knappen »Åbn i BooPlayer«.';
 
   @override
   String get watchPartySendInvite => 'Send invitationen';
 
   @override
-  String get watchPartyScanInvite =>
-      'Scan med telefonen for at få invitationslinket og send det derfra. Eller del bare koden.';
+  String get watchPartyScanInvite => 'Scan med telefonen for at få invitationslinket og send det derfra. Eller del bare koden.';
 
   @override
-  String get watchPartyStartsTogether =>
-      'Afspilning venter på alles afspiller, højst 10 sekunder, og tæller derefter ned 3, 2, 1.';
+  String get watchPartyStartsTogether => 'Afspilning venter på alles afspiller, højst 10 sekunder, og tæller derefter ned 3, 2, 1.';
 
   @override
   String get watchPartyStatusInSync => 'Synkroniseret';
@@ -14583,8 +13760,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get watchPartyToastEveryoneControls =>
-      'Alle kan styre afspilningen nu';
+  String get watchPartyToastEveryoneControls => 'Alle kan styre afspilningen nu';
 
   @override
   String get watchPartyToastHostControls => 'Kun værten styrer afspilningen nu';
@@ -14593,8 +13769,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get watchPartyOnlyHostControls => 'Kun værten kan styre afspilningen.';
 
   @override
-  String get watchPartyToastReconnecting =>
-      'Genopretter forbindelse til fællesvisningen...';
+  String get watchPartyToastReconnecting => 'Genopretter forbindelse til fællesvisningen...';
 
   @override
   String get watchPartyToastReconnected => 'Tilbage i rummet';
@@ -14656,8 +13831,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get watchPartyEveryoneControls => 'Alle kan styre afspilningen';
 
   @override
-  String get watchPartyEveryoneControlsHint =>
-      'Alle kan afspille, sætte på pause og springe over';
+  String get watchPartyEveryoneControlsHint => 'Alle kan afspille, sætte på pause og springe over';
 
   @override
   String get watchPartyRoomPin => 'Rum-PIN';
@@ -14693,8 +13867,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get watchPartyFirstOnHome =>
-      'Den ligger først i Fællesvisninger på Hjem';
+  String get watchPartyFirstOnHome => 'Den ligger først i Fællesvisninger på Hjem';
 
   @override
   String watchPartyAddServerQuestion(String address) {
@@ -14711,8 +13884,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get achievementBadges => 'Præstationsbadges';
 
   @override
-  String get achievementBadgesSubtitle =>
-      'Badges, ranger og missioner optjent ud fra det, du ser';
+  String get achievementBadgesSubtitle => 'Badges, ranger og missioner optjent ud fra det, du ser';
 
   @override
   String get achievementsBadges => 'Badges';
@@ -14726,8 +13898,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get achievementsUnlockToasts => 'Notifikationer ved oplåsning';
 
   @override
-  String get achievementsUnlockToastsSubtitle =>
-      'Vis en notifikation, når du låser et badge op';
+  String get achievementsUnlockToastsSubtitle => 'Vis en notifikation, når du låser et badge op';
 
   @override
   String get achievementsUnlockedNotification => 'Præstation låst op';
@@ -14760,8 +13931,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get achievementsLeaderboard => 'Rangliste';
 
   @override
-  String get achievementsLeaderboardSubtitle =>
-      'Sådan klarer du dig i forhold til andre brugere på denne server';
+  String get achievementsLeaderboardSubtitle => 'Sådan klarer du dig i forhold til andre brugere på denne server';
 
   @override
   String get achievementsRecap => 'Resumé';
@@ -14849,19 +14019,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get achievementsRerollOffer => 'Byt dette sæt ud med et andet';
 
   @override
-  String get achievementsRerollSpentDaily =>
-      'Brugt i dag, klar igen ved midnat UTC';
+  String get achievementsRerollSpentDaily => 'Brugt i dag, klar igen ved midnat UTC';
 
   @override
-  String get achievementsRerollSpentWeekly =>
-      'Brugt i denne uge, klar igen mandag UTC';
+  String get achievementsRerollSpentWeekly => 'Brugt i denne uge, klar igen mandag UTC';
 
   @override
   String get achievementsRerollConfirm => 'Vil du udskifte disse missioner?';
 
   @override
-  String get achievementsRerollConfirmBody =>
-      'Du får én daglig og én ugentlig udskiftning, og det bruger den.';
+  String get achievementsRerollConfirmBody => 'Du får én daglig og én ugentlig udskiftning, og det bruger den.';
 
   @override
   String get achievementsRerollFailed => 'Kunne ikke udskifte de missioner.';
@@ -14879,15 +14046,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get achievementsLoadout => 'Udrustning';
 
   @override
-  String get achievementsLoadoutSubtitle =>
-      'Point, du kan bruge, og dine boosts';
+  String get achievementsLoadoutSubtitle => 'Point, du kan bruge, og dine boosts';
 
   @override
   String get achievementsAppearance => 'Udseende';
 
   @override
-  String get achievementsAppearanceSubtitle =>
-      'Avataren og titlen på din profil';
+  String get achievementsAppearanceSubtitle => 'Avataren og titlen på din profil';
 
   @override
   String get achievementsAvatars => 'Avatarer';
@@ -14907,12 +14072,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get achievementsAppearanceEmpty =>
-      'Denne server har ingen avatarer eller titler at bruge.';
+  String get achievementsAppearanceEmpty => 'Denne server har ingen avatarer eller titler at bruge.';
 
   @override
-  String get achievementsAppearanceFailed =>
-      'Kunne ikke ændre profilens udseende.';
+  String get achievementsAppearanceFailed => 'Kunne ikke ændre profilens udseende.';
 
   @override
   String get achievementsPowerUps => 'Power-ups';
@@ -14921,8 +14084,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get achievementsStats => 'Statistik';
 
   @override
-  String get achievementsStatsSubtitle =>
-      'Dine rekorder, og hvordan serveren klarer sig';
+  String get achievementsStatsSubtitle => 'Dine rekorder, og hvordan serveren klarer sig';
 
   @override
   String get achievementsStatsWatched => 'Set';
@@ -15021,8 +14183,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get achievementsActivity => 'Aktivitet';
 
   @override
-  String get achievementsActivitySubtitle =>
-      'Hvad serveren senest har låst op for';
+  String get achievementsActivitySubtitle => 'Hvad serveren senest har låst op for';
 
   @override
   String achievementsActivityUnlocked(String user, String badge) {
@@ -15047,8 +14208,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get achievementsBuyConfirm => 'Køb dette?';
 
   @override
-  String get achievementsBuyConfirmBody =>
-      'Det trækkes direkte fra din pointsaldo.';
+  String get achievementsBuyConfirmBody => 'Det trækkes direkte fra din pointsaldo.';
 
   @override
   String get achievementsBuyFailed => 'Kunne ikke gennemføre købet.';
@@ -15060,22 +14220,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get achievementsBoost => 'XP-boost';
 
   @override
-  String get achievementsBoostBody =>
-      'Fordobler point i en time. Bruger du den igen, starter timen forfra.';
+  String get achievementsBoostBody => 'Fordobler point i en time. Bruger du den igen, starter timen forfra.';
 
   @override
   String get achievementsDoubleCredit => 'Dobbelt optjening';
 
   @override
-  String get achievementsDoubleCreditBody =>
-      'Det næste, du færdiggør, tæller dobbelt til badges.';
+  String get achievementsDoubleCreditBody => 'Det næste, du færdiggør, tæller dobbelt til badges.';
 
   @override
   String get achievementsStreakFreeze => 'Streak-frys';
 
   @override
-  String get achievementsStreakFreezeBody =>
-      'Dækker én misset dag. Kun én kan gemmes.';
+  String get achievementsStreakFreezeBody => 'Dækker én misset dag. Kun én kan gemmes.';
 
   @override
   String achievementsPowerUpHeld(int count) {
@@ -15139,15 +14296,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get friends => 'Venner';
 
   @override
-  String get friendsSubtitle =>
-      'Se, hvem der er online, og chat med folk på denne server';
+  String get friendsSubtitle => 'Se, hvem der er online, og chat med folk på denne server';
 
   @override
   String get friendsShowButton => 'Vis venneknap';
 
   @override
-  String get friendsShowButtonSubtitle =>
-      'Venner og chat fra Achievement Badges-pluginnet';
+  String get friendsShowButtonSubtitle => 'Venner og chat fra Achievement Badges-pluginnet';
 
   @override
   String get friendsMessages => 'Beskeder';
@@ -15198,8 +14353,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get friendsOffline => 'Offline';
 
   @override
-  String get friendsNone =>
-      'Ingen venner endnu. Tilføj personer fra denne server for at se dem her.';
+  String get friendsNone => 'Ingen venner endnu. Tilføj personer fra denne server for at se dem her.';
 
   @override
   String friendsWatching(String title) {
@@ -15217,8 +14371,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get friendsLoadFailed =>
-      'Kunne ikke indlæse dette. Tjek din forbindelse, og prøv igen.';
+  String get friendsLoadFailed => 'Kunne ikke indlæse dette. Tjek din forbindelse, og prøv igen.';
 
   @override
   String get friendsActionFailed => 'Det virkede ikke. Prøv igen om lidt.';
@@ -15315,29 +14468,25 @@ class AppLocalizationsDa extends AppLocalizations {
   String get friendsHideNowPlaying => 'Skjul, hvad jeg ser';
 
   @override
-  String get friendsHideNowPlayingSubtitle =>
-      'Venner ser dig stadig som online, men ikke, hvad der afspilles';
+  String get friendsHideNowPlayingSubtitle => 'Venner ser dig stadig som online, men ikke, hvad der afspilles';
 
   @override
   String get friendsHideLastWatched => 'Skjul sidst sete';
 
   @override
-  String get friendsHideLastWatchedSubtitle =>
-      'Venner kan ikke se, hvad du sidst har set, mens du er offline';
+  String get friendsHideLastWatchedSubtitle => 'Venner kan ikke se, hvad du sidst har set, mens du er offline';
 
   @override
   String get friendsMessageNotifications => 'Beskednotifikationer';
 
   @override
-  String get friendsMessageNotificationsSubtitle =>
-      'Vis et banner, når en ven sender dig en besked';
+  String get friendsMessageNotificationsSubtitle => 'Vis et banner, når en ven sender dig en besked';
 
   @override
   String get friendsMuteDuringPlayback => 'Skjul under afspilning';
 
   @override
-  String get friendsMuteDuringPlaybackSubtitle =>
-      'Ingen beskedbannere, mens en video eller et spil kører';
+  String get friendsMuteDuringPlaybackSubtitle => 'Ingen beskedbannere, mens en video eller et spil kører';
 
   @override
   String get friendsSaveFailed => 'Kunne ikke gemme dine indstillinger.';
@@ -15408,8 +14557,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get chatClear => 'Ryd samtale';
 
   @override
-  String get chatClearBody =>
-      'Slet alle beskeder i denne chat for alle deltagere?';
+  String get chatClearBody => 'Slet alle beskeder i denne chat for alle deltagere?';
 
   @override
   String get chatGroupInfo => 'Gruppeinfo';
@@ -15453,8 +14601,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get chatLeave => 'Forlad gruppen';
 
   @override
-  String get chatLeaveBody =>
-      'Forlad denne gruppe? Nogen skal tilføje dig igen, før du kan komme tilbage.';
+  String get chatLeaveBody => 'Forlad denne gruppe? Nogen skal tilføje dig igen, før du kan komme tilbage.';
 
   @override
   String get chatCreate => 'Opret gruppe';
@@ -15471,20 +14618,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get chatImageTooLarge => 'Det billede fylder over 8 MB.';
 
   @override
-  String get chatImageUnsupported =>
-      'Kun PNG-, JPEG-, GIF- og WebP-billeder kan sendes.';
+  String get chatImageUnsupported => 'Kun PNG-, JPEG-, GIF- og WebP-billeder kan sendes.';
 
   @override
-  String get embeddedBrowserNotAvailable =>
-      'Integreret browser er ikke tilgængelig på denne platform.';
+  String get embeddedBrowserNotAvailable => 'Integreret browser er ikke tilgængelig på denne platform.';
 
   @override
-  String get adminRestartServerConfirmation =>
-      'Er du sikker på, at du vil genstarte serveren?';
+  String get adminRestartServerConfirmation => 'Er du sikker på, at du vil genstarte serveren?';
 
   @override
-  String get adminShutdownServerConfirmation =>
-      'Er du sikker på, at du vil lukke serveren ned? Du skal genstarte den manuelt.';
+  String get adminShutdownServerConfirmation => 'Er du sikker på, at du vil lukke serveren ned? Du skal genstarte den manuelt.';
 
   @override
   String get internal => 'Indre';
@@ -15505,8 +14648,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminNoDevicesFound => 'Ingen enheder fundet';
 
   @override
-  String get adminNoDevicesMatchCurrentFilters =>
-      'Ingen enheder matcher de aktuelle filtre';
+  String get adminNoDevicesMatchCurrentFilters => 'Ingen enheder matcher de aktuelle filtre';
 
   @override
   String get remoteAccess => 'Fjernadgang';
@@ -15515,12 +14657,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get localOnly => 'Kun lokalt';
 
   @override
-  String get adminMediaAnalyticsLoadFailed =>
-      'Medieanalyse kunne ikke indlæses';
+  String get adminMediaAnalyticsLoadFailed => 'Medieanalyse kunne ikke indlæses';
 
   @override
-  String get analyticsCombinedAcrossLibraries =>
-      'Kombineret analyse på tværs af alle mediebiblioteker.';
+  String get analyticsCombinedAcrossLibraries => 'Kombineret analyse på tværs af alle mediebiblioteker.';
 
   @override
   String get analyticsTopArtists => 'Top kunstnere';
@@ -15543,8 +14683,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get analyticsNoIndexedMediaTotals =>
-      'Ingen indekserede medietotaler er tilgængelige for dette valg endnu.';
+  String get analyticsNoIndexedMediaTotals => 'Ingen indekserede medietotaler er tilgængelige for dette valg endnu.';
 
   @override
   String get analyticsLibraryDetails => 'Bibliotek detaljer';
@@ -15553,8 +14692,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get analyticsLibraryBreakdown => 'Bibliotekets opdeling';
 
   @override
-  String get analyticsNoLibrariesAvailable =>
-      'Ingen biblioteker er tilgængelige.';
+  String get analyticsNoLibrariesAvailable => 'Ingen biblioteker er tilgængelige.';
 
   @override
   String get analyticsLibraryShare => 'Andel af elementer pr. bibliotek';
@@ -15595,8 +14733,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get adminServerPathWeb => 'Web';
 
   @override
-  String get adminNoServerPathsReturned =>
-      'Ingen serverstier returneret af denne server.';
+  String get adminNoServerPathsReturned => 'Ingen serverstier returneret af denne server.';
 
   @override
   String adminPercentUsed(int percent) {
@@ -15656,8 +14793,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get noReadableBookEndpointAvailable =>
-      'Intet læsbart bogslutpunkt tilgængeligt';
+  String get noReadableBookEndpointAvailable => 'Intet læsbart bogslutpunkt tilgængeligt';
 
   @override
   String unsupportedComicArchiveFormat(String extension) {
@@ -15665,26 +14801,22 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get cbrExtractionPluginUnavailable =>
-      'CBR-ekstraktionsplugin er ikke tilgængeligt på denne platform.';
+  String get cbrExtractionPluginUnavailable => 'CBR-ekstraktionsplugin er ikke tilgængeligt på denne platform.';
 
   @override
   String get failedToExtractCbrArchive => 'Kunne ikke udtrække .cbr-arkivet.';
 
   @override
-  String get cb7ExtractionUnavailable =>
-      'CB7-ekstraktion er ikke tilgængelig på denne platform.';
+  String get cb7ExtractionUnavailable => 'CB7-ekstraktion er ikke tilgængelig på denne platform.';
 
   @override
-  String get cb7ExtractionPluginUnavailable =>
-      'CB7 ekstraktionsplugin er ikke tilgængelig på denne platform.';
+  String get cb7ExtractionPluginUnavailable => 'CB7 ekstraktionsplugin er ikke tilgængelig på denne platform.';
 
   @override
   String get autoHdrSwitching => 'Automatisk HDR-skift';
 
   @override
-  String get autoHdrSwitchingDescription =>
-      'Aktiver automatisk HDR for HDR-videoafspilning og gendan visningstilstand ved afslutning.';
+  String get autoHdrSwitchingDescription => 'Aktiver automatisk HDR for HDR-videoafspilning og gendan visningstilstand ved afslutning.';
 
   @override
   String get whenFullscreen => 'Når fuldskærm';
@@ -15699,8 +14831,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get clearAllArtworkButton => 'Ryd al grafik?';
 
   @override
-  String get clearAllArtworkWarning =>
-      'Er du sikker på, at du vil rydde al downloadet grafik?';
+  String get clearAllArtworkWarning => 'Er du sikker på, at du vil rydde al downloadet grafik?';
 
   @override
   String get confirmClear => 'Bekræft rydning';
@@ -15717,8 +14848,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get resolutionLabel => 'Opløsning: ';
 
   @override
-  String get onlyShowInterfaceLanguage =>
-      'Vis kun grafik på grænsefladens sprog';
+  String get onlyShowInterfaceLanguage => 'Vis kun grafik på grænsefladens sprog';
 
   @override
   String get confirmClearAll => 'Bekræft rydning af alt';
@@ -15978,8 +15108,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get audiobookDelete => 'Slet';
 
   @override
-  String get subtitlePreferencesDescription =>
-      'Skift underteksttilstande, standardsprog, udseende og gengivelsesindstillinger.';
+  String get subtitlePreferencesDescription => 'Skift underteksttilstande, standardsprog, udseende og gengivelsesindstillinger.';
 
   @override
   String get subtitleRendering => 'Gengivelse af undertekster';
@@ -16000,30 +15129,24 @@ class AppLocalizationsDa extends AppLocalizations {
   String get groupMultipleRoles => 'Gruppér flere roller';
 
   @override
-  String get libraryWriteAccessWarningTitle =>
-      'Advarsel om skriveadgang til bibliotek';
+  String get libraryWriteAccessWarningTitle => 'Advarsel om skriveadgang til bibliotek';
 
   @override
   String get libraryWriteAccessHowToFix => 'Sådan løser du det:';
 
   @override
-  String get libraryWriteAccessFixSteps =>
-      '1. Giv Jellyfin-tjenestens bruger (f.eks. jellyfin eller Docker PUID/PGID) skriverettigheder til dine mediebiblioteksmapper på serveren.\n\n2. Eller gå til dit Jellyfin-kontrolpanel -> Biblioteker, redigér dette bibliotek, og slå \'Gem grafik i mediemapperne\' fra for at gemme grafikken i Jellyfins interne database.';
+  String get libraryWriteAccessFixSteps => '1. Giv Jellyfin-tjenestens bruger (f.eks. jellyfin eller Docker PUID/PGID) skriverettigheder til dine mediebiblioteksmapper på serveren.\n\n2. Eller gå til dit Jellyfin-kontrolpanel -> Biblioteker, redigér dette bibliotek, og slå \'Gem grafik i mediemapperne\' fra for at gemme grafikken i Jellyfins interne database.';
 
   @override
   String get dismiss => 'Afvis';
 
   @override
-  String libraryWriteAccessProactiveBody(
-    String libraryName,
-    String failedPath,
-  ) {
+  String libraryWriteAccessProactiveBody(String libraryName, String failedPath) {
     return 'Dit bibliotek \"$libraryName\" er indstillet til at gemme grafik direkte i mediemapperne (\'Gem grafik i mediemapperne\' er slået til). Jellyfin har dog testet skriveadgangen og har ikke tilladelse til at skrive filer til denne mappe:\n\n$failedPath';
   }
 
   @override
-  String get libraryWriteAccessReactiveBody =>
-      'Det ser ud til, at Jellyfin ikke kunne opdatere grafikken. Dit bibliotek er indstillet til at gemme grafik direkte i mediemapperne (\'Gem grafik i mediemapperne\' er slået til). Denne fejl opstår typisk, når Jellyfin-serverprocessen ikke har tilladelse til at skrive filer til dine mediemapper.';
+  String get libraryWriteAccessReactiveBody => 'Det ser ud til, at Jellyfin ikke kunne opdatere grafikken. Dit bibliotek er indstillet til at gemme grafik direkte i mediemapperne (\'Gem grafik i mediemapperne\' er slået til). Denne fejl opstår typisk, når Jellyfin-serverprocessen ikke har tilladelse til at skrive filer til dine mediemapper.';
 
   @override
   String get replay => 'Afspil igen';
@@ -16061,8 +15184,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get forced => 'Tvungen';
 
   @override
-  String get transcodeContainerNotSupported =>
-      'Containerformatet understøttes ikke af afspilleren.';
+  String get transcodeContainerNotSupported => 'Containerformatet understøttes ikke af afspilleren.';
 
   @override
   String get transcodeVideoCodecNotSupported => 'Videocodec understøttes ikke.';
@@ -16071,48 +15193,37 @@ class AppLocalizationsDa extends AppLocalizations {
   String get transcodeAudioCodecNotSupported => 'Lydcodec understøttes ikke.';
 
   @override
-  String get transcodeSubtitleCodecNotSupported =>
-      'Undertekstformatet understøttes ikke (kræver indbrænding).';
+  String get transcodeSubtitleCodecNotSupported => 'Undertekstformatet understøttes ikke (kræver indbrænding).';
 
   @override
-  String get transcodeAudioProfileNotSupported =>
-      'Lydprofilen understøttes ikke.';
+  String get transcodeAudioProfileNotSupported => 'Lydprofilen understøttes ikke.';
 
   @override
-  String get transcodeVideoProfileNotSupported =>
-      'Videoprofilen understøttes ikke.';
+  String get transcodeVideoProfileNotSupported => 'Videoprofilen understøttes ikke.';
 
   @override
-  String get transcodeVideoLevelNotSupported =>
-      'Videoniveauet understøttes ikke.';
+  String get transcodeVideoLevelNotSupported => 'Videoniveauet understøttes ikke.';
 
   @override
-  String get transcodeVideoResolutionNotSupported =>
-      'Videoopløsningen understøttes ikke af denne enhed.';
+  String get transcodeVideoResolutionNotSupported => 'Videoopløsningen understøttes ikke af denne enhed.';
 
   @override
-  String get transcodeVideoBitDepthNotSupported =>
-      'Videoens bitdybde understøttes ikke.';
+  String get transcodeVideoBitDepthNotSupported => 'Videoens bitdybde understøttes ikke.';
 
   @override
-  String get transcodeVideoFramerateNotSupported =>
-      'Videoens billedhastighed understøttes ikke.';
+  String get transcodeVideoFramerateNotSupported => 'Videoens billedhastighed understøttes ikke.';
 
   @override
-  String get transcodeContainerBitrateExceedsLimit =>
-      'Filens bitrate overskrider afspillerens streaminggrænse.';
+  String get transcodeContainerBitrateExceedsLimit => 'Filens bitrate overskrider afspillerens streaminggrænse.';
 
   @override
-  String get transcodeVideoBitrateExceedsLimit =>
-      'Videoens bitrate overskrider streaminggrænsen.';
+  String get transcodeVideoBitrateExceedsLimit => 'Videoens bitrate overskrider streaminggrænsen.';
 
   @override
-  String get transcodeAudioBitrateExceedsLimit =>
-      'Lydens bitrate overskrider streaminggrænsen.';
+  String get transcodeAudioBitrateExceedsLimit => 'Lydens bitrate overskrider streaminggrænsen.';
 
   @override
-  String get transcodeAudioChannelsNotSupported =>
-      'Antallet af lydkanaler understøttes ikke.';
+  String get transcodeAudioChannelsNotSupported => 'Antallet af lydkanaler understøttes ikke.';
 
   @override
   String transcodeAudioCodecWithCodec(String codec) {
@@ -16130,24 +15241,19 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get transcodeAudioChannelsHint =>
-      'Tip: Juster »Maks. antal lydkanaler« eller nedmiksning af flerkanalslyd i Lydindstillinger.';
+  String get transcodeAudioChannelsHint => 'Tip: Juster »Maks. antal lydkanaler« eller nedmiksning af flerkanalslyd i Lydindstillinger.';
 
   @override
-  String get transcodeSubtitleBurnInAssDisabled =>
-      'ASS/SSA-undertekster kræver transkodning, fordi direkte afspilning er slået fra.';
+  String get transcodeSubtitleBurnInAssDisabled => 'ASS/SSA-undertekster kræver transkodning, fordi direkte afspilning er slået fra.';
 
   @override
-  String get transcodeSubtitleBurnInAssHint =>
-      'Tip: Aktiver »Direkte afspilning af ASS/SSA« i Afspilningsindstillinger for at afspille direkte uden transkodning.';
+  String get transcodeSubtitleBurnInAssHint => 'Tip: Aktiver »Direkte afspilning af ASS/SSA« i Afspilningsindstillinger for at afspille direkte uden transkodning.';
 
   @override
-  String get transcodeSubtitleBurnInPgsDisabled =>
-      'PGS-undertekster kræver transkodning, fordi direkte afspilning er slået fra.';
+  String get transcodeSubtitleBurnInPgsDisabled => 'PGS-undertekster kræver transkodning, fordi direkte afspilning er slået fra.';
 
   @override
-  String get transcodeSubtitleBurnInPgsHint =>
-      'Tip: Aktiver »Direkte afspilning af PGS« i Afspilningsindstillinger for at afspille direkte uden transkodning.';
+  String get transcodeSubtitleBurnInPgsHint => 'Tip: Aktiver »Direkte afspilning af PGS« i Afspilningsindstillinger for at afspille direkte uden transkodning.';
 
   @override
   String transcodeSubtitleNotSupportedWithCodec(String codec) {
@@ -16155,84 +15261,62 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String transcodeBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return 'Filens bitrate ($fileBitrate) overstiger den indstillede streaminggrænse ($maxBitrate).';
   }
 
   @override
-  String transcodeServerBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeServerBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return 'Filens bitrate ($fileBitrate) overstiger den streaminggrænse, der er angivet på serveren ($maxBitrate).';
   }
 
   @override
-  String get transcodeBitrateHint =>
-      'Tip: Forøg »Maks. streamingbitrate« i Afspilningsindstillinger for at tillade direkte streaming.';
+  String get transcodeBitrateHint => 'Tip: Forøg »Maks. streamingbitrate« i Afspilningsindstillinger for at tillade direkte streaming.';
 
   @override
-  String get transcodeResolutionHint =>
-      'Tip: Forøg »Maksimal opløsning« i Afspilningsindstillinger for at tillade direkte streaming.';
+  String get transcodeResolutionHint => 'Tip: Forøg »Maksimal opløsning« i Afspilningsindstillinger for at tillade direkte streaming.';
 
   @override
-  String get transcodeVideoRangeNotSupported =>
-      'Videoens dynamiske område (f.eks. Dolby Vision / HDR) understøttes ikke af denne skærm.';
+  String get transcodeVideoRangeNotSupported => 'Videoens dynamiske område (f.eks. Dolby Vision / HDR) understøttes ikke af denne skærm.';
 
   @override
-  String get transcodeDolbyVisionProfile7ElDisabled =>
-      'Direkte afspilning af forbedringslaget i Dolby Vision Profile 7 er deaktiveret.';
+  String get transcodeDolbyVisionProfile7ElDisabled => 'Direkte afspilning af forbedringslaget i Dolby Vision Profile 7 er deaktiveret.';
 
   @override
-  String get transcodeDolbyVisionProfile7ElHint =>
-      'Tip: Aktiver »Direkte afspilning af Dolby Vision Profile 7« i Afspilningsindstillinger, hvis din skærm understøtter det.';
+  String get transcodeDolbyVisionProfile7ElHint => 'Tip: Aktiver »Direkte afspilning af Dolby Vision Profile 7« i Afspilningsindstillinger, hvis din skærm understøtter det.';
 
   @override
-  String get transcodeDolbyVisionFallbackPreferenceTranscode =>
-      'Transkodning foretrækkes til Dolby Vision-fallback ifølge brugerindstillingerne.';
+  String get transcodeDolbyVisionFallbackPreferenceTranscode => 'Transkodning foretrækkes til Dolby Vision-fallback ifølge brugerindstillingerne.';
 
   @override
-  String get transcodeDolbyVisionFallbackHint =>
-      'Tip: Indstil »Dolby Vision-fallback« til »Afspil som HDR10« i Afspilningsindstillinger for at undgå transkodning.';
+  String get transcodeDolbyVisionFallbackHint => 'Tip: Indstil »Dolby Vision-fallback« til »Afspil som HDR10« i Afspilningsindstillinger for at undgå transkodning.';
 
   @override
-  String get transcodeDisplayReportsNoHdr =>
-      'Den tilsluttede skærm rapporterer ikke understøttelse af HDR eller Dolby Vision.';
+  String get transcodeDisplayReportsNoHdr => 'Den tilsluttede skærm rapporterer ikke understøttelse af HDR eller Dolby Vision.';
 
   @override
-  String get transcodeDisplayLacksHdr10ForFallback =>
-      'Den tilsluttede skærm mangler den HDR10-understøttelse, der kræves til Dolby Vision-fallback.';
+  String get transcodeDisplayLacksHdr10ForFallback => 'Den tilsluttede skærm mangler den HDR10-understøttelse, der kræves til Dolby Vision-fallback.';
 
   @override
-  String get transcodeAudioSampleRateNotSupported =>
-      'Lydens samplingsfrekvens understøttes ikke.';
+  String get transcodeAudioSampleRateNotSupported => 'Lydens samplingsfrekvens understøttes ikke.';
 
   @override
-  String get transcodeAudioBitDepthNotSupported =>
-      'Lydens bitdybde understøttes ikke.';
+  String get transcodeAudioBitDepthNotSupported => 'Lydens bitdybde understøttes ikke.';
 
   @override
-  String get transcodeRefFramesNotSupported =>
-      'Videoens referencebilleder overskrider afspillerens grænser.';
+  String get transcodeRefFramesNotSupported => 'Videoens referencebilleder overskrider afspillerens grænser.';
 
   @override
-  String get transcodeAnamorphicVideoNotSupported =>
-      'Anamorfisk video understøttes ikke.';
+  String get transcodeAnamorphicVideoNotSupported => 'Anamorfisk video understøttes ikke.';
 
   @override
-  String get transcodeInterlacedVideoNotSupported =>
-      'Interlaced video understøttes ikke.';
+  String get transcodeInterlacedVideoNotSupported => 'Interlaced video understøttes ikke.';
 
   @override
-  String get transcodeSecondaryAudioNotSupported =>
-      'Det sekundære lydspor kræver transkodning.';
+  String get transcodeSecondaryAudioNotSupported => 'Det sekundære lydspor kræver transkodning.';
 
   @override
-  String get transcodeDirectPlayError =>
-      'Direkte afspilning understøttes ikke for dette medieformat.';
+  String get transcodeDirectPlayError => 'Direkte afspilning understøttes ikke for dette medieformat.';
 
   @override
   String get sortServerOrder => 'Serverrækkefølge';
@@ -16255,8 +15339,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get playlistSortOptions =>
-      'Sorteringsindstillinger for afspilningsliste';
+  String get playlistSortOptions => 'Sorteringsindstillinger for afspilningsliste';
 
   @override
   String playlistSortPill(String sort) {
@@ -16289,8 +15372,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get impellerRendering => 'Gengivelsesmotor (Impeller)';
 
   @override
-  String get impellerRenderingSubtitle =>
-      'Impeller er Flutters moderne GPU-renderer, der giver jævnere animationer og mindre hakken. På nogle TV-bokse og ældre GPU\'er kan den give grafikfejl eller sort video; slå den fra, hvis du oplever det. Automatisk vælger den bedste standardindstilling til din enhed. Genstart BooPlayer for at anvende ændringen.';
+  String get impellerRenderingSubtitle => 'Impeller er Flutters moderne GPU-renderer, der giver jævnere animationer og mindre hakken. På nogle TV-bokse og ældre GPU\'er kan den give grafikfejl eller sort video; slå den fra, hvis du oplever det. Automatisk vælger den bedste standardindstilling til din enhed. Genstart BooPlayer for at anvende ændringen.';
 
   @override
   String get impellerAuto => 'Automatisk';
@@ -16305,8 +15387,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get impellerRestartTitle => 'Genstart påkrævet';
 
   @override
-  String get impellerRestartMessage =>
-      'BooPlayer skal genstartes for at skifte gengivelsesmotor. Luk appen nu, og åbn den igen for at anvende ændringen.';
+  String get impellerRestartMessage => 'BooPlayer skal genstartes for at skifte gengivelsesmotor. Luk appen nu, og åbn den igen for at anvende ændringen.';
 
   @override
   String get impellerCloseNow => 'Luk appen nu';
@@ -16353,8 +15434,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get imdbLowestRatedMovies => 'Lavest bedømte film på IMDb';
 
   @override
-  String get imdbTopEnglishMovies =>
-      'Bedst bedømte engelsksprogede film på IMDb';
+  String get imdbTopEnglishMovies => 'Bedst bedømte engelsksprogede film på IMDb';
 
   @override
   String get addToWatchlist => 'Tilføj til se-liste';
@@ -16438,8 +15518,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get playbackTimeDisplay => 'Tid ved afspilningslinje';
 
   @override
-  String get settingsPlaybackTimeDisplayDescription =>
-      'Vælg, hvilke tidsangivelser der vises ved fremskridtslinjen for afspilning.';
+  String get settingsPlaybackTimeDisplayDescription => 'Vælg, hvilke tidsangivelser der vises ved fremskridtslinjen for afspilning.';
 
   @override
   String get playbackTimeTotal => 'Samlet varighed';
@@ -16460,8 +15539,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get playbackTimeMusicSection => 'Musikafspiller';
 
   @override
-  String get playbackTimeSlotDescription =>
-      'Vælg, hvad der vises her, eller skjul det.';
+  String get playbackTimeSlotDescription => 'Vælg, hvad der vises her, eller skjul det.';
 
   @override
   String get playbackTimeAboveBarLeft => 'Over bjælken, venstre';
@@ -16482,8 +15560,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get playbackTimeBelowBarRight => 'Under bjælken, højre';
 
   @override
-  String get settingsMusicPlaybackTimeDescription =>
-      'Vælg, hvad der vises på højre side af fremskridtslinjen for musik.';
+  String get settingsMusicPlaybackTimeDescription => 'Vælg, hvad der vises på højre side af fremskridtslinjen for musik.';
 
   @override
   String get groupByTitle => 'Grupper efter';
@@ -16664,8 +15741,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get subtitleHdrSeparate => 'Separat HDR-stil';
 
   @override
-  String get subtitleHdrSeparateSubtitle =>
-      'Hvid er meget lysere i HDR end i SDR, så en mere dæmpet stil her mindsker blænding';
+  String get subtitleHdrSeparateSubtitle => 'Hvid er meget lysere i HDR end i SDR, så en mere dæmpet stil her mindsker blænding';
 
   @override
   String get subtitleBold => 'Fed tekst';
@@ -16677,8 +15753,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get subtitleFont => 'Skrifttype';
 
   @override
-  String get subtitleFontDescription =>
-      'Skrifttyper downloades fra Google Fonts, første gang du vælger dem';
+  String get subtitleFontDescription => 'Skrifttyper downloades fra Google Fonts, første gang du vælger dem';
 
   @override
   String subtitleFontDownloadFailed(String font) {
@@ -16701,8 +15776,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get scrollSensitivity => 'Rullefølsomhed';
 
   @override
-  String get scrollSensitivitySubtitle =>
-      'Hvor langt ét hak på musehjulet ruller';
+  String get scrollSensitivitySubtitle => 'Hvor langt ét hak på musehjulet ruller';
 
   @override
   String get mediaDetailsAndSpoilers => 'Mediedetaljer og spoilere';
@@ -16711,97 +15785,82 @@ class AppLocalizationsDa extends AppLocalizations {
   String get openTrailersExternally => 'Åbn trailere i ekstern app';
 
   @override
-  String get openTrailersExternallySubtitle =>
-      'Trailere åbnes i YouTube-appen eller browseren i stedet for i den indbyggede afspiller';
+  String get openTrailersExternallySubtitle => 'Trailere åbnes i YouTube-appen eller browseren i stedet for i den indbyggede afspiller';
 
   @override
   String get hideDetailsMediaDescription => 'Skjul mediebeskrivelse';
 
   @override
-  String get hideDetailsMediaDescriptionSubtitle =>
-      'Skjul beskrivelsen for filmen eller afsnittet.';
+  String get hideDetailsMediaDescriptionSubtitle => 'Skjul beskrivelsen for filmen eller afsnittet.';
 
   @override
-  String get toggleMediaDescriptionVisibility =>
-      'Skift synlighed for mediebeskrivelser';
+  String get toggleMediaDescriptionVisibility => 'Skift synlighed for mediebeskrivelser';
 
   @override
-  String get toggleMediaDescriptionVisibilityDescription =>
-      'Skjul mediebeskrivelser på forskellige detaljesider.';
+  String get toggleMediaDescriptionVisibilityDescription => 'Skjul mediebeskrivelser på forskellige detaljesider.';
 
   @override
-  String get mediaDescriptionVisibilityTitle =>
-      'Synlighed for mediebeskrivelser';
+  String get mediaDescriptionVisibilityTitle => 'Synlighed for mediebeskrivelser';
 
   @override
   String get hideMediaDescriptionMovie => 'Filmsider';
 
   @override
-  String get hideMediaDescriptionMovieSubtitle =>
-      'Skjul beskrivelser på detaljesider for film';
+  String get hideMediaDescriptionMovieSubtitle => 'Skjul beskrivelser på detaljesider for film';
 
   @override
   String get hideMediaDescriptionShow => 'Seriesider';
 
   @override
-  String get hideMediaDescriptionShowSubtitle =>
-      'Skjul beskrivelser på detaljesider for tv-serier';
+  String get hideMediaDescriptionShowSubtitle => 'Skjul beskrivelser på detaljesider for tv-serier';
 
   @override
   String get hideMediaDescriptionSeason => 'Sæsonsider';
 
   @override
-  String get hideMediaDescriptionSeasonSubtitle =>
-      'Skjul beskrivelser på detaljesider for sæsoner';
+  String get hideMediaDescriptionSeasonSubtitle => 'Skjul beskrivelser på detaljesider for sæsoner';
 
   @override
   String get hideMediaDescriptionEpisode => 'Afsnitssider';
 
   @override
-  String get hideMediaDescriptionEpisodeSubtitle =>
-      'Skjul beskrivelser på detaljesider for afsnit, afsnitslister for sæsoner og afspillerpanelet';
+  String get hideMediaDescriptionEpisodeSubtitle => 'Skjul beskrivelser på detaljesider for afsnit, afsnitslister for sæsoner og afspillerpanelet';
 
   @override
   String get hideMediaDescriptionBoxSet => 'Samlingssider';
 
   @override
-  String get hideMediaDescriptionBoxSetSubtitle =>
-      'Skjul beskrivelser på sider for samlinger og bokssæt';
+  String get hideMediaDescriptionBoxSetSubtitle => 'Skjul beskrivelser på sider for samlinger og bokssæt';
 
   @override
   String get detailUseSeriesThumbnails => 'Brug seriens miniaturebilleder';
 
   @override
-  String get detailUseSeriesThumbnailsSubtitle =>
-      'Erstat alle miniaturebilleder på den klassiske detaljeside med seriens miniaturebillede';
+  String get detailUseSeriesThumbnailsSubtitle => 'Erstat alle miniaturebilleder på den klassiske detaljeside med seriens miniaturebillede';
 
   @override
   String get minimalistEpisodeDetails => 'Afsnitsdetaljer i Minimalistisk';
 
   @override
-  String get minimalistEpisodeDetailsSubtitle =>
-      'Vis hvert afsnits beskrivelse, spilletid og fremskridt på afsnitskortene i Minimalistisk.';
+  String get minimalistEpisodeDetailsSubtitle => 'Vis hvert afsnits beskrivelse, spilletid og fremskridt på afsnitskortene i Minimalistisk.';
 
   @override
   String get hideHomeMediaDescription => 'Skjul mediebeskrivelse';
 
   @override
-  String get hideHomeMediaDescriptionSubtitle =>
-      'Skjul beskrivelsen for filmen eller afsnittet.';
+  String get hideHomeMediaDescriptionSubtitle => 'Skjul beskrivelsen for filmen eller afsnittet.';
 
   @override
   String get hideHomeWatchProgress => 'Skjul afspilningsfremskridt';
 
   @override
-  String get hideHomeWatchProgressSubtitle =>
-      'Skjul fremskridtsbjælken på plakater, du er begyndt at se.';
+  String get hideHomeWatchProgressSubtitle => 'Skjul fremskridtsbjælken på plakater, du er begyndt at se.';
 
   @override
   String get hideHomeUnwatchedCount => 'Skjul antal af usete elementer';
 
   @override
-  String get hideHomeUnwatchedCountSubtitle =>
-      'Skjul det badge, der viser, hvor mange afsnit du mangler at se.';
+  String get hideHomeUnwatchedCountSubtitle => 'Skjul det badge, der viser, hvor mange afsnit du mangler at se.';
 
   @override
   String get continueWatchingAndNextUpHeader => 'Fortsæt med at se og Næste';
@@ -16819,12 +15878,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get setupHomeRowsQuestion => 'Hvordan skal dine rækker se ud?';
 
   @override
-  String get setupDetailQuestion =>
-      'Hvordan skal en film eller serie se ud, når du åbner den?';
+  String get setupDetailQuestion => 'Hvordan skal en film eller serie se ud, når du åbner den?';
 
   @override
-  String get setupTourQuestion =>
-      'Du er klar. Her er, hvad der ellers findes her.';
+  String get setupTourQuestion => 'Du er klar. Her er, hvad der ellers findes her.';
 
   @override
   String get setupPlaybackLanguages => 'Afspilningssprog';
@@ -16839,78 +15896,67 @@ class AppLocalizationsDa extends AppLocalizations {
   String get setupStyleModern => 'Moderne';
 
   @override
-  String get setupRowsClassicHint =>
-      'Kompakt. Flere rækker på skærmen ad gangen.';
+  String get setupRowsClassicHint => 'Kompakt. Flere rækker på skærmen ad gangen.';
 
   @override
   String get setupRowsModernHint => 'Større kort med titler nedenunder.';
 
   @override
-  String get setupRowsCarouselHint =>
-      'Plakater med et stort detaljepanel nedenunder.';
+  String get setupRowsCarouselHint => 'Plakater med et stort detaljepanel nedenunder.';
 
   @override
   String get setupDetailClassicHint => 'Alt centreret i én kolonne.';
 
   @override
-  String get setupDetailModernHint =>
-      'Filmisk med faner til medvirkende og ekstramateriale.';
+  String get setupDetailModernHint => 'Filmisk med faner til medvirkende og ekstramateriale.';
 
   @override
   String get setupStyleSpotlight => 'Spotlight';
 
   @override
-  String get setupDetailSpotlightHint =>
-      'Stort topbillede med popup-kort til medvirkende og ekstramateriale.';
+  String get setupDetailSpotlightHint => 'Stort topbillede med popup-kort til medvirkende og ekstramateriale.';
 
   @override
   String get setupStyleNouveau => 'Nouveau';
 
   @override
-  String get setupDetailNouveauHint =>
-      'Fuldskærm med sektionerne stablet i stedet for faner.';
+  String get setupDetailNouveauHint => 'Fuldskærm med sektionerne stablet i stedet for faner.';
 
   @override
   String get setupStyleMinimalist => 'Minimalistisk';
 
   @override
-  String get setupDetailMinimalistHint =>
-      'Grafik, én afspilningsknap og afsnittene.';
+  String get setupDetailMinimalistHint => 'Grafik, én afspilningsknap og afsnittene.';
 
   @override
   String get setupStyleStage => 'Scene';
 
   @override
-  String get setupDetailStageHint =>
-      'Plakaten forrest med Afspil nedenunder og detaljerne ved siden af.';
+  String get setupDetailStageHint => 'Plakaten forrest med Afspil nedenunder og detaljerne ved siden af.';
 
   @override
   String get setupStylePremiere => 'Premiere';
 
   @override
-  String get setupDetailPremiereHint =>
-      'Titlen centreret over et baggrundsbillede i fuld skærm med alt andet længere nede på siden.';
+  String get setupDetailPremiereHint => 'Titlen centreret over et baggrundsbillede i fuld skærm med alt andet længere nede på siden.';
 
   @override
   String get setupStyleQuickLook => 'Hurtigt overblik';
 
   @override
-  String get setupDetailQuickLookHint =>
-      'Et panel over den skærm, du var på, med afspilning og det vigtigste – og hele siden kun et tryk væk.';
+  String get setupDetailQuickLookHint => 'Et panel over den skærm, du var på, med afspilning og det vigtigste – og hele siden kun et tryk væk.';
 
   @override
   String get setupStyleFrost => 'Frost';
 
   @override
-  String get setupDetailFrostHint =>
-      'Titlen i et glasvindue over sløret grafik med faner under knapperne.';
+  String get setupDetailFrostHint => 'Titlen i et glasvindue over sløret grafik med faner under knapperne.';
 
   @override
   String get setupStyleMarquee => 'Marquee';
 
   @override
-  String get setupDetailMarqueeHint =>
-      'Oplyste faner over titlen, en billet til afspilning og hver del af siden under sin egen fane.';
+  String get setupDetailMarqueeHint => 'Oplyste faner over titlen, en billet til afspilning og hver del af siden under sin egen fane.';
 
   @override
   String get marqueeNowShowing => 'Vises nu';
@@ -17026,16 +16072,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get setupSidebarStyleQuestion => 'Hvordan skal sidebjælken se ud?';
 
   @override
-  String get setupNavbarStyleDockHint =>
-      'En svævende pille med tekst under hver fane.';
+  String get setupNavbarStyleDockHint => 'En svævende pille med tekst under hver fane.';
 
   @override
-  String get setupNavbarStyleSplitHint =>
-      'Søg får sin egen knap, og bjælken trækker sig sammen, mens du ruller.';
+  String get setupNavbarStyleSplitHint => 'Søg får sin egen knap, og bjælken trækker sig sammen, mens du ruller.';
 
   @override
-  String get setupNavbarStyleStripHint =>
-      'En bjælke i fuld bredde langs underkanten.';
+  String get setupNavbarStyleStripHint => 'En bjælke i fuld bredde langs underkanten.';
 
   @override
   String get setupPickALook => 'Vælg et udseende';
@@ -17067,35 +16110,28 @@ class AppLocalizationsDa extends AppLocalizations {
   String get setupMoonbaseTitle => 'Tilføj Moonbase til din server';
 
   @override
-  String get setupMoonbaseHint =>
-      'Et gratis serverplugin, der låser op for mere i BooPlayer';
+  String get setupMoonbaseHint => 'Et gratis serverplugin, der låser op for mere i BooPlayer';
 
   @override
-  String get setupMoonbaseIntro =>
-      'Moonbase er gratis og kører på din server. Med den får BooPlayer:';
+  String get setupMoonbaseIntro => 'Moonbase er gratis og kører på din server. Med den får BooPlayer:';
 
   @override
-  String get setupMoonbaseAskAdmin =>
-      'Kun en serveradministrator kan installere det. Send vedkommende dette link.';
+  String get setupMoonbaseAskAdmin => 'Kun en serveradministrator kan installere det. Send vedkommende dette link.';
 
   @override
-  String get setupMoonbaseManualSteps =>
-      'Det kræver et par trin på din server at installere den. Du finder dem alle via dette link.';
+  String get setupMoonbaseManualSteps => 'Det kræver et par trin på din server at installere den. Du finder dem alle via dette link.';
 
   @override
   String get setupMoonbaseInstalling => 'Installerer Moonbase...';
 
   @override
-  String get setupMoonbaseInstalled =>
-      'Moonbase er installeret. Den aktiveres, når serveren genstarter, hvilket stopper alt, der afspilles lige nu.';
+  String get setupMoonbaseInstalled => 'Moonbase er installeret. Den aktiveres, når serveren genstarter, hvilket stopper alt, der afspilles lige nu.';
 
   @override
-  String get setupMoonbaseRestarting =>
-      'Serveren genstarter. Moonbase slås til, så snart den er tilbage.';
+  String get setupMoonbaseRestarting => 'Serveren genstarter. Moonbase slås til, så snart den er tilbage.';
 
   @override
-  String get moonbaseFeatureSync =>
-      'Indstillinger synkroniseret på tværs af dine enheder';
+  String get moonbaseFeatureSync => 'Indstillinger synkroniseret på tværs af dine enheder';
 
   @override
   String get moonbaseFeatureRatings => 'Ekstra bedømmelser og TMDB-anmeldelser';
@@ -17110,8 +16146,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get moonbaseFeatureCalendar => 'En kalender over, hvad der er på vej';
 
   @override
-  String get moonbaseFeatureCollections =>
-      'Din egen rækkefølge for hver samling';
+  String get moonbaseFeatureCollections => 'Din egen rækkefølge for hver samling';
 
   @override
   String get moonbaseFeatureMessages => 'Beskeder fra din serveradministrator';
@@ -17122,8 +16157,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get setupTvHint =>
-      'Op og ned for at forhåndsvise · OK for at vælge · Tilbage to gange for at springe over';
+  String get setupTvHint => 'Op og ned for at forhåndsvise · OK for at vælge · Tilbage to gange for at springe over';
 
   @override
   String get setupNavbarTopHint => 'Faner øverst på skærmen.';
@@ -17132,36 +16166,28 @@ class AppLocalizationsDa extends AppLocalizations {
   String get setupNavbarLeftHint => 'En smal ikonbjælke langs venstre side.';
 
   @override
-  String get setupNavbarBottomHint =>
-      'Faner langs underkanten, nemme at nå med tommelfingeren.';
+  String get setupNavbarBottomHint => 'Faner langs underkanten, nemme at nå med tommelfingeren.';
 
   @override
-  String get setupMediaBarMoonfinHint =>
-      'Stort baggrundsbillede med titel, detaljer og oversigt lagt hen over.';
+  String get setupMediaBarMoonfinHint => 'Stort baggrundsbillede med titel, detaljer og oversigt lagt hen over.';
 
   @override
-  String get setupMediaBarMakdHint =>
-      'Stort baggrundsbillede med et stort titellogo i fokus.';
+  String get setupMediaBarMakdHint => 'Stort baggrundsbillede med et stort titellogo i fokus.';
 
   @override
-  String get setupMediaBarBookshelfHint =>
-      'Titler stillet på hylde som bogrygge, hvor den fremhævede vender forsiden ud.';
+  String get setupMediaBarBookshelfHint => 'Titler stillet på hylde som bogrygge, hvor den fremhævede vender forsiden ud.';
 
   @override
-  String get setupMediaBarGalleryHint =>
-      'Den fremhævede titel vist stort med de næste på række ved siden af.';
+  String get setupMediaBarGalleryHint => 'Den fremhævede titel vist stort med de næste på række ved siden af.';
 
   @override
-  String get setupMediaBarBannerHint =>
-      'Et kortere banner over dine rækker, så der er plads til flere på skærmen.';
+  String get setupMediaBarBannerHint => 'Et kortere banner over dine rækker, så der er plads til flere på skærmen.';
 
   @override
-  String get setupMediaBarAyaHint =>
-      'Grafik først i et indrammet panel med dine rækker lige nedenunder.';
+  String get setupMediaBarAyaHint => 'Grafik først i et indrammet panel med dine rækker lige nedenunder.';
 
   @override
-  String get setupMediaBarOffHint =>
-      'Intet fremhævet område. Hjem åbner direkte på dine rækker.';
+  String get setupMediaBarOffHint => 'Intet fremhævet område. Hjem åbner direkte på dine rækker.';
 
   @override
   String get runSetupAgain => 'Kør opsætning igen';
@@ -17179,22 +16205,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get serverMessagesShowButton => 'Vis beskedknap';
 
   @override
-  String get serverMessagesShowButtonSubtitle =>
-      'Tilføjer en knap i menuen til beskeder fra din serveradministrator';
+  String get serverMessagesShowButtonSubtitle => 'Tilføjer en knap i menuen til beskeder fra din serveradministrator';
 
   @override
   String get showBookDiscoverTab => 'Vis Udforsk i bogbiblioteket';
 
   @override
-  String get showBookDiscoverTabDescription =>
-      'Gennemse titler fra Open Library og LibriVox i dine bog- og lydbogsbiblioteker';
+  String get showBookDiscoverTabDescription => 'Gennemse titler fra Open Library og LibriVox i dine bog- og lydbogsbiblioteker';
 
   @override
   String get bookFoldersAsSeries => 'Behandl bogmapper som serier';
 
   @override
-  String get bookFoldersAsSeriesDescription =>
-      'Behandl mapper med bøger som serier i stedet for at bruge de enkelte bøgers metadata';
+  String get bookFoldersAsSeriesDescription => 'Behandl mapper med bøger som serier i stedet for at bruge de enkelte bøgers metadata';
 
   @override
   String get autoDownloadNewEpisodes => 'Download nye afsnit automatisk';
@@ -17220,16 +16243,13 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadTranscodedForegroundNote =>
-      'Transkodede kvaliteter downloades kun, mens BooPlayer er åben. Originalkvalitet downloades også i baggrunden.';
+  String get autoDownloadTranscodedForegroundNote => 'Transkodede kvaliteter downloades kun, mens BooPlayer er åben. Originalkvalitet downloades også i baggrunden.';
 
   @override
-  String get autoDownloadTranscodedRunningNote =>
-      'Transkodede downloads kan ikke fortsætte efter en afbrydelse og starter forfra. Originalkvalitet kan fortsætte.';
+  String get autoDownloadTranscodedRunningNote => 'Transkodede downloads kan ikke fortsætte efter en afbrydelse og starter forfra. Originalkvalitet kan fortsætte.';
 
   @override
-  String get autoDownloadForegroundOnly =>
-      'Downloades kun, mens BooPlayer er åben';
+  String get autoDownloadForegroundOnly => 'Downloades kun, mens BooPlayer er åben';
 
   @override
   String get autoDownloadQualityTitle => 'Kvalitet til automatisk download';
@@ -17251,8 +16271,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get smartDownloadsEnable => 'Download næste afsnit';
 
   @override
-  String get smartDownloadsEnableDescription =>
-      'Når du er færdig med et afsnit på en hvilken som helst enhed, downloader BooPlayer de næste. Afsnit, som BooPlayer downloader, slettes, når de er set.';
+  String get smartDownloadsEnableDescription => 'Når du er færdig med et afsnit på en hvilken som helst enhed, downloader BooPlayer de næste. Afsnit, som BooPlayer downloader, slettes, når de er set.';
 
   @override
   String get smartDownloadsKeepReady => 'Afsnit, der beholdes downloadet';
@@ -17269,8 +16288,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get smartDownloadsKeepReadyLowered =>
-      'Allerede downloadede afsnit bliver på din enhed. Det nye antal gælder for fremtidige downloads.';
+  String get smartDownloadsKeepReadyLowered => 'Allerede downloadede afsnit bliver på din enhed. Det nye antal gælder for fremtidige downloads.';
 
   @override
   String get autoDownloadSection => 'Automatiske downloads';
@@ -17279,8 +16297,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get autoDownloadEnable => 'Aktiver automatiske downloads';
 
   @override
-  String get autoDownloadEnableSubtitle =>
-      'Downloader nye afsnit af de serier, du følger. Eksisterende afsnit kan stadig downloades manuelt.';
+  String get autoDownloadEnableSubtitle => 'Downloader nye afsnit af de serier, du følger. Eksisterende afsnit kan stadig downloades manuelt.';
 
   @override
   String get autoDownloadKeepUnwatched => 'Behold usete afsnit';
@@ -17292,15 +16309,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get autoDownloadDelete => 'Slet downloadede afsnit';
 
   @override
-  String get autoDownloadDeleteFollowedSubtitle =>
-      'Hvornår downloadede afsnit fra serier, du følger, fjernes, når du har set dem';
+  String get autoDownloadDeleteFollowedSubtitle => 'Hvornår downloadede afsnit fra serier, du følger, fjernes, når du har set dem';
 
   @override
   String get removeWatchedDownloads => 'Fjern sete downloads';
 
   @override
-  String get removeWatchedDownloadsSubtitle =>
-      'Hvornår afsnit og film, du selv har downloadet, fjernes. Kun dem, du ser efter at have slået dette til, fjernes';
+  String get removeWatchedDownloadsSubtitle => 'Hvornår afsnit og film, du selv har downloadet, fjernes. Kun dem, du ser efter at have slået dette til, fjernes';
 
   @override
   String get removeWatchedAsk => 'Spørg mig';
@@ -17320,8 +16335,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get keepDownloaded => 'Behold downloadet';
 
   @override
-  String get keepDownloadedSubtitle =>
-      'Fjern aldrig dette automatisk, når det er set';
+  String get keepDownloadedSubtitle => 'Fjern aldrig dette automatisk, når det er set';
 
   @override
   String get autoDownloadDeleteNever => 'Aldrig';
@@ -17339,16 +16353,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get autoDownloadBackgroundRefresh => 'Tjek i baggrunden';
 
   @override
-  String get autoDownloadBackgroundRefreshSubtitle =>
-      'Tillad systemet at tjekke for nye afsnit jævnligt, mens BooPlayer er lukket';
+  String get autoDownloadBackgroundRefreshSubtitle => 'Tillad systemet at tjekke for nye afsnit jævnligt, mens BooPlayer er lukket';
 
   @override
-  String get autoDownloadBackgroundRefreshDenied =>
-      'Opdatering i baggrunden er slået fra for BooPlayer. Slå det til i iOS-indstillinger.';
+  String get autoDownloadBackgroundRefreshDenied => 'Opdatering i baggrunden er slået fra for BooPlayer. Slå det til i iOS-indstillinger.';
 
   @override
-  String get autoDownloadBackgroundRestrictedAndroid =>
-      'Baggrundsforbrug er begrænset for BooPlayer i Android-indstillinger.';
+  String get autoDownloadBackgroundRestrictedAndroid => 'Baggrundsforbrug er begrænset for BooPlayer i Android-indstillinger.';
 
   @override
   String get autoDownloadCheckNow => 'Tjek nu';
@@ -17380,8 +16391,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get autoDownloadFollowedSeries => 'Fulgte serier';
 
   @override
-  String get autoDownloadNoSubscriptions =>
-      'Åbn en serie, og vælg „Download nye afsnit automatisk“ i dens downloadmenu';
+  String get autoDownloadNoSubscriptions => 'Åbn en serie, og vælg „Download nye afsnit automatisk“ i dens downloadmenu';
 
   @override
   String get autoDownloadRemove => 'Stop med at følge';
@@ -17406,11 +16416,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String downloadNotificationTransfer(
-    String name,
-    String progress,
-    String timeRemaining,
-  ) {
+  String downloadNotificationTransfer(String name, String progress, String timeRemaining) {
     return '$name — $progress · $timeRemaining';
   }
 
@@ -17472,8 +16478,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get serverMessagesNotificationReceived => 'Besked modtaget';
 
   @override
-  String get downloadStorageLimitReached =>
-      'Lagergrænsen er nået. Frigør plads, eller øg grænsen.';
+  String get downloadStorageLimitReached => 'Lagergrænsen er nået. Frigør plads, eller øg grænsen.';
 
   @override
   String downloadNotEnoughStorage(String needed, String free) {
@@ -17481,8 +16486,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadStorageFullTitle =>
-      'Ikke nok lagerplads til nye afsnit';
+  String get autoDownloadStorageFullTitle => 'Ikke nok lagerplads til nye afsnit';
 
   @override
   String autoDownloadStorageFullBody(int count, String name, String size) {
@@ -17499,23 +16503,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get pageTransitions => 'Sideovergange';
 
   @override
-  String get pageTransitionsSubtitle =>
-      'Justerer udtoningstiden ved skift mellem sider';
+  String get pageTransitionsSubtitle => 'Justerer udtoningstiden ved skift mellem sider';
 
   @override
   String get navigationSpeed => 'Navigationshastighed';
 
   @override
-  String get navigationSpeedSubtitle =>
-      'Justerer, hvor hurtigt fokusmarkeringen flytter sig mellem elementer og rækker';
+  String get navigationSpeedSubtitle => 'Justerer, hvor hurtigt fokusmarkeringen flytter sig mellem elementer og rækker';
 
   @override
-  String get modernCardsTransitionSpeed =>
-      'Overgangshastighed for moderne kort';
+  String get modernCardsTransitionSpeed => 'Overgangshastighed for moderne kort';
 
   @override
-  String get modernCardsTransitionSpeedSubtitle =>
-      'Justerer animationshastigheden, når fokuserede moderne kort udvides';
+  String get modernCardsTransitionSpeedSubtitle => 'Justerer animationshastigheden, når fokuserede moderne kort udvides';
 
   @override
   String get animationSpeedExtraSlow => 'Ekstra langsom';
@@ -17548,8 +16548,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get siriRemoteSwipeSensitivity => 'Følsomhed for swipe på pegefelt';
 
   @override
-  String get siriRemoteSwipeSensitivityDescription =>
-      'Hvor langt fokus flytter sig for hvert swipe på Siri Remote-pegefeltet';
+  String get siriRemoteSwipeSensitivityDescription => 'Hvor langt fokus flytter sig for hvert swipe på Siri Remote-pegefeltet';
 
   @override
   String get appleTvHomeScreen => 'Apple TV-hjemmeskærm';
@@ -17558,8 +16557,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get topShelf => 'Top Shelf';
 
   @override
-  String get topShelfDescription =>
-      'Hvad Apple TV-hjemmeskærmen viser over BooPlayer-ikonet, når det er valgt. Denne indstilling forbliver på denne enhed.';
+  String get topShelfDescription => 'Hvad Apple TV-hjemmeskærmen viser over BooPlayer-ikonet, når det er valgt. Denne indstilling forbliver på denne enhed.';
 
   @override
   String get topShelfLatestMedia => 'Seneste medier';
@@ -17568,12 +16566,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get topShelfAppBanner => 'BooPlayer-banner';
 
   @override
-  String get keepVideoClearOfDynamicIsland =>
-      'Hold video fri af Dynamic Island';
+  String get keepVideoClearOfDynamicIsland => 'Hold video fri af Dynamic Island';
 
   @override
-  String get keepVideoClearOfDynamicIslandDescription =>
-      'I liggende retning dækker kamerahuset den ene kant af skærmen. Dette holder billedet væk fra det, hvilket kun gør en forskel for videoer, der er brede nok til at nå så langt ud.';
+  String get keepVideoClearOfDynamicIslandDescription => 'I liggende retning dækker kamerahuset den ene kant af skærmen. Dette holder billedet væk fra det, hvilket kun gør en forskel for videoer, der er brede nok til at nå så langt ud.';
 
   @override
   String get bottomNavbarStyle => 'Stil for bundlinje';
@@ -17591,8 +16587,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get bottomNavbarTabs => 'Faner i bundlinjen';
 
   @override
-  String get bottomNavbarTabsDescription =>
-      'Fastgør op til 3 faner mellem Hjem og Dig. Alt andet findes i bundlinjens hub.';
+  String get bottomNavbarTabsDescription => 'Fastgør op til 3 faner mellem Hjem og Dig. Alt andet findes i bundlinjens hub.';
 
   @override
   String get bottomNavbarTabsAutomatic => 'Automatisk';
@@ -17607,19 +16602,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get bottomNavbarTabsReset => 'Nulstil til automatisk';
 
   @override
-  String get bottomNavbarTabsLimit =>
-      'Du kan fastgøre op til 3 faner. Fjern en for at fastgøre en anden.';
+  String get bottomNavbarTabsLimit => 'Du kan fastgøre op til 3 faner. Fjern en for at fastgøre en anden.';
 
   @override
   String get bottomNavbarTabTurnedOff => 'Slået fra under Knapper';
 
   @override
-  String get bottomNavbarSplitSearchNote =>
-      'Med stilen „Opdelt“ har Søg altid sin egen knap.';
+  String get bottomNavbarSplitSearchNote => 'Med stilen „Opdelt“ har Søg altid sin egen knap.';
 
   @override
-  String get bottomNavbarButtonsNote =>
-      'Disse afgør, hvad der vises i bundlinjens hub, og hvilke faner du kan fastgøre på bundlinjen. Faner, der allerede er på bundlinjen, vises ikke her.';
+  String get bottomNavbarButtonsNote => 'Disse afgør, hvad der vises i bundlinjens hub, og hvilke faner du kan fastgøre på bundlinjen. Faner, der allerede er på bundlinjen, vises ikke her.';
 
   @override
   String get navYou => 'Dig';
@@ -17628,8 +16620,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get cinemaSkipPrerolls => 'Spring over-knap i biograftilstand';
 
   @override
-  String get cinemaSkipPrerollsDescription =>
-      'Vis knappen »Spring over« under trailere, reklamer og andre klip før filmen i biograftilstand.';
+  String get cinemaSkipPrerollsDescription => 'Vis knappen »Spring over« under trailere, reklamer og andre klip før filmen i biograftilstand.';
 
   @override
   String get detailsPage => 'Detaljeside';
@@ -17644,8 +16635,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsSync => 'Synkronisering af indstillinger';
 
   @override
-  String get settingsSyncSubtitle =>
-      'Synkronisering af Moonbase-plugin og tilpasningsprofiler';
+  String get settingsSyncSubtitle => 'Synkronisering af Moonbase-plugin og tilpasningsprofiler';
 
   @override
   String get navigationBar => 'Navigationslinje';
@@ -17657,12 +16647,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get arrangeRows => 'Arranger rækker';
 
   @override
-  String get arrangeRowsSubtitle =>
-      'Slå rækker til og fra, og flyt dem med Venstre og Højre';
+  String get arrangeRowsSubtitle => 'Slå rækker til og fra, og flyt dem med Venstre og Højre';
 
   @override
-  String get homeRowsSubtitle =>
-      'Slå rækker til eller fra, og skift deres rækkefølge';
+  String get homeRowsSubtitle => 'Slå rækker til eller fra, og skift deres rækkefølge';
 
   @override
   String get rowOptions => 'Rækkeindstillinger';
@@ -17680,8 +16668,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get qualityAndDecoding => 'Kvalitet og afkodning';
 
   @override
-  String get qualityAndDecodingSubtitle =>
-      'Bitrate, opløsning, afkodning, HDR og Dolby Vision';
+  String get qualityAndDecodingSubtitle => 'Bitrate, opløsning, afkodning, HDR og Dolby Vision';
 
   @override
   String get skippingAndAutoplay => 'Spring over og automatisk afspilning';
@@ -17690,54 +16677,43 @@ class AppLocalizationsDa extends AppLocalizations {
   String get advancedPlayback => 'Avanceret afspilning';
 
   @override
-  String get advancedPlaybackSubtitle =>
-      'Afspillerrouting, eksterne afspillere og mpv';
+  String get advancedPlaybackSubtitle => 'Afspillerrouting, eksterne afspillere og mpv';
 
   @override
   String get advancedPlaybackOpenInExternalPlayer => 'Åbn i ekstern afspiller';
 
   @override
-  String get advancedPlaybackTranscodeHigh =>
-      'Transkod stream: Høj kvalitet (1080p)';
+  String get advancedPlaybackTranscodeHigh => 'Transkod stream: Høj kvalitet (1080p)';
 
   @override
-  String get advancedPlaybackTranscodeMedium =>
-      'Transkod stream: Mellemkvalitet (720p)';
+  String get advancedPlaybackTranscodeMedium => 'Transkod stream: Mellemkvalitet (720p)';
 
   @override
-  String get advancedPlaybackTranscodeLow =>
-      'Transkod stream: Lav kvalitet (480p)';
+  String get advancedPlaybackTranscodeLow => 'Transkod stream: Lav kvalitet (480p)';
 
   @override
-  String get settingsAccountSubtitle =>
-      'Login, PIN-kode, børnetilstand, forældrekontrol og synkronisering af indstillinger';
+  String get settingsAccountSubtitle => 'Login, PIN-kode, børnetilstand, forældrekontrol og synkronisering af indstillinger';
 
   @override
   String get settingsGeneralSubtitle => 'Sprog, ur, input og ydeevne';
 
   @override
-  String get settingsAppearanceSubtitle =>
-      'Navigation, startskærm, biblioteker, detaljeside og temaer';
+  String get settingsAppearanceSubtitle => 'Navigation, startskærm, biblioteker, detaljeside og temaer';
 
   @override
-  String get settingsHomeScreenSubtitle =>
-      'Rækker, mediebjælke, udseende og eksterne kilder';
+  String get settingsHomeScreenSubtitle => 'Rækker, mediebjælke, udseende og eksterne kilder';
 
   @override
-  String get settingsLibrariesEntrySubtitle =>
-      'Synlighed, rækkefølge og sider for biblioteker';
+  String get settingsLibrariesEntrySubtitle => 'Synlighed, rækkefølge og sider for biblioteker';
 
   @override
-  String get settingsDetailsPageSubtitle =>
-      'Layout, knapper, sektioner, bedømmelser og temasang';
+  String get settingsDetailsPageSubtitle => 'Layout, knapper, sektioner, bedømmelser og temasang';
 
   @override
-  String get settingsPlaybackSubtitle =>
-      'Afspiller, kvalitet, lyd, undertekster, overspringning og fællesvisninger';
+  String get settingsPlaybackSubtitle => 'Afspiller, kvalitet, lyd, undertekster, overspringning og fællesvisninger';
 
   @override
-  String get settingsStorageSubtitle =>
-      'Downloads, lagerplacering og billedcache';
+  String get settingsStorageSubtitle => 'Downloads, lagerplacering og billedcache';
 
   @override
   String get settingsServicesSubtitle => 'Seerr og præstationsbadges';
@@ -17794,8 +16770,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsSeerrHomePageRowsSection => 'Seerr-rækker på Hjem';
 
   @override
-  String get settingsSavedCustomHomeRowsSection =>
-      'Gemte brugerdefinerede rækker på Hjem';
+  String get settingsSavedCustomHomeRowsSection => 'Gemte brugerdefinerede rækker på Hjem';
 
   @override
   String get settingsRewatchSection => 'Se igen';
@@ -17804,15 +16779,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get favoritesSwitchViewSection => 'Skift visning';
 
   @override
-  String get playerSettingsSubtitle =>
-      'Betjening, spoling, afspillerknapper og forhåndsvisning';
+  String get playerSettingsSubtitle => 'Betjening, spoling, afspillerknapper og forhåndsvisning';
 
   @override
   String get siloPasswordChangeTitle => 'Vælg en ny adgangskode';
 
   @override
-  String get siloPasswordChangeMessage =>
-      'Denne konto har en midlertidig adgangskode. Vælg en ny for at afslutte login.';
+  String get siloPasswordChangeMessage => 'Denne konto har en midlertidig adgangskode. Vælg en ny for at afslutte login.';
 
   @override
   String get siloPasswordChangeNew => 'Ny adgangskode';
@@ -17838,24 +16811,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get siloPasswordChangeTooLong => 'Adgangskoden er for lang';
 
   @override
-  String get siloPasswordChangeMismatch =>
-      'Adgangskoderne stemmer ikke overens';
+  String get siloPasswordChangeMismatch => 'Adgangskoderne stemmer ikke overens';
 
   @override
-  String get siloPasswordChangeSameAsTemporary =>
-      'Vælg en anden adgangskode end den midlertidige';
+  String get siloPasswordChangeSameAsTemporary => 'Vælg en anden adgangskode end den midlertidige';
 
   @override
-  String get siloPasswordChangeFailed =>
-      'Kunne ikke ændre adgangskoden. Prøv igen.';
+  String get siloPasswordChangeFailed => 'Kunne ikke ændre adgangskoden. Prøv igen.';
 
   @override
-  String get siloPasswordChangeUnavailable =>
-      'Denne konto har en midlertidig adgangskode, og denne server tillader ikke, at den ændres her. Skift den i Silos webapp, og log ind igen.';
+  String get siloPasswordChangeUnavailable => 'Denne konto har en midlertidig adgangskode, og denne server tillader ikke, at den ændres her. Skift den i Silos webapp, og log ind igen.';
 
   @override
-  String get siloPasswordChangedSignInAgain =>
-      'Din adgangskode er blevet ændret. Log ind med den nye adgangskode.';
+  String get siloPasswordChangedSignInAgain => 'Din adgangskode er blevet ændret. Log ind med den nye adgangskode.';
 
   @override
   String get siloServerRowSubtitle => 'Fra din server';
@@ -17947,8 +16915,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get shuffleBackdrops => 'Bland baggrundsbilleder';
 
   @override
-  String get shuffleBackdropsDescription =>
-      'Vis baggrundsbilleder i serverens eller tilfældig rækkefølge';
+  String get shuffleBackdropsDescription => 'Vis baggrundsbilleder i serverens eller tilfældig rækkefølge';
 
   @override
   String get backdropDuration => 'Varighed for baggrundsbillede';
@@ -17975,8 +16942,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get playbackInfoWhy => 'Årsag';
 
   @override
-  String get playbackInfoServerCompatibilityCheck =>
-      'Kompatibilitetstjek af server';
+  String get playbackInfoServerCompatibilityCheck => 'Kompatibilitetstjek af server';
 
   @override
   String get playbackInfoBitrateUnavailable => 'Bitrate ikke tilgængelig';
@@ -18027,25 +16993,18 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String playbackInfoResolutionConverted(
-    String name,
-    String size,
-    String source,
-  ) {
+  String playbackInfoResolutionConverted(String name, String size, String source) {
     return '$name ($size, konverteret fra $source)';
   }
 
   @override
-  String get playbackInfoNoteDirectPlay =>
-      'Afspiller den oprindelige fil, som den er.';
+  String get playbackInfoNoteDirectPlay => 'Afspiller den oprindelige fil, som den er.';
 
   @override
-  String get playbackInfoNoteDirectStream =>
-      'Serveren ompakker filen uden at konvertere den.';
+  String get playbackInfoNoteDirectStream => 'Serveren ompakker filen uden at konvertere den.';
 
   @override
-  String get playbackInfoNoteLiveRelay =>
-      'Serveren videresender kanalen uden at konvertere den.';
+  String get playbackInfoNoteLiveRelay => 'Serveren videresender kanalen uden at konvertere den.';
 
   @override
   String playbackInfoFrameRateFrom(String rate, String source) {
@@ -18101,61 +17060,49 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoNoteTranscodeVideo =>
-      'Serveren konverterer videoen, så denne enhed kan afspille den.';
+  String get playbackInfoNoteTranscodeVideo => 'Serveren konverterer videoen, så denne enhed kan afspille den.';
 
   @override
-  String get playbackInfoNoteTranscodeAudio =>
-      'Serveren konverterer lyden, så denne enhed kan afspille den.';
+  String get playbackInfoNoteTranscodeAudio => 'Serveren konverterer lyden, så denne enhed kan afspille den.';
 
   @override
-  String get playbackInfoNoteTranscodeBoth =>
-      'Serveren konverterer video og lyd, så denne enhed kan afspille det.';
+  String get playbackInfoNoteTranscodeBoth => 'Serveren konverterer video og lyd, så denne enhed kan afspille det.';
 
   @override
-  String get playbackInfoNoteTranscodeUnknown =>
-      'Serveren konverterer filen, så denne enhed kan afspille den.';
+  String get playbackInfoNoteTranscodeUnknown => 'Serveren konverterer filen, så denne enhed kan afspille den.';
 
   @override
-  String get playbackInfoNoteTranscodeVideoBitrate =>
-      'Serveren konverterer videoen for at holde sig under streaminggrænsen.';
+  String get playbackInfoNoteTranscodeVideoBitrate => 'Serveren konverterer videoen for at holde sig under streaminggrænsen.';
 
   @override
-  String get playbackInfoNoteTranscodeAudioBitrate =>
-      'Serveren konverterer lyden for at holde sig under streaminggrænsen.';
+  String get playbackInfoNoteTranscodeAudioBitrate => 'Serveren konverterer lyden for at holde sig under streaminggrænsen.';
 
   @override
-  String get playbackInfoNoteTranscodeBothBitrate =>
-      'Serveren konverterer videoen og lyden for at holde sig under streaminggrænsen.';
+  String get playbackInfoNoteTranscodeBothBitrate => 'Serveren konverterer videoen og lyden for at holde sig under streaminggrænsen.';
 
   @override
-  String get playbackInfoNoteTranscodeUnknownBitrate =>
-      'Serveren konverterer denne fil for at holde sig under streaminggrænsen.';
+  String get playbackInfoNoteTranscodeUnknownBitrate => 'Serveren konverterer denne fil for at holde sig under streaminggrænsen.';
 
   @override
   String get playbackInfoNoteOffline => 'Afspiller en downloadet kopi.';
 
   @override
-  String get playbackInfoWhyForced =>
-      'Transkodning er tvunget i indstillingerne';
+  String get playbackInfoWhyForced => 'Transkodning er tvunget i indstillingerne';
 
   @override
   String get playbackInfoWhyBitrate => 'Bitraten overstiger streaminggrænsen';
 
   @override
-  String get playbackInfoWhyContainer =>
-      'Denne enhed kan ikke afspille denne filtype';
+  String get playbackInfoWhyContainer => 'Denne enhed kan ikke afspille denne filtype';
 
   @override
-  String get playbackInfoWhyVideo =>
-      'Denne enhed kan ikke afspille dette videoformat';
+  String get playbackInfoWhyVideo => 'Denne enhed kan ikke afspille dette videoformat';
 
   @override
   String get playbackInfoWhyHdr => 'Denne enhed kan ikke vise dette HDR-format';
 
   @override
-  String get playbackInfoWhyAudio =>
-      'Denne enhed kan ikke afspille dette lydformat';
+  String get playbackInfoWhyAudio => 'Denne enhed kan ikke afspille dette lydformat';
 
   @override
   String get playbackInfoWhySubtitles => 'Underteksterne brændes ind i videoen';
@@ -18209,12 +17156,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoWhyInterlaced =>
-      'Denne enhed kan ikke afspille interlaced video';
+  String get playbackInfoWhyInterlaced => 'Denne enhed kan ikke afspille interlaced video';
 
   @override
-  String get playbackInfoWhyAnamorphic =>
-      'Denne enhed kan ikke afspille anamorfisk video';
+  String get playbackInfoWhyAnamorphic => 'Denne enhed kan ikke afspille anamorfisk video';
 
   @override
   String playbackInfoWhyHdrName(String range) {
@@ -18247,12 +17192,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoWhyAudioExternal =>
-      'Lydsporet ligger i en separat fil';
+  String get playbackInfoWhyAudioExternal => 'Lydsporet ligger i en separat fil';
 
   @override
-  String get playbackInfoWhySecondaryAudio =>
-      'Denne enhed kan kun afspille det første lydspor';
+  String get playbackInfoWhySecondaryAudio => 'Denne enhed kan kun afspille det første lydspor';
 
   @override
   String playbackInfoWhySubtitleFormat(String format) {
@@ -18278,8 +17221,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get playerTransportPosition => 'Afspilningsknapper';
 
   @override
-  String get playerTransportPositionDescription =>
-      'Vis afspil, spring over og spol midt i videoen eller fastgjort i bundlinjen';
+  String get playerTransportPositionDescription => 'Vis afspil, spring over og spol midt i videoen eller fastgjort i bundlinjen';
 
   @override
   String get playerTransportOnScreen => 'På skærmen';
@@ -18327,20 +17269,17 @@ class AppLocalizationsDa extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       minutes,
       locale: localeName,
-      other:
-          'Denne udsendelse startede for $minutes minutter siden, så optagelsen kommer til at mangle starten.',
+      other: 'Denne udsendelse startede for $minutes minutter siden, så optagelsen kommer til at mangle starten.',
       one: 'Denne udsendelse startede for 1 minut siden, så optagelsen kommer til at mangle starten.',
     );
     return '$_temp0';
   }
 
   @override
-  String get recordPromptAlsoRecordLater =>
-      'Vil du også optage den kommende visning for at få en komplet optagelse?';
+  String get recordPromptAlsoRecordLater => 'Vil du også optage den kommende visning for at få en komplet optagelse?';
 
   @override
-  String get recordPromptSearchLater =>
-      'Vil du også automatisk optage en kommende visning, så snart der bliver fundet en, for at få en komplet optagelse?';
+  String get recordPromptSearchLater => 'Vil du også automatisk optage en kommende visning, så snart der bliver fundet en, for at få en komplet optagelse?';
 
   @override
   String get recordPromptNow => 'Nu';
@@ -18360,12 +17299,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get recordPromptUncertainMatch =>
-      'Kun matchet på titel og beskrivelse. Tjek, om det er det samme program.';
+  String get recordPromptUncertainMatch => 'Kun matchet på titel og beskrivelse. Tjek, om det er det samme program.';
 
   @override
-  String get recordPromptDescriptionsDiffer =>
-      'Beskrivelserne er forskellige, så dette kan være et andet program.';
+  String get recordPromptDescriptionsDiffer => 'Beskrivelserne er forskellige, så dette kan være et andet program.';
 
   @override
   String recordPromptSameEpisode(int season, int episode) {
@@ -18398,20 +17335,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get recordLaterShowingOnly => 'Optag kun fremtidig visning';
 
   @override
-  String get laterShowingOnlyRequested =>
-      'Den kommende visning bliver optaget.';
+  String get laterShowingOnlyRequested => 'Den kommende visning bliver optaget.';
 
   @override
-  String get unableToRequestLaterShowingOnly =>
-      'Kunne ikke anmode om den kommende visning, så intet bliver optaget.';
+  String get unableToRequestLaterShowingOnly => 'Kunne ikke anmode om den kommende visning, så intet bliver optaget.';
 
   @override
-  String get laterShowingRequested =>
-      'Optagelsen er startet. En fremtidig visning bliver også optaget.';
+  String get laterShowingRequested => 'Optagelsen er startet. En fremtidig visning bliver også optaget.';
 
   @override
-  String get unableToRequestLaterShowing =>
-      'Optagelsen er startet, men det lykkedes ikke at anmode om en fremtidig visning.';
+  String get unableToRequestLaterShowing => 'Optagelsen er startet, men det lykkedes ikke at anmode om en fremtidig visning.';
 
   @override
   String get siloCodeSignIn => 'Log ind med en kode';
@@ -18422,12 +17355,10 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get siloCodeSignInInstructionNoLink =>
-      'Indtast denne kode i Silo på en enhed, hvor du er logget ind:';
+  String get siloCodeSignInInstructionNoLink => 'Indtast denne kode i Silo på en enhed, hvor du er logget ind:';
 
   @override
-  String get siloCodeSignInOpened =>
-      'Kode fundet. Godkend loginnet på din anden enhed.';
+  String get siloCodeSignInOpened => 'Kode fundet. Godkend loginnet på din anden enhed.';
 
   @override
   String get siloCodeSignInDenied => 'Dette login blev afvist.';
@@ -18436,12 +17367,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get siloCodeSignInNewCode => 'Få en ny kode';
 
   @override
-  String get siloCodeSignInOff =>
-      'Login med en kode er slået fra på denne server.';
+  String get siloCodeSignInOff => 'Login med en kode er slået fra på denne server.';
 
   @override
-  String get siloCodeSignInPasswordChangeRequired =>
-      'Denne konto har en midlertidig adgangskode. Log ind med adgangskoden én gang for at erstatte den.';
+  String get siloCodeSignInPasswordChangeRequired => 'Denne konto har en midlertidig adgangskode. Log ind med adgangskoden én gang for at erstatte den.';
 
   @override
   String get siloApproveSignIn => 'Godkend et login';
@@ -18456,8 +17385,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get siloApproveSignInDone => 'Godkendt. Den anden enhed logger ind.';
 
   @override
-  String get siloApproveSignInNoRequest =>
-      'Der afventer intet login med den kode. Tjek den, eller få en ny kode på den anden enhed.';
+  String get siloApproveSignInNoRequest => 'Der afventer intet login med den kode. Tjek den, eller få en ny kode på den anden enhed.';
 
   @override
   String get siloNativeOfferTitle => 'Forbind direkte til Silo?';
@@ -18474,12 +17402,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get siloNativeOfferKeep => 'Behold Jellyfin';
 
   @override
-  String get siloAppUpdateRequired =>
-      'Denne Silo-server kræver en nyere version af Moonfin. Opdater Moonfin for at bruge den.';
+  String get siloAppUpdateRequired => 'Denne Silo-server kræver en nyere version af Moonfin. Opdater Moonfin for at bruge den.';
 
   @override
-  String get siloServerUpdateRequired =>
-      'Denne Silo-server er for gammel til denne version af Moonfin. Opdater Silo for at bruge den.';
+  String get siloServerUpdateRequired => 'Denne Silo-server er for gammel til denne version af Moonfin. Opdater Silo for at bruge den.';
 
   @override
   String get siloTooManyAttempts => 'For mange forsøg. Prøv igen senere.';
@@ -18490,8 +17416,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get siloServerBusy =>
-      'Serveren er optaget eller stadig ved at starte. Prøv igen senere.';
+  String get siloServerBusy => 'Serveren er optaget eller stadig ved at starte. Prøv igen senere.';
 
   @override
   String siloServerBusyWait(String wait) {
@@ -18521,20 +17446,16 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get siloPlaybackUnavailable =>
-      'Afspilning er ikke tilgængelig på denne Silo-server.';
+  String get siloPlaybackUnavailable => 'Afspilning er ikke tilgængelig på denne Silo-server.';
 
   @override
-  String get siloPlaybackUpdateRequired =>
-      'Denne Silo-server kræver en nyere version af Moonfin for at afspille.';
+  String get siloPlaybackUpdateRequired => 'Denne Silo-server kræver en nyere version af Moonfin for at afspille.';
 
   @override
-  String get siloPlaybackEndedOnServer =>
-      'Afspilningen blev afsluttet på Silo-serveren.';
+  String get siloPlaybackEndedOnServer => 'Afspilningen blev afsluttet på Silo-serveren.';
 
   @override
-  String get siloPlaybackStoppedOnServer =>
-      'Afspilningen blev stoppet på Silo-serveren.';
+  String get siloPlaybackStoppedOnServer => 'Afspilningen blev stoppet på Silo-serveren.';
 
   @override
   String siloPinTitle(String name) {
@@ -18587,15 +17508,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get rommAccount => 'RomM-konto';
 
   @override
-  String get rommAccountIntro =>
-      'Tilknyt din RomM-konto for at spille fra dit eget RomM-bibliotek og bevare dine gemte spil i RomM.';
+  String get rommAccountIntro => 'Tilknyt din RomM-konto for at spille fra dit eget RomM-bibliotek og bevare dine gemte spil i RomM.';
 
   @override
   String get rommLinkAccount => 'Tilknyt RomM-konto';
 
   @override
-  String get rommLinkInstructions =>
-      'Log ind på RomM, og indtast denne kode for at tilknytte din konto.';
+  String get rommLinkInstructions => 'Log ind på RomM, og indtast denne kode for at tilknytte din konto.';
 
   @override
   String rommLinkScanOrVisit(String url) {
@@ -18606,8 +17525,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get rommOpen => 'Åbn RomM';
 
   @override
-  String get rommWaitingForApproval =>
-      'Venter på, at du godkender koden i RomM...';
+  String get rommWaitingForApproval => 'Venter på, at du godkender koden i RomM...';
 
   @override
   String rommLinkedAs(String username) {
@@ -18618,22 +17536,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get rommLinked => 'Din RomM-konto er tilknyttet.';
 
   @override
-  String get rommUnlinkNote =>
-      'Hvis du fjerner tilknytningen, stopper BooPlayer med at bruge din RomM-nøgle. Nøglen forbliver i RomM, indtil du fjerner den fra dine API-tokens der.';
+  String get rommUnlinkNote => 'Hvis du fjerner tilknytningen, stopper BooPlayer med at bruge din RomM-nøgle. Nøglen forbliver i RomM, indtil du fjerner den fra dine API-tokens der.';
 
   @override
   String get rommUnlink => 'Fjern tilknytning';
 
   @override
-  String get rommLinkExpired =>
-      'Koden udløb, før den blev godkendt. Tilknyt igen for at få en ny.';
+  String get rommLinkExpired => 'Koden udløb, før den blev godkendt. Tilknyt igen for at få en ny.';
 
   @override
   String get rommLinkDenied => 'Tilknytningen blev afvist i RomM.';
 
   @override
-  String get rommUnreachable =>
-      'BooPlayer kunne ikke oprette forbindelse til RomM. Prøv igen om et øjeblik.';
+  String get rommUnreachable => 'BooPlayer kunne ikke oprette forbindelse til RomM. Prøv igen om et øjeblik.';
 
   @override
   String get rommNotAvailable => 'Denne server har intet RomM-bibliotek.';
@@ -18662,12 +17577,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get readOnTmdb => 'Læs på TMDB';
 
   @override
-  String get embyOnlyAddServerSubtitle =>
-      'With your Emby Connect account, or by address';
+  String get embyOnlyAddServerSubtitle => 'With your Emby Connect account, or by address';
 
   @override
-  String get embyOnlyAddressChoice =>
-      'An Emby server on your network or online';
+  String get embyOnlyAddressChoice => 'An Emby server on your network or online';
 
   @override
   String get embyOnlyDetectNote => 'Works with Emby servers.';
@@ -18678,27 +17591,22 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get addServerButtonSubtitle =>
-      'Via adresse eller med en Plex- eller Emby Connect-konto';
+  String get addServerButtonSubtitle => 'Via adresse eller med en Plex- eller Emby Connect-konto';
 
   @override
   String get addServerChooseHow => 'Vælg, hvordan du vil oprette forbindelse.';
 
   @override
-  String get addServerAddressChoice =>
-      'Jellyfin, Emby eller Silo på dit netværk eller online';
+  String get addServerAddressChoice => 'Jellyfin, Emby eller Silo på dit netværk eller online';
 
   @override
-  String get addServerPlexChoice =>
-      'Brug din Plex-konto til at finde dine servere';
+  String get addServerPlexChoice => 'Brug din Plex-konto til at finde dine servere';
 
   @override
-  String get addServerAddressHelp =>
-      'Samme adresse, som du ville åbne i en browser, inklusive porten.';
+  String get addServerAddressHelp => 'Samme adresse, som du ville åbne i en browser, inklusive porten.';
 
   @override
-  String get addServerDetectNote =>
-      'Virker med Jellyfin, Emby og Silo. En Plex-adresse åbner login til Plex.';
+  String get addServerDetectNote => 'Virker med Jellyfin, Emby og Silo. En Plex-adresse åbner login til Plex.';
 
   @override
   String addServerChecking(String address) {
@@ -18706,8 +17614,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get addServerUnreachableDetail =>
-      'Tjek adressen og porten, og at serveren kører.';
+  String get addServerUnreachableDetail => 'Tjek adressen og porten, og at serveren kører.';
 
   @override
   String get addServerFound => 'Server fundet';
@@ -18811,8 +17718,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get musicMixRediscover => 'Genopdag';
 
   @override
-  String get musicMixRediscoverSubtitle =>
-      'Favoritter, du ikke har afspillet for nylig';
+  String get musicMixRediscoverSubtitle => 'Favoritter, du ikke har afspillet for nylig';
 
   @override
   String get musicSortMostAlbums => 'Flest album';
@@ -18889,34 +17795,22 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return 'For at se Album, Kunstnere eller Lydafspilningslister på Hjem skal du først slå $setting til. Gå derefter til Rækker, åbn $group under $disabled og slå en af dem til.';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRows(
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRows(String group, String disabled) {
     return 'Rækken Samlinger er slået fra. For at vise den skal du gå til Rækker, åbne $group under $disabled og slå den til.';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return 'For at se rækken Samlinger på Hjem skal du først slå $setting til. Gå derefter til Rækker, åbn $group under $disabled og slå den til.';
   }
 
   @override
-  String get settingsPreviewRowsOffInKidsMode =>
-      'Børnetilstand skjuler disse rækker på Hjem, så disse indstillinger ændrer ikke på det.';
+  String get settingsPreviewRowsOffInKidsMode => 'Børnetilstand skjuler disse rækker på Hjem, så disse indstillinger ændrer ikke på det.';
 
   @override
   String settingsPreviewNeedsRowInRows(String disabled) {
@@ -18929,24 +17823,19 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get settingsPreviewKeptOffByKidsMode =>
-      'Børnetilstand skjuler dette på Hjem';
+  String get settingsPreviewKeptOffByKidsMode => 'Børnetilstand skjuler dette på Hjem';
 
   @override
-  String get settingsPreviewAudioRowsEmpty =>
-      'Der er ingen musik at vise, så Hjem udelader disse rækker.';
+  String get settingsPreviewAudioRowsEmpty => 'Der er ingen musik at vise, så Hjem udelader disse rækker.';
 
   @override
-  String get settingsPreviewRowsEmpty =>
-      'Der er intet at vise i disse rækker, så Hjem udelader dem.';
+  String get settingsPreviewRowsEmpty => 'Der er intet at vise i disse rækker, så Hjem udelader dem.';
 
   @override
-  String get settingsPreviewCollectionsEmpty =>
-      'Der er ingen samlinger at vise, så Hjem udelader denne række.';
+  String get settingsPreviewCollectionsEmpty => 'Der er ingen samlinger at vise, så Hjem udelader denne række.';
 
   @override
-  String get settingsPreviewShowEpisodesNote =>
-      'Dette ændrer kun rækker for en enkelt samling, der er tilføjet under Rækker. Rækken Samlinger forbliver uændret.';
+  String get settingsPreviewShowEpisodesNote => 'Dette ændrer kun rækker for en enkelt samling, der er tilføjet under Rækker. Rækken Samlinger forbliver uændret.';
 
   @override
   String get settingsPreviewSaved => 'Gemt';
@@ -18966,8 +17855,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get showCalendarButton => 'Vis kalenderknap';
 
   @override
-  String get showCalendarButtonSubtitle =>
-      'Vis kalenderen med kommende afsnit og film i navigationslinjen';
+  String get showCalendarButtonSubtitle => 'Vis kalenderen med kommende afsnit og film i navigationslinjen';
 
   @override
   String get calendarFullCalendar => 'Fuld kalender';
@@ -19050,23 +17938,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get calendarMovieDetails => 'Filmdetaljer';
 
   @override
-  String get calendarProblemAdminsOnly =>
-      'Kalenderen er begrænset til administratorer på denne server.';
+  String get calendarProblemAdminsOnly => 'Kalenderen er begrænset til administratorer på denne server.';
 
   @override
-  String get calendarProblemNeedsSeerr =>
-      'En administrator skal logge ind på Seerr i BooPlayer, før kalenderen kan indlæses.';
+  String get calendarProblemNeedsSeerr => 'En administrator skal logge ind på Seerr i BooPlayer, før kalenderen kan indlæses.';
 
   @override
-  String get calendarProblemNotConfigured =>
-      'Der er endnu ikke tilknyttet nogen Sonarr- eller Radarr-server.';
+  String get calendarProblemNotConfigured => 'Der er endnu ikke tilknyttet nogen Sonarr- eller Radarr-server.';
 
   @override
   String get calendarProblemFailed => 'Kunne ikke indlæse kalenderen.';
 
   @override
-  String get calendarSettingsSubtitle =>
-      'Stil, filtre og handlinger til kalenderen';
+  String get calendarSettingsSubtitle => 'Stil, filtre og handlinger til kalenderen';
 
   @override
   String get calendarSettingsView => 'Udsigt';
@@ -19075,8 +17959,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get calendarSettingsStyle => 'Kalenderstil';
 
   @override
-  String get calendarSettingsStyleDescription =>
-      'Hvad knappen Kalender åbner. Hele måneden er kun ét tryk væk i begge visninger.';
+  String get calendarSettingsStyleDescription => 'Hvad knappen Kalender åbner. Hele måneden er kun ét tryk væk i begge visninger.';
 
   @override
   String get calendarSettingsStyleAgenda => 'Agenda';
@@ -19094,8 +17977,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get calendarSettingsScope => 'Vis';
 
   @override
-  String get calendarSettingsScopeDescription =>
-      'Mine serier beholder de serier, du har markeret som favorit eller er begyndt at se';
+  String get calendarSettingsScopeDescription => 'Mine serier beholder de serier, du har markeret som favorit eller er begyndt at se';
 
   @override
   String get calendarSettingsScopeEverything => 'Alt';
@@ -19107,29 +17989,25 @@ class AppLocalizationsDa extends AppLocalizations {
   String get calendarSettingsUnmonitored => 'Medtag ikke-overvågede';
 
   @override
-  String get calendarSettingsUnmonitoredSubtitle =>
-      'Vis også afsnit og film, som Sonarr og Radarr ikke er sat til at downloade';
+  String get calendarSettingsUnmonitoredSubtitle => 'Vis også afsnit og film, som Sonarr og Radarr ikke er sat til at downloade';
 
   @override
   String get calendarSettingsSpecials => 'Tilbud';
 
   @override
-  String get calendarSettingsSpecialsSubtitle =>
-      'Afsnit i sæson 0, f.eks. ekstramateriale og højtidsafsnit';
+  String get calendarSettingsSpecialsSubtitle => 'Afsnit i sæson 0, f.eks. ekstramateriale og højtidsafsnit';
 
   @override
   String get calendarSettingsBadges => 'Premiere- og finalemærker';
 
   @override
-  String get calendarSettingsBadgesSubtitle =>
-      'Markér premierer, finaler og nye sæsoner';
+  String get calendarSettingsBadgesSubtitle => 'Markér premierer, finaler og nye sæsoner';
 
   @override
   String get calendarSettingsColorBy => 'Farvekod efter';
 
   @override
-  String get calendarSettingsColorByDescription =>
-      'Type skelner afsnit fra film. Status viser, hvad der er i dit bibliotek, kommer snart eller mangler.';
+  String get calendarSettingsColorByDescription => 'Type skelner afsnit fra film. Status viser, hvad der er i dit bibliotek, kommer snart eller mangler.';
 
   @override
   String get calendarSettingsColorByType => 'Type';
@@ -19138,15 +18016,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get calendarSettingsImageType => 'Kortbillede';
 
   @override
-  String get calendarSettingsImageTypeDescription =>
-      'Billedmaterialet på Nedtælling-rækkerne';
+  String get calendarSettingsImageTypeDescription => 'Billedmaterialet på Nedtælling-rækkerne';
 
   @override
   String get calendarSettingsSpoilerSafe => 'Spoilerfri';
 
   @override
-  String get calendarSettingsSpoilerSafeSubtitle =>
-      'Skjul afsnitstitler og stillbilleder for serier, du er bagud med';
+  String get calendarSettingsSpoilerSafeSubtitle => 'Skjul afsnitstitler og stillbilleder for serier, du er bagud med';
 
   @override
   String get calendarSettingsActions => 'Handlinger';
@@ -19155,43 +18031,37 @@ class AppLocalizationsDa extends AppLocalizations {
   String get calendarSettingsSelectAction => 'Valg af element';
 
   @override
-  String get calendarSettingsSelectActionDescription =>
-      'Hvad OK eller et tryk gør ved noget, der allerede er i dit bibliotek';
+  String get calendarSettingsSelectActionDescription => 'Hvad OK eller et tryk gør ved noget, der allerede er i dit bibliotek';
 
   @override
   String get calendarSettingsSelectDetails => 'Åbn detaljer';
 
   @override
-  String get calendarSettingsSelectPlay =>
-      'Afspil, når titlen er i biblioteket';
+  String get calendarSettingsSelectPlay => 'Afspil, når titlen er i biblioteket';
 
   @override
   String get calendarSettingsRequestButton => 'Anmodningsknap';
 
   @override
-  String get calendarSettingsRequestButtonSubtitle =>
-      'Vis knappen til Seerr-anmodning på manglende film og sæsoner';
+  String get calendarSettingsRequestButtonSubtitle => 'Vis knappen til Seerr-anmodning på manglende film og sæsoner';
 
   @override
   String get calendarSettingsReminders => 'Påmindelser';
 
   @override
-  String get calendarSettingsRemindersSubtitle =>
-      'Vis Påmind mig, som sender en notifikation, når en titel tilføjes til dit bibliotek';
+  String get calendarSettingsRemindersSubtitle => 'Vis Påmind mig, som sender en notifikation, når en titel tilføjes til dit bibliotek';
 
   @override
   String get calendarRowSeeAll => '»Se alle«-kort';
 
   @override
-  String get calendarRowSeeAllSubtitle =>
-      'Afslut rækkerne for kommende titler med et kort, der åbner kalenderen';
+  String get calendarRowSeeAllSubtitle => 'Afslut rækkerne for kommende titler med et kort, der åbner kalenderen';
 
   @override
   String get showNextAirDate => 'Næste sendedato til sidst';
 
   @override
-  String get showNextAirDateSubtitle =>
-      'Når det næste afsnit endnu ikke er i dit bibliotek, viser kortet efter afsnittet, hvornår det sendes';
+  String get showNextAirDateSubtitle => 'Når det næste afsnit endnu ikke er i dit bibliotek, viser kortet efter afsnittet, hvornår det sendes';
 
   @override
   String get afterHoursTitle => 'After Hours';
@@ -19256,8 +18126,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursArcade => 'Arkade';
 
   @override
-  String get afterHoursLandscapeNote =>
-      'Drejer til liggende format, mens du spiller';
+  String get afterHoursLandscapeNote => 'Drejer til liggende format, mens du spiller';
 
   @override
   String get afterHoursTouch => 'Touch';
@@ -19281,16 +18150,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursBufferRunGenre => 'Endeløs runner med tyngdekraftsskift';
 
   @override
-  String get afterHoursBufferRunPitch =>
-      'Løberen fra indlæsningsskærmen får endelig et sted at løbe hen. Dobbelthop, og tyngdekraften vender den op i loftet.';
+  String get afterHoursBufferRunPitch => 'Løberen fra indlæsningsskærmen får endelig et sted at løbe hen. Dobbelthop, og tyngdekraften vender den op i loftet.';
 
   @override
-  String get afterHoursBufferRunRemote =>
-      'OK hopper, og igen i luften skifter du side. Ned glider. På loftet bytter op og ned.';
+  String get afterHoursBufferRunRemote => 'OK hopper, og igen i luften skifter du side. Ned glider. På loftet bytter op og ned.';
 
   @override
-  String get afterHoursBufferRunTouch =>
-      'Tryk for at hoppe, og igen i luften for at vende. Stryg mod din side for at glide.';
+  String get afterHoursBufferRunTouch => 'Tryk for at hoppe, og igen i luften for at vende. Stryg mod din side for at glide.';
 
   @override
   String get afterHoursFastForward => 'Fast Forward';
@@ -19299,16 +18165,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursFastForwardGenre => 'Runner med tre baner';
 
   @override
-  String get afterHoursFastForwardPitch =>
-      'En spurt ned ad tre gange i biograffoyeren. Hop over de lave ting, og husk, at popcornvognene ikke flytter sig for nogen.';
+  String get afterHoursFastForwardPitch => 'En spurt ned ad tre gange i biograffoyeren. Hop over de lave ting, og husk, at popcornvognene ikke flytter sig for nogen.';
 
   @override
-  String get afterHoursFastForwardRemote =>
-      'Op og ned skifter bane. OK hopper.';
+  String get afterHoursFastForwardRemote => 'Op og ned skifter bane. OK hopper.';
 
   @override
-  String get afterHoursFastForwardTouch =>
-      'Stryg op eller ned for at skifte bane. Tryk for at hoppe.';
+  String get afterHoursFastForwardTouch => 'Stryg op eller ned for at skifte bane. Tryk for at hoppe.';
 
   @override
   String get afterHoursCableCrawl => 'Cable Crawl';
@@ -19317,12 +18180,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursCableCrawlGenre => 'Gitterkravler';
 
   @override
-  String get afterHoursCableCrawlPitch =>
-      'Styr et HDMI-kabel bag om tv-møblet og slut det til signalet. Hver streg gør det længere.';
+  String get afterHoursCableCrawlPitch => 'Styr et HDMI-kabel bag om tv-møblet og slut det til signalet. Hver streg gør det længere.';
 
   @override
-  String get afterHoursCableCrawlRemote =>
-      'Pilene drejer. Kablet stopper aldrig.';
+  String get afterHoursCableCrawlRemote => 'Pilene drejer. Kablet stopper aldrig.';
 
   @override
   String get afterHoursCableCrawlTouch => 'Stryg for at dreje.';
@@ -19334,8 +18195,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursCaseStackGenre => 'Stablespil med én knap';
 
   @override
-  String get afterHoursCaseStackPitch =>
-      'Byg et reolhøjt tårn af Blu-ray-covers med titler fra dit eget bibliotek. Alt, der stikker ud over kanten, bliver skåret af, så land dem helt præcist.';
+  String get afterHoursCaseStackPitch => 'Byg et reolhøjt tårn af Blu-ray-covers med titler fra dit eget bibliotek. Alt, der stikker ud over kanten, bliver skåret af, så land dem helt præcist.';
 
   @override
   String get afterHoursCaseStackRemote => 'OK slipper coveret.';
@@ -19350,12 +18210,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursPixelPurgeGenre => 'Klodsknuser med bat';
 
   @override
-  String get afterHoursPixelPurgePitch =>
-      'En dårlig kodning har efterladt billedet fuldt af blokfejl, og de kryber lidt længere ned hvert sekund. Send afspilningsknappen op med søgelinjen for at fjerne dem, før de når den.';
+  String get afterHoursPixelPurgePitch => 'En dårlig kodning har efterladt billedet fuldt af blokfejl, og de kryber lidt længere ned hvert sekund. Send afspilningsknappen op med søgelinjen for at fjerne dem, før de når den.';
 
   @override
-  String get afterHoursPixelPurgeRemote =>
-      'Venstre og højre flytter søgelinjen. Bolden skydes af sted automatisk.';
+  String get afterHoursPixelPurgeRemote => 'Venstre og højre flytter søgelinjen. Bolden skydes af sted automatisk.';
 
   @override
   String get afterHoursPixelPurgeTouch => 'Træk for at flytte søgelinjen.';
@@ -19388,36 +18246,31 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursCastLagBat => 'Lag-flagermus';
 
   @override
-  String get afterHoursCastLagBatLine =>
-      'Dykker ned i hovedhøjde. Glid under den.';
+  String get afterHoursCastLagBatLine => 'Dykker ned i hovedhøjde. Glid under den.';
 
   @override
   String get afterHoursCastGremlin => 'Støjgremlin';
 
   @override
-  String get afterHoursCastGremlinLine =>
-      'Hopper langs gulv eller loft mod dig. Hop over den.';
+  String get afterHoursCastGremlinLine => 'Hopper langs gulv eller loft mod dig. Hop over den.';
 
   @override
   String get afterHoursCastCable => 'Kabelrulle';
 
   @override
-  String get afterHoursCastCableLine =>
-      'Ligger lavt på gulv eller loft. Hop over den.';
+  String get afterHoursCastCableLine => 'Ligger lavt på gulv eller loft. Hop over den.';
 
   @override
   String get afterHoursCastBanner => 'Bufferbanner';
 
   @override
-  String get afterHoursCastBannerLine =>
-      'Glid under skiltet. Stangen er en væg på modsatte side.';
+  String get afterHoursCastBannerLine => 'Glid under skiltet. Stangen er en væg på modsatte side.';
 
   @override
   String get afterHoursCastSkipIntro => 'Spring intro over';
 
   @override
-  String get afterHoursCastSkipIntroLine =>
-      'Tre sekunders spurt, der smadrer alt.';
+  String get afterHoursCastSkipIntroLine => 'Tre sekunders spurt, der smadrer alt.';
 
   @override
   String get afterHoursCastPopcorn => 'Popcorn';
@@ -19426,8 +18279,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursCastRollingReel => 'Løs filmrulle';
 
   @override
-  String get afterHoursCastRollingReelLine =>
-      'Ruller hurtigere end dig i din bane. Hop over den.';
+  String get afterHoursCastRollingReelLine => 'Ruller hurtigere end dig i din bane. Hop over den.';
 
   @override
   String get afterHoursCastUsher => 'Pladsanviser';
@@ -19439,15 +18291,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursCastVelvetRope => 'Fløjlssnor';
 
   @override
-  String get afterHoursCastVelvetRopeLine =>
-      'Lav. Hop over den, eller skift bane.';
+  String get afterHoursCastVelvetRopeLine => 'Lav. Hop over den, eller skift bane.';
 
   @override
   String get afterHoursCastPopcornCart => 'Popcornvogn';
 
   @override
-  String get afterHoursCastPopcornCartLine =>
-      'For høj til at hoppe over. Skift bane.';
+  String get afterHoursCastPopcornCartLine => 'For høj til at hoppe over. Skift bane.';
 
   @override
   String get afterHoursCastFrontRowPass => 'Første række-pas';
@@ -19456,8 +18306,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursCastMagnet => 'Magnet';
 
   @override
-  String get afterHoursCastMagnetLine =>
-      'Tiltrækker billetter fra alle baner i otte sekunder.';
+  String get afterHoursCastMagnetLine => 'Tiltrækker billetter fra alle baner i otte sekunder.';
 
   @override
   String get afterHoursCastTicket => 'Billet';
@@ -19478,8 +18327,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursCastStatic => 'Fast';
 
   @override
-  String get afterHoursCastStaticLine =>
-      'Et dødt felt. Der kommer ét hvert tredje signal.';
+  String get afterHoursCastStaticLine => 'Et dødt felt. Der kommer ét hvert tredje signal.';
 
   @override
   String get afterHoursCastBrick => 'Strømforsyning';
@@ -19491,15 +18339,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursCastGhost => 'Spøgelse';
 
   @override
-  String get afterHoursCastGhostLine =>
-      'Glid gennem alt undtagen kanten i fem sekunder.';
+  String get afterHoursCastGhostLine => 'Glid gennem alt undtagen kanten i fem sekunder.';
 
   @override
   String get afterHoursCastSnip => 'Klip';
 
   @override
-  String get afterHoursCastSnipLine =>
-      'Klipper kablet halvt over og giver bonuspoint.';
+  String get afterHoursCastSnipLine => 'Klipper kablet halvt over og giver bonuspoint.';
 
   @override
   String get afterHoursCastSignal => 'Signal';
@@ -19511,43 +18357,37 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursCastShelfCat => 'Hyldekat';
 
   @override
-  String get afterHoursCastShelfCatLine =>
-      'Slår til et cover på vej ind, så det glider hurtigere.';
+  String get afterHoursCastShelfCatLine => 'Slår til et cover på vej ind, så det glider hurtigere.';
 
   @override
   String get afterHoursCastBluCase => 'Blu-ray-cover';
 
   @override
-  String get afterHoursCastBluCaseLine =>
-      'En titel fra dit bibliotek. Det overskydende skæres af.';
+  String get afterHoursCastBluCaseLine => 'En titel fra dit bibliotek. Det overskydende skæres af.';
 
   @override
   String get afterHoursCastSteelbook => 'Steelbook';
 
   @override
-  String get afterHoursCastSteelbookLine =>
-      'Hvert tiende cover. Glider meget hurtigere.';
+  String get afterHoursCastSteelbookLine => 'Hvert tiende cover. Glider meget hurtigere.';
 
   @override
   String get afterHoursCastPerfect => 'Perfekt landing';
 
   @override
-  String get afterHoursCastPerfectLine =>
-      'Ram præcist, så bliver stakken lidt bredere.';
+  String get afterHoursCastPerfectLine => 'Ram præcist, så bliver stakken lidt bredere.';
 
   @override
   String get afterHoursCastBoxSet => 'Bokssæt';
 
   @override
-  String get afterHoursCastBoxSetLine =>
-      'Tre perfekte landinger i træk gør stakken meget bredere.';
+  String get afterHoursCastBoxSetLine => 'Tre perfekte landinger i træk gør stakken meget bredere.';
 
   @override
   String get afterHoursCastDeadPixel => 'Død pixel';
 
   @override
-  String get afterHoursCastDeadPixelLine =>
-      'Fra ryddede blokke. Fanger du den, krymper tidslinjen.';
+  String get afterHoursCastDeadPixelLine => 'Fra ryddede blokke. Fanger du den, krymper tidslinjen.';
 
   @override
   String get afterHoursCastMacroblock => 'Makroblok';
@@ -19559,34 +18399,28 @@ class AppLocalizationsDa extends AppLocalizations {
   String get afterHoursCastKeyframe => 'Keyframe';
 
   @override
-  String get afterHoursCastKeyframeLine =>
-      'Tåler tre træf og smider en powerup.';
+  String get afterHoursCastKeyframeLine => 'Tåler tre træf og smider en powerup.';
 
   @override
-  String get afterHoursCastHdrLine =>
-      'Dobbelt så bred tidslinje i otte sekunder.';
+  String get afterHoursCastHdrLine => 'Dobbelt så bred tidslinje i otte sekunder.';
 
   @override
   String get afterHoursCastBufferNet => 'Buffer';
 
   @override
-  String get afterHoursCastBufferNetLine =>
-      'Et net under tidslinjen, der fanger én forbier.';
+  String get afterHoursCastBufferNetLine => 'Et net under tidslinjen, der fanger én forbier.';
 
   @override
-  String get afterHoursBufferRunCardTouch =>
-      'Tryk for at hoppe, igen i luften for at skifte side. Stryg mod din side for at glide.';
+  String get afterHoursBufferRunCardTouch => 'Tryk for at hoppe, igen i luften for at skifte side. Stryg mod din side for at glide.';
 
   @override
-  String get afterHoursPixelPurgeCardRemote =>
-      'Venstre og højre flytter tidslinjen.';
+  String get afterHoursPixelPurgeCardRemote => 'Venstre og højre flytter tidslinjen.';
 
   @override
   String get remoteMediaNotificationTitle => 'Notifikation for fjernafspilning';
 
   @override
-  String get remoteMediaNotificationSubtitle =>
-      'Vis systemets mediekontrol, når du ser indhold på en anden enhed';
+  String get remoteMediaNotificationSubtitle => 'Vis systemets mediekontrol, når du ser indhold på en anden enhed';
 
   @override
   String get remoteActivityWatching => 'Ser på BooPlayer';
@@ -19598,8 +18432,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get clickpadSeeking => 'Tillad søgning med clickpad';
 
   @override
-  String get clickpadSeekingDescription =>
-      'Hvornår venstre, højre og stryg på pegefeltet kan spole. Ellers viser det første kun betjeningen.';
+  String get clickpadSeekingDescription => 'Hvornår venstre, højre og stryg på pegefeltet kan spole. Ellers viser det første kun betjeningen.';
 
   @override
   String get clickpadSeekingControlsVisible => 'Når betjeningen vises';
@@ -19623,12 +18456,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get topNavbarStyleClassicHint => 'Standardbjælken';
 
   @override
-  String get topNavbarStyleTablineHint =>
-      'Tekstfaner med understregning, uden baggrund';
+  String get topNavbarStyleTablineHint => 'Tekstfaner med understregning, uden baggrund';
 
   @override
-  String get topNavbarStyleAtlasHint =>
-      'Faner åbner et panel med genveje og billeder';
+  String get topNavbarStyleAtlasHint => 'Faner åbner et panel med genveje og billeder';
 
   @override
   String get sidebarStyle => 'Stil for sidebjælke';
@@ -19649,8 +18480,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get sidebarStyleReelHint => 'Et hjul, der drejer gennem menupunkterne';
 
   @override
-  String get sidebarStyleMosaicHint =>
-      'Et panel af felter med biblioteksbilleder';
+  String get sidebarStyleMosaicHint => 'Et panel af felter med biblioteksbilleder';
 
   @override
   String navContinueIn(String section) {
@@ -19666,8 +18496,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get navOpenMenu => 'Åbn menu';
 
   @override
-  String get navReelSwipeHint =>
-      'Stryg for at dreje den, tryk i midten for at vælge';
+  String get navReelSwipeHint => 'Stryg for at dreje den, tryk i midten for at vælge';
 
   @override
   String siloSectionBecauseYouEnjoy(String genres) {
@@ -19773,8 +18602,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get siloSectionSeasonalChristmasRomcoms => 'Romantiske julekomedier';
 
   @override
-  String get siloSectionSeasonalFamilyMovieNightFavorites =>
-      'Familiefavoritter';
+  String get siloSectionSeasonalFamilyMovieNightFavorites => 'Familiefavoritter';
 
   @override
   String get siloSectionSeasonalFamilyMovieNight => 'Familiefilmaften';
@@ -19798,16 +18626,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get siloSectionSeasonalNewYearFavorites => 'Nytårsfilm';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningCartoons =>
-      'Tegnefilm til lørdag morgen';
+  String get siloSectionSeasonalSaturdayMorningCartoons => 'Tegnefilm til lørdag morgen';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningModern =>
-      'Favoritter til lørdag morgen';
+  String get siloSectionSeasonalSaturdayMorningModern => 'Favoritter til lørdag morgen';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningNineties =>
-      '90\'ernes lørdagsmorgener';
+  String get siloSectionSeasonalSaturdayMorningNineties => '90\'ernes lørdagsmorgener';
 
   @override
   String get siloSectionSeasonalStPatricksIrishFilm => 'Irske film';
@@ -19834,16 +18659,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get siloSectionSeasonalValentinesFavorites => 'Valentinsfavoritter';
 
   @override
-  String get siloSectionSeasonalValentinesLoveStories =>
-      'Klassiske kærlighedshistorier';
+  String get siloSectionSeasonalValentinesLoveStories => 'Klassiske kærlighedshistorier';
 
   @override
-  String get siloSectionSeasonalValentinesRomanticDramas =>
-      'Romantiske dramaer';
+  String get siloSectionSeasonalValentinesRomanticDramas => 'Romantiske dramaer';
 
   @override
-  String get siloSectionSeasonalValentinesRomcoms =>
-      'Romantiske valentinskomedier';
+  String get siloSectionSeasonalValentinesRomcoms => 'Romantiske valentinskomedier';
 
   @override
   String get siloSectionSeasonalPicks => 'Sæsonens udvalgte';
@@ -19947,8 +18769,7 @@ class AppLocalizationsDa extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          '$count andre brugere har også dette i Mine optagelser. Annullering stopper optagelsen for alle.',
+      other: '$count andre brugere har også dette i Mine optagelser. Annullering stopper optagelsen for alle.',
     );
     return '$_temp0';
   }
@@ -19968,8 +18789,7 @@ class AppLocalizationsDa extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          '$count andre brugere har også dette i Mine optagelser. Sletning fjerner optagelsen for alle.',
+      other: '$count andre brugere har også dette i Mine optagelser. Sletning fjerner optagelsen for alle.',
     );
     return '$_temp0';
   }
@@ -19984,8 +18804,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get sharedDeleteForEveryone => 'Slet for alle';
 
   @override
-  String get sharedSeriesChange =>
-      'Andre brugere optager også denne serie. Ændringer gælder for alle.';
+  String get sharedSeriesChange => 'Andre brugere optager også denne serie. Ændringer gælder for alle.';
 
   @override
   String get sharedKeepAsIs => 'Behold som den er';
@@ -19997,12 +18816,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get showOriginalTitle => 'Vis originaltitel';
 
   @override
-  String get showOriginalTitleDetailsDescription =>
-      'Vis originaltitlen på detaljesider, når den adskiller sig fra den oversatte titel';
+  String get showOriginalTitleDetailsDescription => 'Vis originaltitlen på detaljesider, når den adskiller sig fra den oversatte titel';
 
   @override
-  String get showOriginalTitleLibraryDescription =>
-      'Vis originaltitlen på elementer i biblioteket, når den adskiller sig fra den oversatte titel';
+  String get showOriginalTitleLibraryDescription => 'Vis originaltitlen på elementer i biblioteket, når den adskiller sig fra den oversatte titel';
 
   @override
   String get originalTitleModeOff => 'Fra';
@@ -20174,8 +18991,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String shufflePickMovieCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20189,8 +19005,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String shufflePickShowCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20204,8 +19019,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String shufflePickTitleCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20227,8 +19041,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get shufflePickLibrarySubShows => 'Kun biblioteker med serier vises.';
 
   @override
-  String get shufflePickLibrarySubBoth =>
-      'Kun biblioteker med film eller serier vises.';
+  String get shufflePickLibrarySubBoth => 'Kun biblioteker med film eller serier vises.';
 
   @override
   String get shufflePickAllLibraries => 'Alle biblioteker';
@@ -20276,8 +19089,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get shufflePickSeenTitle => 'Har du set den før?';
 
   @override
-  String get shufflePickSeenSub =>
-      'Hold dig til noget nyt, eller gense en gammel favorit.';
+  String get shufflePickSeenSub => 'Hold dig til noget nyt, eller gense en gammel favorit.';
 
   @override
   String get shufflePickSomethingNew => 'Noget nyt';
@@ -20298,8 +19110,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get shufflePickProgressTitle => 'Noget nyt eller se videre?';
 
   @override
-  String get shufflePickProgressSub =>
-      'Start en ny serie, eller fortsæt med en, du er i gang med.';
+  String get shufflePickProgressSub => 'Start en ny serie, eller fortsæt med en, du er i gang med.';
 
   @override
   String get shufflePickStartNew => 'Start noget nyt';
@@ -20330,10 +19141,8 @@ class AppLocalizationsDa extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          'Intet matchede alle svar, så dette forslag ignorerer dine svar på $answers.',
-      one:
-          'Intet matchede alle svar, så dette forslag ignorerer dit svar på $answers.',
+      other: 'Intet matchede alle svar, så dette forslag ignorerer dine svar på $answers.',
+      one: 'Intet matchede alle svar, så dette forslag ignorerer dit svar på $answers.',
     );
     return '$_temp0';
   }
@@ -20372,8 +19181,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String shufflePickCount(int current, int total) {
-    final intl.NumberFormat totalNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20410,8 +19218,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get subtitleSyncOriginalTiming => 'Oprindelig timing';
 
   @override
-  String get subtitleSyncHint =>
-      'Serveren lytter til lyden og flytter underteksterne, så de passer. På en lang video kan dette tage et par minutter.';
+  String get subtitleSyncHint => 'Serveren lytter til lyden og flytter underteksterne, så de passer. På en lang video kan dette tage et par minutter.';
 
   @override
   String get subtitleSyncQueued => 'Venter på serveren';
@@ -20423,24 +19230,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get subtitleSyncMatching => 'Matcher underteksterne';
 
   @override
-  String get subtitleSyncAlreadySynced =>
-      'Underteksterne passer allerede til lyden.';
+  String get subtitleSyncAlreadySynced => 'Underteksterne passer allerede til lyden.';
 
   @override
-  String get subtitleSyncNoMatch =>
-      'Disse undertekster passer ikke til lyden. De er sandsynligvis til en anden udgivelse.';
+  String get subtitleSyncNoMatch => 'Disse undertekster passer ikke til lyden. De er sandsynligvis til en anden udgivelse.';
 
   @override
-  String get subtitleSyncNoAudio =>
-      'Serveren kan ikke læse lyden i denne video.';
+  String get subtitleSyncNoAudio => 'Serveren kan ikke læse lyden i denne video.';
 
   @override
-  String get subtitleSyncUnavailable =>
-      'Serveren kan ikke synkronisere undertekster lige nu. Prøv igen senere.';
+  String get subtitleSyncUnavailable => 'Serveren kan ikke synkronisere undertekster lige nu. Prøv igen senere.';
 
   @override
-  String get subtitleSyncChanged =>
-      'Underteksterne blev ændret, mens de blev synkroniseret. Prøv igen.';
+  String get subtitleSyncChanged => 'Underteksterne blev ændret, mens de blev synkroniseret. Prøv igen.';
 
   @override
   String get subtitleSyncFailed => 'Underteksterne kunne ikke synkroniseres.';
@@ -20449,12 +19251,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get subtitleSyncResetDone => 'Oprindelig timing gendannet.';
 
   @override
-  String get subtitleSyncError =>
-      'Kunne ikke få forbindelse til serverens synkronisering af undertekster.';
+  String get subtitleSyncError => 'Kunne ikke få forbindelse til serverens synkronisering af undertekster.';
 
   @override
-  String get subtitleSyncForbidden =>
-      'Denne konto kan ikke synkronisere undertekster.';
+  String get subtitleSyncForbidden => 'Denne konto kan ikke synkronisere undertekster.';
 
   @override
   String subtitleSyncSynced(String offset) {
@@ -20462,8 +19262,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get subtitleSyncStillRunning =>
-      'Serveren synkroniserer stadig. Den nye timing vises, næste gang underteksterne indlæses.';
+  String get subtitleSyncStillRunning => 'Serveren synkroniserer stadig. Den nye timing vises, næste gang underteksterne indlæses.';
 
   @override
   String get favoriteMoviesRow => 'Favoritfilm';
@@ -20502,8 +19301,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get tmdbListsSubtitle => 'Sorter rækkerne med TMDB-toplister.';
 
   @override
-  String get tmdbListsNeedsKey =>
-      'En TMDB API-nøgle skal konfigureres i Moonbase-indstillingerne for at bruge denne funktion.';
+  String get tmdbListsNeedsKey => 'En TMDB API-nøgle skal konfigureres i Moonbase-indstillingerne for at bruge denne funktion.';
 
   @override
   String get seerrRowsTitle => 'Seerr-rækker';
@@ -20515,29 +19313,25 @@ class AppLocalizationsDa extends AppLocalizations {
   String get customRowsTitle => 'Tilpassede rækker';
 
   @override
-  String get customRowsSubtitle =>
-      'AVANCERET: Konfigurer tilpassede rækker på hjemmeskærmen fra forskellige kilder.';
+  String get customRowsSubtitle => 'AVANCERET: Konfigurer tilpassede rækker på hjemmeskærmen fra forskellige kilder.';
 
   @override
   String get mediaTypeBadgesTitle => 'Medietype-badges';
 
   @override
-  String get mediaTypeBadgesSubtitle =>
-      'Vis FILM / SERIE-mærker på eksterne kort i startskærmens rækker';
+  String get mediaTypeBadgesSubtitle => 'Vis FILM / SERIE-mærker på eksterne kort i startskærmens rækker';
 
   @override
   String get refreshCustomRowsTitle => 'Opdater tilpassede rækker';
 
   @override
-  String get refreshCustomRowsSubtitle =>
-      'Gennemtving en fuld opdatering af cacherne til de tilpassede rækker.';
+  String get refreshCustomRowsSubtitle => 'Gennemtving en fuld opdatering af cacherne til de tilpassede rækker.';
 
   @override
   String get refreshCustomRowsProgressTitle => 'Opdaterer tilpassede rækker';
 
   @override
-  String get refreshCustomRowsProgressBody =>
-      'Opdaterer dine tilpassede rækker og deres cacher...';
+  String get refreshCustomRowsProgressBody => 'Opdaterer dine tilpassede rækker og deres cacher...';
 
   @override
   String get refreshCustomRowsDone => 'Dine tilpassede rækker er opdateret.';
@@ -20554,12 +19348,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get displayRewatchRow => 'Vis rækken »Se igen«';
 
   @override
-  String get displayRewatchRowSubtitle =>
-      'Vis rækken Se igen i Hjem-sektioner.';
+  String get displayRewatchRowSubtitle => 'Vis rækken Se igen i Hjem-sektioner.';
 
   @override
-  String get rewatchSortDescription =>
-      'Vælg sorteringsmetode for færdigsete elementer';
+  String get rewatchSortDescription => 'Vælg sorteringsmetode for færdigsete elementer';
 
   @override
   String get rewatchSortRecentlyWatched => 'Senest set';
@@ -20577,15 +19369,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get rewatchIncludeShows => 'Medtag serier';
 
   @override
-  String get rewatchIncludeShowsSubtitle =>
-      'Vis sete tv-serier i rækken Se igen';
+  String get rewatchIncludeShowsSubtitle => 'Vis sete tv-serier i rækken Se igen';
 
   @override
   String get rewatchIncludeCollections => 'Medtag samlinger';
 
   @override
-  String get rewatchIncludeCollectionsSubtitle =>
-      'Vis sete samlinger i rækken Se igen';
+  String get rewatchIncludeCollectionsSubtitle => 'Vis sete samlinger i rækken Se igen';
 
   @override
   String get homeRowKindCollections => 'Samlingsrække';
@@ -20605,22 +19395,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get homeRowKindAudio => 'Lydrække';
 
   @override
-  String get stillWatchingPromptDescription =>
-      'Spørg, om du vil fortsætte med at se, efter X afsnit i træk.';
+  String get stillWatchingPromptDescription => 'Spørg, om du vil fortsætte med at se, efter X afsnit i træk.';
 
   @override
   String get audioRedetectTitle => 'Registrer igen & brug anbefalede';
 
   @override
-  String get audioRedetectSubtitle =>
-      'Kør lydregistrering igen, og nulstil til de anbefalede indstillinger.';
+  String get audioRedetectSubtitle => 'Kør lydregistrering igen, og nulstil til de anbefalede indstillinger.';
 
   @override
   String get detailScreenStyleAmber => 'Amber';
 
   @override
-  String get setupDetailAmberHint =>
-      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+  String get setupDetailAmberHint => 'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
 
   @override
   String get themeAmber => 'Amber';
@@ -20664,8 +19451,7 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get exploreSearchEverything =>
-      'Search everything, with people and episodes';
+  String get exploreSearchEverything => 'Search everything, with people and episodes';
 
   @override
   String get playerCaptionSleep => 'Sleep';
@@ -20711,12 +19497,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get playerTroubleGeneric => 'The player couldn\'t open this file.';
 
   @override
-  String get playerTroubleNothingCame =>
-      'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
+  String get playerTroubleNothingCame => 'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
 
   @override
-  String get playerTroubleServerRefused =>
-      'The server wouldn\'t send this file.';
+  String get playerTroubleServerRefused => 'The server wouldn\'t send this file.';
 
   @override
   String playerTroubleLower(String rate) {
@@ -20777,8 +19561,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get artworkForEveryone => 'Use for everyone';
 
   @override
-  String get artworkForEveryoneNote =>
-      'This replaces the picture on the server for everyone who uses it.';
+  String get artworkForEveryoneNote => 'This replaces the picture on the server for everyone who uses it.';
 
   @override
   String get artworkShared => 'The picture is on the server now';
@@ -20878,8 +19661,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get calendarCaughtUp => 'You haven\'t missed a thing';
 
   @override
-  String get calendarFollowNothing =>
-      'Shows you watch or add to your list turn up here with the dates of their next episodes';
+  String get calendarFollowNothing => 'Shows you watch or add to your list turn up here with the dates of their next episodes';
 
   @override
   String get calendarFindShow => 'Find a title';
@@ -20974,8 +19756,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get arabicTitles => 'Arabic titles, posters and logos';
 
   @override
-  String get arabicTitlesNote =>
-      'Shows the Arabic ones a movie or show has. Library names stay as they are.';
+  String get arabicTitlesNote => 'Shows the Arabic ones a movie or show has. Library names stay as they are.';
 
   @override
   String get orbitTitle => 'Orbit';
@@ -21038,8 +19819,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get showDownloadProgress => 'Show download progress';
 
   @override
-  String get showDownloadProgressSubtitle =>
-      'A small pill above the tabs while something downloads';
+  String get showDownloadProgressSubtitle => 'A small pill above the tabs while something downloads';
 
   @override
   String get hideDownloadProgress => 'Hide until the next download';
@@ -21054,15 +19834,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get downloadKeepOpenTitle => 'Download in progress';
 
   @override
-  String get downloadKeepOpenBody =>
-      'Stay in the app for a faster download. Closing it stops the download.';
+  String get downloadKeepOpenBody => 'Stay in the app for a faster download. Closing it stops the download.';
 
   @override
   String get downloadStoppedTitle => 'Download stopped';
 
   @override
-  String get downloadStoppedBody =>
-      'The download stopped because the app was closed';
+  String get downloadStoppedBody => 'The download stopped because the app was closed';
 
   @override
   String get waitGamesPlay => 'Play while it downloads';
@@ -21118,12 +19896,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get searchRecent => 'Recent searches';
 
   @override
-  String get artworkNoSources =>
-      'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
+  String get artworkNoSources => 'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
 
   @override
-  String get artworkNoOthers =>
-      'The sources have no other pictures for this title';
+  String get artworkNoOthers => 'The sources have no other pictures for this title';
 
   @override
   String get viewerNameTitle => 'What should we call you?';
@@ -21229,4 +20005,64 @@ class AppLocalizationsDa extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get arabicArtCheck => 'Check Arabic posters';
+
+  @override
+  String get arabicArtCheckNote => 'Asks your server about a few titles and shows what it answered.';
+
+  @override
+  String get arabicArtCheckStart => 'Start';
+
+  @override
+  String get arabicArtCheckAgain => 'Check again';
+
+  @override
+  String get arabicArtCheckCopy => 'Copy the result';
+
+  @override
+  String get arabicArtCheckCopied => 'Result copied';
+
+  @override
+  String arabicArtCheckProgress(int done, int total) {
+    return '$done of $total';
+  }
+
+  @override
+  String get arabicArtCheckContents => 'The copied result has the names of the titles below. It has no server address and no account name.';
+
+  @override
+  String get arabicArtCheckOff => 'Arabic titles and posters are turned off in Appearance.';
+
+  @override
+  String arabicArtCheckWorking(int count, int total) {
+    return 'Your server has Arabic posters for $count of $total titles, and they can be shown.';
+  }
+
+  @override
+  String get arabicArtCheckBlocked => 'Your server has Arabic posters, but this device couldn\'t load the picture. The network may be blocking its source.';
+
+  @override
+  String get arabicArtCheckNone => 'The picture sources answered, but had no Arabic poster for these titles.';
+
+  @override
+  String get arabicArtCheckNoPictures => 'Your server found no pictures at all. It may not be able to reach its picture sources, or they\'re turned off for the library.';
+
+  @override
+  String get arabicArtCheckRefused => 'Your server doesn\'t let this account look for pictures.';
+
+  @override
+  String get arabicArtCheckUnreachable => 'Your server didn\'t answer.';
+
+  @override
+  String get arabicArtCheckNoTitles => 'There are no movies or shows to check.';
+
+  @override
+  String arabicArtCheckLine(int arabic, int total) {
+    return 'Arabic $arabic of $total';
+  }
+
+  @override
+  String get arabicArtCheckLineFailed => 'No answer';
 }

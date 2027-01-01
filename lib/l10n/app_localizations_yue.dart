@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -290,8 +289,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get secureStorageUnavailable => '安全儲存不可用';
 
   @override
-  String get secureStorageUnavailableMessage =>
-      'BooPlayer 無法存取您的系統金鑰環。登入可以繼續，但在密鑰環解鎖之前，安全令牌儲存可能不可用。';
+  String get secureStorageUnavailableMessage => 'BooPlayer 無法存取您的系統金鑰環。登入可以繼續，但在密鑰環解鎖之前，安全令牌儲存可能不可用。';
 
   @override
   String get ok => '好的';
@@ -303,8 +301,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get detailScreenStyle => '詳細資料頁樣式';
 
   @override
-  String get detailScreenStyleSubtitle =>
-      '「經典」係 BooPlayer 原本嘅置中版面。「現代」係自適應嘅電影感版面。';
+  String get detailScreenStyleSubtitle => '「經典」係 BooPlayer 原本嘅置中版面。「現代」係自適應嘅電影感版面。';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -578,8 +575,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get recommendationSystem => '推薦系統';
 
   @override
-  String get recommendationSystemSubtitle =>
-      '用 BooPlayer Recommends 嘅本機媒體庫演算法，或者網上 TMDb 嘅相似度指標。注意：網上推薦需要整合 Seerr。';
+  String get recommendationSystemSubtitle => '用 BooPlayer Recommends 嘅本機媒體庫演算法，或者網上 TMDb 嘅相似度指標。注意：網上推薦需要整合 Seerr。';
 
   @override
   String get recommendationSystemMoonfin => 'BooPlayer 推介';
@@ -597,15 +593,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get recommendationsApplyParentalRatingCap => '套用家長分級上限';
 
   @override
-  String get recommendationsApplyParentalRatingCapSubtitle =>
-      '根據目標媒體嘅家長分級嚟限制 BooPlayer Recommends 嘅建議';
+  String get recommendationsApplyParentalRatingCapSubtitle => '根據目標媒體嘅家長分級嚟限制 BooPlayer Recommends 嘅建議';
 
   @override
   String get interfaceStyle => '介面風格';
 
   @override
-  String get interfaceStyleSubtitle =>
-      '「自動」會配合你部裝置。揀「Apple」或者「Material」就可以指定外觀。';
+  String get interfaceStyleSubtitle => '「自動」會配合你部裝置。揀「Apple」或者「Material」就可以指定外觀。';
 
   @override
   String get appIcon => '應用程式圖示';
@@ -692,8 +686,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get oledModeVivid => '鮮豔';
 
   @override
-  String get glassQualitySubtitle =>
-      '「自動」會為呢部裝置揀最啱嘅玻璃效果。「完整」會強制用真實模糊；「精簡」用輕量玻璃，慳返 GPU 電力。';
+  String get glassQualitySubtitle => '「自動」會為呢部裝置揀最啱嘅玻璃效果。「完整」會強制用真實模糊；「精簡」用輕量玻璃，慳返 GPU 電力。';
 
   @override
   String get glassQualityAuto => '自動';
@@ -708,8 +701,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get performanceMode => '效能';
 
   @override
-  String get performanceModeSubtitle =>
-      '「自動」會評估此裝置，並在記憶體較少時降低負載，減少記憶體中保留的圖片，同時將預告片維持為靜態圖片。下次啟動時完全生效。';
+  String get performanceModeSubtitle => '「自動」會評估此裝置，並在記憶體較少時降低負載，減少記憶體中保留的圖片，同時將預告片維持為靜態圖片。下次啟動時完全生效。';
 
   @override
   String get performanceModeAuto => '自動';
@@ -724,8 +716,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get rendererMode => '渲染器';
 
   @override
-  String get rendererModeSubtitle =>
-      '「自動」會在能流暢執行的電視盒上使用 Impeller，其餘裝置則使用 Skia。若動畫或影片顯示異常，請改選 Skia。下次啟動時生效。';
+  String get rendererModeSubtitle => '「自動」會在能流暢執行的電視盒上使用 Impeller，其餘裝置則使用 Skia。若動畫或影片顯示異常，請改選 Skia。下次啟動時生效。';
 
   @override
   String get rendererModeAuto => '自動';
@@ -737,8 +728,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get trailerPreviewHeldBack => '此裝置的效能設為「精簡」，因此已關閉';
 
   @override
-  String get settingsAppearanceThemeSubtitle =>
-      '套用完全自訂的佈景主題，並在 Apple 或 Material 風格的介面之間切換。';
+  String get settingsAppearanceThemeSubtitle => '套用完全自訂的佈景主題，並在 Apple 或 Material 風格的介面之間切換。';
 
   @override
   String get customThemeTitle => '自訂主題';
@@ -750,8 +740,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get keyboardStyle => '鍵盤樣式';
 
   @override
-  String get keyboardStyleDescription =>
-      '「原生」使用電視本身嘅鍵盤。「經典」係原有嘅 Moonfin 鍵盤。「玻璃」採用磨砂面板同較大按鍵。「停駐」會填滿畫面底部，並喺按鍵上方顯示你輸入嘅內容。';
+  String get keyboardStyleDescription => '「原生」使用電視本身嘅鍵盤。「經典」係原有嘅 Moonfin 鍵盤。「玻璃」採用磨砂面板同較大按鍵。「停駐」會填滿畫面底部，並喺按鍵上方顯示你輸入嘅內容。';
 
   @override
   String get keyboardStyleNative => '原生';
@@ -1828,8 +1817,7 @@ class AppLocalizationsYue extends AppLocalizations {
   }
 
   @override
-  String get subtitleDownloadedPending =>
-      '字幕已下載。當 Jellyfin 刷新項目時，可能需要一些時間才會出現。';
+  String get subtitleDownloadedPending => '字幕已下載。當 Jellyfin 刷新項目時，可能需要一些時間才會出現。';
 
   @override
   String noRemoteSubtitlesFound(String language) {
@@ -2510,8 +2498,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get videoRenderer => '影片渲染器';
 
   @override
-  String get videoRendererDescription =>
-      '原生視窗可提供最流暢的動態畫面，並將 HDR 訊號原封不動傳送至顯示器。如影片播放異常，請嘗試其他選項。';
+  String get videoRendererDescription => '原生視窗可提供最流暢的動態畫面，並將 HDR 訊號原封不動傳送至顯示器。如影片播放異常，請嘗試其他選項。';
 
   @override
   String get videoRendererNativeWindow => '原生視窗（建議）';
@@ -2554,8 +2541,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get bookReadingUnavailableTitle => 'Apple TV 唔支援閱讀書籍';
 
   @override
-  String get bookReadingUnavailableMessage =>
-      '用手機、平板或電腦嘅 BooPlayer 開啟就可以閱讀。有聲書依然可以喺呢度播放。';
+  String get bookReadingUnavailableMessage => '用手機、平板或電腦嘅 BooPlayer 開啟就可以閱讀。有聲書依然可以喺呢度播放。';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -2689,8 +2675,7 @@ class AppLocalizationsYue extends AppLocalizations {
   }
 
   @override
-  String get reloadReaderPlatformHint =>
-      '切換到支援的平台目標（Android、iOS、macOS）後使用 Reload Reader。';
+  String get reloadReaderPlatformHint => '切換到支援的平台目標（Android、iOS、macOS）後使用 Reload Reader。';
 
   @override
   String get openExternally => '對外開放';
@@ -2807,8 +2792,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get seriesRecordingNotRecordedEpisodes => '尚未錄影的集數';
 
   @override
-  String get seriesRecordingNotRecordedEpisodesDescription =>
-      '跳過媒體庫中已有的集數，每集只錄影一次';
+  String get seriesRecordingNotRecordedEpisodesDescription => '跳過媒體庫中已有的集數，每集只錄影一次';
 
   @override
   String get seriesRecordingNewEpisodesOnly => '僅限新集數';
@@ -3538,8 +3522,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get seasonalFollowerDescription => '節日裝飾（例如萬聖節的占卜指針）會跟隨你在主頁選擇的項目';
 
   @override
-  String get seasonalFollowerPointerDescription =>
-      '節日裝飾（例如萬聖節的通靈板指標）會在主頁取代滑鼠指標';
+  String get seasonalFollowerPointerDescription => '節日裝飾（例如萬聖節的通靈板指標）會在主頁取代滑鼠指標';
 
   @override
   String get seasonalRow => '季節內容列';
@@ -3678,8 +3661,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get cropBlackBars => '裁切黑邊';
 
   @override
-  String get settingsCropBlackBarsDescription =>
-      '開始播放後偵測影片內嵌的上下黑邊，將其裁切以填滿畫面。可透過播放器的縮放按鈕重新裁切。';
+  String get settingsCropBlackBarsDescription => '開始播放後偵測影片內嵌的上下黑邊，將其裁切以填滿畫面。可透過播放器的縮放按鈕重新裁切。';
 
   @override
   String get cropBlackBarsRecropInterval => '重新裁切間隔';
@@ -3760,8 +3742,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get trickplayPauseWhileScrubbing => '調整進度時暫停';
 
   @override
-  String get trickplayPauseWhileScrubbingSubtitle =>
-      '調整進度時會暫停播放，按播放鍵後繼續。關閉此選項即可保持播放並直接跳至新位置';
+  String get trickplayPauseWhileScrubbingSubtitle => '調整進度時會暫停播放，按播放鍵後繼續。關閉此選項即可保持播放並直接跳至新位置';
 
   @override
   String get showDescriptionOnPause => '顯示暫停說明';
@@ -3812,8 +3793,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get osdButtonsDescription => '選擇播放器顯示的按鈕';
 
   @override
-  String get osdButtonsSectionDescription =>
-      '播放控制列會一直顯示。以下項目可自由設定，每類裝置均會獨立儲存清單。';
+  String get osdButtonsSectionDescription => '播放控制列會一直顯示。以下項目可自由設定，每類裝置均會獨立儲存清單。';
 
   @override
   String get detailButtons => '操作按鈕';
@@ -3822,8 +3802,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get detailButtonsDescription => '選擇詳情畫面顯示的按鈕';
 
   @override
-  String get detailButtonsSectionDescription =>
-      '「播放」按鈕永遠排在首位，鎖定按鈕亦會一直顯示。其他項目可自由設定，每類裝置均會獨立儲存清單。';
+  String get detailButtonsSectionDescription => '「播放」按鈕永遠排在首位，鎖定按鈕亦會一直顯示。其他項目可自由設定，每類裝置均會獨立儲存清單。';
 
   @override
   String get actionButtonsOnScreen => '畫面上的操作按鈕數量';
@@ -3832,8 +3811,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get actionButtonsOnScreenDescription => '自訂收合至「更多操作」選單前所顯示的操作按鈕數量。';
 
   @override
-  String get actionButtonsOnScreenCappedDescription =>
-      'Stage 最多顯示 5 個按鈕，Quick Look 最多 6 個，Frost 則視乎螢幕大小顯示 5 或 6 個。其餘按鈕會收錄在「更多」中。';
+  String get actionButtonsOnScreenCappedDescription => 'Stage 最多顯示 5 個按鈕，Quick Look 最多 6 個，Frost 則視乎螢幕大小顯示 5 或 6 個。其餘按鈕會收錄在「更多」中。';
 
   @override
   String get actionButtonsOnScreenAuto => '自動（主題預設）';
@@ -3851,8 +3829,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get detailMetadataDescription => '選擇並重新排列詳情畫面顯示的中繼資料';
 
   @override
-  String get detailMetadataSectionDescription =>
-      '開啟或關閉中繼資料項目，並排列在詳細資料頁面的顯示順序。每類裝置均會獨立儲存清單。';
+  String get detailMetadataSectionDescription => '開啟或關閉中繼資料項目，並排列在詳細資料頁面的顯示順序。每類裝置均會獨立儲存清單。';
 
   @override
   String get detailMetadataYear => '發行年份';
@@ -3882,8 +3859,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get detailMetadataUpcomingEpisodeDate => '即將播出集數';
 
   @override
-  String get detailMetadataUpcomingEpisodeDateSubtitle =>
-      '透過 Sonarr 及 TMDB 顯示即將推出日期';
+  String get detailMetadataUpcomingEpisodeDateSubtitle => '透過 Sonarr 及 TMDB 顯示即將推出日期';
 
   @override
   String get detailSections => '區塊';
@@ -3892,8 +3868,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get detailSectionsDescription => '選擇要顯示的詳情畫面區塊';
 
   @override
-  String get detailSectionsScreenDescription =>
-      '呢度只列出目前詳情頁樣式支援顯示嘅區塊。隱藏其中一項，所有包含該區塊嘅樣式都會一齊隱藏。';
+  String get detailSectionsScreenDescription => '呢度只列出目前詳情頁樣式支援顯示嘅區塊。隱藏其中一項，所有包含該區塊嘅樣式都會一齊隱藏。';
 
   @override
   String get detailSectionGroupHeader => '標題區';
@@ -4013,8 +3988,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get detailSectionPersonLinksSubtitle => 'IMDb、TMDB 及社交媒體';
 
   @override
-  String get detailSectionMinimalistFallbackSubtitle =>
-      '在 Minimalist 交由 Spotlight 顯示的頁面上顯示';
+  String get detailSectionMinimalistFallbackSubtitle => '在 Minimalist 交由 Spotlight 顯示的頁面上顯示';
 
   @override
   String get detailSectionGuestAppearances => '客串演出';
@@ -4118,8 +4092,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get moveDown => '下移';
 
   @override
-  String get buttonOrderHint =>
-      '使用方向鍵變更順序。使用遙控器時，左右鍵可移動反白顯示的按鈕。關閉某個按鈕會將其移至其餘項目下方。';
+  String get buttonOrderHint => '使用方向鍵變更順序。使用遙控器時，左右鍵可移動反白顯示的按鈕。關閉某個按鈕會將其移至其餘項目下方。';
 
   @override
   String get buttonShownInSyncPlayGroup => '僅在參與同步觀看派對時顯示';
@@ -4227,8 +4200,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsAudioFallbackCodec => '備用音訊編解碼器';
 
   @override
-  String get settingsAudioFallbackCodecDescription =>
-      '揀當來源串流冇辦法直接播放或者直通嗰陣，多聲道音訊要轉碼成咩格式。';
+  String get settingsAudioFallbackCodecDescription => '揀當來源串流冇辦法直接播放或者直通嗰陣，多聲道音訊要轉碼成咩格式。';
 
   @override
   String get transcodeAudioCodecs => '轉碼音訊編解碼器';
@@ -4261,8 +4233,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsMaxAudioChannels => '最大音訊聲道數';
 
   @override
-  String get settingsMaxAudioChannelsDescription =>
-      '設定你音響系統嘅最大聲道數。超過呢個上限嘅多聲道串流會縮混或者轉碼。';
+  String get settingsMaxAudioChannelsDescription => '設定你音響系統嘅最大聲道數。超過呢個上限嘅多聲道串流會縮混或者轉碼。';
 
   @override
   String get settingsMaxAudioChannelsAuto => '自動偵測\n（硬件預設）';
@@ -4298,8 +4269,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsAudioCodecPassthrough => '編解碼器直通';
 
   @override
-  String get settingsAudioCodecPassthroughDescription =>
-      '淨係啟用你部 AVR 或者 HDMI 接收裝置支援嘅格式。';
+  String get settingsAudioCodecPassthroughDescription => '淨係啟用你部 AVR 或者 HDMI 接收裝置支援嘅格式。';
 
   @override
   String get settingsAudioEac3Passthrough => 'EAC3 直通';
@@ -4320,15 +4290,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsAudioDelayDecoded => '音訊延遲（解碼）';
 
   @override
-  String get settingsAudioDelayDecodedDescription =>
-      '當此裝置解碼音訊時，套用至所有影片。負值會令聲音提早播放。';
+  String get settingsAudioDelayDecodedDescription => '當此裝置解碼音訊時，套用至所有影片。負值會令聲音提早播放。';
 
   @override
   String get settingsAudioDelayPassthrough => '音訊延遲（直通輸出）';
 
   @override
-  String get settingsAudioDelayPassthroughDescription =>
-      '當音訊直通輸出至電視或擴音機時，套用至所有影片。負值會令聲音提早播放。';
+  String get settingsAudioDelayPassthroughDescription => '當音訊直通輸出至電視或擴音機時，套用至所有影片。負值會令聲音提早播放。';
 
   @override
   String get settingsAudioPassthroughModeDisabled => '已停用（一律在此裝置上解碼）';
@@ -4340,19 +4308,16 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsAudioPassthroughModeManual => '手動（於下方選擇格式）';
 
   @override
-  String get settingsAudioPassthroughSystemNote =>
-      '你的 Apple 裝置會自行決定哪些音訊原封不動傳送至擴音機。DTS 及 TrueHD 永遠會先在裝置上解碼。';
+  String get settingsAudioPassthroughSystemNote => '你的 Apple 裝置會自行決定哪些音訊原封不動傳送至擴音機。DTS 及 TrueHD 永遠會先在裝置上解碼。';
 
   @override
   String get settingsAudioPassthroughOutput => '直通輸出';
 
   @override
-  String get settingsAudioPassthroughOutputDescription =>
-      '決定由邊個為 HDMI 連線封裝位元流。如果呢部裝置嘅直通輸出冇聲或者異常，可以試下用應用程式封裝器。';
+  String get settingsAudioPassthroughOutputDescription => '決定由邊個為 HDMI 連線封裝位元流。如果呢部裝置嘅直通輸出冇聲或者異常，可以試下用應用程式封裝器。';
 
   @override
-  String get settingsAudioPassthroughOutputPlatform =>
-      '自動，系統封裝器（AudioTrack RAW）';
+  String get settingsAudioPassthroughOutputPlatform => '自動，系統封裝器（AudioTrack RAW）';
 
   @override
   String get settingsAudioPassthroughOutputIec => '應用程式封裝器（AudioTrack IEC）';
@@ -4367,37 +4332,31 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsAudioPassthroughOutputIecTrueHdLabel => '應用程式（只限 TrueHD）';
 
   @override
-  String get settingsAudioPassthroughOutputPlatformHint =>
-      '適用於大部分電視同擴音機。建議先用呢個。';
+  String get settingsAudioPassthroughOutputPlatformHint => '適用於大部分電視同擴音機。建議先用呢個。';
 
   @override
-  String get settingsAudioPassthroughOutputIecHint =>
-      '如果揀咗「自動」之後直通輸出冇聲或者異常，可以試下呢個。';
+  String get settingsAudioPassthroughOutputIecHint => '如果揀咗「自動」之後直通輸出冇聲或者異常，可以試下呢個。';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdHint =>
-      '如果揀咗「自動」播 TrueHD 冇 Atmos，但用應用程式封裝器又播唔到其他格式，可以試下呢個。';
+  String get settingsAudioPassthroughOutputIecTrueHdHint => '如果揀咗「自動」播 TrueHD 冇 Atmos，但用應用程式封裝器又播唔到其他格式，可以試下呢個。';
 
   @override
   String get settingsAudioPassthroughFallback => '無聲時解碼直通輸出';
 
   @override
-  String get settingsAudioPassthroughFallbackDescription =>
-      '如果輸出裝置播唔到直通音軌而冇聲，就改為喺呢部裝置上解碼。';
+  String get settingsAudioPassthroughFallbackDescription => '如果輸出裝置播唔到直通音軌而冇聲，就改為喺呢部裝置上解碼。';
 
   @override
   String get settingsDownmixToStereoDescription => '將所有解碼後的音訊縮混至雙聲道。';
 
   @override
-  String get settingsAudioEac3IncludesAtmos =>
-      '以位元流輸出 E-AC-3，包括 Dolby Atmos（JOC）。';
+  String get settingsAudioEac3IncludesAtmos => '以位元流輸出 E-AC-3，包括 Dolby Atmos（JOC）。';
 
   @override
   String get settingsAudioDtsHdIncludesDtsX => '以位元流輸出 DTS-HD，包括 DTS:X。';
 
   @override
-  String get settingsAudioTrueHdIncludesAtmos =>
-      '以位元流輸出 TrueHD，包括 Dolby Atmos。';
+  String get settingsAudioTrueHdIncludesAtmos => '以位元流輸出 TrueHD，包括 Dolby Atmos。';
 
   @override
   String get settingsAudioTrueHdPassthrough => 'TrueHD 直通';
@@ -4544,8 +4503,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get pathToMpvConf => '/path/to/mpv.conf';
 
   @override
-  String get subtitleStyleDescription =>
-      '樣式設定（大小、顏色、偏移）適用於基於文字的字幕（SRT、VTT、TTML）。除非關閉“ASS/SSA Direct Play”，否則 ASS/SSA 字幕將使用自己的嵌入樣式。點陣圖字幕（PGS、DVB、VobSub）無法重新設計樣式。';
+  String get subtitleStyleDescription => '樣式設定（大小、顏色、偏移）適用於基於文字的字幕（SRT、VTT、TTML）。除非關閉“ASS/SSA Direct Play”，否則 ASS/SSA 字幕將使用自己的嵌入樣式。點陣圖字幕（PGS、DVB、VobSub）無法重新設計樣式。';
 
   @override
   String get defaultSubtitleLanguage => '預設字幕語言';
@@ -4554,15 +4512,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get subtitleDownloadLanguages => '字幕下載語言';
 
   @override
-  String get subtitleDownloadLanguagesDescription =>
-      '下載字幕時搜尋嘅語言，最多 5 種。「自動」會根據你嘅預設字幕語言或影片內容揀 1 種語言嚟搜尋。';
+  String get subtitleDownloadLanguagesDescription => '下載字幕時搜尋嘅語言，最多 5 種。「自動」會根據你嘅預設字幕語言或影片內容揀 1 種語言嚟搜尋。';
 
   @override
   String get preferredSecondarySubtitleLanguage => '偏好次要字幕語言';
 
   @override
-  String get secondarySubtitlesEnabledSubtitle =>
-      '同時顯示第二條字幕軌。啟用後，字幕選單會先詢問要設定主要還是次要字幕軌';
+  String get secondarySubtitlesEnabledSubtitle => '同時顯示第二條字幕軌。啟用後，字幕選單會先詢問要設定主要還是次要字幕軌';
 
   @override
   String get defaultToNoSubtitles => '預設為無字幕';
@@ -4626,8 +4582,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get subtitleModeForced => '強制';
 
   @override
-  String get subtitleModeFlaggedDescription =>
-      '播放喺媒體檔案中繼資料入面標示為「default」或者「forced」嘅字幕軌。';
+  String get subtitleModeFlaggedDescription => '播放喺媒體檔案中繼資料入面標示為「default」或者「forced」嘅字幕軌。';
 
   @override
   String get subtitleModeAlwaysDescription => '每次開始播片都自動載入同顯示字幕。';
@@ -4745,8 +4700,7 @@ class AppLocalizationsYue extends AppLocalizations {
   }
 
   @override
-  String get resetGlobalProfileDescription =>
-      '呢個操作會從伺服器刪除所有已儲存嘅個人檔案，並將呢部裝置上所有已同步嘅設定還原為預設值。';
+  String get resetGlobalProfileDescription => '呢個操作會從伺服器刪除所有已儲存嘅個人檔案，並將呢部裝置上所有已同步嘅設定還原為預設值。';
 
   @override
   String profileReset(String profile) {
@@ -4757,8 +4711,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get resetRatingsTitle => '重設評分？';
 
   @override
-  String get resetRatingsDescription =>
-      '呢個操作會將所有評分設定還原為預設值，包括顯示邊啲評分來源同佢哋嘅顯示順序。';
+  String get resetRatingsDescription => '呢個操作會將所有評分設定還原為預設值，包括顯示邊啲評分來源同佢哋嘅顯示順序。';
 
   @override
   String get ratingsReset => '已將評分設定重設為預設值。';
@@ -4823,8 +4776,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get sdCard => 'SD 卡';
 
   @override
-  String get downloadLocationLimitedByAndroid =>
-      'Android 淨係容許 BooPlayer 寫入自己嘅資料夾，而且呢部裝置冇可移除儲存空間。開啟上方嘅「儲存到下載資料夾」，即可將下載內容放喺其他應用程式存取到嘅位置。';
+  String get downloadLocationLimitedByAndroid => 'Android 淨係容許 BooPlayer 寫入自己嘅資料夾，而且呢部裝置冇可移除儲存空間。開啟上方嘅「儲存到下載資料夾」，即可將下載內容放喺其他應用程式存取到嘅位置。';
 
   @override
   String get saveToDownloadsFolder => '儲存到下載資料夾';
@@ -4845,8 +4797,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get changeDownloadLocation => '更改下載位置';
 
   @override
-  String get changeDownloadLocationDescription =>
-      '新下載的內容將會儲存到所選資料夾中。現有下載將保留在目前位置，並且可以透過儲存設定進行管理。';
+  String get changeDownloadLocationDescription => '新下載的內容將會儲存到所選資料夾中。現有下載將保留在目前位置，並且可以透過儲存設定進行管理。';
 
   @override
   String get confirm => '確認';
@@ -4858,8 +4809,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get saveToDownloadsFolderQuestion => '儲存到下載資料夾嗎？';
 
   @override
-  String get saveToDownloadsFolderDescription =>
-      '下載的媒體將會儲存到您裝置上的 Downloads/Moonfin 中。這些檔案將對其他應用程式可見，例如您的圖庫或音樂播放器。\n\n現有下載將保留在目前位置。';
+  String get saveToDownloadsFolderDescription => '下載的媒體將會儲存到您裝置上的 Downloads/Moonfin 中。這些檔案將對其他應用程式可見，例如您的圖庫或音樂播放器。\n\n現有下載將保留在目前位置。';
 
   @override
   String get transcodingTimeRemainingUnavailable => '轉碼中：無法計算剩餘時間';
@@ -4904,8 +4854,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get showLibrariesIndividually => '獨立顯示各媒體庫';
 
   @override
-  String get showLibrariesIndividuallySubtitle =>
-      '在導覽列將每個媒體庫顯示為獨立按鈕，而非放在「媒體庫」選單內';
+  String get showLibrariesIndividuallySubtitle => '在導覽列將每個媒體庫顯示為獨立按鈕，而非放在「媒體庫」選單內';
 
   @override
   String get navbarAlwaysExpanded => '永遠展開導覽列標籤';
@@ -4986,8 +4935,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get mergeLibrariesByType => '合併電影及劇集媒體庫';
 
   @override
-  String get mergeLibrariesByTypeDescription =>
-      '開啟多伺服器媒體庫後，所有伺服器會合併顯示一個「電影」媒體庫同一個「劇集」媒體庫。多部伺服器都有嘅作品只會列出一次。';
+  String get mergeLibrariesByTypeDescription => '開啟多伺服器媒體庫後，所有伺服器會合併顯示一個「電影」媒體庫同一個「劇集」媒體庫。多部伺服器都有嘅作品只會列出一次。';
 
   @override
   String mergedServerCount(int count) {
@@ -5017,8 +4965,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get mergeRecentRowsByType => '按類型合併最近項目列';
 
   @override
-  String get mergeRecentRowsByTypeDescription =>
-      '在主頁的「最近新增」及「最近推出」列中，合併相同類型的獨立媒體庫。';
+  String get mergeRecentRowsByTypeDescription => '在主頁的「最近新增」及「最近推出」列中，合併相同類型的獨立媒體庫。';
 
   @override
   String get libraryView => '媒體庫檢視';
@@ -5027,12 +4974,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get libraryStyle => '影片媒體庫樣式';
 
   @override
-  String get libraryStyleDescription =>
-      '「經典」係原本附帶圖示按鈕嘅頂欄。「現代」會將搜尋同附帶標籤嘅排序、分組及篩選按鈕放喺同一列。「停靠」會將控制項同字母索引移到側邊面板。';
+  String get libraryStyleDescription => '「經典」係原本附帶圖示按鈕嘅頂欄。「現代」會將搜尋同附帶標籤嘅排序、分組及篩選按鈕放喺同一列。「停靠」會將控制項同字母索引移到側邊面板。';
 
   @override
-  String get libraryStyleDescriptionPhone =>
-      '「經典」係原本附帶圖示按鈕嘅頂欄。「現代」會喺搜尋列下方加入附帶文字標籤嘅排序、分組及篩選選項。「停靠」會將控制項放喺螢幕底部嘅工具列。';
+  String get libraryStyleDescriptionPhone => '「經典」係原本附帶圖示按鈕嘅頂欄。「現代」會喺搜尋列下方加入附帶文字標籤嘅排序、分組及篩選選項。「停靠」會將控制項放喺螢幕底部嘅工具列。';
 
   @override
   String get libraryStyleClassic => '經典';
@@ -5047,8 +4992,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get bookLibraryStyle => '書籍媒體庫樣式';
 
   @override
-  String get bookLibraryStyleDescription =>
-      '「經典」是在精選作品下方的原有書架。「閱覽室」會以大卡片重點顯示你正在閱讀的書籍。「書店」則會以格狀檢視瀏覽整個媒體庫。';
+  String get bookLibraryStyleDescription => '「經典」是在精選作品下方的原有書架。「閱覽室」會以大卡片重點顯示你正在閱讀的書籍。「書店」則會以格狀檢視瀏覽整個媒體庫。';
 
   @override
   String get bookLibraryStyleClassic => '經典';
@@ -5063,8 +5007,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get musicLibraryStyle => '音樂媒體庫樣式';
 
   @override
-  String get musicLibraryStyleDescription =>
-      '「經典」是在「繼續收聽」卡片下方的原有列。「快速存取」會以你最近的專輯及播放清單格狀檢視作為開頭。「沉浸式」則會以你正在聆聽的專輯為焦點。';
+  String get musicLibraryStyleDescription => '「經典」是在「繼續收聽」卡片下方的原有列。「快速存取」會以你最近的專輯及播放清單格狀檢視作為開頭。「沉浸式」則會以你正在聆聽的專輯為焦點。';
 
   @override
   String get musicLibraryStyleClassic => '經典';
@@ -5136,15 +5079,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get groupItemsIntoCollectionsDialogTitle => '媒體庫分組須知';
 
   @override
-  String get groupItemsIntoCollectionsDialogMessage =>
-      '想用呢個設定，請確認喺你部 Jellyfin 或者 Emby 伺服器嘅媒體庫「顯示」設定入面，已經啟用咗「Group movies into collections」同／或者「Group shows into collections」。';
+  String get groupItemsIntoCollectionsDialogMessage => '想用呢個設定，請確認喺你部 Jellyfin 或者 Emby 伺服器嘅媒體庫「顯示」設定入面，已經啟用咗「Group movies into collections」同／或者「Group shows into collections」。';
 
   @override
   String get libraryVisibility => '圖書館可見性';
 
   @override
-  String get libraryVisibilityDescription =>
-      '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
+  String get libraryVisibilityDescription => '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
 
   @override
   String get showInNavigation => '在導航中顯示';
@@ -5159,8 +5100,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get libraryOrderSubtitle => '選擇媒體庫的排列順序';
 
   @override
-  String get libraryOrderDescription =>
-      '你的媒體庫會在「我的媒體」、「最近新增」橫列及導覽列中按此順序顯示。排序會儲存至你的伺服器帳戶，因此你登入的其他應用程式亦會使用同一順序。';
+  String get libraryOrderDescription => '你的媒體庫會在「我的媒體」、「最近新增」橫列及導覽列中按此順序顯示。排序會儲存至你的伺服器帳戶，因此你登入的其他應用程式亦會使用同一順序。';
 
   @override
   String get libraryOrderTvHint => '按左鍵或右鍵移動選取嘅媒體庫。';
@@ -5309,15 +5249,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get mediaBarNewMovieDays => '新電影期限';
 
   @override
-  String get mediaBarNewMovieDaysDescription =>
-      '電影推出後保持「新電影」標記嘅時間。院線電影通常要上映後一段時間先會喺伺服器上架，所以建議設得比新集數長啲。';
+  String get mediaBarNewMovieDaysDescription => '電影推出後保持「新電影」標記嘅時間。院線電影通常要上映後一段時間先會喺伺服器上架，所以建議設得比新集數長啲。';
 
   @override
   String get mediaBarNewMovieDetail => '顯示標語';
 
   @override
-  String get mediaBarNewMovieDetailDescription =>
-      '喺「新電影」下方顯示電影嘅標語。如果冇標語，就只會顯示「新電影」標籤。';
+  String get mediaBarNewMovieDetailDescription => '喺「新電影」下方顯示電影嘅標語。如果冇標語，就只會顯示「新電影」標籤。';
 
   @override
   String get mediaBarFollowedFirst => '追蹤中劇集優先';
@@ -5410,8 +5348,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get recentlyReleasedSeriesType => '最近推出劇集排序方式';
 
   @override
-  String get recentlyReleasedSeriesTypeDescription =>
-      '按劇集、最新一季或最新一集的播映日期排序主頁的「最近推出劇集」列';
+  String get recentlyReleasedSeriesTypeDescription => '按劇集、最新一季或最新一集的播映日期排序主頁的「最近推出劇集」列';
 
   @override
   String get myMedia => '我的媒體';
@@ -5459,8 +5396,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get continueWatchingDefaultAction => '預設動作';
 
   @override
-  String get continueWatchingDefaultActionDescription =>
-      '設定選擇「繼續觀看」或「即將播放」項目時嘅動作';
+  String get continueWatchingDefaultActionDescription => '設定選擇「繼續觀看」或「即將播放」項目時嘅動作';
 
   @override
   String get goToDetailsScreen => '前往詳情';
@@ -5602,19 +5538,16 @@ class AppLocalizationsYue extends AppLocalizations {
   String get screensaverDuringAudio => '播放音樂及有聲書時顯示';
 
   @override
-  String get screensaverDuringAudioDescription =>
-      '在播放音訊時容許啟動螢幕保護程式，避免封面圖長時間停留在螢幕上。';
+  String get screensaverDuringAudioDescription => '在播放音訊時容許啟動螢幕保護程式，避免封面圖長時間停留在螢幕上。';
 
   @override
   String get sleepAfterIdle => '多久後讓電視進入睡眠';
 
   @override
-  String get sleepAfterIdleDescriptionAndroid =>
-      '若超過此時間未有按鍵操作，便會關閉 Moonfin，讓電視內建的螢幕保護程式及睡眠計時器接手。暫停中的內容會先停止播放，以保留續播位置。';
+  String get sleepAfterIdleDescriptionAndroid => '若超過此時間未有按鍵操作，便會關閉 Moonfin，讓電視內建的螢幕保護程式及睡眠計時器接手。暫停中的內容會先停止播放，以保留續播位置。';
 
   @override
-  String get sleepAfterIdleDescriptionAppleTv =>
-      '超過呢段時間冇操作按鈕，畫面就會交返畀 Apple TV 本身嘅螢幕保護程式同睡眠設定。Moonfin 會保持開啟，你可以直接從上次位置繼續。';
+  String get sleepAfterIdleDescriptionAppleTv => '超過呢段時間冇操作按鈕，畫面就會交返畀 Apple TV 本身嘅螢幕保護程式同睡眠設定。Moonfin 會保持開啟，你可以直接從上次位置繼續。';
 
   @override
   String get maxAgeRating => '最大年齡等級';
@@ -5743,11 +5676,7 @@ class AppLocalizationsYue extends AppLocalizations {
   }
 
   @override
-  String watchingNowLiveSummaryToday(
-    String users,
-    String movies,
-    String shows,
-  ) {
+  String watchingNowLiveSummaryToday(String users, String movies, String shows) {
     return '$users 人今日睇過 · $movies 套電影 · $shows 套劇集';
   }
 
@@ -5906,15 +5835,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get showSeerrAvailabilityBadges => '顯示 Seerr 可用狀態徽章';
 
   @override
-  String get showSeerrAvailabilityBadgesDescription =>
-      '在應用程式各處的海報及各季顯示 Seerr 狀態';
+  String get showSeerrAvailabilityBadgesDescription => '在應用程式各處的海報及各季顯示 Seerr 狀態';
 
   @override
   String get seerrBadgeStyle => '徽章樣式';
 
   @override
-  String get seerrBadgeStyleDescription =>
-      '「徽章」會在海報角落顯示 Seerr 圓點。「橫幅」會在海報頂部橫向顯示狀態。';
+  String get seerrBadgeStyleDescription => '「徽章」會在海報角落顯示 Seerr 圓點。「橫幅」會在海報頂部橫向顯示狀態。';
 
   @override
   String get seerrBadgeStyleBadge => '徽章';
@@ -5956,6 +5883,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String seerrTestNotificationSentBody(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6002,8 +5930,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get notificationsNewEpisodes => '新集數';
 
   @override
-  String get notificationsNewEpisodesDescription =>
-      '電影會一律發送通知。「我觀看的劇集」包括已加入我的最愛或已開始觀看的劇集。';
+  String get notificationsNewEpisodesDescription => '電影會一律發送通知。「我觀看的劇集」包括已加入我的最愛或已開始觀看的劇集。';
 
   @override
   String get notificationsNewEpisodesAll => '所有劇集';
@@ -6039,6 +5966,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String notificationHistoryUnread(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6059,6 +5987,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String testNotificationSent(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6075,6 +6004,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String testNotificationRemoved(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6091,6 +6021,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String testNotificationUnreachable(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6142,12 +6073,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get discoverRows => 'Seerr 探索頁';
 
   @override
-  String get discoverRowsDescriptionPlugin =>
-      '揀要喺 Seerr 主頁顯示嘅列表。拖曳就可以重新排序。自訂順序會同 Moonbase 同步。';
+  String get discoverRowsDescriptionPlugin => '揀要喺 Seerr 主頁顯示嘅列表。拖曳就可以重新排序。自訂順序會同 Moonbase 同步。';
 
   @override
-  String get discoverRowsDescription =>
-      '揀要喺 Seerr 主頁顯示嘅列表。拖曳就可以重新排序。自訂順序會同 Moonbase 同步。';
+  String get discoverRowsDescription => '揀要喺 Seerr 主頁顯示嘅列表。拖曳就可以重新排序。自訂順序會同 Moonbase 同步。';
 
   @override
   String get enabled => '已啟用';
@@ -6497,8 +6426,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get seerrSeriesNoMatch => '搵唔到呢套劇集嘅配對項目，所以請求唔到。';
 
   @override
-  String get seerrSeriesMatchFailed =>
-      'Sonarr 搵唔到呢套劇集嘅配對項目，或者暫時連唔上 Sonarr。請再試一次，或者去 Seerr 查看呢套劇集。';
+  String get seerrSeriesMatchFailed => 'Sonarr 搵唔到呢套劇集嘅配對項目，或者暫時連唔上 Sonarr。請再試一次，或者去 Seerr 查看呢套劇集。';
 
   @override
   String get advancedOptions => '進階選項';
@@ -6666,8 +6594,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get issueReportPrivate => '只有你及管理員可以查看你的回報。';
 
   @override
-  String get issueReportSharedWithTracker =>
-      '在 Silo 中，只有你及管理員可以查看你的回報。回報亦會連同你的名稱，一併傳送至管理員使用的問題追蹤系統。';
+  String get issueReportSharedWithTracker => '在 Silo 中，只有你及管理員可以查看你的回報。回報亦會連同你的名稱，一併傳送至管理員使用的問題追蹤系統。';
 
   @override
   String get issueReported => '已回報問題';
@@ -6701,8 +6628,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get withdrawIssueConfirm => '撤回呢個問題？你嘅回報同留言都會被刪除。';
 
   @override
-  String get deleteSiloIssueConfirm =>
-      '刪除呢個問題？入面嘅所有回報同時間軸都會被刪除。問題追蹤系統入面嘅副本會保留。';
+  String get deleteSiloIssueConfirm => '刪除呢個問題？入面嘅所有回報同時間軸都會被刪除。問題追蹤系統入面嘅副本會保留。';
 
   @override
   String get issueReportDisabled => '呢個伺服器已停用問題回報功能。';
@@ -7018,12 +6944,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminExitTooltip => '退出管理';
 
   @override
-  String get adminPremiereNoteLiveTv =>
-      '直播電視需要 Emby Premiere。否則，伺服器唔會匯入頻道，亦唔會進行錄影。';
+  String get adminPremiereNoteLiveTv => '直播電視需要 Emby Premiere。否則，伺服器唔會匯入頻道，亦唔會進行錄影。';
 
   @override
-  String get adminPremiereNoteBackups =>
-      '試用期結束後，Backup & Restore 需要 Emby Premiere。';
+  String get adminPremiereNoteBackups => '試用期結束後，Backup & Restore 需要 Emby Premiere。';
 
   @override
   String get adminGeneralRunAtStartup => '系統啟動時執行伺服器';
@@ -7076,8 +7000,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminEmbyBackupsHelp => 'Emby 透過 Backup & Restore 外掛程式進行備份。';
 
   @override
-  String get adminEmbyBackupsNoPlugin =>
-      '未安裝 Backup & Restore 外掛程式。請喺外掛程式目錄安裝，以備份呢部伺服器。';
+  String get adminEmbyBackupsNoPlugin => '未安裝 Backup & Restore 外掛程式。請喺外掛程式目錄安裝，以備份呢部伺服器。';
 
   @override
   String get adminEmbyBackupNow => '立即備份';
@@ -7212,8 +7135,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminProviderEmbyGuide => 'Emby 節目表資料';
 
   @override
-  String get adminLiveTvEmbyGuideSelectLineup =>
-      '選擇頻道清單。如果未有列出任何項目，請檢查郵遞區號。使用頻道清單需要 Emby Premiere。';
+  String get adminLiveTvEmbyGuideSelectLineup => '選擇頻道清單。如果未有列出任何項目，請檢查郵遞區號。使用頻道清單需要 Emby Premiere。';
 
   @override
   String get adminLiveTvWakeServer => '錄影時喚醒伺服器';
@@ -7279,8 +7201,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminNetworkingExternalDomain => '外部網域';
 
   @override
-  String get adminNetworkingExternalDomainHelp =>
-      '用於遠端連線的網域或動態 DNS 名稱，不要包含通訊協定或連接埠。使用自訂憑證時必須填寫。';
+  String get adminNetworkingExternalDomainHelp => '用於遠端連線的網域或動態 DNS 名稱，不要包含通訊協定或連接埠。使用自訂憑證時必須填寫。';
 
   @override
   String get adminNetworkingUpnp => '啟用自動連接埠對應';
@@ -7292,8 +7213,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminNetworkingProxyHeaders => '讀取代理伺服器標頭以取得用戶端位址';
 
   @override
-  String get adminNetworkingProxyHeadersHelp =>
-      '使用 X-Forwarded-For 等標頭來取得各用戶端的位址。只在反向代理伺服器後方使用時才開啟。';
+  String get adminNetworkingProxyHeadersHelp => '使用 X-Forwarded-For 等標頭來取得各用戶端的位址。只在反向代理伺服器後方使用時才開啟。';
 
   @override
   String get adminNetworkingProxyHeadersRemote => '只在包含遠端位址時';
@@ -7366,29 +7286,25 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminDatabaseCacheSize => '資料庫快取大小（MB）';
 
   @override
-  String get adminDatabaseCacheSizeHelp =>
-      '伺服器在記憶體中保留每個資料庫檔案的容量。調高可加快伺服器速度。重新啟動後生效。';
+  String get adminDatabaseCacheSizeHelp => '伺服器在記憶體中保留每個資料庫檔案的容量。調高可加快伺服器速度。重新啟動後生效。';
 
   @override
   String get adminDatabaseOptimize => '伺服器關閉時最佳化資料庫';
 
   @override
-  String get adminDatabaseOptimizeHelp =>
-      '通常不會執行任何動作，但間中會進行分析以改善伺服器查詢效能。關閉伺服器可能需時較長。';
+  String get adminDatabaseOptimizeHelp => '通常不會執行任何動作，但間中會進行分析以改善伺服器查詢效能。關閉伺服器可能需時較長。';
 
   @override
   String get adminDatabaseAnalysisLimit => '分析資料列上限';
 
   @override
-  String get adminDatabaseAnalysisLimitHelp =>
-      '最佳化步驟在每個索引中讀取的大約資料列數。數值越大效果越好，但可能令關閉速度變慢。';
+  String get adminDatabaseAnalysisLimitHelp => '最佳化步驟在每個索引中讀取的大約資料列數。數值越大效果越好，但可能令關閉速度變慢。';
 
   @override
   String get adminDatabaseVacuum => '下次啟動時壓縮重整資料庫';
 
   @override
-  String get adminDatabaseVacuumHelp =>
-      '重建資料庫檔案以將佔用空間減至最少，有助提升效能。執行期間無法使用伺服器，亦不會顯示進度，不要強行關閉。完成該次啟動後會自動停用此選項。';
+  String get adminDatabaseVacuumHelp => '重建資料庫檔案以將佔用空間減至最少，有助提升效能。執行期間無法使用伺服器，亦不會顯示進度，不要強行關閉。完成該次啟動後會自動停用此選項。';
 
   @override
   String get adminDrawerCinemaIntros => '戲院片頭';
@@ -7442,8 +7358,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminCinemaIntrosCodecPath => '編解碼器片頭資料夾';
 
   @override
-  String get adminCinemaIntrosCodecPathHelp =>
-      '存放影片的資料夾。如果某部影片的檔案名稱符合影片編解碼器、音訊編解碼器、音訊設定檔或標籤，該影片就會在正片前播放。';
+  String get adminCinemaIntrosCodecPathHelp => '存放影片的資料夾。如果某部影片的檔案名稱符合影片編解碼器、音訊編解碼器、音訊設定檔或標籤，該影片就會在正片前播放。';
 
   @override
   String get adminDrawerDlna => 'DLNA';
@@ -7551,8 +7466,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get embyPremiereRequiredBody => '呢個功能需要伺服器有啟用中嘅 Emby Premiere 訂閱。';
 
   @override
-  String get embyPremiereRequiredSaveBody =>
-      '呢個功能需要啟用中嘅 Emby Premiere 訂閱。Emby 會保留呢個設定，但要等 Premiere 啟用先會使用。';
+  String get embyPremiereRequiredSaveBody => '呢個功能需要啟用中嘅 Emby Premiere 訂閱。Emby 會保留呢個設定，但要等 Premiere 啟用先會使用。';
 
   @override
   String get embyPremiereLearnMore => '進一步了解';
@@ -7564,8 +7478,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get embyPremiereEnterKey => '輸入金鑰';
 
   @override
-  String get adminPremiereNote =>
-      '需要 Emby Premiere。伺服器會保留呢個設定，但要等 Premiere 啟用先會使用。';
+  String get adminPremiereNote => '需要 Emby Premiere。伺服器會保留呢個設定，但要等 Premiere 啟用先會使用。';
 
   @override
   String adminExternalIdLabel(String name) {
@@ -7591,12 +7504,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminExternalIdTypeBook => '書籍';
 
   @override
-  String get adminPlaybackHwAccelWarning =>
-      '硬件加速喺部分系統可能唔穩定。請保持作業系統同影片驅動程式為最新版本，如果影片停止播放，請將呢項設返為「無」。';
+  String get adminPlaybackHwAccelWarning => '硬件加速喺部分系統可能唔穩定。請保持作業系統同影片驅動程式為最新版本，如果影片停止播放，請將呢項設返為「無」。';
 
   @override
-  String get adminLibMetadataChangeHelp =>
-      '中繼資料設定嘅更改會套用至新內容。要更新現有內容，可以喺詳情頁重新整理，或者重新整理媒體庫。';
+  String get adminLibMetadataChangeHelp => '中繼資料設定嘅更改會套用至新內容。要更新現有內容，可以喺詳情頁重新整理，或者重新整理媒體庫。';
 
   @override
   String get adminLibFetcherSettings => '擷取器設定';
@@ -7634,8 +7545,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminActivityMediaDetails => '媒體詳情';
 
   @override
-  String get adminNetworkingOtherPublishedUriHint =>
-      '例如：192.168.1.0/24=http://192.168.1.5:8096';
+  String get adminNetworkingOtherPublishedUriHint => '例如：192.168.1.0/24=http://192.168.1.5:8096';
 
   @override
   String get adminMetadataFieldOriginalLanguage => '原始語言';
@@ -7836,8 +7746,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminLiveTvNoTunerChannels => '搵唔到調諧器頻道';
 
   @override
-  String get adminLiveTvXmltvPathHelp =>
-      'XMLTV 檔案嘅路徑或 URL。伺服器會讀取同檢查更新。你需要自行建立同更新呢個檔案。';
+  String get adminLiveTvXmltvPathHelp => 'XMLTV 檔案嘅路徑或 URL。伺服器會讀取同檢查更新。你需要自行建立同更新呢個檔案。';
 
   @override
   String adminLiveTvSdCreateAccount(String url) {
@@ -7851,15 +7760,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminLiveTvSdLineup => '頻道組合';
 
   @override
-  String get adminLiveTvSdSelectLineup =>
-      '請選擇頻道組合。如果冇列出任何選項，請檢查你嘅用戶名稱、密碼同郵遞區號。';
+  String get adminLiveTvSdSelectLineup => '請選擇頻道組合。如果冇列出任何選項，請檢查你嘅用戶名稱、密碼同郵遞區號。';
 
   @override
   String get adminLiveTvGuideDays => '下載節目表資料嘅日數';
 
   @override
-  String get adminLiveTvGuideDaysHelp =>
-      '日數越多，可以預先排程同睇到更多節目，但下載時間會越長。「自動」會根據頻道數量決定數值。';
+  String get adminLiveTvGuideDaysHelp => '日數越多，可以預先排程同睇到更多節目，但下載時間會越長。「自動」會根據頻道數量決定數值。';
 
   @override
   String get adminLiveTvRecordingPath => '預設錄影路徑';
@@ -8005,8 +7912,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminTranscodingDecodingFor => '啟用硬件解碼的格式';
 
   @override
-  String get adminTranscodingThreadCountHelp =>
-      '轉碼最多可以用嘅執行緒數目。減少執行緒可以降低 CPU 使用率，但可能會太慢，影響流暢播放。';
+  String get adminTranscodingThreadCountHelp => '轉碼最多可以用嘅執行緒數目。減少執行緒可以降低 CPU 使用率，但可能會太慢，影響流暢播放。';
 
   @override
   String get adminTranscodingThreadMax => '最高';
@@ -8084,30 +7990,25 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminNetworkingLocalHttpsPortHelp => 'HTTPS 伺服器的 TCP 連接埠號碼。';
 
   @override
-  String get adminNetworkingBaseUrlHelp =>
-      '喺伺服器 URL 加入子目錄，例如 https://example.com/jellyfin。';
+  String get adminNetworkingBaseUrlHelp => '喺伺服器 URL 加入子目錄，例如 https://example.com/jellyfin。';
 
   @override
   String get adminNetworkingBindAddress => '綁定本機網絡位址';
 
   @override
-  String get adminNetworkingBindAddressHelp =>
-      '覆寫 HTTP 伺服器嘅本機 IP 位址。留空會綁定所有位址。更改後需要重新啟動。';
+  String get adminNetworkingBindAddressHelp => '覆寫 HTTP 伺服器嘅本機 IP 位址。留空會綁定所有位址。更改後需要重新啟動。';
 
   @override
-  String get adminNetworkingLanNetworksHelp =>
-      '用於頻寬同遠端存取限制時，視為本機網絡嘅 IP 位址或 IP/子網絡遮罩項目。留空會將所有 RFC1918 位址視為本機網絡。';
+  String get adminNetworkingLanNetworksHelp => '用於頻寬同遠端存取限制時，視為本機網絡嘅 IP 位址或 IP/子網絡遮罩項目。留空會將所有 RFC1918 位址視為本機網絡。';
 
   @override
-  String get adminNetworkingKnownProxiesHelp =>
-      '呢個伺服器前方嘅代理伺服器 IP 位址或主機名稱。需要用嚟讀取 X-Forwarded-For 標頭。更改後需要重新啟動。';
+  String get adminNetworkingKnownProxiesHelp => '呢個伺服器前方嘅代理伺服器 IP 位址或主機名稱。需要用嚟讀取 X-Forwarded-For 標頭。更改後需要重新啟動。';
 
   @override
   String get adminNetworkingCustomCertPath => '自訂 SSL 憑證路徑';
 
   @override
-  String get adminNetworkingCertPathHelp =>
-      '包含憑證同私密金鑰嘅 PKCS #12 檔案路徑，用於自訂網域嘅 TLS。';
+  String get adminNetworkingCertPathHelp => '包含憑證同私密金鑰嘅 PKCS #12 檔案路徑，用於自訂網域嘅 TLS。';
 
   @override
   String get adminNetworkingCertPasswordHelp => '如果憑證需要密碼，請輸入密碼。';
@@ -8119,8 +8020,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminNetworkingAllowRemoteHelp => '關閉時，所有遠端連接都會被封鎖。';
 
   @override
-  String get adminNetworkingRemoteIpFilterHelp =>
-      '遠端網絡嘅 IP 位址或 IP/子網絡遮罩項目。留空會允許所有遠端位址。';
+  String get adminNetworkingRemoteIpFilterHelp => '遠端網絡嘅 IP 位址或 IP/子網絡遮罩項目。留空會允許所有遠端位址。';
 
   @override
   String get adminNetworkingRemoteIpFilterMode => '遠端 IP 位址篩選模式';
@@ -8135,8 +8035,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminNetworkingAutoDiscoveryLabel => '啟用自動探索';
 
   @override
-  String get adminNetworkingAutoDiscoveryHelp =>
-      '讓應用程式透過 UDP 連接埠 7359 搵到呢個伺服器。';
+  String get adminNetworkingAutoDiscoveryHelp => '讓應用程式透過 UDP 連接埠 7359 搵到呢個伺服器。';
 
   @override
   String get adminNetworkingSamePublishedUri => '內部及外部存取使用相同的已發佈伺服器 URI';
@@ -8163,8 +8062,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminNetworkingOtherPublishedUris => '其他已發佈的 URI';
 
   @override
-  String get adminNetworkingOtherPublishedUrisHelp =>
-      '單一子網絡或介面的 URI，格式為 subnet=URI。';
+  String get adminNetworkingOtherPublishedUrisHelp => '單一子網絡或介面的 URI，格式為 subnet=URI。';
 
   @override
   String get adminBackupsHelp => '建立及還原伺服器快照，可包含資料庫、中繼資料、字幕及跳轉預覽圖。';
@@ -8200,8 +8098,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminPluginInstallConfirmTitle => '確認安裝外掛程式';
 
   @override
-  String get adminPluginInstallDisclaimer =>
-      '安裝第三方外掛程式涉及風險。外掛程式可能包含不穩定或惡意的程式碼，而且隨時可能變更。請只安裝來自信任作者的外掛程式，並了解其可能執行的操作，例如查詢外部服務、拖慢媒體庫掃描或增加背景工作。';
+  String get adminPluginInstallDisclaimer => '安裝第三方外掛程式涉及風險。外掛程式可能包含不穩定或惡意的程式碼，而且隨時可能變更。請只安裝來自信任作者的外掛程式，並了解其可能執行的操作，例如查詢外部服務、拖慢媒體庫掃描或增加背景工作。';
 
   @override
   String get adminGroupOverview => '概述';
@@ -8773,8 +8670,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminLibNfoTitle => 'NFO 設定';
 
   @override
-  String get adminLibNfoHelp =>
-      'NFO 中繼資料同 Kodi 之類嘅用戶端相容。呢啲設定會套用去所有會儲存 NFO 中繼資料嘅媒體庫。';
+  String get adminLibNfoHelp => 'NFO 中繼資料同 Kodi 之類嘅用戶端相容。呢啲設定會套用去所有會儲存 NFO 中繼資料嘅媒體庫。';
 
   @override
   String get adminLibKodiUser => '喺 NFO 檔案入面儲存觀看紀錄嘅使用者';
@@ -10552,8 +10448,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminPluginDetailExperimental => '實驗整合';
 
   @override
-  String get adminPluginDetailExperimentalContent =>
-      '插件設定整合仍處於實驗階段。某些欄位或佈局可能尚未正確呈現。';
+  String get adminPluginDetailExperimentalContent => '插件設定整合仍處於實驗階段。某些欄位或佈局可能尚未正確呈現。';
 
   @override
   String get adminPluginDetailToggle404 => '無法切換插件。伺服器找不到此插件版本。嘗試刷新插件，然後重試。';
@@ -11085,8 +10980,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get adminNetworkingRequireHttps => '強制使用 HTTPS';
 
   @override
-  String get adminNetworkingRequireHttpsHint =>
-      '將所有遠端要求重新導向去 HTTPS。如果伺服器冇有效憑證就唔會生效。';
+  String get adminNetworkingRequireHttpsHint => '將所有遠端要求重新導向去 HTTPS。如果伺服器冇有效憑證就唔會生效。';
 
   @override
   String get adminNetworkingCertPassword => '憑證密碼';
@@ -11239,8 +11133,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get syncPlayServerUnsupportedTitle => '伺服器不受支援';
 
   @override
-  String get syncPlayServerUnsupportedMessage =>
-      'SyncPlay 需要 Jellyfin 伺服器。目前的伺服器不支援。';
+  String get syncPlayServerUnsupportedMessage => 'SyncPlay 需要 Jellyfin 伺服器。目前的伺服器不支援。';
 
   @override
   String get syncPlayGroupFallbackName => 'SyncPlay 組';
@@ -11387,8 +11280,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get syncPlayAccessDeniedTitle => 'SyncPlay 存取被拒絕';
 
   @override
-  String get syncPlayAccessDeniedMessage =>
-      '您無權存取此 SyncPlay 群組中的一項或多項。請群組擁有者驗證庫權限或選擇其他佇列。';
+  String get syncPlayAccessDeniedMessage => '您無權存取此 SyncPlay 群組中的一項或多項。請群組擁有者驗證庫權限或選擇其他佇列。';
 
   @override
   String syncPlaySyncingPlaybackToGroup(String groupName) {
@@ -11402,8 +11294,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get dolbyVisionDirectPlayFailedTitle => 'Dolby Vision 直接播放失敗';
 
   @override
-  String get dolbyVisionDirectPlayFailedMessage =>
-      '無法啟動此 Dolby Vision 流的直接播放。使用伺服器轉碼重試？';
+  String get dolbyVisionDirectPlayFailedMessage => '無法啟動此 Dolby Vision 流的直接播放。使用伺服器轉碼重試？';
 
   @override
   String get retryWithTranscode => '重試轉碼';
@@ -11412,8 +11303,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get dolbyVisionNotSupportedTitle => 'Dolby Vision 不支持';
 
   @override
-  String get dolbyVisionNotSupportedMessage =>
-      '本設備無法直接解碼 Dolby Vision 內容。使用 HDR10 後備或請求伺服器轉碼。';
+  String get dolbyVisionNotSupportedMessage => '本設備無法直接解碼 Dolby Vision 內容。使用 HDR10 後備或請求伺服器轉碼。';
 
   @override
   String get rememberMyChoice => '記住我的選擇';
@@ -11762,8 +11652,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get noRemoteDevices => '沒有可用的遠端播放設備。';
 
   @override
-  String get noRemoteDevicesIos =>
-      '沒有可用的遠端播放設備。\n\n在 iOS 上，AirPlay 目標在模擬器中可能無法使用。';
+  String get noRemoteDevicesIos => '沒有可用的遠端播放設備。\n\n在 iOS 上，AirPlay 目標在模擬器中可能無法使用。';
 
   @override
   String get trackActionPlayNext => '播放下一個';
@@ -12027,12 +11916,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsAllowSelfSignedCerts => '允許自簽憑證';
 
   @override
-  String get settingsAllowSelfSignedCertsSubtitle =>
-      '信任使用自簽或者私人 CA TLS 憑證嘅伺服器。淨係喺你自己控制嘅伺服器先好開。呢個會停用所有連線嘅憑證驗證。';
+  String get settingsAllowSelfSignedCertsSubtitle => '信任使用自簽或者私人 CA TLS 憑證嘅伺服器。淨係喺你自己控制嘅伺服器先好開。呢個會停用所有連線嘅憑證驗證。';
 
   @override
-  String get untrustedServerCertificate =>
-      '呢部伺服器嘅憑證不受信任。如果係你自己嘅伺服器，而且使用自簽或私人憑證，可以喺呢度允許。';
+  String get untrustedServerCertificate => '呢部伺服器嘅憑證不受信任。如果係你自己嘅伺服器，而且使用自簽或私人憑證，可以喺呢度允許。';
 
   @override
   String get clientCertTitle => '用戶端憑證';
@@ -12067,8 +11954,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get clientCertUploadFailed => '啟動唔到上載頁面。請再試一次。';
 
   @override
-  String get clientCertNoSecureStorage =>
-      '呢部裝置冇安全儲存空間，所以儲存唔到憑證。喺 Linux 上，請安裝 libsecret 再試一次。';
+  String get clientCertNoSecureStorage => '呢部裝置冇安全儲存空間，所以儲存唔到憑證。喺 Linux 上，請安裝 libsecret 再試一次。';
 
   @override
   String get clientCertDecodeFailed => '無法將呢個檔案讀取為憑證。請確認係 .p12 或 .pfx 格式。';
@@ -12153,8 +12039,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsShowFavoritesButtonInNavigation => '在導覽列中顯示收藏夾按鈕';
 
   @override
-  String get settingsShowLiveTvButtonInNavigation =>
-      '當伺服器有直播電視媒體庫時，在導覽列顯示直播電視按鈕';
+  String get settingsShowLiveTvButtonInNavigation => '當伺服器有直播電視媒體庫時，在導覽列顯示直播電視按鈕';
 
   @override
   String get settingsShowLibrariesButtonInNavigation => '在導覽列中顯示庫按鈕';
@@ -12166,8 +12051,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsAlwaysExpandNavbarLabels => '喺頂部導覽列永遠顯示文字標籤';
 
   @override
-  String get settingsLibraryVisibilitySubtitle =>
-      '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
+  String get settingsLibraryVisibilitySubtitle => '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
 
   @override
   String get settingsMediaBarAndLocalPreviews => '媒體欄和本地預覽';
@@ -12191,8 +12075,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get emulatorCoresSubtitle => '下載主機系統以原生方式執行遊戲';
 
   @override
-  String get emulatorCoresDescription =>
-      '選擇要安裝的主機系統。核心由 libretro 項目提供，讓遊戲可透過原生方式執行，而非使用瀏覽器檢視。';
+  String get emulatorCoresDescription => '選擇要安裝的主機系統。核心由 libretro 項目提供，讓遊戲可透過原生方式執行，而非使用瀏覽器檢視。';
 
   @override
   String get emulatorCoreDownloading => '正在下載';
@@ -12221,8 +12104,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get downloadedGamesSubtitle => '釋放遊戲檔案所佔的空間';
 
   @override
-  String get downloadedGamesDescription =>
-      '遊戲會於執行前複製到此裝置。移除已完成遊玩的遊戲即可釋放空間。遊戲存檔會保留於伺服器上，不會被刪除。';
+  String get downloadedGamesDescription => '遊戲會於執行前複製到此裝置。移除已完成遊玩的遊戲即可釋放空間。遊戲存檔會保留於伺服器上，不會被刪除。';
 
   @override
   String get downloadedGamesEmpty => '此裝置尚未下載任何遊戲。';
@@ -12360,8 +12242,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsMaxBitrateDescription => '限制串流媒體比特率。高於此閾值的內容將進行轉碼以適應。';
 
   @override
-  String get settingsMaxResolutionDescription =>
-      '限製播放器請求的最大解析度。更高解析度的內容將會被轉碼下來。';
+  String get settingsMaxResolutionDescription => '限製播放器請求的最大解析度。更高解析度的內容將會被轉碼下來。';
 
   @override
   String get settingsPlayerZoomDescription => '如何縮放影片以適合螢幕。';
@@ -12370,8 +12251,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsPlaybackEngineAndroidTv => '播放引擎 (Android TV)';
 
   @override
-  String get settingsPlaybackEngineAndroidTvDescription =>
-      '選擇 Android TV 裝置上的預設播放引擎。變更適用於下一個播放會話。';
+  String get settingsPlaybackEngineAndroidTvDescription => '選擇 Android TV 裝置上的預設播放引擎。變更適用於下一個播放會話。';
 
   @override
   String get settingsPlaybackEngineMedia3Recommended => 'Media3（建議）';
@@ -12383,15 +12263,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsRedetectDisplay => '重新偵測顯示器';
 
   @override
-  String get settingsRedetectDisplayDescription =>
-      '重新查詢電視支援的 HDR 格式。如因電視或擴音機較遲開機而導致 Dolby Vision 或 HDR10 影片被轉碼，可使用此選項。';
+  String get settingsRedetectDisplayDescription => '重新查詢電視支援的 HDR 格式。如因電視或擴音機較遲開機而導致 Dolby Vision 或 HDR10 影片被轉碼，可使用此選項。';
 
   @override
   String get settingsDisplayIsSdr => '我的電視不支援 HDR';
 
   @override
-  String get settingsDisplayIsSdrDescription =>
-      '停止回報此顯示器支援 HDR。僅於偵測結果持續顯示電視實際上無法呈現的 HDR 時使用。';
+  String get settingsDisplayIsSdrDescription => '停止回報此顯示器支援 HDR。僅於偵測結果持續顯示電視實際上無法呈現的 HDR 時使用。';
 
   @override
   String settingsDisplayRedetected(String formats) {
@@ -12408,8 +12286,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsDolbyVisionFallback => 'Dolby Vision 後備';
 
   @override
-  String get settingsDolbyVisionFallbackDescription =>
-      '沒有 Dolby Vision 解碼的裝置上 Dolby Vision 標題的行為。';
+  String get settingsDolbyVisionFallbackDescription => '沒有 Dolby Vision 解碼的裝置上 Dolby Vision 標題的行為。';
 
   @override
   String get settingsAskEachTime => '每次都詢問';
@@ -12424,8 +12301,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsDolbyVisionProfile7DirectPlay => 'Dolby Vision 設定檔 7 直接播放';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlayDescription =>
-      '控制 Dolby Vision 設定檔 7 增強層流是否應直接播放。';
+  String get settingsDolbyVisionProfile7DirectPlayDescription => '控制 Dolby Vision 設定檔 7 增強層流是否應直接播放。';
 
   @override
   String get settingsAutoAftkrtEnabled => '自動';
@@ -12464,15 +12340,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsHideControlsAfter => '多久後隱藏控制項';
 
   @override
-  String get settingsHideControlsAfterDescription =>
-      '最後一次按鍵、輕點或移動滑鼠後，播放器控制列保留在畫面的時間。';
+  String get settingsHideControlsAfterDescription => '最後一次按鍵、輕點或移動滑鼠後，播放器控制列保留在畫面的時間。';
 
   @override
   String get settingsHdrControlsDimming => '播放 HDR 時調暗控制項';
 
   @override
-  String get settingsHdrControlsDimmingDescription =>
-      '白色在 HDR 影片旁邊會顯得格外明亮，因此播放時播放器控制項會按此程度調暗。';
+  String get settingsHdrControlsDimmingDescription => '白色在 HDR 影片旁邊會顯得格外明亮，因此播放時播放器控制項會按此程度調暗。';
 
   @override
   String get settingsBitstreamAc3ToExternalDecoder => '位元流 AC3 到外部解碼器';
@@ -12490,8 +12364,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsCinemaModeEpisodesSubtitle => '劇集播放前同時播放開場短片';
 
   @override
-  String get settingsNextUpDisplayDescription =>
-      '擴展顯示包含劇集插圖和描述的完整卡片。最小顯示緊湊的倒數疊加。禁用會完全隱藏提示。';
+  String get settingsNextUpDisplayDescription => '擴展顯示包含劇集插圖和描述的完整卡片。最小顯示緊湊的倒數疊加。禁用會完全隱藏提示。';
 
   @override
   String get settingsShort => '短的';
@@ -12613,8 +12486,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get allowExternalAudioEffectsTitle => '允許外部音效';
 
   @override
-  String get allowExternalAudioEffectsSubtitle =>
-      '允許等化器同音效應用程式（例如 Wavelet）接駁 Media3 播放工作階段。';
+  String get allowExternalAudioEffectsSubtitle => '允許等化器同音效應用程式（例如 Wavelet）接駁 Media3 播放工作階段。';
 
   @override
   String get disableTunnelingTitle => '停用穿隧';
@@ -12626,37 +12498,31 @@ class AppLocalizationsYue extends AppLocalizations {
   String get enableTunnelingTitle => '啟用穿隧';
 
   @override
-  String get enableTunnelingSubtitle =>
-      '進階功能。將音訊同視訊經由耦合嘅硬件路徑傳送。預設係閂咗，因為喺部分裝置會令音訊／視訊斷斷續續。';
+  String get enableTunnelingSubtitle => '進階功能。將音訊同視訊經由耦合嘅硬件路徑傳送。預設係閂咗，因為喺部分裝置會令音訊／視訊斷斷續續。';
 
   @override
   String get mapDolbyVisionP7Title => '將 Dolby Vision profile 7 對應做 HEVC';
 
   @override
-  String get mapDolbyVisionP7Subtitle =>
-      '喺唔支援 Dolby Vision 嘅裝置度，將 Dolby Vision profile 7 串流當做 HDR10 相容嘅 HEVC 嚟播。';
+  String get mapDolbyVisionP7Subtitle => '喺唔支援 Dolby Vision 嘅裝置度，將 Dolby Vision profile 7 串流當做 HDR10 相容嘅 HEVC 嚟播。';
 
   @override
-  String get stripDolbyVisionHdr10PlusTitle =>
-      '將 Dolby Vision + HDR10+ 影片以 HDR10+ 播放';
+  String get stripDolbyVisionHdr10PlusTitle => '將 Dolby Vision + HDR10+ 影片以 HDR10+ 播放';
 
   @override
-  String get stripDolbyVisionHdr10PlusSubtitle =>
-      '從同時包含 HDR10+ 的影片中略過 Dolby Vision 圖層。如這類影片播放時有聲無畫（黑畫面），請開啟此選項。';
+  String get stripDolbyVisionHdr10PlusSubtitle => '從同時包含 HDR10+ 的影片中略過 Dolby Vision 圖層。如這類影片播放時有聲無畫（黑畫面），請開啟此選項。';
 
   @override
   String get subtitlesUseEmbeddedStyles => '用內嵌嘅字幕樣式';
 
   @override
-  String get subtitlesUseEmbeddedStylesSubtitle =>
-      '套用字幕軌入面內嵌嘅顏色、字體同位置。閂咗就會改用你嘅字幕樣式偏好設定。';
+  String get subtitlesUseEmbeddedStylesSubtitle => '套用字幕軌入面內嵌嘅顏色、字體同位置。閂咗就會改用你嘅字幕樣式偏好設定。';
 
   @override
   String get subtitlesUseEmbeddedFontSizes => '用內嵌嘅字幕字型大細';
 
   @override
-  String get subtitlesUseEmbeddedFontSizesSubtitle =>
-      '套用字幕軌入面內嵌嘅字型大細提示。閂咗就會用你樣式偏好設定入面嘅字幕大細。';
+  String get subtitlesUseEmbeddedFontSizesSubtitle => '套用字幕軌入面內嵌嘅字型大細提示。閂咗就會用你樣式偏好設定入面嘅字幕大細。';
 
   @override
   String get showMediaDetailsOnLibraryPage => '顯示媒體詳情';
@@ -12736,8 +12602,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get savedThemesEmpty => '搵唔到呢部伺服器嘅已儲存主題。';
 
   @override
-  String get savedThemesListDescription =>
-      '包含來自伺服器及從主題商店儲存的主題。只有主題商店的主題可於此處刪除。';
+  String get savedThemesListDescription => '包含來自伺服器及從主題商店儲存的主題。只有主題商店的主題可於此處刪除。';
 
   @override
   String savedThemesCurrentThemeId(String themeId) {
@@ -12831,8 +12696,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get modernCardsOnMyMediaRow => '「我的媒體」列使用現代卡片';
 
   @override
-  String get modernCardsOnMyMediaRowDescription =>
-      '顯示可自訂並於選取時放大的海報。停用後會一律顯示橫向縮圖。';
+  String get modernCardsOnMyMediaRowDescription => '顯示可自訂並於選取時放大的海報。停用後會一律顯示橫向縮圖。';
 
   @override
   String get homeRowsAllRows => '所有橫列';
@@ -12999,8 +12863,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get sinceYouWatchedSource => '推薦來源';
 
   @override
-  String get sinceYouWatchedSourceDescription =>
-      '選擇推薦來源（「BooPlayer 推薦」自訂本機演算法、來自你媒體伺服器的「伺服器推薦」，或 TMDb 相似度指標。注意：網上推薦需要整合 Seerr）。';
+  String get sinceYouWatchedSourceDescription => '選擇推薦來源（「BooPlayer 推薦」自訂本機演算法、來自你媒體伺服器的「伺服器推薦」，或 TMDb 相似度指標。注意：網上推薦需要整合 Seerr）。';
 
   @override
   String get sinceYouWatchedSourceLocal => 'BooPlayer 推介';
@@ -13231,8 +13094,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get replaceSkipOutroWithNextUpDisplay => '用「下一集」顯示取代「跳過片尾」';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplaySubtitle =>
-      '顯示「下一集」覆蓋層，唔顯示「跳過片尾」按鈕。';
+  String get replaceSkipOutroWithNextUpDisplaySubtitle => '顯示「下一集」覆蓋層，唔顯示「跳過片尾」按鈕。';
 
   @override
   String get playerRouting => '播放器路由';
@@ -13241,78 +13103,67 @@ class AppLocalizationsYue extends AppLocalizations {
   String get preferSoftwareDecoders => '優先用軟件解碼器';
 
   @override
-  String get preferSoftwareDecodersSubtitle =>
-      '喺硬件解碼器之前先用 FFmpeg（音訊）同 libgav1（AV1）。如果 HDMI 音訊直通有問題就閂咗佢。';
+  String get preferSoftwareDecodersSubtitle => '喺硬件解碼器之前先用 FFmpeg（音訊）同 libgav1（AV1）。如果 HDMI 音訊直通有問題就閂咗佢。';
 
   @override
   String get hevcSoftwareDirectPlay => '直接播放 HEVC（軟件解碼）';
 
   @override
-  String get hevcSoftwareDirectPlaySubtitle =>
-      '直接以原始檔案播放最高 1080p 的 HEVC 影片，無須要求伺服器轉碼。此 Apple TV 以軟件解碼，高負載的 10-bit 或高位元率檔案可能會出現窒格。';
+  String get hevcSoftwareDirectPlaySubtitle => '直接以原始檔案播放最高 1080p 的 HEVC 影片，無須要求伺服器轉碼。此 Apple TV 以軟件解碼，高負載的 10-bit 或高位元率檔案可能會出現窒格。';
 
   @override
   String get av1SoftwareUhdDirectPlay => '直接播放 4K AV1（軟件解碼）';
 
   @override
-  String get av1SoftwareUhdDirectPlaySubtitle =>
-      '直接以原始檔案播放高於 1080p 的 AV1 影片（包括 HDR10），無須要求伺服器轉碼。此裝置以軟件解碼 AV1，高負載的 4K 或高位元率檔案可能會出現窒格。';
+  String get av1SoftwareUhdDirectPlaySubtitle => '直接以原始檔案播放高於 1080p 的 AV1 影片（包括 HDR10），無須要求伺服器轉碼。此裝置以軟件解碼 AV1，高負載的 4K 或高位元率檔案可能會出現窒格。';
 
   @override
   String get cadenceSlowdown => '60 Hz 電視流暢播放 24 fps';
 
   @override
-  String get cadenceSlowdownSubtitle =>
-      '關閉「符合影格速率」時，將 24 fps 影片放慢 0.1% 播放，以配合電視更新率而不會掉格。音訊直通輸出至擴音機時不會啟用。';
+  String get cadenceSlowdownSubtitle => '關閉「符合影格速率」時，將 24 fps 影片放慢 0.1% 播放，以配合電視更新率而不會掉格。音訊直通輸出至擴音機時不會啟用。';
 
   @override
   String get upscaleLowResolutionVideo => '升頻 1080p 以下影片';
 
   @override
-  String get upscaleLowResolutionVideoSubtitle =>
-      '銳化 SD 及 720p 影片以配合螢幕解像度。需要 iOS、tvOS 或 macOS 26，並會增加耗電。HDR 及 Dolby Vision 會如常播放。';
+  String get upscaleLowResolutionVideoSubtitle => '銳化 SD 及 720p 影片以配合螢幕解像度。需要 iOS、tvOS 或 macOS 26，並會增加耗電。HDR 及 Dolby Vision 會如常播放。';
 
   @override
   String get upscaleFullHdVideo => '升頻 1080p 影片';
 
   @override
-  String get upscaleFullHdVideoSubtitle =>
-      '在 4K 電視等高於 1080p 的螢幕上銳化 1080p 影片。需要 iOS、tvOS 或 macOS 26，並會增加耗電。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
+  String get upscaleFullHdVideoSubtitle => '在 4K 電視等高於 1080p 的螢幕上銳化 1080p 影片。需要 iOS、tvOS 或 macOS 26，並會增加耗電。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
 
   @override
   String get upscaleAnimationLineArt => '動漫線條升頻';
 
   @override
-  String get upscaleAnimationLineArtSubtitle =>
-      '對動畫節目及屬於「動漫」類型的影片（最高 1080p）使用專為手繪動畫設計的升頻技術。需要 iOS、tvOS 或 macOS 26，並會增加耗電。';
+  String get upscaleAnimationLineArtSubtitle => '對動畫節目及屬於「動漫」類型的影片（最高 1080p）使用專為手繪動畫設計的升頻技術。需要 iOS、tvOS 或 macOS 26，並會增加耗電。';
 
   @override
   String get hdrToneMapping => 'HDR 色調映射';
 
   @override
-  String get hdrToneMappingDescription =>
-      '設定為你螢幕的峰值亮度，高於此亮度的 HDR10 影片會由 BooPlayer 進行色調映射，而非由螢幕處理。需要 tvOS 或 macOS 26。Dolby Vision 及 HDR10+ 會如常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
+  String get hdrToneMappingDescription => '設定為你螢幕的峰值亮度，高於此亮度的 HDR10 影片會由 BooPlayer 進行色調映射，而非由螢幕處理。需要 tvOS 或 macOS 26。Dolby Vision 及 HDR10+ 會如常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
 
   @override
   String get binauralHeadphones => '耳機雙耳音訊';
 
   @override
-  String get binauralHeadphonesSubtitle =>
-      '將 5.1 及 7.1 音訊播放為 3D 立體聲，令環迴立體聲從四周傳來。只會在連接耳機時使用。';
+  String get binauralHeadphonesSubtitle => '將 5.1 及 7.1 音訊播放為 3D 立體聲，令環迴立體聲從四周傳來。只會在連接耳機時使用。';
 
   @override
   String get atmosSpeakerLayout => 'Atmos 揚聲器配置';
 
   @override
-  String get atmosSpeakerLayoutDescription =>
-      '為 Apple TV 自行解碼的影片（例如 AV1）保留 Dolby Atmos。請選擇擴音機或 Soundbar 的揚聲器配置；若不支援 Atmos，請保持關閉。';
+  String get atmosSpeakerLayoutDescription => '為 Apple TV 自行解碼的影片（例如 AV1）保留 Dolby Atmos。請選擇擴音機或 Soundbar 的揚聲器配置；若不支援 Atmos，請保持關閉。';
 
   @override
   String get loudnessTarget => '目標響度';
 
   @override
-  String get loudnessTargetDescription =>
-      '將混音音量較低的電影及劇集提升至均衡響度，而不會調低任何音量。開啟時，Atmos 會以一般環迴立體聲播放，並關閉直通輸出。';
+  String get loudnessTargetDescription => '將混音音量較低的電影及劇集提升至均衡響度，而不會調低任何音量。開啟時，Atmos 會以一般環迴立體聲播放，並關閉直通輸出。';
 
   @override
   String get loudnessTargetStandard => '標準（-24 LUFS）';
@@ -13324,8 +13175,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get bufferAhead => '預先緩衝';
 
   @override
-  String get bufferAheadDescription =>
-      '播放時預先載入的影片長度。設定較長有助在連線不穩時流暢播放，但會佔用較多儲存空間。直播電視及轉碼影片不受影響。';
+  String get bufferAheadDescription => '播放時預先載入的影片長度。設定較長有助在連線不穩時流暢播放，但會佔用較多儲存空間。直播電視及轉碼影片不受影響。';
 
   @override
   String get bufferAheadWholeVideo => '整段影片';
@@ -13334,12 +13184,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get cadenceTipTitle => '開啟「符合影格速率」';
 
   @override
-  String get cadenceTipMessage =>
-      '此影片無法在電視目前的更新率下流暢播放。請在 Apple TV 前往「設定」>「影片與音訊」>「符合內容」，並開啟「符合影格速率」。';
+  String get cadenceTipMessage => '此影片無法在電視目前的更新率下流暢播放。請在 Apple TV 前往「設定」>「影片與音訊」>「符合內容」，並開啟「符合影格速率」。';
 
   @override
-  String get cadenceTipSlowdownHint =>
-      '或在 BooPlayer 的「播放」>「畫質與解碼」開啟「60 Hz 電視流暢播放 24 fps」。';
+  String get cadenceTipSlowdownHint => '或在 BooPlayer 的「播放」>「畫質與解碼」開啟「60 Hz 電視流暢播放 24 fps」。';
 
   @override
   String get useExternalPlayer => 'Use external player';
@@ -13366,8 +13214,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get preferTextSubtitles => '優先使用文字字幕';
 
   @override
-  String get preferTextSubtitlesSubtitle =>
-      '優先選擇文字格式字幕（SRT、VTT），而非圖像格式字幕（PGS、VobSub）。';
+  String get preferTextSubtitlesSubtitle => '優先選擇文字格式字幕（SRT、VTT），而非圖像格式字幕（PGS、VobSub）。';
 
   @override
   String get preferExternalSubtitles => '優先使用外掛字幕';
@@ -13385,15 +13232,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get quickSubtitleToggle => '快速切換字幕';
 
   @override
-  String get quickSubtitleToggleDescriptionTv =>
-      '控制列隱藏時按「上」鍵，或短按遙控器的 CC 鍵即可開關字幕。長按 CC 鍵可選擇字幕軌。';
+  String get quickSubtitleToggleDescriptionTv => '控制列隱藏時按「上」鍵，或短按遙控器的 CC 鍵即可開關字幕。長按 CC 鍵可選擇字幕軌。';
 
   @override
   String get quickSubtitleToggleDescriptionMobile => '點按字幕按鈕即可開關字幕。長按可選擇字幕軌。';
 
   @override
-  String get quickSubtitleToggleDescriptionDesktop =>
-      '按 C 鍵或按一下字幕按鈕即可開關字幕。長按按鈕可選擇字幕軌。';
+  String get quickSubtitleToggleDescriptionDesktop => '按 C 鍵或按一下字幕按鈕即可開關字幕。長按按鈕可選擇字幕軌。';
 
   @override
   String get quickSubtitleToggleToast => '字幕切換通知';
@@ -13428,12 +13273,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get webDiagnosticsDetectedCorsPreflightFailure => '偵測到 CORS／預檢失敗';
 
   @override
-  String get webDiagnosticsMixedContentFailureBody =>
-      'BooPlayer 偵測到有 HTTPS 網頁想呼叫 HTTP 嘅伺服器 URL。瀏覽器會喺要求去到你部伺服器之前就封鎖咗佢。';
+  String get webDiagnosticsMixedContentFailureBody => 'BooPlayer 偵測到有 HTTPS 網頁想呼叫 HTTP 嘅伺服器 URL。瀏覽器會喺要求去到你部伺服器之前就封鎖咗佢。';
 
   @override
-  String get webDiagnosticsCorsFailureBody =>
-      'BooPlayer 偵測到瀏覽器層面嘅要求失敗，通常係因為媒體伺服器度缺少咗 CORS 或者預檢標頭。';
+  String get webDiagnosticsCorsFailureBody => 'BooPlayer 偵測到瀏覽器層面嘅要求失敗，通常係因為媒體伺服器度缺少咗 CORS 或者預檢標頭。';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -13476,31 +13319,25 @@ class AppLocalizationsYue extends AppLocalizations {
   String get webDiagnosticsMixedContent => '混合內容';
 
   @override
-  String get webDiagnosticsMixedContentDetected =>
-      '呢版係經 HTTPS 載入，但係有一個或者多個設定咗嘅 URL 係 HTTP。瀏覽器會封鎖 HTTPS 網頁呼叫 HTTP API。';
+  String get webDiagnosticsMixedContentDetected => '呢版係經 HTTPS 載入，但係有一個或者多個設定咗嘅 URL 係 HTTP。瀏覽器會封鎖 HTTPS 網頁呼叫 HTTP API。';
 
   @override
-  String get webDiagnosticsMixedContentFix =>
-      '解決方法：用 HTTPS 提供你嘅媒體伺服器或者代理端點，又或者淨係喺可信嘅本地網路度用 HTTP 載入 BooPlayer。';
+  String get webDiagnosticsMixedContentFix => '解決方法：用 HTTPS 提供你嘅媒體伺服器或者代理端點，又或者淨係喺可信嘅本地網路度用 HTTP 載入 BooPlayer。';
 
   @override
-  String get webDiagnosticsNoMixedContentDetected =>
-      '喺目前嘅執行階段設定度，冇偵測到明顯嘅混合內容問題。';
+  String get webDiagnosticsNoMixedContentDetected => '喺目前嘅執行階段設定度，冇偵測到明顯嘅混合內容問題。';
 
   @override
   String get webDiagnosticsCorsChecklist => 'CORS 檢查清單';
 
   @override
-  String get webDiagnosticsCorsChecklistItem1 =>
-      '• 喺 Access-Control-Allow-Origin 度允許瀏覽器嘅來源。';
+  String get webDiagnosticsCorsChecklistItem1 => '• 喺 Access-Control-Allow-Origin 度允許瀏覽器嘅來源。';
 
   @override
-  String get webDiagnosticsCorsChecklistItem2 =>
-      '• 喺 Access-Control-Allow-Headers 度包含 Authorization、X-Emby-Authorization 同 X-Emby-Token。';
+  String get webDiagnosticsCorsChecklistItem2 => '• 喺 Access-Control-Allow-Headers 度包含 Authorization、X-Emby-Authorization 同 X-Emby-Token。';
 
   @override
-  String get webDiagnosticsCorsChecklistItem3 =>
-      '• 為串流同跳轉行為公開 Content-Range 同 Accept-Ranges。';
+  String get webDiagnosticsCorsChecklistItem3 => '• 為串流同跳轉行為公開 Content-Range 同 Accept-Ranges。';
 
   @override
   String get webDiagnosticsCorsChecklistItem4 => '• 對 OPTIONS 預檢要求回傳 204。';
@@ -13512,8 +13349,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get note => '注意';
 
   @override
-  String get webDiagnosticsNonWebNote =>
-      '呢個診斷路由係為網頁版而設。如果你喺其他平台睇到呢版，呢啲檢查可能唔適用。';
+  String get webDiagnosticsNonWebNote => '呢個診斷路由係為網頁版而設。如果你喺其他平台睇到呢版，呢啲檢查可能唔適用。';
 
   @override
   String get backToServerSelect => '返去揀伺服器';
@@ -13522,8 +13358,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get signOutAllUsers => '登出所有使用者';
 
   @override
-  String get voiceSearchPermissionPermanentlyDenied =>
-      '麥克風權限已經永久拒絕咗。要喺系統設定度開返佢。';
+  String get voiceSearchPermissionPermanentlyDenied => '麥克風權限已經永久拒絕咗。要喺系統設定度開返佢。';
 
   @override
   String get voiceSearchPermissionRequired => '語音搜尋需要麥克風權限。';
@@ -13739,8 +13574,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get watchPartyServiceMoonbaseHint => '支援聊天、表情回應及投票。透過 Moonbase 運作。';
 
   @override
-  String get watchPartyServiceSyncPlayHint =>
-      'Jellyfin 內置功能，使用其他 Jellyfin 應用程式的朋友亦可加入。';
+  String get watchPartyServiceSyncPlayHint => 'Jellyfin 內置功能，使用其他 Jellyfin 應用程式的朋友亦可加入。';
 
   @override
   String get watchPartyServiceNote => '兩類房間都可以加入，此設定只決定你建立的房間類型。';
@@ -13805,8 +13639,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get watchPartyNeedsMoonbase => '此伺服器需要 Moonbase 才可使用觀影派對';
 
   @override
-  String get watchPartyNeedsMoonbaseHint =>
-      '請聯絡伺服器管理員安裝 Moonbase 插件。喺 Jellyfin 上面，就算冇裝都照樣用到 SyncPlay。';
+  String get watchPartyNeedsMoonbaseHint => '請聯絡伺服器管理員安裝 Moonbase 插件。喺 Jellyfin 上面，就算冇裝都照樣用到 SyncPlay。';
 
   @override
   String get watchPartyWrongPin => '呢個 PIN 唔啱。請再試一次。';
@@ -13830,8 +13663,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get watchPartyYours => '你的觀影派對';
 
   @override
-  String get watchPartyInviteHint =>
-      '可貼到任何聊天室，開啟後會顯示此伺服器的頁面，並附有「在 BooPlayer 開啟」按鈕。';
+  String get watchPartyInviteHint => '可貼到任何聊天室，開啟後會顯示此伺服器的頁面，並附有「在 BooPlayer 開啟」按鈕。';
 
   @override
   String get watchPartySendInvite => '發送邀請';
@@ -13840,8 +13672,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get watchPartyScanInvite => '用手機掃描取得邀請連結，再喺手機發送。或者直接分享代碼都得。';
 
   @override
-  String get watchPartyStartsTogether =>
-      '按下播放後會等候所有人嘅播放器準備好，最多 10秒，然後倒數 3、2、1。';
+  String get watchPartyStartsTogether => '按下播放後會等候所有人嘅播放器準備好，最多 10秒，然後倒數 3、2、1。';
 
   @override
   String get watchPartyStatusInSync => '已同步';
@@ -15299,23 +15130,18 @@ class AppLocalizationsYue extends AppLocalizations {
   String get libraryWriteAccessHowToFix => '點樣解決：';
 
   @override
-  String get libraryWriteAccessFixSteps =>
-      '1. 喺伺服器度，為你嘅媒體庫資料夾俾寫入權限畀 Jellyfin 服務使用者（例如 jellyfin 或者 Docker PUID/PGID）。\n\n2. 又或者去你嘅 Jellyfin 儀表板 -> 媒體庫，編輯呢個媒體庫，然後閂咗「Save artwork into media folders」，咁封面圖就會存喺 Jellyfin 嘅內部資料庫入面。';
+  String get libraryWriteAccessFixSteps => '1. 喺伺服器度，為你嘅媒體庫資料夾俾寫入權限畀 Jellyfin 服務使用者（例如 jellyfin 或者 Docker PUID/PGID）。\n\n2. 又或者去你嘅 Jellyfin 儀表板 -> 媒體庫，編輯呢個媒體庫，然後閂咗「Save artwork into media folders」，咁封面圖就會存喺 Jellyfin 嘅內部資料庫入面。';
 
   @override
   String get dismiss => '知道喇';
 
   @override
-  String libraryWriteAccessProactiveBody(
-    String libraryName,
-    String failedPath,
-  ) {
+  String libraryWriteAccessProactiveBody(String libraryName, String failedPath) {
     return '你嘅「$libraryName」媒體庫設定咗將封面圖直接存入媒體資料夾（「Save artwork into media folders」已經啟用）。不過 Jellyfin 測試過寫入權限，發現冇權限將檔案寫入呢個目錄：\n\n$failedPath';
   }
 
   @override
-  String get libraryWriteAccessReactiveBody =>
-      '睇嚟 Jellyfin 更新唔到封面圖。你個媒體庫設定咗將封面圖直接存入媒體資料夾（「Save artwork into media folders」已經啟用）。呢個錯誤通常係因為 Jellyfin 伺服器程序冇權限將檔案寫入你嘅媒體目錄。';
+  String get libraryWriteAccessReactiveBody => '睇嚟 Jellyfin 更新唔到封面圖。你個媒體庫設定咗將封面圖直接存入媒體資料夾（「Save artwork into media folders」已經啟用）。呢個錯誤通常係因為 Jellyfin 伺服器程序冇權限將檔案寫入你嘅媒體目錄。';
 
   @override
   String get replay => '重播';
@@ -15416,15 +15242,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get transcodeSubtitleBurnInAssDisabled => '直接播放已關閉，因此 ASS/SSA 字幕需要轉碼。';
 
   @override
-  String get transcodeSubtitleBurnInAssHint =>
-      '提示：在「播放」設定開啟「ASS/SSA 直接播放」，即可直接播放而無須轉碼。';
+  String get transcodeSubtitleBurnInAssHint => '提示：在「播放」設定開啟「ASS/SSA 直接播放」，即可直接播放而無須轉碼。';
 
   @override
   String get transcodeSubtitleBurnInPgsDisabled => '由於已關閉直接播放，PGS 字幕需要進行轉碼。';
 
   @override
-  String get transcodeSubtitleBurnInPgsHint =>
-      '提示：在「播放」設定開啟「PGS 直接播放」，即可直接播放而無須轉碼。';
+  String get transcodeSubtitleBurnInPgsHint => '提示：在「播放」設定開啟「PGS 直接播放」，即可直接播放而無須轉碼。';
 
   @override
   String transcodeSubtitleNotSupportedWithCodec(String codec) {
@@ -15432,18 +15256,12 @@ class AppLocalizationsYue extends AppLocalizations {
   }
 
   @override
-  String transcodeBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return '檔案位元率（$fileBitrate）超出已設定的串流上限（$maxBitrate）。';
   }
 
   @override
-  String transcodeServerBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeServerBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return '檔案位元率（$fileBitrate）超過伺服器設定的串流上限（$maxBitrate）。';
   }
 
@@ -15454,31 +15272,25 @@ class AppLocalizationsYue extends AppLocalizations {
   String get transcodeResolutionHint => '提示：在「播放」設定提高「最高解像度」，以允許直接串流。';
 
   @override
-  String get transcodeVideoRangeNotSupported =>
-      '此顯示器不支援該影片動態範圍（例如 Dolby Vision / HDR）。';
+  String get transcodeVideoRangeNotSupported => '此顯示器不支援該影片動態範圍（例如 Dolby Vision / HDR）。';
 
   @override
-  String get transcodeDolbyVisionProfile7ElDisabled =>
-      '已停用 Dolby Vision Profile 7 增強層直接播放。';
+  String get transcodeDolbyVisionProfile7ElDisabled => '已停用 Dolby Vision Profile 7 增強層直接播放。';
 
   @override
-  String get transcodeDolbyVisionProfile7ElHint =>
-      '提示：如顯示器支援，請在「播放」設定開啟「Dolby Vision Profile 7 直接播放」。';
+  String get transcodeDolbyVisionProfile7ElHint => '提示：如顯示器支援，請在「播放」設定開啟「Dolby Vision Profile 7 直接播放」。';
 
   @override
-  String get transcodeDolbyVisionFallbackPreferenceTranscode =>
-      '根據用戶設定，Dolby Vision 後備模式優先使用轉碼。';
+  String get transcodeDolbyVisionFallbackPreferenceTranscode => '根據用戶設定，Dolby Vision 後備模式優先使用轉碼。';
 
   @override
-  String get transcodeDolbyVisionFallbackHint =>
-      '提示：在「播放」設定將「Dolby Vision 後備模式」設為「以 HDR10 播放」，以避免轉碼。';
+  String get transcodeDolbyVisionFallbackHint => '提示：在「播放」設定將「Dolby Vision 後備模式」設為「以 HDR10 播放」，以避免轉碼。';
 
   @override
   String get transcodeDisplayReportsNoHdr => '已連接的顯示器未回報支援 HDR 或 Dolby Vision。';
 
   @override
-  String get transcodeDisplayLacksHdr10ForFallback =>
-      '已連接的顯示器不支援 Dolby Vision 後備模式所需的 HDR10。';
+  String get transcodeDisplayLacksHdr10ForFallback => '已連接的顯示器不支援 Dolby Vision 後備模式所需的 HDR10。';
 
   @override
   String get transcodeAudioSampleRateNotSupported => '唔支援此音訊取樣率。';
@@ -15555,8 +15367,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get impellerRendering => '算圖引擎（Impeller）';
 
   @override
-  String get impellerRenderingSubtitle =>
-      'Impeller 係 Flutter 新一代嘅 GPU 算圖器，動畫會順啲、少啲窒。喺部分電視盒同舊 GPU 上面可能會有花屏或者黑畫面；如果你見到咁就閂咗佢。「自動」會為你部裝置揀最啱嘅預設值。要重新啟動 BooPlayer 先生效。';
+  String get impellerRenderingSubtitle => 'Impeller 係 Flutter 新一代嘅 GPU 算圖器，動畫會順啲、少啲窒。喺部分電視盒同舊 GPU 上面可能會有花屏或者黑畫面；如果你見到咁就閂咗佢。「自動」會為你部裝置揀最啱嘅預設值。要重新啟動 BooPlayer 先生效。';
 
   @override
   String get impellerAuto => '自動';
@@ -15571,8 +15382,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get impellerRestartTitle => '需要重新啟動';
 
   @override
-  String get impellerRestartMessage =>
-      'BooPlayer 要重新啟動先可以更改算圖引擎。而家閂咗個應用程式，再開返就會生效。';
+  String get impellerRestartMessage => 'BooPlayer 要重新啟動先可以更改算圖引擎。而家閂咗個應用程式，再開返就會生效。';
 
   @override
   String get impellerCloseNow => '而家閂咗應用程式';
@@ -15970,8 +15780,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get openTrailersExternally => '在外部應用程式開啟預告片';
 
   @override
-  String get openTrailersExternallySubtitle =>
-      '改為在 YouTube 應用程式或瀏覽器開啟預告片，而非使用內置播放器';
+  String get openTrailersExternallySubtitle => '改為在 YouTube 應用程式或瀏覽器開啟預告片，而非使用內置播放器';
 
   @override
   String get hideDetailsMediaDescription => '隱藏媒體簡介';
@@ -16028,8 +15837,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get minimalistEpisodeDetails => '簡約模式集數詳情';
 
   @override
-  String get minimalistEpisodeDetailsSubtitle =>
-      '在「簡約」模式的劇集卡片上顯示每集的簡介、片長及觀看進度。';
+  String get minimalistEpisodeDetailsSubtitle => '在「簡約」模式的劇集卡片上顯示每集的簡介、片長及觀看進度。';
 
   @override
   String get hideHomeMediaDescription => '隱藏媒體簡介';
@@ -16300,8 +16108,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get setupMoonbaseHint => '免費的伺服器外掛程式，解鎖更多 BooPlayer 功能';
 
   @override
-  String get setupMoonbaseIntro =>
-      'Moonbase 係免費嘅，會喺你嘅伺服器上運行。安裝之後，BooPlayer 即可享有：';
+  String get setupMoonbaseIntro => 'Moonbase 係免費嘅，會喺你嘅伺服器上運行。安裝之後，BooPlayer 即可享有：';
 
   @override
   String get setupMoonbaseAskAdmin => '只有伺服器管理員先可以安裝。將呢條連結傳送俾佢哋。';
@@ -16313,8 +16120,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get setupMoonbaseInstalling => '安裝緊 Moonbase...';
 
   @override
-  String get setupMoonbaseInstalled =>
-      'Moonbase 已安裝。伺服器重新啟動後就會啟用，到時會中斷目前播放緊嘅內容。';
+  String get setupMoonbaseInstalled => 'Moonbase 已安裝。伺服器重新啟動後就會啟用，到時會中斷目前播放緊嘅內容。';
 
   @override
   String get setupMoonbaseRestarting => '伺服器重新啟動緊。恢復正常後，Moonbase 就會啟用。';
@@ -16400,8 +16206,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get showBookDiscoverTab => '顯示書籍媒體庫探索分頁';
 
   @override
-  String get showBookDiscoverTabDescription =>
-      '在書籍及有聲書媒體庫中瀏覽來自 Open Library 及 LibriVox 的作品';
+  String get showBookDiscoverTabDescription => '在書籍及有聲書媒體庫中瀏覽來自 Open Library 及 LibriVox 的作品';
 
   @override
   String get bookFoldersAsSeries => '將書籍資料夾視為系列';
@@ -16433,12 +16238,10 @@ class AppLocalizationsYue extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadTranscodedForegroundNote =>
-      '轉碼畫質僅於開啟 BooPlayer 時下載。原始畫質亦支援背景下載。';
+  String get autoDownloadTranscodedForegroundNote => '轉碼畫質僅於開啟 BooPlayer 時下載。原始畫質亦支援背景下載。';
 
   @override
-  String get autoDownloadTranscodedRunningNote =>
-      '轉碼下載中斷後無法續傳，需要重新開始。原始畫質可以續傳。';
+  String get autoDownloadTranscodedRunningNote => '轉碼下載中斷後無法續傳，需要重新開始。原始畫質可以續傳。';
 
   @override
   String get autoDownloadForegroundOnly => '僅於開啟 BooPlayer 時下載';
@@ -16463,8 +16266,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get smartDownloadsEnable => '下載後續集數';
 
   @override
-  String get smartDownloadsEnableDescription =>
-      '在任何裝置看完一集後，BooPlayer 會下載後續集數。透過這項功能下載的集數在觀看後會自動刪除。';
+  String get smartDownloadsEnableDescription => '在任何裝置看完一集後，BooPlayer 會下載後續集數。透過這項功能下載的集數在觀看後會自動刪除。';
 
   @override
   String get smartDownloadsKeepReady => '保留已下載集數';
@@ -16508,8 +16310,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get removeWatchedDownloads => '移除已觀看的下載內容';
 
   @override
-  String get removeWatchedDownloadsSubtitle =>
-      '設定手動下載的劇集及電影在觀看後的移除時間。只會移除開啟此功能後才觀看的項目';
+  String get removeWatchedDownloadsSubtitle => '設定手動下載的劇集及電影在觀看後的移除時間。只會移除開啟此功能後才觀看的項目';
 
   @override
   String get removeWatchedAsk => '先詢問我';
@@ -16547,16 +16348,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get autoDownloadBackgroundRefresh => '背景檢查';
 
   @override
-  String get autoDownloadBackgroundRefreshSubtitle =>
-      '允許系統在關閉 BooPlayer 時定期檢查新集數';
+  String get autoDownloadBackgroundRefreshSubtitle => '允許系統在關閉 BooPlayer 時定期檢查新集數';
 
   @override
-  String get autoDownloadBackgroundRefreshDenied =>
-      'BooPlayer 的背景 App 重新整理已停用。請在 iOS 設定中啟用。';
+  String get autoDownloadBackgroundRefreshDenied => 'BooPlayer 的背景 App 重新整理已停用。請在 iOS 設定中啟用。';
 
   @override
-  String get autoDownloadBackgroundRestrictedAndroid =>
-      'Android 設定已限制 BooPlayer 的背景運作。';
+  String get autoDownloadBackgroundRestrictedAndroid => 'Android 設定已限制 BooPlayer 的背景運作。';
 
   @override
   String get autoDownloadCheckNow => '立即檢查';
@@ -16613,11 +16411,7 @@ class AppLocalizationsYue extends AppLocalizations {
   }
 
   @override
-  String downloadNotificationTransfer(
-    String name,
-    String progress,
-    String timeRemaining,
-  ) {
+  String downloadNotificationTransfer(String name, String progress, String timeRemaining) {
     return '$name — $progress · $timeRemaining';
   }
 
@@ -16749,8 +16543,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get siriRemoteSwipeSensitivity => '觸控板滑動靈敏度';
 
   @override
-  String get siriRemoteSwipeSensitivityDescription =>
-      '每次在 Siri Remote 觸控板滑動時，焦點移動的距離';
+  String get siriRemoteSwipeSensitivityDescription => '每次在 Siri Remote 觸控板滑動時，焦點移動的距離';
 
   @override
   String get appleTvHomeScreen => 'Apple TV 主畫面';
@@ -16759,8 +16552,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get topShelf => '置頂列';
 
   @override
-  String get topShelfDescription =>
-      '選取 BooPlayer 圖示時，Apple TV 主畫面上方所顯示的內容。此設定只會儲存在這部裝置。';
+  String get topShelfDescription => '選取 BooPlayer 圖示時，Apple TV 主畫面上方所顯示的內容。此設定只會儲存在這部裝置。';
 
   @override
   String get topShelfLatestMedia => '最新媒體';
@@ -16772,8 +16564,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get keepVideoClearOfDynamicIsland => '避免影片被動態島遮擋';
 
   @override
-  String get keepVideoClearOfDynamicIslandDescription =>
-      '橫向播放時，鏡頭開孔會遮擋螢幕其中一邊。開啟後畫面會避開該位置，只會影響寬度足以延伸至該處的影片。';
+  String get keepVideoClearOfDynamicIslandDescription => '橫向播放時，鏡頭開孔會遮擋螢幕其中一邊。開啟後畫面會避開該位置，只會影響寬度足以延伸至該處的影片。';
 
   @override
   String get bottomNavbarStyle => '底部列樣式';
@@ -16791,8 +16582,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get bottomNavbarTabs => '底部列分頁';
 
   @override
-  String get bottomNavbarTabsDescription =>
-      '在「主頁」與「你」之間最多可釘選 3 個分頁。其餘分頁都會收納在底部導覽選單。';
+  String get bottomNavbarTabsDescription => '在「主頁」與「你」之間最多可釘選 3 個分頁。其餘分頁都會收納在底部導覽選單。';
 
   @override
   String get bottomNavbarTabsAutomatic => '自動';
@@ -16816,8 +16606,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get bottomNavbarSplitSearchNote => '使用「分隔式」樣式時，搜尋永遠會有獨立按鈕。';
 
   @override
-  String get bottomNavbarButtonsNote =>
-      '這些設定會決定底部導覽選單顯示的內容，以及可釘選至底部列的分頁。已在底部列上的分頁不會列於此處。';
+  String get bottomNavbarButtonsNote => '這些設定會決定底部導覽選單顯示的內容，以及可釘選至底部列的分頁。已在底部列上的分頁不會列於此處。';
 
   @override
   String get navYou => '你';
@@ -17026,8 +16815,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get siloPasswordChangeFailed => '改唔到密碼。請再試一次。';
 
   @override
-  String get siloPasswordChangeUnavailable =>
-      '呢個帳戶用緊臨時密碼，而且呢部伺服器唔容許喺呢度更改密碼。請先去 Silo 網頁版更改，然後再登入。';
+  String get siloPasswordChangeUnavailable => '呢個帳戶用緊臨時密碼，而且呢部伺服器唔容許喺呢度更改密碼。請先去 Silo 網頁版更改，然後再登入。';
 
   @override
   String get siloPasswordChangedSignInAgain => '密碼已更改。請用新密碼登入。';
@@ -17200,11 +16988,7 @@ class AppLocalizationsYue extends AppLocalizations {
   }
 
   @override
-  String playbackInfoResolutionConverted(
-    String name,
-    String size,
-    String source,
-  ) {
+  String playbackInfoResolutionConverted(String name, String size, String source) {
     return '$name（$size，由 $source 轉換）';
   }
 
@@ -17432,8 +17216,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get playerTransportPosition => '播放按鈕';
 
   @override
-  String get playerTransportPositionDescription =>
-      '在影片中央顯示播放、跳過與快轉/倒轉按鈕，或固定於底部列';
+  String get playerTransportPositionDescription => '在影片中央顯示播放、跳過與快轉/倒轉按鈕，或固定於底部列';
 
   @override
   String get playerTransportOnScreen => '畫面上';
@@ -17582,8 +17365,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get siloCodeSignInOff => '呢部伺服器已關閉使用代碼登入功能。';
 
   @override
-  String get siloCodeSignInPasswordChangeRequired =>
-      '呢個帳戶用緊臨時密碼。請先用密碼登入一次嚟更改密碼。';
+  String get siloCodeSignInPasswordChangeRequired => '呢個帳戶用緊臨時密碼。請先用密碼登入一次嚟更改密碼。';
 
   @override
   String get siloApproveSignIn => '批准登入';
@@ -17598,8 +17380,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get siloApproveSignInDone => '已批准。另一部裝置登入緊。';
 
   @override
-  String get siloApproveSignInNoRequest =>
-      '搵唔到對應呢組代碼嘅待處理登入。請檢查代碼，或者喺另一部裝置取得新代碼。';
+  String get siloApproveSignInNoRequest => '搵唔到對應呢組代碼嘅待處理登入。請檢查代碼，或者喺另一部裝置取得新代碼。';
 
   @override
   String get siloNativeOfferTitle => '直接連接 Silo？';
@@ -17616,12 +17397,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get siloNativeOfferKeep => '保留 Jellyfin';
 
   @override
-  String get siloAppUpdateRequired =>
-      '呢個 Silo 伺服器需要較新版本嘅 Moonfin。請更新 Moonfin 後再使用。';
+  String get siloAppUpdateRequired => '呢個 Silo 伺服器需要較新版本嘅 Moonfin。請更新 Moonfin 後再使用。';
 
   @override
-  String get siloServerUpdateRequired =>
-      '呢個 Silo 伺服器版本太舊，唔相容目前嘅 Moonfin。請更新 Silo 後再使用。';
+  String get siloServerUpdateRequired => '呢個 Silo 伺服器版本太舊，唔相容目前嘅 Moonfin。請更新 Silo 後再使用。';
 
   @override
   String get siloTooManyAttempts => '嘗試次數過多。請稍後再試。';
@@ -17724,8 +17503,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get rommAccount => 'RomM 帳戶';
 
   @override
-  String get rommAccountIntro =>
-      '連結你的 RomM 帳戶，即可從你的 RomM 媒體庫遊玩遊戲，並將存檔保留在 RomM。';
+  String get rommAccountIntro => '連結你的 RomM 帳戶，即可從你的 RomM 媒體庫遊玩遊戲，並將存檔保留在 RomM。';
 
   @override
   String get rommLinkAccount => '連結 RomM 帳戶';
@@ -17753,8 +17531,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get rommLinked => '你的 RomM 帳戶已連結。';
 
   @override
-  String get rommUnlinkNote =>
-      '解除連結後，BooPlayer 會停止使用你的 RomM 金鑰。該金鑰會保留在 RomM，直至你在 API 權杖中將其移除。';
+  String get rommUnlinkNote => '解除連結後，BooPlayer 會停止使用你的 RomM 金鑰。該金鑰會保留在 RomM，直至你在 API 權杖中將其移除。';
 
   @override
   String get rommUnlink => '解除連結';
@@ -17795,12 +17572,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get readOnTmdb => '在 TMDB 閱讀';
 
   @override
-  String get embyOnlyAddServerSubtitle =>
-      'With your Emby Connect account, or by address';
+  String get embyOnlyAddServerSubtitle => 'With your Emby Connect account, or by address';
 
   @override
-  String get embyOnlyAddressChoice =>
-      'An Emby server on your network or online';
+  String get embyOnlyAddressChoice => 'An Emby server on your network or online';
 
   @override
   String get embyOnlyDetectNote => 'Works with Emby servers.';
@@ -17826,8 +17601,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get addServerAddressHelp => '與在瀏覽器中開啟的網址相同，並包括連接埠。';
 
   @override
-  String get addServerDetectNote =>
-      '支援 Jellyfin、Emby 及 Silo。輸入 Plex 位址會開啟 Plex 登入頁面。';
+  String get addServerDetectNote => '支援 Jellyfin、Emby 及 Silo。輸入 Plex 位址會開啟 Plex 登入頁面。';
 
   @override
   String addServerChecking(String address) {
@@ -18016,34 +17790,22 @@ class AppLocalizationsYue extends AppLocalizations {
   }
 
   @override
-  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return '如要在主頁顯示專輯、演出者或音訊播放清單，請先開啟「$setting」。然後前往「列」，在「$disabled」下打開「$group」並開啟其中一項。';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRows(
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRows(String group, String disabled) {
     return '合集列已關閉。如要顯示，請前往「列」，在「$disabled」下開啟「$group」，然後將其啟用。';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return '如要在主頁顯示合集列，請先開啟「$setting」。然後前往「列」，在「$disabled」下開啟「$group」，並將其啟用。';
   }
 
   @override
-  String get settingsPreviewRowsOffInKidsMode =>
-      '兒童模式會在主頁隱藏這些列，因此這些設定不會改變主頁畫面。';
+  String get settingsPreviewRowsOffInKidsMode => '兒童模式會在主頁隱藏這些列，因此這些設定不會改變主頁畫面。';
 
   @override
   String settingsPreviewNeedsRowInRows(String disabled) {
@@ -18068,8 +17830,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get settingsPreviewCollectionsEmpty => '目前沒有合集可顯示，因此主頁不會顯示此列。';
 
   @override
-  String get settingsPreviewShowEpisodesNote =>
-      '這只會變更在「列」中新增的單一合集列。合集列的外觀維持不變。';
+  String get settingsPreviewShowEpisodesNote => '這只會變更在「列」中新增的單一合集列。合集列的外觀維持不變。';
 
   @override
   String get settingsPreviewSaved => '已儲存';
@@ -18193,8 +17954,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get calendarSettingsStyle => '日曆樣式';
 
   @override
-  String get calendarSettingsStyleDescription =>
-      '「日曆」按鈕開啟的檢視畫面。兩種模式都只需一按即可切換至完整月曆。';
+  String get calendarSettingsStyleDescription => '「日曆」按鈕開啟的檢視畫面。兩種模式都只需一按即可切換至完整月曆。';
 
   @override
   String get calendarSettingsStyleAgenda => '日程表';
@@ -18224,8 +17984,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get calendarSettingsUnmonitored => '包括未監控項目';
 
   @override
-  String get calendarSettingsUnmonitoredSubtitle =>
-      '同時列出 Sonarr 及 Radarr 未設定下載的單集與電影';
+  String get calendarSettingsUnmonitoredSubtitle => '同時列出 Sonarr 及 Radarr 未設定下載的單集與電影';
 
   @override
   String get calendarSettingsSpecials => '特價商品';
@@ -18243,8 +18002,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get calendarSettingsColorBy => '顏色依據';
 
   @override
-  String get calendarSettingsColorByDescription =>
-      '「類型」會區分單集與電影。「狀態」會顯示媒體庫已有、即將推出或缺少的項目。';
+  String get calendarSettingsColorByDescription => '「類型」會區分單集與電影。「狀態」會顯示媒體庫已有、即將推出或缺少的項目。';
 
   @override
   String get calendarSettingsColorByType => '類型';
@@ -18417,8 +18175,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get afterHoursCableCrawlGenre => '方格蛇行';
 
   @override
-  String get afterHoursCableCrawlPitch =>
-      '操控 HDMI 線喺電視櫃後面穿插，駁入訊號。每攞到一格訊號，條線就會變長。';
+  String get afterHoursCableCrawlPitch => '操控 HDMI 線喺電視櫃後面穿插，駁入訊號。每攞到一格訊號，條線就會變長。';
 
   @override
   String get afterHoursCableCrawlRemote => '方向鍵轉彎。電線唔會停。';
@@ -18433,8 +18190,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get afterHoursCaseStackGenre => '單鍵疊高';
 
   @override
-  String get afterHoursCaseStackPitch =>
-      '用你媒體庫入面嘅作品，將 Blu-ray 碟盒疊成書架咁高嘅高塔。突出邊緣嘅部分會被切走，所以一定要對到正一正。';
+  String get afterHoursCaseStackPitch => '用你媒體庫入面嘅作品，將 Blu-ray 碟盒疊成書架咁高嘅高塔。突出邊緣嘅部分會被切走，所以一定要對到正一正。';
 
   @override
   String get afterHoursCaseStackRemote => '按 OK 放下影碟盒。';
@@ -18449,8 +18205,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get afterHoursPixelPurgeGenre => '擋板打磚塊';
 
   @override
-  String get afterHoursPixelPurgePitch =>
-      '編碼出錯令畫面滿佈起格雜訊，仲會每秒慢慢向下逼近。用進度條反彈播放鍵，喺佢哋掂到進度條之前清除晒佢哋。';
+  String get afterHoursPixelPurgePitch => '編碼出錯令畫面滿佈起格雜訊，仲會每秒慢慢向下逼近。用進度條反彈播放鍵，喺佢哋掂到進度條之前清除晒佢哋。';
 
   @override
   String get afterHoursPixelPurgeRemote => '左右鍵滑動進度條。個波會自動發射。';
@@ -19056,12 +18811,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get showOriginalTitle => '顯示原始標題';
 
   @override
-  String get showOriginalTitleDetailsDescription =>
-      '當原始標題與本地化標題不同時，在詳情頁面顯示原始標題';
+  String get showOriginalTitleDetailsDescription => '當原始標題與本地化標題不同時，在詳情頁面顯示原始標題';
 
   @override
-  String get showOriginalTitleLibraryDescription =>
-      '當原始標題與本地化標題不同時，在媒體庫項目顯示原始標題';
+  String get showOriginalTitleLibraryDescription => '當原始標題與本地化標題不同時，在媒體庫項目顯示原始標題';
 
   @override
   String get originalTitleModeOff => '關';
@@ -19233,8 +18986,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String shufflePickMovieCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19248,8 +19000,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String shufflePickShowCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19263,8 +19014,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String shufflePickTitleCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19426,8 +19176,7 @@ class AppLocalizationsYue extends AppLocalizations {
 
   @override
   String shufflePickCount(int current, int total) {
-    final intl.NumberFormat totalNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19653,8 +19402,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get detailScreenStyleAmber => 'Amber';
 
   @override
-  String get setupDetailAmberHint =>
-      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+  String get setupDetailAmberHint => 'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
 
   @override
   String get themeAmber => 'Amber';
@@ -19698,8 +19446,7 @@ class AppLocalizationsYue extends AppLocalizations {
   }
 
   @override
-  String get exploreSearchEverything =>
-      'Search everything, with people and episodes';
+  String get exploreSearchEverything => 'Search everything, with people and episodes';
 
   @override
   String get playerCaptionSleep => 'Sleep';
@@ -19745,12 +19492,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get playerTroubleGeneric => 'The player couldn\'t open this file.';
 
   @override
-  String get playerTroubleNothingCame =>
-      'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
+  String get playerTroubleNothingCame => 'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
 
   @override
-  String get playerTroubleServerRefused =>
-      'The server wouldn\'t send this file.';
+  String get playerTroubleServerRefused => 'The server wouldn\'t send this file.';
 
   @override
   String playerTroubleLower(String rate) {
@@ -19811,8 +19556,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get artworkForEveryone => 'Use for everyone';
 
   @override
-  String get artworkForEveryoneNote =>
-      'This replaces the picture on the server for everyone who uses it.';
+  String get artworkForEveryoneNote => 'This replaces the picture on the server for everyone who uses it.';
 
   @override
   String get artworkShared => 'The picture is on the server now';
@@ -19912,8 +19656,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get calendarCaughtUp => 'You haven\'t missed a thing';
 
   @override
-  String get calendarFollowNothing =>
-      'Shows you watch or add to your list turn up here with the dates of their next episodes';
+  String get calendarFollowNothing => 'Shows you watch or add to your list turn up here with the dates of their next episodes';
 
   @override
   String get calendarFindShow => 'Find a title';
@@ -20008,8 +19751,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get arabicTitles => 'Arabic titles, posters and logos';
 
   @override
-  String get arabicTitlesNote =>
-      'Shows the Arabic ones a movie or show has. Library names stay as they are.';
+  String get arabicTitlesNote => 'Shows the Arabic ones a movie or show has. Library names stay as they are.';
 
   @override
   String get orbitTitle => 'Orbit';
@@ -20072,8 +19814,7 @@ class AppLocalizationsYue extends AppLocalizations {
   String get showDownloadProgress => 'Show download progress';
 
   @override
-  String get showDownloadProgressSubtitle =>
-      'A small pill above the tabs while something downloads';
+  String get showDownloadProgressSubtitle => 'A small pill above the tabs while something downloads';
 
   @override
   String get hideDownloadProgress => 'Hide until the next download';
@@ -20088,15 +19829,13 @@ class AppLocalizationsYue extends AppLocalizations {
   String get downloadKeepOpenTitle => 'Download in progress';
 
   @override
-  String get downloadKeepOpenBody =>
-      'Stay in the app for a faster download. Closing it stops the download.';
+  String get downloadKeepOpenBody => 'Stay in the app for a faster download. Closing it stops the download.';
 
   @override
   String get downloadStoppedTitle => 'Download stopped';
 
   @override
-  String get downloadStoppedBody =>
-      'The download stopped because the app was closed';
+  String get downloadStoppedBody => 'The download stopped because the app was closed';
 
   @override
   String get waitGamesPlay => 'Play while it downloads';
@@ -20152,12 +19891,10 @@ class AppLocalizationsYue extends AppLocalizations {
   String get searchRecent => 'Recent searches';
 
   @override
-  String get artworkNoSources =>
-      'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
+  String get artworkNoSources => 'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
 
   @override
-  String get artworkNoOthers =>
-      'The sources have no other pictures for this title';
+  String get artworkNoOthers => 'The sources have no other pictures for this title';
 
   @override
   String get viewerNameTitle => 'What should we call you?';
@@ -20263,11 +20000,71 @@ class AppLocalizationsYue extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get arabicArtCheck => 'Check Arabic posters';
+
+  @override
+  String get arabicArtCheckNote => 'Asks your server about a few titles and shows what it answered.';
+
+  @override
+  String get arabicArtCheckStart => 'Start';
+
+  @override
+  String get arabicArtCheckAgain => 'Check again';
+
+  @override
+  String get arabicArtCheckCopy => 'Copy the result';
+
+  @override
+  String get arabicArtCheckCopied => 'Result copied';
+
+  @override
+  String arabicArtCheckProgress(int done, int total) {
+    return '$done of $total';
+  }
+
+  @override
+  String get arabicArtCheckContents => 'The copied result has the names of the titles below. It has no server address and no account name.';
+
+  @override
+  String get arabicArtCheckOff => 'Arabic titles and posters are turned off in Appearance.';
+
+  @override
+  String arabicArtCheckWorking(int count, int total) {
+    return 'Your server has Arabic posters for $count of $total titles, and they can be shown.';
+  }
+
+  @override
+  String get arabicArtCheckBlocked => 'Your server has Arabic posters, but this device couldn\'t load the picture. The network may be blocking its source.';
+
+  @override
+  String get arabicArtCheckNone => 'The picture sources answered, but had no Arabic poster for these titles.';
+
+  @override
+  String get arabicArtCheckNoPictures => 'Your server found no pictures at all. It may not be able to reach its picture sources, or they\'re turned off for the library.';
+
+  @override
+  String get arabicArtCheckRefused => 'Your server doesn\'t let this account look for pictures.';
+
+  @override
+  String get arabicArtCheckUnreachable => 'Your server didn\'t answer.';
+
+  @override
+  String get arabicArtCheckNoTitles => 'There are no movies or shows to check.';
+
+  @override
+  String arabicArtCheckLine(int arabic, int total) {
+    return 'Arabic $arabic of $total';
+  }
+
+  @override
+  String get arabicArtCheckLineFailed => 'No answer';
 }
 
 /// The translations for Yue Chinese Cantonese, as used in China (`yue_CN`).
 class AppLocalizationsYueCn extends AppLocalizationsYue {
-  AppLocalizationsYueCn() : super('yue_CN');
+  AppLocalizationsYueCn(): super('yue_CN');
 
   @override
   String get appTitle => 'BooPlayer';
@@ -20550,8 +20347,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get secureStorageUnavailable => '安全存储不可用';
 
   @override
-  String get secureStorageUnavailableMessage =>
-      'BooPlayer 无法访问您的系统密钥环。登录可以继续，但在密钥环解锁之前，安全令牌存储可能不可用。';
+  String get secureStorageUnavailableMessage => 'BooPlayer 无法访问您的系统密钥环。登录可以继续，但在密钥环解锁之前，安全令牌存储可能不可用。';
 
   @override
   String get ok => '好的';
@@ -20837,8 +20633,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get recommendationSystem => '推荐系统';
 
   @override
-  String get recommendationSystemSubtitle =>
-      '使用“BooPlayer 推荐”本地媒体库算法、您媒体服务器上的“服务器推荐”，或在线 TMDb 相似度指标。注意：在线推荐需要集成 Seerr。';
+  String get recommendationSystemSubtitle => '使用“BooPlayer 推荐”本地媒体库算法、您媒体服务器上的“服务器推荐”，或在线 TMDb 相似度指标。注意：在线推荐需要集成 Seerr。';
 
   @override
   String get recommendationSystemMoonfin => 'BooPlayer 推荐';
@@ -20856,15 +20651,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get recommendationsApplyParentalRatingCap => '对推荐应用分级限制';
 
   @override
-  String get recommendationsApplyParentalRatingCapSubtitle =>
-      '根据目标媒体的家长分级限制“BooPlayer 推荐”内容';
+  String get recommendationsApplyParentalRatingCapSubtitle => '根据目标媒体的家长分级限制“BooPlayer 推荐”内容';
 
   @override
   String get interfaceStyle => '界面风格';
 
   @override
-  String get interfaceStyleSubtitle =>
-      '“自动”会匹配您的设备。选择 Apple 或 Material 可强制使用对应外观。';
+  String get interfaceStyleSubtitle => '“自动”会匹配您的设备。选择 Apple 或 Material 可强制使用对应外观。';
 
   @override
   String get appIcon => '应用图标';
@@ -20951,8 +20744,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get oledModeVivid => '鲜艳';
 
   @override
-  String get glassQualitySubtitle =>
-      '“自动”会为此设备选择最佳玻璃效果。“完整”会强制启用真实模糊；“精简”则使用更轻量的玻璃效果，以节省 GPU 功耗。';
+  String get glassQualitySubtitle => '“自动”会为此设备选择最佳玻璃效果。“完整”会强制启用真实模糊；“精简”则使用更轻量的玻璃效果，以节省 GPU 功耗。';
 
   @override
   String get glassQualityAuto => '汽车';
@@ -20967,8 +20759,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get performanceMode => '性能';
 
   @override
-  String get performanceModeSubtitle =>
-      '“自动”会检测此设备，并在内存较小的设备上适度降低开销：在内存中保留更少图片，并将预告片保持为静态画面。下次启动后完全生效。';
+  String get performanceModeSubtitle => '“自动”会检测此设备，并在内存较小的设备上适度降低开销：在内存中保留更少图片，并将预告片保持为静态画面。下次启动后完全生效。';
 
   @override
   String get performanceModeAuto => '汽车';
@@ -20983,8 +20774,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get rendererMode => '渲染器';
 
   @override
-  String get rendererModeSubtitle =>
-      '“自动”会在能够流畅运行的设备上使用 Impeller，其他设备则使用 Skia。如果动画或视频显示异常，请选择 Skia。下次启动后生效。';
+  String get rendererModeSubtitle => '“自动”会在能够流畅运行的设备上使用 Impeller，其他设备则使用 Skia。如果动画或视频显示异常，请选择 Skia。下次启动后生效。';
 
   @override
   String get rendererModeAuto => '汽车';
@@ -20996,8 +20786,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get trailerPreviewHeldBack => '由于此设备的“性能”已设为“精简”，现已关闭';
 
   @override
-  String get settingsAppearanceThemeSubtitle =>
-      '在 BooPlayer 和 Neon Pulse 之间切换，无需重新启动应用程序';
+  String get settingsAppearanceThemeSubtitle => '在 BooPlayer 和 Neon Pulse 之间切换，无需重新启动应用程序';
 
   @override
   String get customThemeTitle => '自定义主题';
@@ -21009,8 +20798,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get keyboardStyle => '键盘样式';
 
   @override
-  String get keyboardStyleDescription =>
-      '“原生”使用您电视自带的键盘。“经典”为 Moonfin 原版键盘。“玻璃”为按键更大的磨砂面板。“停靠”铺满屏幕底部，并在按键上方显示您输入的内容。';
+  String get keyboardStyleDescription => '“原生”使用您电视自带的键盘。“经典”为 Moonfin 原版键盘。“玻璃”为按键更大的磨砂面板。“停靠”铺满屏幕底部，并在按键上方显示您输入的内容。';
 
   @override
   String get keyboardStyleNative => '原生';
@@ -22087,8 +21875,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String get subtitleDownloadedPending =>
-      '字幕已下载。当 Jellyfin 刷新项目时，可能需要一些时间才会出现。';
+  String get subtitleDownloadedPending => '字幕已下载。当 Jellyfin 刷新项目时，可能需要一些时间才会出现。';
 
   @override
   String noRemoteSubtitlesFound(String language) {
@@ -22769,8 +22556,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get videoRenderer => '视频渲染器';
 
   @override
-  String get videoRendererDescription =>
-      '原生窗口可提供最流畅的画面，并将 HDR 信号原样输出至显示器。如果视频播放异常，请尝试其他选项。';
+  String get videoRendererDescription => '原生窗口可提供最流畅的画面，并将 HDR 信号原样输出至显示器。如果视频播放异常，请尝试其他选项。';
 
   @override
   String get videoRendererNativeWindow => '原生窗口（推荐）';
@@ -22813,8 +22599,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get bookReadingUnavailableTitle => '无法在 Apple TV 上阅读书籍';
 
   @override
-  String get bookReadingUnavailableMessage =>
-      '请在手机、平板或电脑上的 BooPlayer 中打开阅读。有声书仍可在此播放。';
+  String get bookReadingUnavailableMessage => '请在手机、平板或电脑上的 BooPlayer 中打开阅读。有声书仍可在此播放。';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -22948,8 +22733,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String get reloadReaderPlatformHint =>
-      '切换到支持的平台目标（Android、iOS、macOS）后使用 Reload Reader。';
+  String get reloadReaderPlatformHint => '切换到支持的平台目标（Android、iOS、macOS）后使用 Reload Reader。';
 
   @override
   String get openExternally => '对外开放';
@@ -23066,8 +22850,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get seriesRecordingNotRecordedEpisodes => '尚未录制的分集';
 
   @override
-  String get seriesRecordingNotRecordedEpisodesDescription =>
-      '跳过媒体库中已有的单集，每集仅录制一次';
+  String get seriesRecordingNotRecordedEpisodesDescription => '跳过媒体库中已有的单集，每集仅录制一次';
 
   @override
   String get seriesRecordingNewEpisodesOnly => '仅录制新集';
@@ -23833,8 +23616,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get seasonalRowAllYear => '全年显示';
 
   @override
-  String get seasonalRowAllYearDescription =>
-      '在节假日期间以外也显示节假日行，每天轮换显示一个已勾选的节假日。';
+  String get seasonalRowAllYearDescription => '在节假日期间以外也显示节假日行，每天轮换显示一个已勾选的节假日。';
 
   @override
   String get holidayNewYear => '新年';
@@ -23937,8 +23719,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get cropBlackBars => '裁剪黑边';
 
   @override
-  String get settingsCropBlackBarsDescription =>
-      '播放开始后自动检测并裁剪画面黑边，以铺满屏幕。可在播放器缩放按钮中重新裁剪。';
+  String get settingsCropBlackBarsDescription => '播放开始后自动检测并裁剪画面黑边，以铺满屏幕。可在播放器缩放按钮中重新裁剪。';
 
   @override
   String get cropBlackBarsRecropInterval => '重新裁剪间隔';
@@ -24019,8 +23800,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get trickplayPauseWhileScrubbing => '拖动进度时暂停';
 
   @override
-  String get trickplayPauseWhileScrubbingSubtitle =>
-      '拖动进度时会暂停播放，按播放键后继续。关闭此项可保持播放并直接跳转至新位置';
+  String get trickplayPauseWhileScrubbingSubtitle => '拖动进度时会暂停播放，按播放键后继续。关闭此项可保持播放并直接跳转至新位置';
 
   @override
   String get showDescriptionOnPause => '显示暂停说明';
@@ -24071,8 +23851,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get osdButtonsDescription => '选择播放器显示的按钮';
 
   @override
-  String get osdButtonsSectionDescription =>
-      '播放控制栏始终显示。以下选项均可自由定制，且各类设备各自保留独立列表。';
+  String get osdButtonsSectionDescription => '播放控制栏始终显示。以下选项均可自由定制，且各类设备各自保留独立列表。';
 
   @override
   String get detailButtons => '操作按钮';
@@ -24081,8 +23860,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get detailButtonsDescription => '选择详情页显示的按钮';
 
   @override
-  String get detailButtonsSectionDescription =>
-      '“播放”按钮始终排在首位，锁定按钮也始终显示。其余选项均可自由定制，且各类设备各自保留独立列表。';
+  String get detailButtonsSectionDescription => '“播放”按钮始终排在首位，锁定按钮也始终显示。其余选项均可自由定制，且各类设备各自保留独立列表。';
 
   @override
   String get actionButtonsOnScreen => '屏幕显示的操作按钮数量';
@@ -24091,8 +23869,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get actionButtonsOnScreenDescription => '自定义在折叠进“更多操作”菜单前显示的操作按钮数量。';
 
   @override
-  String get actionButtonsOnScreenCappedDescription =>
-      'Stage 最多显示 5 个按钮，Quick Look 最多显示 6 个，Frost 则视屏幕而定显示 5 或 6 个。其余按钮位于“更多”中。';
+  String get actionButtonsOnScreenCappedDescription => 'Stage 最多显示 5 个按钮，Quick Look 最多显示 6 个，Frost 则视屏幕而定显示 5 或 6 个。其余按钮位于“更多”中。';
 
   @override
   String get actionButtonsOnScreenAuto => '自动（主题默认）';
@@ -24110,8 +23887,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get detailMetadataDescription => '选择详情页显示的元数据并调整其顺序';
 
   @override
-  String get detailMetadataSectionDescription =>
-      '开启或关闭元数据项，并调整其在详情页中的显示顺序。各类设备各自保留独立列表。';
+  String get detailMetadataSectionDescription => '开启或关闭元数据项，并调整其在详情页中的显示顺序。各类设备各自保留独立列表。';
 
   @override
   String get detailMetadataYear => '发行年份';
@@ -24141,8 +23917,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get detailMetadataUpcomingEpisodeDate => '即将播出的分集';
 
   @override
-  String get detailMetadataUpcomingEpisodeDateSubtitle =>
-      '使用 Sonarr 和 TMDB 显示即将播出的日期';
+  String get detailMetadataUpcomingEpisodeDateSubtitle => '使用 Sonarr 和 TMDB 显示即将播出的日期';
 
   @override
   String get detailSections => '分区';
@@ -24151,8 +23926,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get detailSectionsDescription => '选择详情页要显示的版块';
 
   @override
-  String get detailSectionsScreenDescription =>
-      '此处仅列出当前详情页样式可显示的分区。隐藏后，在所有包含该分区的样式中都会将其隐藏。';
+  String get detailSectionsScreenDescription => '此处仅列出当前详情页样式可显示的分区。隐藏后，在所有包含该分区的样式中都会将其隐藏。';
 
   @override
   String get detailSectionGroupHeader => '标题区域';
@@ -24272,8 +24046,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get detailSectionPersonLinksSubtitle => 'IMDb、TMDB 及社交媒体';
 
   @override
-  String get detailSectionMinimalistFallbackSubtitle =>
-      '在 Minimalist 交由 Spotlight 呈现的页面上显示';
+  String get detailSectionMinimalistFallbackSubtitle => '在 Minimalist 交由 Spotlight 呈现的页面上显示';
 
   @override
   String get detailSectionGuestAppearances => '客串出演';
@@ -24377,8 +24150,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get moveDown => '下移';
 
   @override
-  String get buttonOrderHint =>
-      '使用箭头调整顺序。使用遥控器时，按左右方向键可移动高亮选中的按钮。关闭某个按钮后，它会移至其余按钮下方。';
+  String get buttonOrderHint => '使用箭头调整顺序。使用遥控器时，按左右方向键可移动高亮选中的按钮。关闭某个按钮后，它会移至其余按钮下方。';
 
   @override
   String get buttonShownInSyncPlayGroup => '仅在您加入观影派对时显示';
@@ -24405,8 +24177,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get preferDefaultAudioTrack => '优先选择默认音轨';
 
   @override
-  String get preferFileDefaultAudioTrackDescription =>
-      '在匹配语言前，优先选择文件中标记为默认的音轨。';
+  String get preferFileDefaultAudioTrackDescription => '在匹配语言前，优先选择文件中标记为默认的音轨。';
 
   @override
   String get preferAudioDescription => '优先选择口述影像音轨';
@@ -24487,8 +24258,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsAudioFallbackCodec => 'Audio Fallback Codec';
 
   @override
-  String get settingsAudioFallbackCodecDescription =>
-      '当源媒体流无法直接播放或直通时，选择用于转码多声道音频的目标格式。';
+  String get settingsAudioFallbackCodecDescription => '当源媒体流无法直接播放或直通时，选择用于转码多声道音频的目标格式。';
 
   @override
   String get transcodeAudioCodecs => '转码音频编码';
@@ -24521,8 +24291,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsMaxAudioChannels => '最大声道数';
 
   @override
-  String get settingsMaxAudioChannelsDescription =>
-      '配置您的音频设备支持的最大声道数。超出此限制的多声道音频流将下混或转码。';
+  String get settingsMaxAudioChannelsDescription => '配置您的音频设备支持的最大声道数。超出此限制的多声道音频流将下混或转码。';
 
   @override
   String get settingsMaxAudioChannelsAuto => '自动检测\n（硬件默认）';
@@ -24558,8 +24327,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsAudioCodecPassthrough => 'Codec Passthrough';
 
   @override
-  String get settingsAudioCodecPassthroughDescription =>
-      'Enable only formats your AVR or HDMI sink supports.';
+  String get settingsAudioCodecPassthroughDescription => 'Enable only formats your AVR or HDMI sink supports.';
 
   @override
   String get settingsAudioEac3Passthrough => 'EAC3 Passthrough';
@@ -24580,15 +24348,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsAudioDelayDecoded => '音频延迟（解码）';
 
   @override
-  String get settingsAudioDelayDecodedDescription =>
-      '本设备解码音频时应用于所有视频。负值表示声音提前播放。';
+  String get settingsAudioDelayDecodedDescription => '本设备解码音频时应用于所有视频。负值表示声音提前播放。';
 
   @override
   String get settingsAudioDelayPassthrough => '音频延迟（直通）';
 
   @override
-  String get settingsAudioDelayPassthroughDescription =>
-      '音频直通至您的电视或功放时应用于所有视频。负值表示声音提前播放。';
+  String get settingsAudioDelayPassthroughDescription => '音频直通至您的电视或功放时应用于所有视频。负值表示声音提前播放。';
 
   @override
   String get settingsAudioPassthroughModeDisabled => '已禁用（始终在此设备上解码）';
@@ -24600,19 +24366,16 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsAudioPassthroughModeManual => '手动（在下方选择格式）';
 
   @override
-  String get settingsAudioPassthroughSystemNote =>
-      '您的 Apple 设备会自行决定哪些音频原样传输至功放。DTS 和 TrueHD 始终会先在设备上解码。';
+  String get settingsAudioPassthroughSystemNote => '您的 Apple 设备会自行决定哪些音频原样传输至功放。DTS 和 TrueHD 始终会先在设备上解码。';
 
   @override
   String get settingsAudioPassthroughOutput => '直通输出';
 
   @override
-  String get settingsAudioPassthroughOutputDescription =>
-      '选择由谁为 HDMI 链路封装比特流。如果此设备直通时无声或出现异常，请尝试使用应用封装器。';
+  String get settingsAudioPassthroughOutputDescription => '选择由谁为 HDMI 链路封装比特流。如果此设备直通时无声或出现异常，请尝试使用应用封装器。';
 
   @override
-  String get settingsAudioPassthroughOutputPlatform =>
-      '自动，系统封装器（AudioTrack RAW）';
+  String get settingsAudioPassthroughOutputPlatform => '自动，系统封装器（AudioTrack RAW）';
 
   @override
   String get settingsAudioPassthroughOutputIec => '应用封装器（AudioTrack IEC）';
@@ -24627,30 +24390,25 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsAudioPassthroughOutputIecTrueHdLabel => '应用（仅 TrueHD）';
 
   @override
-  String get settingsAudioPassthroughOutputPlatformHint =>
-      '适用于大多数电视和功放。建议先使用此项。';
+  String get settingsAudioPassthroughOutputPlatformHint => '适用于大多数电视和功放。建议先使用此项。';
 
   @override
-  String get settingsAudioPassthroughOutputIecHint =>
-      '如果使用自动模式直通时无声或出现异常，请尝试此项。';
+  String get settingsAudioPassthroughOutputIecHint => '如果使用自动模式直通时无声或出现异常，请尝试此项。';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdHint =>
-      '如果使用自动模式播放 TrueHD 时没有 Atmos 音效，但使用应用封装器时其他格式无法开始播放，请尝试此项。';
+  String get settingsAudioPassthroughOutputIecTrueHdHint => '如果使用自动模式播放 TrueHD 时没有 Atmos 音效，但使用应用封装器时其他格式无法开始播放，请尝试此项。';
 
   @override
   String get settingsAudioPassthroughFallback => '解码无声直通';
 
   @override
-  String get settingsAudioPassthroughFallbackDescription =>
-      '如果输出设备无法播放直通音轨而导致无声，则改为在本设备上解码。';
+  String get settingsAudioPassthroughFallbackDescription => '如果输出设备无法播放直通音轨而导致无声，则改为在本设备上解码。';
 
   @override
   String get settingsDownmixToStereoDescription => '将所有已解码的音频下混为双声道。';
 
   @override
-  String get settingsAudioEac3IncludesAtmos =>
-      '直通输出 E-AC-3，包含 Dolby Atmos (JOC)。';
+  String get settingsAudioEac3IncludesAtmos => '直通输出 E-AC-3，包含 Dolby Atmos (JOC)。';
 
   @override
   String get settingsAudioDtsHdIncludesDtsX => '直通输出 DTS-HD，包含 DTS:X。';
@@ -24665,8 +24423,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsDetectedAudioCapabilities => 'Detected Audio Capabilities';
 
   @override
-  String get settingsDetectedAudioCapabilitiesUnavailable =>
-      'No runtime capability snapshot available yet.';
+  String get settingsDetectedAudioCapabilitiesUnavailable => 'No runtime capability snapshot available yet.';
 
   @override
   String get settingsAudioRouteLabel => 'Route';
@@ -24804,8 +24561,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get pathToMpvConf => '/path/to/mpv.conf';
 
   @override
-  String get subtitleStyleDescription =>
-      '样式设置（大小、颜色、偏移）适用于基于文本的字幕（SRT、VTT、TTML）。除非关闭“ASS/SSA Direct Play”，否则 ASS/SSA 字幕将使用其自己的嵌入样式。位图字幕（PGS、DVB、VobSub）无法重新设计样式。';
+  String get subtitleStyleDescription => '样式设置（大小、颜色、偏移）适用于基于文本的字幕（SRT、VTT、TTML）。除非关闭“ASS/SSA Direct Play”，否则 ASS/SSA 字幕将使用其自己的嵌入样式。位图字幕（PGS、DVB、VobSub）无法重新设计样式。';
 
   @override
   String get defaultSubtitleLanguage => '默认字幕语言';
@@ -24814,15 +24570,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get subtitleDownloadLanguages => '字幕下载语言';
 
   @override
-  String get subtitleDownloadLanguagesDescription =>
-      '下载字幕时要搜索的语言，最多 5 种。自动模式会根据您的默认字幕语言或视频语言选择一种进行搜索。';
+  String get subtitleDownloadLanguagesDescription => '下载字幕时要搜索的语言，最多 5 种。自动模式会根据您的默认字幕语言或视频语言选择一种进行搜索。';
 
   @override
   String get preferredSecondarySubtitleLanguage => '首选次要字幕语言';
 
   @override
-  String get secondarySubtitlesEnabledSubtitle =>
-      '同时显示第二条字幕轨。开启后，字幕菜单会先让您选择主字幕轨或副字幕轨';
+  String get secondarySubtitlesEnabledSubtitle => '同时显示第二条字幕轨。开启后，字幕菜单会先让您选择主字幕轨或副字幕轨';
 
   @override
   String get defaultToNoSubtitles => '默认为无字幕';
@@ -25004,8 +24758,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String get resetGlobalProfileDescription =>
-      '此操作将从服务器删除所有已保存的配置文件，并将本设备上所有已同步的设置恢复为默认值。';
+  String get resetGlobalProfileDescription => '此操作将从服务器删除所有已保存的配置文件，并将本设备上所有已同步的设置恢复为默认值。';
 
   @override
   String profileReset(String profile) {
@@ -25081,8 +24834,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get sdCard => 'SD 卡';
 
   @override
-  String get downloadLocationLimitedByAndroid =>
-      'Android 仅允许 BooPlayer 写入其专属文件夹，且此设备没有可移动存储设备。请开启上方的“保存到下载文件夹”选项，以便其他应用访问已下载的内容。';
+  String get downloadLocationLimitedByAndroid => 'Android 仅允许 BooPlayer 写入其专属文件夹，且此设备没有可移动存储设备。请开启上方的“保存到下载文件夹”选项，以便其他应用访问已下载的内容。';
 
   @override
   String get saveToDownloadsFolder => '保存到下载文件夹';
@@ -25103,8 +24855,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get changeDownloadLocation => '更改下载位置';
 
   @override
-  String get changeDownloadLocationDescription =>
-      '新下载的内容将保存到所选文件夹中。现有下载将保留在当前位置，并且可以通过存储设置进行管理。';
+  String get changeDownloadLocationDescription => '新下载的内容将保存到所选文件夹中。现有下载将保留在当前位置，并且可以通过存储设置进行管理。';
 
   @override
   String get confirm => '确认';
@@ -25116,8 +24867,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get saveToDownloadsFolderQuestion => '保存到下载文件夹吗？';
 
   @override
-  String get saveToDownloadsFolderDescription =>
-      '下载的媒体将保存到您设备上的 Downloads/Moonfin 中。这些文件将对其他应用程序可见，例如您的图库或音乐播放器。\n\n现有下载将保留在当前位置。';
+  String get saveToDownloadsFolderDescription => '下载的媒体将保存到您设备上的 Downloads/Moonfin 中。这些文件将对其他应用程序可见，例如您的图库或音乐播放器。\n\n现有下载将保留在当前位置。';
 
   @override
   String get transcodingTimeRemainingUnavailable => '正在转码：剩余时间不可用';
@@ -25162,8 +24912,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get showLibrariesIndividually => '单独显示媒体库';
 
   @override
-  String get showLibrariesIndividuallySubtitle =>
-      '在导航栏中将每个媒体库显示为独立按钮，而非收纳在媒体库菜单中';
+  String get showLibrariesIndividuallySubtitle => '在导航栏中将每个媒体库显示为独立按钮，而非收纳在媒体库菜单中';
 
   @override
   String get navbarAlwaysExpanded => '始终展开导航栏标签';
@@ -25244,8 +24993,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get mergeLibrariesByType => '合并电影和剧集媒体库';
 
   @override
-  String get mergeLibrariesByTypeDescription =>
-      '开启多服务器媒体库后，所有服务器将共用一个“电影”媒体库和一个“剧集”媒体库。多个服务器共有的内容仅显示一次。';
+  String get mergeLibrariesByTypeDescription => '开启多服务器媒体库后，所有服务器将共用一个“电影”媒体库和一个“剧集”媒体库。多个服务器共有的内容仅显示一次。';
 
   @override
   String mergedServerCount(int count) {
@@ -25269,15 +25017,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get hideWatchedInRecentRows => '隐藏已观看';
 
   @override
-  String get hideWatchedInRecentRowsDescription =>
-      '在首页的“最近添加”和“最近发布”行中隐藏已观看内容。';
+  String get hideWatchedInRecentRowsDescription => '在首页的“最近添加”和“最近发布”行中隐藏已观看内容。';
 
   @override
   String get mergeRecentRowsByType => '按类型合并最近内容行';
 
   @override
-  String get mergeRecentRowsByTypeDescription =>
-      '合并相同类型的独立媒体库，用于首页的“最近添加”和“最近发布”行。';
+  String get mergeRecentRowsByTypeDescription => '合并相同类型的独立媒体库，用于首页的“最近添加”和“最近发布”行。';
 
   @override
   String get libraryView => '媒体库视图';
@@ -25286,12 +25032,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get libraryStyle => '视频媒体库样式';
 
   @override
-  String get libraryStyleDescription =>
-      '“经典”为带图标按钮的原始顶栏。“现代”将搜索以及带文字标签的排序、分组和筛选按钮置于同一栏。“停靠”则将控制项和字母索引移至侧边栏。';
+  String get libraryStyleDescription => '“经典”为带图标按钮的原始顶栏。“现代”将搜索以及带文字标签的排序、分组和筛选按钮置于同一栏。“停靠”则将控制项和字母索引移至侧边栏。';
 
   @override
-  String get libraryStyleDescriptionPhone =>
-      '“经典”为带图标按钮的原始顶栏。“现代”在搜索栏下方显示带文字的排序、分组和筛选选项。“停靠”将控制项固定在屏幕底部栏。';
+  String get libraryStyleDescriptionPhone => '“经典”为带图标按钮的原始顶栏。“现代”在搜索栏下方显示带文字的排序、分组和筛选选项。“停靠”将控制项固定在屏幕底部栏。';
 
   @override
   String get libraryStyleClassic => 'Classic';
@@ -25306,8 +25050,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get bookLibraryStyle => '图书媒体库样式';
 
   @override
-  String get bookLibraryStyleDescription =>
-      '经典为精选作品下方的原版书架布局。阅览室以大卡片优先展示您正在阅读的内容。书店以网格形式浏览整个媒体库。';
+  String get bookLibraryStyleDescription => '经典为精选作品下方的原版书架布局。阅览室以大卡片优先展示您正在阅读的内容。书店以网格形式浏览整个媒体库。';
 
   @override
   String get bookLibraryStyleClassic => 'Classic';
@@ -25322,8 +25065,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get musicLibraryStyle => '音乐媒体库样式';
 
   @override
-  String get musicLibraryStyleDescription =>
-      '经典为“继续收听”卡片下方的原版横行布局。快捷访问从您最近的专辑和播放列表网格开始。沉浸以您正在收听的专辑为主视觉。';
+  String get musicLibraryStyleDescription => '经典为“继续收听”卡片下方的原版横行布局。快捷访问从您最近的专辑和播放列表网格开始。沉浸以您正在收听的专辑为主视觉。';
 
   @override
   String get musicLibraryStyleClassic => 'Classic';
@@ -25395,15 +25137,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get groupItemsIntoCollectionsDialogTitle => '媒体库分组提示';
 
   @override
-  String get groupItemsIntoCollectionsDialogMessage =>
-      '要使用此设置，请确保已在 Jellyfin 或 Emby 服务器的媒体库“显示”设置中启用“将电影分组到合集”和/或“将剧集分组到合集”。';
+  String get groupItemsIntoCollectionsDialogMessage => '要使用此设置，请确保已在 Jellyfin 或 Emby 服务器的媒体库“显示”设置中启用“将电影分组到合集”和/或“将剧集分组到合集”。';
 
   @override
   String get libraryVisibility => '图书馆可见性';
 
   @override
-  String get libraryVisibilityDescription =>
-      '切换每个库的主页可见性。重新启动 BooPlayer 以使更改生效。';
+  String get libraryVisibilityDescription => '切换每个库的主页可见性。重新启动 BooPlayer 以使更改生效。';
 
   @override
   String get showInNavigation => '在导航中显示';
@@ -25418,8 +25158,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get libraryOrderSubtitle => '选择您的媒体库排列顺序';
 
   @override
-  String get libraryOrderDescription =>
-      '您的媒体库会按此顺序显示在“我的媒体”、最近添加行和导航栏中。此顺序会保存到您的服务器账户，您在其他已登入的应用中也会使用相同顺序。';
+  String get libraryOrderDescription => '您的媒体库会按此顺序显示在“我的媒体”、最近添加行和导航栏中。此顺序会保存到您的服务器账户，您在其他已登入的应用中也会使用相同顺序。';
 
   @override
   String get libraryOrderTvHint => '按左键或右键移动当前选中的媒体库。';
@@ -25568,15 +25307,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get mediaBarNewMovieDays => '新电影判定天数';
 
   @override
-  String get mediaBarNewMovieDaysDescription =>
-      '电影上映后被标记为新电影的时长。院线电影通常在上映一段时间后才会上线服务器，因此建议设置得比单集更长。';
+  String get mediaBarNewMovieDaysDescription => '电影上映后被标记为新电影的时长。院线电影通常在上映一段时间后才会上线服务器，因此建议设置得比单集更长。';
 
   @override
   String get mediaBarNewMovieDetail => '显示宣传语';
 
   @override
-  String get mediaBarNewMovieDetailDescription =>
-      '在“新电影”标签下方显示电影宣传语。若无宣传语，则仅显示该标签。';
+  String get mediaBarNewMovieDetailDescription => '在“新电影”标签下方显示电影宣传语。若无宣传语，则仅显示该标签。';
 
   @override
   String get mediaBarFollowedFirst => '已追剧集优先';
@@ -25669,8 +25406,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get recentlyReleasedSeriesType => '最近发布剧集排序方式';
 
   @override
-  String get recentlyReleasedSeriesTypeDescription =>
-      '按剧集、最新一季或最新一集的播出日期对“最近上线剧集”首页行进行排序';
+  String get recentlyReleasedSeriesTypeDescription => '按剧集、最新一季或最新一集的播出日期对“最近上线剧集”首页行进行排序';
 
   @override
   String get myMedia => '我的媒体';
@@ -25718,8 +25454,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get continueWatchingDefaultAction => '默认操作';
 
   @override
-  String get continueWatchingDefaultActionDescription =>
-      '选择“继续观看”或“接下来观看”项目时的操作';
+  String get continueWatchingDefaultActionDescription => '选择“继续观看”或“接下来观看”项目时的操作';
 
   @override
   String get goToDetailsScreen => '前往详情';
@@ -25861,19 +25596,16 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get screensaverDuringAudio => '播放音乐和有声书时显示';
 
   @override
-  String get screensaverDuringAudioDescription =>
-      '允许在播放音频时启动屏幕保护程序，避免封面图长时间停留在屏幕上。';
+  String get screensaverDuringAudioDescription => '允许在播放音频时启动屏幕保护程序，避免封面图长时间停留在屏幕上。';
 
   @override
   String get sleepAfterIdle => '多久后让电视休眠';
 
   @override
-  String get sleepAfterIdleDescriptionAndroid =>
-      '无按键操作超过此时间后将关闭 Moonfin，以便由电视自带的屏幕保护程序和睡眠定时器接管。已暂停的内容会先停止播放，以保留续播位置。';
+  String get sleepAfterIdleDescriptionAndroid => '无按键操作超过此时间后将关闭 Moonfin，以便由电视自带的屏幕保护程序和睡眠定时器接管。已暂停的内容会先停止播放，以保留续播位置。';
 
   @override
-  String get sleepAfterIdleDescriptionAppleTv =>
-      '在此时间内无按键操作后，将屏幕交还给 Apple TV 的屏幕保护程序和休眠设置。Moonfin 会保持打开，方便您从上次停下的位置直接继续。';
+  String get sleepAfterIdleDescriptionAppleTv => '在此时间内无按键操作后，将屏幕交还给 Apple TV 的屏幕保护程序和休眠设置。Moonfin 会保持打开，方便您从上次停下的位置直接继续。';
 
   @override
   String get maxAgeRating => '最大年龄等级';
@@ -26002,11 +25734,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String watchingNowLiveSummaryToday(
-    String users,
-    String movies,
-    String shows,
-  ) {
+  String watchingNowLiveSummaryToday(String users, String movies, String shows) {
     return '$users 人今日已观看 · $movies 部电影 · $shows 部剧集';
   }
 
@@ -26171,8 +25899,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get seerrBadgeStyle => '角标样式';
 
   @override
-  String get seerrBadgeStyleDescription =>
-      '角标会在海报角落显示 Seerr 状态圆点。横幅会在海报顶部横跨显示状态。';
+  String get seerrBadgeStyleDescription => '角标会在海报角落显示 Seerr 状态圆点。横幅会在海报顶部横跨显示状态。';
 
   @override
   String get seerrBadgeStyleBadge => '角标';
@@ -26214,6 +25941,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String seerrTestNotificationSentBody(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -26260,8 +25988,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get notificationsNewEpisodes => '新分集';
 
   @override
-  String get notificationsNewEpisodesDescription =>
-      '电影始终会发送通知。“我观看的剧集”指您已收藏或已开始观看的剧集。';
+  String get notificationsNewEpisodesDescription => '电影始终会发送通知。“我观看的剧集”指您已收藏或已开始观看的剧集。';
 
   @override
   String get notificationsNewEpisodesAll => '所有剧集';
@@ -26297,6 +26024,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String notificationHistoryUnread(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -26317,6 +26045,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String testNotificationSent(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -26333,6 +26062,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String testNotificationRemoved(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -26349,6 +26079,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String testNotificationUnreachable(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -26400,12 +26131,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get discoverRows => 'Seerr 发现页';
 
   @override
-  String get discoverRowsDescriptionPlugin =>
-      '启用要在 Seerr 主页显示的行。拖动即可重新排序。自定义顺序会与 Moonbase 同步。';
+  String get discoverRowsDescriptionPlugin => '启用要在 Seerr 主页显示的行。拖动即可重新排序。自定义顺序会与 Moonbase 同步。';
 
   @override
-  String get discoverRowsDescription =>
-      '启用要在 Seerr 主页显示的行。拖动即可重新排序。自定义顺序会与 Moonbase 同步。';
+  String get discoverRowsDescription => '启用要在 Seerr 主页显示的行。拖动即可重新排序。自定义顺序会与 Moonbase 同步。';
 
   @override
   String get enabled => '启用';
@@ -26755,8 +26484,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get seerrSeriesNoMatch => '无法找到此剧集的匹配项，因此无法发起请求。';
 
   @override
-  String get seerrSeriesMatchFailed =>
-      'Sonarr 无法找到此剧集的匹配项，或无法连接至 Sonarr。请重试，或在 Seerr 上查看此剧集。';
+  String get seerrSeriesMatchFailed => 'Sonarr 无法找到此剧集的匹配项，或无法连接至 Sonarr。请重试，或在 Seerr 上查看此剧集。';
 
   @override
   String get advancedOptions => '高级选项';
@@ -26924,8 +26652,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get issueReportPrivate => '只有您和管理员可以查看您的报告。';
 
   @override
-  String get issueReportSharedWithTracker =>
-      '在 Silo 中，只有您和管理员可以查看您的报告。该报告也会连同您的名称一并发送至管理员使用的问题跟踪系统。';
+  String get issueReportSharedWithTracker => '在 Silo 中，只有您和管理员可以查看您的报告。该报告也会连同您的名称一并发送至管理员使用的问题跟踪系统。';
 
   @override
   String get issueReported => '问题已报告';
@@ -27275,8 +27002,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminExitTooltip => '退出管理';
 
   @override
-  String get adminPremiereNoteLiveTv =>
-      '直播电视需要 Emby Premiere。否则，服务器不会导入频道或进行任何录制。';
+  String get adminPremiereNoteLiveTv => '直播电视需要 Emby Premiere。否则，服务器不会导入频道或进行任何录制。';
 
   @override
   String get adminPremiereNoteBackups => '试用期结束后，备份与恢复需要 Emby Premiere。';
@@ -27467,8 +27193,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminProviderEmbyGuide => 'Emby 节目指南数据';
 
   @override
-  String get adminLiveTvEmbyGuideSelectLineup =>
-      '请选择频道阵容。如果列表为空，请检查邮政编码。频道阵容需要 Emby Premiere。';
+  String get adminLiveTvEmbyGuideSelectLineup => '请选择频道阵容。如果列表为空，请检查邮政编码。频道阵容需要 Emby Premiere。';
 
   @override
   String get adminLiveTvWakeServer => '录制时唤醒服务器';
@@ -27534,8 +27259,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminNetworkingExternalDomain => '外部域名';
 
   @override
-  String get adminNetworkingExternalDomainHelp =>
-      '用于远程连接的域名或动态 DNS 名称，不包含协议或端口。使用自定义证书时需要填写。';
+  String get adminNetworkingExternalDomainHelp => '用于远程连接的域名或动态 DNS 名称，不包含协议或端口。使用自定义证书时需要填写。';
 
   @override
   String get adminNetworkingUpnp => '启用自动端口映射';
@@ -27547,8 +27271,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminNetworkingProxyHeaders => '读取代理标头以获取客户端地址';
 
   @override
-  String get adminNetworkingProxyHeadersHelp =>
-      '使用 X-Forwarded-For 等标头来识别各客户端地址。仅在位于反向代理后时开启此选项。';
+  String get adminNetworkingProxyHeadersHelp => '使用 X-Forwarded-For 等标头来识别各客户端地址。仅在位于反向代理后时开启此选项。';
 
   @override
   String get adminNetworkingProxyHeadersRemote => '仅当包含远程地址时';
@@ -27621,29 +27344,25 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminDatabaseCacheSize => '数据库缓存大小 (MB)';
 
   @override
-  String get adminDatabaseCacheSizeHelp =>
-      '服务器在内存中保留的每个数据库文件大小。数值越大，服务器可能越快。重启后生效。';
+  String get adminDatabaseCacheSizeHelp => '服务器在内存中保留的每个数据库文件大小。数值越大，服务器可能越快。重启后生效。';
 
   @override
   String get adminDatabaseOptimize => '关闭服务器时优化数据库';
 
   @override
-  String get adminDatabaseOptimizeHelp =>
-      '通常不会执行操作，但偶尔会运行分析以优化服务器查询。这可能会延长关闭时间。';
+  String get adminDatabaseOptimizeHelp => '通常不会执行操作，但偶尔会运行分析以优化服务器查询。这可能会延长关闭时间。';
 
   @override
   String get adminDatabaseAnalysisLimit => '分析行数上限';
 
   @override
-  String get adminDatabaseAnalysisLimitHelp =>
-      '优化步骤读取每个索引的大致行数。行数越多效果越好，但可能会减慢关闭速度。';
+  String get adminDatabaseAnalysisLimitHelp => '优化步骤读取每个索引的大致行数。行数越多效果越好，但可能会减慢关闭速度。';
 
   @override
   String get adminDatabaseVacuum => '下次启动时压缩数据库';
 
   @override
-  String get adminDatabaseVacuumHelp =>
-      '重建数据库文件以尽可能减少占用空间，并有助于提升性能。运行期间服务器无法使用且不会显示进度，请勿强行关闭。本次启动完成后此选项会自动关闭。';
+  String get adminDatabaseVacuumHelp => '重建数据库文件以尽可能减少占用空间，并有助于提升性能。运行期间服务器无法使用且不会显示进度，请勿强行关闭。本次启动完成后此选项会自动关闭。';
 
   @override
   String get adminDrawerCinemaIntros => '影院片头';
@@ -27697,8 +27416,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminCinemaIntrosCodecPath => '编解码器片头文件夹';
 
   @override
-  String get adminCinemaIntrosCodecPathHelp =>
-      '存放视频的文件夹。文件名匹配视频编解码器、音频编解码器、音频配置文件或标签的视频将在正片前播放。';
+  String get adminCinemaIntrosCodecPathHelp => '存放视频的文件夹。文件名匹配视频编解码器、音频编解码器、音频配置文件或标签的视频将在正片前播放。';
 
   @override
   String get adminDrawerDlna => 'DLNA';
@@ -27806,8 +27524,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get embyPremiereRequiredBody => '此功能需要服务器拥有有效的 Emby Premiere 订阅。';
 
   @override
-  String get embyPremiereRequiredSaveBody =>
-      '此功能需要有效的 Emby Premiere 订阅。Emby 会保留此设置，但在 Premiere 激活前不会使用。';
+  String get embyPremiereRequiredSaveBody => '此功能需要有效的 Emby Premiere 订阅。Emby 会保留此设置，但在 Premiere 激活前不会使用。';
 
   @override
   String get embyPremiereLearnMore => '了解更多';
@@ -27819,8 +27536,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get embyPremiereEnterKey => '输入密钥';
 
   @override
-  String get adminPremiereNote =>
-      '需要 Emby Premiere。服务器会保留此设置，但在 Premiere 激活前不会使用。';
+  String get adminPremiereNote => '需要 Emby Premiere。服务器会保留此设置，但在 Premiere 激活前不会使用。';
 
   @override
   String adminExternalIdLabel(String name) {
@@ -27846,12 +27562,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminExternalIdTypeBook => '图书';
 
   @override
-  String get adminPlaybackHwAccelWarning =>
-      '硬件加速在部分系统上可能不稳定。请保持操作系统和显卡驱动程序为最新版本；如果视频无法播放，请将此项改回“无”。';
+  String get adminPlaybackHwAccelWarning => '硬件加速在部分系统上可能不稳定。请保持操作系统和显卡驱动程序为最新版本；如果视频无法播放，请将此项改回“无”。';
 
   @override
-  String get adminLibMetadataChangeHelp =>
-      '元数据设置的更改仅适用于新内容。如需更新现有内容，请在其详情页刷新，或刷新整个媒体库。';
+  String get adminLibMetadataChangeHelp => '元数据设置的更改仅适用于新内容。如需更新现有内容，请在其详情页刷新，或刷新整个媒体库。';
 
   @override
   String get adminLibFetcherSettings => '获取器设置';
@@ -27889,8 +27603,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminActivityMediaDetails => '媒体详情';
 
   @override
-  String get adminNetworkingOtherPublishedUriHint =>
-      '例如：192.168.1.0/24=http://192.168.1.5:8096';
+  String get adminNetworkingOtherPublishedUriHint => '例如：192.168.1.0/24=http://192.168.1.5:8096';
 
   @override
   String get adminMetadataFieldOriginalLanguage => '原始语言';
@@ -28091,8 +27804,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminLiveTvNoTunerChannels => '未找到调谐器频道';
 
   @override
-  String get adminLiveTvXmltvPathHelp =>
-      'XMLTV 文件的路径或 URL。服务器会读取该文件并检查更新，您需要自行创建和更新该文件。';
+  String get adminLiveTvXmltvPathHelp => 'XMLTV 文件的路径或 URL。服务器会读取该文件并检查更新，您需要自行创建和更新该文件。';
 
   @override
   String adminLiveTvSdCreateAccount(String url) {
@@ -28112,8 +27824,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminLiveTvGuideDays => '节目指南数据下载天数';
 
   @override
-  String get adminLiveTvGuideDaysHelp =>
-      '天数越多，您就能提前更久安排录制并查看更多节目信息，但下载耗时也会更长。“自动”选项会根据频道数量自动取值。';
+  String get adminLiveTvGuideDaysHelp => '天数越多，您就能提前更久安排录制并查看更多节目信息，但下载耗时也会更长。“自动”选项会根据频道数量自动取值。';
 
   @override
   String get adminLiveTvRecordingPath => '默认录像路径';
@@ -28259,8 +27970,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminTranscodingDecodingFor => '为以下格式启用硬件解码';
 
   @override
-  String get adminTranscodingThreadCountHelp =>
-      '转码可使用的最大线程数。减少线程可降低 CPU 占用，但可能导致速度过慢而影响流畅播放。';
+  String get adminTranscodingThreadCountHelp => '转码可使用的最大线程数。减少线程可降低 CPU 占用，但可能导致速度过慢而影响流畅播放。';
 
   @override
   String get adminTranscodingThreadMax => '最大';
@@ -28269,8 +27979,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminTranscodingFfmpegPath => 'FFmpeg 路径';
 
   @override
-  String get adminTranscodingFfmpegPathHelp =>
-      '服务器当前运行的 FFmpeg。此项在服务器端设置，无法在此修改。';
+  String get adminTranscodingFfmpegPathHelp => '服务器当前运行的 FFmpeg。此项在服务器端设置，无法在此修改。';
 
   @override
   String get adminTranscodingAudioSeek => '音频跳转策略';
@@ -28303,8 +28012,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminBrandingSectionWebClient => '网页客户端';
 
   @override
-  String get adminBrandingSplashSizeHint =>
-      '自定义图片应为 16:9 宽高比，分辨率至少为 1920x1080。';
+  String get adminBrandingSplashSizeHint => '自定义图片应为 16:9 宽高比，分辨率至少为 1920x1080。';
 
   @override
   String get adminNetworkingSectionServerAddress => '服务器地址设置';
@@ -28340,30 +28048,25 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminNetworkingLocalHttpsPortHelp => 'HTTPS 服务器的 TCP 端口号。';
 
   @override
-  String get adminNetworkingBaseUrlHelp =>
-      '为服务器 URL 添加子目录，例如 https://example.com/jellyfin。';
+  String get adminNetworkingBaseUrlHelp => '为服务器 URL 添加子目录，例如 https://example.com/jellyfin。';
 
   @override
   String get adminNetworkingBindAddress => '绑定到本地网络地址';
 
   @override
-  String get adminNetworkingBindAddressHelp =>
-      '覆盖 HTTP 服务器的本地 IP 地址。留空则绑定到所有地址。修改后需要重启。';
+  String get adminNetworkingBindAddressHelp => '覆盖 HTTP 服务器的本地 IP 地址。留空则绑定到所有地址。修改后需要重启。';
 
   @override
-  String get adminNetworkingLanNetworksHelp =>
-      '在带宽和远程访问限制中被视为本地网络的 IP 地址或 IP/子网掩码条目。留空则将所有 RFC1918 地址视为本地地址。';
+  String get adminNetworkingLanNetworksHelp => '在带宽和远程访问限制中被视为本地网络的 IP 地址或 IP/子网掩码条目。留空则将所有 RFC1918 地址视为本地地址。';
 
   @override
-  String get adminNetworkingKnownProxiesHelp =>
-      '此服务器前端代理的 IP 地址或主机名，用于读取 X-Forwarded-For 请求头。修改后需要重启。';
+  String get adminNetworkingKnownProxiesHelp => '此服务器前端代理的 IP 地址或主机名，用于读取 X-Forwarded-For 请求头。修改后需要重启。';
 
   @override
   String get adminNetworkingCustomCertPath => '自定义 SSL 证书路径';
 
   @override
-  String get adminNetworkingCertPathHelp =>
-      '包含证书和私钥的 PKCS #12 文件路径，用于自定义域名的 TLS 加密。';
+  String get adminNetworkingCertPathHelp => '包含证书和私钥的 PKCS #12 文件路径，用于自定义域名的 TLS 加密。';
 
   @override
   String get adminNetworkingCertPasswordHelp => '如果您的证书需要密码，请在此输入。';
@@ -28375,8 +28078,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminNetworkingAllowRemoteHelp => '关闭后，所有远程连接都将被阻止。';
 
   @override
-  String get adminNetworkingRemoteIpFilterHelp =>
-      '远程网络的 IP 地址或 IP/子网掩码条目。留空则允许所有远程地址。';
+  String get adminNetworkingRemoteIpFilterHelp => '远程网络的 IP 地址或 IP/子网掩码条目。留空则允许所有远程地址。';
 
   @override
   String get adminNetworkingRemoteIpFilterMode => '远程 IP 地址筛选模式';
@@ -28400,8 +28102,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminNetworkingPublishedUri => '已发布的服务器 URI';
 
   @override
-  String get adminNetworkingPublishedUriHelp =>
-      '根据网络接口或客户端 IP 地址，覆盖服务器对外返回的 URI。';
+  String get adminNetworkingPublishedUriHelp => '根据网络接口或客户端 IP 地址，覆盖服务器对外返回的 URI。';
 
   @override
   String get adminNetworkingInternalUri => '内部 URI';
@@ -28419,8 +28120,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminNetworkingOtherPublishedUris => '其他已发布的 URI';
 
   @override
-  String get adminNetworkingOtherPublishedUrisHelp =>
-      '针对单个子网或接口的 URI，格式为 subnet=URI。';
+  String get adminNetworkingOtherPublishedUrisHelp => '针对单个子网或接口的 URI，格式为 subnet=URI。';
 
   @override
   String get adminBackupsHelp => '创建并恢复您的服务器快照。快照可包含数据库、元数据、字幕和 Trickplay 图像。';
@@ -28456,8 +28156,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminPluginInstallConfirmTitle => '确认安装插件';
 
   @override
-  String get adminPluginInstallDisclaimer =>
-      '安装第三方插件存在风险。插件可能包含不稳定或恶意代码，且随时可能变更。请仅安装您信任的作者所提供的插件，并了解其可能执行的操作，例如查询外部服务、减慢媒体库扫描速度或增加后台任务。';
+  String get adminPluginInstallDisclaimer => '安装第三方插件存在风险。插件可能包含不稳定或恶意代码，且随时可能变更。请仅安装您信任的作者所提供的插件，并了解其可能执行的操作，例如查询外部服务、减慢媒体库扫描速度或增加后台任务。';
 
   @override
   String get adminGroupOverview => '概述';
@@ -29029,8 +28728,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminLibNfoTitle => 'NFO 设置';
 
   @override
-  String get adminLibNfoHelp =>
-      'NFO 元数据兼容 Kodi 及类似客户端。相关设置适用于所有保存 NFO 元数据的媒体库。';
+  String get adminLibNfoHelp => 'NFO 元数据兼容 Kodi 及类似客户端。相关设置适用于所有保存 NFO 元数据的媒体库。';
 
   @override
   String get adminLibKodiUser => '在 NFO 文件中保存观看数据的用户';
@@ -30808,8 +30506,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminPluginDetailExperimental => '实验整合';
 
   @override
-  String get adminPluginDetailExperimentalContent =>
-      '插件设置集成仍处于实验阶段。某些字段或布局可能尚未正确呈现。';
+  String get adminPluginDetailExperimentalContent => '插件设置集成仍处于实验阶段。某些字段或布局可能尚未正确呈现。';
 
   @override
   String get adminPluginDetailToggle404 => '无法切换插件。服务器找不到此插件版本。尝试刷新插件，然后重试。';
@@ -31341,8 +31038,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminNetworkingRequireHttps => '强制使用 HTTPS';
 
   @override
-  String get adminNetworkingRequireHttpsHint =>
-      '将所有远程请求重定向至 HTTPS。如果服务器没有有效证书，此选项不生效。';
+  String get adminNetworkingRequireHttpsHint => '将所有远程请求重定向至 HTTPS。如果服务器没有有效证书，此选项不生效。';
 
   @override
   String get adminNetworkingCertPassword => '证书密码';
@@ -31495,8 +31191,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get syncPlayServerUnsupportedTitle => '服务器不受支持';
 
   @override
-  String get syncPlayServerUnsupportedMessage =>
-      'SyncPlay 需要 Jellyfin 服务器。目前的服务器不支持。';
+  String get syncPlayServerUnsupportedMessage => 'SyncPlay 需要 Jellyfin 服务器。目前的服务器不支持。';
 
   @override
   String get syncPlayGroupFallbackName => 'SyncPlay 组';
@@ -31643,8 +31338,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get syncPlayAccessDeniedTitle => 'SyncPlay 访问被拒绝';
 
   @override
-  String get syncPlayAccessDeniedMessage =>
-      '您无权访问此 SyncPlay 组中的一项或多项。请组所有者验证库权限或选择其他队列。';
+  String get syncPlayAccessDeniedMessage => '您无权访问此 SyncPlay 组中的一项或多项。请组所有者验证库权限或选择其他队列。';
 
   @override
   String syncPlaySyncingPlaybackToGroup(String groupName) {
@@ -31658,8 +31352,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get dolbyVisionDirectPlayFailedTitle => 'Dolby Vision 直接播放失败';
 
   @override
-  String get dolbyVisionDirectPlayFailedMessage =>
-      '无法启动此 Dolby Vision 流的直接播放。使用服务器转码重试？';
+  String get dolbyVisionDirectPlayFailedMessage => '无法启动此 Dolby Vision 流的直接播放。使用服务器转码重试？';
 
   @override
   String get retryWithTranscode => '重试转码';
@@ -31668,8 +31361,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get dolbyVisionNotSupportedTitle => 'Dolby Vision 不支持';
 
   @override
-  String get dolbyVisionNotSupportedMessage =>
-      '该设备无法直接解码 Dolby Vision 内容。使用 HDR10 后备或请求服务器转码。';
+  String get dolbyVisionNotSupportedMessage => '该设备无法直接解码 Dolby Vision 内容。使用 HDR10 后备或请求服务器转码。';
 
   @override
   String get rememberMyChoice => '记住我的选择';
@@ -32018,8 +31710,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get noRemoteDevices => '没有可用的远程播放设备。';
 
   @override
-  String get noRemoteDevicesIos =>
-      '没有可用的远程播放设备。\n\n在 iOS 上，AirPlay 目标在模拟器中可能不可用。';
+  String get noRemoteDevicesIos => '没有可用的远程播放设备。\n\n在 iOS 上，AirPlay 目标在模拟器中可能不可用。';
 
   @override
   String get trackActionPlayNext => '播放下一个';
@@ -32283,12 +31974,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsAllowSelfSignedCerts => '允许自签名证书';
 
   @override
-  String get settingsAllowSelfSignedCertsSubtitle =>
-      '信任使用自签名或私有 CA TLS 证书的服务器。请仅对您控制的服务器启用此选项。此操作将禁用所有连接的证书验证。';
+  String get settingsAllowSelfSignedCertsSubtitle => '信任使用自签名或私有 CA TLS 证书的服务器。请仅对您控制的服务器启用此选项。此操作将禁用所有连接的证书验证。';
 
   @override
-  String get untrustedServerCertificate =>
-      '此服务器的证书不受信任。如果这是您自己的服务器且使用自签名或私有证书，您可在此处允许。';
+  String get untrustedServerCertificate => '此服务器的证书不受信任。如果这是您自己的服务器且使用自签名或私有证书，您可在此处允许。';
 
   @override
   String get clientCertTitle => '客户端证书';
@@ -32323,8 +32012,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get clientCertUploadFailed => '无法启动上传页面。请重试。';
 
   @override
-  String get clientCertNoSecureStorage =>
-      '此设备没有安全存储空间，无法保存证书。在 Linux 上，请安装 libsecret 后重试。';
+  String get clientCertNoSecureStorage => '此设备没有安全存储空间，无法保存证书。在 Linux 上，请安装 libsecret 后重试。';
 
   @override
   String get clientCertDecodeFailed => '无法将该文件读取为证书。请确保文件格式为 .p12 或 .pfx。';
@@ -32409,8 +32097,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsShowFavoritesButtonInNavigation => '在导航栏中显示收藏夹按钮';
 
   @override
-  String get settingsShowLiveTvButtonInNavigation =>
-      '当服务器包含直播电视媒体库时，在导航栏显示直播电视按钮';
+  String get settingsShowLiveTvButtonInNavigation => '当服务器包含直播电视媒体库时，在导航栏显示直播电视按钮';
 
   @override
   String get settingsShowLibrariesButtonInNavigation => '在导航栏中显示库按钮';
@@ -32422,8 +32109,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsAlwaysExpandNavbarLabels => '始终在顶部导航栏显示文字标签';
 
   @override
-  String get settingsLibraryVisibilitySubtitle =>
-      '切换每个库的主页可见性。重新启动 BooPlayer 以使更改生效。';
+  String get settingsLibraryVisibilitySubtitle => '切换每个库的主页可见性。重新启动 BooPlayer 以使更改生效。';
 
   @override
   String get settingsMediaBarAndLocalPreviews => '媒体栏和本地预览';
@@ -32447,8 +32133,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get emulatorCoresSubtitle => '下载系统核心以原生运行游戏';
 
   @override
-  String get emulatorCoresDescription =>
-      '选择要安装的系统。核心由 libretro 项目提供，可让游戏原生运行，而无需在浏览器视图中运行。';
+  String get emulatorCoresDescription => '选择要安装的系统。核心由 libretro 项目提供，可让游戏原生运行，而无需在浏览器视图中运行。';
 
   @override
   String get emulatorCoreDownloading => '正在下载';
@@ -32477,8 +32162,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get downloadedGamesSubtitle => '释放游戏文件占用的空间';
 
   @override
-  String get downloadedGamesDescription =>
-      '游戏在运行前会复制到此设备。您可以移除已玩完的游戏以释放空间。存档保留在服务器上，不会被删除。';
+  String get downloadedGamesDescription => '游戏在运行前会复制到此设备。您可以移除已玩完的游戏以释放空间。存档保留在服务器上，不会被删除。';
 
   @override
   String get downloadedGamesEmpty => '此设备尚未下载任何游戏。';
@@ -32539,8 +32223,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsSupportMoonfin => '支持Moonfin';
 
   @override
-  String get settingsSupportMoonfinSubtitle =>
-      'Donate a coffee to the developer';
+  String get settingsSupportMoonfinSubtitle => 'Donate a coffee to the developer';
 
   @override
   String get settingsLegal => '合法的';
@@ -32617,8 +32300,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsMaxBitrateDescription => '限制流媒体比特率。高于此阈值的内容将进行转码以适应。';
 
   @override
-  String get settingsMaxResolutionDescription =>
-      '限制播放器请求的最大分辨率。更高分辨率的内容将被转码下来。';
+  String get settingsMaxResolutionDescription => '限制播放器请求的最大分辨率。更高分辨率的内容将被转码下来。';
 
   @override
   String get settingsPlayerZoomDescription => '如何缩放视频以适合屏幕。';
@@ -32627,8 +32309,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsPlaybackEngineAndroidTv => '播放引擎 (Android TV)';
 
   @override
-  String get settingsPlaybackEngineAndroidTvDescription =>
-      '选择 Android TV 设备上的默认播放引擎。更改适用于下一个播放会话。';
+  String get settingsPlaybackEngineAndroidTvDescription => '选择 Android TV 设备上的默认播放引擎。更改适用于下一个播放会话。';
 
   @override
   String get settingsPlaybackEngineMedia3Recommended => 'Media3（推荐）';
@@ -32640,15 +32321,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsRedetectDisplay => '重新检测显示设备';
 
   @override
-  String get settingsRedetectDisplayDescription =>
-      '重新向电视查询其支持的 HDR 格式。如果电视或功放较晚开启，导致 Dolby Vision 或 HDR10 内容被转码，请使用此功能。';
+  String get settingsRedetectDisplayDescription => '重新向电视查询其支持的 HDR 格式。如果电视或功放较晚开启，导致 Dolby Vision 或 HDR10 内容被转码，请使用此功能。';
 
   @override
   String get settingsDisplayIsSdr => '我的电视不支持 HDR';
 
   @override
-  String get settingsDisplayIsSdrDescription =>
-      '停止声明此显示设备支持 HDR。仅在检测结果持续误报电视实际无法显示的 HDR 格式时使用此选项。';
+  String get settingsDisplayIsSdrDescription => '停止声明此显示设备支持 HDR。仅在检测结果持续误报电视实际无法显示的 HDR 格式时使用此选项。';
 
   @override
   String settingsDisplayRedetected(String formats) {
@@ -32665,8 +32344,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsDolbyVisionFallback => 'Dolby Vision 后备';
 
   @override
-  String get settingsDolbyVisionFallbackDescription =>
-      '没有 Dolby Vision 解码的设备上 Dolby Vision 标题的行为。';
+  String get settingsDolbyVisionFallbackDescription => '没有 Dolby Vision 解码的设备上 Dolby Vision 标题的行为。';
 
   @override
   String get settingsAskEachTime => '每次都询问';
@@ -32678,12 +32356,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsPreferServerTranscode => '首选服务器转码';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlay =>
-      'Dolby Vision 配置文件 7 直接播放';
+  String get settingsDolbyVisionProfile7DirectPlay => 'Dolby Vision 配置文件 7 直接播放';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlayDescription =>
-      '控制 Dolby Vision 配置文件 7 增强层流是否应直接播放。';
+  String get settingsDolbyVisionProfile7DirectPlayDescription => '控制 Dolby Vision 配置文件 7 增强层流是否应直接播放。';
 
   @override
   String get settingsAutoAftkrtEnabled => '汽车';
@@ -32722,15 +32398,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsHideControlsAfter => '多久后隐藏控制栏';
 
   @override
-  String get settingsHideControlsAfterDescription =>
-      '在您最后一次按键、轻触或移动鼠标后，播放器控件在屏幕上保持显示的时间。';
+  String get settingsHideControlsAfterDescription => '在您最后一次按键、轻触或移动鼠标后，播放器控件在屏幕上保持显示的时间。';
 
   @override
   String get settingsHdrControlsDimming => 'HDR 下调暗控制栏';
 
   @override
-  String get settingsHdrControlsDimmingDescription =>
-      '播放 HDR 视频时，白色界面会显得格外明亮，播放器控制栏将按此幅度调暗。';
+  String get settingsHdrControlsDimmingDescription => '播放 HDR 视频时，白色界面会显得格外明亮，播放器控制栏将按此幅度调暗。';
 
   @override
   String get settingsBitstreamAc3ToExternalDecoder => '比特流 AC3 到外部解码器';
@@ -32748,8 +32422,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsCinemaModeEpisodesSubtitle => '剧集播放前也播放映前短片';
 
   @override
-  String get settingsNextUpDisplayDescription =>
-      '扩展显示包含剧集插图和​​描述的完整卡片。最小显示紧凑的倒计时叠加。禁用会完全隐藏提示。';
+  String get settingsNextUpDisplayDescription => '扩展显示包含剧集插图和​​描述的完整卡片。最小显示紧凑的倒计时叠加。禁用会完全隐藏提示。';
 
   @override
   String get settingsShort => '短的';
@@ -32859,66 +32532,55 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get autoplayNextEpisode => 'Autoplay Next Episode';
 
   @override
-  String get autoplayNextEpisodeSubtitle =>
-      'Automatically play the next episode when available.';
+  String get autoplayNextEpisodeSubtitle => 'Automatically play the next episode when available.';
 
   @override
   String get skipSilenceTitle => 'Skip silence';
 
   @override
-  String get skipSilenceSubtitle =>
-      'Automatically skip silent audio segments when supported by the stream.';
+  String get skipSilenceSubtitle => 'Automatically skip silent audio segments when supported by the stream.';
 
   @override
   String get allowExternalAudioEffectsTitle => 'Allow external audio effects';
 
   @override
-  String get allowExternalAudioEffectsSubtitle =>
-      'Allow equalizer and effects apps (e.g. Wavelet) to attach to Media3 playback sessions.';
+  String get allowExternalAudioEffectsSubtitle => 'Allow equalizer and effects apps (e.g. Wavelet) to attach to Media3 playback sessions.';
 
   @override
   String get disableTunnelingTitle => 'Disable tunneling';
 
   @override
-  String get disableTunnelingSubtitle =>
-      'Force non-tunneled playback. Useful on devices with tunneling audio/video discontinuities.';
+  String get disableTunnelingSubtitle => 'Force non-tunneled playback. Useful on devices with tunneling audio/video discontinuities.';
 
   @override
   String get enableTunnelingTitle => '启用隧道播放';
 
   @override
-  String get enableTunnelingSubtitle =>
-      '高级选项。通过耦合硬件通道同步传输音频和视频。由于可能导致部分设备出现音视频中断，此选项默认关闭。';
+  String get enableTunnelingSubtitle => '高级选项。通过耦合硬件通道同步传输音频和视频。由于可能导致部分设备出现音视频中断，此选项默认关闭。';
 
   @override
   String get mapDolbyVisionP7Title => 'Map Dolby Vision profile 7 to HEVC';
 
   @override
-  String get mapDolbyVisionP7Subtitle =>
-      'Play Dolby Vision profile 7 streams as HDR10-compatible HEVC on non-DV devices.';
+  String get mapDolbyVisionP7Subtitle => 'Play Dolby Vision profile 7 streams as HDR10-compatible HEVC on non-DV devices.';
 
   @override
-  String get stripDolbyVisionHdr10PlusTitle =>
-      '将含 HDR10+ 的 Dolby Vision 视频以 HDR10+ 播放';
+  String get stripDolbyVisionHdr10PlusTitle => '将含 HDR10+ 的 Dolby Vision 视频以 HDR10+ 播放';
 
   @override
-  String get stripDolbyVisionHdr10PlusSubtitle =>
-      '从也包含 HDR10+ 的视频中移除 Dolby Vision 层。如果此类视频播放时有声音但黑屏，请开启此选项。';
+  String get stripDolbyVisionHdr10PlusSubtitle => '从也包含 HDR10+ 的视频中移除 Dolby Vision 层。如果此类视频播放时有声音但黑屏，请开启此选项。';
 
   @override
   String get subtitlesUseEmbeddedStyles => 'Use embedded subtitle styles';
 
   @override
-  String get subtitlesUseEmbeddedStylesSubtitle =>
-      'Apply colours, fonts, and positioning embedded in the subtitle track. Disable to use your caption style preferences instead.';
+  String get subtitlesUseEmbeddedStylesSubtitle => 'Apply colours, fonts, and positioning embedded in the subtitle track. Disable to use your caption style preferences instead.';
 
   @override
-  String get subtitlesUseEmbeddedFontSizes =>
-      'Use embedded subtitle font sizes';
+  String get subtitlesUseEmbeddedFontSizes => 'Use embedded subtitle font sizes';
 
   @override
-  String get subtitlesUseEmbeddedFontSizesSubtitle =>
-      'Apply font-size hints embedded in the subtitle track. Disable to use the subtitle size from your style preferences.';
+  String get subtitlesUseEmbeddedFontSizesSubtitle => 'Apply font-size hints embedded in the subtitle track. Disable to use the subtitle size from your style preferences.';
 
   @override
   String get showMediaDetailsOnLibraryPage => '显示媒体详情';
@@ -32936,8 +32598,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get useDetailedSubHeadings => 'Use Detailed Sub-Headings';
 
   @override
-  String get useDetailedSubHeadingsDescription =>
-      'Show detailed or minimal subrow on Library pages.';
+  String get useDetailedSubHeadingsDescription => 'Show detailed or minimal subrow on Library pages.';
 
   @override
   String get savedThemesDeleteDialogTitle => 'Delete saved theme?';
@@ -32999,8 +32660,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get savedThemesEmpty => 'No saved themes were found for this server.';
 
   @override
-  String get savedThemesListDescription =>
-      '来自您服务器的主题以及从主题商店保存的主题。仅可在此删除主题商店的主题。';
+  String get savedThemesListDescription => '来自您服务器的主题以及从主题商店保存的主题。仅可在此删除主题商店的主题。';
 
   @override
   String savedThemesCurrentThemeId(String themeId) {
@@ -33011,8 +32671,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get savedThemesDeleteTooltip => 'Delete saved theme';
 
   @override
-  String get savedThemesManageSubtitle =>
-      'Manage downloaded plugin themes on this device';
+  String get savedThemesManageSubtitle => 'Manage downloaded plugin themes on this device';
 
   @override
   String get themePreview => '预览';
@@ -33065,8 +32724,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get themeEditor => 'Theme Editor';
 
   @override
-  String get themeEditorSubtitle =>
-      'Open the Moonfin Theme Editor in your browser';
+  String get themeEditorSubtitle => 'Open the Moonfin Theme Editor in your browser';
 
   @override
   String get homeScreen => 'Home Screen';
@@ -33090,15 +32748,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get rowsType => 'Rows Type';
 
   @override
-  String get rowsTypeDescription =>
-      'Classic keeps per-row image type and info overlay. Modern uses portrait-to-backdrop rows.';
+  String get rowsTypeDescription => 'Classic keeps per-row image type and info overlay. Modern uses portrait-to-backdrop rows.';
 
   @override
   String get modernCardsOnMyMediaRow => '在“我的媒体”行使用现代卡片';
 
   @override
-  String get modernCardsOnMyMediaRowDescription =>
-      '显示获得焦点时会放大的自定义海报。关闭后始终显示横版缩略图。';
+  String get modernCardsOnMyMediaRowDescription => '显示获得焦点时会放大的自定义海报。关闭后始终显示横版缩略图。';
 
   @override
   String get homeRowsAllRows => '所有行';
@@ -33162,8 +32818,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get homeRowMusicNote => '音乐行保持方形封面且不显示详情，因此此处不提供“轮播”、“图片类型”和“详情”选项。';
 
   @override
-  String get homeRowMyMediaNote =>
-      '“我的媒体”保持媒体库磁贴样式且不显示详情，因此此处不提供“轮播”、“图片类型”和“详情”选项。';
+  String get homeRowMyMediaNote => '“我的媒体”保持媒体库磁贴样式且不显示详情，因此此处不提供“轮播”、“图片类型”和“详情”选项。';
 
   @override
   String get homeRowMergedNextUpNote => '已与“继续观看”合并，此行的外观由“继续观看”决定。';
@@ -33181,15 +32836,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get displayFavoritesRows => 'Display Favorites Rows';
 
   @override
-  String get displayFavoritesRowsSubtitle =>
-      'Show Favorite Movies, Series, and other favorite rows in Home Sections.';
+  String get displayFavoritesRowsSubtitle => 'Show Favorite Movies, Series, and other favorite rows in Home Sections.';
 
   @override
   String get favoritesRowSorting => 'Favorites Row Sorting';
 
   @override
-  String get favoritesRowSortingDescription =>
-      'Sort Favorites rows by date added, release date, alphabetically, and more.';
+  String get favoritesRowSortingDescription => 'Sort Favorites rows by date added, release date, alphabetically, and more.';
 
   @override
   String get favoritesRowSortOrderDescription => '按升序或降序对收藏行排序。';
@@ -33198,15 +32851,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get displayCollectionsRows => 'Display Collections Rows';
 
   @override
-  String get displayCollectionsRowsSubtitle =>
-      'Show Collections rows in Home Sections.';
+  String get displayCollectionsRowsSubtitle => 'Show Collections rows in Home Sections.';
 
   @override
   String get collectionsRowSorting => 'Collections Row Sorting';
 
   @override
-  String get collectionsRowSortingDescription =>
-      'Sort Collections rows by date added, release date, alphabetically, and more.';
+  String get collectionsRowSortingDescription => 'Sort Collections rows by date added, release date, alphabetically, and more.';
 
   @override
   String get collectionsRowSortOrderDescription => '按升序或降序对合集行排序。';
@@ -33227,8 +32878,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get genresRowSorting => 'Genres Row Sorting';
 
   @override
-  String get genresRowSortingDescription =>
-      'Sort Genres rows by date added, release date, alphabetically, and more.';
+  String get genresRowSortingDescription => 'Sort Genres rows by date added, release date, alphabetically, and more.';
 
   @override
   String get genresRowSortOrderDescription => '按升序或降序对类型行排序。';
@@ -33237,8 +32887,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get genresRowItems => 'Genres Row Items';
 
   @override
-  String get genresRowItemsDescription =>
-      'Show Movies, Series, or both in Genres rows.';
+  String get genresRowItemsDescription => 'Show Movies, Series, or both in Genres rows.';
 
   @override
   String get displayStudiosRows => '显示制作方行';
@@ -33272,8 +32921,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get sinceYouWatchedSource => '推荐来源';
 
   @override
-  String get sinceYouWatchedSourceDescription =>
-      '选择推荐来源（BooPlayer 推荐为自定义本地算法，服务器推荐来自您的媒体服务器，或选用 TMDb 的相似度指标。注意：在线推荐需要集成 Seerr）。';
+  String get sinceYouWatchedSourceDescription => '选择推荐来源（BooPlayer 推荐为自定义本地算法，服务器推荐来自您的媒体服务器，或选用 TMDb 的相似度指标。注意：在线推荐需要集成 Seerr）。';
 
   @override
   String get sinceYouWatchedSourceLocal => 'BooPlayer 推荐';
@@ -33468,8 +33116,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get externalPlayerAppDescription => '设置外部播放器以启用长按播放选项';
 
   @override
-  String get externalPlayerAskEachTimeSubtitle =>
-      'Show app chooser when playback starts.';
+  String get externalPlayerAskEachTimeSubtitle => 'Show app chooser when playback starts.';
 
   @override
   String get loadingInstalledPlayers => 'Loading installed players...';
@@ -33502,12 +33149,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get alwaysOn => 'Always on.';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplay =>
-      'Replace Skip Outro with Next Up Display';
+  String get replaceSkipOutroWithNextUpDisplay => 'Replace Skip Outro with Next Up Display';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplaySubtitle =>
-      'Show the Next Up overlay instead of the Skip Outro button.';
+  String get replaceSkipOutroWithNextUpDisplaySubtitle => 'Show the Next Up overlay instead of the Skip Outro button.';
 
   @override
   String get playerRouting => 'Player Routing';
@@ -33516,78 +33161,67 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get preferSoftwareDecoders => 'Prefer software decoders';
 
   @override
-  String get preferSoftwareDecodersSubtitle =>
-      'Use FFmpeg (audio) and libgav1 (AV1) before hardware decoders. Disable if HDMI audio passthrough breaks.';
+  String get preferSoftwareDecodersSubtitle => 'Use FFmpeg (audio) and libgav1 (AV1) before hardware decoders. Disable if HDMI audio passthrough breaks.';
 
   @override
   String get hevcSoftwareDirectPlay => '直接播放 HEVC（软件解码）';
 
   @override
-  String get hevcSoftwareDirectPlaySubtitle =>
-      '直接播放最高 1080p 的 HEVC 原始文件，而不请求服务器转码。此 Apple TV 使用软件解码，因此负载较高的 10-bit 或高码率文件可能会卡顿。';
+  String get hevcSoftwareDirectPlaySubtitle => '直接播放最高 1080p 的 HEVC 原始文件，而不请求服务器转码。此 Apple TV 使用软件解码，因此负载较高的 10-bit 或高码率文件可能会卡顿。';
 
   @override
   String get av1SoftwareUhdDirectPlay => '直接播放 4K AV1（软件解码）';
 
   @override
-  String get av1SoftwareUhdDirectPlaySubtitle =>
-      '直接播放高于 1080p（含 HDR10）的 AV1 原始文件，而不请求服务器转码。此设备使用软件解码 AV1，因此负载较高的 4K 或高码率文件可能会卡顿。';
+  String get av1SoftwareUhdDirectPlaySubtitle => '直接播放高于 1080p（含 HDR10）的 AV1 原始文件，而不请求服务器转码。此设备使用软件解码 AV1，因此负载较高的 4K 或高码率文件可能会卡顿。';
 
   @override
   String get cadenceSlowdown => '在 60 Hz 电视上流畅播放 24 fps';
 
   @override
-  String get cadenceSlowdownSubtitle =>
-      '关闭“匹配帧速率”时，将 24 fps 视频放慢 0.1% 播放，以匹配电视刷新率并避免掉帧。音频直通至功放时不生效。';
+  String get cadenceSlowdownSubtitle => '关闭“匹配帧速率”时，将 24 fps 视频放慢 0.1% 播放，以匹配电视刷新率并避免掉帧。音频直通至功放时不生效。';
 
   @override
   String get upscaleLowResolutionVideo => '超分放大低于 1080p 的视频';
 
   @override
-  String get upscaleLowResolutionVideoSubtitle =>
-      '锐化放大 SD 和 720p 视频以适配您的屏幕。需要 iOS、tvOS 或 macOS 26，且会增加耗电。HDR 和 Dolby Vision 照常播放。';
+  String get upscaleLowResolutionVideoSubtitle => '锐化放大 SD 和 720p 视频以适配您的屏幕。需要 iOS、tvOS 或 macOS 26，且会增加耗电。HDR 和 Dolby Vision 照常播放。';
 
   @override
   String get upscaleFullHdVideo => '超分放大 1080p 视频';
 
   @override
-  String get upscaleFullHdVideoSubtitle =>
-      '在高于 1080p 的屏幕（如 4K 电视）上锐化放大 1080p 视频。需要 iOS、tvOS 或 macOS 26，且会增加耗电。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 将以普通环绕声播放。';
+  String get upscaleFullHdVideoSubtitle => '在高于 1080p 的屏幕（如 4K 电视）上锐化放大 1080p 视频。需要 iOS、tvOS 或 macOS 26，且会增加耗电。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 将以普通环绕声播放。';
 
   @override
   String get upscaleAnimationLineArt => '动漫线条超分放大';
 
   @override
-  String get upscaleAnimationLineArtSubtitle =>
-      '为最高 1080p 的动画节目及“动漫”类型内容使用专为线条画面设计的缩放算法。需要 iOS、tvOS 或 macOS 26，且会增加耗电。';
+  String get upscaleAnimationLineArtSubtitle => '为最高 1080p 的动画节目及“动漫”类型内容使用专为线条画面设计的缩放算法。需要 iOS、tvOS 或 macOS 26，且会增加耗电。';
 
   @override
   String get hdrToneMapping => 'HDR 色调映射';
 
   @override
-  String get hdrToneMappingDescription =>
-      '设为您的屏幕峰值亮度后，母版亮度更高的 HDR10 内容将由 BooPlayer 进行色调映射，而非交给屏幕处理。需要 tvOS 或 macOS 26。Dolby Vision 和 HDR10+ 照常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 将以普通环绕声播放。';
+  String get hdrToneMappingDescription => '设为您的屏幕峰值亮度后，母版亮度更高的 HDR10 内容将由 BooPlayer 进行色调映射，而非交给屏幕处理。需要 tvOS 或 macOS 26。Dolby Vision 和 HDR10+ 照常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 将以普通环绕声播放。';
 
   @override
   String get binauralHeadphones => '耳机双耳音频';
 
   @override
-  String get binauralHeadphonesSubtitle =>
-      '以 3D 立体声播放 5.1 和 7.1 音频，让您感受来自四周的环绕声。仅在连接耳机时使用。';
+  String get binauralHeadphonesSubtitle => '以 3D 立体声播放 5.1 和 7.1 音频，让您感受来自四周的环绕声。仅在连接耳机时使用。';
 
   @override
   String get atmosSpeakerLayout => 'Atmos 扬声器布局';
 
   @override
-  String get atmosSpeakerLayoutDescription =>
-      '在由 Apple TV 自行解码的视频（如 AV1）中保留 Dolby Atmos。请选择功放或回音壁的扬声器布局；如果不支持 Atmos，请保持关闭。';
+  String get atmosSpeakerLayoutDescription => '在由 Apple TV 自行解码的视频（如 AV1）中保留 Dolby Atmos。请选择功放或回音壁的扬声器布局；如果不支持 Atmos，请保持关闭。';
 
   @override
   String get loudnessTarget => '目标响度';
 
   @override
-  String get loudnessTargetDescription =>
-      '将音量偏低的电影和剧集提升至均衡响度，不会降低任何声音。开启后，Atmos 将以普通环绕声播放，且音频直通会关闭。';
+  String get loudnessTargetDescription => '将音量偏低的电影和剧集提升至均衡响度，不会降低任何声音。开启后，Atmos 将以普通环绕声播放，且音频直通会关闭。';
 
   @override
   String get loudnessTargetStandard => '标准（-24 LUFS）';
@@ -33599,8 +33233,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get bufferAhead => '预缓冲';
 
   @override
-  String get bufferAheadDescription =>
-      '播放时提前加载视频的时长。缓冲越多越有助于应对弱网环境，但会占用更多存储空间。不影响直播电视和转码视频。';
+  String get bufferAheadDescription => '播放时提前加载视频的时长。缓冲越多越有助于应对弱网环境，但会占用更多存储空间。不影响直播电视和转码视频。';
 
   @override
   String get bufferAheadWholeVideo => '整个视频';
@@ -33609,26 +33242,22 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get cadenceTipTitle => '开启匹配帧速率';
 
   @override
-  String get cadenceTipMessage =>
-      '此视频在您电视当前的刷新率下无法流畅播放。请在 Apple TV 上打开“设置 > 视频和音频 > 匹配内容”，并开启“匹配帧速率”。';
+  String get cadenceTipMessage => '此视频在您电视当前的刷新率下无法流畅播放。请在 Apple TV 上打开“设置 > 视频和音频 > 匹配内容”，并开启“匹配帧速率”。';
 
   @override
-  String get cadenceTipSlowdownHint =>
-      '或者在 BooPlayer 的“播放 > 画质与解码”中开启“在 60 Hz 电视上流畅播放 24 fps”。';
+  String get cadenceTipSlowdownHint => '或者在 BooPlayer 的“播放 > 画质与解码”中开启“在 60 Hz 电视上流畅播放 24 fps”。';
 
   @override
   String get useExternalPlayer => 'Use external player';
 
   @override
-  String get useExternalPlayerSubtitle =>
-      'Open video playback in your selected external app on Android TV.';
+  String get useExternalPlayerSubtitle => 'Open video playback in your selected external app on Android TV.';
 
   @override
   String get externalPlayerLiveTvOnly => '仅限直播电视';
 
   @override
-  String get externalPlayerLiveTvOnlySubtitle =>
-      '仅使用外部播放器播放直播电视，其余内容继续使用内置播放器。';
+  String get externalPlayerLiveTvOnlySubtitle => '仅使用外部播放器播放直播电视，其余内容继续使用内置播放器。';
 
   @override
   String get automaticQueuing => 'Automatic Queuing';
@@ -33637,15 +33266,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get preferSdhSubtitles => 'Prefer SDH subtitles';
 
   @override
-  String get preferSdhSubtitlesSubtitle =>
-      'Prioritize SDH/CC subtitle tracks when auto-selecting.';
+  String get preferSdhSubtitlesSubtitle => 'Prioritize SDH/CC subtitle tracks when auto-selecting.';
 
   @override
   String get preferTextSubtitles => '优先使用文本字幕';
 
   @override
-  String get preferTextSubtitlesSubtitle =>
-      '优先选择文本字幕（SRT、VTT），而非图形字幕（PGS、VobSub）。';
+  String get preferTextSubtitlesSubtitle => '优先选择文本字幕（SRT、VTT），而非图形字幕（PGS、VobSub）。';
 
   @override
   String get preferExternalSubtitles => '优先使用外挂字幕';
@@ -33663,16 +33290,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get quickSubtitleToggle => '快速开关字幕';
 
   @override
-  String get quickSubtitleToggleDescriptionTv =>
-      '控件隐藏时按“上”键，或短按遥控器上的 CC 键，即可开启或关闭字幕。长按 CC 键可选择字幕轨。';
+  String get quickSubtitleToggleDescriptionTv => '控件隐藏时按“上”键，或短按遥控器上的 CC 键，即可开启或关闭字幕。长按 CC 键可选择字幕轨。';
 
   @override
-  String get quickSubtitleToggleDescriptionMobile =>
-      '轻点字幕按钮即可开启或关闭字幕。长按可选择字幕轨。';
+  String get quickSubtitleToggleDescriptionMobile => '轻点字幕按钮即可开启或关闭字幕。长按可选择字幕轨。';
 
   @override
-  String get quickSubtitleToggleDescriptionDesktop =>
-      '按 C 键或点击字幕按钮即可开启或关闭字幕。长按按钮可选择字幕轨。';
+  String get quickSubtitleToggleDescriptionDesktop => '按 C 键或点击字幕按钮即可开启或关闭字幕。长按按钮可选择字幕轨。';
 
   @override
   String get quickSubtitleToggleToast => '字幕开关通知';
@@ -33698,24 +33322,19 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get webDiagnosticsTitle => 'BooPlayer Web Diagnostics';
 
   @override
-  String get webDiagnosticsIntro =>
-      'Use this page to diagnose browser connectivity issues (CORS, mixed content, and discovery settings).';
+  String get webDiagnosticsIntro => 'Use this page to diagnose browser connectivity issues (CORS, mixed content, and discovery settings).';
 
   @override
-  String get webDiagnosticsDetectedMixedContentFailure =>
-      'Detected Mixed-Content Failure';
+  String get webDiagnosticsDetectedMixedContentFailure => 'Detected Mixed-Content Failure';
 
   @override
-  String get webDiagnosticsDetectedCorsPreflightFailure =>
-      'Detected CORS/Preflight Failure';
+  String get webDiagnosticsDetectedCorsPreflightFailure => 'Detected CORS/Preflight Failure';
 
   @override
-  String get webDiagnosticsMixedContentFailureBody =>
-      'BooPlayer detected an HTTPS page trying to call an HTTP server URL. Browsers block this request before it reaches your server.';
+  String get webDiagnosticsMixedContentFailureBody => 'BooPlayer detected an HTTPS page trying to call an HTTP server URL. Browsers block this request before it reaches your server.';
 
   @override
-  String get webDiagnosticsCorsFailureBody =>
-      'BooPlayer detected a browser-level request failure that is commonly caused by missing CORS or preflight headers on the media server.';
+  String get webDiagnosticsCorsFailureBody => 'BooPlayer detected a browser-level request failure that is commonly caused by missing CORS or preflight headers on the media server.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -33758,46 +33377,37 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get webDiagnosticsMixedContent => 'Mixed Content';
 
   @override
-  String get webDiagnosticsMixedContentDetected =>
-      'This page is loaded over HTTPS, but one or more configured URLs are HTTP. Browsers block HTTPS pages from calling HTTP APIs.';
+  String get webDiagnosticsMixedContentDetected => 'This page is loaded over HTTPS, but one or more configured URLs are HTTP. Browsers block HTTPS pages from calling HTTP APIs.';
 
   @override
-  String get webDiagnosticsMixedContentFix =>
-      'Fix: serve your media server or proxy endpoint via HTTPS, or load BooPlayer over HTTP on trusted local networks only.';
+  String get webDiagnosticsMixedContentFix => 'Fix: serve your media server or proxy endpoint via HTTPS, or load BooPlayer over HTTP on trusted local networks only.';
 
   @override
-  String get webDiagnosticsNoMixedContentDetected =>
-      'No obvious mixed-content configuration detected from current runtime settings.';
+  String get webDiagnosticsNoMixedContentDetected => 'No obvious mixed-content configuration detected from current runtime settings.';
 
   @override
   String get webDiagnosticsCorsChecklist => 'CORS Checklist';
 
   @override
-  String get webDiagnosticsCorsChecklistItem1 =>
-      '• Allow the browser origin in Access-Control-Allow-Origin.';
+  String get webDiagnosticsCorsChecklistItem1 => '• Allow the browser origin in Access-Control-Allow-Origin.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem2 =>
-      '• Include Authorization, X-Emby-Authorization, and X-Emby-Token in Access-Control-Allow-Headers.';
+  String get webDiagnosticsCorsChecklistItem2 => '• Include Authorization, X-Emby-Authorization, and X-Emby-Token in Access-Control-Allow-Headers.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem3 =>
-      '• Expose Content-Range and Accept-Ranges for streaming and seek behavior.';
+  String get webDiagnosticsCorsChecklistItem3 => '• Expose Content-Range and Accept-Ranges for streaming and seek behavior.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem4 =>
-      '• Return 204 to OPTIONS preflight requests.';
+  String get webDiagnosticsCorsChecklistItem4 => '• Return 204 to OPTIONS preflight requests.';
 
   @override
-  String get webDiagnosticsHeaderSnippetTitle =>
-      'Example Header Snippet (nginx-style)';
+  String get webDiagnosticsHeaderSnippetTitle => 'Example Header Snippet (nginx-style)';
 
   @override
   String get note => 'Note';
 
   @override
-  String get webDiagnosticsNonWebNote =>
-      'This diagnostics route is intended for web builds. If you are seeing this on another platform, these checks may not apply.';
+  String get webDiagnosticsNonWebNote => 'This diagnostics route is intended for web builds. If you are seeing this on another platform, these checks may not apply.';
 
   @override
   String get backToServerSelect => 'Back To Server Select';
@@ -33806,12 +33416,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get signOutAllUsers => 'Sign Out All Users';
 
   @override
-  String get voiceSearchPermissionPermanentlyDenied =>
-      'Microphone permission is permanently denied. Enable it in system settings.';
+  String get voiceSearchPermissionPermanentlyDenied => 'Microphone permission is permanently denied. Enable it in system settings.';
 
   @override
-  String get voiceSearchPermissionRequired =>
-      'Microphone permission is required for voice search.';
+  String get voiceSearchPermissionRequired => 'Microphone permission is required for voice search.';
 
   @override
   String get voiceSearchNoMatch => 'Did not catch that. Try again.';
@@ -33829,22 +33437,19 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get voiceSearchServiceBusy => 'Voice service is busy. Try again.';
 
   @override
-  String get microphonePermissionPermanentlyDenied =>
-      'Microphone permission is permanently denied.';
+  String get microphonePermissionPermanentlyDenied => 'Microphone permission is permanently denied.';
 
   @override
   String get microphonePermissionDenied => 'Microphone permission is denied.';
 
   @override
-  String get speechRecognitionUnavailable =>
-      'Speech recognition is unavailable on this device.';
+  String get speechRecognitionUnavailable => 'Speech recognition is unavailable on this device.';
 
   @override
   String get openIosRoutePicker => 'Open iOS route picker';
 
   @override
-  String get airPlayRoutePickerUnavailable =>
-      'AirPlay route picker is unavailable on this device.';
+  String get airPlayRoutePickerUnavailable => 'AirPlay route picker is unavailable on this device.';
 
   @override
   String get videos => 'Videos';
@@ -34027,8 +33632,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get watchPartyServiceMoonbaseHint => '支持聊天、表情回应和投票。基于 Moonbase 运行。';
 
   @override
-  String get watchPartyServiceSyncPlayHint =>
-      'Jellyfin 原生功能。使用其他 Jellyfin 应用的好友也能加入。';
+  String get watchPartyServiceSyncPlayHint => 'Jellyfin 原生功能。使用其他 Jellyfin 应用的好友也能加入。';
 
   @override
   String get watchPartyServiceNote => '两种类型的房间您都可以加入。此选项仅决定您发起房间时使用的方式。';
@@ -34066,8 +33670,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get watchPartyRoomsEmpty => '可观看的派对会显示在此处。收到邀请码了吗？请选择“使用邀请码加入”。';
 
   @override
-  String get watchPartyPasteHint =>
-      '您也可以直接在此粘贴邀请链接。在手机上，打开链接会直接进入 BooPlayer 派对。';
+  String get watchPartyPasteHint => '您也可以直接在此粘贴邀请链接。在手机上，打开链接会直接进入 BooPlayer 派对。';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -34094,8 +33697,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get watchPartyNeedsMoonbase => '此服务器需安装 Moonbase 才能使用观影派对';
 
   @override
-  String get watchPartyNeedsMoonbaseHint =>
-      '请联系服务器管理员安装 Moonbase 插件。在 Jellyfin 上，即使没有该插件，仍可使用 SyncPlay。';
+  String get watchPartyNeedsMoonbaseHint => '请联系服务器管理员安装 Moonbase 插件。在 Jellyfin 上，即使没有该插件，仍可使用 SyncPlay。';
 
   @override
   String get watchPartyWrongPin => 'PIN 码错误，请重试。';
@@ -34119,8 +33721,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get watchPartyYours => '您的观影派对';
 
   @override
-  String get watchPartyInviteHint =>
-      '可粘贴到任意聊天中。它会打开此服务器上的页面，其中包含“在 BooPlayer 中打开”按钮。';
+  String get watchPartyInviteHint => '可粘贴到任意聊天中。它会打开此服务器上的页面，其中包含“在 BooPlayer 中打开”按钮。';
 
   @override
   String get watchPartySendInvite => '发送邀请';
@@ -35073,16 +34674,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get chatImageUnsupported => '仅支持发送 PNG、JPEG、GIF 和 WebP 格式的图片。';
 
   @override
-  String get embeddedBrowserNotAvailable =>
-      'Embedded browser is not available on this platform.';
+  String get embeddedBrowserNotAvailable => 'Embedded browser is not available on this platform.';
 
   @override
-  String get adminRestartServerConfirmation =>
-      'Are you sure you want to restart the server?';
+  String get adminRestartServerConfirmation => 'Are you sure you want to restart the server?';
 
   @override
-  String get adminShutdownServerConfirmation =>
-      'Are you sure you want to shut down the server? You will need to restart it manually.';
+  String get adminShutdownServerConfirmation => 'Are you sure you want to shut down the server? You will need to restart it manually.';
 
   @override
   String get internal => 'Internal';
@@ -35103,8 +34701,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminNoDevicesFound => 'No devices found';
 
   @override
-  String get adminNoDevicesMatchCurrentFilters =>
-      'No devices match the current filters';
+  String get adminNoDevicesMatchCurrentFilters => 'No devices match the current filters';
 
   @override
   String get remoteAccess => 'Remote Access';
@@ -35116,8 +34713,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminMediaAnalyticsLoadFailed => 'Failed to load media analytics';
 
   @override
-  String get analyticsCombinedAcrossLibraries =>
-      'Combined analytics across all media libraries.';
+  String get analyticsCombinedAcrossLibraries => 'Combined analytics across all media libraries.';
 
   @override
   String get analyticsTopArtists => 'Top Artists';
@@ -35140,8 +34736,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String get analyticsNoIndexedMediaTotals =>
-      'No indexed media totals are available for this selection yet.';
+  String get analyticsNoIndexedMediaTotals => 'No indexed media totals are available for this selection yet.';
 
   @override
   String get analyticsLibraryDetails => 'Library Details';
@@ -35191,8 +34786,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get adminServerPathWeb => 'Web';
 
   @override
-  String get adminNoServerPathsReturned =>
-      'No server paths returned by this server.';
+  String get adminNoServerPathsReturned => 'No server paths returned by this server.';
 
   @override
   String adminPercentUsed(int percent) {
@@ -35252,8 +34846,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String get noReadableBookEndpointAvailable =>
-      'No readable book endpoint available';
+  String get noReadableBookEndpointAvailable => 'No readable book endpoint available';
 
   @override
   String unsupportedComicArchiveFormat(String extension) {
@@ -35261,26 +34854,22 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String get cbrExtractionPluginUnavailable =>
-      'CBR extraction plugin is not available on this platform.';
+  String get cbrExtractionPluginUnavailable => 'CBR extraction plugin is not available on this platform.';
 
   @override
   String get failedToExtractCbrArchive => 'Failed to extract .cbr archive.';
 
   @override
-  String get cb7ExtractionUnavailable =>
-      'CB7 extraction is not available on this platform.';
+  String get cb7ExtractionUnavailable => 'CB7 extraction is not available on this platform.';
 
   @override
-  String get cb7ExtractionPluginUnavailable =>
-      'CB7 extraction plugin is not available on this platform.';
+  String get cb7ExtractionPluginUnavailable => 'CB7 extraction plugin is not available on this platform.';
 
   @override
   String get autoHdrSwitching => 'Auto HDR Switching';
 
   @override
-  String get autoHdrSwitchingDescription =>
-      'Automatically enable HDR for HDR video playback and restore display mode on exit.';
+  String get autoHdrSwitchingDescription => 'Automatically enable HDR for HDR video playback and restore display mode on exit.';
 
   @override
   String get whenFullscreen => 'When fullscreen';
@@ -35599,23 +35188,18 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get libraryWriteAccessHowToFix => '解决方法：';
 
   @override
-  String get libraryWriteAccessFixSteps =>
-      '1. 在服务器上为 Jellyfin 服务用户（例如 jellyfin 或 Docker PUID/PGID）授予您的媒体库文件夹的写入权限。\n\n2. 或者，前往 Jellyfin 控制台 -> 媒体库，编辑此媒体库，并关闭“将艺术图保存到媒体文件夹”，以将艺术图存储在 Jellyfin 的内部数据库中。';
+  String get libraryWriteAccessFixSteps => '1. 在服务器上为 Jellyfin 服务用户（例如 jellyfin 或 Docker PUID/PGID）授予您的媒体库文件夹的写入权限。\n\n2. 或者，前往 Jellyfin 控制台 -> 媒体库，编辑此媒体库，并关闭“将艺术图保存到媒体文件夹”，以将艺术图存储在 Jellyfin 的内部数据库中。';
 
   @override
   String get dismiss => '忽略';
 
   @override
-  String libraryWriteAccessProactiveBody(
-    String libraryName,
-    String failedPath,
-  ) {
+  String libraryWriteAccessProactiveBody(String libraryName, String failedPath) {
     return '您的“$libraryName”媒体库已配置为将艺术图直接保存到媒体文件夹（已启用“将艺术图保存到媒体文件夹”）。但 Jellyfin 在测试写入权限时发现无法将文件写入以下目录：\n\n$failedPath';
   }
 
   @override
-  String get libraryWriteAccessReactiveBody =>
-      'Jellyfin 似乎无法更新艺术图。您的媒体库已配置为将艺术图直接保存到媒体文件夹（已启用“将艺术图保存到媒体文件夹”）。当 Jellyfin 服务器进程没有权限向媒体目录写入文件时，通常会出现此错误。';
+  String get libraryWriteAccessReactiveBody => 'Jellyfin 似乎无法更新艺术图。您的媒体库已配置为将艺术图直接保存到媒体文件夹（已启用“将艺术图保存到媒体文件夹”）。当 Jellyfin 服务器进程没有权限向媒体目录写入文件时，通常会出现此错误。';
 
   @override
   String get replay => '重新播放';
@@ -35716,15 +35300,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get transcodeSubtitleBurnInAssDisabled => '由于直接播放已关闭，ASS/SSA 字幕需要转码。';
 
   @override
-  String get transcodeSubtitleBurnInAssHint =>
-      '提示：请在播放设置中启用“ASS/SSA 直接播放”，以便无需转码即可直接播放。';
+  String get transcodeSubtitleBurnInAssHint => '提示：请在播放设置中启用“ASS/SSA 直接播放”，以便无需转码即可直接播放。';
 
   @override
   String get transcodeSubtitleBurnInPgsDisabled => '由于已关闭直接播放，PGS 字幕需要转码。';
 
   @override
-  String get transcodeSubtitleBurnInPgsHint =>
-      '提示：请在播放设置中启用“PGS 直接播放”，以便无需转码即可直接播放。';
+  String get transcodeSubtitleBurnInPgsHint => '提示：请在播放设置中启用“PGS 直接播放”，以便无需转码即可直接播放。';
 
   @override
   String transcodeSubtitleNotSupportedWithCodec(String codec) {
@@ -35732,18 +35314,12 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String transcodeBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return '文件码率（$fileBitrate）超出已设置的串流上限（$maxBitrate）。';
   }
 
   @override
-  String transcodeServerBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeServerBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return '文件码率（$fileBitrate）超出服务器设置的串流上限（$maxBitrate）。';
   }
 
@@ -35754,32 +35330,25 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get transcodeResolutionHint => '提示：请在播放设置中提高“最大分辨率”，以允许直接串流。';
 
   @override
-  String get transcodeVideoRangeNotSupported =>
-      '此显示器不支持该视频动态范围（例如 Dolby Vision / HDR）。';
+  String get transcodeVideoRangeNotSupported => '此显示器不支持该视频动态范围（例如 Dolby Vision / HDR）。';
 
   @override
-  String get transcodeDolbyVisionProfile7ElDisabled =>
-      '已禁用 Dolby Vision Profile 7 增强层直接播放。';
+  String get transcodeDolbyVisionProfile7ElDisabled => '已禁用 Dolby Vision Profile 7 增强层直接播放。';
 
   @override
-  String get transcodeDolbyVisionProfile7ElHint =>
-      '提示：如果您的显示设备支持，请在播放设置中启用“Dolby Vision Profile 7 直接播放”。';
+  String get transcodeDolbyVisionProfile7ElHint => '提示：如果您的显示设备支持，请在播放设置中启用“Dolby Vision Profile 7 直接播放”。';
 
   @override
-  String get transcodeDolbyVisionFallbackPreferenceTranscode =>
-      '根据用户设置，Dolby Vision 回退时优先使用转码。';
+  String get transcodeDolbyVisionFallbackPreferenceTranscode => '根据用户设置，Dolby Vision 回退时优先使用转码。';
 
   @override
-  String get transcodeDolbyVisionFallbackHint =>
-      '提示：请在播放设置中将“Dolby Vision 回退”设为“以 HDR10 播放”，以避免转码。';
+  String get transcodeDolbyVisionFallbackHint => '提示：请在播放设置中将“Dolby Vision 回退”设为“以 HDR10 播放”，以避免转码。';
 
   @override
-  String get transcodeDisplayReportsNoHdr =>
-      '已连接的显示设备未报告支持 HDR 或 Dolby Vision。';
+  String get transcodeDisplayReportsNoHdr => '已连接的显示设备未报告支持 HDR 或 Dolby Vision。';
 
   @override
-  String get transcodeDisplayLacksHdr10ForFallback =>
-      '已连接的显示设备不支持 Dolby Vision 回退所需的 HDR10。';
+  String get transcodeDisplayLacksHdr10ForFallback => '已连接的显示设备不支持 Dolby Vision 回退所需的 HDR10。';
 
   @override
   String get transcodeAudioSampleRateNotSupported => '不支持该音频采样率。';
@@ -35856,8 +35425,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get impellerRendering => '渲染引擎（Impeller）';
 
   @override
-  String get impellerRenderingSubtitle =>
-      'Impeller 是 Flutter 的现代 GPU 渲染器，可带来更流畅的动画并减少卡顿。在部分电视盒子和较旧的 GPU 上，它可能导致画面异常或黑屏；如遇此类情况，请将其关闭。选择“自动”将为您的设备挑选最佳默认设置。重启 BooPlayer 后生效。';
+  String get impellerRenderingSubtitle => 'Impeller 是 Flutter 的现代 GPU 渲染器，可带来更流畅的动画并减少卡顿。在部分电视盒子和较旧的 GPU 上，它可能导致画面异常或黑屏；如遇此类情况，请将其关闭。选择“自动”将为您的设备挑选最佳默认设置。重启 BooPlayer 后生效。';
 
   @override
   String get impellerAuto => '自动';
@@ -35872,8 +35440,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get impellerRestartTitle => '需要重启';
 
   @override
-  String get impellerRestartMessage =>
-      '更改渲染引擎需要重启 BooPlayer。请立即关闭应用，然后重新打开以应用更改。';
+  String get impellerRestartMessage => '更改渲染引擎需要重启 BooPlayer。请立即关闭应用，然后重新打开以应用更改。';
 
   @override
   String get impellerCloseNow => '立即关闭应用';
@@ -36442,8 +36009,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get setupStyleMarquee => 'Marquee';
 
   @override
-  String get setupDetailMarqueeHint =>
-      '标题上方设有灯珠环绕的标签页，配备票根造型播放按钮，页面各板块分置于独立标签页中。';
+  String get setupDetailMarqueeHint => '标题上方设有灯珠环绕的标签页，配备票根造型播放按钮，页面各板块分置于独立标签页中。';
 
   @override
   String get marqueeNowShowing => '正在热映';
@@ -36612,8 +36178,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get setupMoonbaseInstalling => '正在安装 Moonbase...';
 
   @override
-  String get setupMoonbaseInstalled =>
-      'Moonbase 已安装。它将在服务器重启后启用，届时会中断当前正在播放的内容。';
+  String get setupMoonbaseInstalled => 'Moonbase 已安装。它将在服务器重启后启用，届时会中断当前正在播放的内容。';
 
   @override
   String get setupMoonbaseRestarting => '服务器正在重启。恢复后将自动启用 Moonbase。';
@@ -36699,8 +36264,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get showBookDiscoverTab => '显示书籍媒体库发现页';
 
   @override
-  String get showBookDiscoverTabDescription =>
-      '在您的图书和有声书媒体库中浏览来自 Open Library 和 LibriVox 的作品';
+  String get showBookDiscoverTabDescription => '在您的图书和有声书媒体库中浏览来自 Open Library 和 LibriVox 的作品';
 
   @override
   String get bookFoldersAsSeries => '将图书文件夹视为系列';
@@ -36732,12 +36296,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String get autoDownloadTranscodedForegroundNote =>
-      '转码画质仅在 BooPlayer 打开时下载。原始画质也可在后台下载。';
+  String get autoDownloadTranscodedForegroundNote => '转码画质仅在 BooPlayer 打开时下载。原始画质也可在后台下载。';
 
   @override
-  String get autoDownloadTranscodedRunningNote =>
-      '转码下载中断后无法断点续传，需要从头开始。原始画质支持断点续传。';
+  String get autoDownloadTranscodedRunningNote => '转码下载中断后无法断点续传，需要从头开始。原始画质支持断点续传。';
 
   @override
   String get autoDownloadForegroundOnly => '仅在 BooPlayer 打开时下载';
@@ -36762,8 +36324,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get smartDownloadsEnable => '下载后续剧集';
 
   @override
-  String get smartDownloadsEnableDescription =>
-      '当您在任意设备上看完一集后，BooPlayer 会下载接下来的剧集。这些剧集在观看后会被删除。';
+  String get smartDownloadsEnableDescription => '当您在任意设备上看完一集后，BooPlayer 会下载接下来的剧集。这些剧集在观看后会被删除。';
 
   @override
   String get smartDownloadsKeepReady => '保留已下载集数';
@@ -36807,8 +36368,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get removeWatchedDownloads => '移除已观看的下载内容';
 
   @override
-  String get removeWatchedDownloadsSubtitle =>
-      '设定您自行下载的剧集和电影在观看后何时移除。仅移除开启此选项后观看的内容';
+  String get removeWatchedDownloadsSubtitle => '设定您自行下载的剧集和电影在观看后何时移除。仅移除开启此选项后观看的内容';
 
   @override
   String get removeWatchedAsk => '询问我';
@@ -36846,16 +36406,13 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get autoDownloadBackgroundRefresh => '后台检查';
 
   @override
-  String get autoDownloadBackgroundRefreshSubtitle =>
-      '允许系统在 BooPlayer 关闭时定期检查新剧集';
+  String get autoDownloadBackgroundRefreshSubtitle => '允许系统在 BooPlayer 关闭时定期检查新剧集';
 
   @override
-  String get autoDownloadBackgroundRefreshDenied =>
-      'BooPlayer 的后台 App 刷新已停用。请在 iOS 设置中启用。';
+  String get autoDownloadBackgroundRefreshDenied => 'BooPlayer 的后台 App 刷新已停用。请在 iOS 设置中启用。';
 
   @override
-  String get autoDownloadBackgroundRestrictedAndroid =>
-      'BooPlayer 的后台使用已在 Android 设置中受到限制。';
+  String get autoDownloadBackgroundRestrictedAndroid => 'BooPlayer 的后台使用已在 Android 设置中受到限制。';
 
   @override
   String get autoDownloadCheckNow => '立即检查';
@@ -36912,11 +36469,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String downloadNotificationTransfer(
-    String name,
-    String progress,
-    String timeRemaining,
-  ) {
+  String downloadNotificationTransfer(String name, String progress, String timeRemaining) {
     return '$name — $progress · $timeRemaining';
   }
 
@@ -37048,8 +36601,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get siriRemoteSwipeSensitivity => '触控板滑动灵敏度';
 
   @override
-  String get siriRemoteSwipeSensitivityDescription =>
-      '每次在 Siri Remote 触控板上滑动时焦点的移动距离';
+  String get siriRemoteSwipeSensitivityDescription => '每次在 Siri Remote 触控板上滑动时焦点的移动距离';
 
   @override
   String get appleTvHomeScreen => 'Apple TV 主屏幕';
@@ -37058,8 +36610,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get topShelf => '顶部展示区';
 
   @override
-  String get topShelfDescription =>
-      '在 Apple TV 主屏幕上选中 BooPlayer 图标时，图标上方显示的内容。此设置仅保存在本设备上。';
+  String get topShelfDescription => '在 Apple TV 主屏幕上选中 BooPlayer 图标时，图标上方显示的内容。此设置仅保存在本设备上。';
 
   @override
   String get topShelfLatestMedia => '最新媒体';
@@ -37071,8 +36622,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get keepVideoClearOfDynamicIsland => '视频避开灵动岛';
 
   @override
-  String get keepVideoClearOfDynamicIslandDescription =>
-      '横屏时，摄像头区域会遮挡屏幕一侧。开启后画面将避开该区域，仅对宽度足以延伸至该区域的视频生效。';
+  String get keepVideoClearOfDynamicIslandDescription => '横屏时，摄像头区域会遮挡屏幕一侧。开启后画面将避开该区域，仅对宽度足以延伸至该区域的视频生效。';
 
   @override
   String get bottomNavbarStyle => '底部栏样式';
@@ -37090,8 +36640,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get bottomNavbarTabs => '底部栏标签页';
 
   @override
-  String get bottomNavbarTabsDescription =>
-      '在“首页”和“我的”之间最多可固定 3 个标签页。其余内容可在底部导航中心找到。';
+  String get bottomNavbarTabsDescription => '在“首页”和“我的”之间最多可固定 3 个标签页。其余内容可在底部导航中心找到。';
 
   @override
   String get bottomNavbarTabsAutomatic => '自动';
@@ -37115,8 +36664,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get bottomNavbarSplitSearchNote => '在“分体式”样式下，搜索始终拥有独立按钮。';
 
   @override
-  String get bottomNavbarButtonsNote =>
-      '这些选项决定了底部导航中心显示的内容，以及您可以固定到底部栏的标签页。已在底部栏上的标签页不会列在此处。';
+  String get bottomNavbarButtonsNote => '这些选项决定了底部导航中心显示的内容，以及您可以固定到底部栏的标签页。已在底部栏上的标签页不会列在此处。';
 
   @override
   String get navYou => '我';
@@ -37125,8 +36673,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get cinemaSkipPrerolls => '影院模式跳过按钮';
 
   @override
-  String get cinemaSkipPrerollsDescription =>
-      '在影院模式的预告片、广告及其他片前内容播放期间显示“跳过”按钮。';
+  String get cinemaSkipPrerollsDescription => '在影院模式的预告片、广告及其他片前内容播放期间显示“跳过”按钮。';
 
   @override
   String get detailsPage => '详情页';
@@ -37326,8 +36873,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get siloPasswordChangeFailed => '无法更改密码。请重试。';
 
   @override
-  String get siloPasswordChangeUnavailable =>
-      '此账号使用的是临时密码，且此服务器不允许在此处更改。请在 Silo 网页版中更改后重新登入。';
+  String get siloPasswordChangeUnavailable => '此账号使用的是临时密码，且此服务器不允许在此处更改。请在 Silo 网页版中更改后重新登入。';
 
   @override
   String get siloPasswordChangedSignInAgain => '您的密码已更改。请使用新密码登入。';
@@ -37500,11 +37046,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String playbackInfoResolutionConverted(
-    String name,
-    String size,
-    String source,
-  ) {
+  String playbackInfoResolutionConverted(String name, String size, String source) {
     return '$name（$size，转换自 $source）';
   }
 
@@ -37732,8 +37274,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get playerTransportPosition => '播放按钮';
 
   @override
-  String get playerTransportPositionDescription =>
-      '将播放、跳过与快进快退按钮显示在视频中央或停靠在底部栏';
+  String get playerTransportPositionDescription => '将播放、跳过与快进快退按钮显示在视频中央或停靠在底部栏';
 
   @override
   String get playerTransportOnScreen => '画面中央';
@@ -37882,8 +37423,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get siloCodeSignInOff => '此服务器已关闭代码登入功能。';
 
   @override
-  String get siloCodeSignInPasswordChangeRequired =>
-      '此账户使用的是临时密码。请先使用密码登入一次以更换密码。';
+  String get siloCodeSignInPasswordChangeRequired => '此账户使用的是临时密码。请先使用密码登入一次以更换密码。';
 
   @override
   String get siloApproveSignIn => '批准登入';
@@ -37898,8 +37438,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get siloApproveSignInDone => '已批准。另一台设备正在登入。';
 
   @override
-  String get siloApproveSignInNoRequest =>
-      '没有与此代码对应的待处理登入请求。请检查代码，或在另一台设备上获取新代码。';
+  String get siloApproveSignInNoRequest => '没有与此代码对应的待处理登入请求。请检查代码，或在另一台设备上获取新代码。';
 
   @override
   String get siloNativeOfferTitle => '直接连接到 Silo？';
@@ -37916,12 +37455,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get siloNativeOfferKeep => '保留 Jellyfin';
 
   @override
-  String get siloAppUpdateRequired =>
-      '此 Silo 服务器需要更新版本的 Moonfin。请更新 Moonfin 后使用。';
+  String get siloAppUpdateRequired => '此 Silo 服务器需要更新版本的 Moonfin。请更新 Moonfin 后使用。';
 
   @override
-  String get siloServerUpdateRequired =>
-      '此 Silo 服务器版本过旧，无法与此版本的 Moonfin 兼容。请更新 Silo 后使用。';
+  String get siloServerUpdateRequired => '此 Silo 服务器版本过旧，无法与此版本的 Moonfin 兼容。请更新 Silo 后使用。';
 
   @override
   String get siloTooManyAttempts => '尝试次数过多。请稍后重试。';
@@ -38024,8 +37561,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get rommAccount => 'RomM 账户';
 
   @override
-  String get rommAccountIntro =>
-      '关联您的 RomM 账户，即可游玩您自己的 RomM 游戏库，并将存档保存在 RomM 中。';
+  String get rommAccountIntro => '关联您的 RomM 账户，即可游玩您自己的 RomM 游戏库，并将存档保存在 RomM 中。';
 
   @override
   String get rommLinkAccount => '关联 RomM 账户';
@@ -38053,8 +37589,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get rommLinked => '您的 RomM 账户已关联。';
 
   @override
-  String get rommUnlinkNote =>
-      '取消关联后，BooPlayer 将停止使用您的 RomM 密钥。该密钥会继续保留在 RomM 中，直至您前往 RomM 的 API 令牌中将其移除。';
+  String get rommUnlinkNote => '取消关联后，BooPlayer 将停止使用您的 RomM 密钥。该密钥会继续保留在 RomM 中，直至您前往 RomM 的 API 令牌中将其移除。';
 
   @override
   String get rommUnlink => '取消关联';
@@ -38110,8 +37645,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get addServerAddressHelp => '即您在浏览器中打开的地址，需包含端口号。';
 
   @override
-  String get addServerDetectNote =>
-      '支持 Jellyfin、Emby 和 Silo。输入 Plex 地址将打开 Plex 登入页面。';
+  String get addServerDetectNote => '支持 Jellyfin、Emby 和 Silo。输入 Plex 地址将打开 Plex 登入页面。';
 
   @override
   String addServerChecking(String address) {
@@ -38300,34 +37834,22 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   }
 
   @override
-  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return '如需在首页显示专辑、艺人或音频播放列表，请先开启“$setting”。然后前往“行”，在“$disabled”下打开“$group”并开启其中一项。';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRows(
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRows(String group, String disabled) {
     return '“合集”行已关闭。如需显示，请前往“行”，在“$disabled”下打开“$group”并将其开启。';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return '如需在首页显示“合集”行，请先开启“$setting”。然后前往“行”，在“$disabled”下打开“$group”并将其开启。';
   }
 
   @override
-  String get settingsPreviewRowsOffInKidsMode =>
-      '儿童模式不会在首页显示这些栏目，因此这些设置不会改变首页内容。';
+  String get settingsPreviewRowsOffInKidsMode => '儿童模式不会在首页显示这些栏目，因此这些设置不会改变首页内容。';
 
   @override
   String settingsPreviewNeedsRowInRows(String disabled) {
@@ -38352,8 +37874,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get settingsPreviewCollectionsEmpty => '暂无可显示的合集，因此首页将隐藏此行。';
 
   @override
-  String get settingsPreviewShowEpisodesNote =>
-      '此设置仅更改在“行”中添加的单个合集的行，“合集”行保持不变。';
+  String get settingsPreviewShowEpisodesNote => '此设置仅更改在“行”中添加的单个合集的行，“合集”行保持不变。';
 
   @override
   String get settingsPreviewSaved => '已保存';
@@ -38459,8 +37980,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get calendarProblemAdminsOnly => '此服务器的日历仅限管理员访问。';
 
   @override
-  String get calendarProblemNeedsSeerr =>
-      '需由管理员在 BooPlayer 中登入 Seerr 后，方可加载日历。';
+  String get calendarProblemNeedsSeerr => '需由管理员在 BooPlayer 中登入 Seerr 后，方可加载日历。';
 
   @override
   String get calendarProblemNotConfigured => '尚未关联 Sonarr 或 Radarr 服务器。';
@@ -38478,8 +37998,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get calendarSettingsStyle => '日历样式';
 
   @override
-  String get calendarSettingsStyleDescription =>
-      '设置“日历”按钮打开的视图。两种视图下均可一键切换至完整月历。';
+  String get calendarSettingsStyleDescription => '设置“日历”按钮打开的视图。两种视图下均可一键切换至完整月历。';
 
   @override
   String get calendarSettingsStyleAgenda => '日程';
@@ -38509,8 +38028,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get calendarSettingsUnmonitored => '包含未监控项目';
 
   @override
-  String get calendarSettingsUnmonitoredSubtitle =>
-      '同时列出 Sonarr 和 Radarr 未设为下载的单集和电影';
+  String get calendarSettingsUnmonitoredSubtitle => '同时列出 Sonarr 和 Radarr 未设为下载的单集和电影';
 
   @override
   String get calendarSettingsSpecials => '特价商品';
@@ -38528,8 +38046,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get calendarSettingsColorBy => '着色依据';
 
   @override
-  String get calendarSettingsColorByDescription =>
-      '“类型”用于区分剧集与电影；“状态”用于显示内容已在媒体库中、即将上线还是缺失。';
+  String get calendarSettingsColorByDescription => '“类型”用于区分剧集与电影；“状态”用于显示内容已在媒体库中、即将上线还是缺失。';
 
   @override
   String get calendarSettingsColorByType => '类型';
@@ -38553,8 +38070,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get calendarSettingsSelectAction => '选择项目时';
 
   @override
-  String get calendarSettingsSelectActionDescription =>
-      '按 OK 或点按已在媒体库中的内容时执行的操作';
+  String get calendarSettingsSelectActionDescription => '按 OK 或点按已在媒体库中的内容时执行的操作';
 
   @override
   String get calendarSettingsSelectDetails => '打开详情';
@@ -38688,8 +38204,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get afterHoursFastForwardGenre => '三线跑酷';
 
   @override
-  String get afterHoursFastForwardPitch =>
-      '在影院大厅的三条通道间冲刺。跨过低矮障碍，记住爆米花车可不会为任何人让路。';
+  String get afterHoursFastForwardPitch => '在影院大厅的三条通道间冲刺。跨过低矮障碍，记住爆米花车可不会为任何人让路。';
 
   @override
   String get afterHoursFastForwardRemote => '上下键切换跑道。OK 键跳跃。';
@@ -38704,8 +38219,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get afterHoursCableCrawlGenre => '网格爬行游戏';
 
   @override
-  String get afterHoursCableCrawlPitch =>
-      '操控 HDMI 线缆在电视柜后方穿行并接通信号。每获得一格信号，线缆就会变长。';
+  String get afterHoursCableCrawlPitch => '操控 HDMI 线缆在电视柜后方穿行并接通信号。每获得一格信号，线缆就会变长。';
 
   @override
   String get afterHoursCableCrawlRemote => '方向键转向。线缆不会停止前进。';
@@ -38720,8 +38234,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get afterHoursCaseStackGenre => '一键堆叠游戏';
 
   @override
-  String get afterHoursCaseStackPitch =>
-      '用来自您媒体库中的蓝光碟盒堆起齐书架高的高塔。超出边缘的部分会被裁掉，所以一定要精准叠放。';
+  String get afterHoursCaseStackPitch => '用来自您媒体库中的蓝光碟盒堆起齐书架高的高塔。超出边缘的部分会被裁掉，所以一定要精准叠放。';
 
   @override
   String get afterHoursCaseStackRemote => 'OK 键放下光盘盒。';
@@ -38736,8 +38249,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get afterHoursPixelPurgeGenre => '挡板打砖块';
 
   @override
-  String get afterHoursPixelPurgePitch =>
-      '糟糕的编码让画面布满马赛克色块，而且每秒都会往下蔓延一点。用进度条弹回播放按钮，在色块逼近前将其清除。';
+  String get afterHoursPixelPurgePitch => '糟糕的编码让画面布满马赛克色块，而且每秒都会往下蔓延一点。用进度条弹回播放按钮，在色块逼近前将其清除。';
 
   @override
   String get afterHoursPixelPurgeRemote => '按左、右方向键滑动进度条。小球会自动发射。';
@@ -38959,8 +38471,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get clickpadSeeking => '允许点按板跳转进度';
 
   @override
-  String get clickpadSeekingDescription =>
-      '设置左、右方向键及触控板滑动何时可跳转进度。否则首次操作仅呼出播放控制栏。';
+  String get clickpadSeekingDescription => '设置左、右方向键及触控板滑动何时可跳转进度。否则首次操作仅呼出播放控制栏。';
 
   @override
   String get clickpadSeekingControlsVisible => '控制栏显示时';
@@ -39344,12 +38855,10 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
   String get showOriginalTitle => '显示原始标题';
 
   @override
-  String get showOriginalTitleDetailsDescription =>
-      '当原始标题与本地化标题不同时，在详情页面显示原始标题';
+  String get showOriginalTitleDetailsDescription => '当原始标题与本地化标题不同时，在详情页面显示原始标题';
 
   @override
-  String get showOriginalTitleLibraryDescription =>
-      '当原始标题与本地化标题不同时，在媒体库项目中显示原始标题';
+  String get showOriginalTitleLibraryDescription => '当原始标题与本地化标题不同时，在媒体库项目中显示原始标题';
 
   @override
   String get originalTitleModeOff => '离开';
@@ -39521,8 +39030,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String shufflePickMovieCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -39536,8 +39044,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String shufflePickShowCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -39551,8 +39058,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String shufflePickTitleCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -39714,8 +39220,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
   @override
   String shufflePickCount(int current, int total) {
-    final intl.NumberFormat totalNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -39940,7 +39445,7 @@ class AppLocalizationsYueCn extends AppLocalizationsYue {
 
 /// The translations for Yue Chinese Cantonese, as used in Hong Kong (`yue_HK`).
 class AppLocalizationsYueHk extends AppLocalizationsYue {
-  AppLocalizationsYueHk() : super('yue_HK');
+  AppLocalizationsYueHk(): super('yue_HK');
 
   @override
   String get appTitle => 'BooPlayer';
@@ -40222,8 +39727,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get secureStorageUnavailable => '安全儲存空間不可用';
 
   @override
-  String get secureStorageUnavailableMessage =>
-      'BooPlayer 無法存取您的系統鑰匙圈。您仍可繼續登入，但在解鎖鑰匙圈前，可能無法使用安全權杖儲存功能。';
+  String get secureStorageUnavailableMessage => 'BooPlayer 無法存取您的系統鑰匙圈。您仍可繼續登入，但在解鎖鑰匙圈前，可能無法使用安全權杖儲存功能。';
 
   @override
   String get ok => '好的';
@@ -40496,8 +40000,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get recommendationSystem => '推薦系統';
 
   @override
-  String get recommendationSystemSubtitle =>
-      '使用「BooPlayer 推薦」本地媒體庫演算法、媒體伺服器的「伺服器推薦」，或網上 TMDb 的相似度指標。注意：網上推薦需要整合 Seerr。';
+  String get recommendationSystemSubtitle => '使用「BooPlayer 推薦」本地媒體庫演算法、媒體伺服器的「伺服器推薦」，或網上 TMDb 的相似度指標。注意：網上推薦需要整合 Seerr。';
 
   @override
   String get recommendationSystemMoonfin => 'BooPlayer 推薦';
@@ -40515,15 +40018,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get recommendationsApplyParentalRatingCap => '對推薦內容套用分級限制';
 
   @override
-  String get recommendationsApplyParentalRatingCapSubtitle =>
-      '按目標媒體的內容分級限制「BooPlayer 推薦」的建議內容';
+  String get recommendationsApplyParentalRatingCapSubtitle => '按目標媒體的內容分級限制「BooPlayer 推薦」的建議內容';
 
   @override
   String get interfaceStyle => '介面風格';
 
   @override
-  String get interfaceStyleSubtitle =>
-      '「自動」會配合你的裝置。選擇 Apple 或 Material 以強制套用指定外觀。';
+  String get interfaceStyleSubtitle => '「自動」會配合你的裝置。選擇 Apple 或 Material 以強制套用指定外觀。';
 
   @override
   String get appIcon => 'App 圖示';
@@ -40580,8 +40081,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get interfaceLayout => '介面版面';
 
   @override
-  String get interfaceLayoutSubtitle =>
-      '如裝置偵測有誤，可覆寫系統偵測的版面。重新啟動 BooPlayer 後變更即會生效。';
+  String get interfaceLayoutSubtitle => '如裝置偵測有誤，可覆寫系統偵測的版面。重新啟動 BooPlayer 後變更即會生效。';
 
   @override
   String get interfaceLayoutAutomatic => '自動';
@@ -40611,8 +40111,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get oledModeVivid => '鮮明';
 
   @override
-  String get glassQualitySubtitle =>
-      '「自動」會為此裝置選擇最佳玻璃效果。「完整」會強制啟用真實模糊；「精簡」則使用較節省 GPU 電力的輕量玻璃效果。';
+  String get glassQualitySubtitle => '「自動」會為此裝置選擇最佳玻璃效果。「完整」會強制啟用真實模糊；「精簡」則使用較節省 GPU 電力的輕量玻璃效果。';
 
   @override
   String get glassQualityAuto => '自動';
@@ -40627,8 +40126,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get performanceMode => '效能';
 
   @override
-  String get performanceModeSubtitle =>
-      '「自動」會評估此裝置，並在記憶體不足的裝置上調低負載，減少記憶體內的圖片數量並將預告片改為靜態圖片。下次啟動時完全生效。';
+  String get performanceModeSubtitle => '「自動」會評估此裝置，並在記憶體不足的裝置上調低負載，減少記憶體內的圖片數量並將預告片改為靜態圖片。下次啟動時完全生效。';
 
   @override
   String get performanceModeAuto => '自動';
@@ -40643,8 +40141,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get rendererMode => '渲染器';
 
   @override
-  String get rendererModeSubtitle =>
-      '「自動」會在圖形處理流暢的裝置上使用 Impeller，其他情況則使用 Skia。如動畫或影片顯示異常，請選擇 Skia。下次啟動時生效。';
+  String get rendererModeSubtitle => '「自動」會在圖形處理流暢的裝置上使用 Impeller，其他情況則使用 Skia。如動畫或影片顯示異常，請選擇 Skia。下次啟動時生效。';
 
   @override
   String get rendererModeAuto => '自動';
@@ -40656,8 +40153,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get trailerPreviewHeldBack => '由於此裝置的「效能」已設為「精簡」，此選項已關閉';
 
   @override
-  String get settingsAppearanceThemeSubtitle =>
-      '套用完全自訂的主題，並在 Apple 或 Material 風格介面間切換。';
+  String get settingsAppearanceThemeSubtitle => '套用完全自訂的主題，並在 Apple 或 Material 風格介面間切換。';
 
   @override
   String get customThemeTitle => '自訂主題';
@@ -40669,8 +40165,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get keyboardStyle => '鍵盤樣式';
 
   @override
-  String get keyboardStyleDescription =>
-      '「原生」會使用電視內置的鍵盤。「經典」為原有的 Moonfin 鍵盤。「玻璃」為配備較大按鍵的磨砂面板。「停駐」則佔滿螢幕底部，並在按鍵上方顯示輸入內容。';
+  String get keyboardStyleDescription => '「原生」會使用電視內置的鍵盤。「經典」為原有的 Moonfin 鍵盤。「玻璃」為配備較大按鍵的磨砂面板。「停駐」則佔滿螢幕底部，並在按鍵上方顯示輸入內容。';
 
   @override
   String get keyboardStyleNative => '原生';
@@ -41746,8 +41241,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   }
 
   @override
-  String get subtitleDownloadedPending =>
-      '字幕已下載。當 Jellyfin 刷新項目時，可能需要一些時間才會出現。';
+  String get subtitleDownloadedPending => '字幕已下載。當 Jellyfin 刷新項目時，可能需要一些時間才會出現。';
 
   @override
   String noRemoteSubtitlesFound(String language) {
@@ -42428,8 +41922,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get videoRenderer => '影片渲染器';
 
   @override
-  String get videoRendererDescription =>
-      '原生視窗可提供最流暢的畫面，並將 HDR 訊號原封不動傳送至顯示器。如影片播放異常，請嘗試其他選項。';
+  String get videoRendererDescription => '原生視窗可提供最流暢的畫面，並將 HDR 訊號原封不動傳送至顯示器。如影片播放異常，請嘗試其他選項。';
 
   @override
   String get videoRendererNativeWindow => '原生視窗（建議）';
@@ -42472,8 +41965,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get bookReadingUnavailableTitle => '無法在 Apple TV 上閱讀書籍';
 
   @override
-  String get bookReadingUnavailableMessage =>
-      '請在手機、平板電腦或電腦上的 BooPlayer 開啟以閱讀。有聲書仍可在此播放。';
+  String get bookReadingUnavailableMessage => '請在手機、平板電腦或電腦上的 BooPlayer 開啟以閱讀。有聲書仍可在此播放。';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -42607,8 +42099,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   }
 
   @override
-  String get reloadReaderPlatformHint =>
-      '切換到支援的平台目標（Android、iOS、macOS）後使用 Reload Reader。';
+  String get reloadReaderPlatformHint => '切換到支援的平台目標（Android、iOS、macOS）後使用 Reload Reader。';
 
   @override
   String get openExternally => '對外開放';
@@ -42725,8 +42216,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get seriesRecordingNotRecordedEpisodes => '尚未錄影的集數';
 
   @override
-  String get seriesRecordingNotRecordedEpisodesDescription =>
-      '略過媒體庫內已有的集數，每集只錄影一次';
+  String get seriesRecordingNotRecordedEpisodesDescription => '略過媒體庫內已有的集數，每集只錄影一次';
 
   @override
   String get seriesRecordingNewEpisodesOnly => '只錄影新集數';
@@ -43454,8 +42944,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get seasonalFollowerDescription => '節日裝飾（例如萬聖節的占卜板指標）會跟隨你在主頁選取的項目';
 
   @override
-  String get seasonalFollowerPointerDescription =>
-      '節日圖案（例如萬聖節的靈應板指標）會在主頁取代滑鼠指標';
+  String get seasonalFollowerPointerDescription => '節日圖案（例如萬聖節的靈應板指標）會在主頁取代滑鼠指標';
 
   @override
   String get seasonalRow => '季節橫列';
@@ -43594,8 +43083,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get cropBlackBars => '裁切黑邊';
 
   @override
-  String get settingsCropBlackBarsDescription =>
-      '開始播放後偵測編碼黑邊並裁切，讓畫面填滿螢幕。你可透過播放器的縮放按鈕重新裁切。';
+  String get settingsCropBlackBarsDescription => '開始播放後偵測編碼黑邊並裁切，讓畫面填滿螢幕。你可透過播放器的縮放按鈕重新裁切。';
 
   @override
   String get cropBlackBarsRecropInterval => '重新裁切間隔';
@@ -43670,15 +43158,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get trickplayFollowScrubPosition => '跟隨拖曳位置';
 
   @override
-  String get trickplayFollowScrubPositionSubtitle =>
-      '拖曳進度時，預覽畫面會沿著進度條移動，而非固定置中';
+  String get trickplayFollowScrubPositionSubtitle => '拖曳進度時，預覽畫面會沿著進度條移動，而非固定置中';
 
   @override
   String get trickplayPauseWhileScrubbing => '拖曳進度時暫停';
 
   @override
-  String get trickplayPauseWhileScrubbingSubtitle =>
-      '拖曳進度時會暫停播放，按下播放鍵後恢復播放。關閉此選項則會在播放期間直接跳至新位置';
+  String get trickplayPauseWhileScrubbingSubtitle => '拖曳進度時會暫停播放，按下播放鍵後恢復播放。關閉此選項則會在播放期間直接跳至新位置';
 
   @override
   String get showDescriptionOnPause => '顯示暫停說明';
@@ -43729,8 +43215,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get osdButtonsDescription => '選擇播放器顯示的按鈕';
 
   @override
-  String get osdButtonsSectionDescription =>
-      '播放控制項會始終顯示。以下項目可由你自行設定，且每種裝置各有獨立清單。';
+  String get osdButtonsSectionDescription => '播放控制項會始終顯示。以下項目可由你自行設定，且每種裝置各有獨立清單。';
 
   @override
   String get detailButtons => '操作按鈕';
@@ -43739,8 +43224,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get detailButtonsDescription => '選擇詳情畫面顯示的按鈕';
 
   @override
-  String get detailButtonsSectionDescription =>
-      '「播放」會始終排在首位，已鎖定的按鈕亦會始終顯示。其餘項目可由你自行設定，且每種裝置各有獨立清單。';
+  String get detailButtonsSectionDescription => '「播放」會始終排在首位，已鎖定的按鈕亦會始終顯示。其餘項目可由你自行設定，且每種裝置各有獨立清單。';
 
   @override
   String get actionButtonsOnScreen => '畫面顯示的操作按鈕數量';
@@ -43749,8 +43233,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get actionButtonsOnScreenDescription => '自訂在收合至「更多操作」選單前顯示的動作按鈕數量。';
 
   @override
-  String get actionButtonsOnScreenCappedDescription =>
-      'Stage 最多顯示 5 個按鈕，Quick Look 為 6 個，而 Frost 視乎螢幕大小顯示 5 或 6 個。其餘按鈕會收於「更多」之下。';
+  String get actionButtonsOnScreenCappedDescription => 'Stage 最多顯示 5 個按鈕，Quick Look 為 6 個，而 Frost 視乎螢幕大小顯示 5 或 6 個。其餘按鈕會收於「更多」之下。';
 
   @override
   String get actionButtonsOnScreenAuto => '自動（主題預設）';
@@ -43768,8 +43251,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get detailMetadataDescription => '選擇並重新排列詳情畫面顯示的元資料';
 
   @override
-  String get detailMetadataSectionDescription =>
-      '開啟或關閉中繼資料項目，並排列在詳細資料畫面中的顯示順序。每種裝置各有獨立清單。';
+  String get detailMetadataSectionDescription => '開啟或關閉中繼資料項目，並排列在詳細資料畫面中的顯示順序。每種裝置各有獨立清單。';
 
   @override
   String get detailMetadataYear => '推出年份';
@@ -43793,15 +43275,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get detailMetadataSeerrAvailability => 'Seerr 可觀看狀態';
 
   @override
-  String get detailMetadataSeerrAvailabilitySubtitle =>
-      '顯示來自 Seerr 的請求及媒體可觀看狀態';
+  String get detailMetadataSeerrAvailabilitySubtitle => '顯示來自 Seerr 的請求及媒體可觀看狀態';
 
   @override
   String get detailMetadataUpcomingEpisodeDate => '即將播出集數';
 
   @override
-  String get detailMetadataUpcomingEpisodeDateSubtitle =>
-      '透過 Sonarr 及 TMDB 顯示即將播出日期';
+  String get detailMetadataUpcomingEpisodeDateSubtitle => '透過 Sonarr 及 TMDB 顯示即將播出日期';
 
   @override
   String get detailSections => '區塊';
@@ -43810,8 +43290,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get detailSectionsDescription => '選擇詳情畫面要顯示的部分';
 
   @override
-  String get detailSectionsScreenDescription =>
-      '這裡只列出目前詳情頁面樣式支援的區塊。隱藏某個區塊後，所有包含該區塊的樣式都會一併隱藏。';
+  String get detailSectionsScreenDescription => '這裡只列出目前詳情頁面樣式支援的區塊。隱藏某個區塊後，所有包含該區塊的樣式都會一併隱藏。';
 
   @override
   String get detailSectionGroupHeader => '標題區';
@@ -43931,8 +43410,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get detailSectionPersonLinksSubtitle => 'IMDb、TMDB 及社交媒體';
 
   @override
-  String get detailSectionMinimalistFallbackSubtitle =>
-      '在 Minimalist 交由 Spotlight 處理的頁面上顯示';
+  String get detailSectionMinimalistFallbackSubtitle => '在 Minimalist 交由 Spotlight 處理的頁面上顯示';
 
   @override
   String get detailSectionGuestAppearances => '客串演出';
@@ -44036,8 +43514,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get moveDown => '下移';
 
   @override
-  String get buttonOrderHint =>
-      '使用方向鍵變更順序。使用遙控器時，按左、右鍵可移動目前選取的按鈕。關閉某個按鈕會將其移至其餘按鈕下方。';
+  String get buttonOrderHint => '使用方向鍵變更順序。使用遙控器時，按左、右鍵可移動目前選取的按鈕。關閉某個按鈕會將其移至其餘按鈕下方。';
 
   @override
   String get buttonShownInSyncPlayGroup => '僅在你參與觀影派對時顯示';
@@ -44145,8 +43622,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsAudioFallbackCodec => '音訊備援編解碼器';
 
   @override
-  String get settingsAudioFallbackCodecDescription =>
-      '當來源串流無法直接播放或直通輸出時，選擇多聲道音訊的轉碼目標格式。';
+  String get settingsAudioFallbackCodecDescription => '當來源串流無法直接播放或直通輸出時，選擇多聲道音訊的轉碼目標格式。';
 
   @override
   String get transcodeAudioCodecs => '轉碼音訊編解碼器';
@@ -44179,8 +43655,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsMaxAudioChannels => '最大音訊聲道數';
 
   @override
-  String get settingsMaxAudioChannelsDescription =>
-      '設定音訊系統的最高聲道數。超出此上限的多聲道串流將會降混或轉碼。';
+  String get settingsMaxAudioChannelsDescription => '設定音訊系統的最高聲道數。超出此上限的多聲道串流將會降混或轉碼。';
 
   @override
   String get settingsMaxAudioChannelsAuto => '自動偵測\n（硬件預設）';
@@ -44216,8 +43691,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsAudioCodecPassthrough => '編碼直通';
 
   @override
-  String get settingsAudioCodecPassthroughDescription =>
-      '只啟用你的 AVR 或 HDMI 輸出裝置支援的格式。';
+  String get settingsAudioCodecPassthroughDescription => '只啟用你的 AVR 或 HDMI 輸出裝置支援的格式。';
 
   @override
   String get settingsAudioEac3Passthrough => 'EAC3 直通';
@@ -44238,15 +43712,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsAudioDelayDecoded => '音訊延遲（解碼）';
 
   @override
-  String get settingsAudioDelayDecodedDescription =>
-      '當此裝置解碼音訊時，套用至所有影片。負值會提早播放聲音。';
+  String get settingsAudioDelayDecodedDescription => '當此裝置解碼音訊時，套用至所有影片。負值會提早播放聲音。';
 
   @override
   String get settingsAudioDelayPassthrough => '音訊延遲（直通輸出）';
 
   @override
-  String get settingsAudioDelayPassthroughDescription =>
-      '當音訊直通輸出至你的電視或擴音機時，套用至所有影片。負值會提早播放聲音。';
+  String get settingsAudioDelayPassthroughDescription => '當音訊直通輸出至你的電視或擴音機時，套用至所有影片。負值會提早播放聲音。';
 
   @override
   String get settingsAudioPassthroughModeDisabled => '已停用（一律在此裝置上解碼）';
@@ -44258,19 +43730,16 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsAudioPassthroughModeManual => '手動（選擇以下格式）';
 
   @override
-  String get settingsAudioPassthroughSystemNote =>
-      '你的 Apple 裝置會自行決定哪些音訊會未經處理直接傳送至擴音機。DTS 及 TrueHD 一律會先在裝置上解碼。';
+  String get settingsAudioPassthroughSystemNote => '你的 Apple 裝置會自行決定哪些音訊會未經處理直接傳送至擴音機。DTS 及 TrueHD 一律會先在裝置上解碼。';
 
   @override
   String get settingsAudioPassthroughOutput => '直通輸出方式';
 
   @override
-  String get settingsAudioPassthroughOutputDescription =>
-      '決定由系統或應用程式打包 HDMI 連線的位元串流。若此裝置的直通輸出無聲或異常，請嘗試改用應用程式打包。';
+  String get settingsAudioPassthroughOutputDescription => '決定由系統或應用程式打包 HDMI 連線的位元串流。若此裝置的直通輸出無聲或異常，請嘗試改用應用程式打包。';
 
   @override
-  String get settingsAudioPassthroughOutputPlatform =>
-      '自動，系統打包 (AudioTrack RAW)';
+  String get settingsAudioPassthroughOutputPlatform => '自動，系統打包 (AudioTrack RAW)';
 
   @override
   String get settingsAudioPassthroughOutputIec => '應用程式打包 (AudioTrack IEC)';
@@ -44285,30 +43754,25 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsAudioPassthroughOutputIecTrueHdLabel => '應用程式（僅限 TrueHD）';
 
   @override
-  String get settingsAudioPassthroughOutputPlatformHint =>
-      '適用於大部分電視及擴音機。建議先試用此選項。';
+  String get settingsAudioPassthroughOutputPlatformHint => '適用於大部分電視及擴音機。建議先試用此選項。';
 
   @override
-  String get settingsAudioPassthroughOutputIecHint =>
-      '若使用「自動」時直通輸出無聲或異常，請嘗試此選項。';
+  String get settingsAudioPassthroughOutputIecHint => '若使用「自動」時直通輸出無聲或異常，請嘗試此選項。';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdHint =>
-      '若使用「自動」時 TrueHD 播放沒有 Atmos，但使用應用程式打包時其他格式無法開始播放，請嘗試此選項。';
+  String get settingsAudioPassthroughOutputIecTrueHdHint => '若使用「自動」時 TrueHD 播放沒有 Atmos，但使用應用程式打包時其他格式無法開始播放，請嘗試此選項。';
 
   @override
   String get settingsAudioPassthroughFallback => '解碼無聲直通輸出';
 
   @override
-  String get settingsAudioPassthroughFallbackDescription =>
-      '若輸出裝置無法播放直通輸出音軌而無聲，則改為在此裝置上解碼。';
+  String get settingsAudioPassthroughFallbackDescription => '若輸出裝置無法播放直通輸出音軌而無聲，則改為在此裝置上解碼。';
 
   @override
   String get settingsDownmixToStereoDescription => '將所有已解碼的音訊混合為雙聲道。';
 
   @override
-  String get settingsAudioEac3IncludesAtmos =>
-      '位元流輸出 E-AC-3，包括 Dolby Atmos (JOC)。';
+  String get settingsAudioEac3IncludesAtmos => '位元流輸出 E-AC-3，包括 Dolby Atmos (JOC)。';
 
   @override
   String get settingsAudioDtsHdIncludesDtsX => '位元流輸出 DTS-HD，包括 DTS:X。';
@@ -44461,8 +43925,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get pathToMpvConf => '/path/to/mpv.conf';
 
   @override
-  String get subtitleStyleDescription =>
-      '樣式設定（大小、顏色、偏移）適用於基於文字的字幕（SRT、VTT、TTML）。除非關閉“ASS/SSA Direct Play”，否則 ASS/SSA 字幕將使用自己的嵌入樣式。點陣圖字幕（PGS、DVB、VobSub）無法重新設計樣式。';
+  String get subtitleStyleDescription => '樣式設定（大小、顏色、偏移）適用於基於文字的字幕（SRT、VTT、TTML）。除非關閉“ASS/SSA Direct Play”，否則 ASS/SSA 字幕將使用自己的嵌入樣式。點陣圖字幕（PGS、DVB、VobSub）無法重新設計樣式。';
 
   @override
   String get defaultSubtitleLanguage => '預設字幕語言';
@@ -44471,15 +43934,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get subtitleDownloadLanguages => '字幕下載語言';
 
   @override
-  String get subtitleDownloadLanguagesDescription =>
-      '下載字幕時搜尋的語言，最多 5 種。「自動」會根據你的預設字幕語言或影片內容，搜尋其中一種語言。';
+  String get subtitleDownloadLanguagesDescription => '下載字幕時搜尋的語言，最多 5 種。「自動」會根據你的預設字幕語言或影片內容，搜尋其中一種語言。';
 
   @override
   String get preferredSecondarySubtitleLanguage => '偏好的副字幕語言';
 
   @override
-  String get secondarySubtitlesEnabledSubtitle =>
-      '同時顯示第二條字幕軌。字幕選單會先詢問你要選擇主要或次要字幕軌';
+  String get secondarySubtitlesEnabledSubtitle => '同時顯示第二條字幕軌。字幕選單會先詢問你要選擇主要或次要字幕軌';
 
   @override
   String get defaultToNoSubtitles => '預設為無字幕';
@@ -44543,8 +44004,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get subtitleModeForced => '強制';
 
   @override
-  String get subtitleModeFlaggedDescription =>
-      '播放媒體檔案中繼資料內標記為「default」或「forced」的軌道。';
+  String get subtitleModeFlaggedDescription => '播放媒體檔案中繼資料內標記為「default」或「forced」的軌道。';
 
   @override
   String get subtitleModeAlwaysDescription => '每次開始播放影片時，自動載入並顯示字幕。';
@@ -44662,8 +44122,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   }
 
   @override
-  String get resetGlobalProfileDescription =>
-      '這會從伺服器刪除所有已儲存的個人檔案，並將此裝置上所有已同步的設定還原為預設值。';
+  String get resetGlobalProfileDescription => '這會從伺服器刪除所有已儲存的個人檔案，並將此裝置上所有已同步的設定還原為預設值。';
 
   @override
   String profileReset(String profile) {
@@ -44739,8 +44198,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get sdCard => 'SD 卡';
 
   @override
-  String get downloadLocationLimitedByAndroid =>
-      'Android 僅允許 BooPlayer 寫入其專用資料夾，而此裝置沒有可移除式儲存空間。請開啟上方的「儲存至下載資料夾」，將下載內容存放於其他應用程式可存取的位置。';
+  String get downloadLocationLimitedByAndroid => 'Android 僅允許 BooPlayer 寫入其專用資料夾，而此裝置沒有可移除式儲存空間。請開啟上方的「儲存至下載資料夾」，將下載內容存放於其他應用程式可存取的位置。';
 
   @override
   String get saveToDownloadsFolder => '儲存到下載資料夾';
@@ -44761,8 +44219,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get changeDownloadLocation => '更改下載位置';
 
   @override
-  String get changeDownloadLocationDescription =>
-      '新下載的內容將會儲存到所選資料夾中。現有下載將保留在目前位置，並且可以透過儲存設定進行管理。';
+  String get changeDownloadLocationDescription => '新下載的內容將會儲存到所選資料夾中。現有下載將保留在目前位置，並且可以透過儲存設定進行管理。';
 
   @override
   String get confirm => '確認';
@@ -44774,8 +44231,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get saveToDownloadsFolderQuestion => '儲存到下載資料夾嗎？';
 
   @override
-  String get saveToDownloadsFolderDescription =>
-      '下載的媒體將會儲存到您裝置上的 Downloads/Moonfin 中。這些檔案將對其他應用程式可見，例如您的圖庫或音樂播放器。\n\n現有下載將保留在目前位置。';
+  String get saveToDownloadsFolderDescription => '下載的媒體將會儲存到您裝置上的 Downloads/Moonfin 中。這些檔案將對其他應用程式可見，例如您的圖庫或音樂播放器。\n\n現有下載將保留在目前位置。';
 
   @override
   String get transcodingTimeRemainingUnavailable => '轉碼中：無法提供剩餘時間';
@@ -44820,8 +44276,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get showLibrariesIndividually => '個別顯示媒體庫';
 
   @override
-  String get showLibrariesIndividuallySubtitle =>
-      '在導覽列將每個媒體庫顯示為獨立按鈕，而非歸入「媒體庫」選單';
+  String get showLibrariesIndividuallySubtitle => '在導覽列將每個媒體庫顯示為獨立按鈕，而非歸入「媒體庫」選單';
 
   @override
   String get navbarAlwaysExpanded => '一律展開導覽列標籤';
@@ -44902,8 +44357,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get mergeLibrariesByType => '合併電影及劇集媒體庫';
 
   @override
-  String get mergeLibrariesByTypeDescription =>
-      '開啟多伺服器媒體庫時，將所有伺服器的「電影」媒體庫及「劇集」媒體庫分別合併顯示。多個伺服器同時擁有的內容只會列出一次。';
+  String get mergeLibrariesByTypeDescription => '開啟多伺服器媒體庫時，將所有伺服器的「電影」媒體庫及「劇集」媒體庫分別合併顯示。多個伺服器同時擁有的內容只會列出一次。';
 
   @override
   String mergedServerCount(int count) {
@@ -44927,15 +44381,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get hideWatchedInRecentRows => '隱藏已觀看';
 
   @override
-  String get hideWatchedInRecentRowsDescription =>
-      '在主頁的「最近新增」及「最近發行」列中隱藏已觀看內容。';
+  String get hideWatchedInRecentRowsDescription => '在主頁的「最近新增」及「最近發行」列中隱藏已觀看內容。';
 
   @override
   String get mergeRecentRowsByType => '按類型合併最近項目列';
 
   @override
-  String get mergeRecentRowsByTypeDescription =>
-      '將相同類型的獨立媒體庫合併至主頁的「最近加入」及「最近推出」內容列。';
+  String get mergeRecentRowsByTypeDescription => '將相同類型的獨立媒體庫合併至主頁的「最近加入」及「最近推出」內容列。';
 
   @override
   String get libraryView => '媒體庫檢視';
@@ -44944,12 +44396,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get libraryStyle => '影片媒體庫樣式';
 
   @override
-  String get libraryStyleDescription =>
-      '「經典」沿用原有的圖示按鈕標題列。「現代」將搜尋及附有標籤的排序、分組與篩選按鈕整合於同一列。「停駐」則將控制項及字母索引移至側邊面板。';
+  String get libraryStyleDescription => '「經典」沿用原有的圖示按鈕標題列。「現代」將搜尋及附有標籤的排序、分組與篩選按鈕整合於同一列。「停駐」則將控制項及字母索引移至側邊面板。';
 
   @override
-  String get libraryStyleDescriptionPhone =>
-      '「經典」沿用原有的圖示按鈕標題列。「現代」在搜尋列下方加入附有標籤的排序、分組與篩選選項。「停駐」則將控制項固定於畫面底部的工具列。';
+  String get libraryStyleDescriptionPhone => '「經典」沿用原有的圖示按鈕標題列。「現代」在搜尋列下方加入附有標籤的排序、分組與篩選選項。「停駐」則將控制項固定於畫面底部的工具列。';
 
   @override
   String get libraryStyleClassic => '經典';
@@ -44964,8 +44414,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get bookLibraryStyle => '書籍媒體庫樣式';
 
   @override
-  String get bookLibraryStyleDescription =>
-      '經典在精選作品下方顯示原本的書架。閱讀室以大卡片優先顯示你正在閱讀的作品。書店則以網格瀏覽整個媒體庫。';
+  String get bookLibraryStyleDescription => '經典在精選作品下方顯示原本的書架。閱讀室以大卡片優先顯示你正在閱讀的作品。書店則以網格瀏覽整個媒體庫。';
 
   @override
   String get bookLibraryStyleClassic => '經典';
@@ -44980,8 +44429,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get musicLibraryStyle => '音樂媒體庫樣式';
 
   @override
-  String get musicLibraryStyleDescription =>
-      '經典在「繼續收聽」卡片下方顯示原本的內容列。快速存取先以網格顯示你最近的專輯及播放清單。沉浸式則以你正在收聽的專輯作主視覺。';
+  String get musicLibraryStyleDescription => '經典在「繼續收聽」卡片下方顯示原本的內容列。快速存取先以網格顯示你最近的專輯及播放清單。沉浸式則以你正在收聽的專輯作主視覺。';
 
   @override
   String get musicLibraryStyleClassic => '經典';
@@ -45052,15 +44500,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get groupItemsIntoCollectionsDialogTitle => '媒體庫分組提示';
 
   @override
-  String get groupItemsIntoCollectionsDialogMessage =>
-      '如要使用此設定，請先確保你的 Jellyfin 或 Emby 伺服器上，該媒體庫的「顯示」設定已啟用「將電影分組為合集」及／或「將劇集分組為合集」。';
+  String get groupItemsIntoCollectionsDialogMessage => '如要使用此設定，請先確保你的 Jellyfin 或 Emby 伺服器上，該媒體庫的「顯示」設定已啟用「將電影分組為合集」及／或「將劇集分組為合集」。';
 
   @override
   String get libraryVisibility => '媒體庫可見性';
 
   @override
-  String get libraryVisibilityDescription =>
-      '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
+  String get libraryVisibilityDescription => '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
 
   @override
   String get showInNavigation => '在導航中顯示';
@@ -45075,8 +44521,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get libraryOrderSubtitle => '選擇媒體庫的排列順序';
 
   @override
-  String get libraryOrderDescription =>
-      '你的媒體庫會按此順序顯示在「我的媒體」、最近新增欄目及導覽列中。此順序會儲存至你的伺服器帳戶，其他登入相同帳戶的應用程式亦會套用此順序。';
+  String get libraryOrderDescription => '你的媒體庫會按此順序顯示在「我的媒體」、最近新增欄目及導覽列中。此順序會儲存至你的伺服器帳戶，其他登入相同帳戶的應用程式亦會套用此順序。';
 
   @override
   String get libraryOrderTvHint => '按左或右方向鍵可移動目前選取的媒體庫。';
@@ -45225,15 +44670,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get mediaBarNewMovieDays => '新電影期限';
 
   @override
-  String get mediaBarNewMovieDaysDescription =>
-      '電影上映後維持標記為「新電影」的日數。院線電影通常在上映一段時間後才會加入伺服器，建議設定得比集數更長。';
+  String get mediaBarNewMovieDaysDescription => '電影上映後維持標記為「新電影」的日數。院線電影通常在上映一段時間後才會加入伺服器，建議設定得比集數更長。';
 
   @override
   String get mediaBarNewMovieDetail => '顯示宣傳標語';
 
   @override
-  String get mediaBarNewMovieDetailDescription =>
-      '在「新電影」下方顯示電影的宣傳標語。若沒有宣傳標語，則只顯示標籤。';
+  String get mediaBarNewMovieDetailDescription => '在「新電影」下方顯示電影的宣傳標語。若沒有宣傳標語，則只顯示標籤。';
 
   @override
   String get mediaBarFollowedFirst => '已追看劇集優先';
@@ -45326,8 +44769,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get recentlyReleasedSeriesType => '最近推出劇集排序方式';
 
   @override
-  String get recentlyReleasedSeriesTypeDescription =>
-      '按劇集、最新一季或最新一集的首播日期排序「最近推出劇集」主頁列';
+  String get recentlyReleasedSeriesTypeDescription => '按劇集、最新一季或最新一集的首播日期排序「最近推出劇集」主頁列';
 
   @override
   String get myMedia => '我的媒體';
@@ -45375,8 +44817,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get continueWatchingDefaultAction => '預設操作';
 
   @override
-  String get continueWatchingDefaultActionDescription =>
-      '選擇「繼續觀看」或「下一集」項目時執行的動作';
+  String get continueWatchingDefaultActionDescription => '選擇「繼續觀看」或「下一集」項目時執行的動作';
 
   @override
   String get goToDetailsScreen => '前往詳情';
@@ -45518,19 +44959,16 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get screensaverDuringAudio => '播放音樂及有聲書時顯示';
 
   @override
-  String get screensaverDuringAudioDescription =>
-      '允許在播放音訊時啟動螢幕保護程式，以免封面圖片長時間停留在畫面上。';
+  String get screensaverDuringAudioDescription => '允許在播放音訊時啟動螢幕保護程式，以免封面圖片長時間停留在畫面上。';
 
   @override
   String get sleepAfterIdle => '電視休眠等待時間';
 
   @override
-  String get sleepAfterIdleDescriptionAndroid =>
-      '若超過此時間未有按鍵操作，將關閉 Moonfin，以便由電視內置的螢幕保護程式及睡眠計時器接管。已暫停的內容會先停止播放，以保留繼續播放進度。';
+  String get sleepAfterIdleDescriptionAndroid => '若超過此時間未有按鍵操作，將關閉 Moonfin，以便由電視內置的螢幕保護程式及睡眠計時器接管。已暫停的內容會先停止播放，以保留繼續播放進度。';
 
   @override
-  String get sleepAfterIdleDescriptionAppleTv =>
-      '如在這段時間內未有按鍵操作，會將畫面交回 Apple TV 的螢幕保護程式及睡眠設定。Moonfin 會保持開啟，讓你從上次位置繼續觀看。';
+  String get sleepAfterIdleDescriptionAppleTv => '如在這段時間內未有按鍵操作，會將畫面交回 Apple TV 的螢幕保護程式及睡眠設定。Moonfin 會保持開啟，讓你從上次位置繼續觀看。';
 
   @override
   String get maxAgeRating => '最大年齡等級';
@@ -45659,11 +45097,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   }
 
   @override
-  String watchingNowLiveSummaryToday(
-    String users,
-    String movies,
-    String shows,
-  ) {
+  String watchingNowLiveSummaryToday(String users, String movies, String shows) {
     return '$users 人今日已觀看 · $movies 部電影 · $shows 部劇集';
   }
 
@@ -45822,15 +45256,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get showSeerrAvailabilityBadges => '顯示 Seerr 可觀看狀態徽章';
 
   @override
-  String get showSeerrAvailabilityBadgesDescription =>
-      '在應用程式各處的海報及各季顯示 Seerr 狀態';
+  String get showSeerrAvailabilityBadgesDescription => '在應用程式各處的海報及各季顯示 Seerr 狀態';
 
   @override
   String get seerrBadgeStyle => '徽章樣式';
 
   @override
-  String get seerrBadgeStyleDescription =>
-      '徽章會在角落顯示 Seerr 狀態圓點。橫幅則會在海報頂部顯示狀態列。';
+  String get seerrBadgeStyleDescription => '徽章會在角落顯示 Seerr 狀態圓點。橫幅則會在海報頂部顯示狀態列。';
 
   @override
   String get seerrBadgeStyleBadge => '徽章';
@@ -45872,6 +45304,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String seerrTestNotificationSentBody(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -45917,8 +45350,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get notificationsNewEpisodes => '新集數';
 
   @override
-  String get notificationsNewEpisodesDescription =>
-      '電影會一律傳送通知。「我觀看的劇集」指你已加入我的最愛或已開始觀看的劇集。';
+  String get notificationsNewEpisodesDescription => '電影會一律傳送通知。「我觀看的劇集」指你已加入我的最愛或已開始觀看的劇集。';
 
   @override
   String get notificationsNewEpisodesAll => '所有劇集';
@@ -45954,6 +45386,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String notificationHistoryUnread(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -45973,6 +45406,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String testNotificationSent(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -45988,6 +45422,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String testNotificationRemoved(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -46003,6 +45438,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String testNotificationUnreachable(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -46053,12 +45489,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get discoverRows => 'Seerr 探索頁面';
 
   @override
-  String get discoverRowsDescriptionPlugin =>
-      '啟用要在 Seerr 主頁顯示的列。拖曳即可重新排序。自訂順序會與 Moonbase 同步。';
+  String get discoverRowsDescriptionPlugin => '啟用要在 Seerr 主頁顯示的列。拖曳即可重新排序。自訂順序會與 Moonbase 同步。';
 
   @override
-  String get discoverRowsDescription =>
-      '啟用要在 Seerr 主頁顯示的列。拖曳即可重新排序。自訂順序會與 Moonbase 同步。';
+  String get discoverRowsDescription => '啟用要在 Seerr 主頁顯示的列。拖曳即可重新排序。自訂順序會與 Moonbase 同步。';
 
   @override
   String get enabled => '已啟用';
@@ -46408,8 +45842,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get seerrSeriesNoMatch => '找不到此劇集的相符結果，因此無法提出請求。';
 
   @override
-  String get seerrSeriesMatchFailed =>
-      'Sonarr 找不到此劇集的相符結果，或無法連接至 Sonarr。請重試，或前往 Seerr 查看此劇集。';
+  String get seerrSeriesMatchFailed => 'Sonarr 找不到此劇集的相符結果，或無法連接至 Sonarr。請重試，或前往 Seerr 查看此劇集。';
 
   @override
   String get advancedOptions => '進階選項';
@@ -46577,8 +46010,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get issueReportPrivate => '只有你和管理員可以看到你的回報。';
 
   @override
-  String get issueReportSharedWithTracker =>
-      '在 Silo 中，只有你和管理員可以看到你的回報。此回報亦會連同你的名稱，傳送至管理員使用的問題追蹤系統。';
+  String get issueReportSharedWithTracker => '在 Silo 中，只有你和管理員可以看到你的回報。此回報亦會連同你的名稱，傳送至管理員使用的問題追蹤系統。';
 
   @override
   String get issueReported => '已回報問題';
@@ -46927,8 +46359,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminExitTooltip => '退出管理';
 
   @override
-  String get adminPremiereNoteLiveTv =>
-      '電視直播需要 Emby Premiere。否則伺服器將不會匯入頻道或進行任何錄影。';
+  String get adminPremiereNoteLiveTv => '電視直播需要 Emby Premiere。否則伺服器將不會匯入頻道或進行任何錄影。';
 
   @override
   String get adminPremiereNoteBackups => '試用期結束後，備份及還原功能需要 Emby Premiere。';
@@ -47119,8 +46550,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminProviderEmbyGuide => 'Emby 節目表資料';
 
   @override
-  String get adminLiveTvEmbyGuideSelectLineup =>
-      '請選擇頻道表。如未列出任何項目，請檢查郵政編碼。頻道表需要 Emby Premiere。';
+  String get adminLiveTvEmbyGuideSelectLineup => '請選擇頻道表。如未列出任何項目，請檢查郵政編碼。頻道表需要 Emby Premiere。';
 
   @override
   String get adminLiveTvWakeServer => '錄影時喚醒伺服器';
@@ -47186,8 +46616,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminNetworkingExternalDomain => '外部網域';
 
   @override
-  String get adminNetworkingExternalDomainHelp =>
-      '用於遙距連線的網域或動態 DNS 名稱，不包含協定或連接埠。自訂憑證需要使用此項。';
+  String get adminNetworkingExternalDomainHelp => '用於遙距連線的網域或動態 DNS 名稱，不包含協定或連接埠。自訂憑證需要使用此項。';
 
   @override
   String get adminNetworkingUpnp => '啟用自動連接埠對應';
@@ -47199,8 +46628,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminNetworkingProxyHeaders => '讀取代理標頭以取得用戶端位址';
 
   @override
-  String get adminNetworkingProxyHeadersHelp =>
-      '使用 X-Forwarded-For 等標頭找出各用戶端的位址。僅於反向代理後方啟用。';
+  String get adminNetworkingProxyHeadersHelp => '使用 X-Forwarded-For 等標頭找出各用戶端的位址。僅於反向代理後方啟用。';
 
   @override
   String get adminNetworkingProxyHeadersRemote => '僅限包含遙距位址時';
@@ -47272,29 +46700,25 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminDatabaseCacheSize => '資料庫快取大小（MB）';
 
   @override
-  String get adminDatabaseCacheSizeHelp =>
-      '伺服器將每個資料庫檔案保留在記憶體中的大小。數值越大，伺服器可能越快。重新啟動後生效。';
+  String get adminDatabaseCacheSizeHelp => '伺服器將每個資料庫檔案保留在記憶體中的大小。數值越大，伺服器可能越快。重新啟動後生效。';
 
   @override
   String get adminDatabaseOptimize => '在伺服器關閉時最佳化資料庫';
 
   @override
-  String get adminDatabaseOptimizeHelp =>
-      '通常不會執行任何操作，但會不時進行分析以協助伺服器查詢。關閉伺服器可能需要更長時間。';
+  String get adminDatabaseOptimizeHelp => '通常不會執行任何操作，但會不時進行分析以協助伺服器查詢。關閉伺服器可能需要更長時間。';
 
   @override
   String get adminDatabaseAnalysisLimit => '分析列數上限';
 
   @override
-  String get adminDatabaseAnalysisLimitHelp =>
-      '最佳化步驟中每個索引大約讀取的資料列數。列數越多效果越好，但可能會減慢關閉速度。';
+  String get adminDatabaseAnalysisLimitHelp => '最佳化步驟中每個索引大約讀取的資料列數。列數越多效果越好，但可能會減慢關閉速度。';
 
   @override
   String get adminDatabaseVacuum => '下次啟動時壓縮重組資料庫';
 
   @override
-  String get adminDatabaseVacuumHelp =>
-      '重建資料庫檔案以佔用最少空間，有助提升效能。執行期間伺服器將無法使用，且不會顯示進度，請勿強制關閉。該次啟動後此選項會自動關閉。';
+  String get adminDatabaseVacuumHelp => '重建資料庫檔案以佔用最少空間，有助提升效能。執行期間伺服器將無法使用，且不會顯示進度，請勿強制關閉。該次啟動後此選項會自動關閉。';
 
   @override
   String get adminDrawerCinemaIntros => '戲院片頭';
@@ -47348,8 +46772,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminCinemaIntrosCodecPath => '編解碼器片頭資料夾';
 
   @override
-  String get adminCinemaIntrosCodecPathHelp =>
-      '包含影片的資料夾。檔案名稱符合視訊編解碼器、音訊編解碼器、音訊設定檔或標籤的影片，會在正片前播放。';
+  String get adminCinemaIntrosCodecPathHelp => '包含影片的資料夾。檔案名稱符合視訊編解碼器、音訊編解碼器、音訊設定檔或標籤的影片，會在正片前播放。';
 
   @override
   String get adminDrawerDlna => 'DLNA';
@@ -47457,8 +46880,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get embyPremiereRequiredBody => '此功能需要伺服器擁有有效的 Emby Premiere 訂閱。';
 
   @override
-  String get embyPremiereRequiredSaveBody =>
-      '此功能需要有效的 Emby Premiere 訂閱。Emby 會保留此設定，但在 Premiere 啟用前不會套用。';
+  String get embyPremiereRequiredSaveBody => '此功能需要有效的 Emby Premiere 訂閱。Emby 會保留此設定，但在 Premiere 啟用前不會套用。';
 
   @override
   String get embyPremiereLearnMore => '進一步了解';
@@ -47470,8 +46892,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get embyPremiereEnterKey => '輸入金鑰';
 
   @override
-  String get adminPremiereNote =>
-      '需要 Emby Premiere。伺服器會保留此設定，但在 Premiere 啟用前不會套用。';
+  String get adminPremiereNote => '需要 Emby Premiere。伺服器會保留此設定，但在 Premiere 啟用前不會套用。';
 
   @override
   String adminExternalIdLabel(String name) {
@@ -47497,12 +46918,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminExternalIdTypeBook => '書籍';
 
   @override
-  String get adminPlaybackHwAccelWarning =>
-      '硬件加速在部分系統上可能不穩定。請保持作業系統及顯示驅動程式為最新版本；如果影片無法播放，請將此選項設回「無」。';
+  String get adminPlaybackHwAccelWarning => '硬件加速在部分系統上可能不穩定。請保持作業系統及顯示驅動程式為最新版本；如果影片無法播放，請將此選項設回「無」。';
 
   @override
-  String get adminLibMetadataChangeHelp =>
-      '元數據設定的變更會套用至新內容。如需更新現有內容，請在該項目的詳細資料頁面重新整理，或重新整理整個媒體庫。';
+  String get adminLibMetadataChangeHelp => '元數據設定的變更會套用至新內容。如需更新現有內容，請在該項目的詳細資料頁面重新整理，或重新整理整個媒體庫。';
 
   @override
   String get adminLibFetcherSettings => '擷取器設定';
@@ -47540,8 +46959,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminActivityMediaDetails => '媒體詳細資料';
 
   @override
-  String get adminNetworkingOtherPublishedUriHint =>
-      '例如：192.168.1.0/24=http://192.168.1.5:8096';
+  String get adminNetworkingOtherPublishedUriHint => '例如：192.168.1.0/24=http://192.168.1.5:8096';
 
   @override
   String get adminMetadataFieldOriginalLanguage => '原始語言';
@@ -47742,8 +47160,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminLiveTvNoTunerChannels => '找不到調諧器頻道';
 
   @override
-  String get adminLiveTvXmltvPathHelp =>
-      'XMLTV 檔案的路徑或 URL。伺服器會讀取檔案並檢查更新。你須自行負責建立及更新該檔案。';
+  String get adminLiveTvXmltvPathHelp => 'XMLTV 檔案的路徑或 URL。伺服器會讀取檔案並檢查更新。你須自行負責建立及更新該檔案。';
 
   @override
   String adminLiveTvSdCreateAccount(String url) {
@@ -47763,8 +47180,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminLiveTvGuideDays => '下載節目表資料的日數';
 
   @override
-  String get adminLiveTvGuideDaysHelp =>
-      '日數愈多，可預早排程的範圍及顯示的節目表內容便愈多，但下載需時亦較長。「自動」會根據頻道數量選取數值。';
+  String get adminLiveTvGuideDaysHelp => '日數愈多，可預早排程的範圍及顯示的節目表內容便愈多，但下載需時亦較長。「自動」會根據頻道數量選取數值。';
 
   @override
   String get adminLiveTvRecordingPath => '預設錄影路徑';
@@ -47910,8 +47326,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminTranscodingDecodingFor => '為以下項目啟用硬件解碼';
 
   @override
-  String get adminTranscodingThreadCountHelp =>
-      '轉碼最多可使用的線程數目。減少線程可降低 CPU 使用率，但可能會影響播放流暢度。';
+  String get adminTranscodingThreadCountHelp => '轉碼最多可使用的線程數目。減少線程可降低 CPU 使用率，但可能會影響播放流暢度。';
 
   @override
   String get adminTranscodingThreadMax => '最大';
@@ -47920,8 +47335,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminTranscodingFfmpegPath => 'FFmpeg 路徑';
 
   @override
-  String get adminTranscodingFfmpegPathHelp =>
-      '伺服器使用的 FFmpeg。此設定須於伺服器端更改，無法在此修改。';
+  String get adminTranscodingFfmpegPathHelp => '伺服器使用的 FFmpeg。此設定須於伺服器端更改，無法在此修改。';
 
   @override
   String get adminTranscodingAudioSeek => '音訊跳轉策略';
@@ -47981,8 +47395,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminNetworkingLocalHttpPortHelp => 'HTTP 伺服器的 TCP 連接埠編號。';
 
   @override
-  String get adminNetworkingEnableHttpsHelp =>
-      '監聽 HTTPS 連接埠。必須同時設定有效的證書，此選項才會生效。';
+  String get adminNetworkingEnableHttpsHelp => '監聽 HTTPS 連接埠。必須同時設定有效的證書，此選項才會生效。';
 
   @override
   String get adminNetworkingLocalHttpsPort => '本機 HTTPS 連接埠編號';
@@ -47991,30 +47404,25 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminNetworkingLocalHttpsPortHelp => 'HTTPS 伺服器的 TCP 連接埠編號。';
 
   @override
-  String get adminNetworkingBaseUrlHelp =>
-      '在伺服器 URL 後加上子目錄，例如 https://example.com/jellyfin。';
+  String get adminNetworkingBaseUrlHelp => '在伺服器 URL 後加上子目錄，例如 https://example.com/jellyfin。';
 
   @override
   String get adminNetworkingBindAddress => '綁定至本機網絡位址';
 
   @override
-  String get adminNetworkingBindAddressHelp =>
-      '覆寫 HTTP 伺服器的本機 IP 位址。留空即會綁定至所有位址。更改後須重新啟動。';
+  String get adminNetworkingBindAddressHelp => '覆寫 HTTP 伺服器的本機 IP 位址。留空即會綁定至所有位址。更改後須重新啟動。';
 
   @override
-  String get adminNetworkingLanNetworksHelp =>
-      '用於頻寬及遙距存取限制、視為區域網絡的 IP 位址或 IP/網絡遮罩項目。留空即會將所有 RFC1918 位址視為區域網絡。';
+  String get adminNetworkingLanNetworksHelp => '用於頻寬及遙距存取限制、視為區域網絡的 IP 位址或 IP/網絡遮罩項目。留空即會將所有 RFC1918 位址視為區域網絡。';
 
   @override
-  String get adminNetworkingKnownProxiesHelp =>
-      '位於此伺服器前端的代理伺服器 IP 位址或主機名稱。用於讀取 X-Forwarded-For 標頭。更改後須重新啟動。';
+  String get adminNetworkingKnownProxiesHelp => '位於此伺服器前端的代理伺服器 IP 位址或主機名稱。用於讀取 X-Forwarded-For 標頭。更改後須重新啟動。';
 
   @override
   String get adminNetworkingCustomCertPath => '自訂 SSL 證書路徑';
 
   @override
-  String get adminNetworkingCertPathHelp =>
-      '包含證書及私鑰的 PKCS #12 檔案路徑，用於在自訂網域啟用 TLS。';
+  String get adminNetworkingCertPathHelp => '包含證書及私鑰的 PKCS #12 檔案路徑，用於在自訂網域啟用 TLS。';
 
   @override
   String get adminNetworkingCertPasswordHelp => '如證書設有密碼，請輸入密碼。';
@@ -48026,8 +47434,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminNetworkingAllowRemoteHelp => '關閉後，所有遙距連線都會被封鎖。';
 
   @override
-  String get adminNetworkingRemoteIpFilterHelp =>
-      '遙距網絡的 IP 位址或 IP/網絡遮罩項目。留空即會允許所有遙距位址。';
+  String get adminNetworkingRemoteIpFilterHelp => '遙距網絡的 IP 位址或 IP/網絡遮罩項目。留空即會允許所有遙距位址。';
 
   @override
   String get adminNetworkingRemoteIpFilterMode => '遙距 IP 位址篩選模式';
@@ -48051,8 +47458,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminNetworkingPublishedUri => '已發佈的伺服器 URI';
 
   @override
-  String get adminNetworkingPublishedUriHelp =>
-      '根據網絡介面或用戶端 IP 位址，覆寫伺服器提供的 URI。';
+  String get adminNetworkingPublishedUriHelp => '根據網絡介面或用戶端 IP 位址，覆寫伺服器提供的 URI。';
 
   @override
   String get adminNetworkingInternalUri => '內部 URI';
@@ -48070,8 +47476,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminNetworkingOtherPublishedUris => '其他已發佈的 URI';
 
   @override
-  String get adminNetworkingOtherPublishedUrisHelp =>
-      '單一子網或介面的 URI，格式為 subnet=URI。';
+  String get adminNetworkingOtherPublishedUrisHelp => '單一子網或介面的 URI，格式為 subnet=URI。';
 
   @override
   String get adminBackupsHelp => '建立及還原伺服器的快照，內容可包括資料庫、中繼資料、字幕及 Trickplay 圖像。';
@@ -48107,8 +47512,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminPluginInstallConfirmTitle => '確認安裝外掛程式';
 
   @override
-  String get adminPluginInstallDisclaimer =>
-      '安裝第三方外掛程式存在風險。外掛程式可能包含不穩定或惡意程式碼，而且隨時可能變更。請只安裝你信任的作者所提供的外掛程式，並了解它們可能執行的操作，例如查詢外部服務、減慢媒體庫掃描速度或增加背景工作。';
+  String get adminPluginInstallDisclaimer => '安裝第三方外掛程式存在風險。外掛程式可能包含不穩定或惡意程式碼，而且隨時可能變更。請只安裝你信任的作者所提供的外掛程式，並了解它們可能執行的操作，例如查詢外部服務、減慢媒體庫掃描速度或增加背景工作。';
 
   @override
   String get adminGroupOverview => '概述';
@@ -48680,8 +48084,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminLibNfoTitle => 'NFO 設定';
 
   @override
-  String get adminLibNfoHelp =>
-      'NFO 中繼資料相容於 Kodi 及類似用戶端。此設定適用於所有會儲存 NFO 中繼資料的媒體庫。';
+  String get adminLibNfoHelp => 'NFO 中繼資料相容於 Kodi 及類似用戶端。此設定適用於所有會儲存 NFO 中繼資料的媒體庫。';
 
   @override
   String get adminLibKodiUser => '於 NFO 檔案中儲存觀看紀錄的用戶';
@@ -50459,8 +49862,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminPluginDetailExperimental => '實驗性整合';
 
   @override
-  String get adminPluginDetailExperimentalContent =>
-      '插件設定整合仍處於實驗階段。某些欄位或佈局可能尚未正確呈現。';
+  String get adminPluginDetailExperimentalContent => '插件設定整合仍處於實驗階段。某些欄位或佈局可能尚未正確呈現。';
 
   @override
   String get adminPluginDetailToggle404 => '無法切換插件。伺服器找不到此插件版本。嘗試刷新插件，然後重試。';
@@ -50992,8 +50394,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get adminNetworkingRequireHttps => '要求使用 HTTPS';
 
   @override
-  String get adminNetworkingRequireHttpsHint =>
-      '將所有遠端請求重新導向至 HTTPS。如果伺服器沒有有效證書，此設定將不會生效。';
+  String get adminNetworkingRequireHttpsHint => '將所有遠端請求重新導向至 HTTPS。如果伺服器沒有有效證書，此設定將不會生效。';
 
   @override
   String get adminNetworkingCertPassword => '證書密碼';
@@ -51146,8 +50547,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get syncPlayServerUnsupportedTitle => '伺服器不受支援';
 
   @override
-  String get syncPlayServerUnsupportedMessage =>
-      'SyncPlay 需要 Jellyfin 伺服器。目前的伺服器不支援。';
+  String get syncPlayServerUnsupportedMessage => 'SyncPlay 需要 Jellyfin 伺服器。目前的伺服器不支援。';
 
   @override
   String get syncPlayGroupFallbackName => 'SyncPlay 群組';
@@ -51294,8 +50694,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get syncPlayAccessDeniedTitle => 'SyncPlay 存取被拒絕';
 
   @override
-  String get syncPlayAccessDeniedMessage =>
-      '您無權存取此 SyncPlay 群組中的一項或多項。請群組擁有者確認媒體庫權限，或選擇其他待播清單。';
+  String get syncPlayAccessDeniedMessage => '您無權存取此 SyncPlay 群組中的一項或多項。請群組擁有者確認媒體庫權限，或選擇其他待播清單。';
 
   @override
   String syncPlaySyncingPlaybackToGroup(String groupName) {
@@ -51309,8 +50708,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get dolbyVisionDirectPlayFailedTitle => 'Dolby Vision 直接播放失敗';
 
   @override
-  String get dolbyVisionDirectPlayFailedMessage =>
-      '無法啟動此 Dolby Vision 流的直接播放。使用伺服器轉碼重試？';
+  String get dolbyVisionDirectPlayFailedMessage => '無法啟動此 Dolby Vision 流的直接播放。使用伺服器轉碼重試？';
 
   @override
   String get retryWithTranscode => '改用轉碼重試';
@@ -51319,8 +50717,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get dolbyVisionNotSupportedTitle => 'Dolby Vision 不支持';
 
   @override
-  String get dolbyVisionNotSupportedMessage =>
-      '本裝置無法直接解碼 Dolby Vision 內容。請改用 HDR10 或請求伺服器轉碼。';
+  String get dolbyVisionNotSupportedMessage => '本裝置無法直接解碼 Dolby Vision 內容。請改用 HDR10 或請求伺服器轉碼。';
 
   @override
   String get rememberMyChoice => '記住我的選擇';
@@ -51669,8 +51066,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get noRemoteDevices => '沒有可用的遠端播放設備。';
 
   @override
-  String get noRemoteDevicesIos =>
-      '沒有可用的遠端播放設備。\n\n在 iOS 上，AirPlay 目標在模擬器中可能無法使用。';
+  String get noRemoteDevicesIos => '沒有可用的遠端播放設備。\n\n在 iOS 上，AirPlay 目標在模擬器中可能無法使用。';
 
   @override
   String get trackActionPlayNext => '播放下一個';
@@ -51934,12 +51330,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsAllowSelfSignedCerts => '允許自簽署證書';
 
   @override
-  String get settingsAllowSelfSignedCertsSubtitle =>
-      '信任使用自我簽署或私人 CA TLS 證書的伺服器。請只針對你控制的伺服器啟用。這會停用所有連線的證書驗證。';
+  String get settingsAllowSelfSignedCertsSubtitle => '信任使用自我簽署或私人 CA TLS 證書的伺服器。請只針對你控制的伺服器啟用。這會停用所有連線的證書驗證。';
 
   @override
-  String get untrustedServerCertificate =>
-      '此伺服器的證書不受信任。如果這是你自己的伺服器，並使用自我簽署或私人證書，你可以在此允許信任。';
+  String get untrustedServerCertificate => '此伺服器的證書不受信任。如果這是你自己的伺服器，並使用自我簽署或私人證書，你可以在此允許信任。';
 
   @override
   String get clientCertTitle => '用戶端證書';
@@ -51974,8 +51368,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get clientCertUploadFailed => '無法啟動上載頁面。請再試一次。';
 
   @override
-  String get clientCertNoSecureStorage =>
-      '此裝置沒有安全儲存空間，因此無法儲存證書。在 Linux 上，請安裝 libsecret 後再試一次。';
+  String get clientCertNoSecureStorage => '此裝置沒有安全儲存空間，因此無法儲存證書。在 Linux 上，請安裝 libsecret 後再試一次。';
 
   @override
   String get clientCertDecodeFailed => '無法將此檔案讀取為證書。請確認檔案格式為 .p12 或 .pfx。';
@@ -52060,8 +51453,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsShowFavoritesButtonInNavigation => '在導覽列中顯示收藏夾按鈕';
 
   @override
-  String get settingsShowLiveTvButtonInNavigation =>
-      '當伺服器設有電視直播媒體庫時，在導覽列顯示電視直播按鈕';
+  String get settingsShowLiveTvButtonInNavigation => '當伺服器設有電視直播媒體庫時，在導覽列顯示電視直播按鈕';
 
   @override
   String get settingsShowLibrariesButtonInNavigation => '在導覽列中顯示庫按鈕';
@@ -52073,8 +51465,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsAlwaysExpandNavbarLabels => '在頂部導覽列一律顯示文字標籤';
 
   @override
-  String get settingsLibraryVisibilitySubtitle =>
-      '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
+  String get settingsLibraryVisibilitySubtitle => '切換每個庫的主頁可見性。重新啟動 BooPlayer 以使變更生效。';
 
   @override
   String get settingsMediaBarAndLocalPreviews => '媒體欄和本地預覽';
@@ -52098,8 +51489,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get emulatorCoresSubtitle => '下載系統以原生方式遊玩遊戲';
 
   @override
-  String get emulatorCoresDescription =>
-      '選擇要安裝的系統。核心由 libretro 項目提供，讓遊戲可以原生方式執行，而非在瀏覽器檢視中執行。';
+  String get emulatorCoresDescription => '選擇要安裝的系統。核心由 libretro 項目提供，讓遊戲可以原生方式執行，而非在瀏覽器檢視中執行。';
 
   @override
   String get emulatorCoreDownloading => '正在下載';
@@ -52128,8 +51518,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get downloadedGamesSubtitle => '釋放遊戲檔案佔用的空間';
 
   @override
-  String get downloadedGamesDescription =>
-      '遊戲會在遊玩前複製到此裝置。請移除已玩完的遊戲以釋放空間。遊戲存檔會保留在伺服器上，不會被刪除。';
+  String get downloadedGamesDescription => '遊戲會在遊玩前複製到此裝置。請移除已玩完的遊戲以釋放空間。遊戲存檔會保留在伺服器上，不會被刪除。';
 
   @override
   String get downloadedGamesEmpty => '此裝置尚未下載任何遊戲。';
@@ -52267,8 +51656,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsMaxBitrateDescription => '限制串流媒體比特率。高於此閾值的內容將進行轉碼以適應。';
 
   @override
-  String get settingsMaxResolutionDescription =>
-      '限製播放器請求的最大解析度。更高解析度的內容將會被轉碼下來。';
+  String get settingsMaxResolutionDescription => '限製播放器請求的最大解析度。更高解析度的內容將會被轉碼下來。';
 
   @override
   String get settingsPlayerZoomDescription => '如何縮放影片以適合螢幕。';
@@ -52277,8 +51665,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsPlaybackEngineAndroidTv => '播放引擎 (Android TV)';
 
   @override
-  String get settingsPlaybackEngineAndroidTvDescription =>
-      '選擇 Android TV 裝置上的預設播放引擎。變更適用於下一個播放會話。';
+  String get settingsPlaybackEngineAndroidTvDescription => '選擇 Android TV 裝置上的預設播放引擎。變更適用於下一個播放會話。';
 
   @override
   String get settingsPlaybackEngineMedia3Recommended => 'Media3（建議）';
@@ -52290,15 +51677,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsRedetectDisplay => '重新偵測顯示器';
 
   @override
-  String get settingsRedetectDisplayDescription =>
-      '重新偵測電視支援的 HDR 格式。如果電視或擴音機較遲開啟，導致 Dolby Vision 或 HDR10 影片被轉碼，請使用此選項。';
+  String get settingsRedetectDisplayDescription => '重新偵測電視支援的 HDR 格式。如果電視或擴音機較遲開啟，導致 Dolby Vision 或 HDR10 影片被轉碼，請使用此選項。';
 
   @override
   String get settingsDisplayIsSdr => '我的電視不支援 HDR';
 
   @override
-  String get settingsDisplayIsSdrDescription =>
-      '停止向系統回報此顯示器支援 HDR。請僅在偵測結果持續誤報電視實際無法顯示的 HDR 時使用此選項。';
+  String get settingsDisplayIsSdrDescription => '停止向系統回報此顯示器支援 HDR。請僅在偵測結果持續誤報電視實際無法顯示的 HDR 時使用此選項。';
 
   @override
   String settingsDisplayRedetected(String formats) {
@@ -52315,8 +51700,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsDolbyVisionFallback => 'Dolby Vision 後備';
 
   @override
-  String get settingsDolbyVisionFallbackDescription =>
-      '沒有 Dolby Vision 解碼的裝置上 Dolby Vision 標題的行為。';
+  String get settingsDolbyVisionFallbackDescription => '沒有 Dolby Vision 解碼的裝置上 Dolby Vision 標題的行為。';
 
   @override
   String get settingsAskEachTime => '每次都詢問';
@@ -52331,8 +51715,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsDolbyVisionProfile7DirectPlay => 'Dolby Vision 設定檔 7 直接播放';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlayDescription =>
-      '控制 Dolby Vision 設定檔 7 增強層流是否應直接播放。';
+  String get settingsDolbyVisionProfile7DirectPlayDescription => '控制 Dolby Vision 設定檔 7 增強層流是否應直接播放。';
 
   @override
   String get settingsAutoAftkrtEnabled => '自動';
@@ -52371,15 +51754,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsHideControlsAfter => '控制項自動隱藏時間';
 
   @override
-  String get settingsHideControlsAfterDescription =>
-      '最後一次按鍵、輕點或移動滑鼠後，播放器控制項停留在畫面上的時間。';
+  String get settingsHideControlsAfterDescription => '最後一次按鍵、輕點或移動滑鼠後，播放器控制項停留在畫面上的時間。';
 
   @override
   String get settingsHdrControlsDimming => '播放 HDR 時調暗控制項';
 
   @override
-  String get settingsHdrControlsDimmingDescription =>
-      '在 HDR 影片旁白色會顯得特別刺眼，因此播放時播放器控制項會按此幅度調暗。';
+  String get settingsHdrControlsDimmingDescription => '在 HDR 影片旁白色會顯得特別刺眼，因此播放時播放器控制項會按此幅度調暗。';
 
   @override
   String get settingsBitstreamAc3ToExternalDecoder => '位元流 AC3 到外部解碼器';
@@ -52397,8 +51778,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsCinemaModeEpisodesSubtitle => '播放劇集前亦會播放開場短片';
 
   @override
-  String get settingsNextUpDisplayDescription =>
-      '擴展顯示包含劇集插圖和描述的完整卡片。最小顯示緊湊的倒數疊加。禁用會完全隱藏提示。';
+  String get settingsNextUpDisplayDescription => '擴展顯示包含劇集插圖和描述的完整卡片。最小顯示緊湊的倒數疊加。禁用會完全隱藏提示。';
 
   @override
   String get settingsShort => '短的';
@@ -52520,8 +51900,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get allowExternalAudioEffectsTitle => 'Allow external audio effects';
 
   @override
-  String get allowExternalAudioEffectsSubtitle =>
-      '允許等化器與音效應用程式（例如 Wavelet）附加至 Media3 播放工作階段。';
+  String get allowExternalAudioEffectsSubtitle => '允許等化器與音效應用程式（例如 Wavelet）附加至 Media3 播放工作階段。';
 
   @override
   String get disableTunnelingTitle => '停用通道播放';
@@ -52533,38 +51912,31 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get enableTunnelingTitle => '啟用隧道模式';
 
   @override
-  String get enableTunnelingSubtitle =>
-      '進階選項。透過整合的硬件路徑傳輸音訊與影片。預設關閉，因為部分裝置可能會出現聲畫中斷。';
+  String get enableTunnelingSubtitle => '進階選項。透過整合的硬件路徑傳輸音訊與影片。預設關閉，因為部分裝置可能會出現聲畫中斷。';
 
   @override
   String get mapDolbyVisionP7Title => 'Map Dolby Vision profile 7 to HEVC';
 
   @override
-  String get mapDolbyVisionP7Subtitle =>
-      'Play Dolby Vision profile 7 streams as HDR10-compatible HEVC on non-DV devices.';
+  String get mapDolbyVisionP7Subtitle => 'Play Dolby Vision profile 7 streams as HDR10-compatible HEVC on non-DV devices.';
 
   @override
-  String get stripDolbyVisionHdr10PlusTitle =>
-      '將同時包含 Dolby Vision 及 HDR10+ 的影片以 HDR10+ 播放';
+  String get stripDolbyVisionHdr10PlusTitle => '將同時包含 Dolby Vision 及 HDR10+ 的影片以 HDR10+ 播放';
 
   @override
-  String get stripDolbyVisionHdr10PlusSubtitle =>
-      '移除同時包含 HDR10+ 影片中的 Dolby Vision 圖層。如果這些影片播放時只有聲音但畫面全黑，請開啟此選項。';
+  String get stripDolbyVisionHdr10PlusSubtitle => '移除同時包含 HDR10+ 影片中的 Dolby Vision 圖層。如果這些影片播放時只有聲音但畫面全黑，請開啟此選項。';
 
   @override
   String get subtitlesUseEmbeddedStyles => 'Use embedded subtitle styles';
 
   @override
-  String get subtitlesUseEmbeddedStylesSubtitle =>
-      '套用字幕軌道內建的顏色、字型與位置；停用則改用你的字幕樣式偏好設定。';
+  String get subtitlesUseEmbeddedStylesSubtitle => '套用字幕軌道內建的顏色、字型與位置；停用則改用你的字幕樣式偏好設定。';
 
   @override
-  String get subtitlesUseEmbeddedFontSizes =>
-      'Use embedded subtitle font sizes';
+  String get subtitlesUseEmbeddedFontSizes => 'Use embedded subtitle font sizes';
 
   @override
-  String get subtitlesUseEmbeddedFontSizesSubtitle =>
-      '套用字幕軌道內建的字型大小提示；停用則改用你的樣式偏好設定中的字幕大小。';
+  String get subtitlesUseEmbeddedFontSizesSubtitle => '套用字幕軌道內建的字型大小提示；停用則改用你的樣式偏好設定中的字幕大小。';
 
   @override
   String get showMediaDetailsOnLibraryPage => '顯示媒體詳情';
@@ -52644,8 +52016,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get savedThemesEmpty => '找不到此伺服器的已儲存主題。';
 
   @override
-  String get savedThemesListDescription =>
-      '來自伺服器的主題，以及你從主題商店儲存的主題。只有主題商店的主題可在此刪除。';
+  String get savedThemesListDescription => '來自伺服器的主題，以及你從主題商店儲存的主題。只有主題商店的主題可在此刪除。';
 
   @override
   String savedThemesCurrentThemeId(String themeId) {
@@ -52733,15 +52104,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get rowsType => '列類型';
 
   @override
-  String get rowsTypeDescription =>
-      '經典模式保留各列的圖片類型與資訊覆蓋層。現代模式使用直式轉背景圖列。輪播模式在各列下方新增詳細資訊面板。';
+  String get rowsTypeDescription => '經典模式保留各列的圖片類型與資訊覆蓋層。現代模式使用直式轉背景圖列。輪播模式在各列下方新增詳細資訊面板。';
 
   @override
   String get modernCardsOnMyMediaRow => '「我的媒體」列使用現代卡片';
 
   @override
-  String get modernCardsOnMyMediaRowDescription =>
-      '顯示可自訂的海報，聚焦時會放大。停用後會一律顯示橫向縮圖。';
+  String get modernCardsOnMyMediaRowDescription => '顯示可自訂的海報，聚焦時會放大。停用後會一律顯示橫向縮圖。';
 
   @override
   String get homeRowsAllRows => '所有橫列';
@@ -52802,12 +52171,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get homeRowShowOnHome => '在主頁顯示';
 
   @override
-  String get homeRowMusicNote =>
-      '音樂橫列保留方形封面且不顯示詳細資料，因此不提供「輪播」、「圖片類型」及「詳細資料」選項。';
+  String get homeRowMusicNote => '音樂橫列保留方形封面且不顯示詳細資料，因此不提供「輪播」、「圖片類型」及「詳細資料」選項。';
 
   @override
-  String get homeRowMyMediaNote =>
-      '「我的媒體」保留媒體庫圖塊且不顯示詳細資料，因此不提供「輪播」、「圖片類型」及「詳細資料」選項。';
+  String get homeRowMyMediaNote => '「我的媒體」保留媒體庫圖塊且不顯示詳細資料，因此不提供「輪播」、「圖片類型」及「詳細資料」選項。';
 
   @override
   String get homeRowMergedNextUpNote => '已與「繼續觀看」合併，並採用該橫列的顯示風格。';
@@ -52910,8 +52277,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get sinceYouWatchedSource => '推薦來源';
 
   @override
-  String get sinceYouWatchedSourceDescription =>
-      '選擇推薦來源（「BooPlayer 推薦」的自訂本機演算法、來自媒體伺服器的「伺服器推薦」，或 TMDb 的相似度指標。注意：網上推薦需要整合 Seerr）。';
+  String get sinceYouWatchedSourceDescription => '選擇推薦來源（「BooPlayer 推薦」的自訂本機演算法、來自媒體伺服器的「伺服器推薦」，或 TMDb 的相似度指標。注意：網上推薦需要整合 Seerr）。';
 
   @override
   String get sinceYouWatchedSourceLocal => 'BooPlayer 推薦';
@@ -53142,8 +52508,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get replaceSkipOutroWithNextUpDisplay => '以「即將播放」畫面取代「略過片尾」';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplaySubtitle =>
-      '顯示「即將播放」疊加層，以取代「略過片尾」按鈕。';
+  String get replaceSkipOutroWithNextUpDisplaySubtitle => '顯示「即將播放」疊加層，以取代「略過片尾」按鈕。';
 
   @override
   String get playerRouting => '播放器路由';
@@ -53152,78 +52517,67 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get preferSoftwareDecoders => '優先使用軟件解碼器';
 
   @override
-  String get preferSoftwareDecodersSubtitle =>
-      '先於硬體解碼器使用 FFmpeg（音訊）及 libgav1（AV1）。如 HDMI 音訊直通失效，請停用此項。';
+  String get preferSoftwareDecodersSubtitle => '先於硬體解碼器使用 FFmpeg（音訊）及 libgav1（AV1）。如 HDMI 音訊直通失效，請停用此項。';
 
   @override
   String get hevcSoftwareDirectPlay => '直接播放 HEVC（軟件解碼）';
 
   @override
-  String get hevcSoftwareDirectPlaySubtitle =>
-      '直接播放最高 1080p 的 HEVC 原始檔案，而非要求伺服器轉碼。此 Apple TV 會以軟件解碼，因此較大的 10-bit 或高位元率檔案可能會出現卡頓。';
+  String get hevcSoftwareDirectPlaySubtitle => '直接播放最高 1080p 的 HEVC 原始檔案，而非要求伺服器轉碼。此 Apple TV 會以軟件解碼，因此較大的 10-bit 或高位元率檔案可能會出現卡頓。';
 
   @override
   String get av1SoftwareUhdDirectPlay => '直接播放 4K AV1（軟件解碼）';
 
   @override
-  String get av1SoftwareUhdDirectPlaySubtitle =>
-      '直接播放高於 1080p 的 AV1 原始檔案（包括 HDR10），而非要求伺服器轉碼。此裝置會以軟件解碼 AV1，因此較大的 4K 或高位元率檔案可能會出現卡頓。';
+  String get av1SoftwareUhdDirectPlaySubtitle => '直接播放高於 1080p 的 AV1 原始檔案（包括 HDR10），而非要求伺服器轉碼。此裝置會以軟件解碼 AV1，因此較大的 4K 或高位元率檔案可能會出現卡頓。';
 
   @override
   String get cadenceSlowdown => '在 60 Hz 電視上流暢播放 24 fps';
 
   @override
-  String get cadenceSlowdownSubtitle =>
-      '關閉「配合影格速率」時，會以慢 0.1% 的速度播放 24 fps 影片，以配合電視更新率而不會掉格。音訊直通輸出至擴音機時不適用。';
+  String get cadenceSlowdownSubtitle => '關閉「配合影格速率」時，會以慢 0.1% 的速度播放 24 fps 影片，以配合電視更新率而不會掉格。音訊直通輸出至擴音機時不適用。';
 
   @override
   String get upscaleLowResolutionVideo => '提升低於 1080p 影片的解像度';
 
   @override
-  String get upscaleLowResolutionVideoSubtitle =>
-      '銳化 SD 及 720p 影片以配合螢幕解像度。需要 iOS、tvOS 或 macOS 26，並會增加耗電量。HDR 及 Dolby Vision 會照常播放。';
+  String get upscaleLowResolutionVideoSubtitle => '銳化 SD 及 720p 影片以配合螢幕解像度。需要 iOS、tvOS 或 macOS 26，並會增加耗電量。HDR 及 Dolby Vision 會照常播放。';
 
   @override
   String get upscaleFullHdVideo => '提升 1080p 影片的解像度';
 
   @override
-  String get upscaleFullHdVideoSubtitle =>
-      '在高於 1080p 的螢幕（例如 4K 電視）上銳化 1080p 影片。需要 iOS、tvOS 或 macOS 26，並會增加耗電量。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
+  String get upscaleFullHdVideoSubtitle => '在高於 1080p 的螢幕（例如 4K 電視）上銳化 1080p 影片。需要 iOS、tvOS 或 macOS 26，並會增加耗電量。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
 
   @override
   String get upscaleAnimationLineArt => '以線條增強提升動漫解像度';
 
   @override
-  String get upscaleAnimationLineArtSubtitle =>
-      '針對最高 1080p 的動畫劇集及所有「動漫」類型內容，使用專為手繪動畫設計的升頻技術。需要 iOS、tvOS 或 macOS 26，並會增加耗電量。';
+  String get upscaleAnimationLineArtSubtitle => '針對最高 1080p 的動畫劇集及所有「動漫」類型內容，使用專為手繪動畫設計的升頻技術。需要 iOS、tvOS 或 macOS 26，並會增加耗電量。';
 
   @override
   String get hdrToneMapping => 'HDR 色調對應';
 
   @override
-  String get hdrToneMappingDescription =>
-      '將此項設為螢幕的峰值亮度後，母帶亮度更高的 HDR10 內容會由 BooPlayer 進行色調對應，而非交由螢幕處理。需要 tvOS 或 macOS 26。Dolby Vision 及 HDR10+ 會照常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
+  String get hdrToneMappingDescription => '將此項設為螢幕的峰值亮度後，母帶亮度更高的 HDR10 內容會由 BooPlayer 進行色調對應，而非交由螢幕處理。需要 tvOS 或 macOS 26。Dolby Vision 及 HDR10+ 會照常播放。在 Apple TV 上，Dolby Digital Plus 中的 Dolby Atmos 會以一般環迴立體聲播放。';
 
   @override
   String get binauralHeadphones => '耳機雙耳音訊';
 
   @override
-  String get binauralHeadphonesSubtitle =>
-      '將 5.1 及 7.1 音訊播放為 3D 立體聲，讓你從四周感受環迴立體聲。僅在連接耳機時使用。';
+  String get binauralHeadphonesSubtitle => '將 5.1 及 7.1 音訊播放為 3D 立體聲，讓你從四周感受環迴立體聲。僅在連接耳機時使用。';
 
   @override
   String get atmosSpeakerLayout => 'Atmos 揚聲器配置';
 
   @override
-  String get atmosSpeakerLayoutDescription =>
-      '在由 Apple TV 自行解碼的影片（例如 AV1）中保留 Dolby Atmos。請選擇擴音機或 Soundbar 的揚聲器配置；若裝置不支援 Atmos，請保持關閉。';
+  String get atmosSpeakerLayoutDescription => '在由 Apple TV 自行解碼的影片（例如 AV1）中保留 Dolby Atmos。請選擇擴音機或 Soundbar 的揚聲器配置；若裝置不支援 Atmos，請保持關閉。';
 
   @override
   String get loudnessTarget => '目標響度';
 
   @override
-  String get loudnessTargetDescription =>
-      '將音量偏低的電影及劇集提升至均衡響度，不會調低任何音量。開啟期間，Atmos 會以一般環迴立體聲播放，並會停用直通輸出。';
+  String get loudnessTargetDescription => '將音量偏低的電影及劇集提升至均衡響度，不會調低任何音量。開啟期間，Atmos 會以一般環迴立體聲播放，並會停用直通輸出。';
 
   @override
   String get loudnessTargetStandard => '標準（-24 LUFS）';
@@ -53235,8 +52589,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get bufferAhead => '預先緩衝';
 
   @override
-  String get bufferAheadDescription =>
-      '設定播放時預先載入影片的長度。設定越高有助於在網絡不穩時保持流暢，但會佔用更多儲存空間。電視直播及轉碼影片不受影響。';
+  String get bufferAheadDescription => '設定播放時預先載入影片的長度。設定越高有助於在網絡不穩時保持流暢，但會佔用更多儲存空間。電視直播及轉碼影片不受影響。';
 
   @override
   String get bufferAheadWholeVideo => '整段影片';
@@ -53245,12 +52598,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get cadenceTipTitle => '開啟「配合影格速率」';
 
   @override
-  String get cadenceTipMessage =>
-      '此影片無法在電視目前的更新率下流暢播放。請在 Apple TV 上前往「設定」>「影片與音訊」>「配合內容」，然後開啟「配合影格速率」。';
+  String get cadenceTipMessage => '此影片無法在電視目前的更新率下流暢播放。請在 Apple TV 上前往「設定」>「影片與音訊」>「配合內容」，然後開啟「配合影格速率」。';
 
   @override
-  String get cadenceTipSlowdownHint =>
-      '或者在 BooPlayer 的「播放」>「畫質與解碼」中，開啟「在 60 Hz 電視上流暢播放 24 fps」。';
+  String get cadenceTipSlowdownHint => '或者在 BooPlayer 的「播放」>「畫質與解碼」中，開啟「在 60 Hz 電視上流暢播放 24 fps」。';
 
   @override
   String get useExternalPlayer => 'Use external player';
@@ -53277,8 +52628,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get preferTextSubtitles => '優先使用文字字幕';
 
   @override
-  String get preferTextSubtitlesSubtitle =>
-      '優先選擇文字字幕（SRT、VTT），而非圖像字幕格式（PGS、VobSub）。';
+  String get preferTextSubtitlesSubtitle => '優先選擇文字字幕（SRT、VTT），而非圖像字幕格式（PGS、VobSub）。';
 
   @override
   String get preferExternalSubtitles => '優先使用外部字幕';
@@ -53296,16 +52646,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get quickSubtitleToggle => '快速切換字幕';
 
   @override
-  String get quickSubtitleToggleDescriptionTv =>
-      '控制列隱藏時按「上」鍵，或短按遙控器的 CC 按鈕，即可開啟或關閉字幕。長按 CC 即可選擇字幕軌。';
+  String get quickSubtitleToggleDescriptionTv => '控制列隱藏時按「上」鍵，或短按遙控器的 CC 按鈕，即可開啟或關閉字幕。長按 CC 即可選擇字幕軌。';
 
   @override
-  String get quickSubtitleToggleDescriptionMobile =>
-      '點按字幕按鈕即可開啟或關閉字幕。長按即可選擇字幕軌。';
+  String get quickSubtitleToggleDescriptionMobile => '點按字幕按鈕即可開啟或關閉字幕。長按即可選擇字幕軌。';
 
   @override
-  String get quickSubtitleToggleDescriptionDesktop =>
-      '按 C 鍵或按一下字幕按鈕，即可開啟或關閉字幕。長按按鈕即可選擇字幕軌。';
+  String get quickSubtitleToggleDescriptionDesktop => '按 C 鍵或按一下字幕按鈕，即可開啟或關閉字幕。長按按鈕即可選擇字幕軌。';
 
   @override
   String get quickSubtitleToggleToast => '字幕切換通知';
@@ -53340,12 +52687,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get webDiagnosticsDetectedCorsPreflightFailure => '偵測到 CORS / 預檢失敗';
 
   @override
-  String get webDiagnosticsMixedContentFailureBody =>
-      'BooPlayer 偵測到 HTTPS 頁面正嘗試呼叫 HTTP 伺服器網址。瀏覽器會在請求抵達伺服器前先行封鎖。';
+  String get webDiagnosticsMixedContentFailureBody => 'BooPlayer 偵測到 HTTPS 頁面正嘗試呼叫 HTTP 伺服器網址。瀏覽器會在請求抵達伺服器前先行封鎖。';
 
   @override
-  String get webDiagnosticsCorsFailureBody =>
-      'BooPlayer 偵測到瀏覽器層級的請求失敗，通常是由於媒體伺服器缺少 CORS 或預檢標頭所致。';
+  String get webDiagnosticsCorsFailureBody => 'BooPlayer 偵測到瀏覽器層級的請求失敗，通常是由於媒體伺服器缺少 CORS 或預檢標頭所致。';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -53388,31 +52733,25 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get webDiagnosticsMixedContent => '混合內容';
 
   @override
-  String get webDiagnosticsMixedContentDetected =>
-      '此頁面是透過 HTTPS 載入，但有一或多個已設定的網址使用 HTTP。瀏覽器會封鎖 HTTPS 頁面呼叫 HTTP API。';
+  String get webDiagnosticsMixedContentDetected => '此頁面是透過 HTTPS 載入，但有一或多個已設定的網址使用 HTTP。瀏覽器會封鎖 HTTPS 頁面呼叫 HTTP API。';
 
   @override
-  String get webDiagnosticsMixedContentFix =>
-      '解決方法：透過 HTTPS 提供媒體伺服器或代理端點服務，或僅在受信任的區域網路中使用 HTTP 載入 BooPlayer。';
+  String get webDiagnosticsMixedContentFix => '解決方法：透過 HTTPS 提供媒體伺服器或代理端點服務，或僅在受信任的區域網路中使用 HTTP 載入 BooPlayer。';
 
   @override
-  String get webDiagnosticsNoMixedContentDetected =>
-      '從目前的運作設定中，未偵測到明顯的混合內容設定問題。';
+  String get webDiagnosticsNoMixedContentDetected => '從目前的運作設定中，未偵測到明顯的混合內容設定問題。';
 
   @override
   String get webDiagnosticsCorsChecklist => 'CORS 檢查清單';
 
   @override
-  String get webDiagnosticsCorsChecklistItem1 =>
-      '• 在 Access-Control-Allow-Origin 中允許瀏覽器來源。';
+  String get webDiagnosticsCorsChecklistItem1 => '• 在 Access-Control-Allow-Origin 中允許瀏覽器來源。';
 
   @override
-  String get webDiagnosticsCorsChecklistItem2 =>
-      '• 在 Access-Control-Allow-Headers 中包含 Authorization、X-Emby-Authorization 與 X-Emby-Token。';
+  String get webDiagnosticsCorsChecklistItem2 => '• 在 Access-Control-Allow-Headers 中包含 Authorization、X-Emby-Authorization 與 X-Emby-Token。';
 
   @override
-  String get webDiagnosticsCorsChecklistItem3 =>
-      '• 公開 Content-Range 與 Accept-Ranges 以支援串流與快轉定位。';
+  String get webDiagnosticsCorsChecklistItem3 => '• 公開 Content-Range 與 Accept-Ranges 以支援串流與快轉定位。';
 
   @override
   String get webDiagnosticsCorsChecklistItem4 => '• 對 OPTIONS 預檢請求傳回 204。';
@@ -53424,8 +52763,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get note => '附註';
 
   @override
-  String get webDiagnosticsNonWebNote =>
-      '此診斷路由專為網頁版建置設計。若在其他平台上看到此頁面，這些檢查項目可能不適用。';
+  String get webDiagnosticsNonWebNote => '此診斷路由專為網頁版建置設計。若在其他平台上看到此頁面，這些檢查項目可能不適用。';
 
   @override
   String get backToServerSelect => '返回伺服器選擇';
@@ -53649,8 +52987,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get watchPartyServiceMoonbaseHint => '聊天、反應及投票功能，於 Moonbase 上運作。';
 
   @override
-  String get watchPartyServiceSyncPlayHint =>
-      'Jellyfin 原生功能，使用其他 Jellyfin 應用程式的朋友亦可加入。';
+  String get watchPartyServiceSyncPlayHint => 'Jellyfin 原生功能，使用其他 Jellyfin 應用程式的朋友亦可加入。';
 
   @override
   String get watchPartyServiceNote => '兩種房間均可加入。此設定只決定你發起派對時的預設方式。';
@@ -53688,8 +53025,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get watchPartyRoomsEmpty => '你可以觀看的派對會顯示在這裡。收到別人的代碼？請選擇「使用代碼加入」。';
 
   @override
-  String get watchPartyPasteHint =>
-      '你亦可在這裡貼上邀請連結。在手機上，連結會直接開啟 BooPlayer 並進入派對。';
+  String get watchPartyPasteHint => '你亦可在這裡貼上邀請連結。在手機上，連結會直接開啟 BooPlayer 並進入派對。';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -53716,8 +53052,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get watchPartyNeedsMoonbase => '此伺服器需要安裝 Moonbase 才能使用觀影派對';
 
   @override
-  String get watchPartyNeedsMoonbaseHint =>
-      '請聯絡伺服器管理員安裝 Moonbase 外掛程式。在 Jellyfin 上，即使未安裝亦可使用 SyncPlay。';
+  String get watchPartyNeedsMoonbaseHint => '請聯絡伺服器管理員安裝 Moonbase 外掛程式。在 Jellyfin 上，即使未安裝亦可使用 SyncPlay。';
 
   @override
   String get watchPartyWrongPin => 'PIN 碼錯誤，請重試。';
@@ -53741,8 +53076,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get watchPartyYours => '你的觀影派對';
 
   @override
-  String get watchPartyInviteHint =>
-      '貼上到任何聊天室，即可開啟此伺服器上的頁面，當中附有「在 BooPlayer 中開啟」按鈕。';
+  String get watchPartyInviteHint => '貼上到任何聊天室，即可開啟此伺服器上的頁面，當中附有「在 BooPlayer 中開啟」按鈕。';
 
   @override
   String get watchPartySendInvite => '傳送邀請';
@@ -53751,8 +53085,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get watchPartyScanInvite => '用手機掃描以取得邀請連結，再由手機傳送。亦可直接分享代碼。';
 
   @override
-  String get watchPartyStartsTogether =>
-      '播放前會等待所有人的播放器準備就緒，最多 10 秒，然後倒數 3、2、1。';
+  String get watchPartyStartsTogether => '播放前會等待所有人的播放器準備就緒，最多 10 秒，然後倒數 3、2、1。';
 
   @override
   String get watchPartyStatusInSync => '已同步';
@@ -55205,23 +54538,18 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get libraryWriteAccessHowToFix => '解決方法：';
 
   @override
-  String get libraryWriteAccessFixSteps =>
-      '1. 在伺服器上為 Jellyfin 服務用戶（例如 jellyfin 或 Docker PUID/PGID）授予媒體庫資料夾的寫入權限。\n\n2. 或者前往 Jellyfin 控制台 → 媒體庫，編輯此媒體庫，並停用「將圖像儲存至媒體資料夾」，改為將圖像儲存在 Jellyfin 內部資料庫中。';
+  String get libraryWriteAccessFixSteps => '1. 在伺服器上為 Jellyfin 服務用戶（例如 jellyfin 或 Docker PUID/PGID）授予媒體庫資料夾的寫入權限。\n\n2. 或者前往 Jellyfin 控制台 → 媒體庫，編輯此媒體庫，並停用「將圖像儲存至媒體資料夾」，改為將圖像儲存在 Jellyfin 內部資料庫中。';
 
   @override
   String get dismiss => '關閉';
 
   @override
-  String libraryWriteAccessProactiveBody(
-    String libraryName,
-    String failedPath,
-  ) {
+  String libraryWriteAccessProactiveBody(String libraryName, String failedPath) {
     return '你的「$libraryName」媒體庫已設定為直接將圖像儲存至媒體資料夾（已啟用「將圖像儲存至媒體資料夾」）。不過，Jellyfin 測試寫入權限後，發現沒有權限將檔案寫入以下目錄：\n\n$failedPath';
   }
 
   @override
-  String get libraryWriteAccessReactiveBody =>
-      'Jellyfin 似乎無法更新圖像。你的媒體庫已設定為直接將圖像儲存至媒體資料夾（已啟用「將圖像儲存至媒體資料夾」）。這個錯誤通常在 Jellyfin 伺服器程序沒有權限將檔案寫入媒體目錄時發生。';
+  String get libraryWriteAccessReactiveBody => 'Jellyfin 似乎無法更新圖像。你的媒體庫已設定為直接將圖像儲存至媒體資料夾（已啟用「將圖像儲存至媒體資料夾」）。這個錯誤通常在 Jellyfin 伺服器程序沒有權限將檔案寫入媒體目錄時發生。';
 
   @override
   String get replay => '重播';
@@ -55319,19 +54647,16 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get transcodeAudioChannelsHint => '提示：請在「音訊」設定中調整「最大音訊聲道數」或多聲道降混音。';
 
   @override
-  String get transcodeSubtitleBurnInAssDisabled =>
-      '由於已關閉直接播放，ASS/SSA 字幕需要進行轉碼。';
+  String get transcodeSubtitleBurnInAssDisabled => '由於已關閉直接播放，ASS/SSA 字幕需要進行轉碼。';
 
   @override
-  String get transcodeSubtitleBurnInAssHint =>
-      '提示：在「播放」設定中啟用「ASS/SSA 直接播放」，即可免轉碼直接播放。';
+  String get transcodeSubtitleBurnInAssHint => '提示：在「播放」設定中啟用「ASS/SSA 直接播放」，即可免轉碼直接播放。';
 
   @override
   String get transcodeSubtitleBurnInPgsDisabled => '由於已關閉直接播放，PGS 字幕需要進行轉碼。';
 
   @override
-  String get transcodeSubtitleBurnInPgsHint =>
-      '提示：在「播放」設定中啟用「PGS 直接播放」，即可免轉碼直接播放。';
+  String get transcodeSubtitleBurnInPgsHint => '提示：在「播放」設定中啟用「PGS 直接播放」，即可免轉碼直接播放。';
 
   @override
   String transcodeSubtitleNotSupportedWithCodec(String codec) {
@@ -55339,18 +54664,12 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   }
 
   @override
-  String transcodeBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return '檔案位元率（$fileBitrate）超出已設定的串流上限（$maxBitrate）。';
   }
 
   @override
-  String transcodeServerBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeServerBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return '檔案位元率（$fileBitrate）超過伺服器設定的串流上限（$maxBitrate）。';
   }
 
@@ -55361,31 +54680,25 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get transcodeResolutionHint => '提示：在「播放」設定中提高「最高解像度」，即可允許直接串流。';
 
   @override
-  String get transcodeVideoRangeNotSupported =>
-      '此顯示器不支援此影片動態範圍（例如 Dolby Vision / HDR）。';
+  String get transcodeVideoRangeNotSupported => '此顯示器不支援此影片動態範圍（例如 Dolby Vision / HDR）。';
 
   @override
-  String get transcodeDolbyVisionProfile7ElDisabled =>
-      '已停用 Dolby Vision Profile 7 增強層直接播放。';
+  String get transcodeDolbyVisionProfile7ElDisabled => '已停用 Dolby Vision Profile 7 增強層直接播放。';
 
   @override
-  String get transcodeDolbyVisionProfile7ElHint =>
-      '提示：如果你的顯示器支援，請在「播放」設定中啟用「Dolby Vision Profile 7 直接播放」。';
+  String get transcodeDolbyVisionProfile7ElHint => '提示：如果你的顯示器支援，請在「播放」設定中啟用「Dolby Vision Profile 7 直接播放」。';
 
   @override
-  String get transcodeDolbyVisionFallbackPreferenceTranscode =>
-      '根據用戶設定，Dolby Vision 後備模式優先使用轉碼。';
+  String get transcodeDolbyVisionFallbackPreferenceTranscode => '根據用戶設定，Dolby Vision 後備模式優先使用轉碼。';
 
   @override
-  String get transcodeDolbyVisionFallbackHint =>
-      '提示：在「播放」設定中將「Dolby Vision 後備模式」設為「以 HDR10 播放」，即可避免轉碼。';
+  String get transcodeDolbyVisionFallbackHint => '提示：在「播放」設定中將「Dolby Vision 後備模式」設為「以 HDR10 播放」，即可避免轉碼。';
 
   @override
   String get transcodeDisplayReportsNoHdr => '已連接的顯示器未回報支援 HDR 或 Dolby Vision。';
 
   @override
-  String get transcodeDisplayLacksHdr10ForFallback =>
-      '已連接的顯示器缺乏 Dolby Vision 後備模式所需的 HDR10 支援。';
+  String get transcodeDisplayLacksHdr10ForFallback => '已連接的顯示器缺乏 Dolby Vision 後備模式所需的 HDR10 支援。';
 
   @override
   String get transcodeAudioSampleRateNotSupported => '不支援此音訊取樣率。';
@@ -55462,8 +54775,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get impellerRendering => '渲染引擎（Impeller）';
 
   @override
-  String get impellerRenderingSubtitle =>
-      'Impeller 是 Flutter 的現代 GPU 渲染器，可提供更流暢的動畫效果並減少畫面停頓。在部分電視盒及較舊的 GPU 上，可能會出現畫面異常或黑畫面；如遇上述情況，請將其關閉。「自動」會為你的裝置選擇最佳預設值。重新啟動 BooPlayer 以套用變更。';
+  String get impellerRenderingSubtitle => 'Impeller 是 Flutter 的現代 GPU 渲染器，可提供更流暢的動畫效果並減少畫面停頓。在部分電視盒及較舊的 GPU 上，可能會出現畫面異常或黑畫面；如遇上述情況，請將其關閉。「自動」會為你的裝置選擇最佳預設值。重新啟動 BooPlayer 以套用變更。';
 
   @override
   String get impellerAuto => '自動';
@@ -55478,8 +54790,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get impellerRestartTitle => '需要重新啟動';
 
   @override
-  String get impellerRestartMessage =>
-      'BooPlayer 需要重新啟動以變更渲染引擎。請立即關閉應用程式，然後重新開啟以套用變更。';
+  String get impellerRestartMessage => 'BooPlayer 需要重新啟動以變更渲染引擎。請立即關閉應用程式，然後重新開啟以套用變更。';
 
   @override
   String get impellerCloseNow => '立即關閉應用程式';
@@ -55877,8 +55188,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get openTrailersExternally => '在外部應用程式開啟預告片';
 
   @override
-  String get openTrailersExternallySubtitle =>
-      '在 YouTube 應用程式或瀏覽器開啟預告片，而非內置播放器';
+  String get openTrailersExternallySubtitle => '在 YouTube 應用程式或瀏覽器開啟預告片，而非內置播放器';
 
   @override
   String get hideDetailsMediaDescription => '隱藏媒體簡介';
@@ -55917,8 +55227,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get hideMediaDescriptionEpisode => '單集頁面';
 
   @override
-  String get hideMediaDescriptionEpisodeSubtitle =>
-      '在單集詳細資料頁面、分季集數清單及播放器面板隱藏簡介';
+  String get hideMediaDescriptionEpisodeSubtitle => '在單集詳細資料頁面、分季集數清單及播放器面板隱藏簡介';
 
   @override
   String get hideMediaDescriptionBoxSet => '合集頁面';
@@ -56204,8 +55513,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get setupMoonbaseHint => '免費的伺服器外掛程式，解鎖更多 BooPlayer 功能';
 
   @override
-  String get setupMoonbaseIntro =>
-      'Moonbase 免費在你的伺服器上執行。安裝後，BooPlayer 將提供以下功能：';
+  String get setupMoonbaseIntro => 'Moonbase 免費在你的伺服器上執行。安裝後，BooPlayer 將提供以下功能：';
 
   @override
   String get setupMoonbaseAskAdmin => '只有伺服器管理員可以安裝。請將此連結傳送給管理員。';
@@ -56217,8 +55525,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get setupMoonbaseInstalling => '正在安裝 Moonbase...';
 
   @override
-  String get setupMoonbaseInstalled =>
-      '已安裝 Moonbase。重新啟動伺服器後將會啟用，但會中斷目前正在播放的內容。';
+  String get setupMoonbaseInstalled => '已安裝 Moonbase。重新啟動伺服器後將會啟用，但會中斷目前正在播放的內容。';
 
   @override
   String get setupMoonbaseRestarting => '伺服器正在重新啟動，回復正常後會自動啟用 Moonbase。';
@@ -56304,8 +55611,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get showBookDiscoverTab => '顯示書籍媒體庫探索';
 
   @override
-  String get showBookDiscoverTabDescription =>
-      '在書籍及有聲書媒體庫中瀏覽來自 Open Library 及 LibriVox 的作品';
+  String get showBookDiscoverTabDescription => '在書籍及有聲書媒體庫中瀏覽來自 Open Library 及 LibriVox 的作品';
 
   @override
   String get bookFoldersAsSeries => '將書籍資料夾視為系列';
@@ -56336,12 +55642,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   }
 
   @override
-  String get autoDownloadTranscodedForegroundNote =>
-      '轉碼畫質只會在 BooPlayer 開啟時下載。原始畫質亦可於背景下載。';
+  String get autoDownloadTranscodedForegroundNote => '轉碼畫質只會在 BooPlayer 開啟時下載。原始畫質亦可於背景下載。';
 
   @override
-  String get autoDownloadTranscodedRunningNote =>
-      '轉碼下載中斷後無法續傳，需要從頭重新下載。原始畫質支援續傳。';
+  String get autoDownloadTranscodedRunningNote => '轉碼下載中斷後無法續傳，需要從頭重新下載。原始畫質支援續傳。';
 
   @override
   String get autoDownloadForegroundOnly => '僅在 BooPlayer 開啟時下載';
@@ -56366,8 +55670,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get smartDownloadsEnable => '下載後續集數';
 
   @override
-  String get smartDownloadsEnableDescription =>
-      '當你在任何裝置觀看完一集後，BooPlayer 會下載後續集數。透過此功能下載的集數在觀看後會被刪除。';
+  String get smartDownloadsEnableDescription => '當你在任何裝置觀看完一集後，BooPlayer 會下載後續集數。透過此功能下載的集數在觀看後會被刪除。';
 
   @override
   String get smartDownloadsKeepReady => '保留下載的集數';
@@ -56411,8 +55714,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get removeWatchedDownloads => '移除已觀看下載項目';
 
   @override
-  String get removeWatchedDownloadsSubtitle =>
-      '設定何時移除你自行下載的集數及電影。只會移除開啟此功能後觀看的項目';
+  String get removeWatchedDownloadsSubtitle => '設定何時移除你自行下載的集數及電影。只會移除開啟此功能後觀看的項目';
 
   @override
   String get removeWatchedAsk => '詢問我';
@@ -56450,16 +55752,13 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get autoDownloadBackgroundRefresh => '在背景檢查';
 
   @override
-  String get autoDownloadBackgroundRefreshSubtitle =>
-      '允許系統在 BooPlayer 關閉期間定期檢查新集數';
+  String get autoDownloadBackgroundRefreshSubtitle => '允許系統在 BooPlayer 關閉期間定期檢查新集數';
 
   @override
-  String get autoDownloadBackgroundRefreshDenied =>
-      'BooPlayer 的背景 App 重新整理已停用。請在 iOS 設定中啟用。';
+  String get autoDownloadBackgroundRefreshDenied => 'BooPlayer 的背景 App 重新整理已停用。請在 iOS 設定中啟用。';
 
   @override
-  String get autoDownloadBackgroundRestrictedAndroid =>
-      'BooPlayer 的背景使用權限已在 Android 設定中受到限制。';
+  String get autoDownloadBackgroundRestrictedAndroid => 'BooPlayer 的背景使用權限已在 Android 設定中受到限制。';
 
   @override
   String get autoDownloadCheckNow => '立即檢查';
@@ -56515,11 +55814,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   }
 
   @override
-  String downloadNotificationTransfer(
-    String name,
-    String progress,
-    String timeRemaining,
-  ) {
+  String downloadNotificationTransfer(String name, String progress, String timeRemaining) {
     return '$name — $progress · $timeRemaining';
   }
 
@@ -56648,8 +55943,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get siriRemoteSwipeSensitivity => '觸控板滑動靈敏度';
 
   @override
-  String get siriRemoteSwipeSensitivityDescription =>
-      '設定每次在 Siri Remote 觸控板上滑動時焦點的移動距離';
+  String get siriRemoteSwipeSensitivityDescription => '設定每次在 Siri Remote 觸控板上滑動時焦點的移動距離';
 
   @override
   String get appleTvHomeScreen => 'Apple TV 主畫面';
@@ -56658,8 +55952,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get topShelf => '置頂列';
 
   @override
-  String get topShelfDescription =>
-      '選取 BooPlayer 圖示時，Apple TV 主畫面在其上方顯示的內容。此設定只會儲存在此裝置上。';
+  String get topShelfDescription => '選取 BooPlayer 圖示時，Apple TV 主畫面在其上方顯示的內容。此設定只會儲存在此裝置上。';
 
   @override
   String get topShelfLatestMedia => '最新媒體';
@@ -56671,8 +55964,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get keepVideoClearOfDynamicIsland => '避免動態島遮擋影片';
 
   @override
-  String get keepVideoClearOfDynamicIslandDescription =>
-      '在橫向顯示時，相機開孔會遮蓋螢幕其中一邊。開啟此選項可讓畫面避開該區域，只對寬度足以延伸至該處的影片有影響。';
+  String get keepVideoClearOfDynamicIslandDescription => '在橫向顯示時，相機開孔會遮蓋螢幕其中一邊。開啟此選項可讓畫面避開該區域，只對寬度足以延伸至該處的影片有影響。';
 
   @override
   String get bottomNavbarStyle => '底部列樣式';
@@ -56690,8 +55982,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get bottomNavbarTabs => '底部列分頁';
 
   @override
-  String get bottomNavbarTabsDescription =>
-      '在「主頁」與「你」之間最多可釘選 3 個分頁。其餘分頁可在底部導覽列選單找到。';
+  String get bottomNavbarTabsDescription => '在「主頁」與「你」之間最多可釘選 3 個分頁。其餘分頁可在底部導覽列選單找到。';
 
   @override
   String get bottomNavbarTabsAutomatic => '自動';
@@ -56715,8 +56006,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get bottomNavbarSplitSearchNote => '在「分離式」樣式中，「搜尋」一律會獨立顯示為一個按鈕。';
 
   @override
-  String get bottomNavbarButtonsNote =>
-      '這些選項決定底部導覽列選單顯示的內容，以及哪些分頁可釘選至底部列。已在底部列上的分頁不會在此列出。';
+  String get bottomNavbarButtonsNote => '這些選項決定底部導覽列選單顯示的內容，以及哪些分頁可釘選至底部列。已在底部列上的分頁不會在此列出。';
 
   @override
   String get navYou => '你';
@@ -56725,8 +56015,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get cinemaSkipPrerolls => '影院模式略過按鈕';
 
   @override
-  String get cinemaSkipPrerollsDescription =>
-      '在影院模式的預告片、廣告及其他片前內容播放期間顯示「略過」按鈕。';
+  String get cinemaSkipPrerollsDescription => '在影院模式的預告片、廣告及其他片前內容播放期間顯示「略過」按鈕。';
 
   @override
   String get detailsPage => '詳情頁面';
@@ -56925,8 +56214,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get siloPasswordChangeFailed => '無法更改密碼。請再試一次。';
 
   @override
-  String get siloPasswordChangeUnavailable =>
-      '此帳戶目前使用臨時密碼，但此伺服器不允許在此處更改密碼。請前往 Silo 網頁應用程式更改密碼，然後重新登入。';
+  String get siloPasswordChangeUnavailable => '此帳戶目前使用臨時密碼，但此伺服器不允許在此處更改密碼。請前往 Silo 網頁應用程式更改密碼，然後重新登入。';
 
   @override
   String get siloPasswordChangedSignInAgain => '你的密碼已更改。請使用新密碼登入。';
@@ -57098,11 +56386,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   }
 
   @override
-  String playbackInfoResolutionConverted(
-    String name,
-    String size,
-    String source,
-  ) {
+  String playbackInfoResolutionConverted(String name, String size, String source) {
     return '$name（$size，由 $source 轉換）';
   }
 
@@ -57477,8 +56761,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get siloCodeSignInOff => '此伺服器已停用代碼登入功能。';
 
   @override
-  String get siloCodeSignInPasswordChangeRequired =>
-      '此帳戶使用臨時密碼。請先使用該密碼登入一次以作更換。';
+  String get siloCodeSignInPasswordChangeRequired => '此帳戶使用臨時密碼。請先使用該密碼登入一次以作更換。';
 
   @override
   String get siloApproveSignIn => '核准登入';
@@ -57493,8 +56776,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get siloApproveSignInDone => '已核准。另一部裝置正在登入。';
 
   @override
-  String get siloApproveSignInNoRequest =>
-      '找不到使用此代碼的待處理登入要求。請檢查代碼，或在另一部裝置上取得新代碼。';
+  String get siloApproveSignInNoRequest => '找不到使用此代碼的待處理登入要求。請檢查代碼，或在另一部裝置上取得新代碼。';
 
   @override
   String get siloNativeOfferTitle => '直接連接 Silo？';
@@ -57511,12 +56793,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get siloNativeOfferKeep => '保留 Jellyfin';
 
   @override
-  String get siloAppUpdateRequired =>
-      '此 Silo 伺服器需要較新版本的 Moonfin。請更新 Moonfin 以繼續使用。';
+  String get siloAppUpdateRequired => '此 Silo 伺服器需要較新版本的 Moonfin。請更新 Moonfin 以繼續使用。';
 
   @override
-  String get siloServerUpdateRequired =>
-      '此 Silo 伺服器版本過舊，與目前版本的 Moonfin 不相容。請更新 Silo 以繼續使用。';
+  String get siloServerUpdateRequired => '此 Silo 伺服器版本過舊，與目前版本的 Moonfin 不相容。請更新 Silo 以繼續使用。';
 
   @override
   String get siloTooManyAttempts => '嘗試次數過多。請稍後再試。';
@@ -57616,8 +56896,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get rommAccount => 'RomM 帳戶';
 
   @override
-  String get rommAccountIntro =>
-      '連結你的 RomM 帳戶，即可從你的 RomM 媒體庫遊玩遊戲，並將存檔儲存在 RomM。';
+  String get rommAccountIntro => '連結你的 RomM 帳戶，即可從你的 RomM 媒體庫遊玩遊戲，並將存檔儲存在 RomM。';
 
   @override
   String get rommLinkAccount => '連結 RomM 帳戶';
@@ -57645,8 +56924,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get rommLinked => '你的 RomM 帳戶已連結。';
 
   @override
-  String get rommUnlinkNote =>
-      '解除連結後，BooPlayer 將停止使用你的 RomM 金鑰。該金鑰會保留在 RomM 中，直至你從 RomM 的 API 權杖中將其移除。';
+  String get rommUnlinkNote => '解除連結後，BooPlayer 將停止使用你的 RomM 金鑰。該金鑰會保留在 RomM 中，直至你從 RomM 的 API 權杖中將其移除。';
 
   @override
   String get rommUnlink => '解除連結';
@@ -57701,8 +56979,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get addServerAddressHelp => '與你在瀏覽器開啟的位址相同，包括連接埠。';
 
   @override
-  String get addServerDetectNote =>
-      '支援 Jellyfin、Emby 及 Silo。輸入 Plex 位址將開啟 Plex 登入畫面。';
+  String get addServerDetectNote => '支援 Jellyfin、Emby 及 Silo。輸入 Plex 位址將開啟 Plex 登入畫面。';
 
   @override
   String addServerChecking(String address) {
@@ -57886,34 +57163,22 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   }
 
   @override
-  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return '如要在主頁查看「專輯」、「演出者」或「音訊播放清單」，請先開啟「$setting」。然後前往「橫列」，展開「$disabled」下的「$group」，並開啟其中一項。';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRows(
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRows(String group, String disabled) {
     return '「合集」列已停用。如要顯示，請前往「列」，在「$disabled」下開啟「$group」並將其啟用。';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return '如要在主頁顯示「合集」列，請先啟用「$setting」，然後前往「列」，在「$disabled」下開啟「$group」並將其啟用。';
   }
 
   @override
-  String get settingsPreviewRowsOffInKidsMode =>
-      '兒童模式會將這些列從主頁隱藏，因此這些設定不會影響主頁顯示。';
+  String get settingsPreviewRowsOffInKidsMode => '兒童模式會將這些列從主頁隱藏，因此這些設定不會影響主頁顯示。';
 
   @override
   String settingsPreviewNeedsRowInRows(String disabled) {
@@ -57938,8 +57203,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get settingsPreviewCollectionsEmpty => '沒有可顯示的合集，因此主頁不會顯示此列。';
 
   @override
-  String get settingsPreviewShowEpisodesNote =>
-      '這只會變更在「列」中新增的單一合集列，「合集」列的外觀維持不變。';
+  String get settingsPreviewShowEpisodesNote => '這只會變更在「列」中新增的單一合集列，「合集」列的外觀維持不變。';
 
   @override
   String get settingsPreviewSaved => '已儲存';
@@ -58081,8 +57345,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get calendarSettingsScope => '顯示';
 
   @override
-  String get calendarSettingsScopeDescription =>
-      '「我的劇集」只會保留你已加入「我的最愛」或已開始觀看的劇集';
+  String get calendarSettingsScopeDescription => '「我的劇集」只會保留你已加入「我的最愛」或已開始觀看的劇集';
 
   @override
   String get calendarSettingsScopeEverything => '全部歌曲';
@@ -58094,8 +57357,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get calendarSettingsUnmonitored => '包括未監控項目';
 
   @override
-  String get calendarSettingsUnmonitoredSubtitle =>
-      '同時列出 Sonarr 及 Radarr 未設定下載的劇集和電影';
+  String get calendarSettingsUnmonitoredSubtitle => '同時列出 Sonarr 及 Radarr 未設定下載的劇集和電影';
 
   @override
   String get calendarSettingsSpecials => '特價商品';
@@ -58113,8 +57375,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get calendarSettingsColorBy => '顏色依據';
 
   @override
-  String get calendarSettingsColorByDescription =>
-      '「類型」會區分劇集與電影。「狀態」會顯示媒體庫已有、即將推出或缺少的內容。';
+  String get calendarSettingsColorByDescription => '「類型」會區分劇集與電影。「狀態」會顯示媒體庫已有、即將推出或缺少的內容。';
 
   @override
   String get calendarSettingsColorByType => '類型';
@@ -58138,8 +57399,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get calendarSettingsSelectAction => '選擇項目時';
 
   @override
-  String get calendarSettingsSelectActionDescription =>
-      '按 OK 或輕點媒體庫內現有項目時執行的操作';
+  String get calendarSettingsSelectActionDescription => '按 OK 或輕點媒體庫內現有項目時執行的操作';
 
   @override
   String get calendarSettingsSelectDetails => '開啟詳情';
@@ -58151,8 +57411,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get calendarSettingsRequestButton => '請求按鈕';
 
   @override
-  String get calendarSettingsRequestButtonSubtitle =>
-      '在尚未收錄的電影和季別上顯示 Seerr 請求按鈕';
+  String get calendarSettingsRequestButtonSubtitle => '在尚未收錄的電影和季別上顯示 Seerr 請求按鈕';
 
   @override
   String get calendarSettingsReminders => '提醒';
@@ -58257,12 +57516,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get afterHoursBufferRunGenre => '反轉重力無盡跑酷';
 
   @override
-  String get afterHoursBufferRunPitch =>
-      '載入畫面中的奔跑小人終於有地方可去了。二段跳加上重力反轉，即可翻到天花板上。';
+  String get afterHoursBufferRunPitch => '載入畫面中的奔跑小人終於有地方可去了。二段跳加上重力反轉，即可翻到天花板上。';
 
   @override
-  String get afterHoursBufferRunRemote =>
-      '按 OK 跳躍，半空再按翻轉至另一面。按「下」鍵滑行；在天花板時「上」「下」鍵互換。';
+  String get afterHoursBufferRunRemote => '按 OK 跳躍，半空再按翻轉至另一面。按「下」鍵滑行；在天花板時「上」「下」鍵互換。';
 
   @override
   String get afterHoursBufferRunTouch => '點按跳躍，在空中再點按即可反轉。向奔跑的一側滑動即可滑行。';
@@ -58289,8 +57546,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get afterHoursCableCrawlGenre => '網格穿梭';
 
   @override
-  String get afterHoursCableCrawlPitch =>
-      '引導 HDMI 線繞過電視櫃後方並接駁訊號。每接駁一格訊號，線身便會變長。';
+  String get afterHoursCableCrawlPitch => '引導 HDMI 線繞過電視櫃後方並接駁訊號。每接駁一格訊號，線身便會變長。';
 
   @override
   String get afterHoursCableCrawlRemote => '方向鍵轉向。線材永不停止。';
@@ -58305,8 +57561,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get afterHoursCaseStackGenre => '單鍵疊高';
 
   @override
-  String get afterHoursCaseStackPitch =>
-      '將你媒體庫中的作品化為 Blu-ray 光碟盒，疊成與層架同高的塔。突出邊緣的部分會被裁切，因此務必精準對齊。';
+  String get afterHoursCaseStackPitch => '將你媒體庫中的作品化為 Blu-ray 光碟盒，疊成與層架同高的塔。突出邊緣的部分會被裁切，因此務必精準對齊。';
 
   @override
   String get afterHoursCaseStackRemote => '按 OK 放下光碟盒。';
@@ -58321,8 +57576,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get afterHoursPixelPurgeGenre => '擋板打磚塊';
 
   @override
-  String get afterHoursPixelPurgePitch =>
-      '劣質編碼令畫面佈滿方塊雜訊，而且每秒都會向下逼近。用進度列彈起播放鍵，在雜訊抵達前將其清除。';
+  String get afterHoursPixelPurgePitch => '劣質編碼令畫面佈滿方塊雜訊，而且每秒都會向下逼近。用進度列彈起播放鍵，在雜訊抵達前將其清除。';
 
   @override
   String get afterHoursPixelPurgeRemote => '左右鍵滑動進度列。球會自動發射。';
@@ -58544,8 +57798,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get clickpadSeeking => '允許使用點按板跳轉';
 
   @override
-  String get clickpadSeekingDescription =>
-      '設定何時可透過左、右鍵及觸控板滑動跳轉進度；否則首次操作只會顯示控制選項。';
+  String get clickpadSeekingDescription => '設定何時可透過左、右鍵及觸控板滑動跳轉進度；否則首次操作只會顯示控制選項。';
 
   @override
   String get clickpadSeekingControlsVisible => '顯示控制選項時';
@@ -58929,12 +58182,10 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
   String get showOriginalTitle => '顯示原始標題';
 
   @override
-  String get showOriginalTitleDetailsDescription =>
-      '當原始標題與本地化標題不同時，在詳細資料頁面顯示原始標題';
+  String get showOriginalTitleDetailsDescription => '當原始標題與本地化標題不同時，在詳細資料頁面顯示原始標題';
 
   @override
-  String get showOriginalTitleLibraryDescription =>
-      '當原始標題與本地化標題不同時，在媒體庫項目顯示原始標題';
+  String get showOriginalTitleLibraryDescription => '當原始標題與本地化標題不同時，在媒體庫項目顯示原始標題';
 
   @override
   String get originalTitleModeOff => '離開';
@@ -59106,8 +58357,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String shufflePickMovieCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -59120,8 +58370,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String shufflePickShowCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -59134,8 +58383,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String shufflePickTitleCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -59295,8 +58543,7 @@ class AppLocalizationsYueHk extends AppLocalizationsYue {
 
   @override
   String shufflePickCount(int current, int total) {
-    final intl.NumberFormat totalNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     String _temp0 = intl.Intl.pluralLogic(

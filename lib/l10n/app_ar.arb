@@ -22563,5 +22563,101 @@
                 "type": "int"
             }
         }
+    },
+    "arabicArtCheck": "فحص البوسترات العربية",
+    "@arabicArtCheck": {
+        "description": "Settings entry and title of a page that checks why Arabic posters are missing"
+    },
+    "arabicArtCheckNote": "يسأل سيرفرك عن بعض الأعمال ويعرض ما أجاب به.",
+    "@arabicArtCheckNote": {
+        "description": "Under the entry for the Arabic poster check"
+    },
+    "arabicArtCheckStart": "ابدأ الفحص",
+    "@arabicArtCheckStart": {
+        "description": "Button that starts the Arabic poster check"
+    },
+    "arabicArtCheckAgain": "أعد الفحص",
+    "@arabicArtCheckAgain": {
+        "description": "Button that runs the Arabic poster check once more"
+    },
+    "arabicArtCheckCopy": "انسخ النتيجة",
+    "@arabicArtCheckCopy": {
+        "description": "Button that copies the result of the check"
+    },
+    "arabicArtCheckCopied": "نُسخت النتيجة",
+    "@arabicArtCheckCopied": {
+        "description": "Shown after the result of the check was copied"
+    },
+    "arabicArtCheckProgress": "{done} من {total}",
+    "@arabicArtCheckProgress": {
+        "description": "How many titles have been checked",
+        "placeholders": {
+            "done": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "arabicArtCheckContents": "النتيجة المنسوخة تتضمن أسماء الأعمال أدناه، ولا تتضمن عنوان السيرفر ولا اسم الحساب.",
+    "@arabicArtCheckContents": {
+        "description": "What the copied result contains"
+    },
+    "arabicArtCheckOff": "خيار العناوين والبوسترات العربية غير مفعّل في إعدادات المظهر.",
+    "@arabicArtCheckOff": {
+        "description": "Shown when the switch for Arabic titles is off"
+    },
+    "arabicArtCheckWorking": "لدى سيرفرك بوسترات عربية لـ {count} من {total}، ويمكن عرضها.",
+    "@arabicArtCheckWorking": {
+        "description": "Result of the check when everything works",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "arabicArtCheckBlocked": "لدى سيرفرك بوسترات عربية، لكن تعذّر تحميل الصورة على هذا الجهاز. قد تكون الشبكة تحجب مصدرها.",
+    "@arabicArtCheckBlocked": {
+        "description": "Result of the check when the picture can't be loaded"
+    },
+    "arabicArtCheckNone": "أجابت مصادر الصور، لكن لا يوجد لديها بوستر عربي لهذه الأعمال.",
+    "@arabicArtCheckNone": {
+        "description": "Result of the check when there are only posters in other languages"
+    },
+    "arabicArtCheckNoPictures": "لم يجد السيرفر أي صور. قد لا يستطيع الوصول إلى مصادر الصور، أو أنها غير مفعّلة للمكتبة.",
+    "@arabicArtCheckNoPictures": {
+        "description": "Result of the check when the server lists no pictures"
+    },
+    "arabicArtCheckRefused": "لا يسمح السيرفر لهذا الحساب بالبحث عن الصور.",
+    "@arabicArtCheckRefused": {
+        "description": "Result of the check when the server refuses"
+    },
+    "arabicArtCheckUnreachable": "لم يُجب السيرفر.",
+    "@arabicArtCheckUnreachable": {
+        "description": "Result of the check when the server can't be reached"
+    },
+    "arabicArtCheckNoTitles": "لا توجد أفلام أو مسلسلات لفحصها.",
+    "@arabicArtCheckNoTitles": {
+        "description": "Result of the check for an empty library"
+    },
+    "arabicArtCheckLine": "عربي {arabic} من {total}",
+    "@arabicArtCheckLine": {
+        "description": "How many of a title's posters are in Arabic",
+        "placeholders": {
+            "arabic": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "arabicArtCheckLineFailed": "بلا إجابة",
+    "@arabicArtCheckLineFailed": {
+        "description": "Beside a title the server gave no answer for"
     }
 }
