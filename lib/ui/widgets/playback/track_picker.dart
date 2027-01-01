@@ -28,6 +28,7 @@ import '../progress_snack_bar.dart';
 import '../track_selector_dialog.dart';
 import 'delay_footer.dart';
 import 'subtitle_appearance_footer.dart';
+import 'amber_subtitle_offset.dart';
 import 'subtitle_delay_panel.dart';
 import 'subtitle_font_strip.dart';
 import 'subtitle_sync_controller.dart';
@@ -109,7 +110,10 @@ abstract final class TrackPicker {
 
     // Asked alongside the track list so the picker doesn't wait for it.
     final syncStatus =
-        !audio && !secondary && chooseSubtitleSlot && _selectedHasSyncKey(manager)
+        !audio &&
+            !secondary &&
+            chooseSubtitleSlot &&
+            _selectedHasSyncKey(manager)
         ? _siloSyncStatus(item, clientFor)
         : null;
     final choices = await TrackChoices.load(
@@ -144,8 +148,11 @@ abstract final class TrackPicker {
         : null;
     String trackLabel(int? index) {
       if (index == null || index < 0) return l10n.off;
-      final trackNumber = streams.indexWhere((entry) => entry['Index'] == index);
-      if (trackNumber < 0) return l10n.streamTypeFallback('Subtitle', index + 1);
+      final trackNumber = streams.indexWhere(
+        (entry) => entry['Index'] == index,
+      );
+      if (trackNumber < 0)
+        return l10n.streamTypeFallback('Subtitle', index + 1);
       final stream = streams[trackNumber];
       for (final key in ['DisplayTitle', 'Title', 'Language']) {
         final title = (stream[key] as String?)?.trim();
@@ -186,12 +193,10 @@ abstract final class TrackPicker {
         : null;
     final supportsSecondarySize =
         secondaryAppearance?.supportsSecondarySubtitleSize ??
-        secondaryControls?.supportsSecondarySubtitleStyle ==
-            true;
+        secondaryControls?.supportsSecondarySubtitleStyle == true;
     final supportsSecondaryColor =
         secondaryAppearance?.supportsSecondarySubtitleColor ??
-        secondaryControls?.supportsSecondarySubtitleStyle ==
-            true;
+        secondaryControls?.supportsSecondarySubtitleStyle == true;
     final delayLimits = !showControls
         ? null
         : secondary
@@ -252,7 +257,7 @@ abstract final class TrackPicker {
     if (delayLimits != null) {
       options.add(
         TrackOption(
-          label: delayLabel,
+          label: amberLook && !audio ? l10n.subtitleOffsetRow : delayLabel,
           subtitle: formatDelay(delay),
           icon: Icons.av_timer,
         ),
@@ -270,7 +275,10 @@ abstract final class TrackPicker {
         prefs,
         manager.currentResolution,
       );
-      Future<void> saveSecondaryAppearance<T>(Preference<T> key, T value) async {
+      Future<void> saveSecondaryAppearance<T>(
+        Preference<T> key,
+        T value,
+      ) async {
         await prefs.set(key, value);
         await syncSecondarySubtitleStyle(manager, prefs);
       }
@@ -354,6 +362,10 @@ abstract final class TrackPicker {
             : l10n.subtitleTrack,
         options: options,
         selectedIndex: showSlots ? null : choices.selectedIndex,
+        // The one that's reached for while watching, above a long list.
+        firstRow: amberLook && !audio && delayLimits != null
+            ? options.length - 1
+            : null,
         dividerBefore:
             syncRow ??
             fontRow ??
@@ -383,10 +395,8 @@ abstract final class TrackPicker {
           onDialogOpenChanged?.call(open);
           onSubtitleDelayOpenChanged?.call(open);
         },
-        () => showSubtitleFontStrip(
-          context,
-          useRootNavigator: useRootNavigator,
-        ),
+        () =>
+            showSubtitleFontStrip(context, useRootNavigator: useRootNavigator),
       );
       return;
     }
@@ -395,6 +405,23 @@ abstract final class TrackPicker {
       void onDelayChanged(double d) => secondary
           ? unawaited(manager.setSecondarySubtitleDelay(d))
           : _applyDelay(manager, audio: audio, delay: ms(d - audioBase));
+      if (amberLook && !audio) {
+        await _whileOpen(
+          (open) {
+            onDialogOpenChanged?.call(open);
+            onSubtitleDelayOpenChanged?.call(open);
+          },
+          () => showAmberSubtitleOffset(
+            context,
+            useRootNavigator: useRootNavigator,
+            initial: delay,
+            min: delayLimits.$1,
+            max: delayLimits.$2,
+            onChanged: onDelayChanged,
+          ),
+        );
+        return;
+      }
       final cues = audio
           ? null
           : SubtitleCueLoader.load(

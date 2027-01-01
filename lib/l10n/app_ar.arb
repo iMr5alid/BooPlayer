@@ -22671,5 +22671,39 @@
     "subtitleOnItsWay": "تم تنزيل الترجمة، وستظهر بعد لحظات",
     "@subtitleOnItsWay": {
         "description": "Shown when a subtitle was downloaded but the server has yet to list it"
+    },
+    "subtitleOffsetRow": "توقيت الترجمة",
+    "@subtitleOffsetRow": {
+        "description": "A row in the player's list of subtitles. It opens the page that shows the subtitles earlier or later."
+    },
+    "subtitleOffsetTitle": "ضبط توقيت الترجمة",
+    "@subtitleOffsetTitle": {
+        "description": "The title of the page over a playing video that shows the subtitles earlier or later."
+    },
+    "subtitleOffsetNote": "القيم السالبة تعرض الترجمة أبكر. اضغط مطولًا على الرقم لإرجاعه إلى الصفر.",
+    "@subtitleOffsetNote": {
+        "description": "Under the title of the subtitle timing page, on a touch screen."
+    },
+    "subtitleOffsetNoteRemote": "القيم السالبة تعرض الترجمة أبكر. اضغط مطولًا على الزر الأوسط لإرجاعها إلى الصفر.",
+    "@subtitleOffsetNoteRemote": {
+        "description": "Under the title of the subtitle timing page, with a television remote."
+    },
+    "subtitleOffsetSeconds": "{value} ث",
+    "@subtitleOffsetSeconds": {
+        "description": "How much earlier or later the subtitles are, in seconds.",
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
+    "subtitleOffsetStep": "{value} م.ث",
+    "@subtitleOffsetStep": {
+        "description": "One step of the subtitle timing, in thousandths of a second.",
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
     }
 }

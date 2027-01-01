@@ -350,6 +350,16 @@ struct SubtitleMenuModel {
     var languages: [String] { (values["languages"] as? [String]) ?? [] }
     var secondaryTracks: [PlayerTrackOption] { PlayerTrackOption.parse(values["tracks"]) }
 
+    /// Whether the app is in its own look rather than Moonfin's. Its timing
+    /// page is made for a remote, so a touch screen keeps the other one.
+    var ownLook: Bool {
+        #if os(tvOS)
+        return values["ownLook"] as? Bool ?? false
+        #else
+        return false
+        #endif
+    }
+
     func text(_ key: String) -> String { (values[key] as? String) ?? "" }
 
     func appearanceFields(secondary: Bool) -> [String] {

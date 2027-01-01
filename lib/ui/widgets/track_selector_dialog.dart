@@ -49,7 +49,8 @@ Future<T?> showStyledPlayerDialog<T>(
             mediaQuery.viewInsets.bottom,
             keyboardSpace,
           );
-          final maxDialogHeight = mediaQuery.size.height -
+          final maxDialogHeight =
+              mediaQuery.size.height -
               mediaQuery.padding.vertical -
               effectiveBottomInset -
               24;
@@ -62,7 +63,12 @@ Future<T?> showStyledPlayerDialog<T>(
             mainAxisSize: MainAxisSize.min,
             children: [
               Padding(
-                padding: EdgeInsets.fromLTRB(24, 0, 24, subtitle != null ? 4 : 12),
+                padding: EdgeInsets.fromLTRB(
+                  24,
+                  0,
+                  24,
+                  subtitle != null ? 4 : 12,
+                ),
                 child: Align(
                   alignment: AlignmentDirectional.centerStart,
                   child: titleImage == null
@@ -95,10 +101,15 @@ Future<T?> showStyledPlayerDialog<T>(
               Flexible(child: builder(dialogContext)),
               if (showCancel && !sheet) ...[
                 const SizedBox(height: 4),
-                Container(height: 1, color: Colors.white.withValues(alpha: 0.08)),
+                Container(
+                  height: 1,
+                  color: Colors.white.withValues(alpha: 0.08),
+                ),
                 const SizedBox(height: 4),
                 _TrackRow(
-                  option: TrackOption(label: AppLocalizations.of(dialogContext).cancel),
+                  option: TrackOption(
+                    label: AppLocalizations.of(dialogContext).cancel,
+                  ),
                   isSelected: false,
                   onTap: () => Navigator.pop(dialogContext),
                   dimmed: true,
@@ -177,9 +188,9 @@ Widget playerDialogPanel({
         ? null
         : BoxDecoration(
             color: AppColorScheme.surface.withValues(alpha: 0.9),
-            borderRadius: AppRadius.circular(amberTouch ? 26 : 20),
+            borderRadius: AppRadius.circular(amberLook ? 26 : 20),
             // This app's own sheets have no line around them.
-            border: amberTouch
+            border: amberLook
                 ? null
                 : Border.fromBorderSide(
                     ThemeRegistry.active.borders.chipBorder,
@@ -240,10 +251,17 @@ class TrackSelectorDialog {
     required List<TrackOption> options,
     int? selectedIndex,
     int? dividerBefore,
+
+    /// The option to show above all the others, with a line under it.
+    int? firstRow,
     Widget? footer,
     bool useRootNavigator = true,
     Set<LogicalKeyboardKey> closeKeys = const {},
   }) {
+    final line = Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 24),
+      child: Divider(height: 1, color: Colors.white.withValues(alpha: 0.08)),
+    );
     return showStyledPlayerDialog<int>(
       context,
       title: title,
@@ -260,22 +278,20 @@ class TrackSelectorDialog {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            for (final (i, option) in options.indexed) ...[
-              if (i == dividerBefore)
-                Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 24),
-                  child: Divider(
-                    height: 1,
-                    color: Colors.white.withValues(alpha: 0.08),
-                  ),
-                ),
+            for (final i in [
+              ?firstRow,
+              for (var i = 0; i < options.length; i++)
+                if (i != firstRow) i,
+            ]) ...[
+              if (i == dividerBefore && i != firstRow) line,
               _TrackRow(
-                option: option,
+                option: options[i],
                 isSelected: selectedIndex == i,
                 autofocus:
                     selectedIndex == i || (selectedIndex == null && i == 0),
                 onTap: () => Navigator.pop(dialogCtx, i),
               ),
+              if (i == firstRow && options.length > 1) line,
             ],
             ?footer,
           ],
@@ -312,7 +328,9 @@ class _TrackRowState extends State<_TrackRow> {
   @override
   void initState() {
     super.initState();
-    _focusNode.addListener(() => setState(() => _isFocused = _focusNode.hasFocus));
+    _focusNode.addListener(
+      () => setState(() => _isFocused = _focusNode.hasFocus),
+    );
     if (widget.autofocus) {
       // On TV a navigator observer focuses a new route's first focusable
       // after autofocus resolves, so the selected row takes it back here.
@@ -334,11 +352,11 @@ class _TrackRowState extends State<_TrackRow> {
   Widget build(BuildContext context) {
     final focusColor = Color(_prefs.get(UserPreferences.focusColor).colorValue);
     final labelColor = widget.dimmed
-      ? Colors.white.withValues(alpha: 0.5)
-      : Colors.white.withValues(alpha: _isFocused ? 0.95 : 0.8);
+        ? Colors.white.withValues(alpha: 0.5)
+        : Colors.white.withValues(alpha: _isFocused ? 0.95 : 0.8);
     final subtitleColor = widget.dimmed
-      ? Colors.white.withValues(alpha: 0.35)
-      : Colors.white.withValues(alpha: _isFocused ? 0.72 : 0.6);
+        ? Colors.white.withValues(alpha: 0.35)
+        : Colors.white.withValues(alpha: _isFocused ? 0.72 : 0.6);
 
     return Focus(
       focusNode: _focusNode,
@@ -371,13 +389,21 @@ class _TrackRowState extends State<_TrackRow> {
               else if (widget.isSelected)
                 Padding(
                   padding: const EdgeInsetsDirectional.only(end: 12),
-                  child: Icon(Icons.check_circle, color: AppColorScheme.accent, size: 20),
+                  child: Icon(
+                    Icons.check_circle,
+                    color: AppColorScheme.accent,
+                    size: 20,
+                  ),
                 )
               // Cancel closes the list and isn't one of its choices.
               else if (!widget.dimmed || !AppScope.current.ownInterface)
                 const Padding(
                   padding: EdgeInsetsDirectional.only(end: 12),
-                  child: Icon(Icons.radio_button_unchecked, color: Colors.white38, size: 20),
+                  child: Icon(
+                    Icons.radio_button_unchecked,
+                    color: Colors.white38,
+                    size: 20,
+                  ),
                 ),
               Expanded(
                 child: Column(
@@ -393,10 +419,9 @@ class _TrackRowState extends State<_TrackRow> {
                         widget.option.label,
                         style: TextStyle(fontSize: 16, color: labelColor),
                         maxLines: widget.option.labelMaxLines,
-                        overflow:
-                            widget.option.labelMaxLines == 1
-                                ? TextOverflow.ellipsis
-                                : null,
+                        overflow: widget.option.labelMaxLines == 1
+                            ? TextOverflow.ellipsis
+                            : null,
                       ),
                     if (widget.option.subtitle != null)
                       (widget.option.scrollSubtitle
@@ -423,10 +448,12 @@ class _TrackRowState extends State<_TrackRow> {
                           spacing: 6,
                           runSpacing: 6,
                           children: widget.option.badges
-                              .map((badge) => _OptionBadge(
-                                    label: badge,
-                                    dimmed: widget.dimmed,
-                                  ))
+                              .map(
+                                (badge) => _OptionBadge(
+                                  label: badge,
+                                  dimmed: widget.dimmed,
+                                ),
+                              )
                               .toList(growable: false),
                         ),
                       ),

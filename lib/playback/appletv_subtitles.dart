@@ -1,4 +1,5 @@
 import 'package:playback_core/playback_core.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../l10n/app_localizations.dart';
 import '../preference/user_preferences.dart';
@@ -63,6 +64,13 @@ Map<String, dynamic> appleTvSubtitleMetadata({
     'reset': l10n.reset,
     'defaultLabel': l10n.defaultLabel,
     'delayLabel': l10n.subtitleDelay,
+    'ownLook': AppScope.current.ownInterface,
+    'offsetRow': l10n.subtitleOffsetRow,
+    'offsetTitle': l10n.subtitleOffsetTitle,
+    'offsetNote': l10n.subtitleOffsetNoteRemote,
+    // The player puts the number in, which changes with every step.
+    'offsetSeconds': l10n.subtitleOffsetSeconds('{value}'),
+    'offsetStep': l10n.subtitleOffsetStep('{value}'),
     'audioDelayLabel': l10n.audioDelay,
     'sizeLabel': l10n.subtitleSize,
     'positionLabel': l10n.verticalOffset,

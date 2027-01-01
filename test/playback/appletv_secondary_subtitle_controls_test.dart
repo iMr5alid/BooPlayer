@@ -50,6 +50,8 @@ void main() {
     expect(metadata['primaryStoredVerticalOffset'], 0.50);
     expect(metadata['primaryOffsetMax'], 0.36);
     expect(metadata['primaryOffsetStep'], 0.02);
+    expect(metadata['offsetSeconds'], '{value} s');
+    expect(metadata['offsetStep'], '{value} ms');
     expect(metadata['secondaryOffsetMin'], 0.0);
     expect(metadata['secondaryOffsetMax'], 0.06);
     expect(metadata['secondaryOffsetStep'], 0.02);

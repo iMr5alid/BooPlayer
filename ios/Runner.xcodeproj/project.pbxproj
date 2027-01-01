@@ -27,6 +27,7 @@
 		38309433A5B9EC8501A2A40F /* EpisodeBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE2668020730B6FAE7A05244 /* EpisodeBrowser.swift */; };
 		D05E1A0700000000000000B1 /* PlayerPanelModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D05E1A0800000000000000B2 /* PlayerPanelModels.swift */; };
 		D05E1A0900000000000000B1 /* NextUpCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D05E1A0A00000000000000B2 /* NextUpCard.swift */; };
+		5B0FF5E700000000000000B1 /* SubtitleOffsetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B0FF5E700000000000000B2 /* SubtitleOffsetViewController.swift */; };
 		D05E1A0500000000000000B1 /* PlaybackStatsOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = D05E1A0600000000000000B2 /* PlaybackStatsOverlay.swift */; };
 		D05E1A0300000000000000B1 /* PlayerShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = D05E1A0400000000000000B2 /* PlayerShared.swift */; };
 		57A7C9A300000000000000C3 /* WatchPartyOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57A7C9A400000000000000C4 /* WatchPartyOverlay.swift */; };
@@ -161,6 +162,7 @@
 		BE2668020730B6FAE7A05244 /* EpisodeBrowser.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EpisodeBrowser.swift; path = ../../../tvos/Runner/Playback/EpisodeBrowser.swift; sourceTree = "<group>"; };
 		D05E1A0800000000000000B2 /* PlayerPanelModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PlayerPanelModels.swift; path = ../../../tvos/Runner/Playback/PlayerPanelModels.swift; sourceTree = "<group>"; };
 		D05E1A0A00000000000000B2 /* NextUpCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NextUpCard.swift; path = ../../../tvos/Runner/Playback/NextUpCard.swift; sourceTree = "<group>"; };
+		5B0FF5E700000000000000B2 /* SubtitleOffsetViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SubtitleOffsetViewController.swift; path = ../../../tvos/Runner/Playback/SubtitleOffsetViewController.swift; sourceTree = "<group>"; };
 		D05E1A0600000000000000B2 /* PlaybackStatsOverlay.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PlaybackStatsOverlay.swift; path = ../../../tvos/Runner/Playback/PlaybackStatsOverlay.swift; sourceTree = "<group>"; };
 		D05E1A0400000000000000B2 /* PlayerShared.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PlayerShared.swift; path = ../../../tvos/Runner/Playback/PlayerShared.swift; sourceTree = "<group>"; };
 		57A7C9A400000000000000C4 /* WatchPartyOverlay.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WatchPartyOverlay.swift; path = ../../../tvos/Runner/Playback/WatchPartyOverlay.swift; sourceTree = "<group>"; };
@@ -249,6 +251,7 @@
 				BE2668020730B6FAE7A05244 /* EpisodeBrowser.swift */,
 				D05E1A0800000000000000B2 /* PlayerPanelModels.swift */,
 				D05E1A0A00000000000000B2 /* NextUpCard.swift */,
+				5B0FF5E700000000000000B2 /* SubtitleOffsetViewController.swift */,
 				D05E1A0600000000000000B2 /* PlaybackStatsOverlay.swift */,
 				D05E1A0400000000000000B2 /* PlayerShared.swift */,
 				57A7C9A400000000000000C4 /* WatchPartyOverlay.swift */,
@@ -649,6 +652,7 @@
 				38309433A5B9EC8501A2A40F /* EpisodeBrowser.swift in Sources */,
 				D05E1A0700000000000000B1 /* PlayerPanelModels.swift in Sources */,
 				D05E1A0900000000000000B1 /* NextUpCard.swift in Sources */,
+				5B0FF5E700000000000000B1 /* SubtitleOffsetViewController.swift in Sources */,
 				D05E1A0500000000000000B1 /* PlaybackStatsOverlay.swift in Sources */,
 				D05E1A0300000000000000B1 /* PlayerShared.swift in Sources */,
 				57A7C9A300000000000000C3 /* WatchPartyOverlay.swift in Sources */,

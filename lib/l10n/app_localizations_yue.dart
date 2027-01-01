@@ -20341,6 +20341,30 @@ class AppLocalizationsYue extends AppLocalizations {
   @override
   String get subtitleOnItsWay =>
       'Subtitle downloaded. It will show in a moment';
+
+  @override
+  String get subtitleOffsetRow => 'Subtitle Timing';
+
+  @override
+  String get subtitleOffsetTitle => 'Adjust Subtitle Timing';
+
+  @override
+  String get subtitleOffsetNote =>
+      'Negative values show the subtitles earlier. Touch and hold the number to reset it.';
+
+  @override
+  String get subtitleOffsetNoteRemote =>
+      'Negative values show the subtitles earlier. Hold the middle button to reset.';
+
+  @override
+  String subtitleOffsetSeconds(String value) {
+    return '$value s';
+  }
+
+  @override
+  String subtitleOffsetStep(String value) {
+    return '$value ms';
+  }
 }
 
 /// The translations for Yue Chinese Cantonese, as used in China (`yue_CN`).

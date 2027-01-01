@@ -32,6 +32,7 @@ final class NativeApplePlayerViewController: UIViewController {
     private var osdDismissed = false
     private var osdShown = false
     private weak var delayPanel: SubtitleDelayPanelViewController?
+    private weak var offsetPage: SubtitleOffsetViewController?
     private var audioDelayTimer: Timer?
     private var subtitlesRaised = false
 
@@ -3033,6 +3034,13 @@ final class NativeApplePlayerViewController: UIViewController {
                 [weak self] _ in self?.presentSubtitleMenu(secondary: true)
             })
         } else {
+            // In the app's own look it comes first, since it's the one that's
+            // reached for while watching.
+            if showControls, subtitleMenu.ownLook {
+                sheet.addAction(makePlayerAction(title: subtitleText("offsetRow") + "…", style: .default) {
+                    [weak self] _ in self?.presentSubtitleDelayPanel(secondary: secondary)
+                })
+            }
             let offTitle = ticked(subtitleText("off"), !tracks.contains(where: \.selected))
             sheet.addAction(makePlayerAction(title: offTitle, style: .default) { [weak self] _ in
                 self?.selectSubtitle(-1, secondary: secondary)
@@ -3044,9 +3052,11 @@ final class NativeApplePlayerViewController: UIViewController {
             }
         }
         if showControls {
-            sheet.addAction(makePlayerAction(title: subtitleText("delayLabel") + "…", style: .default) {
-                [weak self] _ in self?.presentSubtitleDelayPanel(secondary: secondary)
-            })
+            if !subtitleMenu.ownLook {
+                sheet.addAction(makePlayerAction(title: subtitleText("delayLabel") + "…", style: .default) {
+                    [weak self] _ in self?.presentSubtitleDelayPanel(secondary: secondary)
+                })
+            }
             for field in subtitleMenu.appearanceFields(secondary: secondary) {
                 sheet.addAction(makePlayerAction(title: subtitleMenu.title(of: field) + "…", style: .default) {
                     [weak self] _ in self?.presentSubtitleAppearanceMenu(field: field)
@@ -3086,6 +3096,22 @@ final class NativeApplePlayerViewController: UIViewController {
     /// The delay sits at the top, clear of the subtitles it moves, and the
     /// controls step aside until it closes.
     private func presentSubtitleDelayPanel(secondary: Bool) {
+        if subtitleMenu.ownLook {
+            let page = SubtitleOffsetViewController(
+                words: .init(
+                    title: subtitleText("offsetTitle"), note: subtitleText("offsetNote"),
+                    seconds: subtitleText("offsetSeconds"), step: subtitleText("offsetStep")),
+                delay: secondary ? player.secondaryDelayAdjustment : player.subtitleOverlay.delaySeconds,
+                accent: themeAccent,
+                applyDelay: { [weak self] seconds in
+                    self?.applySubtitleDelay(seconds, secondary: secondary) ?? seconds
+                })
+            page.onClosed = { [weak self] in self?.showOsd() }
+            offsetPage = page
+            hideOsd()
+            presentPanel(page)
+            return
+        }
         let panel = SubtitleDelayPanelViewController(
             secondary: secondary,
             label: subtitleText(secondary ? "secondaryDelayLabel" : "delayLabel"),
@@ -3658,6 +3684,7 @@ final class NativeApplePlayerViewController: UIViewController {
         #endif
         let shouldShow = loading ||
             !cinemaSkipActive && !osdDismissed && !nextUpVisible && delayPanel == nil
+            && offsetPage == nil
             && ((isPaused() && pauseOverview == nil) || scrub.shownMs != nil
                 || presentedViewController is GlassMenuViewController
                 // It can't reach a control that isn't showing.

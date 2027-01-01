@@ -21544,4 +21544,28 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get subtitleOnItsWay => 'تم تنزيل الترجمة، وستظهر بعد لحظات';
+
+  @override
+  String get subtitleOffsetRow => 'توقيت الترجمة';
+
+  @override
+  String get subtitleOffsetTitle => 'ضبط توقيت الترجمة';
+
+  @override
+  String get subtitleOffsetNote =>
+      'القيم السالبة تعرض الترجمة أبكر. اضغط مطولًا على الرقم لإرجاعه إلى الصفر.';
+
+  @override
+  String get subtitleOffsetNoteRemote =>
+      'القيم السالبة تعرض الترجمة أبكر. اضغط مطولًا على الزر الأوسط لإرجاعها إلى الصفر.';
+
+  @override
+  String subtitleOffsetSeconds(String value) {
+    return '$value ث';
+  }
+
+  @override
+  String subtitleOffsetStep(String value) {
+    return '$value م.ث';
+  }
 }

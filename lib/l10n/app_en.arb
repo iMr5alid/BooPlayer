@@ -22133,5 +22133,39 @@
     "subtitleOnItsWay": "Subtitle downloaded. It will show in a moment",
     "@subtitleOnItsWay": {
         "description": "Shown when a subtitle was downloaded but the server has yet to list it"
+    },
+    "subtitleOffsetRow": "Subtitle Timing",
+    "@subtitleOffsetRow": {
+        "description": "A row in the player's list of subtitles. It opens the page that shows the subtitles earlier or later."
+    },
+    "subtitleOffsetTitle": "Adjust Subtitle Timing",
+    "@subtitleOffsetTitle": {
+        "description": "The title of the page over a playing video that shows the subtitles earlier or later."
+    },
+    "subtitleOffsetNote": "Negative values show the subtitles earlier. Touch and hold the number to reset it.",
+    "@subtitleOffsetNote": {
+        "description": "Under the title of the subtitle timing page, on a touch screen."
+    },
+    "subtitleOffsetNoteRemote": "Negative values show the subtitles earlier. Hold the middle button to reset.",
+    "@subtitleOffsetNoteRemote": {
+        "description": "Under the title of the subtitle timing page, with a television remote."
+    },
+    "subtitleOffsetSeconds": "{value} s",
+    "@subtitleOffsetSeconds": {
+        "description": "How much earlier or later the subtitles are, in seconds.",
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
+    "subtitleOffsetStep": "{value} ms",
+    "@subtitleOffsetStep": {
+        "description": "One step of the subtitle timing, in thousandths of a second.",
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
     }
 }

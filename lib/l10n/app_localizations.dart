@@ -36412,6 +36412,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Subtitle downloaded. It will show in a moment'**
   String get subtitleOnItsWay;
+
+  /// A row in the player's list of subtitles. It opens the page that shows the subtitles earlier or later.
+  ///
+  /// In en, this message translates to:
+  /// **'Subtitle Timing'**
+  String get subtitleOffsetRow;
+
+  /// The title of the page over a playing video that shows the subtitles earlier or later.
+  ///
+  /// In en, this message translates to:
+  /// **'Adjust Subtitle Timing'**
+  String get subtitleOffsetTitle;
+
+  /// Under the title of the subtitle timing page, on a touch screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Negative values show the subtitles earlier. Touch and hold the number to reset it.'**
+  String get subtitleOffsetNote;
+
+  /// Under the title of the subtitle timing page, with a television remote.
+  ///
+  /// In en, this message translates to:
+  /// **'Negative values show the subtitles earlier. Hold the middle button to reset.'**
+  String get subtitleOffsetNoteRemote;
+
+  /// How much earlier or later the subtitles are, in seconds.
+  ///
+  /// In en, this message translates to:
+  /// **'{value} s'**
+  String subtitleOffsetSeconds(String value);
+
+  /// One step of the subtitle timing, in thousandths of a second.
+  ///
+  /// In en, this message translates to:
+  /// **'{value} ms'**
+  String subtitleOffsetStep(String value);
 }
 
 class _AppLocalizationsDelegate
