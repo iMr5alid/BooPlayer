@@ -55,14 +55,10 @@ jobs:
       - name: Select Xcode 27.2
         run: sudo xcode-select -s /Applications/Xcode_27.2.app/Contents/Developer
       - run: flutter pub get
-      # The first start of a simulator takes minutes, so it goes on beside the
-      # build.
-      - name: Start the simulators
-        run: |
-          for DEVICE in "iPhone 18 Pro" "iPad Pro 11-inch (M5)"; do
-            xcrun simctl boot "$DEVICE" || true
-          done
-      - run: flutter build ios --simulator --debug
+      # Flutter gives Xcode a minute to list the build settings, which it can
+      # miss on a machine that's still busy. So the simulators start only after
+      # the build, and the build gets a second go with everything fetched.
+      - run: flutter build ios --simulator --debug || flutter build ios --simulator --debug
       - name: Take pictures
         timeout-minutes: 20
         run: |
