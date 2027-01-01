@@ -201,13 +201,12 @@ html[dir="ltr"] .numbered.opens[data-open] .side { left: auto; right: calc(var(-
 .card.numbered.opens[data-open] { width: calc((var(--w) * var(--k, 1) * (1 + var(--room)) + var(--more)) * 1px); }
 .opens::after, .numbered.opens .side::after { z-index: 3; }
 .card.opens[data-open]:focus { transform: none; }
-.opens[data-open]::after, .numbered.opens[data-open] .side::after { animation: in .3s .14s both; }
-.card.poster.opens[data-open]::after { padding-top: 0; height: calc(var(--w) * var(--k, 1) * 1.5px); }
-.card.wide.opens[data-open]::after { padding-top: 0; height: calc(var(--w) * var(--k, 1) * .5625px); }
-.numbered.opens[data-open] .side::after { right: 0; left: calc(var(--more) * -1px); padding-top: 0; height: calc(var(--w) * var(--k, 1) * 1.5px); }
-html[dir="ltr"] .numbered.opens[data-open] .side::after { left: 0; right: calc(var(--more) * -1px); }
-.about-it { display: none; position: absolute; top: 0; right: calc(var(--w) * var(--k, 1) * (1 + var(--room, 0)) * 1px - 30px); width: calc((var(--more) + 30) * 1px); height: calc(var(--w) * var(--k, 1) * 1.5px); border-radius: 16px; overflow: hidden; background: #171009; -webkit-transform-origin: 100% 50%; transform-origin: 100% 50%; }
-html[dir="ltr"] .about-it { right: auto; left: calc(var(--w) * var(--k, 1) * (1 + var(--room, 0)) * 1px - 30px); -webkit-transform-origin: 0 50%; transform-origin: 0 50%; }
+/* Open, it stands out by itself, so the gold line around it goes. */
+.opens[data-open]::after, .numbered.opens[data-open] .side::after { display: none; }
+.about-it { display: none; position: absolute; top: 0; right: calc(var(--w) * var(--k, 1) * (1 + var(--room, 0)) * 1px - 30px); width: calc((var(--more) + 30) * 1px); height: calc(var(--w) * var(--k, 1) * 1.5px); border-radius: 16px 0 0 16px; overflow: hidden; background: #171009; -webkit-transform-origin: 100% 50%; transform-origin: 100% 50%; }
+.big .about-it { border-radius: 34px 0 0 34px; }
+html[dir="ltr"] .big .about-it { border-radius: 0 34px 34px 0; }
+html[dir="ltr"] .about-it { border-radius: 0 16px 16px 0; right: auto; left: calc(var(--w) * var(--k, 1) * (1 + var(--room, 0)) * 1px - 30px); -webkit-transform-origin: 0 50%; transform-origin: 0 50%; }
 .wide .about-it { height: calc(var(--w) * var(--k, 1) * .5625px); }
 [data-open] > .about-it, [data-closing] > .about-it { display: block; }
 [data-open] > .about-it { animation: unfold .44s cubic-bezier(.2, .7, .2, 1) both; }
@@ -240,7 +239,7 @@ html[dir="ltr"] .telling-it .logo { object-position: left center; }
 .big .telling-it { padding: 28px 34px 26px; }
 .big .telling-it .logo { max-height: 70px; }
 /* Large wide cards, and a genre over two rows */
-.card.big .art, .card.big .over, .card.big .about-it, .card.big::after { border-radius: 34px; }
+.card.big .art, .card.big .over, .card.big::after { border-radius: 34px; }
 .card.big:focus { transform: scale(1.03); }
 .card.big .over .logo { right: 34px; bottom: 30px; max-width: 330px; max-height: 128px; object-position: right bottom; }
 html[dir="ltr"] .card.big .over .logo { right: auto; left: 34px; object-position: left bottom; }
