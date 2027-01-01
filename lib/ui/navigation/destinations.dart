@@ -36,6 +36,9 @@ class Destinations {
   static const startup = '/';
   static const serverSelect = '/server-select';
   static const embyConnect = '/emby-connect';
+
+  /// Where a testers' build takes its code.
+  static const trial = '/trial';
   static const plexSignIn = '/plex-sign-in';
   static const webDiagnostics = '/_diag';
 
@@ -486,6 +489,7 @@ class Destinations {
   static bool isSignedOutRoute(String path) =>
       path == startup ||
       path == serverSelect ||
+      path == trial ||
       path == server ||
       path == login;
 

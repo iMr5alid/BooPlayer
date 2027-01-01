@@ -20,6 +20,7 @@ import 'app.dart';
 import 'booplayer/arabic_art.dart';
 import 'booplayer/artwork_choices.dart';
 import 'booplayer/home_layout.dart';
+import 'booplayer/trial.dart';
 import 'booplayer/work_titles.dart';
 import 'booplayer/brand_font.dart';
 import 'data/models/aggregated_item.dart';
@@ -75,6 +76,7 @@ import 'util/http_overrides_stub.dart'
 import 'util/game_core_licenses.dart';
 import 'util/device_performance.dart';
 import 'ui/navigation/app_router.dart';
+import 'ui/navigation/destinations.dart';
 import 'ui/screensaver/screensaver_controller.dart';
 import 'ui/widgets/reader/epub_js_view.dart';
 import 'util/device_hinge.dart';
@@ -1041,6 +1043,9 @@ void main() async {
   });
 
   await BrandFont.load();
+  await Trial.start();
+  // Closes what's open when the last day passes meanwhile.
+  Trial.current.addListener(() => appRouter.go(Destinations.trial));
   await ArtworkChoices.instance.load();
   await HomeLayout.instance.load();
   if (AppScope.current.ownInterface) {

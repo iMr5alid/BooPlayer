@@ -21568,4 +21568,29 @@ class AppLocalizationsAr extends AppLocalizations {
   String subtitleOffsetStep(String value) {
     return '$value م.ث';
   }
+
+  @override
+  String get trialCodeTitle => 'رمز التجربة';
+
+  @override
+  String get trialCodeText => 'اكتب الرمز اللي وصلك، ويفتح لك التطبيق على طول.';
+
+  @override
+  String get trialCodeLabel => 'الرمز';
+
+  @override
+  String get trialEnter => 'دخول';
+
+  @override
+  String get trialWrongCode =>
+      'الرمز غير صحيح أو انتهى. تأكد منه وجرّب مرة ثانية.';
+
+  @override
+  String get trialNoAnswer => 'المكتبة ما ترد الحين. جرّب بعد شوي.';
+
+  @override
+  String get trialEndedTitle => 'انتهت مدة التجربة';
+
+  @override
+  String get trialEndedText => 'شكرًا لأنك جرّبت التطبيق.';
 }

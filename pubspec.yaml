@@ -309,6 +309,9 @@ flutter:
     # Bundled so AppBeta can read the beta flag back at runtime, which keeps
     # pubspec the one place the beta number is written.
     - pubspec.yaml
+    # Empty here. scripts/make_trial.py writes a testers' server and last day in
+    # a built file.
+    - assets/trial.json
     - assets/images/
     - assets/icons/
     - assets/icons/ratings/

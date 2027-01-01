@@ -5,6 +5,7 @@ import { setSettings } from "../store";
 import { focusIn, KEY, useKeys, useScope } from "../ui/focus";
 import { Avatar, Button, Spinner } from "../ui/parts";
 import { platformBack } from "../hopper/platform/back";
+import { cleanCode, TRIAL_SERVER } from "../trial";
 import { t } from "../words";
 
 type Step = { name: "how" } | { name: "code" } | { name: "connect" } | { name: "address" } | { name: "servers"; user: ConnectUser; servers: ConnectServer[] };
@@ -55,6 +56,44 @@ export function Login({ onDone }: { onDone: (session: Session) => void }) {
   );
 }
 
+/** A testers' build has one way in: the code they were given, which is an account on their server. */
+export function TrialLogin({ onDone }: { onDone: (session: Session) => void }) {
+  const [busy, setBusy] = useState(false), [wrong, setWrong] = useState<string | null>(null);
+  const root = useRef<HTMLDivElement>(null);
+  useScope(root);
+  useEffect(() => { if (!busy) focusIn(root.current); }, [busy]);
+  useKeys(key => { if (key !== KEY.back) return; platformBack(); return true; });
+  const enter = (typed: string) => {
+    const code = cleanCode(typed);
+    if (!code) return;
+    setBusy(true); setWrong(null);
+    signInAt(TRIAL_SERVER, code, code).then(onDone, error => {
+      setWrong(error instanceof SignInError && error.reason === "password" ? t.wrongTrialCode : t.trialNoAnswer);
+      setBusy(false);
+    });
+  };
+  return (
+    <div className="login" ref={root} data-scope="">
+      <img className="sign" src="./boa.png" alt="Boa" />
+      <Form title={t.trialCode} busy={busy} fields={[["code", t.trialCodeHelp, "text"]]} onSend={values => enter(values.code)} send={t.enter} />
+      {busy && <Spinner />}
+      {wrong && <p className="wrong" role="alert">{wrong}</p>}
+    </div>
+  );
+}
+
+export function TrialOver() {
+  const root = useRef<HTMLDivElement>(null);
+  useScope(root);
+  useKeys(key => { if (key !== KEY.back) return; platformBack(); return true; });
+  return (
+    <div className="login" ref={root} data-scope="">
+      <img className="sign" src="./boa.png" alt="Boa" />
+      <div className="ways"><h1>{t.trialOver}</h1><p className="soft">{t.trialThanks}</p></div>
+    </div>
+  );
+}
+
 /** A code to enter on a phone, which is easier than writing a password with a remote. */
 function Code({ onUser, onWrong, busy }: { onUser: (user: ConnectUser) => void; onWrong: (words: string) => void; busy: boolean }) {
   const [pin, setPin] = useState<string | null>(null), latest = useRef(onUser), [round, setRound] = useState(0);
@@ -88,7 +127,7 @@ function Code({ onUser, onWrong, busy }: { onUser: (user: ConnectUser) => void; 
 
 type Field = [name: string, label: string, type: string];
 
-function Form({ title, fields, onSend, busy }: { title: string; fields: Field[]; onSend: (values: Record<string, string>) => void; busy: boolean }) {
+function Form({ title, fields, onSend, busy, send: word = t.signIn }: { title: string; fields: Field[]; onSend: (values: Record<string, string>) => void; busy: boolean; send?: string }) {
   const [values, setValues] = useState<Record<string, string>>(() => Object.fromEntries(fields.map(([name]) => [name, ""])));
   const ref = useRef<HTMLFormElement>(null);
   const send = (event?: FormEvent) => { event?.preventDefault(); if (!busy && fields.every(([name, , type]) => type === "password" || values[name].trim())) onSend(values); };
@@ -110,7 +149,7 @@ function Form({ title, fields, onSend, busy }: { title: string; fields: Field[];
             autoComplete="off" autoCapitalize="none" spellCheck={false} value={values[name]} onChange={event => setValues(old => ({ ...old, [name]: event.target.value }))} />
         </label>
       ))}
-      <div data-row=""><Button main disabled={busy} onPress={() => send()}>{t.signIn}</Button></div>
+      <div data-row=""><Button main disabled={busy} onPress={() => send()}>{word}</Button></div>
     </form>
   );
 }

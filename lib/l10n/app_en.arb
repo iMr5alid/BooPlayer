@@ -22167,5 +22167,13 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "trialCodeTitle": "Test code",
+    "trialCodeText": "Enter the code you were given, and the app opens right away.",
+    "trialCodeLabel": "Code",
+    "trialEnter": "Enter",
+    "trialWrongCode": "That code is wrong or has expired. Check it and try again.",
+    "trialNoAnswer": "The library isn't answering. Try again in a little while.",
+    "trialEndedTitle": "The trial is over",
+    "trialEndedText": "Thank you for trying the app."
 }

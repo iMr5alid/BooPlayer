@@ -15,3 +15,7 @@ run `npx ares-install release/*.ipk -d <name>`.
 
 How a film is played is decided in `src/player/profile.ts` and `plan.ts`: as it is, then with the picture
 untouched in another wrapping, and a converted picture last. `NOTICE.md` lists the work of others in here.
+
+## A build for testers
+
+`VITE_TRIAL_SERVER=https://… VITE_TRIAL_ENDS=2027-02-01 npm run build` makes one that opens that server alone, with a code that is the name and the password of an account on it, and closes on that day.

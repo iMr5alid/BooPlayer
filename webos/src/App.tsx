@@ -10,7 +10,7 @@ import { listen } from "./messages";
 import { Player } from "./player/Player";
 import { ExplorePage, LibrariesPage, LibraryPage, ListPage, PersonPage, SearchPage, TilePage } from "./screens/lists";
 import { Home } from "./screens/Home";
-import { Login, Welcome } from "./screens/Login";
+import { Login, TrialLogin, TrialOver, Welcome } from "./screens/Login";
 import { MePage, SettingsPage } from "./screens/Settings";
 import { TitlePage } from "./screens/Title";
 import { forgetViewer, patched, setSaved, setWatched, useSettings } from "./store";
@@ -18,6 +18,7 @@ import { focusIn, focused, focusOn, KEY, useKeys, useScope } from "./ui/focus";
 import { Avatar, share, Toast } from "./ui/parts";
 import { Icon, type IconName } from "./ui/Icon";
 import { choose, SheetHost, sheetOpen, type Option } from "./ui/Sheet";
+import { askTheTime, onTrial, sameHost, TRIAL_SERVER, trialOver } from "./trial";
 import { t } from "./words";
 
 const TABS: [Tab, string, IconName, IconName][] = [
@@ -31,7 +32,18 @@ const TABS: [Tab, string, IconName, IconName][] = [
 const DEPTH = 8;
 
 export function Root() {
-  const [session, setSession] = useState<Session | null>(keptSession);
+  const [session, setSession] = useState<Session | null>(() => {
+    const kept = keptSession();
+    return kept && onTrial && !sameHost(kept.server, TRIAL_SERVER) ? null : kept;
+  });
+  const [over, setOver] = useState(trialOver), server = session?.server;
+  useEffect(() => {
+    if (!onTrial || !server) return;
+    const look = () => void askTheTime(server).then(() => setOver(trialOver()));
+    look();
+    const timer = window.setInterval(look, 600_000);
+    return () => window.clearInterval(timer);
+  }, [server]);
   const { greeted } = useSettings();
   const [words, setWords] = useState<string | null>(null), timer = useRef(0);
   const say = useCallback((said: string) => {
@@ -41,9 +53,11 @@ export function Root() {
   }, []);
   const leave = useCallback(() => { keepSession(null); forgetViewer(); setSession(null); }, []);
   useEffect(() => whenSignedOut(gone => { if (keptSession()?.token === gone.token) { leave(); say("انتهى تسجيل الدخول. ادخل من جديد."); } }), [leave, say]);
+  if (over) return <TrialOver />;
+  const Way = onTrial ? TrialLogin : Login;
   return (
     <>
-      {!session ? <Login onDone={done => { keepSession(done); setSession(done); }} />
+      {!session ? <Way onDone={done => { keepSession(done); setSession(done); }} />
         : !greeted ? <Welcome session={session} /> : <Signed key={session.token} session={session} say={say} onSignOut={leave} />}
       <SheetHost />
       <Toast words={words} />

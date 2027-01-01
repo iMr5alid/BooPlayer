@@ -22705,5 +22705,13 @@
                 "type": "String"
             }
         }
-    }
+    },
+    "trialCodeTitle": "رمز التجربة",
+    "trialCodeText": "اكتب الرمز اللي وصلك، ويفتح لك التطبيق على طول.",
+    "trialCodeLabel": "الرمز",
+    "trialEnter": "دخول",
+    "trialWrongCode": "الرمز غير صحيح أو انتهى. تأكد منه وجرّب مرة ثانية.",
+    "trialNoAnswer": "المكتبة ما ترد الحين. جرّب بعد شوي.",
+    "trialEndedTitle": "انتهت مدة التجربة",
+    "trialEndedText": "شكرًا لأنك جرّبت التطبيق."
 }

@@ -21402,4 +21402,31 @@ class AppLocalizationsMn extends AppLocalizations {
   String subtitleOffsetStep(String value) {
     return '$value ms';
   }
+
+  @override
+  String get trialCodeTitle => 'Test code';
+
+  @override
+  String get trialCodeText =>
+      'Enter the code you were given, and the app opens right away.';
+
+  @override
+  String get trialCodeLabel => 'Code';
+
+  @override
+  String get trialEnter => 'Enter';
+
+  @override
+  String get trialWrongCode =>
+      'That code is wrong or has expired. Check it and try again.';
+
+  @override
+  String get trialNoAnswer =>
+      'The library isn\'t answering. Try again in a little while.';
+
+  @override
+  String get trialEndedTitle => 'The trial is over';
+
+  @override
+  String get trialEndedText => 'Thank you for trying the app.';
 }

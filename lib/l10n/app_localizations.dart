@@ -36448,6 +36448,54 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{value} ms'**
   String subtitleOffsetStep(String value);
+
+  /// No description provided for @trialCodeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Test code'**
+  String get trialCodeTitle;
+
+  /// No description provided for @trialCodeText.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the code you were given, and the app opens right away.'**
+  String get trialCodeText;
+
+  /// No description provided for @trialCodeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Code'**
+  String get trialCodeLabel;
+
+  /// No description provided for @trialEnter.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter'**
+  String get trialEnter;
+
+  /// No description provided for @trialWrongCode.
+  ///
+  /// In en, this message translates to:
+  /// **'That code is wrong or has expired. Check it and try again.'**
+  String get trialWrongCode;
+
+  /// No description provided for @trialNoAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'The library isn\'t answering. Try again in a little while.'**
+  String get trialNoAnswer;
+
+  /// No description provided for @trialEndedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'The trial is over'**
+  String get trialEndedTitle;
+
+  /// No description provided for @trialEndedText.
+  ///
+  /// In en, this message translates to:
+  /// **'Thank you for trying the app.'**
+  String get trialEndedText;
 }
 
 class _AppLocalizationsDelegate

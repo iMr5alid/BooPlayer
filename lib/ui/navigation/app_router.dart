@@ -8,6 +8,7 @@ import 'package:server_core/server_core.dart' show AppScope, ServerType;
 import '../../auth/repositories/server_repository.dart';
 import '../../auth/repositories/session_repository.dart';
 import '../../auth/repositories/user_repository.dart';
+import '../../booplayer/trial.dart';
 import '../../data/models/aggregated_item.dart';
 import '../../data/services/connectivity_service.dart';
 import '../../data/services/plugin_sync_service.dart';
@@ -36,6 +37,7 @@ import '../screens/auth/login_screen.dart';
 import '../screens/auth/server_screen.dart';
 import '../screens/auth/server_select_screen.dart';
 import '../screens/auth/startup_screen.dart';
+import '../screens/auth/trial_screen.dart';
 import '../screens/web_diagnostics_screen.dart';
 import '../screens/browse/all_genres_screen.dart';
 import '../screens/calendar/calendar_screen.dart';
@@ -104,11 +106,28 @@ const _authRoutes = {
   Destinations.startup,
   Destinations.serverSelect,
   Destinations.embyConnect,
+  Destinations.trial,
   Destinations.plexSignIn,
   Destinations.webDiagnostics,
   Destinations.server,
   Destinations.login,
 };
+
+/// Where a testers' build sends [path]: to its code page from every other way
+/// to sign in, from a library that isn't the testers', and once it has ended.
+@visibleForTesting
+String? trialRedirect(String path, {required String? activeServerId}) {
+  final trial = Trial.current;
+  if (!trial.isOn) return path == Destinations.trial ? Destinations.startup : null;
+  if (path == Destinations.trial) return null;
+  if (trial.hasEnded) return Destinations.trial;
+  // Opens what was open the last time, and comes here with what it found.
+  if (path == Destinations.startup) return null;
+  if (_authRoutes.contains(path)) return Destinations.trial;
+  return activeServerId == null || trial.opens(activeServerId)
+      ? null
+      : Destinations.trial;
+}
 
 /// Whether first-run setup still has something to ask about.
 ///
@@ -223,6 +242,13 @@ final appRouter = GoRouter(
   ],
   redirect: (context, state) {
     final path = state.uri.path;
+    final toTrial = trialRedirect(
+      path,
+      activeServerId: GetIt.instance.isRegistered<SessionRepository>()
+          ? GetIt.instance<SessionRepository>().activeServerId
+          : null,
+    );
+    if (toTrial != null) return toTrial;
     if (_authRoutes.contains(path)) return null;
     // The old Folders screen, for a bookmark or a link from an older app.
     if (path == '/folders') return Destinations.home;
@@ -293,6 +319,10 @@ final appRouter = GoRouter(
     GoRoute(
       path: Destinations.setup,
       builder: (context, state) => const SetupWizardScreen(),
+    ),
+    GoRoute(
+      path: Destinations.trial,
+      builder: (context, state) => const TrialScreen(),
     ),
     GoRoute(
       path: Destinations.embyConnect,

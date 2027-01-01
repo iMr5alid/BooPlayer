@@ -15,6 +15,7 @@ import '../../auth/repositories/session_repository.dart';
 import '../../auth/repositories/user_repository.dart';
 import '../../auth/services/silo_household.dart';
 import '../../auth/store/authentication_store.dart';
+import '../../booplayer/trial.dart';
 import '../../booplayer/viewer_profile.dart';
 import '../../data/services/avatar_pack_service.dart';
 import '../../data/services/media_server_client_factory.dart';
@@ -548,8 +549,9 @@ class _AccountDialogState extends State<_AccountDialog> {
           icon: Icons.face_outlined,
         ),
       // Phones add a user from the + at the end of the avatar row.
-      if (!compact) action(l10n.addUser, _addUser, icon: Icons.person),
-      if (!PlatformDetection.isWeb)
+      if (!compact && !Trial.current.isOn)
+        action(l10n.addUser, _addUser, icon: Icons.person),
+      if (!PlatformDetection.isWeb && !Trial.current.isOn)
         action(l10n.selectServer, _changeServer, icon: Icons.home),
       action(l10n.signOut, _signOutCurrent),
       // A lone Silo household is already all signed out by "Sign out".
@@ -712,7 +714,9 @@ class _AccountDialogState extends State<_AccountDialog> {
               entries: entries,
               selected: _selected,
               onSelected: (index) => setState(() => _selected = index),
-              onAdd: _busy || _pictureBusy ? null : _addUser,
+              onAdd: _busy || _pictureBusy || Trial.current.isOn
+                  ? null
+                  : _addUser,
               addLabel: l10n.addUser,
             ),
             if (selected != null) ...[
