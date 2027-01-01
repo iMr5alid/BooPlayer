@@ -195,6 +195,25 @@ void main() {
     expect(sources.asked, hasLength(2));
   });
 
+  // Emby says "no pictures" when it couldn't reach its sources, too.
+  test('an answer without any picture is not kept', () async {
+    draw(item('film-1'));
+    await settle();
+    draw(item('film-1'));
+    await settle();
+    expect(sources.asked, ['film-1']);
+
+    sources.posters['film-1'] = [('ar', 'late')];
+    art.reset();
+    await art.load();
+    art
+      ..serverOf = ((_) => sources)
+      ..on = true;
+    draw(item('film-1'));
+    await settle();
+    expect(draw(item('film-1')), contains('late.jpg'));
+  });
+
   test('a server that does not answer is left alone for a while', () async {
     sources.fails = true;
     for (var i = 0; i < 12; i++) {

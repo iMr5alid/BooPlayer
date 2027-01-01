@@ -20,13 +20,18 @@ class ArabicArt {
 
   static final instance = ArabicArt._();
 
-  static const _storageKey = 'boo_arabic_art_v1';
+  // The first one also kept titles whose sources didn't answer that day.
+  static const _storageKey = 'boo_arabic_art_v2';
 
   /// How many titles are asked about at once.
   static const _together = 3;
 
   /// How long to wait before asking again about a title without one.
   static const _retryAfter = Duration(days: 14);
+
+  /// The same for a title whose sources had no picture at all. The server says
+  /// that as well when it couldn't reach them, so it isn't taken at its word.
+  static const _retryNothing = Duration(hours: 1);
 
   /// How long a server that doesn't answer is left alone.
   static const _rest = Duration(minutes: 5);
@@ -61,6 +66,10 @@ class ArabicArt {
       type == ImageType.primary
       ? '$server/$itemId'
       : '$server/$itemId/${type.toServerString()}';
+
+  /// When a title's sources had no picture of any kind, by the same key. Not
+  /// kept, so the next start asks again.
+  final Map<String, int> _nothing = {};
 
   /// Which server a film or show is on, by its id. A picture is asked for by
   /// its id alone, which says nothing about what it's the picture of.
@@ -135,7 +144,12 @@ class ArabicArt {
   }
 
   void _want(String server, String itemId, ImageType type) {
-    if (serverOf == null || _asking.contains(_key(server, itemId, type))) {
+    final key = _key(server, itemId, type);
+    if (serverOf == null || _asking.contains(key)) return;
+    final nothing = _nothing[key];
+    if (nothing != null &&
+        DateTime.now().millisecondsSinceEpoch - nothing <
+            _retryNothing.inMilliseconds) {
       return;
     }
     final rest = _restUntil;
@@ -178,8 +192,14 @@ class ArabicArt {
           .firstOrNull
           ?.url;
       _failures = 0;
-      _found[key] = (url: url, at: DateTime.now().millisecondsSinceEpoch);
-      _saveSoon();
+      final now = DateTime.now().millisecondsSinceEpoch;
+      if (offers.isEmpty) {
+        _nothing[key] = now;
+      } else {
+        _nothing.remove(key);
+        _found[key] = (url: url, at: now);
+        _saveSoon();
+      }
       if (url != null) _tell();
     } catch (error) {
       debugPrint('[Arabic art] Could not be looked for: $error');
@@ -238,6 +258,7 @@ class ArabicArt {
     _restUntil = null;
     _failures = 0;
     _found = {};
+    _nothing.clear();
     _servers.clear();
     _drawn.clear();
     _waiting.clear();
