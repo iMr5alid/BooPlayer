@@ -14,6 +14,7 @@ import { alsoIn, episodeLabel, genreName, length, seasonName, seasonsIn, shortEp
 import { FIND, searchSubtitles } from "../player/search";
 import { preferredAudio, preferredSubtitle, streamName, subtitleStreams } from "../player/tracks";
 import { Page } from "./Page";
+import { HOUR } from "./ready";
 
 export const versionName = (source: MediaSource) => {
   const marks = marksOf(source).join(" · ");
@@ -30,29 +31,29 @@ function usePlayable(app: App, item: Item | undefined, round: number) {
     if (next.Items[0]) return (await app.library.withShows(next.Items))[0];
     const all = await app.emby.get<{ Items: Item[] }>(`/Shows/${item.SeriesId ?? item.Id}/Episodes`, { UserId: app.emby.session.userId, Limit: 1, Fields: "MediaSources,Overview" });
     return (await app.library.withShows(all.Items))[0] ?? null;
-  }, [item?.Id, round]).value;
+  }, [item?.Id, round], item && `playable.${item.Id}.${round}`).value;
 }
 
 export function TitlePage({ id, known }: { id: string; known?: Item }) {
   const app = useApp(), shown = useShown(), round = useRound(), settings = useSettings();
   const seen = useRef(round);
   if (shown) seen.current = round;
-  const { value: full, failed, again } = useLoaded(async () => (await app.library.withShows([await app.emby.item(id)]))[0], [id]);
+  const { value: full, failed, again } = useLoaded(async () => (await app.library.withShows([await app.emby.item(id)]))[0], [id], `title.${id}`);
   const item = useTitle(full ?? known, true);
   const playable = usePlayable(app, full, seen.current);
   const series = item?.Type === "Series" ? item.Id : undefined;
 
-  const seasons = useLoaded(async () => series ? (await app.emby.get<{ Items: Item[] }>(`/Shows/${series}/Seasons`, { UserId: app.emby.session.userId, Fields: "UserData" })).Items : [], [series]);
+  const seasons = useLoaded(async () => series ? (await app.emby.get<{ Items: Item[] }>(`/Shows/${series}/Seasons`, { UserId: app.emby.session.userId, Fields: "UserData" })).Items : [], [series], series && `seasons.${series}`);
   const [season, setSeason] = useState<string | null>(null);
   const openSeason = season ?? playable?.SeasonId ?? seasons.value?.find(one => one.IndexNumber !== 0)?.Id ?? seasons.value?.[0]?.Id;
-  const episodes = useLoaded(async () => series && openSeason ? (await app.emby.get<{ Items: Item[] }>(`/Shows/${series}/Episodes`, { UserId: app.emby.session.userId, SeasonId: openSeason, Fields: "Overview,PrimaryImageAspectRatio" })).Items : [], [series, openSeason]);
+  const episodes = useLoaded(async () => series && openSeason ? (await app.emby.get<{ Items: Item[] }>(`/Shows/${series}/Episodes`, { UserId: app.emby.session.userId, SeasonId: openSeason, Fields: "Overview,PrimaryImageAspectRatio" })).Items : [], [series, openSeason], series && openSeason && `episodes.${openSeason}`);
   // What each episode is about and who's in it, as TMDB tells it in the viewer's language.
   const number = item?.Type === "Episode" ? item.ParentIndexNumber : episodes.value?.[0]?.ParentIndexNumber, told = full?.show ?? (series ? full : undefined);
-  const parts = useLoaded(async () => told && number != null ? { number, of: await episodesOf(told, number) } : null, [told?.Id, number, settings.arabicTitles]).value;
-  const people = useLoaded(async () => full ? peopleOf(full.show ?? full) : null, [full?.Id, settings.arabicTitles]).value;
+  const parts = useLoaded(async () => told && number != null ? { number, of: await episodesOf(told, number) } : null, [told?.Id, number, settings.arabicTitles], told && number != null ? `parts.${told.Id}.${number}.${settings.arabicTitles}` : undefined, HOUR).value;
+  const people = useLoaded(async () => full ? peopleOf(full.show ?? full) : null, [full?.Id, settings.arabicTitles], full && `people.${full.Id}.${settings.arabicTitles}`, HOUR).value;
   const partOf = (one: Item) => parts?.number === one.ParentIndexNumber && one.IndexNumber != null ? parts?.of.get(one.IndexNumber) : undefined;
   const list = useMemo(() => (episodes.value ?? []).map(one => { const part = partOf(one); return { ...one, show: told, Name: part?.name || one.Name, Overview: part?.about || one.Overview }; }), [episodes.value, parts, told]); // eslint-disable-line react-hooks/exhaustive-deps
-  const similar = useLoaded(() => full ? app.library.similar(full.Type === "Episode" && full.SeriesId ? full.SeriesId : full.Id) : Promise.resolve([]), [full?.Id]);
+  const similar = useLoaded(() => full ? app.library.similar(full.Type === "Episode" && full.SeriesId ? full.SeriesId : full.Id) : Promise.resolve([]), [full?.Id], full && `similar.${full.Id}`, HOUR);
 
   const [sourceId, setSource] = useState<string>(), [audio, setAudio] = useState<number>(), [subtitle, setSubtitle] = useState<number>();
   // A file the server just got a subtitle for is the newer one.
@@ -64,7 +65,7 @@ export function TitlePage({ id, known }: { id: string; known?: Item }) {
   const words = useMemo(() => subtitleStreams(tracks), [tracks]);
   const sound = sounds.find(one => one.Index === audio) ?? preferredAudio(sounds, source?.DefaultAudioStreamIndex, settings);
   // The other qualities it's there in, in this library or another one.
-  const versions = useLoaded(async () => full ? { id: full.Id, all: await app.library.versions(full, full.MediaSources?.[0]?.Id) } : null, [full?.Id]).value;
+  const versions = useLoaded(async () => full ? { id: full.Id, all: await app.library.versions(full, full.MediaSources?.[0]?.Id) } : null, [full?.Id], full && `versions.${full.Id}`, HOUR).value;
   const others = versions?.id === id ? versions.all.filter(one => one.item.Id !== id || (one.sourceId != null && one.sourceId !== source?.Id)) : [];
   const goTo = (one: Version) => {
     if (one.item.Id !== id) return app.open({ name: "title", id: one.item.Id, item: one.item }, true);

@@ -9,6 +9,8 @@
  */
 import { useEffect, useRef, type RefObject } from "react";
 import { rtl } from "../language";
+import { getSettings } from "../store";
+import { watchGrowth } from "./smooth";
 
 export const KEY = { left: 37, up: 38, right: 39, down: 40, ok: 13, back: 461, play: 415, pause: 19, playPause: 10252, stop: 413, rewind: 412, forward: 417, red: 403, green: 404, yellow: 405, blue: 406, info: 457 } as const;
 
@@ -132,6 +134,9 @@ function down(node: HTMLElement, quick: boolean) {
  * poster. The stylesheet has both, under `data-grown` and `data-open`, so the page is laid out anew
  * once. What's on the screen is then put back where it was and let go from there, which only moves
  * and scales things: that's what a TV does smoothly.
+ *
+ * Not every TV, so the viewer can keep this to the numbered rows, `data-grow="top"`, or do without.
+ * A card that opens still makes its row large, as there's no room to read beside a small one.
  */
 const REST_MS = 170;
 let rushing = false, resting = 0, settling = 0;
@@ -139,14 +144,19 @@ let moving: HTMLElement[] = [];
 
 const openIn = (page: HTMLElement) => page.querySelector<HTMLElement>("[data-open]");
 const grownIn = (page: HTMLElement) => page.querySelector<HTMLElement>("[data-grown]");
-const changes = (node: HTMLElement, page: HTMLElement) => node.closest("[data-grow]") !== grownIn(page) || (openIn(page) ?? node) !== node;
+/** The row that's to be large with the remote on [node]. */
+const largeWith = (node: HTMLElement, open: HTMLElement | null) => {
+  const row = node.closest<HTMLElement>("[data-grow]"), { growing } = getSettings();
+  return row && (node === open || growing === "all" || growing === "top" && row.dataset.grow === "top") ? row : null;
+};
+const changes = (node: HTMLElement, page: HTMLElement) => largeWith(node, openIn(page)) !== grownIn(page) || (openIn(page) ?? node) !== node;
 
 /** How far something's starting side is from the starting side of [frame], on the screen. */
 const startOf = (box: DOMRect, frame: DOMRect) => rtl ? frame.right - box.right : box.left - frame.left;
 const widthIn = (card: HTMLElement) => card.querySelector<HTMLElement>(".art")?.offsetWidth || card.offsetWidth;
 
 function rearrange(node: HTMLElement, page: HTMLElement, quick: boolean, opening = false) {
-  const grown = grownIn(page), next = node.closest<HTMLElement>("[data-grow]"), open = openIn(page);
+  const grown = grownIn(page), open = openIn(page), next = largeWith(node, opening ? node : null);
   const rows = Array.from(page.querySelectorAll<HTMLElement>("[data-stop]"));
   const tops = rows.map(row => row.getBoundingClientRect().top);
   const tracks = Array.from(new Set([grown, next, node, open].map(one => one?.querySelector<HTMLElement>("[data-track]") ?? one?.closest<HTMLElement>("[data-track]")))).filter((one): one is HTMLElement => one != null).map(track => {
@@ -199,6 +209,7 @@ function rearrange(node: HTMLElement, page: HTMLElement, quick: boolean, opening
   aside();
   moving.push(...go.map(([one]) => one));
   settling = window.setTimeout(still, GROW_MS + 40);
+  if (grown !== next) watchGrowth(GROW_MS);
 }
 
 /** Lets go of what was moved, all of it being where it belongs. */

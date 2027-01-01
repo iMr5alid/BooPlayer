@@ -10,8 +10,11 @@ import { Button, Empty, Img, Marks, PosterCard, Rating, Row, Spinner, TileCard, 
 import { inLine } from "../language";
 import { becauseOf, genreName, length, t } from "../words";
 import { Page } from "./Page";
+import { HOUR, homeIsSettled } from "./ready";
 
 const TURN_MS = 9000;
+/** As many cards as a row has. */
+const ROW = 20;
 
 /** The title that fills the top of Home, and the others that take turns with it. */
 function Hero({ items, at, onTurn, still }: { items: Item[]; at: number; onTurn: (to: number) => void; still: boolean }) {
@@ -53,18 +56,24 @@ export function Home() {
   const freshRound = useRef(round);
   // What's being watched is read again after something was played, and only once Home is back.
   if (shown) freshRound.current = round;
-  const watching = useLoaded(() => library.watching(), [library, freshRound.current]);
-  const hero = useLoaded(() => library.hero(), [library]);
-  const added = useLoaded(() => library.added(), [library]);
+  const watching = useLoaded(() => library.watching(), [library, freshRound.current], "home.watching");
+  const hero = useLoaded(() => library.hero(), [library], "home.hero", HOUR);
+  // What fills the page goes out before the questions, which would hold it up on a slow server.
+  useState(() => { const first = hero.value?.find(item => item.BackdropImageTags?.length), src = first && backdrop(app.emby, first, 1920); if (src) new Image().src = src; });
+  const added = useLoaded(() => library.added(), [library], "home.added");
   // Read again with what's being watched: something new may have come in since.
-  const newMovies = useLoaded(() => library.newest("movies")(0), [library, freshRound.current]);
-  const newSeries = useLoaded(() => library.newest("series")(0), [library, freshRound.current]);
-  const forYou = useLoaded(() => library.forYou(), [library]);
-  const movies = useLoaded(() => library.top("movies"), [library]);
-  const series = useLoaded(() => library.top("series"), [library]);
-  const platforms = useLoaded(() => library.platforms(), [library]);
-  const genres = useLoaded(() => library.genres(), [library]);
-  const list = useLoaded(() => library.ask({ Filters: "IsFavorite", SortBy: "DateCreated,SortName", SortOrder: "Descending", Limit: 20 }), [library, freshRound.current]);
+  const newMovies = useLoaded(async () => (await library.newest("movies")(0)).slice(0, ROW), [library, freshRound.current], "home.newMovies");
+  const newSeries = useLoaded(async () => (await library.newest("series")(0)).slice(0, ROW), [library, freshRound.current], "home.newSeries");
+  const forYou = useLoaded(() => library.forYou(), [library], "home.forYou", HOUR);
+  const movies = useLoaded(() => library.top("movies"), [library], "home.topMovies", HOUR);
+  const series = useLoaded(() => library.top("series"), [library], "home.topSeries", HOUR);
+  const platforms = useLoaded(() => library.platforms(), [library], "home.platforms", HOUR);
+  const genres = useLoaded(() => library.genres(), [library], "home.genres", HOUR);
+  const list = useLoaded(() => library.ask({ Filters: "IsFavorite", SortBy: "DateCreated,SortName", SortOrder: "Descending", Limit: ROW }), [library, freshRound.current], "home.myList");
+  // The opening waits for all of it, and Explore is got ready once it's over.
+  const settled = [watching, hero, added, newMovies, newSeries, forYou, movies, series, platforms, genres, list].every(one => one.settled);
+  useEffect(() => { if (settled) return homeIsSettled(app); }, [app, settled]);
+
 
   // Something has to fill the top: what's new, where nothing that's trending is here.
   const top = hero.value?.length ? hero.value : hero.value || hero.failed ? (added.value ?? []).filter(item => item.BackdropImageTags?.length).slice(0, 6) : [];
@@ -80,7 +89,7 @@ export function Home() {
   }
   const newest = (kind: "movies" | "series", title: string, items: Item[] | undefined) => !!items?.length && (
     <Row grow title={title} onAll={() => app.open({ name: "list", title, load: library.newest(kind) })}>
-      {items.slice(0, 20).map(item => <PosterCard key={item.Id} item={item} onReached={onReached} />)}</Row>
+      {items.map(item => <PosterCard key={item.Id} item={item} onReached={onReached} />)}</Row>
   );
   return (
     <Page art={down ? art : null} onMoved={place => setDown(place > 10)} behind={
@@ -94,8 +103,8 @@ export function Home() {
       {!!forYou.value?.items.length && <Row grow title={t.forYou} note={t.everyDay}>
         {forYou.value.items.map(item => <WideCard key={item.Id} item={item} onReached={onReached} note={forYou.value!.because[item.Id] && becauseOf(forYou.value!.because[item.Id])} />)}</Row>}
       {newest("movies", t.newMovies, newMovies.value)}
-      {!!movies.value?.length && <Row grow title={t.topMovies}>{movies.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
-      {!!series.value?.length && <Row grow title={t.topSeries}>{series.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
+      {!!movies.value?.length && <Row grow="top" title={t.topMovies}>{movies.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
+      {!!series.value?.length && <Row grow="top" title={t.topSeries}>{series.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
       {newest("series", t.newSeries, newSeries.value)}
       {!!platforms.value?.length && <Row grow title={t.platforms}>{platforms.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}
       {!!list.value?.length && <Row grow title={t.myList}>{list.value.map(item => <PosterCard key={item.Id} item={item} onReached={onReached} />)}</Row>}

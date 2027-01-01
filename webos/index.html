@@ -70,7 +70,16 @@
       <u></u>
     </div>
     <div id="root"></div>
-    <script>addEventListener("load", function () { setTimeout(function () { var ghost = document.getElementById("boo"); if (ghost) ghost.className = "go"; }, 80); });</script>
+    <script>
+      // It sets off once its letters are here. The pictures of the page behind it would hold up "load".
+      (function () {
+        var ghost = document.getElementById("boo"), letters = [].slice.call(ghost.getElementsByTagName("img")), left = letters.length, off = false;
+        function go() { if (off) return; off = true; setTimeout(function () { ghost.classList.add("go"); }, 80); }
+        function here() { left -= 1; if (left <= 0) go(); }
+        letters.forEach(function (letter) { if (letter.complete) here(); else letter.onload = letter.onerror = here; });
+        addEventListener("load", go);
+      })();
+    </script>
     <script type="module" src="./src/main.tsx"></script>
   </body>
 </html>

@@ -178,6 +178,9 @@ export function useAsking(item: Item | undefined): boolean {
   return open && late !== key;
 }
 
+/** Whether titles are still being asked about whose Arabic posters would take the place of the server's. */
+export const waitsForNames = () => getSettings().arabicTitles && asking.size + waiting.length > 0;
+
 /** Asks what a title is about before it's to be read. */
 export const askSoon = (item: Item) => void aboutOf(item, spoken);
 

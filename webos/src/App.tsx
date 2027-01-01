@@ -5,6 +5,7 @@ import { keepSession, keptSession } from "./emby/connect";
 import type { Item, Session } from "./emby/types";
 import { platformBack } from "./hopper/platform/back";
 import { virtualKeyboardVisible } from "./hopper/platform/keyboard";
+import { forgetKept, openKept } from "./keep";
 import { Library } from "./library";
 import { listen } from "./messages";
 import { Player } from "./player/Player";
@@ -55,7 +56,7 @@ export function Root() {
     setWords(said);
     timer.current = window.setTimeout(() => setWords(null), Math.min(9000, 2600 + said.length * 45));
   }, []);
-  const leave = useCallback(() => { keepSession(null); forgetViewer(); setSession(null); }, []);
+  const leave = useCallback(() => { keepSession(null); forgetKept(); forgetViewer(); setSession(null); }, []);
   useEffect(() => whenSignedOut(gone => { if (keptSession()?.token === gone.token) { leave(); say(t.signedOut); } }), [leave, say]);
   if (over) return <TrialOver />;
   const Way = onTrial ? TrialLogin : Login;
@@ -72,7 +73,7 @@ export function Root() {
 type Place = { key: number; route: Route };
 
 function Signed({ session, say, onSignOut }: { session: Session; say: (words: string) => void; onSignOut: () => void }) {
-  const emby = useMemo(() => new Emby(session), [session]), library = useMemo(() => new Library(emby), [emby]);
+  const emby = useMemo(() => { openKept(`${session.server} ${session.userId}`); return new Emby(session); }, [session]), library = useMemo(() => new Library(emby), [emby]);
   const [places, setPlaces] = useState<Place[]>([{ key: 0, route: { name: "home" } }]);
   const [playing, setPlaying] = useState<PlayRequest | null>(null);
   const keys = useRef(1), root = useRef<HTMLDivElement>(null);

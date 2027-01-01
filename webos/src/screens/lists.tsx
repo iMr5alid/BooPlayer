@@ -11,6 +11,7 @@ import { AWARDS_OF, awardNames, AwardsCard, AwardShapes, awardsTitle } from "../
 import { genreName, t } from "../words";
 import { Grid } from "./Grid";
 import { Page } from "./Page";
+import { explore, HOUR } from "./ready";
 
 const SORTS: [string, string, string][] = [
   ["DateCreated,SortName", "Descending", t.sortAdded],
@@ -58,7 +59,7 @@ export function PersonPage({ id, title }: { id: string; title: string }) {
 /** The winners of the big awards: the newest in large pictures, and all of them under those. */
 export function AwardsPage({ kind }: { kind: "movies" | "series" }) {
   const { library } = useApp();
-  const { value: awarded, failed, again } = useLoaded(() => library.awarded(kind), [kind, library]);
+  const { value: awarded, failed, again } = useLoaded(() => library.awarded(kind), [kind, library], kind === "movies" ? "wonMovies" : "wonSeries", HOUR);
   const load = useCallback(async (start: number) => start ? [] : awarded?.items ?? [], [awarded]);
   const won = (item: Item) => awarded?.won[item.Id] ?? [];
   if (!awarded) return failed ? <Empty words={t.loadFailed} onAgain={again} /> : <Spinner />;
@@ -75,7 +76,7 @@ const VIEW_ICON: Record<string, IconName> = { movies: "film-slate-duotone", tvsh
 
 export function LibrariesPage() {
   const app = useApp();
-  const { value: views, failed, again } = useLoaded(() => app.library.views(), [app.library]);
+  const { value: views, failed, again } = useLoaded(() => app.library.views(), [app.library], "views");
   if (!views) return failed ? <Empty words={t.loadFailed} onAgain={again} /> : <Spinner />;
   const lines = Array.from({ length: Math.ceil(views.length / 4) }, (_, at) => views.slice(at * 4, at * 4 + 4));
   return (
@@ -114,16 +115,16 @@ export function ExplorePage() {
   const app = useApp(), { library } = app;
   const [art, setArt] = useState<string | null>(null);
   const onReached = useCallback((item: Item) => setArt(backdrop(app.emby, item, 96)), [app.emby]);
-  const spotlight = useLoaded(() => library.spotlight(), [library]);
-  const movies = useLoaded(() => library.top("movies"), [library]);
-  const series = useLoaded(() => library.top("series"), [library]);
-  const bestMovies = useLoaded(() => library.best("bestMovies"), [library]);
-  const bestSeries = useLoaded(() => library.best("bestSeries"), [library]);
-  const wonMovies = useLoaded(() => library.awarded("movies"), [library]);
-  const wonSeries = useLoaded(() => library.awarded("series"), [library]);
-  const genres = useLoaded(() => library.genres(), [library]);
+  const spotlight = useLoaded(() => explore.spotlight(app), [library], "spotlight", HOUR);
+  const movies = useLoaded(() => library.top("movies"), [library], "home.topMovies", HOUR);
+  const series = useLoaded(() => library.top("series"), [library], "home.topSeries", HOUR);
+  const bestMovies = useLoaded(() => explore.bestMovies(app), [library], "bestMovies", HOUR);
+  const bestSeries = useLoaded(() => explore.bestSeries(app), [library], "bestSeries", HOUR);
+  const wonMovies = useLoaded(() => explore.wonMovies(app), [library], "wonMovies", HOUR);
+  const wonSeries = useLoaded(() => explore.wonSeries(app), [library], "wonSeries", HOUR);
+  const genres = useLoaded(() => library.genres(), [library], "home.genres", HOUR);
   const tiles = genres.value;
-  const days = useLoaded(async () => tiles ? library.genresOfTheDay(tiles) : undefined, [library, tiles]), ofTheDay = days.value ?? [];
+  const days = useLoaded(async () => tiles ? library.genresOfTheDay(tiles) : undefined, [library, tiles], tiles && "genresOfTheDay", HOUR), ofTheDay = days.value ?? [];
   // What loads late would push what the remote is on out of sight, so nothing under it comes before it.
   const awards = (["movies", "series"] as const).map(kind => ({ kind, awarded: (kind === "movies" ? wonMovies : wonSeries).value })).filter(one => (one.awarded?.items.length ?? 0) > 2);
   const settled = (days.value != null || days.failed || genres.failed) && [wonMovies, wonSeries].every(one => one.value || one.failed);
@@ -131,7 +132,7 @@ export function ExplorePage() {
   if (!spotlight.value && !spotlight.failed || !all.some(one => one.value)) return all.some(one => one.failed) ? <Empty words={t.loadFailed} onAgain={() => all.forEach(one => one.again())} /> : <Spinner />;
   const some = (items: Item[] | undefined) => (items?.length ?? 0) > 2 ? items! : [];
   const top = (title: string, items: Item[] | undefined) => some(items).length > 0 && (
-    <Row grow title={title}>{items!.slice(0, 10).map((item, at) => <PosterCard key={item.Id} opens item={item} numbered rank={at + 1} width={200} onReached={onReached} />)}</Row>
+    <Row grow="top" title={title}>{items!.slice(0, 10).map((item, at) => <PosterCard key={item.Id} opens item={item} numbered rank={at + 1} width={200} onReached={onReached} />)}</Row>
   );
   const genre = (at: number) => ofTheDay[at] && <Spotlight {...ofTheDay[at]} turned={at % 2 > 0} onReached={onReached} />;
   return (

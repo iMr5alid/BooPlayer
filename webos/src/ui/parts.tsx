@@ -8,31 +8,22 @@ import { marksOf } from "../quality";
 import { askSoon, peopleOf, useAsking, useTitle } from "../tmdb";
 import { episodeLabel, genreName, length, rtl, t, titlesIn } from "../words";
 import { inLine } from "../language";
+import { arrived, lookOut } from "./ahead";
 import { unfold, useHold } from "./focus";
 import { Icon, type IconName } from "./Icon";
 
 // --- Pictures ---------------------------------------------------------------
 
-const waiting = new WeakMap<Element, () => void>();
-let eye: IntersectionObserver | null = null;
-const watch = (node: Element, seen: () => void) => {
-  eye ??= new IntersectionObserver(entries => {
-    for (const entry of entries) if (entry.isIntersecting) { waiting.get(entry.target)?.(); eye!.unobserve(entry.target); }
-  }, { rootMargin: "500px 700px" });
-  waiting.set(node, seen);
-  eye.observe(node);
-  return () => eye!.unobserve(node);
-};
-
-/** A picture read once it's near the screen, and faded in. */
+/** A picture read once it's near the screen and faded in, or read ahead of that and simply there. */
 export function Img({ src, className, children }: { src: string | null; className?: string; children?: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [near, setNear] = useState(false), [ready, setReady] = useState(false), [gone, setGone] = useState(false);
-  useEffect(() => ref.current ? watch(ref.current, () => setNear(true)) : undefined, []);
+  const [near, setNear] = useState<"" | "near" | "ahead">(""), [ready, setReady] = useState(false), [gone, setGone] = useState(false);
+  useEffect(() => ref.current ? lookOut(ref.current, ahead => setNear(ahead ? "ahead" : "near")) : undefined, []);
   useEffect(() => { setReady(false); setGone(false); }, [src]);
+  useEffect(() => { if (near && !src) arrived(ref.current); }, [near, src]);
   return (
     <div ref={ref} className={`img ${className ?? ""}`}>
-      {near && src && !gone && <img src={src} alt="" decoding="async" className={ready ? "in" : ""} onLoad={() => setReady(true)} onError={() => setGone(true)} />}
+      {near && src && !gone && <img src={src} alt="" decoding="async" className={`${ready ? "in" : ""}${near === "ahead" ? " ahead" : ""}`} onLoad={() => { setReady(true); arrived(ref.current); }} onError={() => { setGone(true); arrived(ref.current); }} />}
       {(!src || gone) && children}
     </div>
   );
@@ -128,7 +119,8 @@ function useOpening(opens: boolean | undefined, open: () => void) {
   const press = () => {
     const card = document.activeElement?.closest<HTMLElement>(".card");
     // Under the pointer a row stays small, with no room to read beside its cards.
-    if (!opens || !card || card.hasAttribute("data-open") || card.closest("[data-grow]:not([data-grown])")) return open();
+    const small = document.documentElement.classList.contains("pointer") && card?.closest("[data-grow]:not([data-grown])");
+    if (!opens || !card || card.hasAttribute("data-open") || small) return open();
     flushSync(() => setSeen(true));
     unfold(card);
   };
@@ -282,12 +274,14 @@ const GOLD = ["#E0B25C", "#78521C"];
 /** A picture printed in our gold, drawn once so the TV has nothing to work out while the row moves. */
 export function GoldPrint({ src, width }: { src: string | null; width: number }) {
   const ref = useRef<HTMLCanvasElement>(null), [near, setNear] = useState(false), [ready, setReady] = useState(false);
-  useEffect(() => ref.current ? watch(ref.current, () => setNear(true)) : undefined, []);
+  useEffect(() => ref.current ? lookOut(ref.current, () => setNear(true)) : undefined, []);
   useEffect(() => {
-    if (!near || !src) return;
+    if (!near) return;
+    if (!src) return arrived(ref.current);
     let live = true;
     const image = new Image();
     image.onload = () => {
+      arrived(ref.current);
       const canvas = ref.current, draw = live ? canvas?.getContext("2d") : null;
       if (!canvas || !draw) return;
       const size = Math.max(canvas.width / image.naturalWidth, canvas.height / image.naturalHeight), across = image.naturalWidth * size, down = image.naturalHeight * size;
@@ -301,6 +295,7 @@ export function GoldPrint({ src, width }: { src: string | null; width: number })
       draw.fillRect(0, 0, canvas.width, canvas.height);
       setReady(true);
     };
+    image.onerror = () => arrived(ref.current);
     image.src = src;
     return () => { live = false; };
   }, [near, src]);
@@ -333,9 +328,9 @@ export function PersonCard({ person }: { person: Person }) {
 
 // --- A row of cards ----------------------------------------------------------------
 
-export function Row({ title, note, children, onAll, height, stop = 24, grow }: { title?: string; note?: string; children: ReactNode; onAll?: () => void; height?: number; stop?: number; /** It's the large one while the remote is on it. */ grow?: boolean }) {
+export function Row({ title, note, children, onAll, height, stop = 24, grow }: { title?: string; note?: string; children: ReactNode; onAll?: () => void; height?: number; stop?: number; /** It's the large one while the remote is on it. "top" is for the numbered ones, which may be the only ones that do. */ grow?: boolean | "top" }) {
   return (
-    <section className="row" data-stop={stop} data-grow={grow ? "" : undefined}>
+    <section className="row" data-stop={stop} data-grow={grow === "top" ? "top" : grow ? "" : undefined}>
       {title != null && <h2><span dir="auto">{title}</span>{note && <small>{note}</small>}</h2>}
       <div className="frame" style={height ? { height } : undefined}>
         <div className="track" data-row="" data-track="80">

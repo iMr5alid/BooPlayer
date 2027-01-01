@@ -47,6 +47,9 @@ const ar = {
   awardMovies: "أفلام حائزة/على جوائز", awardSeries: "مسلسلات حائزة/على جوائز",
   pressAgain: "اضغط مرة ثانية لصفحة العمل", noAbout: "ما له وصف بعد.",
   popularNow: "الرائج الآن", show: "العرض", appLanguage: "لغة التطبيق", arabicTitles: "عناوين وبوسترات وشعارات عربية",
+  growing: "تكبير البوسترات عند التنقل", growAll: "كل الصفوف", growTop: "قوائم التوب فقط", growNone: "بدون تكبير", growingNote: "إذا حسّيت التنقل ثقيل على شاشتك، خله للتوب فقط أو أوقفه.",
+  heavyTitle: "التنقل ثقيل على شاشتك؟", heavyNote: "لاحظنا إن الشاشة تتأخر وقت تكبير البوسترات. تقدر تخفف التكبير ويصير التنقل أسرع، وترجّعه متى ما تبي من الإعدادات.",
+  growOnlyTop: "خله لقوائم التوب فقط", growStop: "أوقف التكبير", growKeep: "خله مثل ما هو",
   titleSource: "معلومات الأعمال وصورها من TMDB. التطبيق غير معتمد من TMDB ولا تابع له.",
   findSubtitle: "البحث عن ترجمة", searchingSubtitles: "نبحث عن ترجمة…", fetchingSubtitle: "ننزّل الترجمة…", subtitleReady: "الترجمة جاهزة", subtitleOnItsWay: "نزلت الترجمة، وتظهر بعد لحظات",
   otherLanguage: "لغة ثانية", perfectMatch: "مطابقة للملف", byMachine: "ترجمة آلية", searchFailed: "تعذّر البحث عن ترجمة. جرّب بعد شوي.", fetchFailed: "تعذّر تنزيل الترجمة. جرّب غيرها.", noSubtitleRight: "حسابك ما عنده صلاحية تنزيل الترجمة. فعّلها من إعدادات المستخدم في Emby."
@@ -96,6 +99,9 @@ const en: Record<keyof typeof ar, string> = {
   awardMovies: "Award-winning/movies", awardSeries: "Award-winning/shows",
   pressAgain: "Press again for its page", noAbout: "No description yet.",
   popularNow: "Trending now", show: "Display", appLanguage: "App language", arabicTitles: "Arabic titles, posters and logos",
+  growing: "Enlarge posters while moving", growAll: "Every row", growTop: "Top lists only", growNone: "Off", growingNote: "If moving around feels slow on your TV, keep this to the top lists or turn it off.",
+  heavyTitle: "Is moving around slow?", heavyNote: "Your TV falls behind while posters get larger. Less of it makes moving around faster, and you can bring it back in Settings at any time.",
+  growOnlyTop: "Only in the top lists", growStop: "Turn it off", growKeep: "Keep it as it is",
   titleSource: "This product uses the TMDB API but is not endorsed or certified by TMDB.",
   findSubtitle: "Find subtitles", searchingSubtitles: "Looking for subtitles…", fetchingSubtitle: "Getting the subtitles…", subtitleReady: "The subtitles are ready", subtitleOnItsWay: "The subtitles are downloaded and will show in a moment",
   otherLanguage: "Another language", perfectMatch: "Matches this file", byMachine: "Machine translated", searchFailed: "Subtitles couldn't be searched for. Try again in a moment.", fetchFailed: "These subtitles couldn't be downloaded. Try others.", noSubtitleRight: "Your account isn't allowed to download subtitles. It's a setting of the user in Emby."
