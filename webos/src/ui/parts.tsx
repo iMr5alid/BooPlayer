@@ -54,12 +54,12 @@ export function Button({ icon, children, onPress, main, first, on, className, di
 
 export const Spinner = () => <div className="spinner" role="progressbar" aria-label={t.working} />;
 
-export function Empty({ words, onAgain }: { words: string; onAgain?: () => void }) {
+export function Empty({ words, onAgain, again = t.tryAgain }: { words: string; onAgain?: () => void; again?: string }) {
   return (
     <div className="empty" data-row="">
       <Icon name="ghost-duotone" size={110} />
       <p>{words}</p>
-      {onAgain && <Button first onPress={onAgain}>{t.tryAgain}</Button>}
+      {onAgain && <Button first onPress={onAgain}>{again}</Button>}
     </div>
   );
 }
@@ -280,7 +280,7 @@ export const EpisodeCard = memo(function EpisodeCard({ item: given, onReached, w
 
 const GOLD = ["#E0B25C", "#78521C"];
 /** A picture printed in our gold, drawn once so the TV has nothing to work out while the row moves. */
-function GoldPrint({ src, width }: { src: string | null; width: number }) {
+export function GoldPrint({ src, width }: { src: string | null; width: number }) {
   const ref = useRef<HTMLCanvasElement>(null), [near, setNear] = useState(false), [ready, setReady] = useState(false);
   useEffect(() => ref.current ? watch(ref.current, () => setNear(true)) : undefined, []);
   useEffect(() => {

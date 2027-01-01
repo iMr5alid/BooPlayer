@@ -13,6 +13,7 @@ import { AwardsPage, ExplorePage, LibrariesPage, LibraryPage, ListPage, PersonPa
 import { Home } from "./screens/Home";
 import { Login, TrialLogin, TrialOver, Welcome } from "./screens/Login";
 import { MePage, SettingsPage } from "./screens/Settings";
+import { Surprise } from "./screens/Surprise";
 import { TitlePage } from "./screens/Title";
 import { forgetViewer, patched, setSaved, setWatched, useSettings } from "./store";
 import { focusIn, focused, focusOn, KEY, useKeys, useScope } from "./ui/focus";
@@ -27,6 +28,7 @@ const TABS: [Tab, string, IconName, IconName][] = [
   ["home", t.home, "house-duotone", "house-fill"],
   ["search", t.search, "magnifying-glass-duotone", "magnifying-glass-fill"],
   ["explore", t.explore, "compass-duotone", "compass-fill"],
+  ["surprise", t.surprise, "shuffle-duotone", "shuffle-duotone"],
   ["libraries", t.libraries, "squares-four-duotone", "squares-four-fill"],
   ["settings", t.settings, "gear-six-duotone", "gear-six-fill"]
 ];
@@ -77,7 +79,7 @@ function Signed({ session, say, onSignOut }: { session: Session; say: (words: st
   useScope(root, playing == null);
   useEffect(() => listen(emby, say), [emby, say]);
 
-  const open = useCallback((route: Route) => setPlaces(old => [...old, { key: keys.current++, route }].slice(-DEPTH)), []);
+  const open = useCallback((route: Route, instead = false) => setPlaces(old => [...(instead && old.length > 1 ? old.slice(0, -1) : old), { key: keys.current++, route }].slice(-DEPTH)), []);
   const back = useCallback(() => setPlaces(old => old.length > 1 ? old.slice(0, -1) : old), []);
   const tab = useCallback((name: Tab | "me") => {
     // The page takes the remote from the menu once it's there.
@@ -166,6 +168,7 @@ function Shown({ route }: { route: Route }) {
     case "home": return <Home />;
     case "search": return <SearchPage />;
     case "explore": return <ExplorePage />;
+    case "surprise": return <Surprise />;
     case "libraries": return <LibrariesPage />;
     case "settings": return <SettingsPage />;
     case "me": return <MePage />;

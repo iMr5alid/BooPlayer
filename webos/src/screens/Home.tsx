@@ -56,6 +56,9 @@ export function Home() {
   const watching = useLoaded(() => library.watching(), [library, freshRound.current]);
   const hero = useLoaded(() => library.hero(), [library]);
   const added = useLoaded(() => library.added(), [library]);
+  // Read again with what's being watched: something new may have come in since.
+  const newMovies = useLoaded(() => library.newest("movies")(0), [library, freshRound.current]);
+  const newSeries = useLoaded(() => library.newest("series")(0), [library, freshRound.current]);
   const forYou = useLoaded(() => library.forYou(), [library]);
   const movies = useLoaded(() => library.top("movies"), [library]);
   const series = useLoaded(() => library.top("series"), [library]);
@@ -72,9 +75,13 @@ export function Home() {
 
   if (!top.length && !added.value && !watching.value) {
     return added.failed
-      ? <Empty words={t.loadFailed} onAgain={() => { added.again(); watching.again(); hero.again(); forYou.again(); movies.again(); series.again(); platforms.again(); genres.again(); }} />
+      ? <Empty words={t.loadFailed} onAgain={() => { added.again(); watching.again(); hero.again(); forYou.again(); movies.again(); series.again(); newMovies.again(); newSeries.again(); platforms.again(); genres.again(); }} />
       : <Spinner />;
   }
+  const newest = (kind: "movies" | "series", title: string, items: Item[] | undefined) => !!items?.length && (
+    <Row grow title={title} onAll={() => app.open({ name: "list", title, load: library.newest(kind) })}>
+      {items.slice(0, 20).map(item => <PosterCard key={item.Id} item={item} onReached={onReached} />)}</Row>
+  );
   return (
     <Page art={down ? art : null} onMoved={place => setDown(place > 10)} behind={
       <div className={`heroart${down ? " away" : ""}`}>
@@ -84,12 +91,12 @@ export function Home() {
     }>
       <div ref={start}>{top.length > 0 && <Hero items={top} at={index} onTurn={setAt} still={down} />}</div>
       {!!watching.value?.length && <Row grow title={t.watching}>{watching.value.map(item => <WatchingCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
-      {!!added.value?.length && <Row grow title={t.added} onAll={() => app.open({ name: "list", title: t.added, load: start => library.ask({ SortBy: "DateCreated,SortName", SortOrder: "Descending", StartIndex: start, Limit: 60 }) })}>
-        {added.value.map(item => <PosterCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
       {!!forYou.value?.items.length && <Row grow title={t.forYou} note={t.everyDay}>
         {forYou.value.items.map(item => <WideCard key={item.Id} item={item} onReached={onReached} note={forYou.value!.because[item.Id] && becauseOf(forYou.value!.because[item.Id])} />)}</Row>}
+      {newest("movies", t.newMovies, newMovies.value)}
       {!!movies.value?.length && <Row grow title={t.topMovies}>{movies.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
       {!!series.value?.length && <Row grow title={t.topSeries}>{series.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
+      {newest("series", t.newSeries, newSeries.value)}
       {!!platforms.value?.length && <Row grow title={t.platforms}>{platforms.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}
       {!!list.value?.length && <Row grow title={t.myList}>{list.value.map(item => <PosterCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
       {!!genres.value?.length && <Row grow title={t.genres}>{genres.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}

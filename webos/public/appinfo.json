@@ -1,6 +1,6 @@
 {
   "id": "com.booplayer.tv",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "vendor": "BooPlayer",
   "type": "web",
   "main": "index.html",

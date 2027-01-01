@@ -1,8 +1,8 @@
 /** The questions the screens ask a server about its films and shows. */
 import { winners } from "./awards";
 import type { Emby, Query } from "./emby/api";
-import type { Item } from "./emby/types";
-import { withMarks } from "./quality";
+import type { Item, MediaSource } from "./emby/types";
+import { rangeOf, resolutionOf, videoOf, withMarks } from "./quality";
 import { hasTmdb, numbersFor } from "./tmdb";
 import { listType, outsideList, type ListName } from "./trends";
 import type { Award } from "./winners";
@@ -63,6 +63,32 @@ export function shuffledToday<T>(list: T[], salt: number, day = today()): T[] {
 }
 
 const imdbOf = (item: Item) => Object.entries(item.ProviderIds ?? {}).find(([name]) => name.toLowerCase() === "imdb")?.[1]?.toLowerCase();
+/** The numbers a title goes by everywhere. Two titles that share one are the same. */
+export const numbersOf = (item: Item): string[] => Object.entries(item.ProviderIds ?? {}).flatMap(([name, value]) => {
+  const source = name.toLowerCase(), id = (value ?? "").trim().toLowerCase();
+  return /^(tmdb|tvdb)$/.test(source) && /^0*[1-9]\d*$/.test(id) || source === "imdb" && /^tt0*[1-9]\d*$/.test(id) ? [`${source}.${id}`] : [];
+});
+
+/** A file, and the title it's of. A show has none of its own, so no `sourceId`. */
+export type Copy = { item: Item; source: MediaSource; sourceId?: string };
+/** One of the files a title can be watched in. A show has no one file. */
+export type Version = { item: Item; sourceId?: string; /** What tells it from the others: 4K, FHD, or 4K HDR10 beside another 4K. */ name: string };
+
+/** How long ago something may have come out and still be new. */
+const NEW_DAYS = 540;
+
+/** What was answered in Surprise Me. */
+export type Wish = { type?: string; time?: string; started?: string; genres?: string[] };
+/** Those that fit it, or the closest to it when none do. */
+export type Picks = { items: Item[]; close: boolean };
+const MINUTE = 600_000_000;
+const fitsTime = (item: Item, time: string | undefined) => {
+  if (!time || time === "any" || item.Type !== "Movie") return true;
+  const minutes = Math.round((item.RunTimeTicks ?? 0) / MINUTE);
+  return minutes > 0 && (time === "short" ? minutes <= 90 : time === "normal" ? minutes > 90 && minutes <= 140 : minutes > 140);
+};
+const typesOf = (type: string | undefined) => type === "movie" ? "Movie" : type === "show" ? "Series" : TITLES;
+
 export type Awarded = { items: Item[]; won: Record<string, Award[]> };
 export const hasBackdrop = (item: Item) => (item.BackdropImageTags?.length ?? 0) > 0;
 
@@ -104,6 +130,104 @@ export class Library {
 
   async added(): Promise<Item[]> {
     return this.ask({ SortBy: "DateCreated,SortName", SortOrder: "Descending", Limit: SIZE });
+  }
+
+  /**
+   * Reads the films or the shows that came out lately, the last ones added first, a page at a time,
+   * and then everything else by when it was added. A title that's in two libraries, such as in 4K and
+   * in Full HD, is there once. An empty page is the end.
+   */
+  newest(kind: "movies" | "series", now = Date.now()): (start: number) => Promise<Item[]> {
+    const since = new Date(now - NEW_DAYS * 86_400_000).toISOString();
+    let seen = new Set<string>(), read = 0, old = false, ended = false;
+    const once = (items: Item[]) => items.filter(item => {
+      const keys = [item.Id, ...numbersOf(item)], first = !keys.some(key => seen.has(key));
+      // The numbers a second copy has beside the one they share lead on to a third.
+      keys.forEach(key => seen.add(key));
+      return first;
+    });
+    return async start => {
+      if (start === 0) { seen = new Set(); read = 0; old = ended = false; }
+      const page: Item[] = [];
+      while (!ended && page.length < 20) {
+        if (!old && kind === "series") { page.push(...once(await this.goingOn(since))); old = true; continue; }
+        const more = await this.ask({
+          IncludeItemTypes: kind === "movies" ? "Movie" : "Series", SortBy: kind === "movies" ? "DateCreated,SortName" : "DateLastContentAdded,SortName", SortOrder: "Descending",
+          MinPremiereDate: old ? undefined : since, StartIndex: read, Limit: 60
+        });
+        read += 60;
+        page.push(...once(more));
+        if (more.length >= 60) continue;
+        ended = old; old = true; read = 0;
+      }
+      return page;
+    };
+  }
+
+  /** The shows with episodes that came out since, the last one added first: a show is as new as its last episode. */
+  private async goingOn(since: string): Promise<Item[]> {
+    const episodes = await this.ask({ IncludeItemTypes: "Episode", MinPremiereDate: since, SortBy: "DateCreated,SortName", SortOrder: "Descending", Fields: "", Limit: 300, EnableUserData: false });
+    const ids = [...new Set(episodes.flatMap(item => item.SeriesId ?? []))].slice(0, 60);
+    if (!ids.length) return [];
+    const shows = new Map((await this.ask({ IncludeItemTypes: "Series", Ids: ids.join(",") })).map(show => [show.Id, show]));
+    return ids.flatMap(id => shows.get(id) ?? []);
+  }
+
+  /** Every file of a title: its own, and then the ones another library has of it. */
+  async copies(item: Item): Promise<Copy[]> {
+    const fields = "ProviderIds,MediaSources";
+    const same = async (of: Item, type: string) => {
+      const numbers = numbersOf(of);
+      if (!numbers.length) return [];
+      const found = await this.ask({ IncludeItemTypes: type, AnyProviderIdEquals: numbers.join(","), Fields: fields, Limit: 12 });
+      // A server that doesn't know the question answers with anything.
+      return found.filter(one => one.Id !== of.Id && numbersOf(one).some(number => numbers.includes(number)));
+    };
+    const files: Copy[] = [];
+    const take = (one: Item) => { for (const source of one.MediaSources ?? []) if (videoOf(source.MediaStreams)) files.push({ item: one, source, sourceId: source.Id }); };
+    if (item.Type === "Movie" || item.Type === "Episode") {
+      take(item);
+      const copies = await same(item, item.Type);
+      copies.forEach(take);
+      // Episodes often have no numbers of their own, but their shows do.
+      if (!copies.length && item.Type === "Episode" && item.SeriesId && item.IndexNumber != null && item.ParentIndexNumber != null) {
+        const show = item.show ?? await this.emby.item(item.SeriesId);
+        for (const other of await same(show, "Series")) {
+          const { Items } = await this.emby.get<{ Items: Item[] }>(`/Shows/${other.Id}/Episodes`, { UserId: this.emby.session.userId, Season: item.ParentIndexNumber, Fields: fields });
+          const episode = Items.find(one => one.IndexNumber === item.IndexNumber && one.ParentIndexNumber === item.ParentIndexNumber);
+          if (episode) take(episode);
+        }
+      }
+    } else if (item.Type === "Series") {
+      const others = await same(item, "Series");
+      if (!others.length) return [];
+      // A show is in what its first episode is in.
+      await Promise.all([item, ...others].map(async (show, at) => {
+        const [first] = await this.ask({ ParentId: show.Id, IncludeItemTypes: "Episode", Fields: fields, Limit: 1 });
+        const source = first?.MediaSources?.[0];
+        if (source && videoOf(source.MediaStreams)) files[at] = { item: show, source };
+      }));
+    }
+    return files.filter(Boolean);
+  }
+
+  /**
+   * Every quality a title is there in, the best first: its own files, and the ones another library has
+   * of it. One of each is enough, and a file that's `current` goes before others as good as it. Empty
+   * for a title that's only there in one.
+   */
+  async versions(item: Item, current?: string): Promise<Version[]> {
+    const files = await this.copies(item);
+    const isCurrent = (file: Copy) => file.item.Id === item.Id && (!current || !file.sourceId || file.sourceId === current);
+    const looks = new Map<string, Copy & { size: string }>();
+    for (const file of [...files.filter(isCurrent), ...files.filter(one => !isCurrent(one))]) {
+      const video = videoOf(file.source.MediaStreams), size = resolutionOf(video);
+      if (size && !looks.has(`${size} ${rangeOf(video)}`)) looks.set(`${size} ${rangeOf(video)}`, { ...file, size });
+    }
+    if (looks.size < 2) return [];
+    const worth = ({ source }: { source: MediaSource }) => (videoOf(source.MediaStreams)?.Height ?? 0) * 1e6 + (source.Bitrate ?? 0) / 1e3;
+    const sizes = [...looks.values()].map(one => one.size);
+    return [...looks].sort(([, a], [, b]) => worth(b) - worth(a)).map(([look, one]) => ({ item: one.item, sourceId: one.sourceId, name: sizes.filter(size => size === one.size).length === 1 ? one.size : look }));
   }
 
   async addedTo(view: Item): Promise<Item[]> {
@@ -270,6 +394,49 @@ export class Library {
       tiles.push({ name: Name, genre: Name, face });
     }
     return tiles;
+  }
+
+  // --- Surprise Me -----------------------------------------------------------
+
+  /** Titles by chance, whose pictures stand for the answers. */
+  async faces(): Promise<Item[]> {
+    return (await this.ask({ SortBy: "Random", Fields: "Genres", Limit: 100 })).filter(hasBackdrop);
+  }
+
+  async genreNames(type: string | undefined): Promise<string[]> {
+    const { Items } = await this.emby.get<{ Items: Item[] }>("/Genres", { UserId: this.emby.session.userId, IncludeItemTypes: typesOf(type), Recursive: true, SortBy: "SortName" });
+    return [...new Set((Items ?? []).map(one => one.Name).filter(Boolean))];
+  }
+
+  /** Titles by chance that fit, the better ones first. An answer nothing fits is let go of, one after another. */
+  async picks(wish: Wish): Promise<Picks> {
+    const shows = wish.type === "show";
+    // Something that was seen is no surprise, and a show is new or started as was asked.
+    const going = shows && (wish.started === "new" || wish.started === "started") ? [...new Set((await this.watching().catch(() => [])).flatMap(item => item.SeriesId ?? []))] : [];
+    const from = async (left: Set<string>) => {
+      const genres = left.has("genres") ? undefined : wish.genres?.join("|") || undefined, progress = left.has("started") ? undefined : wish.started;
+      if (progress === "started" && !going.length) return [];
+      const found = await this.ask({
+        IncludeItemTypes: typesOf(wish.type), SortBy: "Random", Genres: genres, Limit: 100,
+        Filters: shows || left.has("seen") ? undefined : "IsUnplayed", Ids: progress === "started" ? going.join(",") : undefined
+      });
+      return found.filter(item => (left.has("time") || fitsTime(item, wish.time))
+        && (!progress || progress === "either" || !item.UserData?.Played && going.includes(item.Id) === (progress === "started")));
+    };
+    const left = new Set<string>();
+    let items = await from(left);
+    for (const [name, asked] of [["seen", !shows], ["started", shows], ["time", wish.time], ["genres", wish.genres?.length]] as const) {
+      if (items.length) break;
+      if (!asked) continue;
+      left.add(name);
+      items = await from(left);
+    }
+    // One of each, where a title is there in 4K and in Full HD.
+    const known = new Set<string>();
+    items = items.filter(item => { const keys = [item.Id, ...numbersOf(item)], first = !keys.some(key => known.has(key)); keys.forEach(key => known.add(key)); return first; });
+    const good = (item: Item) => (item.CommunityRating ?? 0) >= 6.5 && hasBackdrop(item);
+    left.delete("seen");
+    return { items: [...items.filter(good), ...items.filter(item => !good(item))], close: left.size > 0 };
   }
 
   /** Every title behind a tile, a page at a time: for a genre, what people are watching of it first. */

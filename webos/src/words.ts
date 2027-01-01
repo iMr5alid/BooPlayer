@@ -5,13 +5,19 @@ import { outsideGenre } from "./trends";
 
 const ar = {
   home: "الرئيسية", search: "بحث", explore: "استكشاف", libraries: "المكتبات", settings: "الإعدادات",
-  watching: "متابعة المشاهدة", added: "أُضيف حديثًا", forYou: "مختارات لك", everyDay: "يتغيّر كل يوم",
+  watching: "متابعة المشاهدة", added: "أُضيف حديثًا", newMovies: "أحدث الأفلام", newSeries: "أحدث المسلسلات", forYou: "مختارات لك", everyDay: "يتغيّر كل يوم",
   topMovies: "أفضل 10 أفلام هذا الأسبوع", topSeries: "أفضل 10 مسلسلات هذا الأسبوع", platforms: "المنصات", genres: "التصنيفات", myList: "قائمتي",
   bestMovies: "أعلى الأفلام تقييمًا", bestSeries: "أعلى المسلسلات تقييمًا",
   play: "تشغيل", resume: "متابعة", details: "التفاصيل", addToList: "أضف لقائمتي", inList: "في قائمتي", removeFromList: "إزالة من قائمتي",
   watched: "شوهد", markWatched: "تحديد كمُشاهَد", markUnwatched: "تحديد كغير مُشاهَد", fromStart: "من البداية", all: "عرض الكل",
   seasons: "المواسم", episodes: "الحلقات", cast: "طاقم التمثيل", similar: "محتوى مشابه", version: "النسخة", openSeries: "فتح المسلسل",
   movie: "فيلم", series: "مسلسل", person: "شخص", next: "التالي",
+  surprise: "فاجئني", surpriseWhat: "وش تبي تشوف؟", surpriseTime: "كم عندك وقت؟", surpriseStarted: "مسلسل جديد، أو تكمل اللي بديته؟", surpriseFeel: "وش تبي تحس فيه؟", either: "أيّ منهما",
+  shortFilm: "أقل من 90 دقيقة", shortNote: "مشاهدة سريعة", normalFilm: "نحو ساعتين", normalNote: "سهرة أفلام معتادة", longFilm: "فيلم ملحمي", longNote: "لا مانع من الأفلام الطويلة", noMatter: "لا يهم", anyLength: "أي مدة",
+  startNew: "بدء مسلسل جديد", keepWatching: "متابعة المشاهدة", anyFeeling: "أي شي", pickedForYou: "اخترناه لك", closest: "الأقرب تطابقًا", another: "غيره", startOver: "البدء من جديد", nothingToPick: "لا توجد خيارات متاحة",
+  feelThrills: "إثارة", feelLaughs: "ضحك", feelRush: "حماس", feelMystery: "غموض", feelScares: "خوف", feelRomance: "رومانسية", feelMoved: "قصة تأثر فيك", feelOtherWorld: "عالم ثاني", feelAdventure: "مغامرة", feelFamily: "جو عائلي", feelCurious: "فضول",
+  otherTitle: "يوجد في هذا العمل خصائص غير مدعومة في جهازك", otherNone: "ابحث عن نسخة أخرى من العمل، أو شاهده بجودة أقل", otherNow: "انتقل الآن", otherLower: "شاهده بجودة أقل", cancel: "إلغاء",
+  qualityWarn: "لا ننصح بهذا الخيار", qualityWarnNote: "قد يؤثر على تجربة مشاهدتك وتزامن الترجمة. يرجى الإبقاء على الخيار الأصلي.", qualityKeep: "أبقِ الأصلي", qualityIgnore: "تجاهل",
   subtitles: "الترجمة", audio: "الصوت", quality: "الجودة", speed: "السرعة", chapters: "المشاهد", off: "إيقاف", original: "الأصلية", more: "المزيد", less: "إخفاء", close: "إغلاق",
   timing: "توقيت الترجمة", timingHelp: "يمين ويسار ٥٠٠ ملي ثانية، فوق وتحت ١٠٠", reset: "تصفير", look: "شكل الترجمة",
   nextEpisode: "الحلقة التالية", watchNow: "شاهد الآن", dismiss: "لا، شكرًا", skipIntro: "تخطي المقدمة", skipRecap: "تخطي الملخص", skipCredits: "تخطي الشارة",
@@ -48,13 +54,19 @@ const ar = {
 
 const en: Record<keyof typeof ar, string> = {
   home: "Home", search: "Search", explore: "Explore", libraries: "Libraries", settings: "Settings",
-  watching: "Continue watching", added: "Recently added", forYou: "Picked for you", everyDay: "New every day",
+  watching: "Continue watching", added: "Recently added", newMovies: "New movies", newSeries: "New shows", forYou: "Picked for you", everyDay: "New every day",
   topMovies: "Top 10 films this week", topSeries: "Top 10 shows this week", platforms: "Platforms", genres: "Genres", myList: "My list",
   bestMovies: "Highest rated films", bestSeries: "Highest rated shows",
   play: "Play", resume: "Resume", details: "Details", addToList: "Add to my list", inList: "In my list", removeFromList: "Remove from my list",
   watched: "Watched", markWatched: "Mark as watched", markUnwatched: "Mark as unwatched", fromStart: "From the start", all: "See all",
   seasons: "Seasons", episodes: "Episodes", cast: "Cast", similar: "More like this", version: "Version", openSeries: "Open the show",
   movie: "Film", series: "Show", person: "Person", next: "Next",
+  surprise: "Surprise me", surpriseWhat: "What do you want to watch?", surpriseTime: "How much time do you have?", surpriseStarted: "A new show, or one you started?", surpriseFeel: "What do you want to feel?", either: "Either",
+  shortFilm: "Under 90 minutes", shortNote: "Something quick", normalFilm: "About 2 hours", normalNote: "A normal movie night", longFilm: "An epic", longNote: "Long ones welcome", noMatter: "Doesn't matter", anyLength: "Any length",
+  startNew: "Start something new", keepWatching: "Keep watching", anyFeeling: "Anything", pickedForYou: "Picked for you", closest: "Closest match", another: "Another one", startOver: "Start over", nothingToPick: "Nothing to pick from",
+  feelThrills: "Thrills", feelLaughs: "Laughs", feelRush: "Action", feelMystery: "Mystery", feelScares: "Scares", feelRomance: "Romance", feelMoved: "To be moved", feelOtherWorld: "Another world", feelAdventure: "Adventure", feelFamily: "Family time", feelCurious: "Curiosity",
+  otherTitle: "This title has features your device doesn't support", otherNone: "Look for another version of it, or watch it in lower quality", otherNow: "Go now", otherLower: "Watch in lower quality", cancel: "Cancel",
+  qualityWarn: "We don't recommend this", qualityWarnNote: "It may affect your viewing and the timing of subtitles. Please keep the original quality.", qualityKeep: "Keep the original", qualityIgnore: "Ignore",
   subtitles: "Subtitles", audio: "Audio", quality: "Quality", speed: "Speed", chapters: "Scenes", off: "Off", original: "Original", more: "More", less: "Less", close: "Close",
   timing: "Subtitle timing", timingHelp: "Left and right 500 ms, up and down 100", reset: "Reset", look: "Subtitle style",
   nextEpisode: "Next episode", watchNow: "Watch now", dismiss: "No, thanks", skipIntro: "Skip intro", skipRecap: "Skip recap", skipCredits: "Skip credits",
@@ -98,6 +110,10 @@ const some = (value: number, one: string, two: string, few: string, many: string
 export const titlesIn = (value: number) => rtl ? some(value, "عمل واحد", "عملان", "أعمال", "عملًا") : value === 1 ? "1 title" : `${value} titles`;
 export const seasonsIn = (value: number) => rtl ? some(value, "موسم واحد", "موسمان", "مواسم", "موسمًا") : value === 1 ? "1 season" : `${value} seasons`;
 export const becauseOf = (name: string) => rtl ? `لأنك شاهدت ${name}` : `Because you watched ${name}`;
+export const otherMoving = (quality: string) => rtl ? `سيتم نقلك لنسخة ${quality} من العمل` : `Taking you to the ${quality} version`;
+export const otherThere = (quality: string) => rtl ? `للعمل نسخة أخرى ${quality} بإمكانك المشاهدة من خلالها` : `There is a ${quality} version you can watch`;
+export const otherGo = (quality: string) => rtl ? `شاهد نسخة ${quality}` : `Watch the ${quality} version`;
+export const alsoIn = (quality: string) => rtl ? `متوفر أيضًا بـ ${quality}` : `Also in ${quality}`;
 export const noneFoundIn = (language: string) => rtl ? `ما لقينا ترجمة · ${language}` : `No subtitles found · ${language}`;
 const AWARD_NAMES: Record<string, [ar: string, en: string]> = {
   oscar: ["أوسكار", "Oscar"], bafta: ["بافتا", "BAFTA"], globe: ["غولدن غلوب", "Golden Globe"], globeTv: ["غولدن غلوب", "Golden Globe"],

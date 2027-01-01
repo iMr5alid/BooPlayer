@@ -9,10 +9,13 @@ import { titled } from "../tmdb";
 import { focusIn, focusOn, focused, KEY, move, useKeys, useScope } from "../ui/focus";
 import { Icon, type IconName } from "../ui/Icon";
 import { Button, Marks, Spinner } from "../ui/parts";
-import { choose, sheetOpen } from "../ui/Sheet";
+import { choose, chooseQuality, sheetOpen } from "../ui/Sheet";
 import { clock, endsAt, episodeLabel, sceneName, shifted, t } from "../words";
 import { Engine } from "./engine";
+import { OtherCopy } from "./OtherCopy";
+import { review, type Review } from "./otherCopy";
 import { loadPreviews, type Previews } from "./previews";
+import { thisTv } from "./profile";
 import { FIND, searchSubtitles } from "./search";
 import { linesAt, loadSubtitles, type Cue } from "./subtitles";
 import { streamName } from "./tracks";
@@ -33,11 +36,30 @@ export function stretches(chapters: Chapter[] | undefined, length: number): Stre
 export function Player({ request, onClose }: { request: PlayRequest; onClose: () => void }) {
   const app = useApp();
   const [current, setCurrent] = useState(request);
+  // What plays, once there's nothing in it the TV lacks or the viewer has settled that.
+  const [ready, setReady] = useState<PlayRequest | null>(null), [asking, setAsking] = useState<Review | null>(null);
+  const settle = useCallback((settled: PlayRequest) => { setAsking(null); setReady(settled); }, []);
+  useEffect(() => {
+    let live = true;
+    void thisTv().then(tv => review(current, { emby: app.emby, library: app.library, tv, settings: getSettings() })).then(
+      found => { if (live) { if (found.missing.length) { setReady(null); setAsking(found); } else settle(found.request); } },
+      // The player says what went wrong, and offers to try again.
+      error => { console.warn("[BooPlayer]", error); if (live) settle(current); });
+    return () => { live = false; };
+  }, [app, current, settle]);
   const done = useCallback((left: ReturnType<Engine["close"]>) => {
     if (left) patchUserData(left.item.Id, left.finished ? { Played: true, PlaybackPositionTicks: 0 } : { PlaybackPositionTicks: Math.round(left.at * TICKS) });
   }, []);
-  return <Screen key={`${current.item.Id}:${current.sourceId ?? ""}`} app={app} request={current} onDone={done} onClose={onClose}
+  if (asking) return <OtherCopy emby={app.emby} review={asking} onPlay={settle} onClose={onClose} />;
+  if (!ready) return <Opening onClose={onClose} />;
+  return <Screen key={`${ready.item.Id}:${ready.sourceId ?? ""}`} app={app} request={ready} onDone={done} onClose={onClose}
     onNext={item => setCurrent({ item, fromStart: true })} />;
+}
+
+/** The moment before it's known how a file plays. */
+function Opening({ onClose }: { onClose: () => void }) {
+  useKeys(key => { if (key === KEY.back) onClose(); return true; });
+  return <div className="player bare"><Spinner /></div>;
 }
 
 function Screen({ app, request, onDone, onClose, onNext }: {
@@ -207,7 +229,7 @@ function Screen({ app, request, onDone, onClose, onNext }: {
     if (value != null && value !== plan?.sound?.Index) now?.setSound(value);
   };
   const pickQuality = async () => {
-    const value = await choose(t.quality, qualities(plan?.source.Bitrate, videoOf(plan?.source.MediaStreams)?.Width), now?.maxBitrate ?? 0);
+    const value = await chooseQuality(t.quality, qualities(plan?.source.Bitrate, videoOf(plan?.source.MediaStreams)?.Width), now?.maxBitrate ?? 0);
     if (value != null && value !== now?.maxBitrate) now?.setQuality(value);
   };
   const pickSpeed = async () => {

@@ -11,7 +11,7 @@
 import type { MediaSource, Stream } from "../emby/types";
 import { displayHdrReady, displaySupportsHdr } from "../hopper/platform/displayHdr";
 import { lunaAvailable, lunaCall } from "../hopper/platform/luna";
-import { rangeOf, videoOf } from "../quality";
+import { rangeOf, resolutionOf, videoOf } from "../quality";
 
 export type Tv = {
   /** As LG names it: 5, 6, 22, 23 and on. */
@@ -149,19 +149,29 @@ export type Way = "direct" | "remux" | "convert";
 
 export const wayFor = (tv: Tv, source: MediaSource, sound: Stream | undefined): Way => waysFor(tv, source, sound)[0];
 
+const CODECS: Record<string, string> = { h264: "H.264", hevc: "HEVC", h265: "HEVC", av1: "AV1", vp8: "VP8", vp9: "VP9", vc1: "VC-1", wmv3: "WMV", mpeg1video: "MPEG-1", mpeg2video: "MPEG-2", mpeg4: "MPEG-4" };
+
+/** What there is in the picture of a file that this TV can't show, by name. */
+export function lacks(tv: Tv, source: MediaSource): string[] {
+  const video = videoOf(source.MediaStreams);
+  if (!video) return [];
+  const codec = (video.Codec ?? "").toLowerCase(), range = rangeOf(video), name = CODECS[codec] ?? codec.toUpperCase();
+  const known = [source.Container, "mp4", "ts"].some(one => picturesFrom(tv, one).includes(codec));
+  const tall = (video.Width ?? 0) > 1920 || (video.Height ?? 0) > 1088;
+  return [
+    ...(tall && !tv.uhd ? [resolutionOf(video) ?? "4K"] : []),
+    ...(range !== "SDR" && !tv.hdr || range === "Dolby Vision" && !tv.dolbyVision && !hasBase(video) ? [range] : []),
+    ...(!known ? [name || "?"] : codec === "h264" && /10/.test(video.Profile ?? "") ? [`${name} 10-bit`] : [])
+  ];
+}
+
 /** The ways to play it, the best first. `findsSound`: whether the TV can turn on the one that was picked. */
 export function waysFor(tv: Tv, source: MediaSource, sound: Stream | undefined, findsSound = true): Way[] {
   const video = videoOf(source.MediaStreams);
   if (!video) return ["direct", "convert"];
   const codec = (video.Codec ?? "").toLowerCase(), range = rangeOf(video);
-  const anywhere = [...new Set([...picturesFrom(tv, "mp4"), ...picturesFrom(tv, "ts")])];
-  const tall = (video.Width ?? 0) > 1920 || (video.Height ?? 0) > 1088;
-  const tenBit = /10/.test(video.Profile ?? "");
-  const tooMuch = tall && !tv.uhd || range !== "SDR" && !tv.hdr || codec === "h264" && tenBit
-    || range === "Dolby Vision" && !tv.dolbyVision && !hasBase(video);
-  if (tooMuch) return ["convert"];
+  if (lacks(tv, source).length) return ["convert"];
   const wrapped = picturesFrom(tv, source.Container).includes(codec);
-  if (!wrapped && !anywhere.includes(codec)) return ["convert"];
   // Dolby Vision doesn't come through an MKV before webOS 25. In another wrapping it does, save for the
   // two layers of a disc's, of which an LG only ever shows the ordinary one.
   const lostInMkv = range === "Dolby Vision" && !layered(video) && tv.dolbyVision && tv.webos < 25 && kindOf(source.Container) === "mkv";

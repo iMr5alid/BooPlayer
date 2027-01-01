@@ -4,7 +4,7 @@ import type { Emby } from "./emby/api";
 import type { Item } from "./emby/types";
 import type { Library, Tile } from "./library";
 
-export type Tab = "home" | "search" | "explore" | "libraries" | "settings";
+export type Tab = "home" | "search" | "explore" | "surprise" | "libraries" | "settings";
 export type PlayRequest = { item: Item; sourceId?: string; audio?: number; subtitle?: number; fromStart?: boolean };
 export type Route =
   | { name: Tab }
@@ -19,7 +19,8 @@ export type Route =
 export type App = {
   emby: Emby;
   library: Library;
-  open(route: Route): void;
+  /** Goes to a page, or puts it in place of the one that's open. */
+  open(route: Route, instead?: boolean): void;
   tab(tab: Tab | "me"): void;
   back(): void;
   play(request: PlayRequest): void;

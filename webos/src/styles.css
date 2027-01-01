@@ -272,6 +272,29 @@ html[dir="ltr"] .card.small .over .logo { object-position: left bottom; }
 .howfar { position: absolute; right: 80px; left: 80px; bottom: 0; height: 5px; border-radius: 3px; background: rgba(255, 255, 255, .2); display: none; }
 .about.episode { padding: 18px 80px 0; max-width: 1300px; min-height: 92px; color: rgba(255, 255, 255, .7); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 
+/* --- Surprise Me ------------------------------------------------------------- */
+.asking-it { padding: 70px 80px 0; animation: in .36s both; }
+.steps { display: flex; align-items: center; gap: 10px; font-size: 24px; color: rgba(255, 255, 255, .7); }
+.steps i { width: 22px; height: 8px; border-radius: 4px; background: rgba(255, 255, 255, .25); }
+.steps i.on { background: var(--gold); }
+.steps i.now { width: 54px; background: var(--gold); }
+.steps span { padding: 0 8px; }
+.asking-it h1 { padding: 14px 0 26px; font-size: 56px; line-height: 1.35; font-weight: 800; }
+.answers { display: flex; gap: 28px; padding-bottom: 28px; }
+.answers.lone { padding-top: 110px; }
+.over .sort { position: absolute; top: 20px; right: 22px; color: #F0D9A8; }
+html[dir="ltr"] .over .sort { right: auto; left: 22px; }
+.hero.picked { height: 1080px; padding-bottom: 96px; }
+.hero .why { font-size: 27px; font-weight: 700; color: var(--gold); }
+.reel { position: absolute; top: 0; left: 0; right: 0; bottom: 0; overflow: hidden; background: #000; animation: in .3s both; }
+.reel .strip { position: absolute; top: 240px; left: 760px; width: 400px; height: 600px; will-change: transform; }
+.reel .strip > div { position: absolute; top: 0; width: 400px; height: 600px; border-radius: 22px; overflow: hidden; background: var(--pane); }
+.reel .img { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 30px; }
+.reel .img img { width: 100%; height: 100%; object-fit: cover; }
+.reel .strip .last { animation: land .5s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes land { to { transform: scale(1.1); } }
+.reel > i { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(to right, #000, rgba(0, 0, 0, .55) 38%, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, .55) 62%, #000); }
+
 /* --- The menu ---------------------------------------------------------------- */
 .rail { position: absolute; top: 0; right: 0; bottom: 0; width: 124px; overflow: hidden; transition: width .2s ease-out; z-index: 5; }
 .rail::before { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 520px; background: linear-gradient(to left, rgba(0, 0, 0, .97), rgba(0, 0, 0, .92) 68%, rgba(0, 0, 0, 0)); opacity: 0; transition: opacity .2s; }
@@ -307,6 +330,7 @@ html[dir="ltr"] .entry .box, html[dir="ltr"] .entry .label { margin-right: 0; ma
 html[dir="ltr"] .sheet { left: auto; right: 0; animation-name: slide-ltr; }
 @keyframes slide-ltr { from { transform: translateX(120px); opacity: 0; } }
 .sheet h2 { padding: 0 54px 26px; font-size: 34px; }
+.sheet p { padding: 0 54px 26px; font-size: 25px; line-height: 1.55; opacity: .75; }
 .sheet .view, html[dir="ltr"] .sheet .view { position: relative; left: 0; right: 0; flex: 1; }
 .options { position: absolute; left: 0; right: 0; padding: 6px 34px 60px; }
 .option { width: 100%; min-height: 78px; padding: 12px 22px; border-radius: 22px; display: flex; align-items: center; gap: 18px; text-align: right; font-weight: 500; }
@@ -424,6 +448,20 @@ html[dir="ltr"] .ends { margin-right: 0; margin-left: auto; }
 .words.high { top: 70px; }
 .words p span { -webkit-box-decoration-break: clone; box-decoration-break: clone; border-radius: 8px; }
 .skip { position: absolute; left: 80px; bottom: 150px; transition: bottom .2s; }
+.othercopy { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #000; z-index: 20; animation: in .26s both; }
+.othercopy .heroart { opacity: .5; }
+.othercopy .inside { position: absolute; top: 0; left: 120px; right: 120px; bottom: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.othercopy h1 { max-width: 1240px; padding-bottom: 34px; font-size: 58px; line-height: 1.4; font-weight: 700; }
+.lacks { padding-bottom: 18px; display: flex; align-items: center; gap: 18px; font-size: 36px; font-weight: 600; }
+.lacks svg { color: #ff5a52; }
+.goes { padding: 30px 0 44px; display: flex; align-items: center; gap: 28px; font-size: 36px; font-weight: 600; opacity: .8; }
+.goes.there { color: var(--gold); opacity: 1; }
+.count { position: relative; width: 112px; height: 112px; flex: none; color: #fff; }
+.count svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; transform: rotate(-90deg); fill: none; stroke: rgba(255, 255, 255, .16); stroke-width: 7; stroke-linecap: round; }
+.count circle + circle { stroke: var(--gold); stroke-dasharray: 100 200; }
+.count .run { animation: empty 3s linear both; }
+.count b { position: absolute; top: 0; left: 0; width: 100%; line-height: 112px; text-align: center; font-size: 46px; animation: in .18s both; }
+@keyframes empty { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 100; } }
 .player:not(.bare) .skip { bottom: 300px; }
 .skip .button, .nextcard .button { background: rgba(31, 31, 34, .92); }
 .skip .button:focus, .nextcard .button:focus { background: var(--gold); }

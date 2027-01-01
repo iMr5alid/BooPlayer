@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useApp, useLoaded, useShown, type App } from "../app";
 import { backdrop, logo } from "../emby/api";
 import type { Item, MediaSource, Stream } from "../emby/types";
+import type { Version } from "../library";
 import { marksOf } from "../quality";
 import { patched, setSaved, setWatched, useRound, useSettings } from "../store";
 import { episodesOf, peopleOf, useTitle } from "../tmdb";
@@ -9,7 +10,7 @@ import { useStart } from "../ui/focus";
 import { Button, Empty, EpisodeCard, Img, Marks, PersonCard, PosterCard, Rating, Row, share, Spinner, Words } from "../ui/parts";
 import { choose } from "../ui/Sheet";
 import { inLine } from "../language";
-import { episodeLabel, genreName, length, seasonName, seasonsIn, shortEpisode, t } from "../words";
+import { alsoIn, episodeLabel, genreName, length, seasonName, seasonsIn, shortEpisode, t } from "../words";
 import { FIND, searchSubtitles } from "../player/search";
 import { preferredAudio, preferredSubtitle, streamName, subtitleStreams } from "../player/tracks";
 import { Page } from "./Page";
@@ -62,6 +63,13 @@ export function TitlePage({ id, known }: { id: string; known?: Item }) {
   const sounds = useMemo(() => tracks?.filter(one => one.Type === "Audio") ?? [], [tracks]);
   const words = useMemo(() => subtitleStreams(tracks), [tracks]);
   const sound = sounds.find(one => one.Index === audio) ?? preferredAudio(sounds, source?.DefaultAudioStreamIndex, settings);
+  // The other qualities it's there in, in this library or another one.
+  const versions = useLoaded(async () => full ? { id: full.Id, all: await app.library.versions(full, full.MediaSources?.[0]?.Id) } : null, [full?.Id]).value;
+  const others = versions?.id === id ? versions.all.filter(one => one.item.Id !== id || (one.sourceId != null && one.sourceId !== source?.Id)) : [];
+  const goTo = (one: Version) => {
+    if (one.item.Id !== id) return app.open({ name: "title", id: one.item.Id, item: one.item }, true);
+    setSource(one.sourceId); setAudio(undefined); setSubtitle(undefined);
+  };
   const word = subtitle === -1 ? undefined : words.find(one => one.Index === subtitle) ?? (subtitle == null ? preferredSubtitle(words, sound, settings) : undefined);
 
   const playing = useRef<string | undefined>(undefined);
@@ -104,6 +112,10 @@ export function TitlePage({ id, known }: { id: string; known?: Item }) {
               {part != null ? t.resume : t.play}{item.Type === "Series" && playable?.IndexNumber != null ? ` · ${shortEpisode(playable)}` : ""}
             </Button>
             {part != null && <Button icon="arrow-counter-clockwise" label={t.fromStart} onPress={() => play(true)} />}
+            {others.length > 0 && <Button icon="arrows-left-right-duotone" onPress={() => {
+              if (others.length === 1) return goTo(others[0]);
+              void choose(t.version, others.map((one, at) => ({ value: at, label: one.name }))).then(at => { if (at != null) goTo(others[at]); });
+            }}>{alsoIn(others.map(one => one.name).join(" · "))}</Button>}
             <SaveButton item={item} /><WatchedButton item={item} />
           </div>
           {playable && (

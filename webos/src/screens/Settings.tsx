@@ -9,7 +9,7 @@ import { setSettings, type Language, useSettings } from "../store";
 import { hasTmdb } from "../tmdb";
 import { focusIn, KEY, useKeys } from "../ui/focus";
 import { Avatar, Button, PosterCard, Row, WatchingCard } from "../ui/parts";
-import { choose } from "../ui/Sheet";
+import { choose, chooseQuality } from "../ui/Sheet";
 import { Icon, type IconName } from "../ui/Icon";
 import { languageName, t } from "../words";
 import { ViewerForm } from "./Login";
@@ -49,7 +49,7 @@ export function SettingsPage() {
       <Line first icon="translate-duotone" label={t.appLanguage} value={OWN.find(one => one.value === language)?.label} onPress={() => void choose(t.appLanguage, OWN, language).then(value => { if (value) setLanguage(value); })} />
       {hasTmdb && <Line icon="film-slate-duotone" label={t.arabicTitles} value={now.arabicTitles ? t.on : t.off} onPress={() => setSettings({ arabicTitles: !now.arabicTitles })} />}
       <h3>{t.play_}</h3>
-      <Line icon="monitor-duotone" label={t.maxQuality} value={quality} onPress={() => void choose(t.maxQuality, qualities(undefined, undefined).map(one => one.value ? one : { ...one, note: t.maxQualityNote }), now.maxBitrate).then(value => { if (value != null) setSettings({ maxBitrate: value }); })} />
+      <Line icon="monitor-duotone" label={t.maxQuality} value={quality} onPress={() => void chooseQuality(t.maxQuality, qualities(undefined, undefined).map(one => one.value ? one : { ...one, note: t.maxQualityNote }), now.maxBitrate).then(value => { if (value != null) setSettings({ maxBitrate: value }); })} />
       <Line icon="television-duotone" label={t.autoNext} value={now.autoNext ? t.on : t.off} onPress={() => setSettings({ autoNext: !now.autoNext })} />
       <Line icon="timer-duotone" label={t.autoSkip} value={now.autoSkip ? t.on : t.off} onPress={() => setSettings({ autoSkip: !now.autoSkip })} />
       <Line icon="speaker-high-duotone" label={t.audioLanguage} value={languageName(now.audioLanguage) ?? t.asFile} onPress={() => void choose(t.audioLanguage, languages(t.asFile), now.audioLanguage).then(value => { if (value != null) setSettings({ audioLanguage: value }); })} />
