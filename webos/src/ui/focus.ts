@@ -1,15 +1,19 @@
 /**
  * Moves the remote's focus. A page is a stack of rows, `data-row`, and a row is
  * a line of things marked `data-f`. Up and down go to the row over or under,
- * left and right along the row, and past its left end to the menu.
+ * left and right along the row, and before its first thing to the menu.
  *
  * `data-row="near"` takes the thing closest to where the remote came from, for
- * grids. Any other row takes the one it was last on.
+ * grids. Any other row takes the one it was last on. `data-row="block"` has
+ * things over each other, which all four keys go between.
  */
 import { useEffect, useRef, type RefObject } from "react";
+import { rtl } from "../language";
 
 export const KEY = { left: 37, up: 38, right: 39, down: 40, ok: 13, back: 461, play: 415, pause: 19, playPause: 10252, stop: 413, rewind: 412, forward: 417, red: 403, green: 404, yellow: 405, blue: 406, info: 457 } as const;
 
+/** The menu stands on the side reading starts from. */
+const TO_MENU = rtl ? KEY.right : KEY.left, TO_PAGE = rtl ? KEY.left : KEY.right;
 const HOLD_MS = 550;
 const MOVE_MS = 260;
 const last = new WeakMap<Element, HTMLElement>();
@@ -81,12 +85,13 @@ export function reveal(node: HTMLElement, quick = false) {
   const track = node.closest<HTMLElement>("[data-track]");
   const frame = track?.parentElement;
   if (track && frame) {
-    // The row reads from the right, so its first card stands at the right edge.
+    // The first card stands at the edge reading starts from.
     const edge = Number(track.dataset.track) || 0;
     const { x } = offsetIn(node, track);
-    const fromRight = track.offsetWidth - x - node.offsetWidth;
+    const before = rtl ? track.offsetWidth - x - node.offsetWidth : x;
     const room = Math.max(0, track.scrollWidth + edge - frame.clientWidth);
-    slide(track, "X", Math.min(Math.max(0, fromRight - edge), room), quick);
+    const to = Math.min(Math.max(0, before - edge), room);
+    slide(track, "X", rtl ? to : -to, quick);
   }
   const page = node.closest<HTMLElement>("[data-page]");
   const view = page?.parentElement;
@@ -142,7 +147,26 @@ export function useScope(ref: RefObject<HTMLElement | null>, on = true) {
   }, [ref, on]);
 }
 
-export function move(key: number): boolean {
+/** What's next to [at] on the side of [key], in a row of things that stand over each other. */
+function beside(all: HTMLElement[], at: HTMLElement, key: number): HTMLElement | null {
+  const from = at.getBoundingClientRect(), sideways = key === KEY.left || key === KEY.right;
+  let best: HTMLElement | null = null, least = Infinity;
+  for (const node of all) {
+    if (node === at) continue;
+    const to = node.getBoundingClientRect();
+    const x = to.left + to.width / 2 - from.left - from.width / 2, y = to.top + to.height / 2 - from.top - from.height / 2;
+    const ahead = key === KEY.left ? -x : key === KEY.right ? x : key === KEY.up ? -y : y, aside = Math.abs(sideways ? y : x);
+    // Only what it's level with: otherwise the key leads out of the block.
+    if (ahead < 20 || aside >= (sideways ? from.height + to.height : from.width + to.width) / 2 - 20) continue;
+    // Of two that are as far, the upper one.
+    const away = ahead * 4 + aside + (y > 0 ? 30 : 0);
+    if (away < least) { least = away; best = node; }
+  }
+  return best;
+}
+
+/** [held] is for a key that's kept down, which stops at a row's end rather than going on to the menu. */
+export function move(key: number, held = false): boolean {
   const root = scope();
   if (!root) return false;
   const at = focused();
@@ -150,6 +174,8 @@ export function move(key: number): boolean {
   const row = at.closest<HTMLElement>("[data-row]");
   const rail = root.querySelector<HTMLElement>("[data-rail]");
   const inRail = rail?.contains(at) ?? false;
+  const block = row?.dataset.row === "block" ? row : null, near = block && beside(inRow(block), at, key);
+  if (near) { focusOn(near); return true; }
   if (key === KEY.up || key === KEY.down) {
     const rows = rowsOf(inRail ? rail! : root).filter(one => inRail || !rail?.contains(one));
     const next = rows[rows.indexOf(row!) + (key === KEY.up ? -1 : 1)];
@@ -157,7 +183,7 @@ export function move(key: number): boolean {
     return true;
   }
   if (inRail) {
-    if (key === KEY.right) {
+    if (key === TO_PAGE) {
       const page = root.querySelector<HTMLElement>("[data-body]");
       const before = page && last.get(page);
       if (before && before.isConnected && canTake(before)) focusOn(before, true);
@@ -167,9 +193,9 @@ export function move(key: number): boolean {
   }
   if (!row) return true;
   const all = inRow(row), flip = getComputedStyle(row).direction === "rtl" ? -1 : 1;
-  const next = all[all.indexOf(at) + (key === KEY.right ? flip : -flip)];
+  const next = block ? null : all[all.indexOf(at) + (key === KEY.right ? flip : -flip)];
   if (next) { focusOn(next); return true; }
-  if (key === KEY.left && rail && row.dataset.edge !== "stay") {
+  if (key === TO_MENU && !held && rail && row.dataset.edge !== "stay") {
     const body = at.closest("[data-body]");
     if (body) last.set(body, at);
     focusOn(rail.querySelector<HTMLElement>('[data-f="first"]') ?? rail.querySelector<HTMLElement>("[data-f]"));
@@ -216,7 +242,7 @@ function onKeyDown(event: KeyboardEvent) {
   if (key === KEY.left || key === KEY.right || key === KEY.up || key === KEY.down) {
     if (typing() && (key === KEY.left || key === KEY.right)) return;
     event.preventDefault();
-    move(key);
+    move(key, event.repeat);
   }
 }
 

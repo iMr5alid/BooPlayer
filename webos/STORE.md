@@ -13,12 +13,12 @@ pages couldn't be read from here, so check the list against the checklist's curr
 - An ended sign-in leads back to the sign-in page.
 - No text under 20 px, and main buttons over 75 px.
 - `requiredACG` in `appinfo.json`.
+- English, from the sign-in page on: the button under the ways in changes the language.
 
 ## Still missing
 
 - [ ] A way in without an account: a library of free clips, short enough to try resuming, in H.264
       and AAC so that nothing needs converting. Hopper and Jellyfin both gave LG a server to test on.
-- [ ] English. The app speaks Arabic alone, and whoever reviews it has to be able to read it.
 - [ ] A privacy policy at an address of its own, and a page to reach the seller.
 - [ ] LG's two documents, the self checklist and the UX scenario. An app isn't reviewed without them.
 - [ ] Every item tried on a real TV: unplugging it mid-play, turning it off and on, a lost

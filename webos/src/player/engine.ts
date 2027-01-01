@@ -6,7 +6,7 @@
 import type Hls from "hls.js";
 import type { FragmentLoaderContext, HlsConfig } from "hls.js";
 import type { Emby } from "../emby/api";
-import { TICKS, type Item } from "../emby/types";
+import { TICKS, type Item, type MediaSource } from "../emby/types";
 import { EarlyEnd } from "../hopper/core/earlyEnd";
 import { nextSeekStep, type SeekStep } from "../hopper/core/seekLanding";
 import { bufferedEndAt, HLS_JS_RECOVERY_RULE, NEW_STREAM_RULE, SkipWatch } from "../hopper/core/skipWatch";
@@ -14,7 +14,7 @@ import { installSplitSourceBuffer } from "../hopper/platform/splitSourceBuffer";
 import { patientGapController } from "../hopper/platform/startGap";
 import { getSettings } from "../store";
 import { makePlan, NoStream, type Plan, type Wanted } from "./plan";
-import { sameLanguage } from "./tracks";
+import { sameLanguage, subtitleStreams } from "./tracks";
 import { AHEAD, TrueTime, withoutEdits } from "./trueTime";
 
 export type State = "loading" | "playing" | "paused" | "waiting" | "ended" | "failed" | "stopped";
@@ -351,6 +351,14 @@ export class Engine {
     this.wanted = { ...this.wanted, subtitle: index };
     this.report("Progress", "SubtitleTrackChange");
     this.tell(this);
+  }
+
+  /** Shows a subtitle the server got just now. */
+  addSubtitle(source: MediaSource, index: number) {
+    if (!this.plan || source.Id !== this.plan.source.Id) return;
+    const subtitles = subtitleStreams(source.MediaStreams);
+    this.plan = { ...this.plan, subtitles };
+    this.setSubtitle(index);
   }
 
   setQuality(maxBitrate: number) {

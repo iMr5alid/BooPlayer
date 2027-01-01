@@ -1,8 +1,11 @@
 /** The questions the screens ask a server about its films and shows. */
+import { winners } from "./awards";
 import type { Emby, Query } from "./emby/api";
 import type { Item } from "./emby/types";
 import { withMarks } from "./quality";
+import { hasTmdb, numbersFor } from "./tmdb";
 import { listType, outsideList, type ListName } from "./trends";
+import type { Award } from "./winners";
 
 export const FIELDS = "Genres,ProductionYear,ProviderIds,OfficialRating,RecursiveItemCount,Overview,OriginalTitle,CommunityRating,PrimaryImageAspectRatio";
 const TITLES = "Movie,Series";
@@ -59,7 +62,9 @@ export function shuffledToday<T>(list: T[], salt: number, day = today()): T[] {
   return all;
 }
 
-const hasBackdrop = (item: Item) => (item.BackdropImageTags?.length ?? 0) > 0;
+const imdbOf = (item: Item) => Object.entries(item.ProviderIds ?? {}).find(([name]) => name.toLowerCase() === "imdb")?.[1]?.toLowerCase();
+export type Awarded = { items: Item[]; won: Record<string, Award[]> };
+export const hasBackdrop = (item: Item) => (item.BackdropImageTags?.length ?? 0) > 0;
 
 export class Library {
   constructor(readonly emby: Emby) {}
@@ -82,7 +87,19 @@ export class Library {
     ]);
     const started = new Set(resume.Items.map(item => item.SeriesId).filter(Boolean));
     const ids = new Set(resume.Items.map(item => item.Id));
-    return withMarks([...resume.Items, ...next.Items.filter(item => !ids.has(item.Id) && !started.has(item.SeriesId))]);
+    return withMarks(await this.withShows([...resume.Items, ...next.Items.filter(item => !ids.has(item.Id) && !started.has(item.SeriesId))]));
+  }
+
+  private shows = new Map<string, Item>();
+  /** Episodes with the show they're of, which is what has a number elsewhere. */
+  async withShows(items: Item[]): Promise<Item[]> {
+    if (!hasTmdb) return items;
+    const wanted = [...new Set(items.flatMap(item => item.Type === "Episode" && item.SeriesId && !this.shows.has(item.SeriesId) ? item.SeriesId : []))];
+    if (wanted.length) {
+      const found = await this.ask({ Ids: wanted.join(","), IncludeItemTypes: "Series", Fields: "ProviderIds" }).catch(() => []);
+      for (const show of found) this.shows.set(show.Id, show);
+    }
+    return items.map(item => { const show = item.SeriesId && this.shows.get(item.SeriesId); return show ? { ...item, show } : item; });
   }
 
   async added(): Promise<Item[]> {
@@ -126,7 +143,7 @@ export class Library {
       const some = ids.slice(start, start + BATCH);
       const wanted = new Set(some);
       for (const item of await this.ask({ IncludeItemTypes: type, AnyProviderIdEquals: some.map(id => `imdb.${id}`).join(","), Limit: some.length * 2 })) {
-        const id = Object.entries(item.ProviderIds ?? {}).find(([name]) => name.toLowerCase() === "imdb")?.[1]?.toLowerCase();
+        const id = imdbOf(item);
         if (id && wanted.has(id) && !found.has(id)) found.set(id, item);
       }
     }
@@ -142,6 +159,44 @@ export class Library {
   async top(list: "movies" | "series"): Promise<Item[]> {
     const items = await this.trending(list);
     return items.length < FEWEST ? [] : items.slice(0, SIZE);
+  }
+
+  /** The newest award winners this server has, and what each of them won. */
+  async awarded(kind: "movies" | "series", most = 50): Promise<Awarded> {
+    const list = await winners(kind), won: Record<string, Award[]> = {};
+    const items = (await this.here(kind, list.map(one => one.id), most)).slice(0, most);
+    const byId = new Map(list.map(one => [one.id, one.awards]));
+    for (const item of items) won[item.Id] = byId.get(imdbOf(item) ?? "") ?? [];
+    return { items, won };
+  }
+
+  // --- Explore ---------------------------------------------------------------
+
+  /** A few of what people are watching that the viewer hasn't seen, other ones every day. */
+  async spotlight(most = 8): Promise<Item[]> {
+    const lists = await Promise.all([this.trending("movies", undefined, 30), this.trending("series", undefined, 30)]);
+    const items = takingTurns(lists.map((list, at) => shuffledToday(list.filter(item => hasBackdrop(item) && !item.UserData?.Played), 3 + at)));
+    return items.length < FEWEST ? [] : items.slice(0, most);
+  }
+
+  /** The genres of the day, each with the five titles that stand for it. */
+  async genresOfTheDay(tiles: Tile[], most = 2): Promise<{ tile: Tile; items: Item[] }[]> {
+    const found: { tile: Tile; items: Item[] }[] = [], taken = new Set<string>();
+    for (const tile of shuffledToday(tiles, 7).slice(0, 8)) {
+      if (found.length === most) break;
+      const lists = await Promise.all([this.trending("movies", tile.genre, 30), this.trending("series", tile.genre, 30)]).catch(() => []);
+      const more = await this.ask({ Genres: tile.genre, SortBy: "CommunityRating,SortName", SortOrder: "Descending", Limit: 24 });
+      const items: Item[] = [], seen = new Set<string>();
+      for (const item of [...takingTurns(lists), ...more]) {
+        if (!hasBackdrop(item) || seen.has(item.Id) || taken.has(item.Id)) continue;
+        seen.add(item.Id);
+        if (items.push(item) === 5) break;
+      }
+      if (items.length < 5) continue;
+      items.forEach(item => taken.add(item.Id));
+      found.push({ tile, items });
+    }
+    return found;
   }
 
   /** Titles close to what was watched and saved, a few of each, and what each was picked for. */
@@ -239,6 +294,12 @@ export class Library {
   }
 
   async search(words: string): Promise<Item[]> {
-    return this.ask({ SearchTerm: words, IncludeItemTypes: "Movie,Series,Episode,Person", Limit: 60 });
+    const of = (type: string, numbers: string[]) => numbers.length ? this.ask({ IncludeItemTypes: type, AnyProviderIdEquals: numbers.map(number => `tmdb.${number}`).join(",") }) : [];
+    const [here, elsewhere] = await Promise.all([
+      this.ask({ SearchTerm: words, IncludeItemTypes: "Movie,Series,Episode,Person", Limit: 60 }),
+      numbersFor(words).then(async ({ movies, series }) => (await Promise.all([of("Movie", movies), of("Series", series)])).reduce<Item[]>((all, some) => all.concat(some), []), () => [])
+    ]);
+    const known = new Set(here.map(item => item.Id));
+    return [...elsewhere.filter(item => !known.has(item.Id)), ...here];
   }
 }

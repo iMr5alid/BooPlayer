@@ -3,7 +3,13 @@ import { useSyncExternalStore } from "react";
 import type { Emby } from "./emby/api";
 import type { Item } from "./emby/types";
 
+export type Language = "ar" | "en";
+
 export type Settings = {
+  /** What the app speaks. */
+  language: Language;
+  /** Whether films and shows go by their Arabic names, posters and logos. What they're about always follows `language`. */
+  arabicTitles: boolean;
   autoNext: boolean;
   autoSkip: boolean;
   /** Bits a second, or 0 for the file as it is. */
@@ -22,6 +28,7 @@ export type Settings = {
 };
 
 const DEFAULTS: Settings = {
+  language: "ar", arabicTitles: false,
   autoNext: true, autoSkip: false, maxBitrate: 0, audioLanguage: "", subtitleLanguage: "ara", subtitlesOff: false,
   subtitleSize: 54, subtitleColor: "#FFFFFF", subtitleBack: 0, subtitlePlace: 72, subtitleBold: false,
   name: "", avatar: "", greeted: false
@@ -29,8 +36,8 @@ const DEFAULTS: Settings = {
 const KEY = "boo.settings";
 
 const listeners = new Set<() => void>();
-const subscribe = (listener: () => void) => { listeners.add(listener); return () => { listeners.delete(listener); }; };
-const tell = () => listeners.forEach(listener => listener());
+export const subscribe = (listener: () => void) => { listeners.add(listener); return () => { listeners.delete(listener); }; };
+export const tell = () => listeners.forEach(listener => listener());
 
 let settings: Settings = (() => {
   try { return { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY) ?? "{}") }; } catch { return DEFAULTS; }
@@ -57,12 +64,10 @@ export function patchUserData(id: string, change: NonNullable<Item["UserData"]>)
   round += 1;
   tell();
 }
+/** What changed about a title since, if anything. */
+export const changeOf = (id: string) => changed.get(id);
 export function patched<T extends Item>(item: T): T {
   const change = changed.get(item.Id);
-  return change ? { ...item, UserData: { ...item.UserData, ...change } } : item;
-}
-export function usePatched<T extends Item>(item: T): T {
-  const change = useSyncExternalStore(subscribe, () => changed.get(item.Id));
   return change ? { ...item, UserData: { ...item.UserData, ...change } } : item;
 }
 

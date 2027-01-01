@@ -3,10 +3,12 @@ import { useApp, useLoaded, useShown } from "../app";
 import { backdrop, logo } from "../emby/api";
 import type { Item } from "../emby/types";
 import { marksOf } from "../quality";
-import { setSaved, usePatched, useRound } from "../store";
+import { setSaved, useRound } from "../store";
+import { useTitle } from "../tmdb";
 import { useStart } from "../ui/focus";
 import { Button, Empty, Img, Marks, PosterCard, Rating, Row, Spinner, TileCard, WatchingCard, WideCard } from "../ui/parts";
-import { length, t } from "../words";
+import { inLine } from "../language";
+import { becauseOf, genreName, length, t } from "../words";
 import { Page } from "./Page";
 
 const TURN_MS = 9000;
@@ -14,7 +16,7 @@ const TURN_MS = 9000;
 /** The title that fills the top of Home, and the others that take turns with it. */
 function Hero({ items, at, onTurn, still }: { items: Item[]; at: number; onTurn: (to: number) => void; still: boolean }) {
   const app = useApp(), shown = useShown();
-  const item = usePatched(items[at]);
+  const given = items[at], item = useTitle(given, true);
   const sign = logo(app.emby, item);
   const [noSign, setNoSign] = useState<string | null>(null);
   useEffect(() => {
@@ -30,15 +32,15 @@ function Hero({ items, at, onTurn, still }: { items: Item[]; at: number; onTurn:
       {sign && noSign !== sign ? <img className="sign" src={sign} alt={item.Name} onError={() => setNoSign(sign)} /> : <h1 dir="auto">{item.Name}</h1>}
       <p className="line">
         <Rating value={item.CommunityRating} />
-        <span>{[item.ProductionYear, item.Type === "Series" ? t.series : length(item.RunTimeTicks), item.Genres?.[0]].filter(Boolean).join(" · ")}</span>
+        <span>{inLine(item.ProductionYear, item.Type === "Series" ? t.series : length(item.RunTimeTicks), genreName(item.Genres?.[0]))}</span>
         {marks?.id === item.Id && <Marks marks={marks.marks} />}
       </p>
       <p className="about" dir="auto">{item.Overview}</p>
       <div className="buttons" data-row="">
-        <Button main first icon="play-fill" onPress={() => app.play({ item })}>{t.play}</Button>
-        <Button icon="info-duotone" onPress={() => app.open({ name: "title", id: item.Id, item })}>{t.details}</Button>
+        <Button main first icon="play-fill" onPress={() => app.play({ item: given })}>{t.play}</Button>
+        <Button icon="info-duotone" onPress={() => app.open({ name: "title", id: given.Id, item: given })}>{t.details}</Button>
         <Button icon={item.UserData?.IsFavorite ? "bookmark-simple-fill" : "bookmark-simple-duotone"} on={item.UserData?.IsFavorite} label={t.addToList}
-          onPress={() => void setSaved(app.emby, item, !item.UserData?.IsFavorite).then(() => app.say(item.UserData?.IsFavorite ? t.removeFromList : t.inList), () => app.say(t.loadFailed))} />
+          onPress={() => void setSaved(app.emby, item, !item.UserData?.IsFavorite).then(() => app.say(item.UserData?.IsFavorite ? t.goneFromList : t.addedToList), () => app.say(t.loadFailed))} />
       </div>
       {items.length > 1 && <div className="dots">{items.map((one, index) => <i key={one.Id} className={index === at ? "on" : ""} />)}</div>}
     </div>
@@ -85,9 +87,9 @@ export function Home() {
       {!!added.value?.length && <Row title={t.added} onAll={() => app.open({ name: "list", title: t.added, load: start => library.ask({ SortBy: "DateCreated,SortName", SortOrder: "Descending", StartIndex: start, Limit: 60 }) })}>
         {added.value.map(item => <PosterCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
       {!!forYou.value?.items.length && <Row title={t.forYou} note={t.everyDay}>
-        {forYou.value.items.map(item => <WideCard key={item.Id} item={item} onReached={onReached} note={forYou.value!.because[item.Id] && `لأنك شاهدت ${forYou.value!.because[item.Id]}`} />)}</Row>}
-      {!!movies.value?.length && <Row title={t.topMovies}>{movies.value.map((item, place) => <PosterCard key={item.Id} item={item} rank={place + 1} onReached={onReached} />)}</Row>}
-      {!!series.value?.length && <Row title={t.topSeries}>{series.value.map((item, place) => <PosterCard key={item.Id} item={item} rank={place + 1} onReached={onReached} />)}</Row>}
+        {forYou.value.items.map(item => <WideCard key={item.Id} item={item} onReached={onReached} note={forYou.value!.because[item.Id] && becauseOf(forYou.value!.because[item.Id])} />)}</Row>}
+      {!!movies.value?.length && <Row title={t.topMovies}>{movies.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
+      {!!series.value?.length && <Row title={t.topSeries}>{series.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
       {!!platforms.value?.length && <Row title={t.platforms}>{platforms.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}
       {!!list.value?.length && <Row title={t.myList}>{list.value.map(item => <PosterCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
       {!!genres.value?.length && <Row title={t.genres}>{genres.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}

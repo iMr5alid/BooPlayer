@@ -10,7 +10,7 @@ import { flexGapFallback } from "./src/hopper/platform/flexGapFallback";
 const version = JSON.parse(readFileSync(resolve(__dirname, "package.json"), "utf8")).version as string;
 
 export default defineConfig({
-  define: { __APP_VERSION__: JSON.stringify(version) },
+  define: { __APP_VERSION__: JSON.stringify(version), __TMDB_KEY__: JSON.stringify((process.env.TMDB_KEY ?? "").trim()) },
   plugins: [
     react(),
     {
@@ -32,7 +32,7 @@ export default defineConfig({
           if (file.type !== "asset" || !file.fileName.endsWith(".css")) continue;
           const text = typeof file.source === "string" ? file.source : new TextDecoder().decode(file.source);
           file.source = cssMathFallback(text);
-          this.emitFile({ type: "asset", fileName: "flex-gap.css", source: cssMathFallback(flexGapFallback(text)) });
+          for (const side of ["rtl", "ltr"] as const) this.emitFile({ type: "asset", fileName: `flex-gap-${side}.css`, source: cssMathFallback(flexGapFallback(text, side)) });
         }
       }
     },

@@ -3,20 +3,21 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useApp, useLoaded, useShown, type Route } from "../app";
 import { backdrop } from "../emby/api";
 import type { Item } from "../emby/types";
-import { FIELDS, type Tile } from "../library";
+import { FIELDS, hasBackdrop, type Tile } from "../library";
 import { focusIn, KEY, useKeys } from "../ui/focus";
 import { Icon, type IconName } from "../ui/Icon";
-import { Button, Empty, Img, PersonCard, PosterCard, Row, Spinner, TileCard, WideCard, EpisodeCard } from "../ui/parts";
-import { t } from "../words";
+import { Button, Empty, EpisodeCard, Img, LeadCard, PersonCard, PosterCard, Row, SmallCard, Spinner, TileCard, WideCard } from "../ui/parts";
+import { AWARDS_OF, awardNames, AwardsCard, AwardShapes, awardsTitle } from "../ui/awards";
+import { genreName, t } from "../words";
 import { Grid } from "./Grid";
 import { Page } from "./Page";
 
 const SORTS: [string, string, string][] = [
-  ["DateCreated,SortName", "Descending", "الأحدث إضافة"],
-  ["SortName", "Ascending", "الاسم"],
-  ["PremiereDate,SortName", "Descending", "سنة الإصدار"],
-  ["CommunityRating,SortName", "Descending", "التقييم"],
-  ["Random", "Ascending", "عشوائي"]
+  ["DateCreated,SortName", "Descending", t.sortAdded],
+  ["SortName", "Ascending", t.sortName],
+  ["PremiereDate,SortName", "Descending", t.sortYear],
+  ["CommunityRating,SortName", "Descending", t.sortRating],
+  ["Random", "Ascending", t.sortRandom]
 ];
 
 export function LibraryPage({ view }: { view: Item }) {
@@ -33,7 +34,7 @@ export function LibraryPage({ view }: { view: Item }) {
   return <Grid title={view.Name} load={load} head={inSet || view.CollectionType === "boxsets" ? undefined : (
     <div className="buttons choices" data-row="" data-stop="200">
       {SORTS.map(([by, , name], at) => <Button key={by} on={at === sort} onPress={() => setSort(at)}>{name}</Button>)}
-      <Button icon="eye-duotone" on={unwatched} onPress={() => setUnwatched(!unwatched)}>غير المُشاهَد</Button>
+      <Button icon="eye-duotone" on={unwatched} onPress={() => setUnwatched(!unwatched)}>{t.onlyUnwatched}</Button>
     </div>
   )} />;
 }
@@ -41,7 +42,7 @@ export function LibraryPage({ view }: { view: Item }) {
 export function TilePage({ tile }: { tile: Tile }) {
   const { library } = useApp();
   const load = useMemo(() => library.reader(tile), [library, tile]);
-  return <Grid title={tile.name} load={load} />;
+  return <Grid title={tile.genre ? genreName(tile.name)! : tile.name} load={load} />;
 }
 
 export function ListPage({ route }: { route: Extract<Route, { name: "list" }> }) {
@@ -52,6 +53,22 @@ export function PersonPage({ id, title }: { id: string; title: string }) {
   const { library } = useApp();
   const load = useCallback((start: number) => library.ask({ PersonIds: id, SortBy: "PremiereDate,SortName", SortOrder: "Descending", StartIndex: start, Limit: 80 }), [id, library]);
   return <Grid title={title} load={load} />;
+}
+
+/** The winners of the big awards: the newest in large pictures, and all of them under those. */
+export function AwardsPage({ kind }: { kind: "movies" | "series" }) {
+  const { library } = useApp();
+  const { value: awarded, failed, again } = useLoaded(() => library.awarded(kind), [kind, library]);
+  const load = useCallback(async (start: number) => start ? [] : awarded?.items ?? [], [awarded]);
+  const won = (item: Item) => awarded?.won[item.Id] ?? [];
+  if (!awarded) return failed ? <Empty words={t.loadFailed} onAgain={again} /> : <Spinner />;
+  const large = awarded.items.filter(hasBackdrop).slice(0, 8);
+  return <Grid title={awardsTitle(kind, " ")} load={load} note={item => <AwardShapes awards={won(item)} size={30} />} start="head" head={
+    <>
+      <AwardShapes awards={AWARDS_OF[kind]} size={56} />
+      {large.length > 2 && <Row stop={290}>{large.map((item, at) => <WideCard key={item.Id} big first={at === 0} item={item} width={760} note={awardNames(won(item))} />)}</Row>}
+    </>
+  } />;
 }
 
 const VIEW_ICON: Record<string, IconName> = { movies: "film-slate-duotone", tvshows: "television-duotone", boxsets: "squares-four-duotone" };
@@ -79,25 +96,55 @@ export function LibrariesPage() {
   );
 }
 
+/** A genre of the day over two rows: one title to read about, and four beside it. */
+function Spotlight({ tile, items, turned, onReached }: { tile: Tile; items: Item[]; turned?: boolean; onReached: (item: Item) => void }) {
+  const [lead, ...rest] = items;
+  return (
+    <section className="row" data-stop="24">
+      <h2><span dir="auto">{genreName(tile.name)}</span></h2>
+      <div className={`spot ${turned ? "turned" : "plain"}`} data-row="block">
+        <LeadCard item={lead} onReached={onReached} />
+        <div className="four">{rest.slice(0, 4).map(item => <SmallCard key={item.Id} item={item} onReached={onReached} />)}</div>
+      </div>
+    </section>
+  );
+}
+
 export function ExplorePage() {
   const app = useApp(), { library } = app;
   const [art, setArt] = useState<string | null>(null);
   const onReached = useCallback((item: Item) => setArt(backdrop(app.emby, item, 96)), [app.emby]);
-  const movies = useLoaded(() => library.trending("movies", undefined, 30), [library]);
-  const series = useLoaded(() => library.trending("series", undefined, 30), [library]);
+  const spotlight = useLoaded(() => library.spotlight(), [library]);
+  const movies = useLoaded(() => library.top("movies"), [library]);
+  const series = useLoaded(() => library.top("series"), [library]);
   const bestMovies = useLoaded(() => library.best("bestMovies"), [library]);
   const bestSeries = useLoaded(() => library.best("bestSeries"), [library]);
+  const wonMovies = useLoaded(() => library.awarded("movies"), [library]);
+  const wonSeries = useLoaded(() => library.awarded("series"), [library]);
   const genres = useLoaded(() => library.genres(), [library]);
-  const all = [movies, series, bestMovies, bestSeries, genres];
-  if (!all.some(one => one.value)) return all.some(one => one.failed) ? <Empty words={t.loadFailed} onAgain={() => all.forEach(one => one.again())} /> : <Spinner />;
+  const tiles = genres.value;
+  const days = useLoaded(async () => tiles ? library.genresOfTheDay(tiles) : undefined, [library, tiles]), ofTheDay = days.value ?? [];
+  // What loads late would push what the remote is on out of sight, so nothing under it comes before it.
+  const awards = (["movies", "series"] as const).map(kind => ({ kind, awarded: (kind === "movies" ? wonMovies : wonSeries).value })).filter(one => (one.awarded?.items.length ?? 0) > 2);
+  const settled = (days.value != null || days.failed || genres.failed) && [wonMovies, wonSeries].every(one => one.value || one.failed);
+  const all = [spotlight, movies, series, bestMovies, bestSeries, genres];
+  if (!spotlight.value && !spotlight.failed || !all.some(one => one.value)) return all.some(one => one.failed) ? <Empty words={t.loadFailed} onAgain={() => all.forEach(one => one.again())} /> : <Spinner />;
   const some = (items: Item[] | undefined) => (items?.length ?? 0) > 2 ? items! : [];
+  const top = (title: string, items: Item[] | undefined) => some(items).length > 0 && (
+    <Row title={title}>{items!.slice(0, 10).map((item, at) => <PosterCard key={item.Id} item={item} numbered rank={at + 1} width={200} onReached={onReached} />)}</Row>
+  );
+  const genre = (at: number) => ofTheDay[at] && <Spotlight {...ofTheDay[at]} turned={at % 2 > 0} onReached={onReached} />;
   return (
     <Page title={t.explore} art={art}>
-      {some(movies.value).length > 0 && <Row title={t.topMovies}>{movies.value!.map(item => <WideCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
-      {!!genres.value?.length && <Row title={t.genres}>{genres.value.map(tile => <TileCard key={tile.name} tile={tile} width={300} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}
-      {some(series.value).length > 0 && <Row title={t.topSeries}>{series.value!.map(item => <WideCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
-      {some(bestMovies.value).length > 0 && <Row title={t.bestMovies}>{bestMovies.value!.slice(0, 40).map((item, at) => <PosterCard key={item.Id} item={item} rank={at + 1} onReached={onReached} />)}</Row>}
-      {some(bestSeries.value).length > 0 && <Row title={t.bestSeries}>{bestSeries.value!.slice(0, 40).map((item, at) => <PosterCard key={item.Id} item={item} rank={at + 1} onReached={onReached} />)}</Row>}
+      {some(spotlight.value).length > 0 && <Row title={t.popularNow} note={t.everyDay}>{spotlight.value!.map(item => <WideCard key={item.Id} big item={item} width={760} onReached={onReached} />)}</Row>}
+      {top(t.topMovies, movies.value)}
+      {!!genres.value?.length && <Row title={t.genres}>{genres.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}
+      {genre(0)}
+      {settled && top(t.topSeries, series.value)}
+      {settled && awards.length > 0 && <div className="awardcards" data-row="" data-stop="120">{awards.map(one => <AwardsCard key={one.kind} kind={one.kind} awarded={one.awarded!} onPress={() => app.open({ name: "awards", kind: one.kind })} />)}</div>}
+      {settled && some(bestMovies.value).length > 0 && <Row title={t.bestMovies}>{bestMovies.value!.slice(0, 40).map((item, at) => <PosterCard key={item.Id} item={item} rank={at + 1} onReached={onReached} />)}</Row>}
+      {genre(1)}
+      {settled && some(bestSeries.value).length > 0 && <Row title={t.bestSeries}>{bestSeries.value!.slice(0, 40).map((item, at) => <PosterCard key={item.Id} item={item} rank={at + 1} onReached={onReached} />)}</Row>}
     </Page>
   );
 }
@@ -133,9 +180,9 @@ export function SearchPage() {
       </div>
       {failed && <p className="hint">{t.loadFailed}</p>}
       {found && !found.items.length && <p className="hint">{t.noResults}</p>}
-      {of("Movie").length > 0 && <Row title="أفلام">{of("Movie").map(item => <PosterCard key={item.Id} item={item} />)}</Row>}
-      {of("Series").length > 0 && <Row title="مسلسلات">{of("Series").map(item => <PosterCard key={item.Id} item={item} />)}</Row>}
-      {of("Person").length > 0 && <Row title="أشخاص">{of("Person").map(item => <PersonCard key={item.Id} person={{ Id: item.Id, Name: item.Name, PrimaryImageTag: item.ImageTags?.Primary }} />)}</Row>}
+      {of("Movie").length > 0 && <Row title={t.movies}>{of("Movie").map(item => <PosterCard key={item.Id} item={item} />)}</Row>}
+      {of("Series").length > 0 && <Row title={t.seriesMany}>{of("Series").map(item => <PosterCard key={item.Id} item={item} />)}</Row>}
+      {of("Person").length > 0 && <Row title={t.people}>{of("Person").map(item => <PersonCard key={item.Id} person={{ Id: item.Id, Name: item.Name, PrimaryImageTag: item.ImageTags?.Primary }} />)}</Row>}
       {of("Episode").length > 0 && <Row title={t.episodes}>{of("Episode").map(item => <EpisodeCard key={item.Id} item={item} />)}</Row>}
       {!found && !!suggestions.value?.length && <Row title={t.topMovies}>{suggestions.value.map(item => <PosterCard key={item.Id} item={item} />)}</Row>}
     </Page>

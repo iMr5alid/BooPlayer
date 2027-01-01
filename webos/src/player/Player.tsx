@@ -3,14 +3,17 @@ import { useApp, type PlayRequest } from "../app";
 import { backdrop, wide } from "../emby/api";
 import { TICKS, type Chapter, type Item } from "../emby/types";
 import { marksOf, videoOf } from "../quality";
+import { inLine, locale, rtl } from "../language";
 import { getSettings, patched, patchUserData, setSettings, useSettings } from "../store";
+import { titled } from "../tmdb";
 import { focusIn, focusOn, focused, KEY, move, useKeys, useScope } from "../ui/focus";
 import { Icon, type IconName } from "../ui/Icon";
 import { Button, Marks, Spinner } from "../ui/parts";
 import { choose, sheetOpen } from "../ui/Sheet";
-import { clock, episodeLabel, t } from "../words";
+import { clock, endsAt, episodeLabel, sceneName, shifted, t } from "../words";
 import { Engine } from "./engine";
 import { loadPreviews, type Previews } from "./previews";
+import { FIND, searchSubtitles } from "./search";
 import { linesAt, loadSubtitles, type Cue } from "./subtitles";
 import { streamName } from "./tracks";
 
@@ -64,7 +67,7 @@ function Screen({ app, request, onDone, onClose, onNext }: {
   }, [emby, onDone, request]);
 
   const now = engine.current, plan = now?.plan ?? null, state = now?.state ?? "loading", length = now?.duration ?? 0, at = now?.position ?? 0;
-  const item = plan?.item ?? request.item, episode = item.Type === "Episode";
+  const item = plan?.item ?? request.item, episode = item.Type === "Episode", show = request.item.show, called = titled({ ...item, show });
 
   // --- What goes with the title ---
   useEffect(() => {
@@ -86,13 +89,13 @@ function Screen({ app, request, onDone, onClose, onNext }: {
     setCues([]);
     if (!plan || !subtitle) return;
     let live = true;
-    loadSubtitles(emby, plan.item.Id, plan.source.Id, subtitle).then(found => { if (live) setCues(found); }, error => { console.warn("[BooPlayer]", error); if (live) app.say("تعذّر تحميل الترجمة"); });
+    loadSubtitles(emby, plan.item.Id, plan.source.Id, subtitle).then(found => { if (live) setCues(found); }, error => { console.warn("[BooPlayer]", error); if (live) app.say(t.subtitleFailed); });
     return () => { live = false; };
   }, [emby, plan?.item.Id, plan?.source.Id, subtitle?.Index]); // eslint-disable-line react-hooks/exhaustive-deps
   const lowered = plan?.lowered;
   useEffect(() => { if (lowered) app.say(t.lowered); }, [lowered]); // eslint-disable-line react-hooks/exhaustive-deps
   const slow = (now?.stalls.length ?? 0) >= 3;
-  useEffect(() => { if (slow) app.say("الاتصال بطيء. تقدر تخفف الجودة من زر الجودة"); }, [slow]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (slow) app.say(t.slow); }, [slow]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // --- The controls come and go ---
   const hide = useRef(0);
@@ -190,8 +193,14 @@ function Screen({ app, request, onDone, onClose, onNext }: {
 
   // --- Choices ---
   const pickSubtitle = async () => {
-    const value = await choose(t.subtitles, [{ value: -1, label: t.off }, ...(plan?.subtitles ?? []).map(one => ({ value: one.Index, label: streamName(one), note: one.IsExternal ? "ملف خارجي" : undefined }))], subtitle?.Index ?? -1);
-    if (value != null) now?.setSubtitle(value);
+    const value = await choose(t.subtitles, [
+      { value: -1, label: t.off }, ...(plan?.subtitles ?? []).map(one => ({ value: one.Index, label: streamName(one), note: one.IsExternal ? t.outsideFile : undefined })),
+      { value: FIND, label: t.findSubtitle, icon: "magnifying-glass-duotone" as const }
+    ], subtitle?.Index ?? -1);
+    if (value === FIND && plan) {
+      const got = await searchSubtitles(app, plan.item.Id, plan.source.Id, () => engine.current === now);
+      if (got) now?.addSubtitle(got.source, got.stream.Index);
+    } else if (value != null) now?.setSubtitle(value);
   };
   const pickSound = async () => {
     const value = await choose(t.audio, (plan?.sounds ?? []).map(one => ({ value: one.Index, label: streamName(one) })), plan?.sound?.Index);
@@ -202,18 +211,18 @@ function Screen({ app, request, onDone, onClose, onNext }: {
     if (value != null && value !== now?.maxBitrate) now?.setQuality(value);
   };
   const pickSpeed = async () => {
-    const value = await choose(t.speed, [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2].map(one => ({ value: one, label: one === 1 ? "عادية" : `${one}×` })), video.current?.playbackRate ?? 1);
+    const value = await choose(t.speed, [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2].map(one => ({ value: one, label: one === 1 ? t.usual : `${one}×` })), video.current?.playbackRate ?? 1);
     if (value != null) now?.setSpeed(value);
   };
   const scenes = chapters.filter(one => !one.MarkerType || one.MarkerType === "Chapter");
   const pickScene = async () => {
-    const value = await choose(t.chapters, scenes.map((one, index) => ({ value: one.StartPositionTicks / TICKS, label: one.Name && !/^chapter \d+$/i.test(one.Name) ? one.Name : `المشهد ${index + 1}`, note: clock(one.StartPositionTicks / TICKS) })), undefined);
+    const value = await choose(t.chapters, scenes.map((one, index) => ({ value: one.StartPositionTicks / TICKS, label: one.Name && !/^chapter \d+$/i.test(one.Name) ? one.Name : sceneName(index + 1), note: clock(one.StartPositionTicks / TICKS) })), undefined);
     if (value != null) now?.seek(value);
   };
   const change = (act: () => Promise<void>) => () => { wake(); void act().finally(wake); };
 
   const place = aim ?? at, lines = linesAt(cues, (video.current?.currentTime ?? 0) + (now?.shift ?? 0) - offset / 1000);
-  const ends = length > 0 && state === "playing" ? new Date(Date.now() + (length - at) * 1000 / (video.current?.playbackRate || 1)).toLocaleTimeString("ar-SA-u-nu-latn", { hour: "numeric", minute: "2-digit" }) : "";
+  const ends = length > 0 && state === "playing" ? new Date(Date.now() + (length - at) * 1000 / (video.current?.playbackRate || 1)).toLocaleTimeString(locale, { hour: "numeric", minute: "2-digit" }) : "";
   const broken = state === "failed" || state === "stopped";
   const paused = now?.paused ?? false;
   return (
@@ -228,16 +237,16 @@ function Screen({ app, request, onDone, onClose, onNext }: {
       {!broken && <div className={`osd${shown ? " in" : ""}`}>
         <i className="top" /><i className="bottom" />
         <header>
-          <div className="what"><h1 dir="auto">{episode ? item.SeriesName : item.Name}</h1>{episode && <p dir="auto">{episodeLabel(item)} · {item.Name}</p>}{!episode && item.ProductionYear && <p>{item.ProductionYear}</p>}</div>
+          <div className="what"><h1 dir="auto">{episode ? called.SeriesName : called.Name}</h1>{episode && <p dir="auto">{inLine(episodeLabel(item), request.item.Name)}</p>}{!episode && item.ProductionYear && <p>{item.ProductionYear}</p>}</div>
           <div className="how">
             <Marks marks={marksOf(plan ? { MediaStreams: plan.source.MediaStreams, DefaultAudioStreamIndex: plan.sound?.Index } : undefined)} />
-            {plan && <span className={`way ${plan.way}`}>{plan.way === "direct" ? "تشغيل مباشر" : plan.way === "remux" ? "الصورة الأصلية" : "جودة محوّلة"}</span>}
+            {plan && <span className={`way ${plan.way}`}>{plan.way === "direct" ? t.direct : plan.way === "remux" ? t.remux : t.converted}</span>}
           </div>
         </header>
         <footer>
           <div className="line" data-row="" data-edge="stay">
             <span>{clock(place)}</span>
-            <div className="bar" data-f="" data-line="" tabIndex={-1} role="slider" aria-label="الوقت" aria-valuemin={0} aria-valuemax={Math.round(length)} aria-valuenow={Math.round(place)}
+            <div className="bar" data-f="" data-line="" tabIndex={-1} role="slider" aria-label={t.time} aria-valuemin={0} aria-valuemax={Math.round(length)} aria-valuenow={Math.round(place)}
               onClick={event => { const box = event.currentTarget.getBoundingClientRect(); now?.seek((event.clientX - box.left) / box.width * length); }}>
               <i className="loaded" style={{ width: `${length ? Math.min(100, buffered(video.current) / length * 100) : 0}%` }} />
               <i className="gone" style={{ width: `${length ? place / length * 100 : 0}%` }} />
@@ -249,8 +258,8 @@ function Screen({ app, request, onDone, onClose, onNext }: {
             <span>{clock(length)}</span>
           </div>
           <div className="keys" data-row="" data-edge="stay">
-            <Key first main icon={paused ? "play-fill" : "pause-fill"} label={paused ? t.play : "إيقاف مؤقت"} onPress={() => { now?.toggle(); }} />
-            {nextUp && <Key icon="skip-forward-fill" label={t.nextEpisode} onPress={() => onNext(nextUp)} />}
+            <Key first main icon={paused ? "play-fill" : "pause-fill"} label={paused ? t.play : t.pause} onPress={() => { now?.toggle(); }} />
+            {nextUp && <Key icon="skip-forward-fill" label={t.nextEpisode} onPress={() => onNext({ ...nextUp, show })} />}
             <Key icon="subtitles-duotone" label={t.subtitles} on={subtitle != null} onPress={change(pickSubtitle)} />
             <Key icon="monitor-duotone" label={t.quality} onPress={change(pickQuality)} />
             {more && <>
@@ -260,14 +269,14 @@ function Screen({ app, request, onDone, onClose, onNext }: {
               <Key icon="play-circle-duotone" label={t.speed} onPress={change(pickSpeed)} />
               {scenes.length > 1 && <Key icon="list-duotone" label={t.chapters} onPress={change(pickScene)} />}
             </>}
-            <Key more icon={more ? "caret-right" : "caret-left"} label={more ? t.less : t.more} onPress={() => { setMore(!more); wake(); }} />
-            {ends && <span className="ends">ينتهي {ends}</span>}
+            <Key more icon={more === rtl ? "caret-right" : "caret-left"} label={more ? t.less : t.more} onPress={() => { setMore(!more); wake(); }} />
+            {ends && <span className="ends">{endsAt(ends)}</span>}
           </div>
         </footer>
       </div>}
 
       {skippable && !offer && <div className="skip" data-over="" data-row="" ref={skipButton}><Button main first icon="skip-forward-fill" onPress={() => skip(inside)}>{t.skipIntro}</Button></div>}
-      {offer && !broken && <NextCard item={nextUp} art={wide(emby, nextUp)} counts={settings.autoNext && (!paused || finished)} onPlay={() => onNext(nextUp)} onClose={() => { setNextGone(true); }} bare={!shown} />}
+      {offer && !broken && <NextCard item={nextUp} art={wide(emby, nextUp)} counts={settings.autoNext && (!paused || finished)} onPlay={() => onNext({ ...nextUp, show })} onClose={() => { setNextGone(true); }} bare={!shown} />}
       {timing && <Timing value={offset} onChange={setOffset} onClose={() => { setTiming(false); wake(); }} />}
       {broken && <Broken stopped={state === "stopped"} onAgain={() => now?.again()} onClose={onClose} />}
     </div>
@@ -288,10 +297,10 @@ export const qualities = (bitrate: number | undefined, width: number | undefined
 export async function pickLook(): Promise<void> {
   const what = await choose(t.look, [{ value: "size", label: t.size }, { value: "color", label: t.color }, { value: "back", label: t.background }, { value: "place", label: t.position }, { value: "bold", label: t.bold, note: getSettings().subtitleBold ? t.on : t.off }] as const as { value: string; label: string; note?: string }[]);
   const now = getSettings();
-  if (what === "size") { const value = await choose(t.size, [[40, "صغير"], [48, "متوسط"], [54, "كبير"], [64, "أكبر"], [76, "ضخم"]].map(([value, label]) => ({ value: value as number, label: label as string })), now.subtitleSize); if (value) setSettings({ subtitleSize: value }); }
-  if (what === "color") { const value = await choose(t.color, [["#FFFFFF", "أبيض"], ["#FFE45C", "أصفر"], ["#E0B25C", "ذهبي"], ["#BFE3FF", "أزرق فاتح"], ["#BDBDBD", "رمادي"]].map(([value, label]) => ({ value, label })), now.subtitleColor); if (value) setSettings({ subtitleColor: value }); }
-  if (what === "back") { const value = await choose(t.background, [[0, "بدون"], [0.35, "خفيفة"], [0.6, "متوسطة"], [0.9, "سوداء"]].map(([value, label]) => ({ value: value as number, label: label as string })), now.subtitleBack); if (value != null) setSettings({ subtitleBack: value }); }
-  if (what === "place") { const value = await choose(t.position, [[24, "أسفل الشاشة"], [72, "عادي"], [130, "أعلى قليلًا"], [200, "أعلى"]].map(([value, label]) => ({ value: value as number, label: label as string })), now.subtitlePlace); if (value != null) setSettings({ subtitlePlace: value }); }
+  if (what === "size") { const value = await choose(t.size, [[40, t.small], [48, t.medium], [54, t.large], [64, t.larger], [76, t.huge]].map(([value, label]) => ({ value: value as number, label: label as string })), now.subtitleSize); if (value) setSettings({ subtitleSize: value }); }
+  if (what === "color") { const value = await choose(t.color, [["#FFFFFF", t.white], ["#FFE45C", t.yellow], ["#E0B25C", t.gold], ["#BFE3FF", t.blue], ["#BDBDBD", t.grey]].map(([value, label]) => ({ value, label })), now.subtitleColor); if (value) setSettings({ subtitleColor: value }); }
+  if (what === "back") { const value = await choose(t.background, [[0, t.none], [0.35, t.light], [0.6, t.middle], [0.9, t.black]].map(([value, label]) => ({ value: value as number, label: label as string })), now.subtitleBack); if (value != null) setSettings({ subtitleBack: value }); }
+  if (what === "place") { const value = await choose(t.position, [[24, t.atFoot], [72, t.normal], [130, t.bitHigher], [200, t.higher]].map(([value, label]) => ({ value: value as number, label: label as string })), now.subtitlePlace); if (value != null) setSettings({ subtitlePlace: value }); }
   if (what === "bold") setSettings({ subtitleBold: !now.subtitleBold });
 }
 
@@ -358,7 +367,7 @@ function Timing({ value, onChange, onClose }: { value: number; onChange: (value:
     <div className="timing" ref={ref} data-scope="" role="dialog" aria-label={t.timing}>
       <small>{t.timing}</small>
       <b dir="ltr">{value > 0 ? "+" : value < 0 ? "−" : ""}{seconds}s</b>
-      <p>{value === 0 ? "متزامنة مع الفيديو" : value > 0 ? `تتأخر ${seconds} ثانية` : `تتقدّم ${seconds} ثانية`}</p>
+      <p>{shifted(value, seconds)}</p>
       <div className="cross" dir="ltr">
         <span className="u">+100</span><span className="l">−500</span>
         <button type="button" tabIndex={-1} data-f="first" aria-label={t.close} onClick={onClose}><Icon name="check" size={34} /></button>

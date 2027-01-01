@@ -4,6 +4,7 @@
  */
 import { deviceId, type Emby, query } from "./emby/api";
 import { patchUserData } from "./store";
+import { oneLanguage } from "./words";
 
 type Message = { MessageType?: string; Data?: unknown };
 type Said = { Name?: string; Arguments?: Record<string, string> };
@@ -14,7 +15,7 @@ export function noticeOf(message: Message): string | null {
   if (message.MessageType !== "GeneralCommand" || said?.Name !== "DisplayMessage") return null;
   const clean = (words: string | undefined) => (words ?? "").replace(/\s+/g, " ").trim();
   const head = clean(said.Arguments?.Header), text = clean(said.Arguments?.Text);
-  return text || head || null;
+  return oneLanguage(text || head) || null;
 }
 
 export function listen(emby: Emby, say: (words: string) => void): () => void {

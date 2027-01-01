@@ -4,7 +4,9 @@ import type { Item } from "../emby/types";
 import { tvNotes } from "../hopper/core/playbackSummary";
 import { pickLook, qualities, Words } from "../player/Player";
 import { thisTv, type Tv } from "../player/profile";
-import { setSettings, useSettings } from "../store";
+import { language, locale, rtl, setLanguage } from "../language";
+import { setSettings, type Language, useSettings } from "../store";
+import { hasTmdb } from "../tmdb";
 import { focusIn, KEY, useKeys } from "../ui/focus";
 import { Avatar, Button, PosterCard, Row, WatchingCard } from "../ui/parts";
 import { choose } from "../ui/Sheet";
@@ -17,12 +19,13 @@ function Line({ icon, label, value, onPress, first }: { icon: IconName; label: s
   return (
     <div data-row="" className="setting">
       <button type="button" tabIndex={-1} data-f={first ? "first" : ""} onClick={onPress}>
-        <Icon name={icon} size={36} /><span>{label}</span><em dir="auto">{value}</em>{onPress && <Icon name="caret-left" size={24} className="go" />}
+        <Icon name={icon} size={36} /><span>{label}</span><em dir="auto">{value}</em>{onPress && <Icon name={rtl ? "caret-left" : "caret-right"} size={24} className="go" />}
       </button>
     </div>
   );
 }
 
+const OWN: { value: Language; label: string }[] = [{ value: "ar", label: "العربية" }, { value: "en", label: "English" }];
 const LANGUAGES = ["ara", "eng", "tur", "kor", "jpn", "fre", "spa", "hin"];
 const languages = (none: string) => [{ value: "", label: none }, ...LANGUAGES.map(value => ({ value, label: languageName(value)! }))];
 
@@ -36,14 +39,17 @@ export function SettingsPage() {
     await choose(t.check, [
       { value: 0, label: "4K", note: say(tv.uhd) }, { value: 1, label: "HDR10", note: say(tv.hdr) }, { value: 2, label: "Dolby Vision", note: say(tv.dolbyVision) },
       { value: 3, label: "HEVC", note: say(tv.hevc) }, { value: 4, label: "AV1", note: say(tv.av1) }, { value: 5, label: "DTS", note: say(tv.dts.length > 0) },
-      { value: 6, label: "webOS", note: String(tv.webos) }, { value: 7, label: "الموديل", note: tv.model || "—" }, { value: 8, label: t.appVersion, note: __APP_VERSION__ },
+      { value: 6, label: "webOS", note: String(tv.webos) }, { value: 7, label: t.model, note: tv.model || "—" }, { value: 8, label: t.appVersion, note: __APP_VERSION__ },
       ...(notes.hdr ? [{ value: 9, label: "HDR", note: notes.hdr }] : [])
     ]);
   };
   return (
     <Page title={t.settings} className="settings">
+      <h3>{t.show}</h3>
+      <Line first icon="translate-duotone" label={t.appLanguage} value={OWN.find(one => one.value === language)?.label} onPress={() => void choose(t.appLanguage, OWN, language).then(value => { if (value) setLanguage(value); })} />
+      {hasTmdb && <Line icon="film-slate-duotone" label={t.arabicTitles} value={now.arabicTitles ? t.on : t.off} onPress={() => setSettings({ arabicTitles: !now.arabicTitles })} />}
       <h3>{t.play_}</h3>
-      <Line first icon="monitor-duotone" label={t.maxQuality} value={quality} onPress={() => void choose(t.maxQuality, qualities(undefined, undefined).map(one => one.value ? one : { ...one, note: t.maxQualityNote }), now.maxBitrate).then(value => { if (value != null) setSettings({ maxBitrate: value }); })} />
+      <Line icon="monitor-duotone" label={t.maxQuality} value={quality} onPress={() => void choose(t.maxQuality, qualities(undefined, undefined).map(one => one.value ? one : { ...one, note: t.maxQualityNote }), now.maxBitrate).then(value => { if (value != null) setSettings({ maxBitrate: value }); })} />
       <Line icon="television-duotone" label={t.autoNext} value={now.autoNext ? t.on : t.off} onPress={() => setSettings({ autoNext: !now.autoNext })} />
       <Line icon="timer-duotone" label={t.autoSkip} value={now.autoSkip ? t.on : t.off} onPress={() => setSettings({ autoSkip: !now.autoSkip })} />
       <Line icon="speaker-high-duotone" label={t.audioLanguage} value={languageName(now.audioLanguage) ?? t.asFile} onPress={() => void choose(t.audioLanguage, languages(t.asFile), now.audioLanguage).then(value => { if (value != null) setSettings({ audioLanguage: value }); })} />
@@ -57,6 +63,7 @@ export function SettingsPage() {
       <h3>{t.account}</h3>
       <Line icon="user-duotone" label={t.server} value={app.emby.session.serverName || app.emby.session.userName} />
       <Line icon="sign-out-duotone" label={t.signOut} onPress={app.signOut} />
+      {hasTmdb && <p className="source">{t.titleSource}</p>}
     </Page>
   );
 }
@@ -64,8 +71,8 @@ export function SettingsPage() {
 export function MePage() {
   const app = useApp(), now = useSettings(), [editing, setEditing] = useState(false);
   const name = now.name || app.emby.session.userName;
-  const recent = useLoaded(async () => (await app.emby.items({ IncludeItemTypes: "Movie,Episode", Filters: "IsPlayed", SortBy: "DatePlayed", SortOrder: "Descending", Limit: 20, Fields: "ProductionYear,Genres" })).Items, [app.emby]);
-  const coming = useLoaded(async () => (await app.emby.get<{ Items: Item[] }>("/Shows/Upcoming", { UserId: app.emby.session.userId, Limit: 40, Fields: "Overview,PremiereDate" })).Items, [app.emby]);
+  const recent = useLoaded(async () => app.library.withShows((await app.emby.items({ IncludeItemTypes: "Movie,Episode", Filters: "IsPlayed", SortBy: "DatePlayed", SortOrder: "Descending", Limit: 20, Fields: "ProductionYear,Genres,ProviderIds" })).Items), [app.emby]);
+  const coming = useLoaded(async () => app.library.withShows((await app.emby.get<{ Items: Item[] }>("/Shows/Upcoming", { UserId: app.emby.session.userId, Limit: 40, Fields: "Overview,PremiereDate" })).Items), [app.emby]);
   useKeys(key => { if (key === KEY.back) { setEditing(false); return true; } }, editing);
   const root = useRef<HTMLDivElement>(null);
   useEffect(() => { if (editing) focusIn(root.current); }, [editing]);
@@ -83,4 +90,4 @@ export function MePage() {
   );
 }
 
-const dayOf = (date: string) => new Date(date).toLocaleDateString("ar-SA-u-ca-gregory-nu-latn", { weekday: "long", day: "numeric", month: "long" });
+const dayOf = (date: string) => new Date(date).toLocaleDateString(locale, { weekday: "long", day: "numeric", month: "long" });

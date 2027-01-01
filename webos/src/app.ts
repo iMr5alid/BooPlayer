@@ -13,6 +13,7 @@ export type Route =
   | { name: "library"; view: Item }
   | { name: "tile"; tile: Tile }
   | { name: "list"; title: string; load: (start: number) => Promise<Item[]> }
+  | { name: "awards"; kind: "movies" | "series" }
   | { name: "person"; id: string; title: string };
 
 export type App = {

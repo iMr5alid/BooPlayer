@@ -7,13 +7,41 @@ on:
       target:
         description: What to build
         type: choice
-        options: [iphone, appletv, engine]
+        options: [iphone, appletv, engine, lg]
         default: iphone
 env:
   # The Flutter that builds for Apple TV. It follows the version above it.
   FLUTTER_TVOS_REF: 'v3.50.4-tvos.1.14.0'
 jobs:
+  # The LG app, with TMDB's key in it. By hand only. Without the key it would go
+  # out with nothing in Arabic, so the key is tried before anything is built.
+  lg:
+    runs-on: ubuntu-latest
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.target == 'lg' }}
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: webos
+    env:
+      TMDB_KEY: ${{ secrets.TMDB_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Try the TMDB key
+        run: node scripts/try-tmdb.mjs
+      - run: npm ci
+      - run: npm test
+      - run: npm run package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: booplayer-lg
+          path: webos/release/*.ipk
+          if-no-files-found: error
+          retention-days: 1
   analyze-test:
+    if: ${{ inputs.target != 'lg' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

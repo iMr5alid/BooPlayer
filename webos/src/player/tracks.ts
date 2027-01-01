@@ -1,6 +1,7 @@
 import type { Stream } from "../emby/types";
+import { inLine } from "../language";
 import type { Settings } from "../store";
-import { languageName } from "../words";
+import { languageName, t } from "../words";
 
 /** Subtitles that are pictures rather than words. */
 const PICTURES = /pgs|sup|dvd|vobsub|dvb|xsub/i;
@@ -15,7 +16,7 @@ const code = (language: string | undefined) => { const short = (language ?? "").
 export const sameLanguage = (one: string | undefined, other: string | undefined) => code(one) !== "" && code(one) === code(other);
 
 const CODEC: Record<string, string> = { eac3: "Dolby Digital+", ac3: "Dolby Digital", truehd: "Dolby TrueHD", dts: "DTS", dca: "DTS", aac: "AAC", flac: "FLAC", opus: "Opus", mp3: "MP3", vorbis: "Vorbis" };
-const channels = (count: number | undefined) => count == null ? "" : count >= 8 ? "7.1" : count >= 6 ? "5.1" : count === 2 ? "ستيريو" : count === 1 ? "مونو" : `${count}.0`;
+const channels = (count: number | undefined) => count == null ? "" : count >= 8 ? "7.1" : count >= 6 ? "5.1" : count === 2 ? t.stereo : count === 1 ? t.mono : `${count}.0`;
 
 export function streamName(stream: Stream): string {
   const language = languageName(stream.Language) ?? stream.DisplayLanguage ?? stream.Language;
@@ -23,10 +24,10 @@ export function streamName(stream: Stream): string {
     const words = `${stream.DisplayTitle ?? ""} ${stream.Title ?? ""} ${stream.Profile ?? ""}`;
     const codec = /atmos/i.test(words) ? "Dolby Atmos" : /dts[-: ]?hd/i.test(words) ? "DTS-HD" : CODEC[(stream.Codec ?? "").toLowerCase()] ?? stream.Codec?.toUpperCase();
     const own = stream.Title && !/^(surround|stereo|mono|[\d.]+)$/i.test(stream.Title) && stream.Title.length < 26 ? stream.Title : "";
-    return [language ?? own ?? "", codec, channels(stream.Channels)].filter(Boolean).join(" · ") || stream.DisplayTitle || "—";
+    return inLine(language ?? own ?? "", codec, channels(stream.Channels)) || stream.DisplayTitle || "—";
   }
   const own = stream.Title && !sameLanguage(stream.Title, stream.Language) ? stream.Title : "";
-  return [language, own.length < 40 ? own : "", stream.IsForced ? "إجبارية" : ""].filter(Boolean).join(" · ") || stream.DisplayTitle || `#${stream.Index}`;
+  return inLine(language, own.length < 40 ? own : "", stream.IsForced ? t.forced : "") || stream.DisplayTitle || `#${stream.Index}`;
 }
 
 export function preferredAudio(sounds: Stream[], given: number | undefined, settings: Pick<Settings, "audioLanguage">): Stream | undefined {

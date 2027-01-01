@@ -7,7 +7,10 @@ import postcss, { type AtRule, type Container, type Root, type Rule } from "post
  *
  * Each rule that puts a gap on a flex container gets a margin rule for its children, in the
  * same @media block:
- * - a row: `> * + *` gets margin-left (margin-right for row-reverse)
+ * - a row: `> * + *` gets a margin on the side it starts from (the other side for row-reverse).
+ *   BooPlayer's change: that's the right one on a page in Arabic, so each side has a file of its
+ *   own. It's the row's side and not the child's, which may be words in the other language.
+ *   `direction` is read from the stylesheet, not from a `dir` on the element.
  * - a column: `> * + *` gets margin-top (margin-bottom for column-reverse)
  * - a row that wraps is treated as a row. Hopper's wrapping rows (actions, facts, metadata)
  *   nearly always fit on one line, where this is exact; a line that does wrap starts with one
@@ -26,15 +29,16 @@ import postcss, { type AtRule, type Container, type Root, type Rule } from "post
  * (`.a { display: flex; gap: 12px }` followed by `.a { display: grid }` is a grid). A selector whose display is set only through
  * another selector is not seen; such a rule gets no fallback.
  */
-const LAYOUT_PROPS = new Set(["display", "flex-direction", "flex-flow"]);
+const LAYOUT_PROPS = new Set(["display", "flex-direction", "flex-flow", "direction"]);
 
-type Layout = { display?: string; direction?: string };
+type Layout = { display?: string; direction?: string; side?: string };
 
 function readLayout(rule: Rule, into: Layout) {
   rule.each(node => {
     if (node.type !== "decl" || !LAYOUT_PROPS.has(node.prop)) return;
     const value = node.value.trim();
     if (node.prop === "display") into.display = value;
+    else if (node.prop === "direction") into.side = value;
     else if (node.prop === "flex-direction") into.direction = value;
     else {
       const direction = value.match(/\b(row|column)(-reverse)?\b/);
@@ -104,18 +108,7 @@ function pseudosOf(selector: string, pseudos: Map<string, boolean>) {
   return matches;
 }
 
-/**
- * Flex items the rules above cannot see: pseudo-elements styled under a different selector from
- * the one that sets their container's gap. Keep the sizes in step with styles.css.
- */
-export const HAND_WRITTEN = `
-/* The chevron: .settings-pane .option-row { gap: 24px } */
-.settings-row:not(.settings-toggle)::after { margin-left: 24px; }
-/* The "·" before a time-left ring in the hero: its own 10px plus .details-remaining { gap: 8px } */
-.home-featured-metadata .details-remaining::before { margin-right: 18px; }
-`;
-
-export function flexGapFallback(css: string): string {
+export function flexGapFallback(css: string, page: "rtl" | "ltr" = "ltr"): string {
   const root = postcss.parse(css);
   const pseudos = pseudoSelectors(root);
   const bySelector = new Map<string, Layout>();
@@ -145,20 +138,22 @@ export function flexGapFallback(css: string): string {
       if (!/flex/.test(layout.display ?? "")) continue;
       const direction = layout.direction ?? "row";
       const column = direction.startsWith("column");
+      const rtl = (/^(rtl|ltr)$/.test(layout.side ?? "") ? layout.side : page) === "rtl";
+      const START = rtl ? "margin-right" : "margin-left", END = rtl ? "margin-left" : "margin-right";
       const reversed = direction.endsWith("-reverse");
       const rowGap = resolve(gap.row, selector, "row");
       const columnGap = resolve(gap.column, selector, "column");
       const size = column ? rowGap : columnGap;
       if (!isZero(size)) {
-        const leading = column ? (reversed ? "margin-bottom" : "margin-top") : (reversed ? "margin-right" : "margin-left");
-        const trailing = column ? (reversed ? "margin-top" : "margin-bottom") : (reversed ? "margin-left" : "margin-right");
+        const leading = column ? (reversed ? "margin-bottom" : "margin-top") : (reversed ? END : START);
+        const trailing = column ? (reversed ? "margin-top" : "margin-bottom") : (reversed ? START : END);
         for (const pseudo of pseudosOf(selector, pseudos)) children.push({ selector: pseudo.selector, decls: { [pseudo.kind === "after" ? leading : trailing]: size! } });
       }
       if (isZero(size)) continue;
       if (column) {
         children.push({ selector: `${selector} > * + *`, decls: { [reversed ? "margin-bottom" : "margin-top"]: size! } });
       } else {
-        children.push({ selector: `${selector} > * + *`, decls: { [reversed ? "margin-right" : "margin-left"]: size! } });
+        children.push({ selector: `${selector} > * + *`, decls: { [reversed ? END : START]: size! } });
       }
     }
     if (!children.length) return;
@@ -174,5 +169,5 @@ export function flexGapFallback(css: string): string {
       target.append(fallback);
     }
   });
-  return out.toString() + HAND_WRITTEN;
+  return out.toString();
 }

@@ -1,10 +1,12 @@
 /** Every word on the screen. */
 import { TICKS, type Item } from "./emby/types";
+import { rtl } from "./language";
+import { outsideGenre } from "./trends";
 
-export const t = {
+const ar = {
   home: "الرئيسية", search: "بحث", explore: "استكشاف", libraries: "المكتبات", settings: "الإعدادات",
   watching: "متابعة المشاهدة", added: "أُضيف حديثًا", forYou: "مختارات لك", everyDay: "يتغيّر كل يوم",
-  topMovies: "أفلام هذا الأسبوع", topSeries: "مسلسلات هذا الأسبوع", platforms: "المنصات", genres: "التصنيفات", myList: "قائمتي",
+  topMovies: "أفضل 10 أفلام هذا الأسبوع", topSeries: "أفضل 10 مسلسلات هذا الأسبوع", platforms: "المنصات", genres: "التصنيفات", myList: "قائمتي",
   bestMovies: "أعلى الأفلام تقييمًا", bestSeries: "أعلى المسلسلات تقييمًا",
   play: "تشغيل", resume: "متابعة", details: "التفاصيل", addToList: "أضف لقائمتي", inList: "في قائمتي", removeFromList: "إزالة من قائمتي",
   watched: "شوهد", markWatched: "تحديد كمُشاهَد", markUnwatched: "تحديد كغير مُشاهَد", fromStart: "من البداية", all: "عرض الكل",
@@ -27,24 +29,90 @@ export const t = {
   play_: "التشغيل", autoNext: "تشغيل الحلقة التالية تلقائيًا", autoSkip: "تخطي المقدمة تلقائيًا", maxQuality: "أعلى جودة", maxQualityNote: "الأصلية تشغّل الملف كما هو بدون تحويل", audioLanguage: "لغة الصوت المفضلة", subtitleLanguage: "لغة الترجمة المفضلة", asFile: "حسب الملف",
   size: "الحجم", color: "اللون", background: "الخلفية", position: "الموضع", font: "الخط", bold: "خط عريض",
   sample: "هكذا ستظهر الترجمة على الشاشة", account: "الحساب", server: "السيرفر", tv: "هذه الشاشة", check: "ما تدعمه هذه الشاشة", supported: "مدعوم", notSupported: "غير مدعوم", appVersion: "إصدار التطبيق",
-  on: "مفعّل", exit: "الخروج من التطبيق؟"
-} as const;
+  on: "مفعّل", exit: "الخروج من التطبيق؟",
+  signedOut: "انتهى تسجيل الدخول. ادخل من جديد.", addedToList: "أُضيف لقائمتك", goneFromList: "أُزيل من قائمتك", notWatched: "غير مُشاهَد", onlyUnwatched: "غير المُشاهَد",
+  sortAdded: "الأحدث إضافة", sortName: "الاسم", sortYear: "سنة الإصدار", sortRating: "التقييم", sortRandom: "عشوائي",
+  movies: "أفلام", seriesMany: "مسلسلات", people: "أشخاص", noSubtitles: "بدون ترجمة", model: "الموديل",
+  subtitleFailed: "تعذّر تحميل الترجمة", slow: "الاتصال بطيء. تقدر تخفف الجودة من زر الجودة", outsideFile: "ملف خارجي", usual: "عادية",
+  direct: "تشغيل مباشر", remux: "الصورة الأصلية", converted: "جودة محوّلة", time: "الوقت", pause: "إيقاف مؤقت", inTime: "متزامنة مع الفيديو",
+  small: "صغير", medium: "متوسط", large: "كبير", larger: "أكبر", huge: "ضخم", white: "أبيض", yellow: "أصفر", gold: "ذهبي", blue: "أزرق فاتح", grey: "رمادي",
+  none: "بدون", light: "خفيفة", middle: "متوسطة", black: "سوداء", atFoot: "أسفل الشاشة", normal: "عادي", bitHigher: "أعلى قليلًا", higher: "أعلى",
+  stereo: "ستيريو", mono: "مونو", forced: "إجبارية",
+  awardMovies: "أفلام حائزة/على جوائز", awardSeries: "مسلسلات حائزة/على جوائز",
+  popularNow: "الرائج الآن", show: "العرض", appLanguage: "لغة التطبيق", arabicTitles: "عناوين وبوسترات وشعارات عربية",
+  titleSource: "معلومات الأعمال وصورها من TMDB. التطبيق غير معتمد من TMDB ولا تابع له.",
+  findSubtitle: "البحث عن ترجمة", searchingSubtitles: "نبحث عن ترجمة…", fetchingSubtitle: "ننزّل الترجمة…", subtitleReady: "الترجمة جاهزة", subtitleOnItsWay: "نزلت الترجمة، وتظهر بعد لحظات",
+  otherLanguage: "لغة ثانية", perfectMatch: "مطابقة للملف", byMachine: "ترجمة آلية", searchFailed: "تعذّر البحث عن ترجمة. جرّب بعد شوي.", fetchFailed: "تعذّر تنزيل الترجمة. جرّب غيرها.", noSubtitleRight: "حسابك ما عنده صلاحية تنزيل الترجمة. فعّلها من إعدادات المستخدم في Emby."
+};
 
-const number = new Intl.NumberFormat("ar-SA-u-nu-latn");
-export const count = (value: number) => number.format(value);
+const en: Record<keyof typeof ar, string> = {
+  home: "Home", search: "Search", explore: "Explore", libraries: "Libraries", settings: "Settings",
+  watching: "Continue watching", added: "Recently added", forYou: "Picked for you", everyDay: "New every day",
+  topMovies: "Top 10 films this week", topSeries: "Top 10 shows this week", platforms: "Platforms", genres: "Genres", myList: "My list",
+  bestMovies: "Highest rated films", bestSeries: "Highest rated shows",
+  play: "Play", resume: "Resume", details: "Details", addToList: "Add to my list", inList: "In my list", removeFromList: "Remove from my list",
+  watched: "Watched", markWatched: "Mark as watched", markUnwatched: "Mark as unwatched", fromStart: "From the start", all: "See all",
+  seasons: "Seasons", episodes: "Episodes", cast: "Cast", similar: "More like this", version: "Version", openSeries: "Open the show",
+  movie: "Film", series: "Show", person: "Person", next: "Next",
+  subtitles: "Subtitles", audio: "Audio", quality: "Quality", speed: "Speed", chapters: "Scenes", off: "Off", original: "Original", more: "More", less: "Less", close: "Close",
+  timing: "Subtitle timing", timingHelp: "Left and right 500 ms, up and down 100", reset: "Reset", look: "Subtitle style",
+  nextEpisode: "Next episode", watchNow: "Watch now", dismiss: "No, thanks", skipIntro: "Skip intro", skipRecap: "Skip recap", skipCredits: "Skip credits",
+  lowered: "The quality was lowered to suit this TV", cantPlay: "This video can't be played", cantPlayHelp: "This TV doesn't support the file, and the server couldn't convert it.", stopped: "The stream stopped before the end", tryAgain: "Try again", back: "Back",
+  nothing: "Nothing here yet", noResults: "No results", searchHint: "Search for a film, a show or an actor", loadFailed: "The server can't be reached",
+  trialCode: "Trial code", trialCodeHelp: "Enter the code you were given", enter: "Enter",
+  wrongTrialCode: "This code is wrong or has ended. Check it and try again.", trialNoAnswer: "The library isn't answering right now. Try again in a moment.",
+  trialOver: "The trial has ended", trialThanks: "Thanks for trying the app.",
+  signIn: "Sign in", connect: "Emby Connect", withCode: "Sign in with a code on your phone", withPassword: "Sign in with email and password", byAddress: "Sign in with a server address",
+  email: "Email or user name", userName: "User name", password: "Password", address: "Server address", codeHelp: "Open this address on your phone and enter the code", codeWaiting: "Waiting for the code to be confirmed…", pickServer: "Choose a server",
+  wrongPassword: "The email or the password is wrong", noInternet: "Emby Connect can't be reached. Check the TV's internet connection.", unreachable: "The server can't be reached", noServers: "No servers are linked to this account", working: "One moment…",
+  nameQuestion: "What's your name?", pickAvatar: "Pick the avatar that suits you", welcome: "Welcome,", skip: "Skip", save: "Save", continue: "Continue", yourName: "Your name",
+  me: "You", changeMe: "Change name and avatar", signOut: "Sign out", signOutAsk: "Sign out on this TV?", yes: "Yes", no: "No",
+  calendar: "Calendar", recent: "Recently watched", today: "Today",
+  play_: "Playback", autoNext: "Play the next episode by itself", autoSkip: "Skip intros by itself", maxQuality: "Highest quality", maxQualityNote: "Original plays the file as it is, without converting", audioLanguage: "Preferred audio language", subtitleLanguage: "Preferred subtitle language", asFile: "As in the file",
+  size: "Size", color: "Color", background: "Background", position: "Position", font: "Font", bold: "Bold",
+  sample: "This is how subtitles will look", account: "Account", server: "Server", tv: "This TV", check: "What this TV supports", supported: "Supported", notSupported: "Not supported", appVersion: "App version",
+  on: "On", exit: "Leave the app?",
+  signedOut: "Your sign-in has ended. Please sign in again.", addedToList: "Added to your list", goneFromList: "Removed from your list", notWatched: "Unwatched", onlyUnwatched: "Unwatched",
+  sortAdded: "Newest", sortName: "Name", sortYear: "Release year", sortRating: "Rating", sortRandom: "Random",
+  movies: "Films", seriesMany: "Shows", people: "People", noSubtitles: "No subtitles", model: "Model",
+  subtitleFailed: "The subtitles couldn't be loaded", slow: "The connection is slow. You can lower the quality from the quality button", outsideFile: "External file", usual: "Normal",
+  direct: "Direct play", remux: "Original picture", converted: "Converted", time: "Time", pause: "Pause", inTime: "In time with the video",
+  small: "Small", medium: "Medium", large: "Large", larger: "Larger", huge: "Huge", white: "White", yellow: "Yellow", gold: "Gold", blue: "Light blue", grey: "Grey",
+  none: "None", light: "Light", middle: "Medium", black: "Black", atFoot: "Foot of the screen", normal: "Normal", bitHigher: "A bit higher", higher: "Higher",
+  stereo: "Stereo", mono: "Mono", forced: "Forced",
+  awardMovies: "Award-winning/movies", awardSeries: "Award-winning/shows",
+  popularNow: "Trending now", show: "Display", appLanguage: "App language", arabicTitles: "Arabic titles, posters and logos",
+  titleSource: "This product uses the TMDB API but is not endorsed or certified by TMDB.",
+  findSubtitle: "Find subtitles", searchingSubtitles: "Looking for subtitles…", fetchingSubtitle: "Getting the subtitles…", subtitleReady: "The subtitles are ready", subtitleOnItsWay: "The subtitles are downloaded and will show in a moment",
+  otherLanguage: "Another language", perfectMatch: "Matches this file", byMachine: "Machine translated", searchFailed: "Subtitles couldn't be searched for. Try again in a moment.", fetchFailed: "These subtitles couldn't be downloaded. Try others.", noSubtitleRight: "Your account isn't allowed to download subtitles. It's a setting of the user in Emby."
+};
+
+export { rtl };
+export const t = rtl ? ar : en;
 
 const some = (value: number, one: string, two: string, few: string, many: string) =>
   value === 1 ? one : value === 2 ? two : value % 100 >= 3 && value % 100 <= 10 ? `${value} ${few}` : `${value} ${many}`;
 
-export const titlesIn = (value: number) => some(value, "عمل واحد", "عملان", "أعمال", "عملًا");
-export const seasonsIn = (value: number) => some(value, "موسم واحد", "موسمان", "مواسم", "موسمًا");
+export const titlesIn = (value: number) => rtl ? some(value, "عمل واحد", "عملان", "أعمال", "عملًا") : value === 1 ? "1 title" : `${value} titles`;
+export const seasonsIn = (value: number) => rtl ? some(value, "موسم واحد", "موسمان", "مواسم", "موسمًا") : value === 1 ? "1 season" : `${value} seasons`;
+export const becauseOf = (name: string) => rtl ? `لأنك شاهدت ${name}` : `Because you watched ${name}`;
+export const noneFoundIn = (language: string) => rtl ? `ما لقينا ترجمة · ${language}` : `No subtitles found · ${language}`;
+const AWARD_NAMES: Record<string, [ar: string, en: string]> = {
+  oscar: ["أوسكار", "Oscar"], bafta: ["بافتا", "BAFTA"], globe: ["غولدن غلوب", "Golden Globe"], globeTv: ["غولدن غلوب", "Golden Globe"],
+  critics: ["اختيار النقاد", "Critics' Choice"], palm: ["السعفة الذهبية", "Palme d'Or"], emmy: ["إيمي", "Emmy"]
+};
+export const awardName = (award: string) => AWARD_NAMES[award]?.[rtl ? 0 : 1] ?? "";
+export const sceneName = (at: number) => rtl ? `المشهد ${at}` : `Scene ${at}`;
+export const endsAt = (hour: string) => rtl ? `ينتهي ${hour}` : `Ends at ${hour}`;
+export const shifted = (by: number, seconds: string) =>
+  by === 0 ? t.inTime : rtl ? `${by > 0 ? "تتأخر" : "تتقدّم"} ${seconds} ثانية` : `${seconds} seconds ${by > 0 ? "later" : "earlier"}`;
 
-/** A length as people say it: ١س ٢٠د. */
+/** A length as people say it: ١ س ٢٠ د. */
 export function length(ticks: number | undefined): string {
   const minutes = Math.round((ticks ?? 0) / TICKS / 60);
   if (minutes < 1) return "";
   const hours = Math.floor(minutes / 60), rest = minutes % 60;
-  return [hours && `${hours} س`, rest && `${rest} د`].filter(Boolean).join(" ");
+  return [hours && (rtl ? `${hours} س` : `${hours}h`), rest && (rtl ? `${rest} د` : `${rest}m`)].filter(Boolean).join(" ");
 }
 
 export function clock(seconds: number): string {
@@ -53,12 +121,57 @@ export function clock(seconds: number): string {
   return hours ? `${hours}:${pad(Math.floor(whole / 60) % 60)}:${pad(whole % 60)}` : `${Math.floor(whole / 60)}:${pad(whole % 60)}`;
 }
 
-export const episodeLabel = (item: Item) =>
-  item.IndexNumber == null ? "" : item.ParentIndexNumber == null ? `الحلقة ${item.IndexNumber}` : `الموسم ${item.ParentIndexNumber} · الحلقة ${item.IndexNumber}`;
+export function episodeLabel(item: Item): string {
+  const { IndexNumber: episode, ParentIndexNumber: season } = item;
+  if (episode == null) return "";
+  const last = rtl ? `الحلقة ${episode}` : `Episode ${episode}`;
+  return season == null ? last : `${rtl ? "الموسم" : "Season"} ${season} · ${last}`;
+}
+/** A season by its number, unless it has a name of its own. */
+export function seasonName({ Name, IndexNumber: number }: Pick<Item, "Name" | "IndexNumber">): string {
+  if (number === 0 && /^(specials?|season 0|الموسم 0|حلقات خاصة)$/i.test(Name.trim())) return rtl ? "حلقات خاصة" : "Specials";
+  return number != null && /^(season|الموسم)\s*\d+$/i.test(Name.trim()) ? `${rtl ? "الموسم" : "Season"} ${number}` : Name;
+}
+export const shortEpisode = (item: Item) => rtl ? `م${item.ParentIndexNumber ?? 1} ح${item.IndexNumber}` : `S${item.ParentIndexNumber ?? 1} E${item.IndexNumber}`;
+
+const GENRES: Record<string, string> = {
+  "Sci-Fi": "خيال علمي", "Reality-TV": "تلفزيون الواقع", "Talk-Show": "برامج حوارية", "Game-Show": "مسابقات", Animation: "رسوم متحركة", Documentary: "وثائقي", Action: "أكشن", Adventure: "مغامرات",
+  Biography: "سيرة ذاتية", Comedy: "كوميديا", Crime: "جريمة", Family: "عائلي", Fantasy: "فانتازيا", History: "تاريخي", Horror: "رعب", Mystery: "غموض", Romance: "رومانسي", Sport: "رياضة",
+  Thriller: "إثارة", War: "حرب", Western: "غرب أمريكي", Drama: "دراما", Music: "موسيقى", Politics: "سياسة", News: "أخبار", Soap: "مسلسلات طويلة", Short: "أفلام قصيرة", "TV Movie": "أفلام تلفزيونية"
+};
+/** The ones the outside lists don't have. */
+const MORE_GENRES: [RegExp, string][] = [[/^music(al)?$|موسيق/i, "Music"], [/politic|سياس/i, "Politics"], [/^news$|أخبار/i, "News"], [/^soap$/i, "Soap"], [/^short$/i, "Short"], [/^tv.?movie$/i, "TV Movie"]];
+/** A genre in the app's language, however the server files it. One that isn't known keeps its name. */
+export function genreName(name: string | undefined): string | undefined {
+  if (!name || rtl === /[\u0621-\u064A]/.test(name)) return name;
+  // "Action & Adventure" and "Sci-Fi & Fantasy" are two at once.
+  const parts = name.split(/\s*&\s*|\s*\/\s*/).map(part => MORE_GENRES.find(([words]) => words.test(part))?.[1] ?? outsideGenre(part, "series"));
+  if (parts.some(part => !part)) return name;
+  return parts.map(part => rtl ? GENRES[part!] : part).join(rtl ? " و" : " & ");
+}
 
 const LANGUAGES: Record<string, string> = {
   ara: "العربية", ar: "العربية", eng: "الإنجليزية", en: "الإنجليزية", fre: "الفرنسية", fra: "الفرنسية", fr: "الفرنسية", spa: "الإسبانية", es: "الإسبانية", ger: "الألمانية", deu: "الألمانية", de: "الألمانية",
   ita: "الإيطالية", it: "الإيطالية", jpn: "اليابانية", ja: "اليابانية", kor: "الكورية", ko: "الكورية", tur: "التركية", tr: "التركية", hin: "الهندية", hi: "الهندية", chi: "الصينية", zho: "الصينية", zh: "الصينية", rus: "الروسية", ru: "الروسية",
   por: "البرتغالية", pt: "البرتغالية", per: "الفارسية", fas: "الفارسية", urd: "الأردية", dut: "الهولندية", nld: "الهولندية", swe: "السويدية", nor: "النرويجية", dan: "الدنماركية", fin: "الفنلندية", pol: "البولندية", tha: "التايلندية", ind: "الإندونيسية", may: "الملايوية", msa: "الملايوية", heb: "العبرية", gre: "اليونانية", ell: "اليونانية", vie: "الفيتنامية", ukr: "الأوكرانية", ces: "التشيكية", cze: "التشيكية", hun: "المجرية", rum: "الرومانية", ron: "الرومانية", tam: "التاميلية", tel: "التيلوغوية", fil: "الفلبينية"
 };
-export const languageName = (code: string | undefined) => code ? LANGUAGES[code.toLowerCase().split("-")[0]] : undefined;
+const ENGLISH: Record<string, string> = {
+  ara: "Arabic", ar: "Arabic", eng: "English", en: "English", fre: "French", fra: "French", fr: "French", spa: "Spanish", es: "Spanish", ger: "German", deu: "German", de: "German",
+  ita: "Italian", it: "Italian", jpn: "Japanese", ja: "Japanese", kor: "Korean", ko: "Korean", tur: "Turkish", tr: "Turkish", hin: "Hindi", hi: "Hindi", chi: "Chinese", zho: "Chinese", zh: "Chinese", rus: "Russian", ru: "Russian",
+  por: "Portuguese", pt: "Portuguese", per: "Persian", fas: "Persian", urd: "Urdu", dut: "Dutch", nld: "Dutch", swe: "Swedish", nor: "Norwegian", dan: "Danish", fin: "Finnish", pol: "Polish", tha: "Thai", ind: "Indonesian", may: "Malay", msa: "Malay", heb: "Hebrew", gre: "Greek", ell: "Greek", vie: "Vietnamese", ukr: "Ukrainian", ces: "Czech", cze: "Czech", hun: "Hungarian", rum: "Romanian", ron: "Romanian", tam: "Tamil", tel: "Telugu", fil: "Filipino"
+};
+export function languageName(code: string | undefined): string | undefined {
+  const short = code?.toLowerCase().split("-")[0];
+  if (!short) return undefined;
+  return (rtl ? LANGUAGES : ENGLISH)[short];
+}
+
+/** The half in the app's language, where a server says the same thing twice: "Subtitle synced | تمت المزامنة". */
+export function oneLanguage(words: string): string {
+  const parts = words.split(/\s*\|\s*/), arabic = (part: string) => /[\u0600-\u06FF]/.test(part);
+  if (parts.length !== 2 || arabic(parts[0]) === arabic(parts[1])) return words.trim();
+  const [kept, other] = arabic(parts[0]) === rtl ? parts : [parts[1], parts[0]];
+  // How far along it is may only be written once.
+  const done = /\d{1,3}\s?[%٪]/.exec(other)?.[0];
+  return !done || /\d{1,3}\s?[%٪]/.test(kept) ? kept.trim() : `${kept.trim()} ${done}`;
+}

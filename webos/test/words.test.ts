@@ -35,7 +35,7 @@ describe("subtitles", () => {
     expect(subtitleStreams([words("ara"), words("ara", { Codec: "pgssub" })])).toHaveLength(1);
   });
   it("and sounds are named for a viewer", () => {
-    expect(streamName({ Type: "Audio", Codec: "eac3", Language: "eng", Channels: 6, DisplayTitle: "English Dolby Digital+ Atmos 5.1", Index: 1 } as Stream)).toBe("الإنجليزية · Dolby Atmos · 5.1");
+    expect(streamName({ Type: "Audio", Codec: "eac3", Language: "eng", Channels: 6, DisplayTitle: "English Dolby Digital+ Atmos 5.1", Index: 1 } as Stream).replace(/[\u2068\u2069]/g, "")).toBe("الإنجليزية · Dolby Atmos · 5.1");
   });
 });
 

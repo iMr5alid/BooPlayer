@@ -100,6 +100,10 @@ export type Item = {
     UnplayedItemCount?: number;
     LastPlayedDate?: string;
   };
+  /** The show an episode is of, where its row asked for it. */
+  show?: Item;
+  /** Pictures in the viewer's language, which go before the server's (see `tmdb.ts`). */
+  art?: { poster: string; logo: string };
   /** The marks for its picture, kept in place of its streams (see `quality.ts`). */
   quality?: string[];
 };

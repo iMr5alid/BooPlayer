@@ -3,8 +3,9 @@ import { openItem, useApp } from "../app";
 import { backdrop, logo, poster, wide } from "../emby/api";
 import type { Item, Person } from "../emby/types";
 import type { Tile } from "../library";
-import { usePatched } from "../store";
-import { count, episodeLabel, length, t, titlesIn } from "../words";
+import { useTitle } from "../tmdb";
+import { episodeLabel, genreName, length, rtl, t, titlesIn } from "../words";
+import { inLine } from "../language";
 import { useHold } from "./focus";
 import { Icon, type IconName } from "./Icon";
 
@@ -75,7 +76,7 @@ export function Marks({ marks, soft }: { marks: string[] | undefined; soft?: boo
   return (
     <span className={`marks${soft ? " soft" : ""}`} dir="ltr">
       {marks.map(mark => /^Dolby /.test(mark)
-        ? <span key={mark} className="mark"><Dolby size={soft ? 13 : 17} />{mark.slice(6)}</span>
+        ? <span key={mark} className="mark"><Dolby size={soft ? 13 : 17} /><span>{mark.slice(6)}</span></span>
         : <span key={mark} className="mark">{mark}</span>)}
     </span>
   );
@@ -88,11 +89,11 @@ export const share = (item: Item): number | null => {
 export const Progress = ({ value }: { value: number }) => <div className="progress"><i style={{ width: `${Math.max(2, value * 100)}%` }} /></div>;
 
 export const Rating = ({ value }: { value: number | undefined }) =>
-  value ? <span className="rating"><Icon name="star-fill" size={24} />{value.toFixed(1)}</span> : null;
+  value ? <span className="rating"><Icon name="star-fill" size={24} /><span>{value.toFixed(1)}</span></span> : null;
 
 // --- Cards ----------------------------------------------------------------------
 
-function Card({ className, width, onPress, onHold, onReached, children, first, label }: {
+export function Card({ className, width, onPress, onHold, onReached, children, first, label }: {
   className: string; width: number; onPress: () => void; onHold?: () => void; onReached?: () => void; children: ReactNode; first?: boolean; label: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -105,37 +106,44 @@ function Card({ className, width, onPress, onHold, onReached, children, first, l
   );
 }
 
-type CardProps = { item: Item; onReached?: (item: Item) => void; width?: number; note?: string; rank?: number; first?: boolean };
+type CardProps = { item: Item; onReached?: (item: Item) => void; width?: number; note?: ReactNode; rank?: number; numbered?: boolean; first?: boolean };
 
-export const PosterCard = memo(function PosterCard({ item: given, onReached, width = 178, note, rank, first }: CardProps) {
-  const app = useApp(), item = usePatched(given);
+export const PosterCard = memo(function PosterCard({ item: given, onReached, width = 178, note, rank, numbered, first }: CardProps) {
+  const app = useApp(), item = useTitle(given);
   const title = item.Type === "Episode" ? item.SeriesName ?? item.Name : item.Name;
   const part = share(item), watched = part == null && item.UserData?.Played;
   const left = item.Type === "Series" && !watched ? item.UserData?.UnplayedItemCount ?? 0 : 0;
-  const facts = note ?? [item.Type === "Episode" ? episodeLabel(item) : item.Genres?.[0], item.ProductionYear].filter(Boolean).join(" · ");
-  return (
-    <Card className="poster" first={first} width={width} label={title} onPress={() => openItem(app, item)} onHold={() => app.menu(item)} onReached={onReached && (() => onReached(item))}>
+  const facts = note ?? inLine(item.Type === "Episode" ? episodeLabel(item) : item.ProductionYear, item.Type === "Episode" ? item.ProductionYear : genreName(item.Genres?.[0]));
+  const card = (
+    <>
       <Img src={poster(app.emby, item, 360)} className="art"><b dir="auto">{title}</b></Img>
       <div className="over" style={{ height: width * 1.5 }}>
         {(part != null || watched) && <i className="shade" />}
         {part != null && <div className="foot"><Progress value={part} /></div>}
-        {watched && <div className="foot seen"><Icon name="check" size={22} />{t.watched}</div>}
-        {rank != null ? <span className="rank">{rank}</span> : left > 0 && <span className="badge">{left > 99 ? "99+" : left}</span>}
+        {watched && <div className="foot seen"><Icon name="check" size={22} /><span>{t.watched}</span></div>}
+        {rank != null && !numbered ? <span className="rank">{rank}</span> : left > 0 && <span className="badge">{left > 99 ? "99+" : left}</span>}
       </div>
       <b className="name" dir="auto">{title}</b>
       <span className="facts" dir="auto">{facts}</span>
+    </>
+  );
+  // A large number before the poster, standing on the same line.
+  const room = numbered ? Math.round(width * ((rank ?? 0) > 9 ? 1.28 : 0.64)) : 0, size = width * 1.5;
+  return (
+    <Card className={`poster${numbered ? " numbered" : ""}`} first={first} width={width + room} label={title} onPress={() => openItem(app, given)} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
+      {numbered ? <><i className="number" style={{ fontSize: size, top: width * 1.5 - size * 0.87, minWidth: room + 8 }}>{rank}</i><div className="side" style={{ width }}>{card}</div></> : card}
     </Card>
   );
 });
 
 /** What to carry on with: a wide picture with its name on it, how long is left, and how far in. */
 export const WatchingCard = memo(function WatchingCard({ item: given, onReached, width = 376 }: CardProps) {
-  const app = useApp(), item = usePatched(given);
+  const app = useApp(), item = useTitle(given);
   const title = item.Type === "Episode" ? item.SeriesName ?? item.Name : item.Name;
   const part = share(item);
   const left = part == null ? "" : length((item.RunTimeTicks ?? 0) - (item.UserData?.PlaybackPositionTicks ?? 0));
   return (
-    <Card className="wide" width={width} label={title} onPress={() => app.play({ item })} onHold={() => app.menu(item)} onReached={onReached && (() => onReached(item))}>
+    <Card className="wide" width={width} label={title} onPress={() => app.play({ item: given })} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
       <Img src={backdrop(app.emby, item, 640) ?? wide(app.emby, item)} className="art" />
       <div className="over" style={{ height: width * 9 / 16 }}>
         <i className="shade" />
@@ -152,27 +160,63 @@ export const WatchingCard = memo(function WatchingCard({ item: given, onReached,
 });
 
 /** A title's backdrop with its logo on it, and why it's here under it. */
-export const WideCard = memo(function WideCard({ item, onReached, width = 376, note }: CardProps) {
-  const app = useApp(), back = backdrop(app.emby, item, 640), sign = back ? logo(app.emby, item, 320) : null;
+export const WideCard = memo(function WideCard({ item: given, onReached, width = 376, note, big, first }: CardProps & { big?: boolean }) {
+  const app = useApp(), item = useTitle(given), back = backdrop(app.emby, item, big ? 1280 : 640), sign = back ? logo(app.emby, item, big ? 500 : 320) : null;
   return (
-    <Card className="wide" width={width} label={item.Name} onPress={() => openItem(app, item)} onHold={() => app.menu(item)} onReached={onReached && (() => onReached(item))}>
+    <Card className={`wide${big ? " big" : ""}`} first={first} width={width} label={item.Name} onPress={() => openItem(app, given)} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
       <Img src={back ?? poster(app.emby, item, 640)} className="art" />
-      {sign && <div className="over" style={{ height: width * 9 / 16 }}><i className="shade" /><img className="logo" src={sign} alt="" /></div>}
+      {sign && <div className="over" style={{ height: width * 9 / 16 }}><i className="shade" /><Sign src={sign} /></div>}
       <b className="name" dir="auto">{item.Name}</b>
-      <span className="facts" dir="auto">{note ?? [item.Type === "Series" ? t.series : t.movie, item.ProductionYear, item.Genres?.[0]].filter(Boolean).join(" · ")}</span>
+      <span className="facts" dir="auto">{note ?? kindAndYear(item)}</span>
+    </Card>
+  );
+});
+
+const kindAndYear = (item: Item) => inLine(item.Type === "Series" ? t.series : t.movie, item.ProductionYear, genreName(item.Genres?.[0]));
+/** A logo, or [children] where it can't be read. */
+function Sign({ src, children }: { src: string; children?: ReactNode }) {
+  const [gone, setGone] = useState<string | null>(null);
+  return gone === src ? <>{children}</> : <img className="logo" src={src} alt="" decoding="async" onError={() => setGone(src)} />;
+}
+
+/** The title a spotlight is about: its picture over two rows, with what it's about on it. */
+export const LeadCard = memo(function LeadCard({ item: given, onReached, width = 815 }: CardProps) {
+  const app = useApp(), item = useTitle(given, true), sign = logo(app.emby, item, 600), name = <b className="called" dir="auto">{item.Name}</b>;
+  return (
+    <Card className="wide big lead" width={width} label={item.Name} onPress={() => openItem(app, given)} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
+      <Img src={backdrop(app.emby, item, 1280)} className="art" />
+      <div className="over" style={{ height: width * 9 / 16 }}>
+        <i className="shade" />
+        <div className="telling">
+          {sign ? <Sign src={sign}>{name}</Sign> : name}
+          <span className="line"><Rating value={item.CommunityRating} /><span>{kindAndYear(item)}</span></span>
+          {item.Overview && <p dir="auto">{item.Overview}</p>}
+        </div>
+      </div>
+    </Card>
+  );
+});
+
+/** One of the four beside it. */
+export const SmallCard = memo(function SmallCard({ item: given, onReached, width = 386 }: CardProps) {
+  const app = useApp(), item = useTitle(given), sign = logo(app.emby, item, 320), name = <div className="foot"><b dir="auto">{item.Name}</b></div>;
+  return (
+    <Card className="wide small" width={width} label={item.Name} onPress={() => openItem(app, given)} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
+      <Img src={backdrop(app.emby, item, 640)} className="art" />
+      <div className="over" style={{ height: width * 9 / 16 }}><i className="shade" />{sign ? <Sign src={sign}>{name}</Sign> : name}</div>
     </Card>
   );
 });
 
 export const EpisodeCard = memo(function EpisodeCard({ item: given, onReached, width = 376 }: CardProps) {
-  const app = useApp(), item = usePatched(given), part = share(item);
+  const app = useApp(), item = useTitle(given), part = share(item);
   return (
-    <Card className="wide" width={width} label={item.Name} onPress={() => app.play({ item })} onHold={() => app.menu(item)} onReached={onReached && (() => onReached(item))}>
+    <Card className="wide" width={width} label={item.Name} onPress={() => app.play({ item: given })} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
       <Img src={wide(app.emby, item)} className="art" />
       <div className="over" style={{ height: width * 9 / 16 }}>
         {(part != null || item.UserData?.Played) && <i className="shade" />}
         {part != null && <div className="foot"><Progress value={part} /></div>}
-        {part == null && item.UserData?.Played && <div className="foot seen"><Icon name="check" size={22} />{t.watched}</div>}
+        {part == null && item.UserData?.Played && <div className="foot seen"><Icon name="check" size={22} /><span>{t.watched}</span></div>}
       </div>
       <b className="name" dir="auto">{item.IndexNumber != null ? `${item.IndexNumber}. ` : ""}{item.Name}</b>
       <span className="facts">{length(item.RunTimeTicks)}</span>
@@ -180,14 +224,43 @@ export const EpisodeCard = memo(function EpisodeCard({ item: given, onReached, w
   );
 });
 
+const GOLD = ["#E0B25C", "#78521C"];
+/** A picture printed in our gold, drawn once so the TV has nothing to work out while the row moves. */
+function GoldPrint({ src, width }: { src: string | null; width: number }) {
+  const ref = useRef<HTMLCanvasElement>(null), [near, setNear] = useState(false), [ready, setReady] = useState(false);
+  useEffect(() => ref.current ? watch(ref.current, () => setNear(true)) : undefined, []);
+  useEffect(() => {
+    if (!near || !src) return;
+    let live = true;
+    const image = new Image();
+    image.onload = () => {
+      const canvas = ref.current, draw = live ? canvas?.getContext("2d") : null;
+      if (!canvas || !draw) return;
+      const size = Math.max(canvas.width / image.naturalWidth, canvas.height / image.naturalHeight), across = image.naturalWidth * size, down = image.naturalHeight * size;
+      draw.filter = "grayscale(1) contrast(1.12)";
+      draw.drawImage(image, (canvas.width - across) / 2, (canvas.height - down) / 2, across, down);
+      draw.filter = "none";
+      draw.globalCompositeOperation = "multiply";
+      const gold = draw.createLinearGradient(0, 0, 0, canvas.height);
+      GOLD.forEach((color, at) => gold.addColorStop(at, color));
+      draw.fillStyle = gold;
+      draw.fillRect(0, 0, canvas.width, canvas.height);
+      setReady(true);
+    };
+    image.src = src;
+    return () => { live = false; };
+  }, [near, src]);
+  return <div className="img art gold"><canvas ref={ref} width={width} height={Math.round(width * 9 / 16)} className={ready ? "in" : ""} /></div>;
+}
+
 export const TileCard = memo(function TileCard({ tile, onPress, onReached, width = 376 }: { tile: Tile; onPress: () => void; onReached?: (item: Item) => void; width?: number }) {
-  const app = useApp();
+  const app = useApp(), name = tile.genre ? genreName(tile.name)! : tile.name;
   return (
-    <Card className="wide tile" width={width} label={tile.name} onPress={onPress} onReached={onReached && tile.face ? () => onReached(tile.face!) : undefined}>
-      <Img src={tile.face ? backdrop(app.emby, tile.face, 640) ?? wide(app.emby, tile.face) : null} className="art" />
+    <Card className="wide tile" width={width} label={name} onPress={onPress} onReached={onReached && tile.face ? () => onReached(tile.face!) : undefined}>
+      <GoldPrint src={tile.face ? backdrop(app.emby, tile.face, 640) ?? wide(app.emby, tile.face) : null} width={width} />
       <div className="over" style={{ height: width * 9 / 16 }}>
-        <i className="shade full" />
-        <div className="foot"><b dir="auto">{tile.name}</b>{tile.count != null && <small>{titlesIn(tile.count)}</small>}</div>
+        <i className="shade brown" />
+        <div className="foot"><b dir="auto">{name}</b>{tile.count != null && <small>{titlesIn(tile.count)}</small>}</div>
       </div>
     </Card>
   );
@@ -206,14 +279,14 @@ export function PersonCard({ person }: { person: Person }) {
 
 // --- A row of cards ----------------------------------------------------------------
 
-export function Row({ title, note, children, onAll, height }: { title: string; note?: string; children: ReactNode; onAll?: () => void; height?: number }) {
+export function Row({ title, note, children, onAll, height, stop = 24 }: { title?: string; note?: string; children: ReactNode; onAll?: () => void; height?: number; stop?: number }) {
   return (
-    <section className="row" data-stop="24">
-      <h2><span dir="auto">{title}</span>{note && <small>{note}</small>}</h2>
+    <section className="row" data-stop={stop}>
+      {title != null && <h2><span dir="auto">{title}</span>{note && <small>{note}</small>}</h2>}
       <div className="frame" style={height ? { height } : undefined}>
         <div className="track" data-row="" data-track="80">
           {children}
-          {onAll && <button type="button" tabIndex={-1} data-f="" className="all" aria-label={t.all} onClick={onAll}><Icon name="caret-left" size={34} /></button>}
+          {onAll && <button type="button" tabIndex={-1} data-f="" className="all" aria-label={t.all} onClick={onAll}><Icon name={rtl ? "caret-left" : "caret-right"} size={34} /></button>}
         </div>
       </div>
     </section>
@@ -269,4 +342,3 @@ export const Avatar = ({ name, avatar, size }: { name: string; avatar: string; s
   </span>
 );
 
-export { count };

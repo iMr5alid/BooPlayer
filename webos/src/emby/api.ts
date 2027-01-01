@@ -87,8 +87,8 @@ export class Emby {
     return await (await this.ask("GET", path, values, undefined, timeout)).json() as T;
   }
 
-  async post<T = unknown>(path: string, body?: unknown, values: Query = {}, keepalive = false): Promise<T | null> {
-    const text = await (await this.ask("POST", path, { ...values, reqformat: body === undefined ? undefined : "json" }, body, undefined, keepalive)).text();
+  async post<T = unknown>(path: string, body?: unknown, values: Query = {}, keepalive = false, timeout?: number): Promise<T | null> {
+    const text = await (await this.ask("POST", path, { ...values, reqformat: body === undefined ? undefined : "json" }, body, timeout, keepalive)).text();
     try { return text ? JSON.parse(text) as T : null; } catch { return null; }
   }
 
@@ -124,6 +124,7 @@ export class Emby {
 // --- The pictures of a title -----------------------------------------------
 
 export function poster(emby: Emby, item: Item, width = 300): string | null {
+  if (item.art?.poster) return item.art.poster;
   if (item.Type === "Episode" && item.SeriesId && item.SeriesPrimaryImageTag) return emby.image(item.SeriesId, "Primary", item.SeriesPrimaryImageTag, width);
   const tag = item.ImageTags?.Primary;
   return tag ? emby.image(item.Id, "Primary", tag, width) : null;
@@ -137,6 +138,7 @@ export function backdrop(emby: Emby, item: Item, width = 1920): string | null {
 }
 
 export function logo(emby: Emby, item: Item, width = 640): string | null {
+  if (item.art?.logo) return item.art.logo;
   const own = item.ImageTags?.Logo;
   if (own) return emby.image(item.Id, "Logo", own, width);
   return item.ParentLogoItemId && item.ParentLogoImageTag ? emby.image(item.ParentLogoItemId, "Logo", item.ParentLogoImageTag, width) : null;

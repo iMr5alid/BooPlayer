@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { focusIn, KEY, useKeys, useScope } from "./focus";
 import { Icon, type IconName } from "./Icon";
 
-export type Option<T> = { value: T; label: string; note?: string; icon?: IconName };
+export type Option<T> = { value: T; label: string; note?: string; icon?: IconName; /** The note goes under the label. */ tall?: boolean };
 type Ask = { title: string; options: Option<unknown>[]; current: unknown; answer: (value: unknown) => void };
 
 let show: ((ask: Ask | null) => void) | null = null;
@@ -40,7 +40,7 @@ function Sheet({ ask, close }: { ask: Ask; close: (value: unknown) => void }) {
         <div className="view"><div data-page="" className="options">
           {ask.options.map((option, at) => (
             <div key={at} data-row="">
-              <button type="button" tabIndex={-1} data-f={option.value === ask.current ? "first" : ""} className={`option${option.value === ask.current ? " on" : ""}`} onClick={() => close(option.value)}>
+              <button type="button" tabIndex={-1} data-f={option.value === ask.current ? "first" : ""} className={`option${option.value === ask.current ? " on" : ""}${option.tall ? " tall" : ""}`} onClick={() => close(option.value)}>
                 {option.icon && <Icon name={option.icon} size={32} />}
                 <span dir="auto">{option.label}</span>
                 {option.note && <small dir="auto">{option.note}</small>}

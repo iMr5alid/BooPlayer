@@ -1,6 +1,6 @@
 /**
  * Flex `gap` arrived in Chrome 84, and webOS 5 and 6 run Chrome 68 and 79. On a browser without it the
- * build's stand-in stylesheet (`flex-gap.css`, made by platform/flexGapFallback.ts) is loaded
+ * build's stand-in stylesheet for the page's side (`flex-gap-rtl.css` or `flex-gap-ltr.css`, made by platform/flexGapFallback.ts) is loaded
  * ahead of the main one. Browsers with flex gap never load it.
  */
 export function supportsFlexGap() {
@@ -18,10 +18,10 @@ export function loadFlexGapFallback() {
   if (import.meta.env.DEV || supportsFlexGap()) return;
   const link = document.createElement("link");
   link.rel = "stylesheet";
-  link.href = "./flex-gap.css";
+  link.href = `./flex-gap-${document.documentElement.dir === "rtl" ? "rtl" : "ltr"}.css`;
   // Before the main stylesheet, so a margin a child sets on purpose (margin-top: auto that pushes
   // it to the end, say) still wins at equal specificity. Where both apply, that child loses the
   // gap rather than its own margin.
   document.head.insertBefore(link, document.head.querySelector('link[rel="stylesheet"]'));
-  console.info("[Hopper] no flex gap: loaded flex-gap.css");
+  console.info("[Hopper] no flex gap: loaded its stand-in");
 }

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { codeState, type ConnectServer, type ConnectUser, newCode, openServer, type Refusal, serversOf, signInAt, SignInError, signInToConnect, useCode } from "../emby/connect";
 import type { Session } from "../emby/types";
+import { rtl, setLanguage } from "../language";
 import { setSettings } from "../store";
 import { focusIn, KEY, useKeys, useScope } from "../ui/focus";
 import { Avatar, Button, Spinner } from "../ui/parts";
@@ -42,6 +43,7 @@ export function Login({ onDone }: { onDone: (session: Session) => void }) {
           <div data-row=""><Button main first icon="monitor-duotone" onPress={() => setStep({ name: "code" })}>{t.withCode}</Button></div>
           <div data-row=""><Button icon="user-duotone" onPress={() => setStep({ name: "connect" })}>{t.withPassword}</Button></div>
           <div data-row=""><Button icon="sliders-horizontal-duotone" onPress={() => setStep({ name: "address" })}>{t.byAddress}</Button></div>
+          <OtherLanguage />
         </div>
       )}
       {step.name === "code" && <Code onUser={user => act(() => withUser(user))} onWrong={setWrong} busy={busy} />}
@@ -55,6 +57,9 @@ export function Login({ onDone }: { onDone: (session: Session) => void }) {
     </div>
   );
 }
+
+/** Whoever can't read this page can at least read the name of their language. */
+const OtherLanguage = () => <div className="tongue" data-row=""><Button icon="translate-duotone" onPress={() => setLanguage(rtl ? "en" : "ar")}>{rtl ? "English" : "العربية"}</Button></div>;
 
 /** A testers' build has one way in: the code they were given, which is an account on their server. */
 export function TrialLogin({ onDone }: { onDone: (session: Session) => void }) {
@@ -76,6 +81,7 @@ export function TrialLogin({ onDone }: { onDone: (session: Session) => void }) {
     <div className="login" ref={root} data-scope="">
       <img className="sign" src="./boa.png" alt="Boa" />
       <Form title={t.trialCode} busy={busy} fields={[["code", t.trialCodeHelp, "text"]]} onSend={values => enter(values.code)} send={t.enter} />
+      <OtherLanguage />
       {busy && <Spinner />}
       {wrong && <p className="wrong" role="alert">{wrong}</p>}
     </div>
