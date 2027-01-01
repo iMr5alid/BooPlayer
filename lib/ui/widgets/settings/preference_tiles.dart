@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/cupertino.dart' show CupertinoSlider;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -545,6 +547,9 @@ class EnumPreferenceTile<T extends Enum> extends StatefulWidget {
   final String Function(T value)? dialogSubtitleOf;
   final VoidCallback? onChanged;
   final ValueChanged<T>? onChangedValue;
+
+  /// What a pick becomes before it's saved. Null leaves the value as it was.
+  final Future<T?> Function(BuildContext context, T value)? settle;
   final List<T>? values;
   final bool autofocus;
   final bool enabled;
@@ -561,6 +566,7 @@ class EnumPreferenceTile<T extends Enum> extends StatefulWidget {
     this.icon,
     this.onChanged,
     this.onChangedValue,
+    this.settle,
     this.values,
     this.autofocus = false,
     this.enabled = true,
@@ -624,7 +630,7 @@ class _EnumPreferenceTileState<T extends Enum>
             : 0,
         // A line under each choice only fits in the dialog.
         pick: widget.enabled && widget.dialogSubtitleOf == null
-            ? (index) => _save(values[index])
+            ? (index) => unawaited(_settle(values[index]))
             : null,
       ),
       child: _buildTile(context, values),
@@ -671,9 +677,13 @@ class _EnumPreferenceTileState<T extends Enum>
     );
   }
 
-  void _save(T value) {
-    if (_saveChoice(_binding, value, widget.onChanged)) {
-      widget.onChangedValue?.call(value);
+  Future<void> _settle(T value) async {
+    final settled = value == _binding.value || widget.settle == null
+        ? value
+        : await widget.settle!(context, value);
+    if (!mounted || settled == null) return;
+    if (_saveChoice(_binding, settled, widget.onChanged)) {
+      widget.onChangedValue?.call(settled);
     }
   }
 
@@ -697,7 +707,8 @@ class _EnumPreferenceTileState<T extends Enum>
     preview?.clearTry(key);
     _pickerOpen = false;
     if (!mounted || result == null || result == _binding.value) return;
-    _save(result);
+    await _settle(result);
+    if (!mounted) return;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted &&
           !_effectiveFocusNode.hasFocus &&
@@ -1194,6 +1205,9 @@ class StringPickerPreferenceTile extends StatefulWidget {
   final Map<String, String> options;
   final VoidCallback? onChanged;
 
+  /// What a pick becomes before it's saved. Null leaves the value as it was.
+  final Future<String?> Function(BuildContext context, String value)? settle;
+
   const StringPickerPreferenceTile({
     super.key,
     required this.preference,
@@ -1202,6 +1216,7 @@ class StringPickerPreferenceTile extends StatefulWidget {
     this.icon,
     required this.options,
     this.onChanged,
+    this.settle,
   });
 
   @override
@@ -1261,14 +1276,19 @@ class _StringPickerPreferenceTileState
         options: widget.options.values.toList(),
         currentIndex: () =>
             widget.options.keys.toList().indexOf(_binding.value),
-        pick: (index) => _saveChoice(
-          _binding,
-          widget.options.keys.elementAt(index),
-          widget.onChanged,
-        ),
+        pick: (index) =>
+            unawaited(_settle(widget.options.keys.elementAt(index))),
       ),
       child: _buildTile(context),
     );
+  }
+
+  Future<void> _settle(String value) async {
+    final settled = value == _binding.value || widget.settle == null
+        ? value
+        : await widget.settle!(context, value);
+    if (!mounted || settled == null) return;
+    _saveChoice(_binding, settled, widget.onChanged);
   }
 
   Widget _buildTile(BuildContext context) {
@@ -1324,7 +1344,7 @@ class _StringPickerPreferenceTileState
     preview?.clearTry(key);
     _pickerOpen = false;
     if (!mounted || result == null) return;
-    _saveChoice(_binding, result, widget.onChanged);
+    await _settle(result);
   }
 }
 

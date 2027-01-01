@@ -26,6 +26,7 @@ import '../../navigation/destinations.dart';
 import '../../widgets/amber/amber_cards.dart';
 import '../../widgets/amber/amber_marks.dart';
 import '../../widgets/amber/amber_surface.dart';
+import '../../widgets/amber/ghost_launch.dart';
 import '../../widgets/app_brand.dart';
 import '../../widgets/bidi_text.dart';
 import '../../widgets/bottom_nav/bottom_nav_controller.dart';
@@ -358,6 +359,12 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
         WidgetsBinding.instance.addPostFrameCallback((_) {
           if (mounted) source.loadSectionsNear(rows);
         });
+      }
+      if (hero != null &&
+          (!source.isLoading || rows.any((row) => row.items.isNotEmpty))) {
+        WidgetsBinding.instance.addPostFrameCallback(
+          (_) => GhostLaunch.homeIsReady(),
+        );
       }
       return Stack(
         children: [

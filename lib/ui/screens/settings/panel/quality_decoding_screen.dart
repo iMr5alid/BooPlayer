@@ -27,7 +27,9 @@ class _QualityDecodingScreen extends StatelessWidget {
                 icon: Icons.network_check,
                 options: {
                   'auto': l10n.auto,
-                  '200': '200 Mbps',
+                  '200': AppScope.current.ownInterface
+                      ? '${l10n.original} · 200 Mbps'
+                      : '200 Mbps',
                   '120': '120 Mbps',
                   '80': '80 Mbps',
                   '40': '40 Mbps',
@@ -37,6 +39,13 @@ class _QualityDecodingScreen extends StatelessWidget {
                   '2': '2 Mbps',
                   '1': '1 Mbps',
                 },
+                settle: (context, value) => settleQuality(
+                  context,
+                  picked: value,
+                  original: UserPreferences.maxBitrate.defaultValue,
+                  isLower: (value) =>
+                      value != UserPreferences.maxBitrate.defaultValue,
+                ),
               ),
               EnumPreferenceTile<MaxVideoResolution>(
                 preference: UserPreferences.maxVideoResolution,
@@ -52,6 +61,15 @@ class _QualityDecodingScreen extends StatelessWidget {
                   MaxVideoResolution.res1080p => '1080p',
                   MaxVideoResolution.res2160p => '2160p (4K)',
                 },
+                settle: (context, value) => settleQuality(
+                  context,
+                  picked: value,
+                  original: MaxVideoResolution.auto,
+                  // Nothing here is larger than 4K.
+                  isLower: (value) =>
+                      value != MaxVideoResolution.auto &&
+                      value != MaxVideoResolution.res2160p,
+                ),
               ),
               if (!PlatformDetection.isWeb)
                 StringPickerPreferenceTile(

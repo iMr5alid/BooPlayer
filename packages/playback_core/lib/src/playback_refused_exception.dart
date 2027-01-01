@@ -21,6 +21,9 @@ class PlaybackRefusedException implements Exception {
   /// start it again.
   static const sessionEndedReason = 'playback_session_ended';
 
+  /// The [reason] of a converted stream the viewer didn't want.
+  static const turnedDownReason = 'conversion_turned_down';
+
   /// The server's words, for the viewer.
   final String message;
 

@@ -51,6 +51,8 @@ import 'ui/navigation/destinations.dart';
 import 'ui/navigation/home_refresh_bus.dart';
 import 'ui/theme/app_theme.dart';
 import 'ui/theme/app_theme_controller.dart';
+import 'preview/preview_mode.dart';
+import 'ui/widgets/amber/ghost_launch.dart';
 import 'ui/widgets/app_update_banner.dart';
 import 'ui/widgets/cast_mini_player.dart';
 import 'ui/widgets/video_mini_player.dart';
@@ -428,6 +430,9 @@ class _MoonfinAppState extends State<MoonfinApp> {
                             // Above the Time's up screen too, which can stay up
                             // for hours on a TV that is kept awake.
                             if (PlatformDetection.isTV) const ScreensaverHost(),
+                            if (AppScope.current.ownInterface &&
+                                !PreviewMode.active)
+                              const GhostLaunch(),
                           ],
                         );
                         if (GlassSettings.usePackageRenderer) {

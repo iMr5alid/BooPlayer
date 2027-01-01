@@ -3956,6 +3956,19 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
     if (_playLaunchInFlight) return;
     _playLaunchInFlight = true;
     try {
+      if (forceMaxBitrateMbps != null) {
+        final settled = await settleQuality(
+          context,
+          picked: forceMaxBitrateMbps,
+          original: 0,
+          isLower: (mbps) => mbps > 0,
+        );
+        if (settled == null || !context.mounted) return;
+        if (settled == 0) {
+          forceMaxBitrateMbps = null;
+          forceTranscode = false;
+        }
+      }
       final manager = GetIt.instance<PlaybackManager>();
       manager.setBitrateOverride(forceMaxBitrateMbps);
       if (openInExternalPlayer) {

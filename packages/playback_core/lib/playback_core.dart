@@ -11,6 +11,7 @@ export 'src/player_backend.dart';
 export 'src/player_service.dart';
 export 'src/queue_service.dart';
 export 'src/chapter_steps.dart';
+export 'src/conversion_review.dart';
 export 'src/player_state.dart';
 export 'src/media_stream_resolver.dart';
 export 'src/track_ordinal_mapper.dart';

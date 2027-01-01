@@ -50,7 +50,7 @@ class Tmdb extends ChangeNotifier {
 
   /// The build is given it. Without one titles stay as the server has them.
   @visibleForTesting
-  String key = const String.fromEnvironment('TMDB_KEY');
+  String key = const String.fromEnvironment('TMDB_KEY').trim();
 
   /// Set once this app's own interface is on.
   bool active = false;

@@ -1,3 +1,5 @@
+import 'package:server_core/server_core.dart' show AppScope;
+
 import '../l10n/app_localizations.dart';
 import '../ui/widgets/keyboard_shortcuts/keyboard_shortcut_reference.dart';
 import '../util/platform_detection.dart';
@@ -28,7 +30,14 @@ Map<String, String> nativePlayerStrings(AppLocalizations l10n) => {
   'cast': l10n.castAndCrew,
   'castDevices': l10n.cast,
   'quality': l10n.quality,
-  'auto': l10n.auto,
+  // Nothing is lowered unless the viewer says so, so that is the file itself.
+  'auto': AppScope.current.ownInterface ? l10n.original : l10n.auto,
+  'qualityWarnTitle': AppScope.current.ownInterface
+      ? l10n.qualityWarnTitle
+      : '',
+  'qualityWarnBody': l10n.qualityWarnBody,
+  'qualityWarnKeep': l10n.qualityWarnKeep,
+  'qualityWarnIgnore': l10n.qualityWarnIgnore,
   'zoom': l10n.playerZoomMode,
   'info': l10n.playbackInformation,
   'channels': l10n.channels,

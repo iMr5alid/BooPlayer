@@ -21690,4 +21690,44 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get feelAny => 'أي شي';
+
+  @override
+  String get otherCopyTitle => 'يوجد في هذا العمل خصائص غير مدعومة في جهازك';
+
+  @override
+  String otherCopyMoving(String quality) {
+    return 'سيتم نقلك لنسخة $quality من العمل';
+  }
+
+  @override
+  String otherCopyThere(String quality) {
+    return 'للعمل نسخة أخرى $quality بإمكانك المشاهدة من خلالها';
+  }
+
+  @override
+  String get otherCopyNone => 'ابحث عن نسخة أخرى من العمل، أو شاهده بجودة أقل';
+
+  @override
+  String get otherCopyNow => 'انتقل الآن';
+
+  @override
+  String otherCopyGo(String quality) {
+    return 'شاهد نسخة $quality';
+  }
+
+  @override
+  String get otherCopyLower => 'شاهده بجودة أقل';
+
+  @override
+  String get qualityWarnTitle => 'لا ننصح بهذا الخيار';
+
+  @override
+  String get qualityWarnBody =>
+      'قد يؤثر على تجربة مشاهدتك وتزامن الترجمة. يرجى الإبقاء على الخيار الأصلي.';
+
+  @override
+  String get qualityWarnKeep => 'أبقِ الأصلي';
+
+  @override
+  String get qualityWarnIgnore => 'تجاهل';
 }

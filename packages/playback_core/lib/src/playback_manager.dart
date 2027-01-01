@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'chapter_steps.dart';
+import 'conversion_review.dart';
 import 'media_stream_resolver.dart';
 import 'playback_arbiter.dart';
 import 'playback_refused_exception.dart';
@@ -1531,6 +1532,14 @@ class PlaybackManager implements AudioOwnable {
     String? Function(StreamResolutionResult resolution)? selector,
   ) {
     _transcodeSelector = selector;
+  }
+
+  ConversionReviewer? _conversionReviewer;
+
+  /// Lets [reviewer] decide what comes of the next stream that the server
+  /// would have to convert. It's asked once, and then forgotten.
+  void setConversionReviewer(ConversionReviewer? reviewer) {
+    _conversionReviewer = reviewer;
   }
 
   void setStartPositionAdjuster(
@@ -3990,6 +3999,43 @@ class PlaybackManager implements AudioOwnable {
       } finally {
         _reResolvingForTrackMatch = false;
         _closeLiveStreamOnce(resolution);
+      }
+    }
+
+    // Asked before the stream is opened, so that the server hasn't begun to
+    // convert anything yet, and once for every time it's set.
+    final reviewer = _conversionReviewer;
+    if (reviewer != null &&
+        resolution.playMethod == StreamPlayMethod.transcode &&
+        resolution.liveStreamId == null) {
+      _conversionReviewer = null;
+      final verdict = await reviewer(item, resolution, _clientTranscodeReason);
+      if (sessionToken != _playbackSessionToken) {
+        _cleanupPreemptedSession(item, resolution, startPosition);
+        return;
+      }
+      if (verdict is ConversionStopped) {
+        _cleanupPreemptedSession(item, resolution, startPosition);
+        _setBringupState(const PlaybackBringupState.idle());
+        throw const PlaybackRefusedException(
+          '',
+          reason: PlaybackRefusedException.turnedDownReason,
+        );
+      }
+      if (verdict is ConversionReplaced) {
+        _mediaSourceId = verdict.mediaSourceId;
+        // They number the tracks of the file that was turned down.
+        _audioStreamIndex = null;
+        _subtitleStreamIndex = null;
+        _clientTranscodeReason = null;
+        _cleanupPreemptedSession(item, resolution, startPosition);
+        return _playCurrentItem(
+          startPosition: startPosition,
+          allowStartupRecovery: allowStartupRecovery,
+          autoPlay: autoPlay,
+          autoPlayIntent: autoPlayIntent,
+          reopening: true,
+        );
       }
     }
 

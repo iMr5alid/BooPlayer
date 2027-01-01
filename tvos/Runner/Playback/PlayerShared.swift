@@ -31,6 +31,11 @@ struct PromptStrings {
         "castDevices": "Cast",
         "quality": "Quality",
         "auto": "Auto",
+        // Without a title there's no warning.
+        "qualityWarnTitle": "",
+        "qualityWarnBody": "",
+        "qualityWarnKeep": "Keep the original",
+        "qualityWarnIgnore": "Ignore",
         "zoom": "Zoom Mode",
         "info": "Playback Information",
         "channels": "Channels",

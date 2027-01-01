@@ -36688,6 +36688,72 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Anything'**
   String get feelAny;
+
+  /// Title of a page on a TV, before a film plays. Under it are the names of the features, such as Dolby Vision, each with a red cross
+  ///
+  /// In en, this message translates to:
+  /// **'This title has features your device doesn\'t support'**
+  String get otherCopyTitle;
+
+  /// Beside a countdown of three seconds, on a page that says this file has features the device lacks
+  ///
+  /// In en, this message translates to:
+  /// **'Taking you to the {quality} version'**
+  String otherCopyMoving(String quality);
+
+  /// On the same page, once the viewer stopped the countdown
+  ///
+  /// In en, this message translates to:
+  /// **'There is a {quality} version you can watch'**
+  String otherCopyThere(String quality);
+
+  /// On the same page, where no other version was found
+  ///
+  /// In en, this message translates to:
+  /// **'Look for another version of it, or watch it in lower quality'**
+  String get otherCopyNone;
+
+  /// Ends the countdown and goes to the other version at once
+  ///
+  /// In en, this message translates to:
+  /// **'Go now'**
+  String get otherCopyNow;
+
+  /// Button that goes to the other version
+  ///
+  /// In en, this message translates to:
+  /// **'Watch the {quality} version'**
+  String otherCopyGo(String quality);
+
+  /// Button that plays this file converted by the server
+  ///
+  /// In en, this message translates to:
+  /// **'Watch in lower quality'**
+  String get otherCopyLower;
+
+  /// Title of a warning, when a viewer picks a quality under the original
+  ///
+  /// In en, this message translates to:
+  /// **'We don\'t recommend this'**
+  String get qualityWarnTitle;
+
+  /// The warning itself, when a viewer picks a quality under the original
+  ///
+  /// In en, this message translates to:
+  /// **'It may affect your viewing and the timing of subtitles. Please keep the original quality.'**
+  String get qualityWarnBody;
+
+  /// Button that leaves the quality as it is in the file
+  ///
+  /// In en, this message translates to:
+  /// **'Keep the original'**
+  String get qualityWarnKeep;
+
+  /// Button that takes the lower quality despite the warning
+  ///
+  /// In en, this message translates to:
+  /// **'Ignore'**
+  String get qualityWarnIgnore;
 }
 
 class _AppLocalizationsDelegate

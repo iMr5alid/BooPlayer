@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import '../../theme/focus_foreground.dart';
+import '../../widgets/quality_warning.dart';
 import '../../widgets/baked_gradient.dart';
 import '../../widgets/bidi_text.dart';
 import '../../widgets/bounded_network_image.dart';

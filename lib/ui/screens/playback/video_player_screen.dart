@@ -35,6 +35,7 @@ import '../../widgets/marquee_text.dart';
 import '../../widgets/player_volume_control.dart';
 import '../../widgets/playback/playback_stats_overlay.dart';
 import '../../widgets/playback/playback_trouble.dart';
+import '../../widgets/quality_warning.dart';
 import '../../widgets/playback/playback_time_row.dart';
 import '../../widgets/playback/player_logo.dart';
 import '../../widgets/playback/seek_icons.dart';
@@ -2402,8 +2403,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
       case 'setBitrate':
         final raw = event['bitrateMbps'];
         final selectedBitrate = raw is num ? raw.toInt() : null;
-        _manager.changeBitrate(selectedBitrate);
-        unawaited(_pushMedia3UiMetadata());
+        unawaited(_changeBitrate(selectedBitrate));
         return;
       case 'toggleZoom':
         if (_letterboxCropOsd) {
@@ -8821,11 +8821,29 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
         selectedIndex: currentIdx >= 0 ? currentIdx : null,
       );
       if (result == null || !mounted) return;
-      final selectedBitrate = options[result];
-      _manager.changeBitrate(selectedBitrate);
-      unawaited(_pushMedia3UiMetadata());
+      await _changeBitrate(options[result]);
     }());
     _showControls();
+  }
+
+  Future<void> _changeBitrate(int? mbps) async {
+    if (mbps == _manager.maxBitrateOverrideMbps) return;
+    // No limit at all is -1 here, since null says the viewer changed nothing.
+    final settled = await settleQuality(
+      context,
+      picked: mbps ?? -1,
+      original: -1,
+      isLower: (mbps) => mbps >= 0,
+    );
+    final limit = settled == -1 ? null : settled;
+    if (!mounted ||
+        settled == null ||
+        // They kept the original, which is what was playing.
+        (mbps != null && limit == _manager.maxBitrateOverrideMbps)) {
+      return;
+    }
+    unawaited(_manager.changeBitrate(limit));
+    unawaited(_pushMedia3UiMetadata());
   }
 
   Widget _buildBitrateButton({

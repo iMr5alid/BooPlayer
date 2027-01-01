@@ -22841,5 +22841,64 @@
     "feelAny": "أي شي",
     "@feelAny": {
         "description": "Leaves the feeling open"
+    },
+    "otherCopyTitle": "يوجد في هذا العمل خصائص غير مدعومة في جهازك",
+    "@otherCopyTitle": {
+        "description": "Title of a page on a TV, before a film plays. Under it are the names of the features, such as Dolby Vision, each with a red cross"
+    },
+    "otherCopyMoving": "سيتم نقلك لنسخة {quality} من العمل",
+    "@otherCopyMoving": {
+        "description": "Beside a countdown of three seconds, on a page that says this file has features the device lacks",
+        "placeholders": {
+            "quality": {
+                "type": "String"
+            }
+        }
+    },
+    "otherCopyThere": "للعمل نسخة أخرى {quality} بإمكانك المشاهدة من خلالها",
+    "@otherCopyThere": {
+        "description": "On the same page, once the viewer stopped the countdown",
+        "placeholders": {
+            "quality": {
+                "type": "String"
+            }
+        }
+    },
+    "otherCopyNone": "ابحث عن نسخة أخرى من العمل، أو شاهده بجودة أقل",
+    "@otherCopyNone": {
+        "description": "On the same page, where no other version was found"
+    },
+    "otherCopyNow": "انتقل الآن",
+    "@otherCopyNow": {
+        "description": "Ends the countdown and goes to the other version at once"
+    },
+    "otherCopyGo": "شاهد نسخة {quality}",
+    "@otherCopyGo": {
+        "description": "Button that goes to the other version",
+        "placeholders": {
+            "quality": {
+                "type": "String"
+            }
+        }
+    },
+    "otherCopyLower": "شاهده بجودة أقل",
+    "@otherCopyLower": {
+        "description": "Button that plays this file converted by the server"
+    },
+    "qualityWarnTitle": "لا ننصح بهذا الخيار",
+    "@qualityWarnTitle": {
+        "description": "Title of a warning, when a viewer picks a quality under the original"
+    },
+    "qualityWarnBody": "قد يؤثر على تجربة مشاهدتك وتزامن الترجمة. يرجى الإبقاء على الخيار الأصلي.",
+    "@qualityWarnBody": {
+        "description": "The warning itself, when a viewer picks a quality under the original"
+    },
+    "qualityWarnKeep": "أبقِ الأصلي",
+    "@qualityWarnKeep": {
+        "description": "Button that leaves the quality as it is in the file"
+    },
+    "qualityWarnIgnore": "تجاهل",
+    "@qualityWarnIgnore": {
+        "description": "Button that takes the lower quality despite the warning"
     }
 }

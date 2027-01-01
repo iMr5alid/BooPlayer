@@ -325,6 +325,7 @@ flutter:
     # beside them).
     - assets/avatars/
     - assets/awards/
+    - assets/ghost/
     - assets/fonts/
     # A font that only goes into builds. See the README beside it.
     - assets/brand_fonts/

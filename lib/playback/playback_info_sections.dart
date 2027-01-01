@@ -728,17 +728,9 @@ String? loweredPictureReason(
   String? clientReason,
   int? qualityLimitMbps,
 }) {
-  if (resolution == null ||
-      resolution.playMethod != StreamPlayMethod.transcode ||
-      qualityLimitMbps != null) {
-    return null;
-  }
+  if (resolution == null || qualityLimitMbps != null) return null;
   final reasons = [
-    if (clientReason != null) _hdrReason,
-    for (final reason in _firstReasons([
-      _lowerQuery(resolution.streamUrl)['transcodereasons'],
-      resolution.transcodingReasons,
-    ]))
+    for (final reason in _conversionReasons(resolution, clientReason))
       if (_lowersPicture(reason.toLowerCase())) reason,
   ];
   if (reasons.isEmpty) return null;
@@ -750,6 +742,99 @@ String? loweredPictureReason(
         .firstOrNull,
     bitrate: resolution.sourceBitrate,
   ).firstOrNull;
+}
+
+/// Why the server converts the file, or nothing where it doesn't.
+List<String> _conversionReasons(
+  StreamResolutionResult resolution,
+  String? clientReason,
+) => resolution.playMethod != StreamPlayMethod.transcode
+    ? const []
+    : [
+        if (clientReason != null) _hdrReason,
+        for (final reason in _firstReasons([
+          _lowerQuery(resolution.streamUrl)['transcodereasons'],
+          resolution.transcodingReasons,
+        ]))
+          if (clientReason == null || !_isHdrReason(reason)) reason,
+      ];
+
+/// What in a file the device can't show as it is: the server's reasons in
+/// small letters, and each of them by the name of what it's about.
+typedef UnsupportedFeatures = ({Set<String> reasons, List<String> names});
+
+/// The features this device lacks for the file, or null when the picture comes
+/// as it is, when only its size is in the way, or when the viewer set a limit.
+UnsupportedFeatures? unsupportedFeatures(
+  AppLocalizations l10n, {
+  required StreamResolutionResult? resolution,
+  String? clientReason,
+  int? qualityLimitMbps,
+}) {
+  if (resolution == null || qualityLimitMbps != null) return null;
+  final reasons = {
+    for (final reason in _conversionReasons(resolution, clientReason))
+      reason.toLowerCase(),
+  };
+  if (!reasons.any(
+    (reason) => _lowersPicture(reason) && !_bitrateReasons.contains(reason),
+  )) {
+    return null;
+  }
+  final streams = resolution.mediaStreams;
+  final video = streams.where((s) => s['Type'] == 'Video').firstOrNull;
+  final sounds = streams.where((s) => s['Type'] == 'Audio');
+  final audio =
+      sounds
+          .where((s) => s['Index'] == resolution.selectedAudioStreamIndex)
+          .firstOrNull ??
+      sounds.firstOrNull;
+  final codec = switch (_text(video?['Codec'])) {
+    final codec? => videoCodecName(codec),
+    null => null,
+  };
+  final width = _positive(video?['Width']);
+  final height = _positive(video?['Height']);
+  final fps = video == null ? null : _frameRate(video);
+  final range = video == null ? 'SDR' : videoRangeLabel(video);
+  final bits = _positive(video?['BitDepth']);
+  final channels = _positive(audio?['Channels']);
+  final sound = switch (_text(audio?['Codec'])) {
+    final codec? => audioCodecName(codec, profile: _text(audio?['Profile'])),
+    null => null,
+  };
+  String? nameOf(String reason) => switch (reason) {
+    'videorangetypenotsupported' || 'videorangenotsupported' =>
+      range == 'SDR' ? 'HDR' : _sourceRange(video!, range),
+    'videocodecnotsupported' || 'videocodectagnotsupported' => codec,
+    'videoprofilenotsupported' =>
+      codec == null ? null : [codec, ?_videoProfile(video)].join(' '),
+    'videolevelnotsupported' =>
+      codec == null
+          ? null
+          : [codec, ?_videoLevel(codec, video?['Level'])].join(' '),
+    'videobitdepthnotsupported' => bits == null ? null : '$bits-bit',
+    'videoresolutionnotsupported' =>
+      width == null || height == null
+          ? null
+          : playbackResolutionName(width, height),
+    'videoframeratenotsupported' =>
+      fps == null ? null : '${frameRateLabel(fps)} FPS',
+    'audiocodecnotsupported' || 'audioprofilenotsupported' => sound,
+    'audiochannelsnotsupported' => switch (channels) {
+      6 => '5.1',
+      8 => '7.1',
+      _ => null,
+    },
+    _ => null,
+  };
+  final names = {for (final reason in reasons) ?nameOf(reason)}.toList();
+  return (
+    reasons: reasons,
+    names: names.isNotEmpty
+        ? names
+        : [l10n.playbackInfoWhyVideo],
+  );
 }
 
 bool _lowersPicture(String reason) =>

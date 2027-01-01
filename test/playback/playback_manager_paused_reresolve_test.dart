@@ -124,6 +124,8 @@ class _TestBackend extends Fake implements PlayerBackend {
 
 class _TestResolver extends MediaStreamResolver {
   int calls = 0;
+  StreamPlayMethod method = StreamPlayMethod.directStream;
+  final sources = <String?>[];
 
   @override
   Future<StreamResolutionResult> resolve(
@@ -140,11 +142,12 @@ class _TestResolver extends MediaStreamResolver {
     bool enableTranscoding = true,
   }) async {
     calls++;
+    sources.add(mediaSourceId);
     return StreamResolutionResult(
       streamUrl: 'https://example.test/session-$calls',
       mediaSourceId: 'source-$calls',
       playSessionId: 'session-$calls',
-      playMethod: StreamPlayMethod.directStream,
+      playMethod: method,
     );
   }
 }
@@ -260,6 +263,63 @@ void main() {
     expect(next, isNot(first));
     await manager.nextInQueue();
     expect(backend.subtitleSessions.last, isNot(next));
+  });
+
+  group('a stream the server would convert', () {
+    late List<String> asked;
+
+    void answer(ConversionVerdict verdict) {
+      asked = [];
+      resolver.method = StreamPlayMethod.transcode;
+      manager.setConversionReviewer((item, resolution, _) async {
+        asked.add(resolution.mediaSourceId!);
+        // The file it's asked about hasn't been opened.
+        expect(backend.playedUrls, hasLength(asked.length - 1));
+        return verdict;
+      });
+    }
+
+    test('plays once the viewer has said so, and is asked about once', () async {
+      answer(const ConversionAccepted());
+      await startPlayback();
+      expect(asked, ['source-1']);
+      expect(backend.playedUrls, ['https://example.test/session-1']);
+      await manager.changeAudioTrack(3);
+      expect(asked, hasLength(1));
+      expect(backend.playedUrls, hasLength(2));
+    });
+
+    test('never opens when they turn it down', () async {
+      answer(const ConversionStopped());
+      await expectLater(
+        startPlayback(),
+        throwsA(
+          isA<PlaybackRefusedException>().having(
+            (e) => e.reason,
+            'reason',
+            PlaybackRefusedException.turnedDownReason,
+          ),
+        ),
+      );
+      expect(backend.playedUrls, isEmpty);
+      expect(manager.bringupState.phase, PlaybackBringupPhase.idle);
+    });
+
+    test('gives way to another file of the same title', () async {
+      answer(const ConversionReplaced('full-hd'));
+      await startPlayback();
+      expect(asked, hasLength(1));
+      expect(resolver.sources, [null, 'full-hd']);
+      expect(backend.playedUrls, ['https://example.test/session-2']);
+    });
+
+    test('is nobody\'s question when the file plays as it is', () async {
+      answer(const ConversionStopped());
+      resolver.method = StreamPlayMethod.directPlay;
+      await startPlayback();
+      expect(asked, isEmpty);
+      expect(backend.playedUrls, hasLength(1));
+    });
   });
 
   test('a background stop comes back paused only when asked to', () async {

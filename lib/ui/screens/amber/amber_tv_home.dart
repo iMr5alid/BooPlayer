@@ -27,6 +27,7 @@ import '../../util/home_row_title_localizer.dart';
 import '../../widgets/amber/amber_cards.dart';
 import '../../widgets/amber/amber_marks.dart';
 import '../../widgets/amber/amber_quality.dart';
+import '../../widgets/amber/ghost_launch.dart';
 import '../../widgets/amber/tv_hero.dart';
 import '../../widgets/amber/tv_rows.dart';
 import '../../widgets/app_brand.dart';
@@ -412,6 +413,11 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
       final waiting = _own.hero == null;
       final hero = _own.hero ?? const <AggregatedItem>[];
       final l10n = AppLocalizations.of(context);
+      if (!waiting && (rows.isNotEmpty || !source.isLoading)) {
+        WidgetsBinding.instance.addPostFrameCallback(
+          (_) => GhostLaunch.homeIsReady(),
+        );
+      }
       return TvRowsPage(
         key: _page,
         rows: rows,

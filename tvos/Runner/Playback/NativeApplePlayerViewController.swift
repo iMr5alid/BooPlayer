@@ -3349,10 +3349,34 @@ final class NativeApplePlayerViewController: UIViewController {
             sheet.addAction(
                 self.makePlayerAction(title: title, style: .default) {
                     [weak self] _ in
-                    self?.send(["event": "setBitrate", "mbps": mbps])
+                    guard let self else { return }
+                    if mbps < 0 || self.promptStrings.label("qualityWarnTitle").isEmpty {
+                        self.send(["event": "setBitrate", "mbps": mbps])
+                    } else if mbps != self.selectedBitrateMbps {
+                        self.presentQualityWarning(for: mbps)
+                    }
                 })
         }
         sheet.addAction(self.makePlayerAction(title: promptStrings.label("cancel"), style: .cancel))
+        presentSheet(sheet, from: .quality)
+    }
+
+    /// Advises against a quality under the original, which the viewer can ignore.
+    private func presentQualityWarning(for mbps: Int) {
+        let sheet = self.makePlayerMenu(
+            title: promptStrings.label("qualityWarnTitle"), message: promptStrings.label("qualityWarnBody"),
+            preferredStyle: .actionSheet)
+        sheet.addAction(
+            self.makePlayerAction(title: promptStrings.label("qualityWarnKeep"), style: .default) {
+                [weak self] _ in
+                guard let self, self.selectedBitrateMbps >= 0 else { return }
+                self.send(["event": "setBitrate", "mbps": -1])
+            })
+        sheet.addAction(
+            self.makePlayerAction(title: promptStrings.label("qualityWarnIgnore"), style: .default) {
+                [weak self] _ in
+                self?.send(["event": "setBitrate", "mbps": mbps])
+            })
         presentSheet(sheet, from: .quality)
     }
 

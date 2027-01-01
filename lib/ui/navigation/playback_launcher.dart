@@ -6,6 +6,9 @@ import 'package:go_router/go_router.dart';
 import 'package:playback_core/playback_core.dart';
 
 import '../../data/services/log_service.dart';
+import '../../data/services/other_copy.dart';
+import '../screens/playback/amber_tv_other_copy.dart';
+import '../widgets/amber/amber_surface.dart';
 import 'destinations.dart';
 
 typedef PlaybackStarter = Future<bool> Function(PlaybackLaunchSession? session);
@@ -66,6 +69,23 @@ Future<bool> launchPlayerWhilePreparing(
 
   final session = PlaybackLaunchSession._();
   _activeVideoLaunch = session;
+  OtherCopy? moveTo;
+  if (amberTv) {
+    manager.setConversionReviewer((item, resolution, clientReason) async {
+      if (!context.mounted || !session.isActive) {
+        return const ConversionAccepted();
+      }
+      final verdict = await reviewConversion(
+        context,
+        item: item,
+        resolution: resolution,
+        clientReason: clientReason,
+        manager: manager,
+      );
+      moveTo = verdict.moveTo;
+      return verdict.verdict;
+    });
+  }
 
   Future<Object?> routeFuture;
   try {
@@ -136,6 +156,8 @@ Future<bool> launchPlayerWhilePreparing(
     }
 
     session._startupFinished = true;
+    // Only the start is asked about, before there's a player over the page.
+    manager.setConversionReviewer(null);
     if (manager.playbackDeferredToExternalPlayer) {
       if (context.mounted) {
         _closePlayerRoute(context, session);
@@ -158,6 +180,19 @@ Future<bool> launchPlayerWhilePreparing(
       _closePlayerRoute(context, session);
     }
     manager.cancelPlaybackPreparation();
+    // The viewer goes to the copy this device can play, which starts there.
+    if (moveTo case final copy? when context.mounted) {
+      final router = GoRouter.of(context);
+      WidgetsBinding.instance.addPostFrameCallback(
+        (_) => router.push(
+          Destinations.item(
+            copy.item.id,
+            serverId: copy.item.serverId,
+            autoPlay: true,
+          ),
+        ),
+      );
+    }
     return false;
   } catch (_) {
     if (context.mounted) {
@@ -166,6 +201,7 @@ Future<bool> launchPlayerWhilePreparing(
     manager.cancelPlaybackPreparation();
     rethrow;
   } finally {
+    manager.setConversionReviewer(null);
     session._cancelled = true;
     if (identical(_activeVideoLaunch, session)) {
       _activeVideoLaunch = null;

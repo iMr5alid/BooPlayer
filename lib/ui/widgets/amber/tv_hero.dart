@@ -221,7 +221,7 @@ class TvHeroWords extends StatelessWidget {
 class TvHeroButton extends StatelessWidget {
   final String? label;
   final String? semanticLabel;
-  final Widget Function(Color ink) icon;
+  final Widget Function(Color ink)? icon;
   final bool lit;
   final VoidCallback onTap;
 
@@ -229,7 +229,7 @@ class TvHeroButton extends StatelessWidget {
     super.key,
     this.label,
     this.semanticLabel,
-    required this.icon,
+    this.icon,
     required this.lit,
     required this.onTap,
   });
@@ -265,7 +265,7 @@ class TvHeroButton extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               spacing: 9,
               children: [
-                icon(ink),
+                ?icon?.call(ink),
                 if (label != null)
                   Text(
                     label,

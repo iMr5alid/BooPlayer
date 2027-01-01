@@ -21643,4 +21643,46 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get feelAny => 'Anything';
+
+  @override
+  String get otherCopyTitle =>
+      'This title has features your device doesn\'t support';
+
+  @override
+  String otherCopyMoving(String quality) {
+    return 'Taking you to the $quality version';
+  }
+
+  @override
+  String otherCopyThere(String quality) {
+    return 'There is a $quality version you can watch';
+  }
+
+  @override
+  String get otherCopyNone =>
+      'Look for another version of it, or watch it in lower quality';
+
+  @override
+  String get otherCopyNow => 'Go now';
+
+  @override
+  String otherCopyGo(String quality) {
+    return 'Watch the $quality version';
+  }
+
+  @override
+  String get otherCopyLower => 'Watch in lower quality';
+
+  @override
+  String get qualityWarnTitle => 'We don\'t recommend this';
+
+  @override
+  String get qualityWarnBody =>
+      'It may affect your viewing and the timing of subtitles. Please keep the original quality.';
+
+  @override
+  String get qualityWarnKeep => 'Keep the original';
+
+  @override
+  String get qualityWarnIgnore => 'Ignore';
 }

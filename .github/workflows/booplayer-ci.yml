@@ -131,8 +131,17 @@ jobs:
     runs-on: xcode-27
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.target == 'iphone' }}
     timeout-minutes: 90
+    env:
+      TMDB_KEY: ${{ secrets.TMDB_KEY }}
     steps:
       - uses: actions/checkout@v5
+      # Xcode logs the app's settings with the key written in base64, which
+      # GitHub wouldn't know to hide.
+      - name: Hide the TMDB key, and try it
+        run: |
+          [ -n "$TMDB_KEY" ] || { echo "::error::TMDB_KEY is missing"; exit 1; }
+          echo "::add-mask::$(printf 'TMDB_KEY=%s' "$TMDB_KEY" | base64 | tr -d '\n')"
+          node webos/scripts/try-tmdb.mjs
       - uses: subosito/flutter-action@v2
         with:
           flutter-version: '3.50.4'
@@ -142,7 +151,7 @@ jobs:
       - run: flutter pub get
       - name: Build the unsigned app file
         run: |
-          flutter build ipa --release --no-codesign
+          flutter build ipa --release --no-codesign --dart-define=TMDB_KEY="$TMDB_KEY"
           APP=$(find build/ios/archive -type d -path '*/Products/Applications/*.app' | head -1)
           [ -n "$APP" ] || { echo "::error::no app in the archive"; exit 1; }
           mkdir -p "$RUNNER_TEMP/ipa/Payload"
@@ -153,6 +162,7 @@ jobs:
           name: booplayer-ios-unsigned
           path: BooPlayer_iOS_unsigned.ipa
           if-no-files-found: error
+          retention-days: 1
 
   # The tests of what was added to the player engine, before an app is built
   # with it.
@@ -172,8 +182,17 @@ jobs:
     runs-on: xcode-27
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.target == 'appletv' }}
     timeout-minutes: 90
+    env:
+      TMDB_KEY: ${{ secrets.TMDB_KEY }}
     steps:
       - uses: actions/checkout@v5
+      # Xcode logs the app's settings with the key written in base64, which
+      # GitHub wouldn't know to hide.
+      - name: Hide the TMDB key, and try it
+        run: |
+          [ -n "$TMDB_KEY" ] || { echo "::error::TMDB_KEY is missing"; exit 1; }
+          echo "::add-mask::$(printf 'TMDB_KEY=%s' "$TMDB_KEY" | base64 | tr -d '\n')"
+          node webos/scripts/try-tmdb.mjs
       - name: Select Xcode 27.2
         run: sudo xcode-select -s /Applications/Xcode_27.2.app/Contents/Developer
       - name: Install the tvOS platform
@@ -204,8 +223,12 @@ jobs:
       # written the project settings and the assets.
       - name: Prepare the build settings
         run: |
-          flutter-tvos build tvos --release --no-tree-shake-icons --dart-define=MOONFIN_TVOS=true || true
+          flutter-tvos build tvos --release --no-tree-shake-icons --dart-define=MOONFIN_TVOS=true \
+            --dart-define=TMDB_KEY="$TMDB_KEY" || true
           test -f tvos/Flutter/Generated.xcconfig
+          grep -q "$(printf 'TMDB_KEY=%s' "$TMDB_KEY" | base64 | tr -d '\n')" \
+            tvos/Flutter/Generated.xcconfig \
+            || { echo "::error::the app would go out without the TMDB key"; exit 1; }
           grep -q '^FLUTTER_ROOT=' tvos/Flutter/Generated.xcconfig \
             || echo "FLUTTER_ROOT=$HOME/flutter-tvos" >> tvos/Flutter/Generated.xcconfig
       # The tool writes the plugin list without a tvos section, so it's put
@@ -256,3 +279,4 @@ jobs:
           name: booplayer-appletv-unsigned
           path: BooPlayer_AppleTV_unsigned.ipa
           if-no-files-found: error
+          retention-days: 1
