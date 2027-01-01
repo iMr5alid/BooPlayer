@@ -21639,4 +21639,55 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get cardNoAbout => 'ما له وصف بعد.';
+
+  @override
+  String get surpriseWhat => 'وش تبي تشوف؟';
+
+  @override
+  String get surpriseTime => 'كم عندك وقت؟';
+
+  @override
+  String get surpriseStarted => 'مسلسل جديد، أو تكمل اللي بديته؟';
+
+  @override
+  String get surpriseFeel => 'وش تبي تحس فيه؟';
+
+  @override
+  String get surpriseAnother => 'غيره';
+
+  @override
+  String get feelThrills => 'إثارة';
+
+  @override
+  String get feelRush => 'حماس';
+
+  @override
+  String get feelLaughs => 'ضحك';
+
+  @override
+  String get feelScares => 'خوف';
+
+  @override
+  String get feelMystery => 'غموض';
+
+  @override
+  String get feelRomance => 'رومانسية';
+
+  @override
+  String get feelMoved => 'قصة تأثر فيك';
+
+  @override
+  String get feelOtherWorld => 'عالم ثاني';
+
+  @override
+  String get feelAdventure => 'مغامرة';
+
+  @override
+  String get feelFamily => 'جو عائلي';
+
+  @override
+  String get feelCurious => 'فضول';
+
+  @override
+  String get feelAny => 'أي شي';
 }

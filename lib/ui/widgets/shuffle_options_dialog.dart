@@ -432,6 +432,7 @@ class ShufflePicks {
 Future<ShufflePicks> _fetchMatches(
   ShuffleAnswers answers,
   Set<ShuffleStep> skip,
+  List<String>? genres,
 ) async {
   final client = _client;
   final library = skip.contains(ShuffleStep.library)
@@ -453,7 +454,11 @@ Future<ShufflePicks> _fetchMatches(
     includeItemTypes: shuffleItemTypes(answers[ShuffleStep.type]),
     excludeItemTypes: _kExcludeItemTypes,
     collapseBoxSetItems: false,
-    genres: genre == null || genre == 'any' ? null : [genre],
+    genres: genre != null && genre != 'any'
+        ? [genre]
+        : skip.contains(ShuffleStep.genre)
+        ? null
+        : genres,
     filters: _playedFilters(answers, skip),
     // Started shows are rare in a random batch, so they come most recently
     // watched first and get shuffled below. Plex only reads DatePlayed.
@@ -512,15 +517,22 @@ Future<Set<String>> _nextUpSeries(
 
 /// Random titles fitting [answers]. When none do, answers are dropped in
 /// [shuffleRelaxOrder] until something fits, and the result says which.
-Future<ShufflePicks> fetchShufflePicks(ShuffleAnswers answers) async {
+///
+/// [genres] stands for the genre answer where any of several will do.
+Future<ShufflePicks> fetchShufflePicks(
+  ShuffleAnswers answers, {
+  List<String>? genres,
+}) async {
   final skip = <ShuffleStep>{};
-  var picks = await _fetchMatches(answers, skip);
+  var picks = await _fetchMatches(answers, skip, genres);
   for (final step in shuffleRelaxOrder) {
     if (picks.matches.isNotEmpty) break;
-    final value = answers[step];
+    final value =
+        answers[step] ??
+        (step == ShuffleStep.genre ? genres?.firstOrNull : null);
     if (value == null || shuffleOpenValues.contains(value)) continue;
     skip.add(step);
-    picks = await _fetchMatches(answers, skip);
+    picks = await _fetchMatches(answers, skip, genres);
   }
   return ShufflePicks(picks.matches, picks.total, [
     for (final step in shuffleRelaxOrder)

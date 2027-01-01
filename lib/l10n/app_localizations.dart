@@ -36586,6 +36586,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No description yet.'**
   String get cardNoAbout;
+
+  /// The first question of Surprise Me on a TV
+  ///
+  /// In en, this message translates to:
+  /// **'What do you want to watch?'**
+  String get surpriseWhat;
+
+  /// Asked by Surprise Me on a TV, for a film
+  ///
+  /// In en, this message translates to:
+  /// **'How much time do you have?'**
+  String get surpriseTime;
+
+  /// Asked by Surprise Me on a TV, for a show
+  ///
+  /// In en, this message translates to:
+  /// **'A new show, or one you started?'**
+  String get surpriseStarted;
+
+  /// Asked by Surprise Me on a TV. The answers are feelings
+  ///
+  /// In en, this message translates to:
+  /// **'What do you want to feel?'**
+  String get surpriseFeel;
+
+  /// Button of Surprise Me that picks another title
+  ///
+  /// In en, this message translates to:
+  /// **'Another one'**
+  String get surpriseAnother;
+
+  /// A feeling to pick a title by: thrillers
+  ///
+  /// In en, this message translates to:
+  /// **'Thrills'**
+  String get feelThrills;
+
+  /// A feeling to pick a title by: action
+  ///
+  /// In en, this message translates to:
+  /// **'Action'**
+  String get feelRush;
+
+  /// A feeling to pick a title by: comedies
+  ///
+  /// In en, this message translates to:
+  /// **'Laughs'**
+  String get feelLaughs;
+
+  /// A feeling to pick a title by: horror
+  ///
+  /// In en, this message translates to:
+  /// **'Scares'**
+  String get feelScares;
+
+  /// A feeling to pick a title by: mystery and crime
+  ///
+  /// In en, this message translates to:
+  /// **'Mystery'**
+  String get feelMystery;
+
+  /// A feeling to pick a title by
+  ///
+  /// In en, this message translates to:
+  /// **'Romance'**
+  String get feelRomance;
+
+  /// A feeling to pick a title by: dramas
+  ///
+  /// In en, this message translates to:
+  /// **'To be moved'**
+  String get feelMoved;
+
+  /// A feeling to pick a title by: science fiction and fantasy
+  ///
+  /// In en, this message translates to:
+  /// **'Another world'**
+  String get feelOtherWorld;
+
+  /// A feeling to pick a title by
+  ///
+  /// In en, this message translates to:
+  /// **'Adventure'**
+  String get feelAdventure;
+
+  /// A feeling to pick a title by: family films and animation
+  ///
+  /// In en, this message translates to:
+  /// **'Family time'**
+  String get feelFamily;
+
+  /// A feeling to pick a title by: documentaries and history
+  ///
+  /// In en, this message translates to:
+  /// **'Curiosity'**
+  String get feelCurious;
+
+  /// Leaves the feeling open
+  ///
+  /// In en, this message translates to:
+  /// **'Anything'**
+  String get feelAny;
 }
 
 class _AppLocalizationsDelegate

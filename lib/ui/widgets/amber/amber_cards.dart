@@ -292,10 +292,8 @@ class _Caption extends StatelessWidget {
             facts,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
-            style: sized(text.bodySmall)?.copyWith(
-              color: on.withValues(alpha: 0.55),
-              height: 1.3,
-            ),
+            style: sized(text.bodySmall)
+                ?.copyWith(color: on.withValues(alpha: 0.55), height: 1.3),
           ),
       ],
     );
@@ -793,8 +791,7 @@ class AmberNumbered extends StatelessWidget {
 
   /// How wide it all is beside a poster [poster] wide, which is more for two
   /// digits.
-  static double widthOf(int rank, double poster) =>
-      poster * (1 + roomOf(rank));
+  static double widthOf(int rank, double poster) => poster * (1 + roomOf(rank));
 
   /// The room the number takes, in posters.
   static double roomOf(int rank) => rank > 9 ? 1.28 : 0.64;
@@ -1193,11 +1190,7 @@ class AmberWideCard extends StatelessWidget {
 
   Widget _card(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final backdrop = amberBackdropUrl(
-      item,
-      imageApi,
-      width: big ? 1280 : 800,
-    );
+    final backdrop = amberBackdropUrl(item, imageApi, width: big ? 1280 : 800);
     final logo = backdrop == null ? null : amberLogoUrl(item, imageApi);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -1249,6 +1242,9 @@ class AmberTileCard extends StatelessWidget {
   final ImageApi imageApi;
   final VoidCallback onTap;
 
+  /// Stands over the name, for a choice rather than a place.
+  final IconData? icon;
+
   const AmberTileCard({
     super.key,
     required this.name,
@@ -1256,6 +1252,7 @@ class AmberTileCard extends StatelessWidget {
     required this.face,
     required this.imageApi,
     required this.onTap,
+    this.icon,
   });
 
   @override
@@ -1292,6 +1289,16 @@ class AmberTileCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
+                if (icon case final icon?)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 6),
+                    child: Icon(
+                      icon,
+                      size: 30,
+                      color: const Color(0xFFF2D08A),
+                      shadows: shadow,
+                    ),
+                  ),
                 BidiText(
                   name,
                   maxLines: 2,
@@ -1445,10 +1452,8 @@ class AmberRating extends StatelessWidget {
       BooIcon(BooIcons.star, size: 13, color: AppColorScheme.accent),
       Text(
         rating.toStringAsFixed(1),
-        style: Theme.of(context).textTheme.bodySmall?.copyWith(
-          color: AppColors.white,
-          fontWeight: FontWeight.w600,
-        ),
+        style: Theme.of(context).textTheme.bodySmall
+            ?.copyWith(color: AppColors.white, fontWeight: FontWeight.w600),
       ),
     ],
   );

@@ -14,6 +14,7 @@ import '../../../util/game_library.dart';
 import '../../../util/tv_ui_scale.dart';
 import '../../navigation/destinations.dart';
 import '../../navigation/route_lifecycle_observer.dart';
+import '../../screens/amber/amber_tv_surprise.dart';
 import '../../screens/settings/settings_side_panel.dart';
 import '../bidi_text.dart';
 import '../bottom_nav/bottom_nav_controller.dart';
@@ -32,6 +33,7 @@ enum TvRailTab {
   home(BooIcons.home, BooIcons.homeFill),
   search(BooIcons.search, BooIcons.searchFill),
   explore(BooIcons.explore, BooIcons.exploreFill),
+  surprise(BooIcons.shuffle, BooIcons.shuffle),
   libraries(BooIcons.library, BooIcons.libraryFill),
   settings(BooIcons.settings, BooIcons.settingsFill);
 
@@ -44,6 +46,7 @@ enum TvRailTab {
     home => l10n.home,
     search => l10n.search,
     explore => l10n.exploreTitle,
+    surprise => l10n.shufflePickSurprise,
     libraries => l10n.libraries,
     settings => l10n.settings,
   };
@@ -54,7 +57,7 @@ enum TvRailTab {
     search => route == Destinations.find,
     explore => route == Destinations.search,
     libraries => bottomNavTabMatchesRoute(BottomNavTab.libraries, route),
-    settings => false,
+    surprise || settings => false,
   };
 }
 
@@ -243,6 +246,12 @@ class _AmberTvRailState extends State<AmberTvRail> with RouteAware {
         if (tab.isAt(route)) return _leave();
         context.navigateTopLevel(
           tab == TvRailTab.search ? Destinations.find : Destinations.search,
+        );
+      case TvRailTab.surprise:
+        unawaited(
+          AmberTvSurprise.open(context).then((_) {
+            if (mounted) _enter(TvRailTab.surprise.index);
+          }),
         );
       case TvRailTab.libraries:
         if (_nav.navLibraries.isEmpty) return;

@@ -21659,6 +21659,57 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get cardNoAbout => 'No description yet.';
+
+  @override
+  String get surpriseWhat => 'What do you want to watch?';
+
+  @override
+  String get surpriseTime => 'How much time do you have?';
+
+  @override
+  String get surpriseStarted => 'A new show, or one you started?';
+
+  @override
+  String get surpriseFeel => 'What do you want to feel?';
+
+  @override
+  String get surpriseAnother => 'Another one';
+
+  @override
+  String get feelThrills => 'Thrills';
+
+  @override
+  String get feelRush => 'Action';
+
+  @override
+  String get feelLaughs => 'Laughs';
+
+  @override
+  String get feelScares => 'Scares';
+
+  @override
+  String get feelMystery => 'Mystery';
+
+  @override
+  String get feelRomance => 'Romance';
+
+  @override
+  String get feelMoved => 'To be moved';
+
+  @override
+  String get feelOtherWorld => 'Another world';
+
+  @override
+  String get feelAdventure => 'Adventure';
+
+  @override
+  String get feelFamily => 'Family time';
+
+  @override
+  String get feelCurious => 'Curiosity';
+
+  @override
+  String get feelAny => 'Anything';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).

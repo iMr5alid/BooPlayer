@@ -22773,5 +22773,73 @@
     "cardNoAbout": "ما له وصف بعد.",
     "@cardNoAbout": {
         "description": "On a card that opened on a TV"
+    },
+    "surpriseWhat": "وش تبي تشوف؟",
+    "@surpriseWhat": {
+        "description": "The first question of Surprise Me on a TV"
+    },
+    "surpriseTime": "كم عندك وقت؟",
+    "@surpriseTime": {
+        "description": "Asked by Surprise Me on a TV, for a film"
+    },
+    "surpriseStarted": "مسلسل جديد، أو تكمل اللي بديته؟",
+    "@surpriseStarted": {
+        "description": "Asked by Surprise Me on a TV, for a show"
+    },
+    "surpriseFeel": "وش تبي تحس فيه؟",
+    "@surpriseFeel": {
+        "description": "Asked by Surprise Me on a TV. The answers are feelings"
+    },
+    "surpriseAnother": "غيره",
+    "@surpriseAnother": {
+        "description": "Button of Surprise Me that picks another title"
+    },
+    "feelThrills": "إثارة",
+    "@feelThrills": {
+        "description": "A feeling to pick a title by: thrillers"
+    },
+    "feelRush": "حماس",
+    "@feelRush": {
+        "description": "A feeling to pick a title by: action"
+    },
+    "feelLaughs": "ضحك",
+    "@feelLaughs": {
+        "description": "A feeling to pick a title by: comedies"
+    },
+    "feelScares": "خوف",
+    "@feelScares": {
+        "description": "A feeling to pick a title by: horror"
+    },
+    "feelMystery": "غموض",
+    "@feelMystery": {
+        "description": "A feeling to pick a title by: mystery and crime"
+    },
+    "feelRomance": "رومانسية",
+    "@feelRomance": {
+        "description": "A feeling to pick a title by"
+    },
+    "feelMoved": "قصة تأثر فيك",
+    "@feelMoved": {
+        "description": "A feeling to pick a title by: dramas"
+    },
+    "feelOtherWorld": "عالم ثاني",
+    "@feelOtherWorld": {
+        "description": "A feeling to pick a title by: science fiction and fantasy"
+    },
+    "feelAdventure": "مغامرة",
+    "@feelAdventure": {
+        "description": "A feeling to pick a title by"
+    },
+    "feelFamily": "جو عائلي",
+    "@feelFamily": {
+        "description": "A feeling to pick a title by: family films and animation"
+    },
+    "feelCurious": "فضول",
+    "@feelCurious": {
+        "description": "A feeling to pick a title by: documentaries and history"
+    },
+    "feelAny": "أي شي",
+    "@feelAny": {
+        "description": "Leaves the feeling open"
     }
 }

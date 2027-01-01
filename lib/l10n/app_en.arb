@@ -22235,5 +22235,73 @@
     "cardNoAbout": "No description yet.",
     "@cardNoAbout": {
         "description": "On a card that opened on a TV"
+    },
+    "surpriseWhat": "What do you want to watch?",
+    "@surpriseWhat": {
+        "description": "The first question of Surprise Me on a TV"
+    },
+    "surpriseTime": "How much time do you have?",
+    "@surpriseTime": {
+        "description": "Asked by Surprise Me on a TV, for a film"
+    },
+    "surpriseStarted": "A new show, or one you started?",
+    "@surpriseStarted": {
+        "description": "Asked by Surprise Me on a TV, for a show"
+    },
+    "surpriseFeel": "What do you want to feel?",
+    "@surpriseFeel": {
+        "description": "Asked by Surprise Me on a TV. The answers are feelings"
+    },
+    "surpriseAnother": "Another one",
+    "@surpriseAnother": {
+        "description": "Button of Surprise Me that picks another title"
+    },
+    "feelThrills": "Thrills",
+    "@feelThrills": {
+        "description": "A feeling to pick a title by: thrillers"
+    },
+    "feelRush": "Action",
+    "@feelRush": {
+        "description": "A feeling to pick a title by: action"
+    },
+    "feelLaughs": "Laughs",
+    "@feelLaughs": {
+        "description": "A feeling to pick a title by: comedies"
+    },
+    "feelScares": "Scares",
+    "@feelScares": {
+        "description": "A feeling to pick a title by: horror"
+    },
+    "feelMystery": "Mystery",
+    "@feelMystery": {
+        "description": "A feeling to pick a title by: mystery and crime"
+    },
+    "feelRomance": "Romance",
+    "@feelRomance": {
+        "description": "A feeling to pick a title by"
+    },
+    "feelMoved": "To be moved",
+    "@feelMoved": {
+        "description": "A feeling to pick a title by: dramas"
+    },
+    "feelOtherWorld": "Another world",
+    "@feelOtherWorld": {
+        "description": "A feeling to pick a title by: science fiction and fantasy"
+    },
+    "feelAdventure": "Adventure",
+    "@feelAdventure": {
+        "description": "A feeling to pick a title by"
+    },
+    "feelFamily": "Family time",
+    "@feelFamily": {
+        "description": "A feeling to pick a title by: family films and animation"
+    },
+    "feelCurious": "Curiosity",
+    "@feelCurious": {
+        "description": "A feeling to pick a title by: documentaries and history"
+    },
+    "feelAny": "Anything",
+    "@feelAny": {
+        "description": "Leaves the feeling open"
     }
 }
