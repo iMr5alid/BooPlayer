@@ -54,6 +54,25 @@ void main() {
     return lookupAppLocalizations(Locale(language));
   }
 
+  testWidgets('the settings say which version this is', (tester) async {
+    for (final (language, words) in const [
+      ('ar', 'إصدار BooPlayer 9.9.9'),
+      ('en', 'BooPlayer version 9.9.9'),
+    ]) {
+      await tester.pumpWidget(
+        MaterialApp(
+          key: ValueKey(language),
+          locale: Locale(language),
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          home: Scaffold(body: appVersionLineForTesting()),
+        ),
+      );
+      await tester.pump();
+      expect(find.text(words), findsOneWidget);
+    }
+  });
+
   for (final language in ['ar', 'en']) {
     testWidgets('says of each what the TV said, in $language', (tester) async {
       PlatformDetection.setDisplayHdrTypes(const ['hdr10']);

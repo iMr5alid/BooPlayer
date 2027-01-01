@@ -194,6 +194,9 @@ Widget navigationSettingsScreenForTesting() =>
     const _NavigationCategoryScreen();
 
 @visibleForTesting
+Widget appVersionLineForTesting() => const _AppVersionLine();
+
+@visibleForTesting
 Widget deviceSupportScreenForTesting() => const _DeviceSupportScreen();
 
 @visibleForTesting

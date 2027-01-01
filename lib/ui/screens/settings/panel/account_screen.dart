@@ -146,7 +146,30 @@ class _AccountScreen extends StatelessWidget {
                 ),
               ],
             ),
+          if (own) const _AppVersionLine(),
         ],
+      ),
+    );
+  }
+}
+
+/// Which version this is, so someone asked whether the update reached them can
+/// read it out.
+class _AppVersionLine extends StatelessWidget {
+  const _AppVersionLine();
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 28),
+      child: Text(
+        AppLocalizations.of(context).appVersionFooter(
+          AppBeta.label(GetIt.instance<DeviceInfo>().appVersion),
+        ),
+        textAlign: TextAlign.center,
+        style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+          color: Theme.of(context).colorScheme.onSurfaceVariant,
+        ),
       ),
     );
   }
