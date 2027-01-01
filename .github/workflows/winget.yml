@@ -6,8 +6,6 @@ on:
       tag:
         description: Release tag to publish (defaults to the latest release)
         required: false
-  release:
-    types: [published]
 
 jobs:
   winget:
