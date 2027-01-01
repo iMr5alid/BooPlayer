@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
+import 'package:flutter/services.dart';
 import 'package:get_it/get_it.dart';
 
 import '../../preference/preference_constants.dart';
@@ -334,6 +335,31 @@ class _NavigationLayoutState extends State<NavigationLayout>
     );
   }
 
+  /// Left from the first thing on a page goes to the icon column. Most pages
+  /// don't know it's there, and the key would otherwise find nothing.
+  KeyEventResult _onTvKey(FocusNode _, KeyEvent event) {
+    if (event is KeyUpEvent ||
+        event.logicalKey != LogicalKeyboardKey.arrowLeft ||
+        !widget.showNavigationChrome) {
+      return KeyEventResult.ignored;
+    }
+    final from = FocusManager.instance.primaryFocus;
+    // Moves the caret there.
+    if (from == null ||
+        from == _contentFocusNode ||
+        from.context?.findAncestorWidgetOfExactType<EditableText>() != null) {
+      return KeyEventResult.ignored;
+    }
+    final found = from.focusInDirection(TraversalDirection.left);
+    final to = from.enclosingScope?.focusedChild;
+    final onPage =
+        found && to != null && to.ancestors.contains(_contentFocusNode);
+    if (!onPage && !NavigationLayout.focusNavbar()) {
+      return KeyEventResult.ignored;
+    }
+    return KeyEventResult.handled;
+  }
+
   /// Keyed so moving the navbar reparents the page that is already on screen
   /// instead of tearing it down and building it again. No page has a [Hero],
   /// and Flutter would go through every widget on it to find that out each
@@ -345,6 +371,7 @@ class _NavigationLayoutState extends State<NavigationLayout>
       child: Focus(
         focusNode: _contentFocusNode,
         skipTraversal: true,
+        onKeyEvent: amberTv ? _onTvKey : null,
         child: widget.child,
       ),
     ),

@@ -44,7 +44,8 @@ class AmberPageHeader extends StatelessWidget {
           Row(
             spacing: 10,
             children: [
-              if (onBack != null)
+              // A remote has its own.
+              if (onBack != null && !amberTv)
                 AmberIconButton(
                   // Turns with the reading direction by itself.
                   icon: Icons.arrow_back_rounded,

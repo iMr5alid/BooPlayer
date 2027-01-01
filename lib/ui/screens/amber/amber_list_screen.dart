@@ -10,6 +10,7 @@ import '../../../data/viewmodels/amber_home_view_model.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../widgets/amber/amber_cards.dart';
 import '../../widgets/amber/amber_surface.dart';
+import '../../widgets/amber/amber_tv_page.dart';
 import '../../widgets/bidi_text.dart';
 import '../../widgets/bottom_nav/bottom_navbar.dart';
 import '../../widgets/navigation_layout.dart';
@@ -115,109 +116,116 @@ class _AmberListScreenState<T> extends State<AmberListScreen<T>> {
 
   @override
   Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: AppColorScheme.background,
+      body: NavigationLayout(
+        child: AmberTvPage(
+          ready: _entries.isNotEmpty,
+          child: Builder(builder: _list),
+        ),
+      ),
+    );
+  }
+
+  Widget _list(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
     final on = AppColorScheme.onBackground;
     final width = MediaQuery.sizeOf(context).width - 40;
     final columns = widget.wide
         ? math.max(2, (width / 280).floor())
-        : math.max(3, (width / 160).floor());
+        : math.max(3, (width / (amberTv ? 120 : 160)).floor());
     final card = (width - 12 * (columns - 1)) / columns;
     final caption = widget.caption == 0
         ? 0.0
         : MediaQuery.textScalerOf(context).scale(widget.caption) + 2;
-    return Scaffold(
-      backgroundColor: AppColorScheme.background,
-      body: NavigationLayout(
-        child: NotificationListener<ScrollUpdateNotification>(
-          onNotification: (notification) {
-            final metrics = notification.metrics;
-            if (metrics.extentAfter < metrics.viewportDimension * 1.5 &&
-                !_failed) {
-              unawaited(_more());
-            }
-            return false;
-          },
-          child: CustomScrollView(
-            slivers: [
-              SliverToBoxAdapter(
-                child: Padding(
-                  padding: EdgeInsetsDirectional.fromSTEB(
-                    14,
-                    MediaQuery.paddingOf(context).top + 10,
-                    20,
-                    16,
-                  ),
-                  child: Row(
-                    spacing: 12,
-                    children: [
-                      AmberIconButton(
-                        // Turns with the reading direction by itself.
-                        icon: Icons.arrow_back_rounded,
-                        tooltip: l10n.back,
-                        onPressed: () => Navigator.of(context).maybePop(),
+    return NotificationListener<ScrollUpdateNotification>(
+      onNotification: (notification) {
+        final metrics = notification.metrics;
+        if (metrics.extentAfter < metrics.viewportDimension * 1.5 && !_failed) {
+          unawaited(_more());
+        }
+        return false;
+      },
+      child: CustomScrollView(
+        slivers: [
+          SliverToBoxAdapter(
+            child: Padding(
+              padding: EdgeInsetsDirectional.fromSTEB(
+                14,
+                MediaQuery.paddingOf(context).top + 10,
+                20,
+                16,
+              ),
+              child: Row(
+                spacing: 12,
+                children: [
+                  // A remote has its own.
+                  if (!amberTv)
+                    AmberIconButton(
+                      // Turns with the reading direction by itself.
+                      icon: Icons.arrow_back_rounded,
+                      tooltip: l10n.back,
+                      onPressed: () => Navigator.of(context).maybePop(),
+                    ),
+                  Expanded(
+                    child: BidiText(
+                      widget.title,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: text.headlineSmall?.copyWith(
+                        color: on,
+                        fontWeight: FontWeight.w700,
                       ),
-                      Expanded(
-                        child: BidiText(
-                          widget.title,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: text.headlineSmall?.copyWith(
-                            color: on,
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
-                      ),
-                    ],
+                    ),
                   ),
-                ),
+                ],
               ),
-              SliverPadding(
-                padding: const EdgeInsets.symmetric(horizontal: 20),
-                sliver: SliverGrid.builder(
-                  gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-                    crossAxisCount: columns,
-                    crossAxisSpacing: 12,
-                    mainAxisSpacing: widget.wide ? 12 : 14,
-                    mainAxisExtent:
-                        card * (widget.wide ? 9 / 16 : 1.5) + caption,
-                  ),
-                  itemCount: _entries.length,
-                  itemBuilder: (context, index) =>
-                      widget.card(context, _entries[index], index),
-                ),
-              ),
-              SliverToBoxAdapter(
-                child: Padding(
-                  padding: const EdgeInsets.all(28),
-                  child: Center(
-                    child: _loading
-                        ? CircularProgressIndicator(
-                            strokeWidth: 2.5,
-                            color: AppColorScheme.accent,
-                          )
-                        : _failed
-                        ? Column(
-                            children: [
-                              Text(l10n.failedToLoad, style: text.bodyMedium),
-                              TextButton(
-                                onPressed: () => unawaited(_more()),
-                                child: Text(l10n.retry),
-                              ),
-                            ],
-                          )
-                        : _entries.isEmpty
-                        ? Text(l10n.noItemsFound, style: text.bodyLarge)
-                        : null,
-                  ),
-                ),
-              ),
-              SliverToBoxAdapter(
-                child: SizedBox(height: bottomNavContentPadding(context, 12)),
-              ),
-            ],
+            ),
           ),
-        ),
+          SliverPadding(
+            padding: const EdgeInsets.symmetric(horizontal: 20),
+            sliver: SliverGrid.builder(
+              gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                crossAxisCount: columns,
+                crossAxisSpacing: 12,
+                mainAxisSpacing: widget.wide ? 12 : 14,
+                mainAxisExtent: card * (widget.wide ? 9 / 16 : 1.5) + caption,
+              ),
+              itemCount: _entries.length,
+              itemBuilder: (context, index) =>
+                  widget.card(context, _entries[index], index),
+            ),
+          ),
+          SliverToBoxAdapter(
+            child: Padding(
+              padding: const EdgeInsets.all(28),
+              child: Center(
+                child: _loading
+                    ? CircularProgressIndicator(
+                        strokeWidth: 2.5,
+                        color: AppColorScheme.accent,
+                      )
+                    : _failed
+                    ? Column(
+                        children: [
+                          Text(l10n.failedToLoad, style: text.bodyMedium),
+                          TextButton(
+                            onPressed: () => unawaited(_more()),
+                            child: Text(l10n.retry),
+                          ),
+                        ],
+                      )
+                    : _entries.isEmpty
+                    ? Text(l10n.noItemsFound, style: text.bodyLarge)
+                    : null,
+              ),
+            ),
+          ),
+          SliverToBoxAdapter(
+            child: SizedBox(height: bottomNavContentPadding(context, 12)),
+          ),
+        ],
       ),
     );
   }

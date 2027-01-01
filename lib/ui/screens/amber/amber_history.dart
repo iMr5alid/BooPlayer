@@ -8,6 +8,7 @@ import '../../../data/models/aggregated_item.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../widgets/amber/amber_cards.dart';
 import '../../widgets/amber/amber_page_header.dart';
+import '../../widgets/amber/amber_tv_page.dart';
 import '../../widgets/bidi_text.dart';
 import '../../widgets/bottom_nav/bottom_navbar.dart';
 import '../../widgets/navigation_layout.dart';
@@ -137,48 +138,51 @@ class AmberHistoryScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppColorScheme.background,
       body: NavigationLayout(
-        child: Column(
-          children: [
-            AmberPageHeader(
-              title: l10n.meFullHistory,
-              onBack: () => Navigator.of(context).pop(),
-            ),
-            Expanded(
-              child: ListView.builder(
-                padding: EdgeInsets.only(
-                  bottom: bottomNavContentPadding(context, 36),
-                ),
-                itemCount: history.length,
-                itemBuilder: (context, index) {
-                  final line = HistoryLine(
-                    stretch: history[index],
-                    imageApi: imageApi,
-                  );
-                  final at = history[index].at;
-                  if (at == null || index > 0 && sameMonth(index, index - 1)) {
-                    return line;
-                  }
-                  return Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Padding(
-                        padding: const EdgeInsets.fromLTRB(20, 22, 20, 6),
-                        child: Text(
-                          '${DateFormat.MMMM(language).format(at)} ${at.year}',
-                          style: Theme.of(context).textTheme.titleMedium
-                              ?.copyWith(
-                                color: AppColorScheme.accent,
-                                fontWeight: FontWeight.w700,
-                              ),
-                        ),
-                      ),
-                      line,
-                    ],
-                  );
-                },
+        child: AmberTvPage(
+          child: Column(
+            children: [
+              AmberPageHeader(
+                title: l10n.meFullHistory,
+                onBack: () => Navigator.of(context).pop(),
               ),
-            ),
-          ],
+              Expanded(
+                child: ListView.builder(
+                  padding: EdgeInsets.only(
+                    bottom: bottomNavContentPadding(context, 36),
+                  ),
+                  itemCount: history.length,
+                  itemBuilder: (context, index) {
+                    final line = HistoryLine(
+                      stretch: history[index],
+                      imageApi: imageApi,
+                    );
+                    final at = history[index].at;
+                    if (at == null ||
+                        index > 0 && sameMonth(index, index - 1)) {
+                      return line;
+                    }
+                    return Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Padding(
+                          padding: const EdgeInsets.fromLTRB(20, 22, 20, 6),
+                          child: Text(
+                            '${DateFormat.MMMM(language).format(at)} ${at.year}',
+                            style: Theme.of(context).textTheme.titleMedium
+                                ?.copyWith(
+                                  color: AppColorScheme.accent,
+                                  fontWeight: FontWeight.w700,
+                                ),
+                          ),
+                        ),
+                        line,
+                      ],
+                    );
+                  },
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );

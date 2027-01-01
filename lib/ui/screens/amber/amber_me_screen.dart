@@ -20,6 +20,7 @@ import '../../navigation/destinations.dart';
 import '../../widgets/amber/amber_cards.dart';
 import '../../widgets/amber/amber_marks.dart';
 import '../../widgets/amber/amber_surface.dart';
+import '../../widgets/amber/amber_tv_page.dart';
 import '../../widgets/amber/gold_button.dart';
 import '../../widgets/bidi_text.dart';
 import '../../widgets/bottom_nav/bottom_nav_controller.dart';
@@ -106,46 +107,48 @@ class _AmberMeScreenState extends State<AmberMeScreen> {
   Widget build(BuildContext context) => Scaffold(
     backgroundColor: AppColorScheme.background,
     body: NavigationLayout(
-      child: ListenableBuilder(
-        listenable: Listenable.merge([
-          _vm,
-          _nav,
-          PersonalMarks.instance,
-          ArtworkChoices.instance,
-        ]),
-        builder: (context, _) {
-          final l10n = AppLocalizations.of(context);
-          return RefreshIndicator(
-            color: AppColorScheme.accent,
-            backgroundColor: AppColorScheme.surface,
-            onRefresh: () => _vm.load(refresh: true),
-            child: ListView(
-              padding: EdgeInsets.zero,
-              physics: const AlwaysScrollableScrollPhysics(),
-              children: [
-                _top(l10n),
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(_side, 26, _side, 0),
-                  child: Center(
-                    child: SlidingPillTabs(
-                      labels: [l10n.meProfile, l10n.meHistory, l10n.ratings],
-                      selectedIndex: _tab.index,
-                      onChanged: (index) => _show(_Tab.values[index]),
-                      alignment: Alignment.center,
-                      overFlatColor: true,
+      child: AmberTvPage(
+        child: ListenableBuilder(
+          listenable: Listenable.merge([
+            _vm,
+            _nav,
+            PersonalMarks.instance,
+            ArtworkChoices.instance,
+          ]),
+          builder: (context, _) {
+            final l10n = AppLocalizations.of(context);
+            return RefreshIndicator(
+              color: AppColorScheme.accent,
+              backgroundColor: AppColorScheme.surface,
+              onRefresh: () => _vm.load(refresh: true),
+              child: ListView(
+                padding: EdgeInsets.zero,
+                physics: const AlwaysScrollableScrollPhysics(),
+                children: [
+                  _top(l10n),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(_side, 26, _side, 0),
+                    child: Center(
+                      child: SlidingPillTabs(
+                        labels: [l10n.meProfile, l10n.meHistory, l10n.ratings],
+                        selectedIndex: _tab.index,
+                        onChanged: (index) => _show(_Tab.values[index]),
+                        alignment: Alignment.center,
+                        overFlatColor: true,
+                      ),
                     ),
                   ),
-                ),
-                ...switch (_tab) {
-                  _Tab.profile => _profile(l10n),
-                  _Tab.history => _history(l10n),
-                  _Tab.ratings => _ratings(l10n),
-                },
-                SizedBox(height: bottomNavContentPadding(context, 36)),
-              ],
-            ),
-          );
-        },
+                  ...switch (_tab) {
+                    _Tab.profile => _profile(l10n),
+                    _Tab.history => _history(l10n),
+                    _Tab.ratings => _ratings(l10n),
+                  },
+                  SizedBox(height: bottomNavContentPadding(context, 36)),
+                ],
+              ),
+            );
+          },
+        ),
       ),
     ),
   );
@@ -333,32 +336,40 @@ class _AmberMeScreenState extends State<AmberMeScreen> {
         ),
         child: Column(
           children: [
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                AmberIconButton(
-                  // Turns with the reading direction by itself.
-                  icon: Icons.arrow_back_rounded,
-                  tooltip: l10n.back,
-                  onPressed: () => context.canPop()
-                      ? context.pop()
-                      : context.go(Destinations.home),
-                ),
-                AmberIconButton(
-                  asset: BooIcons.settings,
-                  tooltip: l10n.settings,
-                  onPressed: () => unawaited(
-                    SettingsPanel.open(context, const SettingsSidePanel()),
+            // On a TV the remote goes back, and the settings are beside it.
+            if (amberTv)
+              const SizedBox(height: 20)
+            else
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  AmberIconButton(
+                    // Turns with the reading direction by itself.
+                    icon: Icons.arrow_back_rounded,
+                    tooltip: l10n.back,
+                    onPressed: () => context.canPop()
+                        ? context.pop()
+                        : context.go(Destinations.home),
                   ),
-                ),
-              ],
-            ),
+                  AmberIconButton(
+                    asset: BooIcons.settings,
+                    tooltip: l10n.settings,
+                    onPressed: () => unawaited(
+                      SettingsPanel.open(context, const SettingsSidePanel()),
+                    ),
+                  ),
+                ],
+              ),
             Semantics(
               button: true,
               label: l10n.viewerEdit,
               excludeSemantics: true,
-              child: GestureDetector(
-                behavior: HitTestBehavior.opaque,
+              child: InkWell(
+                customBorder: const RoundedRectangleBorder(
+                  borderRadius: BorderRadius.all(Radius.circular(28)),
+                ),
+                highlightColor: Colors.transparent,
+                splashColor: Colors.transparent,
                 onTap: () => unawaited(editViewerProfile(context)),
                 child: Column(
                   children: [

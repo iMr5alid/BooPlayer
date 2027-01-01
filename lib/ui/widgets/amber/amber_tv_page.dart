@@ -1,0 +1,82 @@
+import 'package:flutter/material.dart';
+
+import '../../../util/tv_ui_scale.dart';
+import '../navigation_layout.dart';
+import 'amber_surface.dart';
+import 'tv_rows.dart';
+
+/// Fits a page made for touch to a TV: clear of the icon column, and with the
+/// remote on its first button as soon as there's one. Nothing anywhere else.
+class AmberTvPage extends StatefulWidget {
+  /// Whether the page has what it's for, as opposed to still loading it.
+  final bool ready;
+  final Widget child;
+
+  const AmberTvPage({super.key, this.ready = true, required this.child});
+
+  /// What the pages keep at their own sides.
+  static const double _own = 20;
+
+  @override
+  State<AmberTvPage> createState() => _AmberTvPageState();
+}
+
+class _AmberTvPageState extends State<AmberTvPage> {
+  final _page = FocusNode(
+    debugLabel: 'AmberTvPage',
+    canRequestFocus: false,
+    skipTraversal: true,
+  );
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.ready) _takeFocus();
+  }
+
+  @override
+  void didUpdateWidget(AmberTvPage oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.ready && !oldWidget.ready) _takeFocus();
+  }
+
+  @override
+  void dispose() {
+    _page.dispose();
+    super.dispose();
+  }
+
+  void _takeFocus() {
+    if (!amberTv) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || _page.hasFocus) return;
+      if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
+      // The viewer went to the icons while it loaded.
+      if (NavigationLayout.chromeFocusRoots.any((root) => root.hasFocus)) {
+        return;
+      }
+      _page.traversalDescendants.firstOrNull?.requestFocus();
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (!amberTv) return widget.child;
+    final media = MediaQuery.of(context);
+    final left = tvRailWidth - AmberTvPage._own + tvPx(16);
+    final right = tvSide - AmberTvPage._own;
+    return Focus(
+      focusNode: _page,
+      child: Padding(
+        padding: EdgeInsets.only(left: left, right: right),
+        // The pages measure their cards by the screen.
+        child: MediaQuery(
+          data: media.copyWith(
+            size: Size(media.size.width - left - right, media.size.height),
+          ),
+          child: widget.child,
+        ),
+      ),
+    );
+  }
+}
