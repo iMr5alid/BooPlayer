@@ -9,6 +9,7 @@ import '../../util/platform_detection.dart';
 import '../../util/overlay_color_palette.dart';
 import 'bottom_nav/bottom_navbar.dart';
 import 'amber/amber_surface.dart';
+import 'amber/amber_tv_rail.dart';
 import 'download_progress_bar.dart';
 import 'left_sidebar.dart';
 import 'nav_styles/nav_button_style.dart';
@@ -46,6 +47,7 @@ class NavigationLayout extends StatefulWidget {
   static NavbarPosition sanitizeNavbarPosition(NavbarPosition position) {
     // This app's own interface has one bar, and its place isn't a setting.
     if (amberTouch && allowBottomNavbar) return NavbarPosition.bottom;
+    if (amberTv) return NavbarPosition.left;
     if (position == NavbarPosition.bottom && !allowBottomNavbar) {
       return NavbarPosition.top;
     }
@@ -539,11 +541,16 @@ class _NavigationLayoutState extends State<NavigationLayout>
       },
       child: ExcludeFocus(
         excluding: !widget.showNavigationChrome,
-        child: LeftSidebar(
-          activeRoute: widget.activeRoute,
-          contentFocusNode: _contentFocusNode,
-          showBackButton: widget.showBackButton,
-        ),
+        child: amberTv
+            ? AmberTvRail(
+                activeRoute: widget.activeRoute,
+                contentFocusNode: _contentFocusNode,
+              )
+            : LeftSidebar(
+                activeRoute: widget.activeRoute,
+                contentFocusNode: _contentFocusNode,
+                showBackButton: widget.showBackButton,
+              ),
       ),
     );
 

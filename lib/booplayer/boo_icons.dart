@@ -24,6 +24,7 @@ abstract final class BooIcons {
   static const exploreFill = '$_base/compass-fill.svg';
   static const searchFill = '$_base/magnifying-glass-fill.svg';
   static const settings = '$_base/gear-six-duotone.svg';
+  static const settingsFill = '$_base/gear-six-fill.svg';
   static const calendar = '$_base/calendar-dots-duotone.svg';
   static const accounts = '$_base/users-duotone.svg';
   static const messages = '$_base/chat-circle-dots-duotone.svg';

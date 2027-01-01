@@ -28,6 +28,7 @@ import '../../../data/repositories/mdblist_repository.dart';
 import '../../../data/repositories/seerr_repository.dart';
 import '../../../data/repositories/tmdb_repository.dart';
 import '../../../data/repositories/user_views_repository.dart';
+import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/seerr/seerr_shortcuts.dart';
 import '../../widgets/modern_row.dart';
 import '../../../data/services/theme_music_service.dart';
@@ -105,6 +106,7 @@ import '../../navigation/route_lifecycle_observer.dart';
 import '../../screensaver/screensaver_controller.dart';
 import '../../util/home_row_title_localizer.dart';
 import '../amber/amber_home.dart';
+import '../amber/amber_tv_home.dart';
 import '../../../util/game_library.dart';
 import '../../../util/overview_text.dart';
 import '../../../util/tmdb_thumb.dart';
@@ -220,6 +222,7 @@ class _HomeShellState extends State<_HomeShell>
   final GlobalKey<HomeRowListState> _contentRowsKey =
       GlobalKey<HomeRowListState>();
   final _amberKey = GlobalKey<AmberHomeState>();
+  final _amberTvKey = GlobalKey<AmberTvHomeState>();
   Timer? _hoverPauseTimer;
   final ValueNotifier<bool> _isHoverPausedNotifier = ValueNotifier(false);
   final ValueNotifier<bool> _isScrolledToTopNotifier = ValueNotifier(true);
@@ -625,9 +628,9 @@ class _HomeShellState extends State<_HomeShell>
       _userPrefs.get(UserPreferences.seasonalSurprise),
     );
     final seasonalFollower = _userPrefs.get(UserPreferences.seasonalFollower);
-    // A remote needs the rows that were built around its focus.
-    final amber =
+    final touch =
         AppScope.current.ownInterface && PlatformDetection.useMobileUi;
+    final amber = touch || amberTv;
 
     return PopScope(
       canPop: false,
@@ -648,7 +651,9 @@ class _HomeShellState extends State<_HomeShell>
             child: QuickReturnWrapper(
               isAtStart: _isScrolledToTopNotifier,
               onReturn: () => amber
-                  ? _amberKey.currentState?.returnToTop()
+                  ? touch
+                        ? _amberKey.currentState?.returnToTop()
+                        : _amberTvKey.currentState?.returnToTop()
                   : _contentRowsKey.currentState?.returnToTop(),
               child: Stack(
                 fit: StackFit.expand,
@@ -671,7 +676,13 @@ class _HomeShellState extends State<_HomeShell>
                   Positioned.fill(
                     child: RouteListener(
                       listener: this,
-                      child: amber
+                      child: amberTv
+                          ? AmberTvHome(
+                              key: _amberTvKey,
+                              source: _viewModel,
+                              prefs: _userPrefs,
+                            )
+                          : touch
                           ? AmberHome(
                               key: _amberKey,
                               source: _viewModel,

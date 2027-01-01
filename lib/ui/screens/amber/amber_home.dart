@@ -44,8 +44,21 @@ import 'viewer_profile_screen.dart';
 import 'amber_list_screen.dart';
 import 'home_layout_sheet.dart';
 
+/// Whether [row] holds the newest titles of a library.
+bool homeRowIsLatest(HomeRow row) =>
+    row.rowType == HomeRowType.latestMedia ||
+    row.rowType == HomeRowType.recentlyReleased;
+
+/// Whether [row] holds the libraries themselves.
+bool homeRowIsLibraries(HomeRow row) =>
+    row.rowType == HomeRowType.libraryTiles ||
+    row.rowType == HomeRowType.libraryTilesSmall;
+
+/// Whether [row] holds what to carry on with.
+bool homeRowIsResume(HomeRow row) =>
+    row.rowType == HomeRowType.resume || row.rowType == HomeRowType.nextUp;
+
 /// The newest titles of every library in one row, a title from each in turn.
-@visibleForTesting
 List<AggregatedItem> amberAddedItems(List<HomeRow> latest, {int limit = 20}) {
   final seen = <String>{};
   return takingTurns([
@@ -143,17 +156,6 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
     );
   }
 
-  static bool _isLatest(HomeRow row) =>
-      row.rowType == HomeRowType.latestMedia ||
-      row.rowType == HomeRowType.recentlyReleased;
-
-  static bool _isLibraries(HomeRow row) =>
-      row.rowType == HomeRowType.libraryTiles ||
-      row.rowType == HomeRowType.libraryTilesSmall;
-
-  static bool _isResume(HomeRow row) =>
-      row.rowType == HomeRowType.resume || row.rowType == HomeRowType.nextUp;
-
   /// The parts of Home the viewer wants, in their order, each as the widgets
   /// it comes to.
   List<Widget> _parts(List<HomeRow> rows) {
@@ -168,17 +170,17 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
     for (final section in HomeLayout.instance.visible) {
       switch (section) {
         case HomeSection.resume:
-          parts.addAll(rows.where(_isResume).map(serverRow));
+          parts.addAll(rows.where(homeRowIsResume).map(serverRow));
         case HomeSection.libraries:
-          parts.addAll(rows.where(_isLibraries).map(serverRow));
+          parts.addAll(rows.where(homeRowIsLibraries).map(serverRow));
         case HomeSection.libraryRows:
           parts.addAll(
             rows
-                .where((row) => !_isResume(row) && !_isLibraries(row))
+                .where((row) => !homeRowIsResume(row) && !homeRowIsLibraries(row))
                 .map(serverRow),
           );
         case HomeSection.added:
-          final latest = rows.where(_isLatest).toList();
+          final latest = rows.where(homeRowIsLatest).toList();
           final items = amberAddedItems(latest);
           if (items.isNotEmpty) {
             parts.add(
@@ -852,7 +854,7 @@ class _HomeHeaderState extends State<_HomeHeader> {
       items: [
         entry(-1, Icons.home_rounded, l10n.home),
         for (final (index, library) in libraries.indexed)
-          entry(index, _Row.libraryIcon(library.collectionType), library.name),
+          entry(index, amberLibraryIcon(library.collectionType), library.name),
       ],
     );
     if (picked == null || !mounted) return;
@@ -1156,17 +1158,6 @@ class _Row extends StatelessWidget {
       row.rowType == HomeRowType.libraryTiles ||
       row.rowType == HomeRowType.libraryTilesSmall;
 
-  static IconData libraryIcon(String? type) => switch (type) {
-    'movies' => Icons.movie_outlined,
-    'tvshows' => Icons.live_tv_rounded,
-    'music' => Icons.music_note_rounded,
-    'photos' => Icons.photo_outlined,
-    'homevideos' => Icons.videocam_outlined,
-    'playlists' => Icons.playlist_play_rounded,
-    'boxsets' => Icons.collections_bookmark_outlined,
-    _ => Icons.folder_outlined,
-  };
-
   void _onScroll(ScrollMetrics metrics) {
     if (row.items.length >= row.totalCount) return;
     if (metrics.extentAfter > metrics.viewportDimension) return;
@@ -1310,7 +1301,7 @@ class _Row extends StatelessWidget {
           final type = library.rawData['CollectionType'] as String?;
           return AmberChip(
             label: library.name,
-            icon: libraryIcon(type),
+            icon: amberLibraryIcon(type),
             iconColor: AppColorScheme.accent,
             prominent: true,
             selected: false,

@@ -89,6 +89,7 @@ import '../screens/playback/video_player_screen.dart';
 import '../screens/playback/appletv_player_host_screen.dart';
 import '../screens/playback/appletv_livetv_player_host_screen.dart';
 import '../screens/amber/amber_explore_screen.dart';
+import '../screens/amber/amber_tv_explore_screen.dart';
 import '../screens/search/kids_shows_screen.dart';
 import '../screens/search/search_screen.dart';
 import '../screens/settings/settings_side_panel.dart';
@@ -399,13 +400,15 @@ final appRouter = GoRouter(
         // plain search.
         final explore =
             AppScope.current.ownInterface &&
-            PlatformDetection.useMobileUi &&
+            (PlatformDetection.useMobileUi || PlatformDetection.isTV) &&
             !shouldUseOfflineCatalog();
         return Consumer(
           builder: (context, ref, _) => ref.watch(kidsModeProvider)
               ? const KidsShowsScreen()
               : explore
-              ? const AmberExploreScreen()
+              ? PlatformDetection.isTV
+                    ? const AmberTvExploreScreen()
+                    : const AmberExploreScreen()
               : search,
         );
       },

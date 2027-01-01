@@ -9,12 +9,16 @@ import '../bounded_network_image.dart';
 /// The pieces this app's own screens are built from: words and icons that
 /// stand bare on the page, and a page colored by its art.
 
-/// Whether this device wears the app's own look. A TV and a desktop keep the
-/// screens made for a remote and a mouse.
+/// Whether this device wears the app's own look for touch. A TV has its
+/// own, under [amberTv], and a desktop keeps the screens made for a mouse.
 bool get amberTouch =>
     AppScope.current.ownInterface &&
     PlatformDetection.useMobileUi &&
     !PlatformDetection.isTV;
+
+/// Whether this is a TV wearing the app's own look: an icon column on the left
+/// and pages moved through with a remote.
+bool get amberTv => AppScope.current.ownInterface && PlatformDetection.isTV;
 
 /// Dark glass: a light film over whatever is behind it, with a hairline edge.
 ///
