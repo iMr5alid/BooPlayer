@@ -314,19 +314,7 @@ class _AmberMeScreenState extends State<AmberMeScreen> {
     final on = AppColorScheme.onBackground;
     final text = Theme.of(context).textTheme;
     return DecoratedBox(
-      decoration: BoxDecoration(
-        gradient: LinearGradient(
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-          colors: [
-            Color.alphaBlend(
-              AppColorScheme.accent.withValues(alpha: 0.34),
-              AppColorScheme.background,
-            ),
-            AppColorScheme.background,
-          ],
-        ),
-      ),
+      decoration: BoxDecoration(gradient: _glow()),
       child: Padding(
         padding: EdgeInsets.fromLTRB(
           14,
@@ -456,6 +444,29 @@ class _AmberMeScreenState extends State<AmberMeScreen> {
         ),
       ),
     );
+  }
+
+  /// Gold behind the avatar. On a TV the page stops short of the icons, where
+  /// a glow as wide as the page would show its edges.
+  Gradient _glow() {
+    final colors = [
+      Color.alphaBlend(
+        AppColorScheme.accent.withValues(alpha: 0.34),
+        AppColorScheme.background,
+      ),
+      AppColorScheme.background,
+    ];
+    return amberTv
+        ? RadialGradient(
+            center: const Alignment(0, -0.55),
+            radius: 0.75,
+            colors: colors,
+          )
+        : LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: colors,
+          );
   }
 
   /// Where the viewer can go from here, a round button each.
@@ -655,20 +666,22 @@ class _YearCard extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 18),
-                  AmberPressable(
-                    child: FilledButton.icon(
-                      onPressed: open,
-                      style: FilledButton.styleFrom(
-                        backgroundColor: on,
-                        foregroundColor: AppColorScheme.background,
-                        shape: const StadiumBorder(),
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 20,
-                          vertical: 12,
+                  AmberTvRing(
+                    child: AmberPressable(
+                      child: FilledButton.icon(
+                        onPressed: open,
+                        style: FilledButton.styleFrom(
+                          backgroundColor: on,
+                          foregroundColor: AppColorScheme.background,
+                          shape: const StadiumBorder(),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 20,
+                            vertical: 12,
+                          ),
                         ),
+                        icon: const Icon(Icons.play_arrow_rounded),
+                        label: Text(l10n.meWatchYear),
                       ),
-                      icon: const Icon(Icons.play_arrow_rounded),
-                      label: Text(l10n.meWatchYear),
                     ),
                   ),
                 ],

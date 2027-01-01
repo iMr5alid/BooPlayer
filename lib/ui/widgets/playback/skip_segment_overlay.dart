@@ -10,6 +10,7 @@ import '../../../data/models/media_segment.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../preference/preference_constants.dart';
 import '../../../preference/user_preferences.dart';
+import '../../../util/countdown_clock.dart';
 import '../../../util/platform_detection.dart';
 import '../adaptive/adaptive_glass.dart';
 import '../anime_marker_badge.dart';
@@ -136,11 +137,7 @@ class _SkipSegmentOverlayState extends State<SkipSegmentOverlay> {
     final remaining = widget.segment.end - _currentPosition;
     final remainingSec = remaining.inSeconds.clamp(0, segmentDuration.inSeconds);
 
-    final int minutes = remainingSec ~/ 60;
-    final int seconds = remainingSec % 60;
-    final timerText = remainingSec >= 60
-        ? '$minutes:${seconds.toString().padLeft(2, '0')}'
-        : ':${seconds.toString().padLeft(2, '0')}';
+    final timerText = countdownClock(remainingSec);
 
     final bool showRing = showProgressBar;
     final bool numberInRing = showTimer && showRing && remainingSec < 60;

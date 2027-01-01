@@ -1329,7 +1329,10 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
     String nextImageUrl = '';
     if (next is AggregatedItem) {
       nextTitle = next.name;
-      nextEpisodeInfo = next.seasonEpisodeText(currentAppLocalizations()) ?? '';
+      final words = currentAppLocalizations();
+      nextEpisodeInfo = AppScope.current.ownInterface
+          ? next.episodeLine(words)
+          : next.seasonEpisodeText(words) ?? '';
       if (next.primaryImageTag != null) {
         nextImageUrl =
             _clientForQueueItem(next)?.imageApi.getPrimaryImageUrl(

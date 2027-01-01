@@ -52,6 +52,9 @@ struct NextUp {
     var density: CGFloat { number("density") }
     var isCentered: Bool { flag("centered") }
     var isSquare: Bool { flag("square") }
+    /// Drawn in this app's own look.
+    var isOwn: Bool { flag("own") }
+    var isRightToLeft: Bool { flag("rtl") }
     var padsTargets: Bool { flag("padsTargets") }
     var blurs: Bool { flag("blurs") }
     var hasRim: Bool { flag("rim") }
@@ -88,6 +91,10 @@ struct NextUpCard: View {
     private var shape: RoundedRectangle { rounded(18) }
 
     var body: some View {
+        if card.isOwn { ownCard } else { glassCard }
+    }
+
+    private var glassCard: some View {
         VStack(spacing: 0) {
             if !card.imageUrl.isEmpty { picture }
             VStack(alignment: .leading, spacing: 0) {
@@ -116,6 +123,114 @@ struct NextUpCard: View {
         .ignoresSafeArea()
         .environment(\.colorScheme, .dark)
     }
+
+    // MARK: - This app's own look
+
+    private static let ownWidth: CGFloat = 400
+    private static let ownButton: CGFloat = 46
+    private var ownPicture: CGFloat { card.imageUrl.isEmpty ? 0 : Self.ownWidth * 0.36 }
+
+    /// A small picture beside its name on a dark pane, with nothing drawn
+    /// around it or over the picture.
+    private var ownCard: some View {
+        VStack(spacing: 14 * unit) {
+            HStack(spacing: 12 * unit) {
+                if !card.imageUrl.isEmpty {
+                    CardPicture(url: card.imageUrl, failure: card.color("surfaceVariant"))
+                        .frame(width: ownPicture * unit, height: ownPicture * 9 / 16 * unit)
+                        .clipShape(rounded(14))
+                }
+                ownWords.frame(maxWidth: .infinity, alignment: .leading)
+            }
+            HStack(spacing: 10 * unit) {
+                if card.action.isEmpty {
+                    Spacer(minLength: 0)
+                } else {
+                    Button(action: onAction) { ownAction }
+                }
+                Button(action: onClose) {
+                    icon(card.closeIcon, size: 22, color: ownInk(card.isCloseFocused))
+                        .frame(width: Self.ownButton * unit, height: Self.ownButton * unit)
+                        .background(ownFill(card.isCloseFocused), in: Capsule())
+                }
+                .accessibilityLabel(strings.label("close"))
+            }
+            .buttonStyle(.plain)
+        }
+        .padding(14 * unit)
+        .frame(width: Self.ownWidth * unit)
+        .background(card.color("background").opacity(0.86), in: rounded(26))
+        .background {
+            rounded(26).fill(.black.opacity(0.45)).blur(radius: 14 * unit).offset(y: 6 * unit)
+        }
+        .environment(\.layoutDirection, card.isRightToLeft ? .rightToLeft : .leftToRight)
+        // The corner is the same one in both reading directions.
+        .padding(.trailing, 24 * unit)
+        .padding(.bottom, card.isCentered ? 0 : 120 * unit)
+        .frame(
+            maxWidth: .infinity, maxHeight: .infinity,
+            alignment: card.isCentered ? .trailing : .bottomTrailing)
+        .environment(\.layoutDirection, .leftToRight)
+        .ignoresSafeArea()
+        .environment(\.colorScheme, .dark)
+    }
+
+    private func ownInk(_ focused: Bool) -> Color { focused ? card.color("onAccent") : .white }
+    private func ownFill(_ focused: Bool) -> Color {
+        focused ? card.color("accent") : .white.opacity(0.12)
+    }
+
+    private var ownWords: some View {
+        VStack(alignment: .leading, spacing: 2 * unit) {
+            text(strings.upNext, size: 12, weight: 700, color: card.color("accent"))
+            let room = Self.ownWidth - 28 - ownPicture - (ownPicture > 0 ? 12 : 0)
+            ForEach(
+                text(card.title, size: 16, weight: 700).broken(at: room * unit), id: \.self
+            ) {
+                text($0, size: 16, weight: 700)
+            }
+            let note = dotted([card.episodeInfo, card.airs])
+            if !note.isEmpty {
+                text(note, size: 13, weight: 400, color: .white.opacity(0.65))
+            }
+            if !card.pills.isEmpty {
+                HStack(spacing: 4 * unit * animeScale) { animePills }.padding(.top, 4 * unit)
+            }
+        }
+    }
+
+    private var ownAction: some View {
+        let ink = ownInk(!card.isCloseFocused)
+        return HStack(spacing: 9 * unit) {
+            if card.showsRing {
+                TimelineView(.animation) { now in
+                    ZStack {
+                        Circle().stroke(ink.opacity(0.2), lineWidth: 2.5 * unit)
+                        Circle().trim(from: 0, to: card.progress(at: now.date))
+                            .stroke(ink, lineWidth: 2.5 * unit)
+                            .rotationEffect(.degrees(-90))
+                    }
+                }
+                .frame(width: 24 * unit, height: 24 * unit)
+                .overlay { icon(card.actionIcon, size: 14, color: ink) }
+            } else {
+                icon(card.actionIcon, size: 22, color: ink)
+            }
+            text(card.action, size: 15, weight: 700, color: ink)
+            if card.showsTimer {
+                TimelineView(.periodic(from: .now, by: 0.1)) { now in
+                    text(
+                        formatClock(Int(card.remaining(at: now.date).rounded(.up))), size: 15,
+                        weight: 600, color: ink.opacity(0.65), tabular: true)
+                }
+            }
+        }
+        .padding(.horizontal, 16 * unit)
+        .frame(maxWidth: .infinity, minHeight: Self.ownButton * unit)
+        .background(ownFill(!card.isCloseFocused), in: Capsule())
+    }
+
+    // MARK: - The other looks
 
     private var pane: some View {
         ZStack {
@@ -314,10 +429,10 @@ struct NextUpCard: View {
         if let border { shape.strokeBorder(border.color, lineWidth: border.width * unit) }
     }
 
-    private func icon(_ code: Int, size: CGFloat) -> some View {
+    private func icon(_ code: Int, size: CGFloat, color: Color = .white) -> some View {
         Text(UnicodeScalar(code).map { String(Character($0)) } ?? "")
             .font(Font(FlutterFonts.font("MaterialIcons", size: size * unit, weight: 400).font))
-            .foregroundStyle(.white)
+            .foregroundStyle(color)
             .frame(width: size * unit, height: size * unit)
             .accessibilityHidden(true)
     }

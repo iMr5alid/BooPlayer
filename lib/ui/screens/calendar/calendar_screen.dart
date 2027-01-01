@@ -6,6 +6,7 @@ import '../../../preference/preference_constants.dart';
 import '../../../preference/user_preferences.dart';
 import '../../navigation/destinations.dart';
 import '../../widgets/amber/amber_surface.dart';
+import '../../widgets/amber/amber_tv_page.dart';
 import '../../widgets/navigation_layout.dart';
 import 'amber_calendar_view.dart';
 import 'calendar_agenda_view.dart';
@@ -33,7 +34,7 @@ class _CalendarScreenState extends State<CalendarScreen> {
     super.initState();
     _prefs.addListener(_onPrefs);
     // This app's own calendar reads its own dates.
-    if (!amberTouch) _controller.load();
+    if (!amberLook) _controller.load();
   }
 
   void _onPrefs() {
@@ -50,12 +51,12 @@ class _CalendarScreenState extends State<CalendarScreen> {
 
   @override
   Widget build(BuildContext context) {
-    if (amberTouch) {
+    if (amberLook) {
       return Scaffold(
         backgroundColor: AppColorScheme.background,
         body: const NavigationLayout(
           activeRoute: Destinations.calendar,
-          child: AmberCalendarView(),
+          child: AmberTvPage(child: AmberCalendarView()),
         ),
       );
     }

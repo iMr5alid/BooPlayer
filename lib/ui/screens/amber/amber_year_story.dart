@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:intl/intl.dart' hide TextDirection;
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi;
@@ -97,6 +98,28 @@ class _AmberYearStoryState extends State<AmberYearStory>
     unawaited(_time.forward(from: 0));
   }
 
+  /// A remote turns the pages with its sides and its middle.
+  KeyEventResult _onKey(FocusNode node, KeyEvent event) {
+    if (event is! KeyDownEvent) return KeyEventResult.ignored;
+    final key = event.logicalKey;
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    if (key == LogicalKeyboardKey.select ||
+        key == LogicalKeyboardKey.enter ||
+        key ==
+            (rtl
+                ? LogicalKeyboardKey.arrowLeft
+                : LogicalKeyboardKey.arrowRight)) {
+      _go(1);
+      return KeyEventResult.handled;
+    }
+    if (key == LogicalKeyboardKey.arrowRight ||
+        key == LogicalKeyboardKey.arrowLeft) {
+      _go(-1);
+      return KeyEventResult.handled;
+    }
+    return KeyEventResult.ignored;
+  }
+
   List<_Page> _tell(AppLocalizations l10n, String locale) {
     final summary = widget.summary;
     final show = summary.topShow;
@@ -155,148 +178,151 @@ class _AmberYearStoryState extends State<AmberYearStory>
     final page = _pages[_page];
     final face = widget.face;
     // Not the poster, which has words of its own.
-    final image = face == null
-        ? null
-        : amberBackdropUrl(face, widget.imageApi);
+    final image = face == null ? null : amberBackdropUrl(face, widget.imageApi);
     final still = MediaQuery.disableAnimationsOf(context);
     return Scaffold(
       backgroundColor: AppColorScheme.background,
-      body: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        // Held, a page waits.
-        onLongPressStart: (_) => _time.stop(),
-        onLongPressEnd: (_) => unawaited(_time.forward()),
-        onTapUp: (details) {
-          final width = MediaQuery.sizeOf(context).width;
-          final rtl = Directionality.of(context) == TextDirection.rtl;
-          final x = details.globalPosition.dx;
-          final back = rtl ? x > width * 0.7 : x < width * 0.3;
-          _go(back ? -1 : 1);
-        },
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            if (image != null)
-              OfflineAwareImage(
-                imageUrl: image,
-                fit: BoxFit.cover,
-                placeholder: (_, _) => const SizedBox.shrink(),
-                errorWidget: (_, _, _) => const SizedBox.shrink(),
-              ),
-            DecoratedBox(
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                  colors: [
-                    AppColorScheme.background.withValues(alpha: 0.6),
-                    AppColorScheme.background.withValues(alpha: 0.8),
-                    AppColorScheme.background,
-                  ],
+      body: Focus(
+        autofocus: true,
+        onKeyEvent: _onKey,
+        child: GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          // Held, a page waits.
+          onLongPressStart: (_) => _time.stop(),
+          onLongPressEnd: (_) => unawaited(_time.forward()),
+          onTapUp: (details) {
+            final width = MediaQuery.sizeOf(context).width;
+            final rtl = Directionality.of(context) == TextDirection.rtl;
+            final x = details.globalPosition.dx;
+            final back = rtl ? x > width * 0.7 : x < width * 0.3;
+            _go(back ? -1 : 1);
+          },
+          child: Stack(
+            fit: StackFit.expand,
+            children: [
+              if (image != null)
+                OfflineAwareImage(
+                  imageUrl: image,
+                  fit: BoxFit.cover,
+                  placeholder: (_, _) => const SizedBox.shrink(),
+                  errorWidget: (_, _, _) => const SizedBox.shrink(),
+                ),
+              DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    colors: [
+                      AppColorScheme.background.withValues(alpha: 0.6),
+                      AppColorScheme.background.withValues(alpha: 0.8),
+                      AppColorScheme.background,
+                    ],
+                  ),
                 ),
               ),
-            ),
-            SafeArea(
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(20, 12, 20, 40),
-                child: Column(
-                  children: [
-                    AnimatedBuilder(
-                      animation: _time,
-                      builder: (context, _) => Row(
-                        spacing: 5,
-                        children: [
-                          for (var i = 0; i < _pages.length; i++)
-                            Expanded(
-                              child: ClipRRect(
-                                borderRadius: BorderRadius.circular(2),
-                                child: LinearProgressIndicator(
-                                  minHeight: 3,
-                                  color: on,
-                                  backgroundColor: on.withValues(alpha: 0.25),
-                                  value: i < _page
-                                      ? 1
-                                      : i == _page
-                                      ? _time.value
-                                      : 0,
-                                ),
-                              ),
-                            ),
-                        ],
-                      ),
-                    ),
-                    const SizedBox(height: 12),
-                    Align(
-                      alignment: AlignmentDirectional.centerEnd,
-                      child: AmberIconButton(
-                        icon: Icons.close_rounded,
-                        tooltip: l10n.close,
-                        onPressed: () => Navigator.of(context).pop(),
-                      ),
-                    ),
-                    Expanded(
-                      child: AnimatedSwitcher(
-                        duration: Duration(milliseconds: still ? 0 : 460),
-                        switchInCurve: Curves.easeOutCubic,
-                        transitionBuilder: (child, animation) => FadeTransition(
-                          opacity: animation,
-                          child: SlideTransition(
-                            position: Tween(
-                              begin: const Offset(0, 0.08),
-                              end: Offset.zero,
-                            ).animate(animation),
-                            child: child,
-                          ),
-                        ),
-                        child: Column(
-                          key: ValueKey(_page),
-                          mainAxisAlignment: MainAxisAlignment.center,
+              SafeArea(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(20, 12, 20, 40),
+                  child: Column(
+                    children: [
+                      AnimatedBuilder(
+                        animation: _time,
+                        builder: (context, _) => Row(
+                          spacing: 5,
                           children: [
-                            Icon(
-                              page.icon,
-                              size: 60,
-                              color: AppColorScheme.accent,
-                            ),
-                            const SizedBox(height: 22),
-                            Text(
-                              page.over,
-                              textAlign: TextAlign.center,
-                              style: text.titleLarge?.copyWith(
-                                color: on.withValues(alpha: 0.8),
-                              ),
-                            ),
-                            const SizedBox(height: 10),
-                            BidiText(
-                              page.big,
-                              textAlign: TextAlign.center,
-                              maxLines: 3,
-                              overflow: TextOverflow.ellipsis,
-                              style: text.displaySmall?.copyWith(
-                                color: on,
-                                fontWeight: FontWeight.w800,
-                                height: 1.25,
-                              ),
-                            ),
-                            if (page.under case final under?) ...[
-                              const SizedBox(height: 14),
-                              Text(
-                                under,
-                                textAlign: TextAlign.center,
-                                style: text.titleMedium?.copyWith(
-                                  color: on.withValues(alpha: 0.7),
-                                  height: 1.6,
+                            for (var i = 0; i < _pages.length; i++)
+                              Expanded(
+                                child: ClipRRect(
+                                  borderRadius: BorderRadius.circular(2),
+                                  child: LinearProgressIndicator(
+                                    minHeight: 3,
+                                    color: on,
+                                    backgroundColor: on.withValues(alpha: 0.25),
+                                    value: i < _page
+                                        ? 1
+                                        : i == _page
+                                        ? _time.value
+                                        : 0,
+                                  ),
                                 ),
                               ),
-                            ],
                           ],
                         ),
                       ),
-                    ),
-                  ],
+                      const SizedBox(height: 12),
+                      Align(
+                        alignment: AlignmentDirectional.centerEnd,
+                        child: AmberIconButton(
+                          icon: Icons.close_rounded,
+                          tooltip: l10n.close,
+                          onPressed: () => Navigator.of(context).pop(),
+                        ),
+                      ),
+                      Expanded(
+                        child: AnimatedSwitcher(
+                          duration: Duration(milliseconds: still ? 0 : 460),
+                          switchInCurve: Curves.easeOutCubic,
+                          transitionBuilder: (child, animation) =>
+                              FadeTransition(
+                                opacity: animation,
+                                child: SlideTransition(
+                                  position: Tween(
+                                    begin: const Offset(0, 0.08),
+                                    end: Offset.zero,
+                                  ).animate(animation),
+                                  child: child,
+                                ),
+                              ),
+                          child: Column(
+                            key: ValueKey(_page),
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              Icon(
+                                page.icon,
+                                size: 60,
+                                color: AppColorScheme.accent,
+                              ),
+                              const SizedBox(height: 22),
+                              Text(
+                                page.over,
+                                textAlign: TextAlign.center,
+                                style: text.titleLarge?.copyWith(
+                                  color: on.withValues(alpha: 0.8),
+                                ),
+                              ),
+                              const SizedBox(height: 10),
+                              BidiText(
+                                page.big,
+                                textAlign: TextAlign.center,
+                                maxLines: 3,
+                                overflow: TextOverflow.ellipsis,
+                                style: text.displaySmall?.copyWith(
+                                  color: on,
+                                  fontWeight: FontWeight.w800,
+                                  height: 1.25,
+                                ),
+                              ),
+                              if (page.under case final under?) ...[
+                                const SizedBox(height: 14),
+                                Text(
+                                  under,
+                                  textAlign: TextAlign.center,
+                                  style: text.titleMedium?.copyWith(
+                                    color: on.withValues(alpha: 0.7),
+                                    height: 1.6,
+                                  ),
+                                ),
+                              ],
+                            ],
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );

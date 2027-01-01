@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:moonfin/booplayer/personal_marks.dart';
 import 'package:moonfin/booplayer/show_calendar.dart';
@@ -11,6 +12,9 @@ import 'package:moonfin/l10n/app_localizations.dart';
 import 'package:moonfin/preference/preference_constants.dart';
 import 'package:moonfin/ui/screens/amber/amber_history.dart';
 import 'package:moonfin/ui/screens/amber/amber_me_screen.dart';
+import 'package:moonfin/ui/widgets/amber/amber_surface.dart';
+import 'package:moonfin/util/platform_detection.dart';
+import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart';
 
 import '../../widgets/bottom_nav/bottom_nav_fakes.dart';
@@ -105,8 +109,9 @@ void main() {
     List<AggregatedItem> watched, {
     String language = 'ar',
     double textScale = 1,
+    Size size = const Size(390, 844),
   }) async {
-    tester.view.physicalSize = const Size(390, 844);
+    tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     final me = _Me(watched);
@@ -152,6 +157,48 @@ void main() {
       expect(find.text(place), findsOneWidget);
     }
     expect(find.byTooltip(l10n.settings), findsOneWidget);
+  });
+
+  group('On a TV', () {
+    setUp(() => PlatformDetection.setInterfaceLayout(InterfaceLayout.tv));
+
+    testWidgets('the remote shows where it is, line by line', (tester) async {
+      final l10n = await pump(tester, [
+        _film(1),
+        for (var i = 1; i < 4; i++) _episode(1, i),
+      ], size: const Size(1150, 647));
+      bool ringOn(String label) => tester
+          .widgetList<DecoratedBox>(
+            find.descendant(
+              of: find.ancestor(
+                of: find.byTooltip(label),
+                matching: find.byType(AmberTvRing),
+              ),
+              matching: find.byType(DecoratedBox),
+            ),
+          )
+          .any(
+            (box) =>
+                (box.decoration as BoxDecoration).border?.top.color ==
+                AppColorScheme.accent,
+          );
+
+      expect(ringOn(l10n.calendar), isFalse);
+      // From the avatar down to the round buttons, and across them.
+      await tester.sendKeyEvent(LogicalKeyboardKey.arrowDown);
+      await tester.pump(const Duration(milliseconds: 300));
+      final places = [l10n.calendar, l10n.shufflePickSurprise, l10n.meAccounts];
+      expect(places.where(ringOn), hasLength(1));
+      final first = places.singleWhere(ringOn);
+      await tester.sendKeyEvent(
+        first == places.last
+            ? LogicalKeyboardKey.arrowRight
+            : LogicalKeyboardKey.arrowLeft,
+      );
+      await tester.pump(const Duration(milliseconds: 300));
+      expect(places.where(ringOn), hasLength(1));
+      expect(places.singleWhere(ringOn), isNot(first));
+    });
   });
 
   testWidgets('names a film and the episodes of a season', (tester) async {

@@ -35,6 +35,16 @@ extension EpisodeLabels on AggregatedItem {
   String? seasonEpisodeText(AppLocalizations l10n) =>
       seasonEpisodeLabel(l10n) ?? episodeLabel(l10n);
 
+  /// "Season 1 · Episode 5", in whole words. Empty without an episode number.
+  String episodeLine(AppLocalizations l10n) {
+    final episode = episodeLabel(l10n);
+    if (episode == null) return '';
+    final season = parentIndexNumber;
+    return season == null || season == 0
+        ? episode
+        : '${l10n.seasonNumber(season)} · $episode';
+  }
+
   /// "Episode 5", or "Episode 5-6"; null without an episode number.
   String? episodeLabel(AppLocalizations l10n) {
     final first = indexNumber;

@@ -140,6 +140,19 @@ class AppTheme {
         scrim: c.scrim,
       ),
       scaffoldBackgroundColor: c.background,
+      // Where the remote is, on a line or a word made for touch.
+      focusColor: amberTv ? c.accent.withValues(alpha: 0.26) : null,
+      textButtonTheme: amberTv
+          ? TextButtonThemeData(
+              style: ButtonStyle(
+                overlayColor: WidgetStateProperty.resolveWith(
+                  (states) => states.contains(WidgetState.focused)
+                      ? c.accent.withValues(alpha: 0.3)
+                      : null,
+                ),
+              ),
+            )
+          : null,
       textSelectionTheme: TextSelectionThemeData(
         selectionColor: c.accent.withValues(alpha: 0.40),
         selectionHandleColor: c.accent,

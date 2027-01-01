@@ -176,7 +176,14 @@ func formatPlaybackTime(_ t: TimeInterval) -> String {
 /// The countdown on the skip button and the Next Up card, ":09" or "1:05".
 func formatCountdown(_ seconds: Int) -> String {
     let rest = String(format: "%02d", seconds % 60)
-    return seconds >= 60 ? "\(seconds / 60):\(rest)" : ":\(rest)"
+    // Kept in one piece, or a line read right to left turns it around.
+    return "\u{2066}\(seconds >= 60 ? "\(seconds / 60)" : ""):\(rest)\u{2069}"
+}
+
+/// The same clock with its minutes, "0:05", for a line that is read right to
+/// left as well, where one that starts with a colon comes out backwards.
+func formatClock(_ seconds: Int) -> String {
+    "\u{2066}\(seconds / 60):\(String(format: "%02d", seconds % 60))\u{2069}"
 }
 
 /// Whether the countdown setting asks for the time left, the ring or both.

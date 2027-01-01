@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../util/idiom/glass_capability.dart';
 
@@ -31,22 +32,27 @@ Map<String, Object?> nativeNextUpLook(
     'spacing': body?.letterSpacing ?? 0,
     'buttonSpacing': theme.textTheme.labelLarge?.letterSpacing ?? 0,
     'density': theme.visualDensity.baseSizeAdjustment.dy,
-    'padsTargets':
-        theme.materialTapTargetSize == MaterialTapTargetSize.padded,
+    'padsTargets': theme.materialTapTargetSize == MaterialTapTargetSize.padded,
     'square': AppColorScheme.isPixel,
+    // This app's own card, which AmberNextUpCard draws in Flutter.
+    'own': AppScope.current.ownInterface,
+    'rtl': Directionality.of(context) == TextDirection.rtl,
+    'onAccent': AppColorScheme.onAccent.toARGB32(),
+    'background': AppColorScheme.background.toARGB32(),
     'accent': AppColorScheme.accent.toARGB32(),
     'surfaceVariant': AppColorScheme.surfaceVariant.toARGB32(),
     'blurs': tier == GlassTier.frost || tier == GlassTier.liquid,
     'rim': tier != GlassTier.solid,
-    'fill': (tier == GlassTier.solid
-            ? solid
-            : Color.alphaBlend(
-                AppColorScheme.surface.withValues(alpha: 0.22),
-                tier == GlassTier.sheen
-                    ? GlassRecipe.sheenFill(solid)
-                    : GlassRecipe.veil,
-              ))
-        .toARGB32(),
+    'fill':
+        (tier == GlassTier.solid
+                ? solid
+                : Color.alphaBlend(
+                    AppColorScheme.surface.withValues(alpha: 0.22),
+                    tier == GlassTier.sheen
+                        ? GlassRecipe.sheenFill(solid)
+                        : GlassRecipe.veil,
+                  ))
+            .toARGB32(),
     'cardBorder': _border(borders.cardBorder),
     'chipBorder': _border(borders.chipBorder),
     'focusBorder': _border(borders.focusBorder),

@@ -23,6 +23,71 @@ bool get amberTv => AppScope.current.ownInterface && PlatformDetection.isTV;
 /// Whether either look of the app's own is on, for what both draw alike.
 bool get amberLook => amberTouch || amberTv;
 
+/// Draws the gold ring of the posters around [child] while the remote is on
+/// it, for a button made for touch. Nothing anywhere else.
+class AmberTvRing extends StatefulWidget {
+  final Widget child;
+
+  /// The corners of [child], which is round without them.
+  final double radius;
+
+  /// How far off [child] the ring is.
+  final double gap;
+
+  const AmberTvRing({
+    super.key,
+    this.radius = 999,
+    this.gap = 3,
+    required this.child,
+  });
+
+  @override
+  State<AmberTvRing> createState() => _AmberTvRingState();
+}
+
+class _AmberTvRingState extends State<AmberTvRing> {
+  static const double _width = 3;
+
+  bool _lit = false;
+
+  @override
+  Widget build(BuildContext context) {
+    if (!amberTv) return widget.child;
+    final out = -widget.gap - _width;
+    return Focus(
+      canRequestFocus: false,
+      skipTraversal: true,
+      onFocusChange: (lit) => setState(() => _lit = lit),
+      child: Stack(
+        clipBehavior: Clip.none,
+        children: [
+          widget.child,
+          if (_lit)
+            Positioned.fill(
+              left: out,
+              top: out,
+              right: out,
+              bottom: out,
+              child: IgnorePointer(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(
+                      widget.radius + widget.gap + _width,
+                    ),
+                    border: Border.all(
+                      color: AppColorScheme.accent,
+                      width: _width,
+                    ),
+                  ),
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
 /// Dark glass: a light film over whatever is behind it, with a hairline edge.
 ///
 /// It's a flat fill rather than a live blur. The pages under it are black or
@@ -85,7 +150,7 @@ class AmberIconButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final on = AppColorScheme.onBackground;
-    return Tooltip(
+    final button = Tooltip(
       message: tooltip,
       child: Material(
         color: overArt
@@ -109,6 +174,7 @@ class AmberIconButton extends StatelessWidget {
         ),
       ),
     );
+    return AmberTvRing(child: button);
   }
 }
 

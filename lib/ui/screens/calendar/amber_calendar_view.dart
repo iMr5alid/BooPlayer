@@ -98,14 +98,18 @@ class _AmberCalendarViewState extends State<AmberCalendarView> {
                 ),
                 child: Row(
                   children: [
-                    AmberIconButton(
-                      // Turns with the reading direction by itself.
-                      icon: Icons.arrow_back_rounded,
-                      tooltip: l10n.back,
-                      onPressed: () => context.canPop()
-                          ? context.pop()
-                          : context.go(Destinations.home),
-                    ),
+                    // A remote has its own.
+                    if (amberTv)
+                      const SizedBox(width: 44)
+                    else
+                      AmberIconButton(
+                        // Turns with the reading direction by itself.
+                        icon: Icons.arrow_back_rounded,
+                        tooltip: l10n.back,
+                        onPressed: () => context.canPop()
+                            ? context.pop()
+                            : context.go(Destinations.home),
+                      ),
                     Expanded(
                       child: Text(
                         l10n.calendar,
@@ -350,7 +354,16 @@ class _AmberCalendarViewState extends State<AmberCalendarView> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        AmberPosterArt(item: show, imageApi: _calendar.imageApi),
+                        AmberTvRing(
+                          radius: 12,
+                          child: InkWell(
+                            onTap: () => openAmberItem(context, show),
+                            child: AmberPosterArt(
+                              item: show,
+                              imageApi: _calendar.imageApi,
+                            ),
+                          ),
+                        ),
                         const SizedBox(height: 7),
                         BidiText(
                           show.name,
@@ -404,15 +417,20 @@ class _AmberCalendarViewState extends State<AmberCalendarView> {
             ),
           ),
           const SizedBox(height: 14),
-          FilledButton(
-            onPressed: onAction,
-            style: FilledButton.styleFrom(
-              backgroundColor: AppColorScheme.accent,
-              foregroundColor: AppColorScheme.onAccent,
-              shape: const StadiumBorder(),
-              padding: const EdgeInsets.symmetric(horizontal: 26, vertical: 12),
+          AmberTvRing(
+            child: FilledButton(
+              onPressed: onAction,
+              style: FilledButton.styleFrom(
+                backgroundColor: AppColorScheme.accent,
+                foregroundColor: AppColorScheme.onAccent,
+                shape: const StadiumBorder(),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 26,
+                  vertical: 12,
+                ),
+              ),
+              child: Text(action),
             ),
-            child: Text(action),
           ),
         ],
       ),
@@ -463,9 +481,9 @@ class _DateRow extends StatelessWidget {
         ? '${airs.day} ${DateFormat.MMMM(locale).format(airs)}'
         : date.hasHour
         ? (GetIt.instance<UserPreferences>().get(UserPreferences.use24HourClock)
-                ? DateFormat.Hm(locale)
-                : DateFormat.jm(locale)
-              ..useNativeDigits = false)
+                    ? DateFormat.Hm(locale)
+                    : DateFormat.jm(locale)
+                ..useNativeDigits = false)
               .format(airs)
         : null;
     final here = date.here;
@@ -519,10 +537,7 @@ class _DateRow extends StatelessWidget {
                   ),
                   Text(
                     [
-                      l10n.seasonEpisodeLabel(
-                        date.season,
-                        date.episode,
-                      ),
+                      l10n.seasonEpisodeLabel(date.season, date.episode),
                       ?when,
                     ].join(' · '),
                     style: quiet,

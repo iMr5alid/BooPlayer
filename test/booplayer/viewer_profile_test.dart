@@ -1,10 +1,17 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:get_it/get_it.dart';
+import 'package:jellyfin_preference/jellyfin_preference.dart';
 import 'package:moonfin/booplayer/viewer_profile.dart';
 import 'package:moonfin/l10n/app_localizations.dart';
+import 'package:moonfin/preference/user_preferences.dart';
 import 'package:moonfin/ui/screens/amber/viewer_profile_screen.dart';
 import 'package:moonfin/ui/widgets/amber/amber_avatars.dart';
 import 'package:moonfin/ui/widgets/bottom_nav/bottom_nav_tab.dart';
+import 'package:moonfin/ui/widgets/credential_field.dart';
+import 'package:moonfin/util/platform_detection.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -63,8 +70,9 @@ void main() {
       WidgetTester tester, {
       bool welcomes = true,
       Locale locale = const Locale('ar'),
+      Size size = const Size(390, 844),
     }) async {
-      tester.view.physicalSize = const Size(390, 844);
+      tester.view.physicalSize = size;
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
       await tester.pumpWidget(
@@ -86,7 +94,14 @@ void main() {
         ),
       );
       await tester.tap(find.text('open'));
-      await tester.pumpAndSettle();
+      if (PlatformDetection.isTV) {
+        // The caret of its field never rests.
+        for (var i = 0; i < 10; i++) {
+          await tester.pump(const Duration(milliseconds: 200));
+        }
+      } else {
+        await tester.pumpAndSettle();
+      }
     }
 
     testWidgets('asks, then greets by name and avatar', (tester) async {
@@ -114,6 +129,42 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('open'), findsOneWidget);
       expect(profiles.of('u'), (name: 'سعد', avatar: 'm4'));
+    });
+
+    testWidgets('a remote reaches the faces and picks one', (tester) async {
+      AppScope.current = const AppScope.embyPlayer();
+      PlatformDetection.setTvMode(true);
+      addTearDown(() {
+        PlatformDetection.setTvMode(false);
+        AppScope.current = const AppScope.everything();
+      });
+      final store = PreferenceStore();
+      await store.init();
+      GetIt.instance.registerSingleton<UserPreferences>(UserPreferences(store));
+      addTearDown(() => GetIt.instance.unregister<UserPreferences>());
+      await open(tester, welcomes: false, size: const Size(1150, 647));
+      // The name first, which waits to be pressed before it takes letters.
+      expect(find.byType(CredentialField), findsOneWidget);
+      // The two tabs, then the faces.
+      for (var i = 0; i < 2; i++) {
+        await tester.sendKeyEvent(LogicalKeyboardKey.arrowDown);
+        await tester.pump(const Duration(milliseconds: 400));
+      }
+      await tester.sendKeyEvent(LogicalKeyboardKey.enter);
+      await tester.pump(const Duration(milliseconds: 400));
+      expect(
+        tester
+            .widgetList<Semantics>(
+              find.byWidgetPredicate(
+                (widget) =>
+                    widget is Semantics &&
+                    (widget.properties.selected ?? false) &&
+                    (widget.properties.label?.isNotEmpty ?? false),
+              ),
+            )
+            .length,
+        1,
+      );
     });
 
     testWidgets('can be skipped, and is not asked again', (tester) async {

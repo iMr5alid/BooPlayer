@@ -12,8 +12,11 @@ import '../../../l10n/app_localizations.dart';
 import '../../widgets/amber/amber_avatars.dart';
 import '../../widgets/amber/gold_button.dart';
 import '../../widgets/amber/amber_page_header.dart';
+import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/bidi_text.dart';
 import '../../widgets/bottom_nav/bottom_nav_tab.dart';
+import '../../widgets/credential_field.dart';
+import '../../widgets/focus/request_initial_focus.dart';
 
 String? _viewerId() => GetIt.instance.isRegistered<UserRepository>()
     ? GetIt.instance<UserRepository>().currentUser?.id
@@ -61,6 +64,7 @@ class _ViewerProfileScreenState extends State<ViewerProfileScreen> {
   late final _name = TextEditingController(
     text: ViewerProfiles.instance.of(widget.userId)?.name ?? '',
   );
+  final _nameFocus = FocusNode(debugLabel: 'ViewerName');
   late String? _avatar = ViewerProfiles.instance.avatarOf(widget.userId);
   late bool _women = AmberAvatars.women.contains(_avatar);
   bool _greeting = false;
@@ -77,6 +81,7 @@ class _ViewerProfileScreenState extends State<ViewerProfileScreen> {
   @override
   void dispose() {
     _name.dispose();
+    _nameFocus.dispose();
     super.dispose();
   }
 
@@ -121,6 +126,8 @@ class _ViewerProfileScreenState extends State<ViewerProfileScreen> {
                 userId: widget.userId,
                 onStart: () => Navigator.of(context).pop(),
               )
+            : amberTv
+            ? RequestInitialFocus(child: _form(context))
             : _form(context),
       ),
     ),
@@ -159,46 +166,53 @@ class _ViewerProfileScreenState extends State<ViewerProfileScreen> {
                     children: [
                       Text(l10n.viewerNameTitle, style: heading),
                       const SizedBox(height: 12),
-                      ListenableBuilder(
-                        listenable: _name,
-                        builder: (context, _) => TextField(
+                      if (amberTv)
+                        CredentialField(
                           controller: _name,
-                          maxLength: ViewerProfiles.longestName,
-                          textInputAction: TextInputAction.done,
-                          textCapitalization: TextCapitalization.words,
-                          autofillHints: const [AutofillHints.givenName],
-                          textDirection: _name.text.isEmpty
-                              ? null
-                              : textDirectionOf(_name.text),
-                          style: TextStyle(color: on, fontSize: 18),
-                          cursorColor: AppColorScheme.accent,
-                          decoration: InputDecoration(
-                            hintText: l10n.name,
-                            counterText: '',
-                            filled: true,
-                            fillColor: on.withValues(alpha: 0.09),
-                            contentPadding: const EdgeInsets.symmetric(
-                              horizontal: 22,
-                              vertical: 16,
-                            ),
-                            border: const OutlineInputBorder(
-                              borderRadius: BorderRadius.all(
-                                Radius.circular(999),
+                          focusNode: _nameFocus,
+                          label: l10n.name,
+                        )
+                      else
+                        ListenableBuilder(
+                          listenable: _name,
+                          builder: (context, _) => TextField(
+                            controller: _name,
+                            maxLength: ViewerProfiles.longestName,
+                            textInputAction: TextInputAction.done,
+                            textCapitalization: TextCapitalization.words,
+                            autofillHints: const [AutofillHints.givenName],
+                            textDirection: _name.text.isEmpty
+                                ? null
+                                : textDirectionOf(_name.text),
+                            style: TextStyle(color: on, fontSize: 18),
+                            cursorColor: AppColorScheme.accent,
+                            decoration: InputDecoration(
+                              hintText: l10n.name,
+                              counterText: '',
+                              filled: true,
+                              fillColor: on.withValues(alpha: 0.09),
+                              contentPadding: const EdgeInsets.symmetric(
+                                horizontal: 22,
+                                vertical: 16,
                               ),
-                              borderSide: BorderSide.none,
-                            ),
-                            focusedBorder: OutlineInputBorder(
-                              borderRadius: const BorderRadius.all(
-                                Radius.circular(999),
+                              border: const OutlineInputBorder(
+                                borderRadius: BorderRadius.all(
+                                  Radius.circular(999),
+                                ),
+                                borderSide: BorderSide.none,
                               ),
-                              borderSide: BorderSide(
-                                color: AppColorScheme.accent,
-                                width: 1.5,
+                              focusedBorder: OutlineInputBorder(
+                                borderRadius: const BorderRadius.all(
+                                  Radius.circular(999),
+                                ),
+                                borderSide: BorderSide(
+                                  color: AppColorScheme.accent,
+                                  width: 1.5,
+                                ),
                               ),
                             ),
                           ),
                         ),
-                      ),
                       const SizedBox(height: 34),
                       Text(l10n.viewerAvatarTitle, style: heading),
                       const SizedBox(height: 6),
@@ -327,28 +341,33 @@ class _Face extends StatelessWidget {
     label: label,
     excludeSemantics: true,
     onTap: onTap,
-    child: GestureDetector(
-      key: ValueKey('avatar-$id'),
-      onTap: onTap,
-      child: AnimatedScale(
-        scale: chosen ? 1.08 : 1,
-        duration: const Duration(milliseconds: 260),
-        curve: Curves.easeOutBack,
-        child: AnimatedContainer(
-          duration: const Duration(milliseconds: 200),
-          padding: EdgeInsets.all(chosen ? 3 : 0),
-          decoration: BoxDecoration(
-            shape: BoxShape.circle,
-            border: Border.all(
-              color: chosen ? AppColorScheme.accent : const Color(0x00000000),
-              width: 3,
-              strokeAlign: BorderSide.strokeAlignOutside,
-            ),
-          ),
-          child: AnimatedOpacity(
-            opacity: dimmed ? 0.55 : 1,
+    child: AmberTvRing(
+      child: InkResponse(
+        key: ValueKey('avatar-$id'),
+        onTap: onTap,
+        focusColor: Colors.transparent,
+        highlightColor: Colors.transparent,
+        splashColor: Colors.transparent,
+        child: AnimatedScale(
+          scale: chosen ? 1.08 : 1,
+          duration: const Duration(milliseconds: 260),
+          curve: Curves.easeOutBack,
+          child: AnimatedContainer(
             duration: const Duration(milliseconds: 200),
-            child: ClipOval(child: AmberAvatarFace(id: id)),
+            padding: EdgeInsets.all(chosen ? 3 : 0),
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              border: Border.all(
+                color: chosen ? AppColorScheme.accent : const Color(0x00000000),
+                width: 3,
+                strokeAlign: BorderSide.strokeAlignOutside,
+              ),
+            ),
+            child: AnimatedOpacity(
+              opacity: dimmed ? 0.55 : 1,
+              duration: const Duration(milliseconds: 200),
+              child: ClipOval(child: AmberAvatarFace(id: id)),
+            ),
           ),
         ),
       ),

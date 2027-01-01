@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get_it/get_it.dart';
 import 'package:moonfin_design/moonfin_design.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../../data/models/aggregated_item.dart';
 import '../../../data/models/calendar_entry.dart';
@@ -15,12 +16,14 @@ import '../../../l10n/app_localizations.dart';
 import '../../../preference/preference_constants.dart';
 import '../../../preference/user_preferences.dart';
 import '../../../util/calendar_days.dart';
+import '../../../util/countdown_clock.dart';
 import '../../../util/date_format_util.dart';
 import '../../../util/episode_labels.dart';
 import '../../../util/platform_detection.dart';
 import '../adaptive/adaptive_glass.dart';
 import '../anime_marker_badge.dart';
 import '../settings/settings_preview_scope.dart';
+import 'amber_next_up_card.dart';
 
 class NextUpOverlay extends StatefulWidget {
   final AggregatedItem? nextItem;
@@ -211,11 +214,7 @@ class _NextUpOverlayState extends State<NextUpOverlay>
               final remainingMs =
                   widget.timeoutMs * (1.0 - _countdownController.value);
               final remainingSeconds = (remainingMs / 1000).ceil();
-              final int minutes = remainingSeconds ~/ 60;
-              final int secs = remainingSeconds % 60;
-              final timerText = remainingSeconds >= 60
-                  ? '$minutes:${secs.toString().padLeft(2, '0')}'
-                  : ':${secs.toString().padLeft(2, '0')}';
+              final timerText = countdownClock(remainingSeconds);
               return Text(
                 l10n.endsIn(timerText),
                 style: TextStyle(
@@ -311,6 +310,46 @@ class _NextUpOverlayState extends State<NextUpOverlay>
     final closeFocusNode = hasPrimary
         ? widget.dismissFocusNode
         : widget.focusNode;
+
+    if (AppScope.current.ownInterface) {
+      return _placed(
+        AmberNextUpCard(
+          title: item?.name ?? widget.airDateTitle ?? '',
+          note: airDate != null
+              ? '$epInfo · ${episodeAirsText(context, l10n, airDate)}'
+              : item!.episodeLine(l10n),
+          imageUrl: hasThumb ? widget.imageUrl : null,
+          marks: item == null
+              ? null
+              : AnimeMarkerBadge(
+                  seriesId: item.seriesId,
+                  episodeId: item.id,
+                  scale: 0.8,
+                  padding: const EdgeInsets.only(top: 6),
+                ),
+          label: !hasPrimary
+              ? null
+              : item != null
+              ? l10n.playNext
+              : _reminderSet
+              ? l10n.calendarReminderSet
+              : l10n.calendarRemindMe,
+          icon: item != null
+              ? Icons.play_arrow_rounded
+              : _reminderSet
+              ? Icons.notifications_active_rounded
+              : Icons.notifications_none_rounded,
+          onAction: primaryAction,
+          onClose: widget.onDismiss,
+          actionFocus: widget.focusNode,
+          closeFocus: closeFocusNode,
+          countdown: _countdownController,
+          timeoutMs: widget.timeoutMs,
+          showsRing: showProgressBar && item != null,
+          showsTimer: showTimer,
+        ),
+      );
+    }
 
     final cardRadius = AppColorScheme.isPixel ? 0.0 : 18.0;
     final cardBorder = ThemeRegistry.active.borders.cardBorder;
@@ -569,6 +608,10 @@ class _NextUpOverlayState extends State<NextUpOverlay>
       ),
     );
 
+    return _placed(card);
+  }
+
+  Widget _placed(Widget card) {
     // A landscape phone has no room above the bottom controls, so the card
     // sits centered on the right edge there.
     if (PlatformDetection.useMobileUi) {
