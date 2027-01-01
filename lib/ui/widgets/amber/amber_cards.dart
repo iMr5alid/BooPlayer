@@ -185,6 +185,17 @@ class AmberCardFocus extends InheritedWidget {
   bool updateShouldNotify(AmberCardFocus oldWidget) => lit != oldWidget.lit;
 }
 
+/// Leaves room for the ring of a card that grows under a remote.
+Widget _captionGap(BuildContext context) => SizedBox(
+  height: AmberCardFocus.of(context) == null ? 7 : amberTvCaptionGap,
+);
+
+const double amberTvCaptionGap = 15;
+
+Color _nameColor(BuildContext context) => AmberCardFocus.of(context) ?? false
+    ? AppColorScheme.accent
+    : AppColorScheme.onBackground;
+
 /// The picture every card is made of, with a hairline edge and the ink of a
 /// press over it. Under a remote it grows a little inside a gold ring.
 class _AmberCardArt extends StatefulWidget {
@@ -248,8 +259,7 @@ class _AmberCardArtState extends State<_AmberCardArt> {
                 child: DecoratedBox(
                   decoration: BoxDecoration(
                     borderRadius:
-                        radius +
-                        BorderRadius.circular(_ringGap + _ringWidth),
+                        radius + BorderRadius.circular(_ringGap + _ringWidth),
                     border: Border.all(
                       color: AppColorScheme.accent,
                       width: _ringWidth,
@@ -467,11 +477,14 @@ class AmberPosterCard extends StatelessWidget {
     final title = item.type == 'Episode'
         ? item.seriesName ?? item.name
         : item.name;
-    final facts = note ?? [
-      if (item.type == 'Episode') ?item.seasonEpisodeLabel(l10n),
-      if (item.type != 'Episode' && item.genres.isNotEmpty) item.genres.first,
-      if (item.productionYear != null) '${item.productionYear}',
-    ].join(' · ');
+    final facts =
+        note ??
+        [
+          if (item.type == 'Episode') ?item.seasonEpisodeLabel(l10n),
+          if (item.type != 'Episode' && item.genres.isNotEmpty)
+            item.genres.first,
+          if (item.productionYear != null) '${item.productionYear}',
+        ].join(' · ');
     final footNote = text.labelSmall?.copyWith(
       color: AppColors.white,
       fontWeight: FontWeight.w600,
@@ -490,9 +503,8 @@ class AmberPosterCard extends StatelessWidget {
             onOpened?.call();
             openAmberItem(context, item);
           },
-          onLongPress: () => unawaited(
-            showContextMenu(context, item, onChanged: onChanged),
-          ),
+          onLongPress: () =>
+              unawaited(showContextMenu(context, item, onChanged: onChanged)),
           overlays: [
             if (progress != null || watched) const _FootShade(),
             if (progress != null)
@@ -536,13 +548,13 @@ class AmberPosterCard extends StatelessWidget {
               ),
           ],
         ),
-        const SizedBox(height: 7),
+        _captionGap(context),
         BidiText(
           title,
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
           style: text.bodyMedium?.copyWith(
-            color: on,
+            color: _nameColor(context),
             fontWeight: FontWeight.w600,
             height: 1.3,
           ),
@@ -711,7 +723,7 @@ class AmberResumeCard extends StatelessWidget {
               ),
           ],
         ),
-        const SizedBox(height: 7),
+        _captionGap(context),
         BidiText(
           title,
           maxLines: 1,
@@ -898,13 +910,13 @@ class AmberWideCard extends StatelessWidget {
             ],
           ],
         ),
-        const SizedBox(height: 7),
+        _captionGap(context),
         BidiText(
           item.name,
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
           style: text.bodyMedium?.copyWith(
-            color: on,
+            color: _nameColor(context),
             fontWeight: FontWeight.w600,
             height: 1.3,
           ),

@@ -289,9 +289,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
   }
 
   void _open(Widget screen) => unawaited(
-    Navigator.of(
-      context,
-    ).push(MaterialPageRoute<void>(builder: (_) => screen)),
+    Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => screen)),
   );
 
   void _openTile(HomeTile tile) => _open(
@@ -410,19 +408,25 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
         });
       }
       final rows = _rows(server);
-      final hero = _own.hero ?? const [];
+      // Until it's known what people are watching its place is held, and the
+      // remote with it, or both would jump a moment later.
+      final waiting = _own.hero == null;
+      final hero = _own.hero ?? const <AggregatedItem>[];
       final l10n = AppLocalizations.of(context);
       return TvRowsPage(
         key: _page,
         rows: rows,
-        // Nothing takes the remote until it's known what the page starts
-        // with, or it would be pulled up from a row a moment later.
-        loading: _own.hero == null || source.isLoading,
+        loading: source.isLoading,
         backOpensMenu: true,
-        title: hero.isEmpty ? l10n.home : null,
+        title: hero.isEmpty && !waiting ? l10n.home : null,
         headFocus: _heroFocus,
         headHeight: MediaQuery.sizeOf(context).height - tvPx(316),
-        head: hero.isEmpty
+        head: waiting
+            ? _HeroWaiting(
+                focusNode: _heroFocus,
+                onDown: () => _page.currentState?.goToRows(),
+              )
+            : hero.isEmpty
             ? null
             : _TvHero(
                 items: hero,
@@ -457,6 +461,33 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
         ),
       );
     },
+  );
+}
+
+/// Holds the place of the titles at the top while they're looked up.
+class _HeroWaiting extends StatelessWidget {
+  final FocusNode focusNode;
+  final VoidCallback onDown;
+
+  const _HeroWaiting({required this.focusNode, required this.onDown});
+
+  @override
+  Widget build(BuildContext context) => Focus(
+    focusNode: focusNode,
+    onKeyEvent: dpadKeyHandler(
+      onDown: onDown,
+      onLeft: NavigationLayout.focusNavbar,
+      onUp: () {},
+    ),
+    child: Stack(
+      children: [
+        Positioned(
+          top: tvPx(50),
+          right: tvSide,
+          child: AppBrand(height: tvPx(58)),
+        ),
+      ],
+    ),
   );
 }
 
@@ -965,10 +996,8 @@ class _HeroButton extends StatelessWidget {
                 if (label != null)
                   Text(
                     label,
-                    style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                      color: ink,
-                      fontWeight: FontWeight.w700,
-                    ),
+                    style: Theme.of(context).textTheme.titleMedium
+                        ?.copyWith(color: ink, fontWeight: FontWeight.w700),
                   ),
               ],
             ),

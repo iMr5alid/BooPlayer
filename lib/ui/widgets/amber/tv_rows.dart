@@ -2,12 +2,15 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:get_it/get_it.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi;
 
 import '../../../data/models/aggregated_item.dart';
 import '../../../data/viewmodels/amber_home_view_model.dart';
 import '../../../l10n/app_localizations.dart';
+import '../../../preference/user_preferences.dart';
+import '../../../util/device_performance.dart';
 import '../../../util/tv_ui_scale.dart';
 import '../../navigation/route_lifecycle_observer.dart';
 import '../bidi_text.dart';
@@ -115,7 +118,9 @@ class TvRow {
 
   /// What a card's two lines take under its picture.
   static double captionOf(BuildContext context) =>
-      MediaQuery.textScalerOf(context).scale(AmberPosterCard.captionHeight) + 4;
+      MediaQuery.textScalerOf(context).scale(AmberPosterCard.captionHeight) +
+      amberTvCaptionGap -
+      3;
 }
 
 /// The room the icon column takes on the left of every page.
@@ -223,6 +228,9 @@ class TvRowsPageState extends State<TvRowsPage> {
       _at = 0;
     }
     if (_at < 0) _onHead.value = _hasHead;
+    if (_hasHead != (oldWidget.head != null)) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _show(_at));
+    }
     final ids = {for (final row in widget.rows) row.id};
     _nodes.removeWhere((id, node) {
       if (ids.contains(id)) return false;
@@ -394,6 +402,7 @@ class TvRowsPageState extends State<TvRowsPage> {
             valueListenable: _art,
             builder: (context, art, _) => AmberAmbient(imageUrl: art),
           ),
+          ColoredBox(color: AppColorScheme.background.withValues(alpha: 0.42)),
           if (widget.headArt case final art?)
             ValueListenableBuilder(
               valueListenable: _onHead,
@@ -418,31 +427,51 @@ class TvRowsPageState extends State<TvRowsPage> {
                           )
                         : widget.empty,
                   )
-                : ListView.builder(
-                    controller: _scroll,
-                    physics: const ClampingScrollPhysics(),
-                    // The row over and under the remote is always there to
-                    // take it.
-                    scrollCacheExtent: ScrollCacheExtent.pixels(
-                      size.height * 0.8,
+                : _softEdge(
+                    ListView.builder(
+                      controller: _scroll,
+                      physics: const ClampingScrollPhysics(),
+                      // The row over and under the remote is always there to
+                      // take it.
+                      scrollCacheExtent: ScrollCacheExtent.pixels(
+                        size.height * 0.8,
+                      ),
+                      itemCount: widget.rows.length + 2,
+                      itemExtentBuilder: (index, _) => index == 0
+                          ? _topRoom
+                          : index > widget.rows.length
+                          ? tvPx(60)
+                          : _extentOf(widget.rows[index - 1]),
+                      itemBuilder: (context, index) {
+                        if (index == 0) return widget.head ?? _title(context);
+                        if (index > widget.rows.length) return const SizedBox();
+                        return _row(context, widget.rows[index - 1], index - 1);
+                      },
                     ),
-                    itemCount: widget.rows.length + 2,
-                    itemExtentBuilder: (index, _) => index == 0
-                        ? _topRoom
-                        : index > widget.rows.length
-                        ? tvPx(60)
-                        : _extentOf(widget.rows[index - 1]),
-                    itemBuilder: (context, index) {
-                      if (index == 0) return widget.head ?? _title(context);
-                      if (index > widget.rows.length) return const SizedBox();
-                      return _row(context, widget.rows[index - 1], index - 1);
-                    },
                   ),
           ),
         ],
       ),
     );
   }
+
+  late final bool _soft =
+      !GetIt.instance.isRegistered<UserPreferences>() ||
+      GetIt.instance<UserPreferences>().resolveDevicePerformanceTier() !=
+          DevicePerformanceTier.reduced;
+
+  /// The rows go out under the icons rather than being cut off beside them. A
+  /// weak device gets the plain edge.
+  Widget _softEdge(Widget rows) => !_soft
+      ? rows
+      : ShaderMask(
+          blendMode: BlendMode.dstIn,
+          shaderCallback: (bounds) => LinearGradient(
+            colors: const [Color(0x00FFFFFF), Color(0xFFFFFFFF)],
+            stops: [0, tvPx(64) / math.max(1, bounds.width)],
+          ).createShader(bounds),
+          child: rows,
+        );
 
   Widget _title(BuildContext context) => Align(
     alignment: AlignmentDirectional.bottomStart,
