@@ -150,6 +150,7 @@ import '../../widgets/focus/context_menu_sheet.dart';
 import '../../widgets/live_tv/incomplete_recording.dart';
 import '../../widgets/live_tv/shared_recording_warning.dart';
 import '../../../data/services/recording_owners_service.dart';
+import '../../../data/utils/quality_marks.dart';
 import '../../widgets/focus/dpad_list_tile.dart';
 import '../../widgets/focus/focusable_button.dart';
 import '../../widgets/focus/menu_action_row.dart';
@@ -186,6 +187,8 @@ import '../../../util/wheel_scroll_controller.dart';
 import 'detail_hold.dart';
 import 'detail_layout_metrics.dart';
 import 'play_item_on_screen.dart';
+
+export '../../../data/utils/quality_marks.dart' show resolutionFromStreams;
 
 part 'item_detail/classic_detail_content.dart';
 part 'item_detail/classic_header.dart';

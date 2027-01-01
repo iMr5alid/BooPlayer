@@ -118,6 +118,18 @@ void main() {
     expect(fields, contains('Artists'));
   });
 
+  test(
+    "what's being watched asks for its quality in this app's look",
+    () async {
+      Future<String> fields() =>
+          fieldsAskedFor((rows) => rows.loadResume('server-1'), resume: true);
+      expect(await fields(), isNot(contains('MediaStreams')));
+      AppScope.current = const AppScope.embyPlayer();
+      addTearDown(() => AppScope.current = const AppScope.everything());
+      expect(await fields(), contains('MediaStreams'));
+    },
+  );
+
   test('a resume row for video leaves the artist fields off', () async {
     final fields = await fieldsAskedFor(
       (rows) => rows.loadResume('srv1'),

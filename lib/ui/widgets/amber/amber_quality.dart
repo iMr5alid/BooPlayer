@@ -1,42 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
-import '../../../data/utils/video_range_label.dart';
+export '../../../data/utils/quality_marks.dart' show amberQualityOf;
 
-/// How good a file is, as the marks it's known by: the size of the picture,
-/// its range and its sound. Plain stereo and a plain range go unsaid.
-List<String> amberQualityOf({
-  required String? resolution,
-  Map<String, dynamic>? video,
-  Map<String, dynamic>? audio,
-}) {
-  final range = video == null ? 'SDR' : videoRangeLabel(video);
-  final size = switch (resolution) {
-    '1080p' => 'FHD',
-    '720p' => 'HD',
-    _ => resolution,
-  };
-  return [?size, if (range != 'SDR') range, ?_soundOf(audio)];
-}
-
-String? _soundOf(Map<String, dynamic>? stream) {
-  if (stream == null) return null;
-  final named = [
-    stream['Profile'],
-    stream['DisplayTitle'],
-    stream['Title'],
-  ].join(' ').toLowerCase();
-  if (named.contains('atmos')) return 'Dolby Atmos';
-  if (named.contains('dts:x') || named.contains('dts-x')) return 'DTS:X';
-  final channels = (stream['Channels'] as num?)?.toInt() ?? 0;
-  return channels >= 8
-      ? '7.1'
-      : channels >= 6
-      ? '5.1'
-      : null;
-}
-
-/// The marks of [amberQualityOf] drawn the way a player's box or a TV shows
+/// The marks of `amberQualityOf` drawn the way a player's box or a TV shows
 /// them, to be read at a glance. There is nothing to press.
 class AmberQuality extends StatelessWidget {
   final List<String> marks;
@@ -121,10 +88,7 @@ class _Dolby extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       spacing: 6,
       children: [
-        CustomPaint(
-          size: const Size(24, 16.9),
-          painter: _FacingDs(_ink),
-        ),
+        CustomPaint(size: const Size(24, 16.9), painter: _FacingDs(_ink)),
         Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,

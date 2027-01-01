@@ -7,6 +7,7 @@ import 'package:server_core/server_core.dart' show ImageApi, PictureChoice;
 
 import '../../../booplayer/artwork_choices.dart';
 import '../../../data/models/aggregated_item.dart';
+import '../../../data/utils/quality_marks.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../util/item_watch_state.dart';
 import '../../navigation/destinations.dart';
@@ -15,6 +16,7 @@ import '../focus/context_menu_sheet.dart';
 import '../logo_view.dart';
 import '../merged_copy_picker.dart';
 import '../offline_aware_image.dart';
+import 'amber_quality.dart';
 
 /// What was picked for [item], or for its show when it's an episode.
 String? _picked(AggregatedItem item, String kind, int width) {
@@ -363,6 +365,43 @@ class _FootShade extends StatelessWidget {
   );
 }
 
+/// What a title is in, on the top corner of its card: 4K, FHD, Dolby Vision.
+/// One film can be there twice, from two libraries, and this tells them apart.
+class _CardQuality extends StatelessWidget {
+  final AggregatedItem item;
+  final double inset;
+
+  const _CardQuality(this.item, {required this.inset});
+
+  @override
+  Widget build(BuildContext context) {
+    final marks = switch (item.rawData[cardQualityKey]) {
+      final List marks => marks.whereType<String>().toList(),
+      _ => const <String>[],
+    };
+    if (marks.isEmpty) return const SizedBox.shrink();
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.center,
+          colors: [
+            AppColors.black.withValues(alpha: 0.6),
+            AppColors.black.withValues(alpha: 0),
+          ],
+        ),
+      ),
+      child: Align(
+        alignment: AlignmentDirectional.topStart,
+        child: Padding(
+          padding: EdgeInsets.all(inset),
+          child: AmberQuality(marks: marks, centered: false),
+        ),
+      ),
+    );
+  }
+}
+
 /// Prints a picture in one gold, so the categories stand as one set whatever
 /// film is on them.
 class _GoldPrint extends StatelessWidget {
@@ -708,6 +747,7 @@ class AmberResumeCard extends StatelessWidget {
           ),
           overlays: [
             const _FootShade(alpha: 0.75),
+            _CardQuality(item, inset: 11),
             if (logo != null)
               PositionedDirectional(
                 start: 14,
@@ -796,6 +836,7 @@ class AmberTvResumeCard extends StatelessWidget {
       onLongPress: null,
       overlays: [
         const _FootShade(),
+        _CardQuality(item, inset: 9),
         if (left != null && left > Duration.zero)
           PositionedDirectional(
             top: 7,

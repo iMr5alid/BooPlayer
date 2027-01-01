@@ -24,6 +24,7 @@ import '../utils/genre_browse_utils.dart';
 import '../utils/next_up_cutoff.dart';
 import '../utils/next_up_enrichment.dart';
 import '../utils/playlist_utils.dart';
+import '../utils/quality_marks.dart';
 import '../utils/studio_row_page.dart';
 import 'package:flutter/foundation.dart';
 import '../repositories/seerr_repository.dart';
@@ -91,6 +92,11 @@ class RowDataSource {
       'Type,UserData,RunTimeTicks,ProductionYear,ImageTags,BackdropImageTags,'
       'ParentBackdropItemId,ParentBackdropImageTags,SeriesId';
 
+  /// What's being watched shows its quality on the card, since one title can be
+  /// there twice, from two libraries.
+  static String get _watchingFields =>
+      AppScope.current.ownInterface ? '$_fields,MediaStreams' : _fields;
+
   /// An album or track card names its artist under the title. An artist card
   /// has the name as its title, so those rows read neither of these.
   static const _musicFields = '$_fields,Artists,AlbumArtist';
@@ -108,6 +114,7 @@ class RowDataSource {
       _minimalFields,
       _musicFields,
       _musicFallbackFields,
+      _watchingFields,
     ].join('|');
     // FNV-1a, since Dart's String.hashCode makes no promise of being the same
     // on another platform or VM, and a token that drifted would throw the
@@ -2213,12 +2220,12 @@ class RowDataSource {
             mediaTypes: mediaTypes,
             startIndex: startIndex,
             limit: limit,
-            fields: isMusic ? _musicFields : _fields,
+            fields: isMusic ? _musicFields : _watchingFields,
             enableImageTypes: _imageTypes,
             imageTypeLimit: _imageTypeLimit,
           )
           .timeout(const Duration(seconds: 8));
-      return response;
+      return withCardQuality(response);
     } on TimeoutException {
       final response = await _client.itemsApi
           .getResumeItems(
@@ -2261,14 +2268,14 @@ class RowDataSource {
             parentId: parentId,
             startIndex: startIndex,
             limit: limit,
-            fields: _fields,
+            fields: _watchingFields,
             enableImageTypes: _imageTypes,
             imageTypeLimit: _imageTypeLimit,
             enableResumable: enableResumable,
             nextUpDateCutoff: nextUpDateCutoff,
           )
           .timeout(const Duration(seconds: 8));
-      return response;
+      return withCardQuality(response);
     } on TimeoutException {
       final response = await _client.itemsApi
           .getNextUp(
@@ -2312,12 +2319,12 @@ class RowDataSource {
             includeItemTypes: includeItemTypes,
             mediaTypes: mediaTypes,
             limit: limit,
-            fields: _fields,
+            fields: _watchingFields,
             enableImageTypes: _imageTypes,
             imageTypeLimit: _imageTypeLimit,
           )
           .timeout(const Duration(seconds: 20));
-      return response;
+      return withCardQuality(response);
     } on TimeoutException {
       try {
         final response = await _client.itemsApi
@@ -2350,14 +2357,14 @@ class RowDataSource {
           .getNextUp(
             parentId: parentId,
             limit: limit,
-            fields: _fields,
+            fields: _watchingFields,
             enableImageTypes: _imageTypes,
             imageTypeLimit: _imageTypeLimit,
             enableResumable: enableResumable,
             nextUpDateCutoff: nextUpDateCutoff,
           )
           .timeout(const Duration(seconds: 20));
-      return response;
+      return withCardQuality(response);
     } on TimeoutException {
       try {
         final response = await _client.itemsApi

@@ -527,29 +527,6 @@ String detailEndsAt(
   );
 }
 
-String? resolutionFromStreams(List<Map<String, dynamic>> streams) {
-  final video = streams.where((s) => s['Type'] == 'Video').firstOrNull;
-  if (video == null) {
-    return null;
-  }
-  final width = video['Width'] as int?;
-  final height = video['Height'] as int?;
-  if (width == null || height == null || width <= 0 || height <= 0) {
-    return null;
-  }
-
-  final interlaced = video['IsInterlaced'] == true;
-  final suffix = interlaced ? 'i' : 'p';
-
-  if (width >= 7600 || height >= 4300) return '8K';
-  if (width >= 3800 || height >= 2000) return '4K';
-  if (width >= 2500 || height >= 1400) return '1440$suffix';
-  if (width >= 1800 || height >= 1000) return '1080$suffix';
-  if (width >= 1200 || height >= 700) return '720$suffix';
-  if (width >= 600 || height >= 400) return '480$suffix';
-  return 'SD';
-}
-
 /// The range badges for the video stream (`DV P8`, `HDR10+`, `SDR`), or none
 /// when there's no video stream or it carries no range at all.
 List<String> hdrBadgesFromStreams(List<Map<String, dynamic>> streams) {
