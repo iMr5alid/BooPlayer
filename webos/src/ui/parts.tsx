@@ -5,7 +5,7 @@ import { backdrop, logo, poster, wide } from "../emby/api";
 import type { Item, Person } from "../emby/types";
 import type { Tile } from "../library";
 import { marksOf } from "../quality";
-import { peopleOf, useTitle } from "../tmdb";
+import { askSoon, peopleOf, useAsking, useTitle } from "../tmdb";
 import { episodeLabel, genreName, length, rtl, t, titlesIn } from "../words";
 import { inLine } from "../language";
 import { unfold, useHold } from "./focus";
@@ -117,6 +117,11 @@ type CardProps = { item: Item; onReached?: (item: Item) => void; width?: number;
   opens?: boolean;
 };
 
+/** What a title is about, seen once it's in the app's language or is known not to be had in it. */
+export function Words({ of, className = "", children }: { of: Item | undefined; className?: string; children: ReactNode }) {
+  return <p className={`${className}${useAsking(of) ? " asking" : ""}`} dir="auto">{children}</p>;
+}
+
 /** A card that opens beside its poster on the first press. ui/focus.ts moves the others out of its way. */
 function useOpening(opens: boolean | undefined, open: () => void) {
   const [seen, setSeen] = useState(false);
@@ -138,14 +143,16 @@ function About({ item: given }: { item: Item }) {
     const file = given.Type === "Series" ? (await app.library.ask({ ParentId: given.Id, IncludeItemTypes: "Episode", Limit: 1, Fields: "MediaSources" }).catch(() => []))[0] : whole;
     return { whole, marks: marksOf(file?.MediaSources?.[0]), cast: (whole.People ?? []).filter(one => one.Type === "Actor").slice(0, 4).map(one => names.get(one.Name.toLowerCase()) ?? one.Name) };
   }, [app, given.Id]);
+  // Names that are all in English read from the left in either language.
+  const cast = more?.cast ?? [], arabic = rtl && cast.some(one => /[\u0600-\u06FF]/.test(one));
   return (
     <div className="about-it">
       <Img src={backdrop(app.emby, item, 1280)} className="behind" />
       <div className="telling-it">
         {sign ? <Sign src={sign}>{name}</Sign> : name}
         <span className="line"><Rating value={item.CommunityRating} /><span>{inLine(item.ProductionYear, item.Type === "Series" ? t.series : length(item.RunTimeTicks ?? more?.whole.RunTimeTicks), genreName(item.Genres?.[0]))}</span><Marks marks={more?.marks} /></span>
-        <p dir="auto">{item.Overview || more?.whole.Overview || t.noAbout}</p>
-        <span className="cast">{more && more.cast.map(one => `\u2068${one}\u2069`).join(rtl ? "، " : ", ")}</span>
+        <Words of={given}>{item.Overview || more?.whole.Overview || t.noAbout}</Words>
+        <span className="cast" dir={arabic ? "rtl" : "ltr"}>{cast.map(one => `\u2068${one}\u2069`).join(arabic ? "، " : ", ")}</span>
         <span className="again">{t.pressAgain}</span>
       </div>
     </div>
@@ -173,7 +180,7 @@ export const PosterCard = memo(function PosterCard({ item: given, onReached, wid
   );
   // A large number before the poster, standing on the same line.
   return (
-    <Card className={`poster${numbered ? ` numbered${(rank ?? 0) > 9 ? " two" : ""}` : ""}${opening.kind}`} first={first} width={width} label={title} onPress={opening.press} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
+    <Card className={`poster${numbered ? ` numbered${(rank ?? 0) > 9 ? " two" : ""}` : ""}${opening.kind}`} first={first} width={width} label={title} onPress={opening.press} onHold={() => app.menu(given)} onReached={() => { if (opens) askSoon(given); onReached?.(given); }}>
       {numbered ? <><i className="number">{rank}</i><div className="side">{card}</div></> : opens ? <div className="face">{card}</div> : card}
       {opening.seen && <About item={given} />}
     </Card>
@@ -207,7 +214,7 @@ export const WatchingCard = memo(function WatchingCard({ item: given, onReached,
 export const WideCard = memo(function WideCard({ item: given, onReached, width = 376, note, big, first, opens }: CardProps & { big?: boolean }) {
   const app = useApp(), item = useTitle(given), opening = useOpening(opens, () => openItem(app, given)), back = backdrop(app.emby, item, big ? 1280 : 640), sign = back ? logo(app.emby, item, big ? 500 : 320) : null;
   return (
-    <Card className={`wide${big ? " big" : ""}${opening.kind}`} first={first} width={width} label={item.Name} onPress={opening.press} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
+    <Card className={`wide${big ? " big" : ""}${opening.kind}`} first={first} width={width} label={item.Name} onPress={opening.press} onHold={() => app.menu(given)} onReached={() => { if (opens) askSoon(given); onReached?.(given); }}>
       <div className="face">
         <Img src={back ?? poster(app.emby, item, 640)} className="art" />
         {sign && <div className="over"><i className="shade" /><Sign src={sign} /></div>}
@@ -237,7 +244,7 @@ export const LeadCard = memo(function LeadCard({ item: given, onReached, width =
         <div className="telling">
           {sign ? <Sign src={sign}>{name}</Sign> : name}
           <span className="line"><Rating value={item.CommunityRating} /><span>{kindAndYear(item)}</span></span>
-          {item.Overview && <p dir="auto">{item.Overview}</p>}
+          {item.Overview && <Words of={given}>{item.Overview}</Words>}
         </div>
       </div>
     </Card>

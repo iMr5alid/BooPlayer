@@ -163,7 +163,12 @@ function rearrange(node: HTMLElement, page: HTMLElement, quick: boolean, opening
   if (opening) { node.removeAttribute("data-closing"); node.setAttribute("data-open", ""); }
   for (const { track, anchor } of tracks) { places.delete(track); along(anchor, true); }
   down(node, true);
-  if (quick) return still();
+  const telling = opening ? node.closest("[data-track]") : null;
+  const aside = () => {
+    for (const one of Array.from(page.querySelectorAll("[data-telling]"))) if (one !== telling) one.removeAttribute("data-telling");
+    telling?.setAttribute("data-telling", "");
+  };
+  if (quick) { aside(); return still(); }
 
   const go: [HTMLElement, string][] = [];
   const tall = window.innerHeight;
@@ -189,7 +194,9 @@ function rearrange(node: HTMLElement, page: HTMLElement, quick: boolean, opening
   }
   for (const [one] of go) one.style.transition = "none";
   void page.offsetHeight;
-  for (const [one, to] of go) { one.style.transition = `transform ${GROW_MS}ms ${EASE}`; one.style.transform = to; }
+  // The cards beside one that opens step back while they move, so only once they can.
+  for (const [one, to] of go) { one.style.transition = `transform ${GROW_MS}ms ${EASE}, opacity ${GROW_MS}ms`; one.style.transform = to; }
+  aside();
   moving.push(...go.map(([one]) => one));
   settling = window.setTimeout(still, GROW_MS + 40);
 }

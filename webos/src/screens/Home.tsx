@@ -6,7 +6,7 @@ import { marksOf } from "../quality";
 import { setSaved, useRound } from "../store";
 import { useTitle } from "../tmdb";
 import { useStart } from "../ui/focus";
-import { Button, Empty, Img, Marks, PosterCard, Rating, Row, Spinner, TileCard, WatchingCard, WideCard } from "../ui/parts";
+import { Button, Empty, Img, Marks, PosterCard, Rating, Row, Spinner, TileCard, WatchingCard, WideCard, Words } from "../ui/parts";
 import { inLine } from "../language";
 import { becauseOf, genreName, length, t } from "../words";
 import { Page } from "./Page";
@@ -35,7 +35,7 @@ function Hero({ items, at, onTurn, still }: { items: Item[]; at: number; onTurn:
         <span>{inLine(item.ProductionYear, item.Type === "Series" ? t.series : length(item.RunTimeTicks), genreName(item.Genres?.[0]))}</span>
         {marks?.id === item.Id && <Marks marks={marks.marks} />}
       </p>
-      <p className="about" dir="auto">{item.Overview}</p>
+      <Words of={given} className="about">{item.Overview}</Words>
       <div className="buttons" data-row="">
         <Button main first icon="play-fill" onPress={() => app.play({ item: given })}>{t.play}</Button>
         <Button icon="info-duotone" onPress={() => app.open({ name: "title", id: given.Id, item: given })}>{t.details}</Button>

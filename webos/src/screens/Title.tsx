@@ -6,7 +6,7 @@ import { marksOf } from "../quality";
 import { patched, setSaved, setWatched, useRound, useSettings } from "../store";
 import { episodesOf, peopleOf, useTitle } from "../tmdb";
 import { useStart } from "../ui/focus";
-import { Button, Empty, EpisodeCard, Img, Marks, PersonCard, PosterCard, Rating, Row, share, Spinner } from "../ui/parts";
+import { Button, Empty, EpisodeCard, Img, Marks, PersonCard, PosterCard, Rating, Row, share, Spinner, Words } from "../ui/parts";
 import { choose } from "../ui/Sheet";
 import { inLine } from "../language";
 import { episodeLabel, genreName, length, seasonName, seasonsIn, shortEpisode, t } from "../words";
@@ -98,7 +98,7 @@ export function TitlePage({ id, known }: { id: string; known?: Item }) {
             <span>{inLine(item.ProductionYear, item.OfficialRating, item.Type === "Series" ? seasons.value?.length ? seasonsIn(seasons.value.filter(one => one.IndexNumber !== 0).length || 1) : t.series : length(item.RunTimeTicks), ...(item.Genres ?? []).slice(0, 2).map(genreName))}</span>
             <Marks marks={marksOf(source)} />
           </p>
-          <p className="about long" dir="auto">{own?.about || item.Overview}</p>
+          <Words of={full ?? known} className="about long">{own?.about || item.Overview}</Words>
           <div className="buttons" data-row="">
             <Button main first icon="play-fill" disabled={!playable} onPress={() => play()}>
               {part != null ? t.resume : t.play}{item.Type === "Series" && playable?.IndexNumber != null ? ` · ${shortEpisode(playable)}` : ""}

@@ -5,7 +5,7 @@
  *
  * Each title takes one question, asked once it's on a page and kept on the TV for a month.
  */
-import { useMemo, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { request } from "./emby/api";
 import type { Item } from "./emby/types";
 import { language as spoken } from "./language";
@@ -20,7 +20,7 @@ type Kind = "movie" | "tv";
 /** One title in one language. Empty where TMDB has nothing in it. */
 export type About = { name: string; about: string; poster: string; logo: string; at: number };
 
-const MONTH = 30 * 24 * 3600_000, MOST = 1500, TOGETHER = 5, REST = 5 * 60_000;
+const MONTH = 30 * 24 * 3600_000, MOST = 1500, TOGETHER = 5, REST = 5 * 60_000, PATIENCE = 1500;
 const ARABIC = /[\u0621-\u064A]/, LATIN = /[A-Za-z]/;
 const tongue = (language: Language) => language === "ar" ? "ar-SA" : "en-US";
 const inLanguage = (words: string | undefined, language: Language) => words && (language === "ar" ? ARABIC : LATIN).test(words) ? words.trim() : "";
@@ -91,7 +91,7 @@ async function look(key: string, language: Language): Promise<About> {
 
 type Question = { key: string; language: Language };
 let waiting: Question[] = [], failures = 0, restUntil = 0, telling = 0;
-const asking = new Set<string>();
+const asking = new Set<string>(), missed = new Set<string>();
 const nameOf = ({ key, language }: Question) => `${language}/${key}`;
 
 function want(question: Question) {
@@ -113,7 +113,9 @@ function next() {
       if (!telling) telling = window.setTimeout(() => { telling = 0; tell(); }, 200);
     }, error => {
       console.warn("[BooPlayer]", error);
+      missed.add(nameOf(question));
       if (++failures >= TOGETHER) { failures = 0; waiting = []; restUntil = Date.now() + REST; }
+      tell();
     }).finally(() => { asking.delete(nameOf(question)); next(); });
   }
 }
@@ -159,6 +161,25 @@ export function useTitle<T extends Item | undefined>(given: T, told = false): T 
   const change = useSyncExternalStore(subscribe, () => given && changeOf(given.Id));
   return useMemo(() => given && dressed(change ? { ...given, UserData: { ...given.UserData, ...change } } : given, { about, arabic }, show), [about, arabic, change, given, show]);
 }
+
+/**
+ * Whether what a title is about is still on its way, and what the server has isn't in the app's
+ * language, so one isn't seen turning into the other. Not for long: then the server's will do.
+ */
+export function useAsking(item: Item | undefined): boolean {
+  const key = hasTmdb && item && !inLanguage(item.Overview, spoken) ? keyOf(item) : null;
+  const open = useSyncExternalStore(subscribe, () => key != null && !shelf(spoken).has(key) && !missed.has(nameOf({ key, language: spoken })) && Date.now() >= restUntil);
+  const [late, setLate] = useState<string | null>(null);
+  useEffect(() => {
+    if (!open) return;
+    const timer = window.setTimeout(() => setLate(key), PATIENCE);
+    return () => window.clearTimeout(timer);
+  }, [key, open]);
+  return open && late !== key;
+}
+
+/** Asks what a title is about before it's to be read. */
+export const askSoon = (item: Item) => void aboutOf(item, spoken);
 
 /** The same, once, for what isn't drawn. */
 export const titled = <T extends Item>(item: T): T => dressed(patched(item), { arabic: arabicOf(item) }, arabicOf(item.show));
