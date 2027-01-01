@@ -66,6 +66,7 @@ import androidx.media3.datasource.HttpDataSource
 import androidx.media3.datasource.TransferListener
 import androidx.media3.decoder.av1.Dav1dLibrary
 import androidx.media3.decoder.av1.Libdav1dVideoRenderer
+import androidx.media3.decoder.DecoderInputBuffer
 import androidx.media3.decoder.ffmpeg.FfmpegLibrary
 import androidx.media3.exoplayer.ExoPlaybackException
 import androidx.media3.exoplayer.DefaultLoadControl
@@ -73,6 +74,7 @@ import androidx.media3.exoplayer.DecoderCounters
 import androidx.media3.exoplayer.DefaultRenderersFactory
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.exoplayer.DecoderReuseEvaluation
+import androidx.media3.exoplayer.FormatHolder
 import androidx.media3.exoplayer.analytics.AnalyticsListener
 import androidx.media3.exoplayer.analytics.PlaybackStatsListener
 import androidx.media3.exoplayer.upstream.DefaultAllocator
@@ -92,6 +94,7 @@ import androidx.media3.exoplayer.mediacodec.ForwardingMediaCodecAdapter
 import androidx.media3.exoplayer.mediacodec.MediaCodecAdapter
 import androidx.media3.exoplayer.mediacodec.MediaCodecInfo
 import androidx.media3.exoplayer.mediacodec.MediaCodecSelector
+import androidx.media3.exoplayer.mediacodec.MediaCodecUtil
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
 import androidx.media3.exoplayer.source.MediaSource
 import androidx.media3.exoplayer.source.MergingMediaSource
@@ -120,6 +123,7 @@ import io.github.peerless2012.ass.media.type.AssRenderType
 import java.io.File
 import java.nio.ByteBuffer
 import java.util.Locale
+import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicLong
 import java.util.concurrent.atomic.AtomicReference
 import kotlin.math.roundToInt
@@ -179,6 +183,8 @@ private class MoonfinRenderersFactory(
     private val passthroughPolicy: AudioPassthroughPolicy,
     private val stereoDownmixRequested: () -> Boolean,
     private val onPassthroughRecoveryNeeded: (String) -> Unit,
+    private val decodesForSpeed: (Format) -> Boolean,
+    private val onBitstreamTurnedDown: () -> Unit,
     private val onAudioOutputKind: (Boolean) -> Unit,
     private val iecOutputProvider: Iec61937AudioOutputProvider?,
     private val onPacedReleaseForAdapter: (() -> ((Long, Long) -> Unit))? = null,
@@ -337,7 +343,7 @@ private class MoonfinRenderersFactory(
         // a decode, the encoded format when bitstreaming. Bitstreams skip the
         // delay processor above, so the delay moves the clock for them instead.
         return BitstreamDelayAudioSink(
-            policed,
+            SpeedDecodeAudioSink(policed, decodesForSpeed, onBitstreamTurnedDown),
             delayUs = { audioDelayProcessor.bitstreamDelayUs() },
             onOutputKind = onAudioOutputKind,
         )
@@ -391,6 +397,38 @@ private class MoonfinVideoRenderer(
 
     override fun shouldInitCodec(codecInfo: MediaCodecInfo): Boolean =
         !isStartupCodecBlocked() && super.shouldInitCodec(codecInfo)
+
+    // A profile 8 picture can be decoded as plain HEVC too, where its HDR10+
+    // is worth having.
+    private var dolbyVisionDecoder = false
+    private var profile8 = false
+
+    override fun onCodecInitialized(
+        name: String,
+        configuration: MediaCodecAdapter.Configuration,
+        initializedTimestampMs: Long,
+        initializationDurationMs: Long,
+    ) {
+        dolbyVisionDecoder = configuration.codecInfo.codecMimeType
+            .equals(MimeTypes.VIDEO_DOLBY_VISION, ignoreCase = true)
+        profile8 = dolbyVisionProfile(configuration.format.codecs) == 8
+        super.onCodecInitialized(name, configuration, initializedTimestampMs, initializationDurationMs)
+    }
+
+    override fun onInputFormatChanged(formatHolder: FormatHolder): DecoderReuseEvaluation? =
+        super.onInputFormatChanged(formatHolder).also {
+            profile8 = dolbyVisionProfile(formatHolder.format?.codecs) == 8
+        }
+
+    override fun onQueueInputBuffer(buffer: DecoderInputBuffer) {
+        if (dolbyVisionDecoder && profile8 && !buffer.isEncrypted) buffer.data?.let(Hdr10PlusSei::strip)
+        super.onQueueInputBuffer(buffer)
+    }
+
+    override fun onCodecReleased(name: String) {
+        dolbyVisionDecoder = false
+        super.onCodecReleased(name)
+    }
 }
 
 @UnstableApi
@@ -1238,6 +1276,20 @@ class Media3VideoView(
     private var nextAudioRekickId = 0L
     private var audioRekickOperation: AudioRekickOperation? = null
     private var resumeWedgeCheck: Runnable? = null
+    private val frozenPicture = FrozenPictureWatch()
+    private var frozenPictureCheck: Runnable? = null
+
+    // Another speed than 1x is on, so the sound has to be decoded here. The
+    // sink reads it on the playback thread, and notes there when that kept a
+    // bitstream from going out.
+    @Volatile
+    private var decodeAudioForSpeed = false
+
+    @Volatile
+    private var bitstreamTurnedDownForSpeed = false
+    private var speedReopenedLate = false
+    private var chosenSpeed = 1f
+    private val decodesHere = ConcurrentHashMap<String, Boolean>()
     private var pausedWhileReady = false
     private var skipSilenceEnabled = false
     // The delay the user set. Positive shows subtitles later.
@@ -1369,6 +1421,101 @@ class Media3VideoView(
     private fun cancelResumeWedgeCheck() {
         resumeWedgeCheck?.let { mainHandler.removeCallbacks(it) }
         resumeWedgeCheck = null
+    }
+
+    /**
+     * Looks for a picture that stays frozen after a pause while the sound
+     * plays on, which only televisions are known for.
+     */
+    private fun watchForFrozenPicture() {
+        if (!isTelevision || role != "main" || currentMediaType == "audio" || currentIsLive) return
+        frozenPicture.onResumed()
+        if (frozenPictureCheck != null || !frozenPicture.watching) return
+        val check = object : Runnable {
+            override fun run() {
+                if (isDisposed || isPlayerReleased || currentUrl == null || !frozenPicture.watching) {
+                    frozenPictureCheck = null
+                    return
+                }
+                lookAtPicture()
+                mainHandler.postDelayed(this, FrozenPictureWatch.SAMPLE_MS)
+            }
+        }
+        frozenPictureCheck = check
+        mainHandler.postDelayed(check, FrozenPictureWatch.SAMPLE_MS)
+    }
+
+    private fun lookAtPicture() {
+        val counters = player.videoDecoderCounters ?: return
+        counters.ensureUpdated()
+        val positionMs = player.currentPosition.coerceAtLeast(0L)
+        val step = frozenPicture.sample(
+            nowMs = SystemClock.elapsedRealtime(),
+            playing = player.isPlaying,
+            positionMs = positionMs,
+            durationMs = player.duration.coerceAtLeast(0L),
+            frames = counters.renderedOutputBufferCount,
+            counters = counters,
+        ) ?: return
+        Media3Bridge.emitEvent(
+            mapOf(
+                "event" to "frozenPictureRecovery",
+                "positionMs" to positionMs,
+                "step" to step.name.lowercase(Locale.US),
+            ),
+        )
+        when (step) {
+            FrozenPictureWatch.Step.STEP_BACK ->
+                player.seekTo((positionMs - FrozenPictureWatch.STEP_BACK_MS).coerceAtLeast(0L))
+            FrozenPictureWatch.Step.REOPEN -> prepareCurrentSource(positionMs, playWhenReady = true)
+        }
+    }
+
+    private fun stopWatchingForFrozenPicture() {
+        frozenPictureCheck?.let { mainHandler.removeCallbacks(it) }
+        frozenPictureCheck = null
+        frozenPicture.beginSource()
+    }
+
+    private fun applySpeed(speed: Float) {
+        chosenSpeed = speed
+        val decode = SpeedAudioPolicy.needsDecodedAudio(speed)
+        if (decode != decodeAudioForSpeed) {
+            decodeAudioForSpeed = decode
+            speedReopenedLate = false
+            val mime = player.audioFormat?.sampleMimeType
+            val outputChanges = if (decode) {
+                audioOutputIsBitstream && mime != null && decodesHere(mime)
+            } else {
+                bitstreamTurnedDownForSpeed
+            }
+            if (player.currentMediaItem != null && !isPlayerReleased) {
+                // Tunneled sound can't change speed either.
+                applyTrackSelectorForCurrentSource()
+                if (outputChanges) reopenForSpeed()
+            }
+        }
+        player.playbackParameters = PlaybackParameters(speed)
+        emitState()
+    }
+
+    // A renderer keeps to the way it started a track, so the sound only moves
+    // between the receiver and this device when the film opens again.
+    private fun reopenForSpeed() {
+        if (isDisposed || isPlayerReleased || currentUrl == null ||
+            currentMediaType == "audio" || currentIsLive
+        ) return
+        bitstreamTurnedDownForSpeed = false
+        prepareCurrentSource(player.currentPosition.coerceAtLeast(0L), player.playWhenReady)
+    }
+
+    private fun decodesForSpeed(format: Format): Boolean =
+        currentMediaType != "audio" &&
+            SpeedAudioPolicy.shouldDecode(format, decodeAudioForSpeed, ::decodesHere)
+
+    private fun decodesHere(mime: String): Boolean = decodesHere.getOrPut(mime) {
+        runCatching { FfmpegLibrary.isAvailable() && FfmpegLibrary.supportsFormat(mime) }.getOrDefault(false) ||
+            runCatching { MediaCodecUtil.getDecoderInfos(mime, false, false).isNotEmpty() }.getOrDefault(false)
     }
 
     private fun performAudioRekick() {
@@ -1533,6 +1680,7 @@ class Media3VideoView(
                 } else if (pausedWhileReady) {
                     pausedWhileReady = false
                     scheduleResumeWedgeCheck()
+                    watchForFrozenPicture()
                 }
             }
             emitState()
@@ -1724,6 +1872,7 @@ class Media3VideoView(
         override fun onRenderedFirstFrame() {
             rateSession.sourceToken?.let(videoDecoderStartupFailure::onRenderedFirstFrame)
             damagedVideo.onRenderedFirstFrame()
+            frozenPicture.onRenderedFirstFrame()
             Media3Bridge.emitEvent(
                 mapOf(
                     "event" to "firstFrameRendered",
@@ -2103,6 +2252,7 @@ class Media3VideoView(
         cancelPendingRetime()
         cancelPendingAudioRekick()
         cancelResumeWedgeCheck()
+        stopWatchingForFrozenPicture()
         stopTicker()
         closeExternalAudioEffectSessionIfOpen()
         currentAudioSessionId = C.AUDIO_SESSION_ID_UNSET
@@ -3097,6 +3247,8 @@ class Media3VideoView(
             passthroughPolicy = passthroughPolicy,
             stereoDownmixRequested = ::effectiveStereoDownmix,
             onPassthroughRecoveryNeeded = ::recoverPassthroughSilence,
+            decodesForSpeed = ::decodesForSpeed,
+            onBitstreamTurnedDown = { bitstreamTurnedDownForSpeed = true },
             onAudioOutputKind = ::onAudioOutputKind,
             iecOutputProvider = iecOutputProvider,
             onPacedReleaseForAdapter = if (role == "main") {
@@ -3384,6 +3536,7 @@ class Media3VideoView(
         cancelPendingRetime()
         cancelPendingAudioRekick()
         cancelResumeWedgeCheck()
+        stopWatchingForFrozenPicture()
         closeExternalAudioEffectSessionIfOpen()
         currentAudioSessionId = C.AUDIO_SESSION_ID_UNSET
         restorePreferredDisplayMode()
@@ -3495,8 +3648,7 @@ class Media3VideoView(
                         is Map<*, *> -> (args["speed"] as? Number)?.toFloat() ?: 1f
                         else -> 1f
                     }
-                    player.playbackParameters = PlaybackParameters(speed)
-                    emitState()
+                    applySpeed(speed)
                     result.success(null)
                 }
 
@@ -3709,8 +3861,7 @@ class Media3VideoView(
                         is Map<*, *> -> (args["speed"] as? Number)?.toFloat() ?: 1f
                         else -> 1f
                     }
-                    player.playbackParameters = PlaybackParameters(speed)
-                    emitState()
+                    applySpeed(speed)
                 }
 
                 "setAudioDelay" -> {
@@ -3840,6 +3991,9 @@ class Media3VideoView(
         decoderReclaimRetriesForCurrentSource = 0
         damagedVideo.beginSource()
         cancelResumeWedgeCheck()
+        stopWatchingForFrozenPicture()
+        bitstreamTurnedDownForSpeed = false
+        speedReopenedLate = false
         pausedWhileReady = false
 
         detectedFrameRate = null
@@ -4554,6 +4708,8 @@ class Media3VideoView(
                 // the PCM delay breaks by trimming or padding. Keep tunneling
                 // off while either delay is in effect.
                 !audioDelayInEffect() &&
+                // Nor can tunneled sound change speed.
+                !decodeAudioForSpeed &&
                 // App-side IEC packing writes PCM-shaped bursts that must
                 // never get HW_AV_SYNC headers, so tunneling stays off while
                 // the IEC output mode is live (it returns after the session
@@ -5008,6 +5164,19 @@ class Media3VideoView(
 
     // Called by the sink on the playback thread when it is configured.
     private fun onAudioOutputKind(bitstream: Boolean) {
+        // The speed was chosen while the film was opening, after the sink had
+        // been asked.
+        if (bitstream && decodeAudioForSpeed) {
+            mainHandler.post {
+                val mime = if (isPlayerReleased) null else player.audioFormat?.sampleMimeType
+                if (decodeAudioForSpeed && !speedReopenedLate && mime != null && decodesHere(mime)) {
+                    speedReopenedLate = true
+                    reopenForSpeed()
+                    // The bitstream had put it back to 1x.
+                    player.playbackParameters = PlaybackParameters(chosenSpeed)
+                }
+            }
+        }
         if (audioOutputIsBitstream == bitstream) return
         audioOutputIsBitstream = bitstream
         mainHandler.post { if (!isDisposed) emitSyncDelayState() }
@@ -5871,7 +6040,7 @@ class Media3VideoView(
             val upstream = bufferAhead ?: film
             val uri = mediaItem.localConfiguration?.uri
             val factory = DefaultMediaSourceFactory(
-                uri?.let { StartupPrefetch.wrap(it, upstream) } ?: upstream,
+                SmallReadDataSource.Factory(uri?.let { StartupPrefetch.wrap(it, upstream) } ?: upstream),
                 CadenceObservingExtractorsFactory(bootVideoExtractorsFactory) { observations },
             ).setSubtitleParserFactory(assParserFactory)
             if (currentReopensOnConnectionLoss && uri != null) {
