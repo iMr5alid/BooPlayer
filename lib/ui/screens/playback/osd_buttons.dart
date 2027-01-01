@@ -124,13 +124,30 @@ List<String> visibleOsdButtonIds(UserPreferences prefs) {
     for (final button in osdButtonLayout.ordered(
       arranged
           ? OsdButton.values
-          : {OsdButton.subtitles, OsdButton.audio, ...OsdButton.values}.toList(),
+          : {
+              OsdButton.subtitles,
+              OsdButton.audio,
+              ...OsdButton.values,
+            }.toList(),
       (button) => button.id,
       prefs,
     ))
       if (button.isOffered && !hidden.contains(button.id)) button.id,
   ];
 }
+
+/// The buttons a TV keeps in sight in this app's own look, beside play and the
+/// seeks. The rest wait behind an arrow.
+const amberTvOsdMain = {OsdButton.subtitles, OsdButton.quality};
+
+/// How the TV's buttons stand until the user arranges them.
+final amberTvOsdOrder = {
+  ...amberTvOsdMain,
+  OsdButton.episodes,
+  OsdButton.audio,
+  OsdButton.speed,
+  ...OsdButton.values,
+}.toList();
 
 /// Whether the Playback queue button shows. Only a playlist's items carry a
 /// PlaylistItemId, and a queue sent by Play On is marked when it starts.
@@ -177,8 +194,11 @@ String zoomModeLabel(AppLocalizations l10n, ZoomMode mode) => switch (mode) {
 
 enum OsdTransportButton { previous, seekBack, playPause, seekForward, next }
 
-typedef OsdTransportBuilder =
-    Widget Function(OsdTransportButton button, double iconSize, double extent);
+typedef OsdTransportBuilder = Widget Function(
+  OsdTransportButton button,
+  double iconSize,
+  double extent,
+);
 
 /// The transport in the middle of the picture, with play centered and the
 /// seeks and skips spreading out from it.

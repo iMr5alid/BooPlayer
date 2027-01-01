@@ -237,7 +237,12 @@ enum PlayerControlId: String {
         case .goLive: return "dot.radiowaves.left.and.right"
         case .record: return "circle.fill"
         case .orientation: return "lock.rotation"
-        case .more: return "ellipsis"
+        case .more:
+            #if os(tvOS)
+            return "chevron.right"
+            #else
+            return "ellipsis"
+            #endif
         case .volume: return "speaker.wave.2.fill"
         case .fullscreen: return "arrow.up.backward.and.arrow.down.forward"
         case .floatOnTop: return "pin"
@@ -286,6 +291,15 @@ enum PlayerControlId: String {
     static func splitDock(
         _ ids: [PlayerControlId], live: Bool, capacity: Int
     ) -> (dock: [PlayerControlId], more: [PlayerControlId]) {
+        #if os(tvOS)
+        // A film is watched with few buttons over it. The rest are one press
+        // away.
+        if !live {
+            let main: [PlayerControlId] = [.subtitles, .quality]
+            let rest = ids.filter { !main.contains($0) }
+            return rest.isEmpty ? (ids, []) : (main.filter(ids.contains) + [.more], rest)
+        }
+        #endif
         guard ids.count > capacity else { return (ids, []) }
         let kept: [PlayerControlId] =
             live ? [.channels, .guide, .record, .subtitles, .audio] : [.subtitles, .audio]

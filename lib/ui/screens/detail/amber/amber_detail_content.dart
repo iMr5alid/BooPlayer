@@ -117,8 +117,8 @@ class _AmberDetailContentState extends State<AmberDetailContent>
   ValueChanged<Duration>? get pagePlayFromChapter => widget.onPlayFromChapter;
 
   @override
-  TextStyle? get sectionTitleStyle =>
-      Theme.of(context).textTheme.titleLarge?.copyWith(
+  TextStyle? get sectionTitleStyle => Theme.of(context).textTheme.titleLarge
+      ?.copyWith(
         color: AppColorScheme.onBackground,
         fontWeight: FontWeight.w700,
         fontSize: 20,
@@ -217,7 +217,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
               for (final part in parts)
                 Padding(
                   padding: EdgeInsets.fromLTRB(side, 28, side, 0),
-                  child: part.child,
+                  child: amberTv ? _followed(part.child) : part.child,
                 ),
             ],
           ),
@@ -232,6 +232,30 @@ class _AmberDetailContentState extends State<AmberDetailContent>
       child: body,
     );
   }
+
+  /// Brings a section up with its title as the remote comes to it. The rows
+  /// don't all move the page by themselves.
+  Widget _followed(Widget section) => Builder(
+    builder: (context) => Focus(
+      canRequestFocus: false,
+      skipTraversal: true,
+      onFocusChange: (focused) {
+        if (!focused) return;
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (!context.mounted) return;
+          unawaited(
+            Scrollable.ensureVisible(
+              context,
+              alignment: 0.1,
+              duration: const Duration(milliseconds: 260),
+              curve: Curves.easeOutCubic,
+            ),
+          );
+        });
+      },
+      child: section,
+    ),
+  );
 
   Widget _hero(
     AggregatedItem item,
@@ -450,9 +474,8 @@ class _AmberDetailContentState extends State<AmberDetailContent>
               // A remote has no use for a row that small.
               onRate: PlatformDetection.isTV
                   ? null
-                  : (stars) => unawaited(
-                      PersonalMarks.instance.setStars(item, stars),
-                    ),
+                  : (stars) =>
+                        unawaited(PersonalMarks.instance.setStars(item, stars)),
               label: l10n.rate,
             ),
           ),
@@ -763,9 +786,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
       out.add(
         titled(
           tracks.node,
-          amberTouch
-              ? l10n.audio
-              : l10n.settingsAudioAndSubtitlesSection,
+          amberTouch ? l10n.audio : l10n.settingsAudioAndSubtitlesSection,
           tracks.child,
         ),
       );

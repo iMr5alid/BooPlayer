@@ -48,6 +48,7 @@ import '../../../playback/aether_backend.dart';
 import '../../../playback/media_kit_player_backend.dart';
 import '../../../playback/mpv_letterbox_crop.dart';
 import '../../widgets/aether_video_view.dart';
+import '../../widgets/amber/amber_surface.dart' show amberTv;
 import '../../../playback/playback_lifecycle_handler.dart';
 import '../../../playback/playback_info_sections.dart';
 import '../../../playback/playback_network_stats.dart';
@@ -545,6 +546,13 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
   final _tvSecondaryLastFocus = FocusNode(
     debugLabel: 'video_player_tv_secondary_last',
   );
+  final _tvMoreFocus = FocusNode(debugLabel: 'video_player_tv_more');
+  final _tvMoreFirstFocus = FocusNode(
+    debugLabel: 'video_player_tv_more_first',
+  );
+
+  /// Whether the buttons behind the arrow are out. Only until the controls go.
+  bool _tvMoreOpen = false;
   bool _seekbarFocused = false;
   bool _isDesktopFullscreen = false;
   bool _isAlwaysOnTop = false;
@@ -1337,6 +1345,8 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     _tvSecondaryFocus.dispose();
     _tvTransportLastFocus.dispose();
     _tvSecondaryLastFocus.dispose();
+    _tvMoreFocus.dispose();
+    _tvMoreFirstFocus.dispose();
     if (!_isMinimizing) unawaited(_autoHdrSwitcher.restore());
     if (!_isMinimizing) TrackPicker.resetDelays();
     _themeMusicService.setExternalAudioActive(false);
@@ -3411,7 +3421,10 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
       return;
     }
     final wasVisible = _controlsVisible;
-    setState(() => _controlsVisible = true);
+    setState(() {
+      _controlsVisible = true;
+      if (!wasVisible) _tvMoreOpen = false;
+    });
     if (!wasVisible) {
       _prefetchTrickplayDirectional(_state.position, forward: true);
     }
@@ -6642,6 +6655,67 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     return wired;
   }
 
+  /// The few that matter while watching, then an arrow with the rest behind
+  /// it, so the picture isn't under a dozen buttons.
+  List<Widget> _amberTvButtons(
+    AppLocalizations l10n,
+    Map<OsdButton, Widget> byButton,
+    double extent,
+  ) {
+    final main = <Widget>[];
+    final rest = <Widget>[];
+    for (final button in osdButtonLayout.ordered(
+      amberTvOsdOrder,
+      (button) => button.id,
+      _prefs,
+    )) {
+      if (byButton[button] case final child?) {
+        (amberTvOsdMain.contains(button) ? main : rest).add(child);
+      }
+    }
+    void wire(List<Widget> buttons, int at, FocusNode node, {bool end = false}) {
+      if (at < 0 || at >= buttons.length) return;
+      if (buttons[at] case final _TvFocusButton button) {
+        buttons[at] = _withTvFocusNode(
+          button,
+          node,
+          onRightBoundary: end ? () {} : null,
+        );
+      }
+    }
+
+    wire(main, 0, _tvSecondaryFocus);
+    if (rest.length > 1) wire(rest, 0, _tvMoreFirstFocus);
+    wire(rest, rest.length - 1, _tvSecondaryLastFocus, end: true);
+    final open = _tvMoreOpen;
+    return [
+      ...main,
+      if (rest.isNotEmpty)
+        _controlButton(
+          open ? Icons.chevron_left_rounded : Icons.chevron_right_rounded,
+          tooltip: open ? l10n.less : l10n.more,
+          extent: extent,
+          size: 32,
+          focusNode: _tvMoreFocus,
+          onRightBoundary: open ? null : () {},
+          onPressed: _toggleTvMore,
+        ),
+      if (open) ...rest,
+    ];
+  }
+
+  void _toggleTvMore() {
+    setState(() => _tvMoreOpen = !_tvMoreOpen);
+    if (!_tvMoreOpen) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final first = _tvMoreFirstFocus.context != null
+          ? _tvMoreFirstFocus
+          : _tvSecondaryLastFocus;
+      if (first.context != null) first.requestFocus();
+    });
+  }
+
   _TvFocusButton _withTvFocusNode(
     _TvFocusButton button,
     FocusNode focusNode, {
@@ -6964,14 +7038,16 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
           );
         }
 
-        final secondaryButtons = _wireTvSecondaryEnds([
-          for (final button in osdButtonLayout.ordered(
-            OsdButton.values,
-            (button) => button.id,
-            _prefs,
-          ))
-            ?byButton[button],
-        ]);
+        final secondaryButtons = amberTv
+            ? _amberTvButtons(l10n, byButton, secondaryExtent)
+            : _wireTvSecondaryEnds([
+                for (final button in osdButtonLayout.ordered(
+                  OsdButton.values,
+                  (button) => button.id,
+                  _prefs,
+                ))
+                  ?byButton[button],
+              ]);
 
         final orderedSecondaryButtons = PlatformDetection.isTV
             ? List<Widget>.generate(
