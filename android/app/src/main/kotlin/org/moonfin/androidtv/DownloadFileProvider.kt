@@ -13,7 +13,7 @@ import java.io.File
  */
 class DownloadFileProvider : FileProvider() {
     companion object {
-        /** Null for a file outside shared storage, which stays private. */
+        /** Null for a file outside shared storage and the update folder, which stays private. */
         fun uriFor(context: Context, path: String): Uri? = try {
             getUriForFile(context, "${context.packageName}.downloads", File(path))
         } catch (_: IllegalArgumentException) {

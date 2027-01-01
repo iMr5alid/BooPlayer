@@ -912,6 +912,18 @@ class MainActivity : AudioServiceActivity(), GamepadsCompatibleActivity {
             }
         }
 
+        MethodChannel(
+            flutterEngine.dartExecutor.binaryMessenger,
+            AppUpdateInstaller.CHANNEL,
+        ).setMethodCallHandler { call, result ->
+            when (call.method) {
+                "install" -> result.success(
+                    AppUpdateInstaller.install(this, call.argument<String>("path").orEmpty()),
+                )
+                else -> result.notImplemented()
+            }
+        }
+
         // Shared with iOS: Dart drives the periodic auto-download check
         // through this channel; the worker answers on the same one.
         MethodChannel(

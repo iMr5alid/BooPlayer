@@ -21774,4 +21774,17 @@ class AppLocalizationsLt extends AppLocalizations {
   @override
   String get subtitleLookNoteRemote =>
       'Up and down picks, left and right changes it';
+
+  @override
+  String updateOfferTitle(String version) {
+    return 'New version $version';
+  }
+
+  @override
+  String get updateOfferBody =>
+      'You stay signed in, and your settings stay as they are.';
+
+  @override
+  String get updateOfferAllow =>
+      'If your device asks, allow BooPlayer to install apps, then press Update again.';
 }

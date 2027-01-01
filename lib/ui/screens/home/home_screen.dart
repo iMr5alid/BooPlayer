@@ -29,6 +29,7 @@ import '../../../data/repositories/seerr_repository.dart';
 import '../../../data/repositories/tmdb_repository.dart';
 import '../../../data/repositories/user_views_repository.dart';
 import '../../widgets/amber/amber_surface.dart';
+import '../../widgets/amber/update_offer.dart';
 import '../../widgets/seerr/seerr_shortcuts.dart';
 import '../../widgets/modern_row.dart';
 import '../../../data/services/theme_music_service.dart';
@@ -677,17 +678,21 @@ class _HomeShellState extends State<_HomeShell>
                     child: RouteListener(
                       listener: this,
                       child: amberTv
-                          ? AmberTvHome(
-                              key: _amberTvKey,
-                              source: _viewModel,
-                              prefs: _userPrefs,
+                          ? UpdateWatch(
+                              child: AmberTvHome(
+                                key: _amberTvKey,
+                                source: _viewModel,
+                                prefs: _userPrefs,
+                              ),
                             )
                           : touch
-                          ? AmberHome(
-                              key: _amberKey,
-                              source: _viewModel,
-                              prefs: _userPrefs,
-                              isScrolledToTop: _isScrolledToTopNotifier,
+                          ? UpdateWatch(
+                              child: AmberHome(
+                                key: _amberKey,
+                                source: _viewModel,
+                                prefs: _userPrefs,
+                                isScrolledToTop: _isScrolledToTopNotifier,
+                              ),
                             )
                           : HomeRowList(
                         key: _contentRowsKey,

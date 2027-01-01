@@ -160,12 +160,27 @@ class _AppVersionLine extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final version = l10n.appVersionFooter(
+      AppBeta.label(GetIt.instance<DeviceInfo>().appVersion),
+    );
+    if (GetIt.instance.isRegistered<AppUpdates>() &&
+        GetIt.instance<AppUpdates>().offered) {
+      return adaptiveListSection(
+        children: [
+          _TvSettingsListTile(
+            leading: const Icon(Icons.system_update_alt_rounded),
+            title: Text(version),
+            subtitle: Text(l10n.settingsCheckForUpdates),
+            onTap: () => unawaited(checkForAppUpdate(context)),
+          ),
+        ],
+      );
+    }
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 28),
       child: Text(
-        AppLocalizations.of(context).appVersionFooter(
-          AppBeta.label(GetIt.instance<DeviceInfo>().appVersion),
-        ),
+        version,
         textAlign: TextAlign.center,
         style: Theme.of(context).textTheme.bodyMedium?.copyWith(
           color: Theme.of(context).colorScheme.onSurfaceVariant,

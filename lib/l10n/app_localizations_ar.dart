@@ -21787,4 +21787,16 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get subtitleLookNoteRemote => 'فوق وتحت تختار، ويمين ويسار تغيّر';
+
+  @override
+  String updateOfferTitle(String version) {
+    return 'نسخة جديدة $version';
+  }
+
+  @override
+  String get updateOfferBody => 'تبقى داخل بحسابك، وإعداداتك ما تتغيّر.';
+
+  @override
+  String get updateOfferAllow =>
+      'إذا طلب منك الجهاز، اسمح لـ BooPlayer بتثبيت التطبيقات، ثم اضغط «تحديث» مرة ثانية.';
 }

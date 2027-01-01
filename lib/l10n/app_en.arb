@@ -22439,5 +22439,11 @@
     "subtitleLookNoteRemote": "Up and down picks, left and right changes it",
     "@subtitleLookNoteRemote": {
         "description": "Under the title of the subtitle look on a television"
-    }
+    },
+    "updateOfferTitle": "New version {version}",
+    "@updateOfferTitle": {"description": "Title of the message that a newer version of the app is there", "placeholders": {"version": {"type": "String"}}},
+    "updateOfferBody": "You stay signed in, and your settings stay as they are.",
+    "@updateOfferBody": {"description": "Under the title: updating changes nothing for the viewer"},
+    "updateOfferAllow": "If your device asks, allow BooPlayer to install apps, then press Update again.",
+    "@updateOfferAllow": {"description": "After the download, when Android's installer was opened"}
 }

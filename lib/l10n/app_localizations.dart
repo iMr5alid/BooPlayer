@@ -36862,6 +36862,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Up and down picks, left and right changes it'**
   String get subtitleLookNoteRemote;
+
+  /// Title of the message that a newer version of the app is there
+  ///
+  /// In en, this message translates to:
+  /// **'New version {version}'**
+  String updateOfferTitle(String version);
+
+  /// Under the title: updating changes nothing for the viewer
+  ///
+  /// In en, this message translates to:
+  /// **'You stay signed in, and your settings stay as they are.'**
+  String get updateOfferBody;
+
+  /// After the download, when Android's installer was opened
+  ///
+  /// In en, this message translates to:
+  /// **'If your device asks, allow BooPlayer to install apps, then press Update again.'**
+  String get updateOfferAllow;
 }
 
 class _AppLocalizationsDelegate

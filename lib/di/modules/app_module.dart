@@ -6,6 +6,7 @@ import 'package:jellyfin_preference/jellyfin_preference.dart';
 import 'package:playback_core/playback_core.dart';
 import 'package:server_core/server_core.dart';
 
+import '../../booplayer/app_update.dart';
 import '../../auth/models/user.dart';
 import '../../auth/repositories/session_repository.dart';
 import '../../auth/repositories/user_repository.dart';
@@ -175,6 +176,9 @@ void registerAppModule() {
   _getIt.registerLazySingleton(
     () =>
         AppUpdateService(_getIt<PreferenceStore>(), _getIt<UserPreferences>()),
+  );
+  _getIt.registerLazySingleton(
+    () => AppUpdates(store: _getIt<PreferenceStore>()),
   );
   _getIt.registerLazySingleton(
     () => ScreensaverController(

@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math' as math;
 import 'dart:ui' as ui;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
@@ -19,17 +20,24 @@ class GhostLaunch extends StatefulWidget {
   const GhostLaunch({super.key});
 
   static final _home = ValueNotifier(false);
-  static bool _seen = false;
+  static final _over = ValueNotifier(false);
+
+  /// Whether it has played, and the page under it can be seen.
+  static ValueListenable<bool> get over => _over;
 
   /// Called by the home page once it has something to show.
   static void homeIsReady() {
-    if (!_seen) _home.value = true;
+    if (!_over.value) _home.value = true;
   }
+
+  /// As if it had played.
+  @visibleForTesting
+  static void played() => _over.value = true;
 
   /// Lets it play again.
   @visibleForTesting
   static void forget() {
-    _seen = false;
+    _over.value = false;
     _home.value = false;
   }
 
@@ -58,7 +66,7 @@ class _GhostLaunchState extends State<GhostLaunch>
   Timer? _limit;
   Timer? _rest;
   bool _hurried = false;
-  bool _gone = GhostLaunch._seen;
+  bool _gone = GhostLaunch._over.value;
 
   @override
   void initState() {
@@ -134,7 +142,7 @@ class _GhostLaunchState extends State<GhostLaunch>
   }
 
   void _end() {
-    GhostLaunch._seen = true;
+    GhostLaunch._over.value = true;
     _stop();
     _clock.stop();
     setState(() {

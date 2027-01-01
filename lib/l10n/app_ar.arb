@@ -22977,5 +22977,8 @@
     "subtitleLookNoteRemote": "فوق وتحت تختار، ويمين ويسار تغيّر",
     "@subtitleLookNoteRemote": {
         "description": "Under the title of the subtitle look on a television"
-    }
+    },
+    "updateOfferTitle": "نسخة جديدة {version}",
+    "updateOfferBody": "تبقى داخل بحسابك، وإعداداتك ما تتغيّر.",
+    "updateOfferAllow": "إذا طلب منك الجهاز، اسمح لـ BooPlayer بتثبيت التطبيقات، ثم اضغط «تحديث» مرة ثانية."
 }
