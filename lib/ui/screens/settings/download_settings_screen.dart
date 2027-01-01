@@ -31,6 +31,7 @@ import '../../../util/tv_image_cache_stub.dart'
 import '../../../l10n/app_localizations.dart';
 import 'settings_app_bar.dart';
 import '../../widgets/adaptive/adaptive_dialog.dart';
+import '../../widgets/amber/amber_downloads.dart' show ltrRun;
 import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/adaptive/adaptive_list_section.dart';
 import '../../widgets/overlay_sheet.dart';
@@ -124,8 +125,10 @@ class DownloadSettingsScreen extends ConsumerWidget {
                       title: Text(l10n.reportDownloadsActivity),
                       subtitle: Text(l10n.reportDownloadsActivitySubtitle),
                       value: reportActivity,
-                      onChanged: (v) =>
-                          prefs.set(UserPreferences.reportDownloadsAsActivity, v),
+                      onChanged: (v) => prefs.set(
+                        UserPreferences.reportDownloadsAsActivity,
+                        v,
+                      ),
                     ),
                   if (amberTouch)
                     DpadSwitchListTile(
@@ -143,8 +146,11 @@ class DownloadSettingsScreen extends ConsumerWidget {
                     title: Text(l10n.settingsConcurrentDownloads),
                     subtitle: Text(l10n.settingsConcurrentDownloadsDescription),
                     trailing: Text('$concurrentCount'),
-                    onTap: () =>
-                        _pickConcurrentDownloads(context, prefs, concurrentCount),
+                    onTap: () => _pickConcurrentDownloads(
+                      context,
+                      prefs,
+                      concurrentCount,
+                    ),
                   ),
                 ],
               ),
@@ -210,7 +216,8 @@ class DownloadSettingsScreen extends ConsumerWidget {
                       save: (hours) async {
                         await prefs.setRemoveWatchedAfterHours(hours);
                         // A shorter delay applies to what is already watched.
-                        if (GetIt.instance.isRegistered<RemoveWatchedService>()) {
+                        if (GetIt.instance
+                            .isRegistered<RemoveWatchedService>()) {
                           await GetIt.instance<RemoveWatchedService>()
                               .runForSignedInServer();
                         }
@@ -227,7 +234,8 @@ class DownloadSettingsScreen extends ConsumerWidget {
                       onChanged: (v) => _toggleMediaStore(context, prefs, v),
                     ),
                   if (PlatformDetection.useDesktopUi ||
-                      (PlatformDetection.isAndroid && customPath != 'mediastore'))
+                      (PlatformDetection.isAndroid &&
+                          customPath != 'mediastore'))
                     DpadListTile(
                       useSettingsIconShell: true,
                       leading: const Icon(Icons.folder_special),
@@ -302,10 +310,13 @@ class DownloadSettingsScreen extends ConsumerWidget {
       options: [
         for (final q in values)
           DpadRadioListTile<String>(
-            autofocus:
-                q.name == current || (!hasCurrent && q == values.first),
+            autofocus: q.name == current || (!hasCurrent && q == values.first),
             title: Text(q.label(AppLocalizations.of(context))),
-            subtitle: Text(q.estimatedSizePerHour),
+            subtitle: Text(
+              q.isTranscoded
+                  ? ltrRun(q.estimatedSizePerHour)
+                  : AppLocalizations.of(context).originalFileNoReencoding,
+            ),
             value: q.name,
           ),
       ],
@@ -365,8 +376,7 @@ class DownloadSettingsScreen extends ConsumerWidget {
       options: [
         for (final mb in values)
           DpadRadioListTile<int>(
-            autofocus:
-                mb == current || (!values.contains(current) && mb == 0),
+            autofocus: mb == current || (!values.contains(current) && mb == 0),
             title: Text(_imageCacheLimitLabel(l10n, mb)),
             value: mb,
           ),
@@ -439,9 +449,8 @@ class DownloadSettingsScreen extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     await clearImageDiskCache();
     if (!context.mounted) return;
-    ScaffoldMessenger.of(
-      context,
-    ).showSnackBar(SnackBar(content: Text(l10n.imageCacheCleared)));
+    ScaffoldMessenger.of(context)
+        .showSnackBar(SnackBar(content: Text(l10n.imageCacheCleared)));
   }
 
   Future<void> _pickFolder(BuildContext context, UserPreferences prefs) async {
@@ -471,9 +480,8 @@ class DownloadSettingsScreen extends ConsumerWidget {
     // outside the security scope. Other desktops probe the raw path.
     if (bookmark == null && !await storage.canWriteTo(result)) {
       if (context.mounted) {
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(SnackBar(content: Text(l10n.cannotWriteToFolder)));
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(l10n.cannotWriteToFolder)));
       }
       return;
     }
@@ -548,9 +556,8 @@ class DownloadSettingsScreen extends ConsumerWidget {
 
     if (choice.isNotEmpty && !await storage.canWriteTo(choice)) {
       if (context.mounted) {
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(SnackBar(content: Text(l10n.cannotWriteToFolder)));
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(l10n.cannotWriteToFolder)));
       }
       return;
     }
@@ -651,9 +658,8 @@ class DownloadSettingsScreen extends ConsumerWidget {
       final status = await Permission.storage.request();
       if (!status.isGranted) {
         if (context.mounted) {
-          ScaffoldMessenger.of(
-            context,
-          ).showSnackBar(SnackBar(content: Text(l10n.cannotWriteToFolder)));
+          ScaffoldMessenger.of(context)
+              .showSnackBar(SnackBar(content: Text(l10n.cannotWriteToFolder)));
         }
         return;
       }

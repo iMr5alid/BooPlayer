@@ -74,13 +74,15 @@ class ArabicArt {
   int _failures = 0;
   Timer? _telling;
   Timer? _saving;
+  bool _writing = false;
 
   @visibleForTesting
   bool get busy =>
       _asking.isNotEmpty ||
       _waiting.isNotEmpty ||
       _telling != null ||
-      _saving != null;
+      _saving != null ||
+      _writing;
 
   Future<void> load() async {
     try {
@@ -160,11 +162,9 @@ class ArabicArt {
     if (serverOf == null || !_asking.add(key)) return;
     try {
       final offers = ArtworkOffer.parse(
-        await serverOf(server).getRemoteImages(
-          itemId,
-          imageType: type,
-          includeAllLanguages: true,
-        ),
+        await serverOf(
+          server,
+        ).getRemoteImages(itemId, imageType: type, includeAllLanguages: true),
         type,
         language: 'ar',
       );
@@ -205,7 +205,8 @@ class ArabicArt {
   void _saveSoon() {
     _saving ??= Timer(const Duration(seconds: 2), () {
       _saving = null;
-      unawaited(_save());
+      _writing = true;
+      unawaited(_save().whenComplete(() => _writing = false));
     });
   }
 
@@ -217,14 +218,12 @@ class ArabicArt {
         _found.remove(entry.key);
       }
     }
+    final kept = jsonEncode({
+      for (final MapEntry(:key, :value) in _found.entries)
+        key: [value.url, value.at],
+    });
     final prefs = await SharedPreferences.getInstance();
-    await prefs.setString(
-      _storageKey,
-      jsonEncode({
-        for (final MapEntry(:key, :value) in _found.entries)
-          key: [value.url, value.at],
-      }),
-    );
+    await prefs.setString(_storageKey, kept);
   }
 
   @visibleForTesting

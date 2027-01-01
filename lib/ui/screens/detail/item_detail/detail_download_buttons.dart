@@ -48,6 +48,10 @@ class _DownloadButtonState extends State<_DownloadButton> {
   bool _isOffline = false;
   DownloadService? _downloadService;
 
+  /// Keeps "16.8 GB • MKV" in that order where the page reads the other way.
+  static String _inOrder(BuildContext context, String text) =>
+      Directionality.of(context) == TextDirection.rtl ? ltrRun(text) : text;
+
   static String _originalQualitySubtitle(
     BuildContext context,
     AggregatedItem item, {
@@ -94,7 +98,7 @@ class _DownloadButtonState extends State<_DownloadButton> {
       return l10n.originalFileNoReencoding;
     }
 
-    return details.join(' • ');
+    return _inOrder(context, details.join(' • '));
   }
 
   static String _qualitySubtitle(
@@ -122,11 +126,11 @@ class _DownloadButtonState extends State<_DownloadButton> {
             AppLocalizations.of(context).downloadEstimateTotal,
           )
         : switch (estimateTranscodedSizeBytes(item, quality)) {
-            final bytes? => '~${formatBytes(bytes)}',
+            final bytes? => _inOrder(context, '~${formatBytes(bytes)}'),
             null => null,
           };
     // The server picks the codec, so the size is all a preset promises.
-    return estimate ?? quality.estimatedSizePerHour;
+    return estimate ?? _inOrder(context, quality.estimatedSizePerHour);
   }
 
   /// Sums [bytesOf] over [items], skipping items whose size is unknown, and
@@ -149,11 +153,10 @@ class _DownloadButtonState extends State<_DownloadButton> {
     }
     if (knownCount == 0) return null;
 
-    final sizeLabel = label(formatBytes(totalBytes));
+    final sizeLabel = label(_inOrder(context, formatBytes(totalBytes)));
     if (knownCount == items.length) return sizeLabel;
-    final unknown = AppLocalizations.of(
-      context,
-    ).downloadEstimateUnknownCount(items.length - knownCount);
+    final unknown = AppLocalizations.of(context)
+        .downloadEstimateUnknownCount(items.length - knownCount);
     return '$sizeLabel ($unknown)';
   }
 
@@ -232,7 +235,10 @@ class _DownloadButtonState extends State<_DownloadButton> {
               : progress.progress >= 0
               ? '${(progress.progress * 100).toInt()}%'
               : progress.bytesReceived > 0
-              ? '${(progress.bytesReceived / 1048576).toStringAsFixed(1)} MB'
+              ? _inOrder(
+                  context,
+                  '${(progress.bytesReceived / 1048576).toStringAsFixed(1)} MB',
+                )
               : '…';
           return wire(
             label: label,
@@ -271,9 +277,8 @@ class _DownloadButtonState extends State<_DownloadButton> {
             activeColor: const Color(0xFFD32F2F),
             onPressed: () {
               if (downloadError.isNotEmpty) {
-                ScaffoldMessenger.of(
-                  context,
-                ).showSnackBar(SnackBar(content: Text(downloadError)));
+                ScaffoldMessenger.of(context)
+                    .showSnackBar(SnackBar(content: Text(downloadError)));
               }
               _showDownloadOptions(context, downloadService);
             },
@@ -319,10 +324,8 @@ class _DownloadButtonState extends State<_DownloadButton> {
     padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
     child: Text(
       text,
-      style: Theme.of(sheetContext).textTheme.titleMedium?.copyWith(
-        color: Colors.white,
-        fontWeight: FontWeight.bold,
-      ),
+      style: Theme.of(sheetContext).textTheme.titleMedium
+          ?.copyWith(color: Colors.white, fontWeight: FontWeight.bold),
     ),
   );
 
@@ -509,7 +512,12 @@ class _DownloadButtonState extends State<_DownloadButton> {
     // restores focus to the Download button rather than to a disposed row.
     if (!context.mounted) return;
     if (autoChosen) {
-      await _toggleAutoDownload(context, item, autoDownloads!, existing: subscription);
+      await _toggleAutoDownload(
+        context,
+        item,
+        autoDownloads!,
+        existing: subscription,
+      );
       return;
     }
     if (chosen == null) return;
@@ -915,9 +923,8 @@ class _DownloadButtonState extends State<_DownloadButton> {
     final String message;
     if (items != null) {
       if (items.isEmpty) {
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(SnackBar(content: Text(l10n.noEpisodesLoaded)));
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(l10n.noEpisodesLoaded)));
         return;
       }
       service.downloadItems(items, quality: quality, ownerId: item.id);

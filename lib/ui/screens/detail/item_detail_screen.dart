@@ -114,6 +114,7 @@ import '../../widgets/adaptive/sf_symbol.dart';
 import '../../widgets/book/book_navigation.dart';
 import '../../widgets/settings/settings_panel.dart';
 import '../../widgets/add_to_playlist_dialog.dart';
+import '../../widgets/amber/amber_downloads.dart' show ltrRun;
 import '../../widgets/amber/amber_menu.dart';
 import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/amber/artwork_sheet.dart';
@@ -447,7 +448,9 @@ class _ItemDetailScreenState extends State<ItemDetailScreen>
     _prefs.addListener(_onPrefsChanged);
     GetIt.instance<PluginSyncService>().addListener(_onPrefsChanged);
     if (GetIt.instance.isRegistered<IncompleteRecordingsService>()) {
-      GetIt.instance<IncompleteRecordingsService>().addListener(_onPrefsChanged);
+      GetIt.instance<IncompleteRecordingsService>().addListener(
+        _onPrefsChanged,
+      );
     }
     _viewModel.load();
 
@@ -473,8 +476,7 @@ class _ItemDetailScreenState extends State<ItemDetailScreen>
     _lastFocusedBackdropItemId = null;
 
     final nouveauState = _nouveauContentKey.currentState;
-    final nouveauHandled =
-        nouveauState?.restoreBackdropAfterResume() ?? false;
+    final nouveauHandled = nouveauState?.restoreBackdropAfterResume() ?? false;
 
     if (!nouveauHandled && !widget.quickLook) {
       final item = _viewModel.item;
@@ -733,7 +735,10 @@ class _ItemDetailScreenState extends State<ItemDetailScreen>
         }
       }
 
-      _backgroundService.setBackground(focusedItem, context: BlurContext.details);
+      _backgroundService.setBackground(
+        focusedItem,
+        context: BlurContext.details,
+      );
       final nextUrl = _backgroundService.currentUrl;
       if (nextUrl != _backdropUrl.value) {
         _backdropUrl.value = nextUrl;
@@ -755,7 +760,9 @@ class _ItemDetailScreenState extends State<ItemDetailScreen>
     const section = DetailSection.collections;
     final drawsCollections = switch (_screen) {
       DetailScreen.detailsTree => true,
-      DetailScreen.kids || DetailScreen.none || DetailScreen.personTree => false,
+      DetailScreen.kids ||
+      DetailScreen.none ||
+      DetailScreen.personTree => false,
       final screen => section.styles.contains(screen.skeletonStyle),
     };
     if (!widget.quickLook &&
