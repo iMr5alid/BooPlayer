@@ -83,16 +83,16 @@ export function Home() {
       </div>
     }>
       <div ref={start}>{top.length > 0 && <Hero items={top} at={index} onTurn={setAt} still={down} />}</div>
-      {!!watching.value?.length && <Row title={t.watching}>{watching.value.map(item => <WatchingCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
-      {!!added.value?.length && <Row title={t.added} onAll={() => app.open({ name: "list", title: t.added, load: start => library.ask({ SortBy: "DateCreated,SortName", SortOrder: "Descending", StartIndex: start, Limit: 60 }) })}>
+      {!!watching.value?.length && <Row grow title={t.watching}>{watching.value.map(item => <WatchingCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
+      {!!added.value?.length && <Row grow title={t.added} onAll={() => app.open({ name: "list", title: t.added, load: start => library.ask({ SortBy: "DateCreated,SortName", SortOrder: "Descending", StartIndex: start, Limit: 60 }) })}>
         {added.value.map(item => <PosterCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
-      {!!forYou.value?.items.length && <Row title={t.forYou} note={t.everyDay}>
+      {!!forYou.value?.items.length && <Row grow title={t.forYou} note={t.everyDay}>
         {forYou.value.items.map(item => <WideCard key={item.Id} item={item} onReached={onReached} note={forYou.value!.because[item.Id] && becauseOf(forYou.value!.because[item.Id])} />)}</Row>}
-      {!!movies.value?.length && <Row title={t.topMovies}>{movies.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
-      {!!series.value?.length && <Row title={t.topSeries}>{series.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
-      {!!platforms.value?.length && <Row title={t.platforms}>{platforms.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}
-      {!!list.value?.length && <Row title={t.myList}>{list.value.map(item => <PosterCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
-      {!!genres.value?.length && <Row title={t.genres}>{genres.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}
+      {!!movies.value?.length && <Row grow title={t.topMovies}>{movies.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
+      {!!series.value?.length && <Row grow title={t.topSeries}>{series.value.slice(0, 10).map((item, place) => <PosterCard key={item.Id} item={item} numbered rank={place + 1} width={200} onReached={onReached} />)}</Row>}
+      {!!platforms.value?.length && <Row grow title={t.platforms}>{platforms.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}
+      {!!list.value?.length && <Row grow title={t.myList}>{list.value.map(item => <PosterCard key={item.Id} item={item} onReached={onReached} />)}</Row>}
+      {!!genres.value?.length && <Row grow title={t.genres}>{genres.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}
     </Page>
   );
 }

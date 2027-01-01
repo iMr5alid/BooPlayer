@@ -77,7 +77,7 @@ html[dir="ltr"] .dots { left: auto; right: 60px; }
 .row h2 small { font-size: 22px; font-weight: 400; color: rgba(255, 255, 255, .5); }
 .frame { position: relative; }
 .track { display: flex; padding: 0 80px; gap: 24px; width: -webkit-max-content; width: max-content; min-width: 100%; will-change: transform; }
-.card { position: relative; flex: none; text-align: right; transition: transform .16s; cursor: inherit; }
+.card { position: relative; flex: none; width: calc(var(--w) * var(--k, 1) * 1px); text-align: right; transition: transform .16s; cursor: inherit; }
 html[dir="ltr"] .card { text-align: left; }
 .card .art { width: 100%; border-radius: 16px; overflow: hidden; background: var(--pane); position: relative; display: flex; align-items: center; justify-content: center; color: rgba(255, 255, 255, .5); }
 .card .art > b { padding: 16px; text-align: center; font-size: 22px; }
@@ -101,7 +101,8 @@ html[dir="ltr"] .card { text-align: left; }
 .card:focus .name { color: var(--gold); }
 .card .facts { font-size: 20px; color: rgba(255, 255, 255, .55); min-height: 28px; }
 .card.person, html[dir="ltr"] .card.person { text-align: center; }
-.over { position: absolute; top: 0; left: 0; right: 0; border-radius: 16px; overflow: hidden; }
+.over { position: absolute; top: 0; left: 0; right: 0; height: calc(var(--w) * var(--k, 1) * .5625px); border-radius: 16px; overflow: hidden; }
+.poster .over { height: calc(var(--w) * var(--k, 1) * 1.5px); }
 .over .shade { position: absolute; left: 0; right: 0; bottom: 0; height: 60%; background: linear-gradient(to top, rgba(0, 0, 0, .85), rgba(0, 0, 0, 0)); }
 .over .shade.brown { height: 100%; background: linear-gradient(to top, rgba(10, 7, 3, .86), rgba(10, 7, 3, .25) 48%, rgba(10, 7, 3, 0) 70%); }
 .over .foot { position: absolute; right: 16px; left: 16px; bottom: 14px; }
@@ -162,16 +163,84 @@ html[dir="rtl"] .card .facts .awards { justify-content: flex-end; }
 .card.tile .over .foot small { color: #F0D9A8; }
 /* The ten of the week, each beside its number */
 .card.numbered::after { display: none; }
-.numbered .side { position: absolute; top: 0; left: 0; }
+.numbered .side { position: absolute; top: 0; left: 0; width: calc(var(--w) * var(--k, 1) * 1px); }
 .numbered .side::after { content: ""; position: absolute; top: 0; left: 0; right: 0; padding-top: 150%; border-radius: 16px; box-shadow: 0 0 0 5px var(--gold); opacity: 0; transition: opacity .14s; }
 .numbered:focus .side::after { opacity: 1; }
-.numbered .number { position: absolute; right: 0; padding-right: .06em; direction: ltr; text-align: left; font: 800 100px/1 Outfit, Plex, sans-serif; letter-spacing: -.045em; white-space: nowrap; color: transparent; background: linear-gradient(to bottom, rgba(224, 178, 92, 0) 0, #F3D595 16%, #D9A648 52%, #7A541D 86%); -webkit-background-clip: text; background-clip: text; opacity: .9; transition: opacity .14s; }
-.card.numbered { height: 378px; }
+.numbered .number { position: absolute; right: 0; top: calc(var(--w) * var(--k, 1) * .195px); min-width: calc(var(--w) * var(--k, 1) * var(--room) * 1px + 8px); padding-right: .06em; direction: ltr; text-align: left; font: 800 100px/1 Outfit, Plex, sans-serif; font-size: calc(var(--w) * var(--k, 1) * 1.5px); letter-spacing: -.045em; white-space: nowrap; color: transparent; background: linear-gradient(to bottom, rgba(224, 178, 92, 0) 0, #F3D595 16%, #D9A648 52%, #7A541D 86%); -webkit-background-clip: text; background-clip: text; opacity: .9; transition: opacity .14s; }
+.card.numbered { --room: .64; width: calc(var(--w) * var(--k, 1) * (1 + var(--room)) * 1px); height: calc(var(--w) * var(--k, 1) * 1.5px + 78px); }
+.card.numbered.two { --room: 1.28; }
 .numbered:focus .number { opacity: 1; }
 html[dir="ltr"] .numbered .side { left: auto; right: 0; }
 html[dir="ltr"] .numbered .number { right: auto; left: 0; padding-right: .06em; text-align: right; }
+/* The row the remote is on is the large one. ui/focus.ts moves it there. */
+[data-grown] .card.poster { --k: 1.91; }
+[data-grown] .card.numbered { --k: 1.5; }
+[data-grown] .card.wide { --k: 1.49; }
+[data-grown] .card.tile { --k: 1.33; }
+[data-grown] .card:focus { transform: scale(1.03); }
+[data-grown] .name, [data-grown] .facts { animation: in .34s .06s both; }
+[data-grown] .card .name { font-size: 29px; }
+[data-grown] .card .facts { font-size: 24px; min-height: 34px; }
+[data-grown] .numbered { height: calc(var(--w) * var(--k, 1) * 1.5px + 92px); }
+[data-grown] .over .foot { right: 24px; left: 24px; bottom: 22px; }
+[data-grown] .over .foot b { font-size: 34px; }
+[data-grown] .tile .over .foot b { font-size: 37px; }
+[data-grown] .over .foot small, [data-grown] .over .left, [data-grown] .over .seen, [data-grown] .badge { font-size: 23px; }
+[data-grown] .rank { font-size: 76px; padding: 8px 22px; }
+[data-grown] .over .logo { right: 28px; bottom: 26px; max-width: 300px; max-height: 110px; }
+html[dir="ltr"] [data-grown] .over .logo { right: auto; left: 28px; }
+[data-grown] .track .all { margin-top: 200px; }
+/* A card that opens beside its poster on the first press, like a book: what its title is about, in short */
+.card.opens { --more: 760; -webkit-perspective: 2200px; perspective: 2200px; }
+.card.opens.big { --more: 710; }
+.face { position: relative; z-index: 1; width: calc(var(--w) * var(--k, 1) * 1px); }
+.opens .side { z-index: 1; }
+.numbered.opens[data-open] .side { left: calc(var(--more) * 1px); }
+html[dir="ltr"] .numbered.opens[data-open] .side { left: auto; right: calc(var(--more) * 1px); }
+.card.opens[data-open] { width: calc((var(--w) * var(--k, 1) + var(--more)) * 1px); z-index: 2; }
+.card.numbered.opens[data-open] { width: calc((var(--w) * var(--k, 1) * (1 + var(--room)) + var(--more)) * 1px); }
+.opens::after, .numbered.opens .side::after { z-index: 3; }
+.card.opens[data-open]:focus { transform: none; }
+.opens[data-open]::after, .numbered.opens[data-open] .side::after { animation: in .3s .14s both; }
+.card.poster.opens[data-open]::after { padding-top: 0; height: calc(var(--w) * var(--k, 1) * 1.5px); }
+.card.wide.opens[data-open]::after { padding-top: 0; height: calc(var(--w) * var(--k, 1) * .5625px); }
+.numbered.opens[data-open] .side::after { right: 0; left: calc(var(--more) * -1px); padding-top: 0; height: calc(var(--w) * var(--k, 1) * 1.5px); }
+html[dir="ltr"] .numbered.opens[data-open] .side::after { left: 0; right: calc(var(--more) * -1px); }
+.about-it { display: none; position: absolute; top: 0; right: calc(var(--w) * var(--k, 1) * (1 + var(--room, 0)) * 1px - 30px); width: calc((var(--more) + 30) * 1px); height: calc(var(--w) * var(--k, 1) * 1.5px); border-radius: 16px; overflow: hidden; background: #171009; -webkit-transform-origin: 100% 50%; transform-origin: 100% 50%; }
+html[dir="ltr"] .about-it { right: auto; left: calc(var(--w) * var(--k, 1) * (1 + var(--room, 0)) * 1px - 30px); -webkit-transform-origin: 0 50%; transform-origin: 0 50%; }
+.wide .about-it { height: calc(var(--w) * var(--k, 1) * .5625px); }
+[data-open] > .about-it, [data-closing] > .about-it { display: block; }
+[data-open] > .about-it { animation: unfold .44s cubic-bezier(.2, .7, .2, 1) both; }
+html[dir="ltr"] [data-open] > .about-it { animation-name: unfold-ltr; }
+[data-closing] > .about-it { animation: fold .2s ease-in both; }
+html[dir="ltr"] [data-closing] > .about-it { animation-name: fold-ltr; }
+[data-closing] { z-index: 1; }
+@keyframes unfold { from { opacity: 0; transform: rotateY(82deg); } 30% { opacity: 1; } }
+@keyframes unfold-ltr { from { opacity: 0; transform: rotateY(-82deg); } 30% { opacity: 1; } }
+@keyframes fold { to { opacity: 0; transform: rotateY(82deg); } }
+@keyframes fold-ltr { to { opacity: 0; transform: rotateY(-82deg); } }
+.about-it .behind, .about-it .behind img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+.about-it::before { content: ""; position: absolute; top: 0; left: 0; right: 0; bottom: 0; z-index: 1; background: linear-gradient(to left, rgba(18, 12, 5, .95), rgba(18, 12, 5, .78)); }
+html[dir="ltr"] .about-it::before { background: linear-gradient(to right, rgba(18, 12, 5, .95), rgba(18, 12, 5, .78)); }
+.telling-it { position: absolute; z-index: 2; top: 0; bottom: 0; left: 0; right: 30px; padding: 34px 38px 32px; display: flex; flex-direction: column; align-items: flex-start; animation: in .3s .2s both; }
+html[dir="ltr"] .telling-it { right: 0; left: 30px; }
+.telling-it .logo { flex: none; max-width: 380px; max-height: 92px; object-fit: contain; object-position: right center; }
+html[dir="ltr"] .telling-it .logo { object-position: left center; }
+.telling-it .called { flex: none; max-width: 100%; font-size: 38px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-bottom: 4px; }
+.telling-it .line { flex: none; display: flex; align-items: center; gap: 18px; margin-top: 16px; font-size: 23px; color: rgba(255, 255, 255, .86); white-space: nowrap; }
+.telling-it .marks { font-size: 21px; }
+.telling-it p { flex: none; margin-top: 14px; font-size: 24px; line-height: 1.5; color: rgba(255, 255, 255, .88); overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; }
+.telling-it .cast { flex: none; display: block; max-width: 100%; min-height: 38px; margin-top: 12px; padding-bottom: 4px; font-size: 22px; color: rgba(255, 255, 255, .6); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.telling-it .again { flex: none; margin-top: auto; height: 60px; padding: 0 30px; border-radius: 30px; background: var(--gold); color: var(--ink); font-size: 23px; font-weight: 600; line-height: 58px; }
+.numbered .telling-it { padding: 28px 34px 26px; }
+.numbered .telling-it .logo { max-height: 76px; }
+.numbered .telling-it p { font-size: 23px; -webkit-line-clamp: 4; }
+.big .telling-it .cast { margin-top: 6px; }
+.big .telling-it p { margin-top: 10px; font-size: 23px; -webkit-line-clamp: 4; }
+.big .telling-it { padding: 28px 34px 26px; }
+.big .telling-it .logo { max-height: 70px; }
 /* Large wide cards, and a genre over two rows */
-.card.big .art, .card.big .over, .card.big::after { border-radius: 34px; }
+.card.big .art, .card.big .over, .card.big .about-it, .card.big::after { border-radius: 34px; }
 .card.big:focus { transform: scale(1.03); }
 .card.big .over .logo { right: 34px; bottom: 30px; max-width: 330px; max-height: 128px; object-position: right bottom; }
 html[dir="ltr"] .card.big .over .logo { right: auto; left: 34px; object-position: left bottom; }

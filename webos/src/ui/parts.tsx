@@ -1,12 +1,14 @@
-import { memo, useEffect, useRef, useState, type ReactNode } from "react";
-import { openItem, useApp } from "../app";
+import { memo, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { flushSync } from "react-dom";
+import { openItem, useApp, useLoaded } from "../app";
 import { backdrop, logo, poster, wide } from "../emby/api";
 import type { Item, Person } from "../emby/types";
 import type { Tile } from "../library";
-import { useTitle } from "../tmdb";
+import { marksOf } from "../quality";
+import { peopleOf, useTitle } from "../tmdb";
 import { episodeLabel, genreName, length, rtl, t, titlesIn } from "../words";
 import { inLine } from "../language";
-import { useHold } from "./focus";
+import { unfold, useHold } from "./focus";
 import { Icon, type IconName } from "./Icon";
 
 // --- Pictures ---------------------------------------------------------------
@@ -93,23 +95,65 @@ export const Rating = ({ value }: { value: number | undefined }) =>
 
 // --- Cards ----------------------------------------------------------------------
 
+/**
+ * [width] is the card's own. The stylesheet makes it that times `--k`, which is more than one in the
+ * row the remote is on, so a row grows without anything being drawn anew.
+ */
 export function Card({ className, width, onPress, onHold, onReached, children, first, label }: {
   className: string; width: number; onPress: () => void; onHold?: () => void; onReached?: () => void; children: ReactNode; first?: boolean; label: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   useHold(ref, onHold);
   return (
-    <div ref={ref} className={`card ${className}`} style={{ width }} tabIndex={-1} role="button" aria-label={label}
+    <div ref={ref} className={`card ${className}`} style={{ "--w": width } as CSSProperties} tabIndex={-1} role="button" aria-label={label}
       data-f={first ? "first" : ""} data-hold={onHold ? "" : undefined} onClick={onPress} onFocus={onReached}>
       {children}
     </div>
   );
 }
 
-type CardProps = { item: Item; onReached?: (item: Item) => void; width?: number; note?: ReactNode; rank?: number; numbered?: boolean; first?: boolean };
+type CardProps = { item: Item; onReached?: (item: Item) => void; width?: number; note?: ReactNode; rank?: number; numbered?: boolean; first?: boolean;
+  /** The first press opens the card to say what the title is about, and the second goes to its page. */
+  opens?: boolean;
+};
 
-export const PosterCard = memo(function PosterCard({ item: given, onReached, width = 178, note, rank, numbered, first }: CardProps) {
-  const app = useApp(), item = useTitle(given);
+/** A card that opens beside its poster on the first press. ui/focus.ts moves the others out of its way. */
+function useOpening(opens: boolean | undefined, open: () => void) {
+  const [seen, setSeen] = useState(false);
+  const press = () => {
+    const card = document.activeElement?.closest<HTMLElement>(".card");
+    // Under the pointer a row stays small, with no room to read beside its cards.
+    if (!opens || !card || card.hasAttribute("data-open") || card.closest("[data-grow]:not([data-grown])")) return open();
+    flushSync(() => setSeen(true));
+    unfold(card);
+  };
+  return { press, kind: opens ? " opens" : "", seen };
+}
+
+/** What a title is about, in short, beside its poster: how it's rated, its quality, what happens in it and who's in it. */
+function About({ item: given }: { item: Item }) {
+  const app = useApp(), item = useTitle(given, true), sign = logo(app.emby, item, 500), name = <b className="called" dir="auto">{item.Name}</b>;
+  const { value: more } = useLoaded(async () => {
+    const whole = await app.emby.item(given.Id), names = await peopleOf(given).catch(() => new Map<string, string>());
+    const file = given.Type === "Series" ? (await app.library.ask({ ParentId: given.Id, IncludeItemTypes: "Episode", Limit: 1, Fields: "MediaSources" }).catch(() => []))[0] : whole;
+    return { whole, marks: marksOf(file?.MediaSources?.[0]), cast: (whole.People ?? []).filter(one => one.Type === "Actor").slice(0, 4).map(one => names.get(one.Name.toLowerCase()) ?? one.Name) };
+  }, [app, given.Id]);
+  return (
+    <div className="about-it">
+      <Img src={backdrop(app.emby, item, 1280)} className="behind" />
+      <div className="telling-it">
+        {sign ? <Sign src={sign}>{name}</Sign> : name}
+        <span className="line"><Rating value={item.CommunityRating} /><span>{inLine(item.ProductionYear, item.Type === "Series" ? t.series : length(item.RunTimeTicks ?? more?.whole.RunTimeTicks), genreName(item.Genres?.[0]))}</span><Marks marks={more?.marks} /></span>
+        <p dir="auto">{item.Overview || more?.whole.Overview || t.noAbout}</p>
+        <span className="cast">{more && more.cast.map(one => `\u2068${one}\u2069`).join(rtl ? "، " : ", ")}</span>
+        <span className="again">{t.pressAgain}</span>
+      </div>
+    </div>
+  );
+}
+
+export const PosterCard = memo(function PosterCard({ item: given, onReached, width = 178, note, rank, numbered, first, opens }: CardProps) {
+  const app = useApp(), item = useTitle(given), opening = useOpening(opens, () => openItem(app, given));
   const title = item.Type === "Episode" ? item.SeriesName ?? item.Name : item.Name;
   const part = share(item), watched = part == null && item.UserData?.Played;
   const left = item.Type === "Series" && !watched ? item.UserData?.UnplayedItemCount ?? 0 : 0;
@@ -117,7 +161,7 @@ export const PosterCard = memo(function PosterCard({ item: given, onReached, wid
   const card = (
     <>
       <Img src={poster(app.emby, item, 360)} className="art"><b dir="auto">{title}</b></Img>
-      <div className="over" style={{ height: width * 1.5 }}>
+      <div className="over">
         {(part != null || watched) && <i className="shade" />}
         {part != null && <div className="foot"><Progress value={part} /></div>}
         {watched && <div className="foot seen"><Icon name="check" size={22} /><span>{t.watched}</span></div>}
@@ -128,10 +172,10 @@ export const PosterCard = memo(function PosterCard({ item: given, onReached, wid
     </>
   );
   // A large number before the poster, standing on the same line.
-  const room = numbered ? Math.round(width * ((rank ?? 0) > 9 ? 1.28 : 0.64)) : 0, size = width * 1.5;
   return (
-    <Card className={`poster${numbered ? " numbered" : ""}`} first={first} width={width + room} label={title} onPress={() => openItem(app, given)} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
-      {numbered ? <><i className="number" style={{ fontSize: size, top: width * 1.5 - size * 0.87, minWidth: room + 8 }}>{rank}</i><div className="side" style={{ width }}>{card}</div></> : card}
+    <Card className={`poster${numbered ? ` numbered${(rank ?? 0) > 9 ? " two" : ""}` : ""}${opening.kind}`} first={first} width={width} label={title} onPress={opening.press} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
+      {numbered ? <><i className="number">{rank}</i><div className="side">{card}</div></> : opens ? <div className="face">{card}</div> : card}
+      {opening.seen && <About item={given} />}
     </Card>
   );
 });
@@ -145,7 +189,7 @@ export const WatchingCard = memo(function WatchingCard({ item: given, onReached,
   return (
     <Card className="wide" width={width} label={title} onPress={() => app.play({ item: given })} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
       <Img src={backdrop(app.emby, item, 640) ?? wide(app.emby, item)} className="art" />
-      <div className="over" style={{ height: width * 9 / 16 }}>
+      <div className="over">
         <i className="shade" />
         <Marks marks={item.quality} soft />
         {left && <span className="left">{left}</span>}
@@ -160,14 +204,17 @@ export const WatchingCard = memo(function WatchingCard({ item: given, onReached,
 });
 
 /** A title's backdrop with its logo on it, and why it's here under it. */
-export const WideCard = memo(function WideCard({ item: given, onReached, width = 376, note, big, first }: CardProps & { big?: boolean }) {
-  const app = useApp(), item = useTitle(given), back = backdrop(app.emby, item, big ? 1280 : 640), sign = back ? logo(app.emby, item, big ? 500 : 320) : null;
+export const WideCard = memo(function WideCard({ item: given, onReached, width = 376, note, big, first, opens }: CardProps & { big?: boolean }) {
+  const app = useApp(), item = useTitle(given), opening = useOpening(opens, () => openItem(app, given)), back = backdrop(app.emby, item, big ? 1280 : 640), sign = back ? logo(app.emby, item, big ? 500 : 320) : null;
   return (
-    <Card className={`wide${big ? " big" : ""}`} first={first} width={width} label={item.Name} onPress={() => openItem(app, given)} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
-      <Img src={back ?? poster(app.emby, item, 640)} className="art" />
-      {sign && <div className="over" style={{ height: width * 9 / 16 }}><i className="shade" /><Sign src={sign} /></div>}
-      <b className="name" dir="auto">{item.Name}</b>
-      <span className="facts" dir="auto">{note ?? kindAndYear(item)}</span>
+    <Card className={`wide${big ? " big" : ""}${opening.kind}`} first={first} width={width} label={item.Name} onPress={opening.press} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
+      <div className="face">
+        <Img src={back ?? poster(app.emby, item, 640)} className="art" />
+        {sign && <div className="over"><i className="shade" /><Sign src={sign} /></div>}
+        <b className="name" dir="auto">{item.Name}</b>
+        <span className="facts" dir="auto">{note ?? kindAndYear(item)}</span>
+      </div>
+      {opening.seen && <About item={given} />}
     </Card>
   );
 });
@@ -185,7 +232,7 @@ export const LeadCard = memo(function LeadCard({ item: given, onReached, width =
   return (
     <Card className="wide big lead" width={width} label={item.Name} onPress={() => openItem(app, given)} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
       <Img src={backdrop(app.emby, item, 1280)} className="art" />
-      <div className="over" style={{ height: width * 9 / 16 }}>
+      <div className="over">
         <i className="shade" />
         <div className="telling">
           {sign ? <Sign src={sign}>{name}</Sign> : name}
@@ -203,7 +250,7 @@ export const SmallCard = memo(function SmallCard({ item: given, onReached, width
   return (
     <Card className="wide small" width={width} label={item.Name} onPress={() => openItem(app, given)} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
       <Img src={backdrop(app.emby, item, 640)} className="art" />
-      <div className="over" style={{ height: width * 9 / 16 }}><i className="shade" />{sign ? <Sign src={sign}>{name}</Sign> : name}</div>
+      <div className="over"><i className="shade" />{sign ? <Sign src={sign}>{name}</Sign> : name}</div>
     </Card>
   );
 });
@@ -213,7 +260,7 @@ export const EpisodeCard = memo(function EpisodeCard({ item: given, onReached, w
   return (
     <Card className="wide" width={width} label={item.Name} onPress={() => app.play({ item: given })} onHold={() => app.menu(given)} onReached={onReached && (() => onReached(given))}>
       <Img src={wide(app.emby, item)} className="art" />
-      <div className="over" style={{ height: width * 9 / 16 }}>
+      <div className="over">
         {(part != null || item.UserData?.Played) && <i className="shade" />}
         {part != null && <div className="foot"><Progress value={part} /></div>}
         {part == null && item.UserData?.Played && <div className="foot seen"><Icon name="check" size={22} /><span>{t.watched}</span></div>}
@@ -257,8 +304,8 @@ export const TileCard = memo(function TileCard({ tile, onPress, onReached, width
   const app = useApp(), name = tile.genre ? genreName(tile.name)! : tile.name;
   return (
     <Card className="wide tile" width={width} label={name} onPress={onPress} onReached={onReached && tile.face ? () => onReached(tile.face!) : undefined}>
-      <GoldPrint src={tile.face ? backdrop(app.emby, tile.face, 640) ?? wide(app.emby, tile.face) : null} width={width} />
-      <div className="over" style={{ height: width * 9 / 16 }}>
+      <GoldPrint src={tile.face ? backdrop(app.emby, tile.face, 640) ?? wide(app.emby, tile.face) : null} width={500} />
+      <div className="over">
         <i className="shade brown" />
         <div className="foot"><b dir="auto">{name}</b>{tile.count != null && <small>{titlesIn(tile.count)}</small>}</div>
       </div>
@@ -279,9 +326,9 @@ export function PersonCard({ person }: { person: Person }) {
 
 // --- A row of cards ----------------------------------------------------------------
 
-export function Row({ title, note, children, onAll, height, stop = 24 }: { title?: string; note?: string; children: ReactNode; onAll?: () => void; height?: number; stop?: number }) {
+export function Row({ title, note, children, onAll, height, stop = 24, grow }: { title?: string; note?: string; children: ReactNode; onAll?: () => void; height?: number; stop?: number; /** It's the large one while the remote is on it. */ grow?: boolean }) {
   return (
-    <section className="row" data-stop={stop}>
+    <section className="row" data-stop={stop} data-grow={grow ? "" : undefined}>
       {title != null && <h2><span dir="auto">{title}</span>{note && <small>{note}</small>}</h2>}
       <div className="frame" style={height ? { height } : undefined}>
         <div className="track" data-row="" data-track="80">

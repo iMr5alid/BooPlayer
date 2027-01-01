@@ -15,7 +15,7 @@ export const KEY = { left: 37, up: 38, right: 39, down: 40, ok: 13, back: 461, p
 /** The menu stands on the side reading starts from. */
 const TO_MENU = rtl ? KEY.right : KEY.left, TO_PAGE = rtl ? KEY.left : KEY.right;
 const HOLD_MS = 550;
-const MOVE_MS = 260;
+const MOVE_MS = 260, GROW_MS = 340, EASE = "cubic-bezier(.2,.7,.2,1)";
 const last = new WeakMap<Element, HTMLElement>();
 let scopes: HTMLElement[] = [];
 
@@ -36,7 +36,12 @@ export function focusOn(node: HTMLElement | null | undefined, quick = false) {
   if (row) last.set(row, node);
   for (const around of [node.closest("[data-scope]"), node.closest("[data-body]")]) if (around) last.set(around, node);
   node.focus({ preventScroll: true });
-  reveal(node, quick);
+  const page = node.closest<HTMLElement>("[data-page]");
+  window.clearTimeout(resting);
+  if (!page || !changes(node, page)) return reveal(node, quick);
+  // A key kept down goes through the rows as they are, and the one it stops at grows.
+  if (rushing) { reveal(node, quick); resting = window.setTimeout(() => { if (focused() === node) rearrange(node, page, false); }, REST_MS); return; }
+  rearrange(node, page, quick);
 }
 
 function takeRow(row: HTMLElement, from?: HTMLElement) {
@@ -70,7 +75,7 @@ function slide(node: HTMLElement, axis: "X" | "Y", to: number, quick: boolean) {
   const at = Math.round(to);
   if (places.get(node) === at) return;
   places.set(node, at);
-  node.style.transition = quick ? "none" : `transform ${MOVE_MS}ms cubic-bezier(.2,.7,.2,1)`;
+  node.style.transition = quick ? "none" : `transform ${MOVE_MS}ms ${EASE}`;
   node.style.transform = `translate${axis}(${at}px)`;
 }
 
@@ -82,17 +87,26 @@ function offsetIn(node: HTMLElement, root: HTMLElement) {
 
 /** Moves the row (`data-track`) and the page (`data-page`) the thing is in. */
 export function reveal(node: HTMLElement, quick = false) {
+  along(node, quick);
+  down(node, quick);
+}
+
+const fromStart = (node: HTMLElement, track: HTMLElement) => { const { x } = offsetIn(node, track); return rtl ? track.offsetWidth - x - node.offsetWidth : x; };
+
+function along(node: HTMLElement, quick: boolean) {
   const track = node.closest<HTMLElement>("[data-track]");
   const frame = track?.parentElement;
   if (track && frame) {
     // The first card stands at the edge reading starts from.
     const edge = Number(track.dataset.track) || 0;
-    const { x } = offsetIn(node, track);
-    const before = rtl ? track.offsetWidth - x - node.offsetWidth : x;
+    const before = fromStart(node, track);
     const room = Math.max(0, track.scrollWidth + edge - frame.clientWidth);
     const to = Math.min(Math.max(0, before - edge), room);
     slide(track, "X", rtl ? to : -to, quick);
   }
+}
+
+function down(node: HTMLElement, quick: boolean) {
   const page = node.closest<HTMLElement>("[data-page]");
   const view = page?.parentElement;
   if (page && view) {
@@ -109,6 +123,102 @@ export function reveal(node: HTMLElement, quick = false) {
     slide(page, "Y", -Math.min(Math.max(0, to), room), quick);
     page.dispatchEvent(new CustomEvent("moved", { detail: Math.min(Math.max(0, to), room) }));
   }
+}
+
+// --- The large row, and the card that opens -------------------------------------
+
+/**
+ * A row marked `data-grow` is the large one while the remote is on it, and a card can open beside its
+ * poster. The stylesheet has both, under `data-grown` and `data-open`, so the page is laid out anew
+ * once. What's on the screen is then put back where it was and let go from there, which only moves
+ * and scales things: that's what a TV does smoothly.
+ */
+const REST_MS = 170;
+let rushing = false, resting = 0, settling = 0;
+let moving: HTMLElement[] = [];
+
+const openIn = (page: HTMLElement) => page.querySelector<HTMLElement>("[data-open]");
+const grownIn = (page: HTMLElement) => page.querySelector<HTMLElement>("[data-grown]");
+const changes = (node: HTMLElement, page: HTMLElement) => node.closest("[data-grow]") !== grownIn(page) || (openIn(page) ?? node) !== node;
+
+/** How far something's starting side is from the starting side of [frame], on the screen. */
+const startOf = (box: DOMRect, frame: DOMRect) => rtl ? frame.right - box.right : box.left - frame.left;
+const widthIn = (card: HTMLElement) => card.querySelector<HTMLElement>(".art")?.offsetWidth || card.offsetWidth;
+
+function rearrange(node: HTMLElement, page: HTMLElement, quick: boolean, opening = false) {
+  const grown = grownIn(page), next = node.closest<HTMLElement>("[data-grow]"), open = openIn(page);
+  const rows = Array.from(page.querySelectorAll<HTMLElement>("[data-stop]"));
+  const tops = rows.map(row => row.getBoundingClientRect().top);
+  const tracks = Array.from(new Set([grown, next, node, open].map(one => one?.querySelector<HTMLElement>("[data-track]") ?? one?.closest<HTMLElement>("[data-track]")))).filter((one): one is HTMLElement => one != null).map(track => {
+    const before = last.get(track), anchor = before && track.contains(before) ? before : track.querySelector<HTMLElement>("[data-f]")!;
+    const frame = track.parentElement!.getBoundingClientRect(), box = track.getBoundingClientRect(), scale = box.width / track.offsetWidth || 1;
+    const kids = Array.from(track.children).filter((one): one is HTMLElement => one instanceof HTMLElement);
+    return { track, anchor, scale, kids, width: widthIn(anchor), at: startOf(box, frame) + scale * fromStart(anchor, track), starts: kids.map(one => startOf(one.getBoundingClientRect(), frame)) };
+  });
+
+  window.clearTimeout(settling);
+  still();
+  if (grown !== next) { grown?.removeAttribute("data-grown"); next?.setAttribute("data-grown", ""); }
+  if (open && (open !== node || !opening)) { open.removeAttribute("data-open"); open.setAttribute("data-closing", ""); moving.push(open); }
+  if (opening) { node.removeAttribute("data-closing"); node.setAttribute("data-open", ""); }
+  for (const { track, anchor } of tracks) { places.delete(track); along(anchor, true); }
+  down(node, true);
+  if (quick) return still();
+
+  const go: [HTMLElement, string][] = [];
+  const tall = window.innerHeight;
+  rows.forEach((row, at) => {
+    const box = row.getBoundingClientRect(), by = tops[at] - box.top;
+    if (Math.abs(by) < 1 || (box.top > tall && tops[at] > tall) || (box.bottom < 0 && tops[at] + box.height < 0)) return;
+    row.style.transform = `translateY(${by}px)`;
+    go.push([row, "translateY(0px)"]);
+  });
+  for (const { track, anchor, scale, kids, width, at, starts } of tracks) {
+    const from = scale * width / widthIn(anchor), start = at - from * fromStart(anchor, track), side = rtl ? -1 : 1;
+    const end = `translateX(${places.get(track) ?? 0}px) scale(1)`;
+    track.style.transformOrigin = rtl ? "100% 0" : "0 0";
+    track.style.transform = `translateX(${side * start}px) scale(${from})`;
+    go.push([track, end]);
+    kids.forEach((kid, one) => {
+      const by = (starts[one] - start) / from - fromStart(kid, track);
+      // What's far off goes unseen, and the little that the gaps differ by isn't worth a layer each.
+      if (kid === anchor || Math.abs(by) < 40 || starts[one] > 2600 || starts[one] < -1600) return;
+      kid.style.transform = `translateX(${side * by}px)`;
+      go.push([kid, "translateX(0px)"]);
+    });
+  }
+  for (const [one] of go) one.style.transition = "none";
+  void page.offsetHeight;
+  for (const [one, to] of go) { one.style.transition = `transform ${GROW_MS}ms ${EASE}`; one.style.transform = to; }
+  moving.push(...go.map(([one]) => one));
+  settling = window.setTimeout(still, GROW_MS + 40);
+}
+
+/** Lets go of what was moved, all of it being where it belongs. */
+function still() {
+  for (const one of moving) {
+    one.removeAttribute("data-closing");
+    const track = one.hasAttribute("data-track");
+    one.style.transition = track ? "none" : "";
+    one.style.transform = track ? `translateX(${places.get(one) ?? 0}px)` : "";
+    if (!track) continue;
+    one.style.transformOrigin = "";
+  }
+  moving = [];
+}
+
+/** Opens the card the remote is on beside its poster. */
+export function unfold(node: HTMLElement) {
+  const page = node.closest<HTMLElement>("[data-page]");
+  if (page) rearrange(node, page, false, true);
+}
+
+/** Closes the card that's open where the remote is. */
+function fold(): boolean {
+  const at = focused(), page = at?.closest<HTMLElement>("[data-page]");
+  if (!at || !page || !openIn(page)) return false;
+  rearrange(at, page, false);
+  return true;
 }
 
 // --- The remote --------------------------------------------------------------
@@ -179,7 +289,9 @@ export function move(key: number, held = false): boolean {
   if (key === KEY.up || key === KEY.down) {
     const rows = rowsOf(inRail ? rail! : root).filter(one => inRail || !rail?.contains(one));
     const next = rows[rows.indexOf(row!) + (key === KEY.up ? -1 : 1)];
+    rushing = held;
     if (next) takeRow(next, at);
+    rushing = false;
     return true;
   }
   if (inRail) {
@@ -223,6 +335,7 @@ function onKeyDown(event: KeyboardEvent) {
   document.documentElement.classList.remove("pointer");
   pointer = false;
   if (!event.repeat) lastPress = performance.now();
+  if (key === KEY.back && fold()) { event.preventDefault(); return; }
   for (let i = handlers.length - 1; i >= 0; i--) {
     if (handlers[i].current(key, event)) { event.preventDefault(); return; }
   }

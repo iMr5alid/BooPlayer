@@ -131,20 +131,20 @@ export function ExplorePage() {
   if (!spotlight.value && !spotlight.failed || !all.some(one => one.value)) return all.some(one => one.failed) ? <Empty words={t.loadFailed} onAgain={() => all.forEach(one => one.again())} /> : <Spinner />;
   const some = (items: Item[] | undefined) => (items?.length ?? 0) > 2 ? items! : [];
   const top = (title: string, items: Item[] | undefined) => some(items).length > 0 && (
-    <Row title={title}>{items!.slice(0, 10).map((item, at) => <PosterCard key={item.Id} item={item} numbered rank={at + 1} width={200} onReached={onReached} />)}</Row>
+    <Row grow title={title}>{items!.slice(0, 10).map((item, at) => <PosterCard key={item.Id} opens item={item} numbered rank={at + 1} width={200} onReached={onReached} />)}</Row>
   );
   const genre = (at: number) => ofTheDay[at] && <Spotlight {...ofTheDay[at]} turned={at % 2 > 0} onReached={onReached} />;
   return (
     <Page title={t.explore} art={art}>
-      {some(spotlight.value).length > 0 && <Row title={t.popularNow} note={t.everyDay}>{spotlight.value!.map(item => <WideCard key={item.Id} big item={item} width={760} onReached={onReached} />)}</Row>}
+      {some(spotlight.value).length > 0 && <Row title={t.popularNow} note={t.everyDay}>{spotlight.value!.map(item => <WideCard key={item.Id} big opens item={item} width={760} onReached={onReached} />)}</Row>}
       {top(t.topMovies, movies.value)}
-      {!!genres.value?.length && <Row title={t.genres}>{genres.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}
+      {!!genres.value?.length && <Row grow title={t.genres}>{genres.value.map(tile => <TileCard key={tile.name} tile={tile} onReached={onReached} onPress={() => app.open({ name: "tile", tile })} />)}</Row>}
       {genre(0)}
       {settled && top(t.topSeries, series.value)}
       {settled && awards.length > 0 && <div className="awardcards" data-row="" data-stop="120">{awards.map(one => <AwardsCard key={one.kind} kind={one.kind} awarded={one.awarded!} onPress={() => app.open({ name: "awards", kind: one.kind })} />)}</div>}
-      {settled && some(bestMovies.value).length > 0 && <Row title={t.bestMovies}>{bestMovies.value!.slice(0, 40).map((item, at) => <PosterCard key={item.Id} item={item} rank={at + 1} onReached={onReached} />)}</Row>}
+      {settled && some(bestMovies.value).length > 0 && <Row grow title={t.bestMovies}>{bestMovies.value!.slice(0, 40).map((item, at) => <PosterCard key={item.Id} opens item={item} rank={at + 1} onReached={onReached} />)}</Row>}
       {genre(1)}
-      {settled && some(bestSeries.value).length > 0 && <Row title={t.bestSeries}>{bestSeries.value!.slice(0, 40).map((item, at) => <PosterCard key={item.Id} item={item} rank={at + 1} onReached={onReached} />)}</Row>}
+      {settled && some(bestSeries.value).length > 0 && <Row grow title={t.bestSeries}>{bestSeries.value!.slice(0, 40).map((item, at) => <PosterCard key={item.Id} opens item={item} rank={at + 1} onReached={onReached} />)}</Row>}
     </Page>
   );
 }
