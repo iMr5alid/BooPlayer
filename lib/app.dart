@@ -110,7 +110,7 @@ class _MoonfinAppState extends State<MoonfinApp> {
     _themeController = AppThemeController.fromPreferences(_prefs);
     attachPreviewBridge(_themeController);
     _lastResolvedLocale = _resolveLocale();
-    AppUiIdiomResolver.setOverride(_prefs.get(UserPreferences.interfaceStyle));
+    AppUiIdiomResolver.setOverride(_interfaceStyle);
     GlassCapability.apply(_prefs.get(UserPreferences.glassQuality));
     WorkTitles.instance.addListener(_redrawEverything);
     _prefs.addListener(_syncThemeFromPrefs);
@@ -196,9 +196,14 @@ class _MoonfinAppState extends State<MoonfinApp> {
     _themeController.refreshFromPreferences(_prefs);
   }
 
+  // This app follows the device, and no longer asks.
+  InterfaceStyle get _interfaceStyle => AppScope.current.ownInterface
+      ? InterfaceStyle.automatic
+      : _prefs.get(UserPreferences.interfaceStyle);
+
   void _syncIdiomFromPrefs() {
     final before = AppUiIdiomResolver.current;
-    AppUiIdiomResolver.setOverride(_prefs.get(UserPreferences.interfaceStyle));
+    AppUiIdiomResolver.setOverride(_interfaceStyle);
     if (AppUiIdiomResolver.current != before && mounted) {
       setState(() {});
     }

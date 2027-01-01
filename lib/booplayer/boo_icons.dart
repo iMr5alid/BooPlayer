@@ -19,7 +19,17 @@ abstract final class BooIcons {
   static const bookmark = '$_base/bookmark-simple-duotone.svg';
   static const shuffle = '$_base/shuffle-duotone.svg';
   static const library = '$_base/squares-four-duotone.svg';
+  static const libraryFill = '$_base/squares-four-fill.svg';
+  static const explore = '$_base/compass-duotone.svg';
+  static const exploreFill = '$_base/compass-fill.svg';
+  static const searchFill = '$_base/magnifying-glass-fill.svg';
   static const settings = '$_base/gear-six-duotone.svg';
+  static const calendar = '$_base/calendar-dots-duotone.svg';
+  static const accounts = '$_base/users-duotone.svg';
+  static const messages = '$_base/chat-circle-dots-duotone.svg';
+  static const history = '$_base/clock-counter-clockwise-duotone.svg';
+  static const like = '$_base/thumbs-up-duotone.svg';
+  static const likeFill = '$_base/thumbs-up-fill.svg';
   static const star = '$_base/star-fill.svg';
   static const ghost = '$_base/ghost-duotone.svg';
 }

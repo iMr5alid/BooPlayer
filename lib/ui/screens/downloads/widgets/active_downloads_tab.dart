@@ -7,6 +7,9 @@ import '../../../../data/services/download_service.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../../../../util/download_utils.dart';
 import '../../../../util/platform_detection.dart';
+import '../../amber/wait_games_screen.dart';
+import '../../../widgets/amber/amber_downloads.dart';
+import '../../../widgets/amber/amber_surface.dart';
 import '../../../widgets/focus/dpad_list_tile.dart';
 
 /// Transfers that are running or waiting, with their speed, ETA and a way to
@@ -73,10 +76,14 @@ class ActiveDownloadsTab extends StatelessWidget {
         final hiddenQueued = queued.length - (active.length - running.length);
 
         return ListView(
-          padding: const EdgeInsets.fromLTRB(4, 4, 4, 24),
+          padding: amberTouch
+              ? const EdgeInsets.only(top: 4, bottom: 24)
+              : const EdgeInsets.fromLTRB(4, 4, 4, 24),
           children: [
             Padding(
-              padding: const EdgeInsets.fromLTRB(12, 4, 4, 4),
+              padding: amberTouch
+                  ? const EdgeInsetsDirectional.fromSTEB(16, 4, 8, 4)
+                  : const EdgeInsets.fromLTRB(12, 4, 4, 4),
               child: Row(
                 children: [
                   Expanded(
@@ -101,7 +108,54 @@ class ActiveDownloadsTab extends StatelessWidget {
                 ],
               ),
             ),
-            for (var index = 0; index < active.length; index++)
+            if (amberTouch) ...[
+              DownloadAdvice(
+                stopped: service.stoppedByClosing,
+                // Android goes on with a plain download by itself, but not
+                // with one the server converts.
+                endsWithApp:
+                    PlatformDetection.isIOS ||
+                    active.any((download) => download.isTranscoded),
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 4, 16, 14),
+                child: FilledButton.icon(
+                  style: FilledButton.styleFrom(
+                    backgroundColor: AppColorScheme.accent,
+                    foregroundColor: AppColorScheme.onAccent,
+                    minimumSize: const Size.fromHeight(50),
+                    shape: const StadiumBorder(),
+                  ),
+                  onPressed: () => openWaitGames(context),
+                  icon: const Icon(Icons.sports_esports_rounded),
+                  label: Text(l10n.waitGamesPlay),
+                ),
+              ),
+            ],
+            if (amberTouch)
+              for (final download in active)
+                download.isQueued
+                    ? AmberWaitingDownload(
+                        key: ValueKey(download.itemId),
+                        download: download,
+                        item: service.itemOf(download.itemId),
+                        onCancel: () => service.cancelDownload(download.itemId),
+                      )
+                    : AmberDownloadCard(
+                        key: ValueKey(download.itemId),
+                        download: download,
+                        item: service.itemOf(download.itemId),
+                        note: !download.isTranscoded
+                            ? null
+                            : service.sourceOf(download.itemId) ==
+                                  DownloadSource.auto
+                            ? l10n.autoDownloadTranscodedRunningNote
+                            : download.etaSeconds == null
+                            ? l10n.transcodingTimeRemainingUnavailable
+                            : null,
+                        onCancel: () => service.cancelDownload(download.itemId),
+                      )
+            else for (var index = 0; index < active.length; index++)
               DpadListTile(
                 focusNode: index == 0 ? firstItemFocusNode : null,
                 contentPadding: const EdgeInsets.symmetric(horizontal: 12),

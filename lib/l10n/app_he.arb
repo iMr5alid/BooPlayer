@@ -10297,10 +10297,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "פסחא",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "גאווה",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -15985,14 +15981,6 @@
     "siloSectionSeasonalChristmasRomcoms": "קומדיות רומנטיות לחג המולד",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "סיפורי פסחא",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "סרטי פסחא",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "מועדפים לכל המשפחה",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

@@ -9,6 +9,7 @@ import 'package:server_core/server_core.dart' show ImageApi, MediaServerClient;
 
 import '../../../booplayer/artwork_choices.dart';
 import '../../../data/models/aggregated_item.dart';
+import '../../../data/services/recent_searches_store.dart';
 import '../../../data/viewmodels/amber_explore_view_model.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../navigation/destinations.dart';
@@ -28,7 +29,13 @@ class AmberExploreScreen extends StatefulWidget {
   /// Only given by tests.
   final AmberExploreViewModel? viewModel;
 
-  const AmberExploreScreen({super.key, this.viewModel});
+  /// Only the search, ready to type in, over what was looked for last.
+  final bool searchOnly;
+
+  const AmberExploreScreen({super.key, this.viewModel}) : searchOnly = false;
+
+  const AmberExploreScreen.search({super.key, this.viewModel})
+    : searchOnly = true;
 
   @override
   State<AmberExploreScreen> createState() => _AmberExploreScreenState();
@@ -47,7 +54,33 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
     _vm =
         widget.viewModel ??
         AmberExploreViewModel(GetIt.instance<MediaServerClient>());
-    unawaited(_vm.load());
+    if (widget.searchOnly) {
+      _recent = _recentStore.recent;
+    } else {
+      unawaited(_vm.load());
+    }
+  }
+
+  List<String> _recent = const [];
+
+  RecentSearchesStore get _recentStore => GetIt.instance<RecentSearchesStore>();
+
+  /// Keeps what was typed, once it led somewhere.
+  void _remember() {
+    final query = _search.text.trim();
+    if (!widget.searchOnly || query.isEmpty) return;
+    unawaited(
+      _recentStore.add(query).then((_) {
+        if (mounted) setState(() => _recent = _recentStore.recent);
+      }),
+    );
+  }
+
+  void _searchAgain(String query) {
+    _search.text = query;
+    _searchFocus.unfocus();
+    _vm.setQuery(query, now: true);
+    _remember();
   }
 
   @override
@@ -62,6 +95,7 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
   void _searchEverything() {
     final query = _search.text.trim();
     if (query.isEmpty) return;
+    _remember();
     unawaited(
       context.push(
         Uri(
@@ -76,14 +110,14 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
   Widget build(BuildContext context) => Scaffold(
     backgroundColor: AppColorScheme.background,
     body: NavigationLayout(
-      activeRoute: Destinations.search,
+      activeRoute: widget.searchOnly ? Destinations.find : Destinations.search,
       child: ListenableBuilder(
         listenable: _vm,
         builder: (context, _) => RefreshIndicator(
           color: AppColorScheme.accent,
           backgroundColor: AppColorScheme.surface,
           edgeOffset: MediaQuery.paddingOf(context).top,
-          onRefresh: _vm.refresh,
+          onRefresh: widget.searchOnly ? () async {} : _vm.refresh,
           child: NotificationListener<ScrollUpdateNotification>(
             onNotification: (notification) {
               final metrics = notification.metrics;
@@ -101,6 +135,8 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
                 SliverToBoxAdapter(child: _header(context)),
                 if (_vm.query.isNotEmpty)
                   ..._results(context)
+                else if (widget.searchOnly)
+                  ..._recents(context)
                 else
                   ..._shelves(context),
                 SliverToBoxAdapter(
@@ -130,7 +166,7 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
             children: [
               Expanded(
                 child: Text(
-                  l10n.exploreTitle,
+                  widget.searchOnly ? l10n.search : l10n.exploreTitle,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: Theme.of(context).textTheme.headlineLarge?.copyWith(
@@ -140,18 +176,23 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
                   ),
                 ),
               ),
-              _OrbitButton(
-                onTap: () => unawaited(context.push(Destinations.orbit)),
-              ),
+              if (!widget.searchOnly)
+                _OrbitButton(
+                  onTap: () => unawaited(context.push(Destinations.orbit)),
+                ),
             ],
           ),
           const SizedBox(height: 8),
           _SearchField(
             controller: _search,
             focusNode: _searchFocus,
+            autofocus: widget.searchOnly,
             hint: l10n.searchYourLibrary,
             onChanged: _vm.setQuery,
-            onSubmitted: (value) => _vm.setQuery(value, now: true),
+            onSubmitted: (value) {
+              _vm.setQuery(value, now: true);
+              _remember();
+            },
           ),
           if (_vm.query.isNotEmpty)
             TextButton.icon(
@@ -163,6 +204,74 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
         ],
       ),
     );
+  }
+
+  /// What was searched for last, each a tap away from being looked for again.
+  List<Widget> _recents(BuildContext context) {
+    if (_recent.isEmpty) return const [];
+    final l10n = AppLocalizations.of(context);
+    final text = Theme.of(context).textTheme;
+    final on = AppColorScheme.onBackground;
+    return [
+      SliverToBoxAdapter(
+        child: Padding(
+          padding: const EdgeInsetsDirectional.only(
+            start: _side,
+            end: _side - 12,
+          ),
+          child: Row(
+            children: [
+              Expanded(
+                child: Text(
+                  l10n.searchRecent,
+                  style: text.titleMedium?.copyWith(
+                    color: on,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ),
+              TextButton(
+                onPressed: () {
+                  unawaited(_recentStore.clear());
+                  setState(() => _recent = const []);
+                },
+                child: Text(l10n.clear),
+              ),
+            ],
+          ),
+        ),
+      ),
+      SliverList.builder(
+        itemCount: _recent.length,
+        itemBuilder: (context, index) => InkWell(
+          onTap: () => _searchAgain(_recent[index]),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(
+              horizontal: _side,
+              vertical: 13,
+            ),
+            child: Row(
+              children: [
+                Icon(
+                  Icons.history_rounded,
+                  size: 20,
+                  color: on.withValues(alpha: 0.5),
+                ),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: BidiText(
+                    _recent[index],
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: text.bodyLarge?.copyWith(color: on),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    ];
   }
 
   List<Widget> _shelves(BuildContext context) {
@@ -314,6 +423,7 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
               key: ValueKey(items[index].id),
               item: items[index],
               imageApi: _vm.imageApi,
+              onOpened: _remember,
             ),
           ),
         ),
@@ -529,6 +639,7 @@ class _SkeletonShelf extends StatelessWidget {
 class _SearchField extends StatelessWidget {
   final TextEditingController controller;
   final FocusNode focusNode;
+  final bool autofocus;
   final String hint;
   final ValueChanged<String> onChanged;
   final ValueChanged<String> onSubmitted;
@@ -536,6 +647,7 @@ class _SearchField extends StatelessWidget {
   const _SearchField({
     required this.controller,
     required this.focusNode,
+    this.autofocus = false,
     required this.hint,
     required this.onChanged,
     required this.onSubmitted,
@@ -551,6 +663,7 @@ class _SearchField extends StatelessWidget {
     return TextField(
       controller: controller,
       focusNode: focusNode,
+      autofocus: autofocus,
       onChanged: onChanged,
       onSubmitted: onSubmitted,
       textInputAction: TextInputAction.search,

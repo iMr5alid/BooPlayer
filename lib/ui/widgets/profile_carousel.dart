@@ -5,7 +5,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
+import '../../booplayer/viewer_profile.dart';
 import '../../util/platform_detection.dart';
+import 'amber/amber_avatars.dart';
 import 'user_avatar_image.dart';
 
 enum ProfileBadge { none, active, pin }
@@ -69,6 +71,7 @@ class ProfileAvatar extends StatelessWidget {
       builder: (context, constraints) {
         final size = constraints.biggest.shortestSide;
         final ring = (size * 0.025).clamp(2.0, 4.0);
+        final picked = ViewerProfiles.instance.avatarOf(entry.id);
         final initial = entry.name.trim().characters.firstOrNull;
         final fallback = initial == null
             ? ColoredBox(
@@ -102,11 +105,13 @@ class ProfileAvatar extends StatelessWidget {
               children: [
                 Positioned.fill(
                   child: ClipOval(
-                    child: UserAvatarImage(
-                      url: entry.avatarUrl,
-                      size: decodeSize,
-                      fallback: fallback,
-                    ),
+                    child: AmberAvatars.has(picked)
+                        ? AmberAvatarFace(id: picked!)
+                        : UserAvatarImage(
+                            url: entry.avatarUrl,
+                            size: decodeSize,
+                            fallback: fallback,
+                          ),
                   ),
                 ),
                 if (entry.pictureBusy)

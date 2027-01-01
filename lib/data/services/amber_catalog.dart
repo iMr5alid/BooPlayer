@@ -125,31 +125,123 @@ class AmberCatalog {
   /// Stops looking once it has [enough].
   Future<List<AggregatedItem>> trending(
     TrendingList list, {
+    String? genre,
     bool refresh = false,
     int enough = 30,
+  }) async => _here(
+    list,
+    (await _trending.load(list, genre: genre, refresh: refresh)).ids,
+    enough,
+  );
+
+  /// The titles of an outside [list] this server has and that are rated at
+  /// least [least] there, the best first.
+  Future<List<({AggregatedItem item, double rating})>> best(
+    TrendingList list, {
+    bool refresh = false,
+    required double least,
   }) async {
-    final ids = await _trending.load(list, refresh: refresh);
+    final OutsideList(:ids, :ratings) = await _trending.load(
+      list,
+      refresh: refresh,
+    );
+    double of(String id) => ratings[id] ?? 0;
+    final good = ids.where((id) => of(id) >= least).toList()
+      ..sort((a, b) => of(b).compareTo(of(a)));
+    return [
+      for (final item in await _here(list, good, good.length))
+        (item: item, rating: of(item.imdbId!.toLowerCase())),
+    ];
+  }
+
+  Future<List<AggregatedItem>> _here(
+    TrendingList list,
+    List<String> ids,
+    int enough,
+  ) async {
+    final type = list.type == 'movie' ? 'Movie' : 'Series';
     final byId = <String, AggregatedItem>{};
     for (var start = 0; start < ids.length; start += _batch) {
-      final batch = ids.skip(start).take(_batch).toList();
-      final response = await _client.itemsApi.getItems(
-        recursive: true,
-        includeItemTypes: [list.type == 'movie' ? 'Movie' : 'Series'],
-        collapseBoxSetItems: false,
-        anyProviderIdEquals: [for (final id in batch) 'imdb.$id'].join(','),
-        // Bounds the answer from a server that ignores the filter.
-        limit: batch.length * 2,
-        fields: fields,
-        enableTotalRecordCount: false,
-      );
-      final asked = batch.toSet();
-      for (final item in parse(response)) {
-        final id = item.imdbId?.toLowerCase();
-        if (id != null && asked.contains(id)) byId.putIfAbsent(id, () => item);
-      }
+      byId.addAll(await _byImdb(type, ids.skip(start).take(_batch).toSet()));
       if (byId.length >= enough) break;
     }
     return [for (final id in ids) ?byId[id]];
+  }
+
+  /// The films of [ids] this server has, by their IMDb ids.
+  Future<Map<String, AggregatedItem>> filmsByImdb(Set<String> ids) async {
+    final all = ids.toList();
+    final found = <String, AggregatedItem>{};
+    for (var start = 0; start < all.length; start += _batch) {
+      found.addAll(
+        await _byImdb('Movie', all.skip(start).take(_batch).toSet()),
+      );
+    }
+    return found;
+  }
+
+  Future<Map<String, AggregatedItem>> _byImdb(
+    String type,
+    Set<String> ids,
+  ) async {
+    final response = await _client.itemsApi.getItems(
+      recursive: true,
+      includeItemTypes: [type],
+      collapseBoxSetItems: false,
+      anyProviderIdEquals: [for (final id in ids) 'imdb.$id'].join(','),
+      // Bounds the answer from a server that ignores the filter.
+      limit: ids.length * 2,
+      fields: fields,
+      enableTotalRecordCount: false,
+    );
+    final found = <String, AggregatedItem>{};
+    for (final item in parse(response)) {
+      final id = item.imdbId?.toLowerCase();
+      if (id != null && ids.contains(id)) found.putIfAbsent(id, () => item);
+    }
+    return found;
+  }
+
+  static const _page = 60;
+
+  /// Reads every film and show of a [genre] or of [studios], a page at a time:
+  /// for a genre what people are watching of it first, and then the rest from
+  /// the newest down. An empty page is the end.
+  Future<List<AggregatedItem>> Function(int start) reader({
+    String? genre,
+    List<String>? studios,
+  }) {
+    final seen = <String>{};
+    var read = 0;
+    var ended = false;
+    return (start) async {
+      if (start == 0) {
+        seen.clear();
+        read = 0;
+        ended = false;
+      }
+      final page = <AggregatedItem>[];
+      if (start == 0 && genre != null) {
+        final popular = await Future.wait([
+          for (final list in const [TrendingList.movies, TrendingList.series])
+            trending(list, genre: genre, enough: _page),
+        ]);
+        page.addAll(takingTurns(popular).where((item) => seen.add(item.id)));
+      }
+      while (!ended && page.length < _page ~/ 3) {
+        final more = await ask(
+          sortBy: 'PremiereDate,SortName',
+          genres: genre == null ? null : [genre],
+          studios: studios,
+          start: read,
+          limit: _page,
+        );
+        read += _page;
+        ended = more.isEmpty;
+        page.addAll(more.where((item) => seen.add(item.id)));
+      }
+      return page;
+    };
   }
 
   List<AggregatedItem> parse(Map<String, dynamic> response) =>

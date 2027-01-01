@@ -1,6 +1,7 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:material_symbols_icons/symbols.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 const _appleIconPalette = <Color>[
   Color(0xFF34C759),
@@ -394,4 +395,10 @@ Color appleSettingsIconColor(IconData icon) =>
 IconData cupertinoGlyphFor(IconData material) =>
     _cupertinoForMaterial[material] ?? material;
 
-String? sfSymbolNameFor(IconData material) => _sfForMaterial[material];
+String? sfSymbolNameFor(IconData material) {
+  final symbol = _sfForMaterial[material];
+  // This app's own interface has no AirPlay, so nothing in it looks like it.
+  return symbol == 'airplayvideo' && AppScope.current.ownInterface
+      ? null
+      : symbol;
+}

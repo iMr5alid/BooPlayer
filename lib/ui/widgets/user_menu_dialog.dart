@@ -15,6 +15,7 @@ import '../../auth/repositories/session_repository.dart';
 import '../../auth/repositories/user_repository.dart';
 import '../../auth/services/silo_household.dart';
 import '../../auth/store/authentication_store.dart';
+import '../../booplayer/viewer_profile.dart';
 import '../../data/services/avatar_pack_service.dart';
 import '../../data/services/media_server_client_factory.dart';
 import '../../l10n/app_localizations.dart';
@@ -468,9 +469,12 @@ class _AccountDialogState extends State<_AccountDialog> {
 
   _StoredAccount? get _activeAccount => _accounts.where(_isActive).firstOrNull;
 
+  static String _nameOf(_StoredAccount account) =>
+      ViewerProfiles.instance.nameOf(account.user.id, account.user.name);
+
   ProfileEntry _entryFor(_StoredAccount account) => ProfileEntry(
     id: account.user.id,
-    name: account.user.name,
+    name: _nameOf(account),
     avatarUrl: _avatarUrl(account),
     badge: _isActive(account)
         ? ProfileBadge.active
@@ -561,7 +565,8 @@ class _AccountDialogState extends State<_AccountDialog> {
           activeIsSilo ? l10n.siloApproveSignIn : l10n.quickConnect,
           () => Navigator.of(context).pop(_AccountDialogAction.quickConnect),
         ),
-        if (activeServerSupports((f) => f.supportsRemoteControl))
+        if (!AppScope.current.ownInterface &&
+            activeServerSupports((f) => f.supportsRemoteControl))
           action(l10n.remoteControl, () {
             Navigator.of(context).pop();
             showRemoteControlDialog(context);
@@ -601,7 +606,7 @@ class _AccountDialogState extends State<_AccountDialog> {
                         ? const SizedBox.shrink()
                         : Text(
                             l10n.signedInAsOnServer(
-                              active.user.name,
+                              _nameOf(active),
                               active.server.name,
                             ),
                             textAlign: TextAlign.end,

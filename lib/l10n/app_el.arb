@@ -11482,10 +11482,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "Πάσχα",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "Pride",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -20624,14 +20620,6 @@
     "siloSectionSeasonalChristmasRomcoms": "Χριστουγεννιάτικες ρομαντικές κωμωδίες",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "Πασχαλινές ιστορίες",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "Πασχαλινές ταινίες",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "Οικογενειακά αγαπημένα",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

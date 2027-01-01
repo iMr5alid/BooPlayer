@@ -44,6 +44,8 @@ class NavigationLayout extends StatefulWidget {
   ];
 
   static NavbarPosition sanitizeNavbarPosition(NavbarPosition position) {
+    // This app's own interface has one bar, and its place isn't a setting.
+    if (amberTouch && allowBottomNavbar) return NavbarPosition.bottom;
     if (position == NavbarPosition.bottom && !allowBottomNavbar) {
       return NavbarPosition.top;
     }
@@ -157,6 +159,7 @@ class _NavigationLayoutState extends State<NavigationLayout>
   bool _keyboardVisible = false;
 
   // Split shrinks while the user scrolls down and comes back on the way up.
+  // This app's own bar leaves altogether.
   // The flag only flips at the thresholds, so scrolling rebuilds nothing.
   final _bottomMinimized = ValueNotifier<bool>(false);
   bool _userScrolling = false;
@@ -173,7 +176,7 @@ class _NavigationLayoutState extends State<NavigationLayout>
     if (_position != storedPosition) {
       _prefs.set(UserPreferences.navbarPosition, _position);
     }
-    _bottomStyle = _prefs.get(UserPreferences.bottomNavbarStyle);
+    _bottomStyle = BottomNavbar.currentStyle;
     _prefs.addListener(_onPrefsChanged);
     WidgetsBinding.instance.addObserver(this);
     NavigationLayout.positionNotifier.addListener(_onPositionNotified);
@@ -275,7 +278,7 @@ class _NavigationLayoutState extends State<NavigationLayout>
     // as well.
     _refreshPosition();
     // The bar's height, and with it the content inset, depends on the style.
-    final style = _prefs.get(UserPreferences.bottomNavbarStyle);
+    final style = BottomNavbar.currentStyle;
     if (style == _bottomStyle) return;
     _expandBottomBar();
     setState(() => _bottomStyle = style);

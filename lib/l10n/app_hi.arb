@@ -11271,10 +11271,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "ईस्टर",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "प्राइड",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -20588,14 +20584,6 @@
     "siloSectionSeasonalChristmasRomcoms": "क्रिसमस रॉम-कॉम",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "ईस्टर कहानियाँ",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "ईस्टर फ़िल्में",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "परिवार के पसंदीदा",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

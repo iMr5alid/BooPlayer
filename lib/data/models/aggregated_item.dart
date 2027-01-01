@@ -28,7 +28,8 @@ class AggregatedItem {
   }
 
   /// The name to show, in the language the viewer wants titles in.
-  String get name => WorkTitles.instance.nameOf(rawData) ?? serverName;
+  String get name =>
+      WorkTitles.instance.nameOf(rawData, serverId) ?? serverName;
 
   /// The name as the server has it, for anything that has to stay the same.
   String get serverName => rawData['Name'] as String? ?? '';

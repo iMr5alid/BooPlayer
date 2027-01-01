@@ -136,7 +136,6 @@ void main() {
       SeasonalEffect.petals,
       SeasonalEffect.halloween,
       SeasonalEffect.valentines,
-      SeasonalEffect.easter,
       SeasonalEffect.pride,
       SeasonalEffect.lunar,
       SeasonalEffect.diwali,

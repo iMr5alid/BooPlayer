@@ -100,7 +100,7 @@ class SeasonalPointer extends StatelessWidget {
     final styles = [
       if (resolved != null)
         for (final style in FollowerStyle.forEffect(resolved))
-          if (!style.onlyOnCards) style,
+          style,
     ];
     final active =
         enabled &&

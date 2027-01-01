@@ -7,6 +7,7 @@ import 'package:server_core/server_core.dart';
 import '../../../auth/repositories/server_repository.dart';
 import '../../../auth/repositories/session_repository.dart';
 import '../../../auth/repositories/user_repository.dart';
+import '../../../booplayer/viewer_profile.dart';
 import '../../../data/models/aggregated_library.dart';
 import '../../../data/repositories/multi_server_repository.dart';
 import '../../../data/repositories/user_views_repository.dart';
@@ -37,6 +38,7 @@ class BottomNavController extends ChangeNotifier {
     _messages?.addListener(notifyListeners);
     _achievements?.addListener(notifyListeners);
     _savedMedia?.addListener(notifyListeners);
+    ViewerProfiles.instance.addListener(notifyListeners);
     _userSub = _userRepo.currentUserStream.listen((_) {
       _loadUser();
       notifyListeners();
@@ -80,10 +82,20 @@ class BottomNavController extends ChangeNotifier {
   List<AggregatedLibrary> _libraries = const [];
   String? _userImageUrl;
   String _userName = '';
+  String? _userId;
   bool _hubOpen = false;
 
   String? get userImageUrl => _userImageUrl;
-  String get userName => _userName;
+
+  /// What to call the viewer: the name they picked, or the account's.
+  String get userName => ViewerProfiles.instance.nameOf(_userId, _userName);
+
+  /// The account itself, an email address for many, when it isn't already
+  /// what the viewer is called.
+  String? get accountName => _userName == userName ? null : _userName;
+
+  /// The cartoon the viewer picked to go by.
+  String? get avatar => ViewerProfiles.instance.avatarOf(_userId);
 
   /// Name of the server the user is signed in to, when it is known.
   String? get serverName {
@@ -145,8 +157,7 @@ class BottomNavController extends ChangeNotifier {
       gates: gates,
       barItems: barItems(),
       isAvailable: isAvailable,
-      savedAvailable:
-          DownloadsNavSlot.isOffered() && DownloadsNavSlot.hasSavedMedia(),
+      savedAvailable: savedVisible,
       shuffle: _prefs.get(UserPreferences.showShuffleButton),
       syncPlay: syncPlay,
       quickConnect: _activeServerHasQuickConnect,
@@ -156,6 +167,10 @@ class BottomNavController extends ChangeNotifier {
           : const {},
     );
   }
+
+  /// Whether there is anything saved on this device to go to.
+  bool get savedVisible =>
+      DownloadsNavSlot.isOffered() && DownloadsNavSlot.hasSavedMedia();
 
   /// Whether the bottom navbar hub lists server messages: the user turned the
   /// button on and the server has something to say.
@@ -234,6 +249,7 @@ class BottomNavController extends ChangeNotifier {
   void _loadUser() {
     final user = _userRepo.currentUser;
     _userName = user?.name ?? '';
+    _userId = user?.id;
     if (user == null) {
       _userImageUrl = null;
       return;
@@ -287,6 +303,7 @@ class BottomNavController extends ChangeNotifier {
   @override
   void dispose() {
     _disposed = true;
+    ViewerProfiles.instance.removeListener(notifyListeners);
     _prefs.removeListener(_onPrefsChanged);
     try {
       _viewsRepo.removeListener(_scheduleLibrariesReload);

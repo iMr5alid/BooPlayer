@@ -17,6 +17,7 @@ import '../../util/focus/dpad_keys.dart';
 import '../../util/platform_detection.dart';
 import '../navigation/destinations.dart';
 import 'adaptive/sf_symbol.dart';
+import 'amber/amber_surface.dart';
 import 'bounded_network_image.dart';
 import 'focus/focusable_wrapper.dart';
 import 'overlay_sheet.dart';
@@ -636,6 +637,13 @@ class _ShufflePickerState extends State<_ShufflePicker> {
   );
 
   Color get _muted => AppColorScheme.onSurface.withValues(alpha: 0.66);
+
+  /// Leaves the picker from any of its pages.
+  Widget _close(AppLocalizations l10n) => AmberIconButton(
+    icon: Icons.close_rounded,
+    tooltip: l10n.close,
+    onPressed: () => Navigator.of(context).pop(),
+  );
 
   // Some themes use a see-through background, and Home would show through it.
   Color get _background => AppColorScheme.background.withValues(alpha: 1);
@@ -1708,6 +1716,8 @@ class _ShufflePickerState extends State<_ShufflePicker> {
                   l10n.shufflePickProgressShort(current + 1, steps.length),
                   style: _text(14, weight: FontWeight.w600, color: _muted),
                 ),
+              const SizedBox(width: 12),
+              _close(l10n),
             ],
           ),
           const SizedBox(height: 14),
@@ -1868,19 +1878,28 @@ class _ShufflePickerState extends State<_ShufflePicker> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      Wrap(
-                        spacing: 6,
-                        runSpacing: 6,
-                        crossAxisAlignment: WrapCrossAlignment.center,
+                      Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          for (final step in steps)
-                            _chip(l10n, step, tv: false, editing: true),
-                          _pillButton(
-                            l10n.shufflePickStartOver,
-                            _startOver,
-                            tv: false,
-                            accent: true,
+                          Expanded(
+                            child: Wrap(
+                              spacing: 6,
+                              runSpacing: 6,
+                              crossAxisAlignment: WrapCrossAlignment.center,
+                              children: [
+                                for (final step in steps)
+                                  _chip(l10n, step, tv: false, editing: true),
+                                _pillButton(
+                                  l10n.shufflePickStartOver,
+                                  _startOver,
+                                  tv: false,
+                                  accent: true,
+                                ),
+                              ],
+                            ),
                           ),
+                          const SizedBox(width: 12),
+                          _close(l10n),
                         ],
                       ),
                       const Spacer(),

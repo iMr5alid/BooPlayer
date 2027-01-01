@@ -10482,10 +10482,6 @@
     "@portrait": {
         "description": "Orientation choice: the device held upright"
     },
-    "holidayEaster": "Velykos",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "landscape": "Gulsčias",
     "@landscape": {
         "description": "Orientation choice: the device held sideways"
@@ -14660,14 +14656,6 @@
     "siloSectionSeasonalFamilyMovieNight": "Šeimos filmų vakaras",
     "@siloSectionSeasonalFamilyMovieNight": {
         "description": "Title of a seasonal row on a Silo server's Home (familyMovieNight)"
-    },
-    "siloSectionSeasonalEasterFamily": "Velykiniai filmai",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFaith": "Velykų istorijos",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalChristmasRomcoms": "Kalėdinės romantinės komedijos",
     "@siloSectionSeasonalChristmasRomcoms": {

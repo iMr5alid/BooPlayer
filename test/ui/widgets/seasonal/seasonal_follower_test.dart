@@ -368,32 +368,11 @@ void main() {
     await tester.pumpWidget(const SizedBox.shrink());
   });
 
-  testWidgets('Easter brings only its egg to the pointer', (tester) async {
-    await tester.pumpWidget(
-      const MaterialApp(
-        home: SeasonalPointer(
-          effect: 'easter',
-          enabled: true,
-          child: SizedBox.expand(),
-        ),
-      ),
-    );
-    final dynamic painter = tester
-        .widget<CustomPaint>(find.byWidgetPredicate((w) => w is CustomPaint && w.painter != null))
-        .painter;
-    expect(
-      [for (final follower in painter.followers as List<SeasonalFollower>) follower.style],
-      [FollowerStyle.easterEgg],
-    );
-    await tester.pumpWidget(const SizedBox.shrink());
-  });
-
   test('each holiday effect brings its own followers', () {
     expect(FollowerStyle.forEffect(SeasonalEffect.halloween), [FollowerStyle.planchette]);
     expect(FollowerStyle.forEffect(SeasonalEffect.valentines), [FollowerStyle.cupidArrow]);
     expect(FollowerStyle.forEffect(SeasonalEffect.fireworks), [FollowerStyle.sparkler]);
     expect(FollowerStyle.forEffect(SeasonalEffect.christmas), [FollowerStyle.sleigh]);
-    expect(FollowerStyle.forEffect(SeasonalEffect.easter), [FollowerStyle.bunnyEars, FollowerStyle.easterEgg]);
     expect(FollowerStyle.forEffect(SeasonalEffect.lunar), [FollowerStyle.lantern]);
     expect(FollowerStyle.forEffect(SeasonalEffect.diwali), [FollowerStyle.diya]);
     expect(FollowerStyle.forEffect(SeasonalEffect.pride), [FollowerStyle.rainbow]);
@@ -411,7 +390,6 @@ void main() {
   testWidgets('the effects layer brings the followers for its effect', (tester) async {
     for (final (effect, styles) in [
       ('pride', [FollowerStyle.rainbow]),
-      ('easter', [FollowerStyle.bunnyEars, FollowerStyle.easterEgg]),
       ('snow', <FollowerStyle>[]),
     ]) {
       await tester.pumpWidget(
@@ -439,7 +417,7 @@ void main() {
   testWidgets('every follower draws and paints', (tester) async {
     for (final style in FollowerStyle.values) {
       final follower = SeasonalFollower(style)..rasterize(2);
-      final landing = style.onlyOnNav ? FollowerLanding.below : FollowerLanding.card;
+      const landing = FollowerLanding.card;
       for (var i = 0; i < 30; i++) {
         follower.step(
           0.03,
@@ -477,30 +455,6 @@ void main() {
     expect(climbed, isTrue, reason: 'it tips its nose on the way up');
     expect(sleigh.position!.dx, closeTo(panel.right + 8 + 32, 0.1));
     expect(sleigh.angle.abs(), lessThan(0.01));
-  });
-
-  test('Easter hands over from the ears on a card to the egg on the nav', () {
-    const size = Size(960, 540);
-    final ears = SeasonalFollower(FollowerStyle.bunnyEars);
-    final egg = SeasonalFollower(FollowerStyle.easterEgg);
-    void stepBoth(Rect focus, FollowerLanding landing) {
-      for (var i = 0; i < 40; i++) {
-        ears.step(0.03, focus, size, landing: landing);
-        egg.step(0.03, focus, size, landing: landing);
-      }
-    }
-
-    const card = Rect.fromLTWH(200, 200, 150, 220);
-    stepBoth(card, FollowerLanding.card);
-    expect(ears.opacity, 1);
-    expect(egg.opacity, 0);
-    expect(ears.position, Offset(card.right - 40, card.top));
-
-    const button = Rect.fromLTWH(100, 24, 120, 42);
-    stepBoth(button, FollowerLanding.below);
-    expect(ears.opacity, 0);
-    expect(egg.opacity, 1);
-    expect(egg.position!.dx, closeTo(button.center.dx, 0.1));
   });
 
   test('the lantern hangs beside the card, swings when it moves, then settles', () {

@@ -48,27 +48,31 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
           builder: (context, _) => ListView(
             padding: EdgeInsets.only(bottom: bottomPad),
             children: [
-              _SectionHeader(l10n.navigation),
-              adaptiveListSection(
-                children: [
-                  _TvSettingsListTile(
-                    autofocus: true,
-                    leading: const Icon(Icons.view_sidebar),
-                    title: Text(l10n.navigationBar),
-                    subtitle: Text(l10n.navbarStyleToolbarAppearance),
-                    onTap: () => context.pushSettingsScreen(
-                      const _NavigationCategoryScreen(),
-                    ),
-                  ),
-                  if (GamepadNavigationScope.isConfigurable)
-                    SwitchPreferenceTile(
-                      preference: UserPreferences.gamepadNavigationEnabled,
-                      title: l10n.gamepadNavigation,
-                      subtitle: l10n.gamepadNavigationDescription,
-                      icon: Icons.sports_esports_outlined,
-                    ),
-                ],
-              ),
+              // This app's own bar is the same for everyone.
+              if (!amberTouch || GamepadNavigationScope.isConfigurable) ...[
+                _SectionHeader(l10n.navigation),
+                adaptiveListSection(
+                  children: [
+                    if (!amberTouch)
+                      _TvSettingsListTile(
+                        autofocus: true,
+                        leading: const Icon(Icons.view_sidebar),
+                        title: Text(l10n.navigationBar),
+                        subtitle: Text(l10n.navbarStyleToolbarAppearance),
+                        onTap: () => context.pushSettingsScreen(
+                          const _NavigationCategoryScreen(),
+                        ),
+                      ),
+                    if (GamepadNavigationScope.isConfigurable)
+                      SwitchPreferenceTile(
+                        preference: UserPreferences.gamepadNavigationEnabled,
+                        title: l10n.gamepadNavigation,
+                        subtitle: l10n.gamepadNavigationDescription,
+                        icon: Icons.sports_esports_outlined,
+                      ),
+                  ],
+                ),
+              ],
               _SectionHeader(l10n.layout),
               adaptiveListSection(
                 children: [
@@ -98,6 +102,8 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                   ),
                 ],
               ),
+              // The app's own look is the only one it wears.
+              if (!AppScope.current.ownInterface) ...[
               _SectionHeader(l10n.theme),
               adaptiveListSection(
                 children: [
@@ -165,6 +171,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                     ),
                 ],
               ),
+              ],
               _SectionHeader(l10n.display),
               if (AppScope.current.ownInterface)
                 adaptiveListSection(

@@ -1,3 +1,4 @@
+import 'booplayer/viewer_profile.dart';
 import 'dart:async';
 
 import 'package:audio_session/audio_session.dart';
@@ -16,6 +17,7 @@ import 'package:screen_retriever/screen_retriever.dart';
 import 'package:window_manager/window_manager.dart';
 
 import 'app.dart';
+import 'booplayer/arabic_art.dart';
 import 'booplayer/artwork_choices.dart';
 import 'booplayer/home_layout.dart';
 import 'booplayer/work_titles.dart';
@@ -40,6 +42,7 @@ import 'data/services/log_service.dart';
 import 'auth/store/authentication_preferences.dart';
 import 'data/services/plugin_sync_service.dart';
 import 'data/services/storage_path_service.dart';
+import 'ui/widgets/amber/amber_notice.dart';
 import 'util/focus/input_mode_tracker.dart';
 import 'util/macos_touch_input.dart';
 import 'util/scroll_sensitivity_binding.dart';
@@ -1041,7 +1044,16 @@ void main() async {
   await ArtworkChoices.instance.load();
   await HomeLayout.instance.load();
   if (AppScope.current.ownInterface) {
+    AmberNotice.navigator = appRouter.routerDelegate.navigatorKey;
     await WorkTitles.instance.load();
+    await (ViewerProfiles.instance..active = true).load();
+    await ArabicArt.instance.load();
+    ArabicArt.instance
+      ..serverOf = ((serverId) => GetIt.instance<MediaServerClientFactory>()
+          .clientForServerOrActive(serverId)
+          .adminItemsApi)
+      ..onFound = ArtworkChoices.instance.refresh
+      ..on = WorkTitles.instance.arabic;
     WorkTitles.instance
       ..active = true
       ..readShows = (serverId, ids) async {

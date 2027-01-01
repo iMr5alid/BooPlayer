@@ -14016,10 +14016,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "Paște",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "Pride",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -20794,14 +20790,6 @@
     "siloSectionSeasonalChristmasRomcoms": "Comedii romantice de Crăciun",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "Povești de Paște",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "Filme de Paște",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "Favoritele familiei",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

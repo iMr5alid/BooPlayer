@@ -9,6 +9,7 @@ import '../../preference/user_preferences.dart';
 import '../../util/platform_detection.dart';
 import '../database/offline_database_location.dart';
 import 'macos_download_dir.dart';
+import 'download_folder.dart';
 import 'media_store_service.dart';
 
 class StoragePathService {
@@ -73,10 +74,10 @@ class StoragePathService {
     if (PlatformDetection.isAndroid) {
       final extDir = await getExternalStorageDirectory();
       final base = extDir ?? await getApplicationDocumentsDirectory();
-      dir = Directory('${base.path}/Moonfin');
+      dir = await DownloadFolder.within(base);
     } else if (PlatformDetection.isIOS) {
       final docs = await getApplicationDocumentsDirectory();
-      dir = Directory('${docs.path}/Moonfin');
+      dir = await DownloadFolder.within(docs);
     } else {
       final support = PlatformDetection.isAppleTV
           ? await getApplicationCacheDirectory()
@@ -87,6 +88,15 @@ class StoragePathService {
     if (!await dir.exists()) await dir.create(recursive: true);
     _cachedRoot = dir;
     return dir;
+  }
+
+  /// Where the system put this app's own files, with the download folder in
+  /// it. Null where downloads have no folder to show by name.
+  Future<Directory?> getDownloadBase() async {
+    if (PlatformDetection.isIOS) return getApplicationDocumentsDirectory();
+    if (!PlatformDetection.isAndroid) return null;
+    return await getExternalStorageDirectory() ??
+        await getApplicationDocumentsDirectory();
   }
 
   /// Hidden folder inside the offline root where the download engine stages
@@ -141,7 +151,7 @@ class StoragePathService {
       // writes, so it isn't worth offering twice.
       for (final volume in volumes.skip(1)) {
         if (await volume.exists()) {
-          removable.add(Directory('${volume.path}/Moonfin'));
+          removable.add(await DownloadFolder.within(volume));
         }
       }
       return removable;

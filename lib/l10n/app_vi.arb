@@ -11283,10 +11283,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "Lễ Phục sinh",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "Tháng Tự hào",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -20600,14 +20596,6 @@
     "siloSectionSeasonalChristmasRomcoms": "Phim hài lãng mạn Giáng sinh",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "Câu chuyện Phục sinh",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "Phim Phục sinh",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "Phim gia đình yêu thích",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

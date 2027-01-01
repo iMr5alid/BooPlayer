@@ -907,6 +907,11 @@ class EmbyItemsApi implements ItemsApi {
 
   @override
   Future<void> downloadRemoteSubtitle(String itemId, String subtitleId) async {
-    await _dio.post('/Items/$itemId/RemoteSearch/Subtitles/$subtitleId');
+    // A server plugin can hold the answer while it times the subtitle to the
+    // sound, which takes minutes for a long film.
+    await _dio.post(
+      '/Items/$itemId/RemoteSearch/Subtitles/$subtitleId',
+      options: Options(receiveTimeout: const Duration(minutes: 6)),
+    );
   }
 }

@@ -12,11 +12,13 @@ import 'package:flutter/widgets.dart'
         PageRoute,
         WidgetsBinding;
 
+import '../../booplayer/one_language.dart';
 import '../../l10n/current_app_localizations.dart';
 import '../../ui/navigation/app_router.dart';
 import '../../ui/navigation/destinations.dart';
 import '../../ui/navigation/home_refresh_bus.dart';
 import '../../ui/screensaver/screensaver_controller.dart';
+import '../../ui/widgets/amber/amber_notice.dart';
 import '../../ui/widgets/overlay_sheet.dart';
 import '../../ui/widgets/floating_notification.dart';
 
@@ -2008,6 +2010,16 @@ class SessionRepository {
       _ => false,
     };
     final l10n = currentAppLocalizations();
+    if (AppScope.current.ownInterface) {
+      final arabic = l10n.localeName.startsWith('ar');
+      text = inOneLanguage(text, arabic: arabic);
+      if (header != null) header = inOneLanguage(header, arabic: arabic);
+      if (nativePlayer == null &&
+          !background &&
+          AmberNotice.show(text, busy: saysInProgress(text))) {
+        return;
+      }
+    }
     final title = (header != null && header.trim().isNotEmpty)
         ? header.trim()
         : l10n.serverMessagesNotificationTitle;

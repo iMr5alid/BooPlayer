@@ -86,6 +86,7 @@ import '../../../preference/seerr_row_config.dart';
 import '../../navigation/destinations.dart';
 import '../admin/admin_nav.dart';
 import '../after_hours/after_hours_trigger.dart';
+import '../amber/viewer_profile_screen.dart';
 import '../setup/setup_wizard_gate.dart';
 import '../setup/setup_wizard_previews.dart' show SetupPreviewData;
 import '../../widgets/adaptive/adaptive_dialog.dart';
@@ -323,6 +324,10 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
   Widget? _stage;
   Object? _stageLayout;
 
+  /// Whether a page is open over its category's, which then has the whole
+  /// screen in the app's own look.
+  late final _pages = _PageDepth();
+
   Timer? _pageTimer;
   List<_SettingsCategory> _categories = const [];
   int _categoryIndex = 0;
@@ -455,6 +460,7 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
   void dispose() {
     SettingsPanel.backHandlers.remove(_handleBack);
     _pageTimer?.cancel();
+    _pages.dispose();
     _preview.dispose();
     _listScope.dispose();
     _categoryFocus.dispose();
@@ -505,6 +511,13 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
       MediaQuery.sizeOf(context).height - MediaQuery.paddingOf(context).top - 8;
 
   void _openSearch() {
+    if (amberTouch) {
+      setState(() => _searchOpen = true);
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) _searchFieldFocus.requestFocus();
+      });
+      return;
+    }
     _sheetBeforeSearch = _sheetHeight.value;
     setState(() => _searchOpen = true);
     _slideSheet(_sheetMaxHeight);
@@ -828,8 +841,12 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
           () => const _ServicesScreen(),
         ),
       _SettingsCategory(
-        l10n.aboutTitle,
-        l10n.settingsAboutSubtitle,
+        AppScope.current.ownInterface
+            ? l10n.settingsReportAnIssue
+            : l10n.aboutTitle,
+        AppScope.current.ownInterface
+            ? l10n.settingsReportAnIssueSubtitle
+            : l10n.settingsAboutSubtitle,
         () => const _AboutCategoryScreen(),
       ),
     ];
@@ -904,6 +921,7 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
           maintainState: true,
           child: Navigator(
             key: _listNavKey,
+            observers: [_pages],
             onGenerateRoute: (_) {
               final category = _categories[_categoryIndex];
               _shownCategory = category.title;
@@ -1172,6 +1190,7 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
     Widget search,
     Widget list,
   ) {
+    if (amberTouch) return _buildPage(context, l10n, search, list);
     final window = MediaQuery.sizeOf(context);
     if (DeviceHinge.isLaptopPosture(context)) {
       return _buildLaptop(context, l10n, search, list);
@@ -1179,6 +1198,89 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
     return window.width > window.height
         ? _buildTouchPanel(context, l10n, search, list)
         : _buildSheet(context, l10n, search, list);
+  }
+
+  /// The app's own look: a page of its own, with nothing of the app behind it.
+  /// A screen opened from it takes its title and tabs away and stands under
+  /// its own.
+  Widget _buildPage(
+    BuildContext context,
+    AppLocalizations l10n,
+    Widget search,
+    Widget list,
+  ) {
+    final safe = MediaQuery.paddingOf(context);
+    final keyboard = MediaQuery.viewInsetsOf(context).bottom;
+    final head = Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(12, 6, 12, 4),
+          child: _searchOpen
+              ? _searchRow(context, search)
+              : Row(
+                  spacing: 12,
+                  children: [
+                    AmberIconButton(
+                      icon: Icons.arrow_back_rounded,
+                      tooltip: MaterialLocalizations.of(
+                        context,
+                      ).backButtonTooltip,
+                      onPressed: _closeSettingsPanel,
+                    ),
+                    Expanded(child: _title(l10n, 24)),
+                    AmberIconButton(
+                      icon: Icons.search_rounded,
+                      tooltip: l10n.settingsSearchHint,
+                      onPressed: _openSearch,
+                    ),
+                  ],
+                ),
+        ),
+        if (!_searchOpen && _categories.length > 1) _categoryStrip(),
+      ],
+    );
+    return Padding(
+      padding: EdgeInsets.fromLTRB(safe.left, safe.top, safe.right, keyboard),
+      child: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 760),
+          child: Column(
+            children: [
+              ValueListenableBuilder<bool>(
+                valueListenable: _pages.inside,
+                builder: (context, inside, child) => AnimatedSize(
+                  duration: const Duration(milliseconds: 160),
+                  curve: Curves.easeOutCubic,
+                  alignment: Alignment.topCenter,
+                  child: inside && !_searchOpen
+                      ? const SizedBox(width: double.infinity)
+                      : child,
+                ),
+                child: head,
+              ),
+              Expanded(
+                // On its own, or the screens in it hide the header from a
+                // screen reader.
+                child: Semantics(
+                  container: true,
+                  child: _EdgeBack(
+                    onBack: () {
+                      if (!_handleBack()) _closeSettingsPanel();
+                    },
+                    child: MediaQuery.removeViewInsets(
+                      context: context,
+                      removeBottom: true,
+                      child: list,
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
   }
 
   Widget _closeButton(BuildContext context) => _RoundButton(
@@ -1210,13 +1312,7 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
     spacing: 8,
     children: [
       _closeButton(context),
-      Expanded(
-        // The preview follows the setting in hand, so the app's own look has
-        // the page's name here and one row of tabs, not two.
-        child: amberTouch
-            ? Center(child: _title(l10n, 18))
-            : SettingsPreviewScenes(controller: _preview),
-      ),
+      Expanded(child: SettingsPreviewScenes(controller: _preview)),
       _searchButton(l10n),
     ],
   );

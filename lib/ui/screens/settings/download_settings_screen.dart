@@ -9,6 +9,7 @@ import 'package:get_it/get_it.dart';
 import 'package:jellyfin_preference/jellyfin_preference.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:permission_handler/permission_handler.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../../data/database/offline_database.dart';
 import '../../../data/models/download_quality.dart';
@@ -30,6 +31,7 @@ import '../../../util/tv_image_cache_stub.dart'
 import '../../../l10n/app_localizations.dart';
 import 'settings_app_bar.dart';
 import '../../widgets/adaptive/adaptive_dialog.dart';
+import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/adaptive/adaptive_list_section.dart';
 import '../../widgets/overlay_sheet.dart';
 import '../../widgets/focus/dpad_list_tile.dart';
@@ -49,6 +51,7 @@ class DownloadSettingsScreen extends ConsumerWidget {
     final prefs = ref.watch(userPreferencesProvider);
     final qualityName = prefs.get(UserPreferences.defaultDownloadQuality);
     final wifiOnly = prefs.get(UserPreferences.downloadWifiOnly);
+    final showProgress = prefs.get(UserPreferences.showDownloadProgress);
     final reportActivity = prefs.get(UserPreferences.reportDownloadsAsActivity);
     final storageLimitMb = prefs.get(UserPreferences.downloadStorageLimitMb);
     final removeWatchedHours = prefs.get(
@@ -113,7 +116,8 @@ class DownloadSettingsScreen extends ConsumerWidget {
                       onChanged: (v) =>
                           prefs.set(UserPreferences.downloadWifiOnly, v),
                     ),
-                  if (!PlatformDetection.isWeb)
+                  if (!PlatformDetection.isWeb &&
+                      !AppScope.current.ownInterface)
                     DpadSwitchListTile(
                       useSettingsIconShell: true,
                       secondary: const Icon(Icons.podcasts),
@@ -122,6 +126,16 @@ class DownloadSettingsScreen extends ConsumerWidget {
                       value: reportActivity,
                       onChanged: (v) =>
                           prefs.set(UserPreferences.reportDownloadsAsActivity, v),
+                    ),
+                  if (amberTouch)
+                    DpadSwitchListTile(
+                      useSettingsIconShell: true,
+                      secondary: const Icon(Icons.downloading_rounded),
+                      title: Text(l10n.showDownloadProgress),
+                      subtitle: Text(l10n.showDownloadProgressSubtitle),
+                      value: showProgress,
+                      onChanged: (v) =>
+                          prefs.set(UserPreferences.showDownloadProgress, v),
                     ),
                   DpadListTile(
                     useSettingsIconShell: true,

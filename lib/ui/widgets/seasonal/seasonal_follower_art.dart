@@ -557,69 +557,6 @@ abstract final class FollowerArt {
     canvas.restore();
   }
 
-  /// Two bunny ears, cut flat at the bottom so they seem to peek from behind a card.
-  static void bunnyEars(Canvas canvas) {
-    final ears = <(Path, Path)>[];
-    for (final (x, tilt) in const [(34.0, -0.2), (66.0, 0.16)]) {
-      final turn = Matrix4.translationValues(x, 104, 0)..rotateZ(tilt);
-      final outer = Path()
-        ..moveTo(-13, 0)
-        ..cubicTo(-16, -40, -14, -82, 0, -96)
-        ..cubicTo(14, -82, 16, -40, 13, 0)
-        ..close();
-      final inner = Path()
-        ..moveTo(-6.5, 0)
-        ..cubicTo(-9, -36, -7, -70, 0, -84)
-        ..cubicTo(7, -70, 9, -36, 6.5, 0)
-        ..close();
-      ears.add((outer.transform(turn.storage), inner.transform(turn.storage)));
-    }
-
-    canvas.save();
-    canvas.clipRect(const Rect.fromLTRB(-20, -20, 120, 100));
-    _shadow(
-      canvas,
-      Path()
-        ..addPath(ears[0].$1, Offset.zero)
-        ..addPath(ears[1].$1, Offset.zero),
-    );
-    for (final (outer, inner) in ears) {
-      final bounds = outer.getBounds();
-      canvas.drawPath(
-        outer,
-        Paint()
-          ..shader = ui.Gradient.linear(
-            bounds.centerLeft,
-            bounds.centerRight,
-            const [Color(0xFFD9D9D9), Color(0xFFFFFFFF), Color(0xFFCFCFCF)],
-            const [0, 0.4, 1],
-          ),
-      );
-      final innerBounds = inner.getBounds();
-      canvas.drawPath(
-        inner,
-        Paint()
-          ..shader = ui.Gradient.linear(
-            innerBounds.topCenter,
-            innerBounds.bottomCenter,
-            const [Color(0xFFFFD3DC), Color(0xFFF48FB1)],
-          ),
-      );
-      // Fine hairs along the outer edge soften it into fur.
-      final metrics = outer.computeMetrics().first;
-      final hair = Paint()
-        ..color = const Color(0x55FFFFFF)
-        ..strokeWidth = 0.6
-        ..strokeCap = StrokeCap.round;
-      for (var d = 0.0; d < metrics.length; d += 3) {
-        final tangent = metrics.getTangentForOffset(d)!;
-        final out = Offset(tangent.vector.dy, -tangent.vector.dx);
-        canvas.drawLine(tangent.position, tangent.position + out * 1.2, hair);
-      }
-    }
-    canvas.restore();
-  }
-
   /// A red paper lantern hanging from its cord, with gold caps and a tassel.
   static void lantern(Canvas canvas) {
     const body = Rect.fromLTRB(16, 20, 84, 78);
@@ -800,60 +737,6 @@ abstract final class FollowerArt {
         ),
     );
     canvas.restore();
-  }
-
-  /// A painted Easter egg resting on a tuft of grass.
-  static void easterEgg(Canvas canvas) {
-    const egg = Rect.fromLTRB(24, 12, 76, 88);
-    _shadow(canvas, Path()..addOval(egg));
-    canvas.drawOval(
-      egg,
-      Paint()
-        ..shader = ui.Gradient.radial(
-          const Offset(40, 32),
-          60,
-          const [Color(0xFFF3E5F5), Color(0xFFCE93D8), Color(0xFF9575CD)],
-          const [0, 0.55, 1],
-        ),
-    );
-    canvas.save();
-    canvas.clipPath(Path()..addOval(egg));
-    final band = Path()..moveTo(20, 52);
-    for (var k = 0; k <= 10; k++) {
-      band.lineTo(20 + k * 6, k.isEven ? 47 : 57);
-    }
-    canvas.drawPath(
-      band,
-      Paint()
-        ..color = const Color(0xFFFFF8E1)
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 3.5
-        ..strokeJoin = StrokeJoin.round,
-    );
-    final dot = Paint();
-    for (var k = 0; k < 5; k++) {
-      dot.color = k.isEven ? const Color(0xFFF48FB1) : const Color(0xFFFFF176);
-      canvas.drawCircle(Offset(32 + k * 9, 34 + (k.isEven ? 0 : 3)), 2.6, dot);
-      canvas.drawCircle(Offset(34 + k * 8, 70 + (k.isEven ? 3 : 0)), 2.4, dot);
-    }
-    canvas.restore();
-    canvas.drawOval(
-      Rect.fromCenter(center: const Offset(40, 26), width: 12, height: 8),
-      Paint()..color = const Color(0x66FFFFFF),
-    );
-    final blade = Paint()
-      ..strokeWidth = 2
-      ..strokeCap = StrokeCap.round;
-    final random = math.Random(4);
-    for (var k = 0; k < 18; k++) {
-      final x = 14 + k * 4.0;
-      blade.color = random.nextBool() ? const Color(0xFF7CB342) : const Color(0xFF558B2F);
-      canvas.drawLine(
-        Offset(x, 98),
-        Offset(x + (random.nextDouble() - 0.5) * 8, 84 - random.nextDouble() * 8),
-        blade,
-      );
-    }
   }
 
   /// A soft shadow under [silhouette], a little below it.

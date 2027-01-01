@@ -2,6 +2,7 @@ import 'package:dio/dio.dart';
 import 'package:get_it/get_it.dart';
 import 'package:server_core/server_core.dart';
 
+import '../booplayer/one_language.dart';
 import '../l10n/app_localizations.dart';
 import '../preference/user_preferences.dart';
 
@@ -23,6 +24,21 @@ List<String> remoteSubtitleFlags(
     if (subtitle['IsHashMatch'] == true) l10n.perfectMatch,
   ];
 }
+
+/// What a result is called. A server plugin may name its results in two
+/// languages at once.
+String remoteSubtitleName(
+  Map<String, dynamic> subtitle,
+  AppLocalizations l10n,
+) => _inAppLanguage(
+  subtitle['Name'] as String? ?? subtitle['Author'] as String? ?? l10n.subtitles,
+  l10n,
+);
+
+String _inAppLanguage(String text, AppLocalizations l10n) =>
+    AppScope.current.ownInterface
+    ? inOneLanguage(text, arabic: l10n.localeName.startsWith('ar'))
+    : text;
 
 /// Flags and detail as a single string, for a surface that can only take text.
 ///
@@ -55,7 +71,7 @@ String remoteSubtitleDetails(
 
   final provider = (subtitle['ProviderName'] as String?)?.trim();
   if (provider != null && provider.isNotEmpty) {
-    details.add(provider);
+    details.add(_inAppLanguage(provider, l10n));
   }
 
   final format = (subtitle['Format'] as String?)?.trim();
@@ -117,7 +133,10 @@ String remoteSubtitleErrorMessage(
     }
 
     if (detail != null && detail.isNotEmpty) {
-      return l10n.remoteSubtitleDetailError(action, detail);
+      return l10n.remoteSubtitleDetailError(
+        action,
+        _inAppLanguage(detail, l10n),
+      );
     }
     if (status != null) {
       return l10n.remoteSubtitleHttpError(action, status);

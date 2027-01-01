@@ -33,6 +33,7 @@ import '../../widgets/seerr/seerr_item_status.dart';
 import '../../widgets/seerr/seerr_request_dialog.dart';
 import '../../layout_tree/layout_scrim.dart';
 import 'detail_backdrop.dart';
+import 'detail_buttons.dart';
 import 'detail_layout_metrics.dart';
 import 'detail_logo.dart';
 import 'item_detail_screen.dart';
@@ -425,8 +426,12 @@ mixin DetailPage<T extends StatefulWidget> on State<T> {
     AppLocalizations l10n, {
     VoidCallback? onLeftEdge,
     bool shareRow = false,
+    Set<DetailButton> without = const {},
   }) {
-    final choices = actionsKey.currentState?.trackChoices(l10n);
+    final choices = actionsKey.currentState
+        ?.trackChoices(l10n)
+        .where((choice) => !without.contains(choice.kind))
+        .toList();
     if (choices == null && !pageViewModel.isSeerrOnly) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted && actionsKey.currentState != null) setState(() {});

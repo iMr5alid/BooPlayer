@@ -5,6 +5,7 @@ import 'package:server_core/server_core.dart';
 
 import '../../booplayer/personal_marks.dart';
 import '../../booplayer/show_calendar.dart';
+import '../../booplayer/watch_history.dart';
 import '../../booplayer/watch_summary.dart';
 import '../models/aggregated_item.dart';
 import '../services/amber_catalog.dart';
@@ -45,6 +46,14 @@ class AmberMeViewModel extends ChangeNotifier {
 
   int get yearNumber => _clock().year;
 
+  /// The year is summed up in its last month, and not before.
+  bool get isYearEnd => _clock().month == DateTime.december;
+
+  List<WatchedStretch> _history = const [];
+
+  /// Everything that was watched, the newest first, a season as one.
+  List<WatchedStretch> get history => _history;
+
   List<AggregatedItem> _recent = const [];
 
   /// What was watched last, a show once.
@@ -70,6 +79,7 @@ class AmberMeViewModel extends ChangeNotifier {
       final genresOf = {for (final show in shows.values) show.id: show.genres};
       _all = WatchSummary.of(watched, genresOf: genresOf);
       _year = WatchSummary.of(watched, genresOf: genresOf, year: yearNumber);
+      _history = historyOf(watched, shows: shows);
       final seen = <String>{};
       _recent = [
         for (final item in watched)

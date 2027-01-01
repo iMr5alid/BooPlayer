@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:moonfin/booplayer/film_series.dart';
 import 'package:moonfin/booplayer/home_layout.dart';
 import 'package:moonfin/booplayer/personal_marks.dart';
 import 'package:moonfin/booplayer/trending_titles.dart';
@@ -25,6 +26,28 @@ class _Items extends Fake implements ItemsApi {
     'Genres': [n % 3 == 0 ? 'Comedy' : 'Drama'],
     'ProviderIds': {'Imdb': 'tt$n'},
     'UserData': {'Played': played},
+  };
+
+  /// Five Rambo films, one without a picture, and three of The Matrix.
+  static final series = {
+    for (final (index, id) in const [
+      'tt0083944',
+      'tt0089880',
+      'tt0095956',
+      'tt0462499',
+      'tt1206885',
+      'tt0133093',
+      'tt0234215',
+      'tt0242653',
+    ].indexed)
+      'imdb.$id': {
+        'Id': id,
+        'Name': id,
+        'ServerId': 's',
+        'Type': 'Movie',
+        'BackdropImageTags': [if (index != 4) 'b'],
+        'ProviderIds': {'Imdb': id},
+      },
   };
 
   static bool _is(int n, List<String>? genres, List<String>? studios) =>
@@ -60,19 +83,6 @@ class _Items extends Fake implements ItemsApi {
         asked.add(args);
         final types = args[#includeItemTypes] as List<String>;
         final filters = args[#filters] as List<String>? ?? const [];
-        if (types.contains('BoxSet')) {
-          return Future.value(<String, dynamic>{
-            'Items': [
-              {
-                'Id': 'c1',
-                'Name': 'Trilogy',
-                'ServerId': 's',
-                'Type': 'BoxSet',
-                'ChildCount': 3,
-              },
-            ],
-          });
-        }
         if (filters.contains('IsPlayed')) {
           return Future.value(<String, dynamic>{
             'Items': [
@@ -82,6 +92,18 @@ class _Items extends Fake implements ItemsApi {
           });
         }
         final ids = args[#anyProviderIdEquals] as String?;
+        if (ids != null && ids.split(',').any(_Items.series.containsKey)) {
+          final wanted = ids.split(',').toSet();
+          return Future.value(<String, dynamic>{
+            'Items': [
+              // Any order, with one nobody asked for.
+              for (final MapEntry(:key, :value)
+                  in series.entries.toList().reversed)
+                if (wanted.contains(key)) value,
+              film(0),
+            ],
+          });
+        }
         final all = [
           for (var n = 0; n < 30; n++)
             if (_is(
@@ -113,10 +135,17 @@ class _Client extends Fake implements MediaServerClient {
 
 class _Trending extends Fake implements TrendingTitles {
   @override
-  Future<List<String>> load(TrendingList list, {bool refresh = false}) async =>
-      list.type == 'movie'
-      ? ['tt9', 'tt404', 'tt3', 'tt7', 'tt1']
-      : ['tt500'];
+  Future<OutsideList> load(
+    TrendingList list, {
+    String? genre,
+    bool refresh = false,
+  }) async => OutsideList(
+    list.type != 'movie'
+        ? ['tt500']
+        : genre == 'Drama'
+        ? ['tt28', 'tt404', 'tt2']
+        : ['tt9', 'tt404', 'tt3', 'tt7', 'tt1'],
+  );
 }
 
 void main() {
@@ -219,28 +248,76 @@ void main() {
     final tiles = vm.shelf(HomeSection.platforms)!.tiles;
     expect([for (final tile in tiles) tile.name], ['Netflix', 'HBO Max']);
     expect(tiles.first.count, 15);
-    final titles = await vm.titlesOf(tiles.last);
+    final titles = await vm.readerOf(tiles.last)(0);
     expect(titles.every((item) => int.parse(item.id.substring(1)).isOdd), isTrue);
   });
 
-  test('collections say how many titles are in them', () async {
+  test('the top turns through what is trending and here', () async {
+    final vm = home();
+    expect(vm.hero, isNull, reason: 'not known yet');
+    await vm.load();
+    expect([for (final item in vm.hero!) item.id], ['m9', 'm3', 'm7', 'm1']);
+    items.fails = true;
+    await vm.load(refresh: true);
+    expect(vm.hero, hasLength(4), reason: 'what was up there stays');
+  });
+
+  test('a server with nothing trending leaves the top empty', () async {
+    items.fails = true;
+    final vm = home();
+    await vm.load();
+    expect(vm.hero, isEmpty);
+  });
+
+  test('series are real ones with more than three films here', () async {
     final vm = home();
     await vm.load();
     final tile = vm.shelf(HomeSection.collections)!.tiles.single;
-    expect((tile.name, tile.count, tile.collection!.id), ('Trilogy', 3, 'c1'));
+    expect((tile.name, tile.count), ('Rambo', 5));
+    // In the order they came out, behind the newest that has a picture.
+    final films = await vm.readerOf(tile)(0);
+    expect(films.first.id, 'tt0083944');
+    expect(films.last.id, 'tt1206885');
+    expect(tile.face!.id, 'tt0462499');
+    expect(await vm.readerOf(tile)(5), isEmpty);
+  });
+
+  test('every known series is long enough and says each film once', () {
+    for (final series in FilmSeries.known) {
+      expect(series.films.length, greaterThanOrEqualTo(FilmSeries.fewest));
+      expect(series.films.toSet(), hasLength(series.films.length));
+      expect(series.films.every(RegExp(r'^tt\d{7,8}$').hasMatch), isTrue);
+      expect(series.arabic, matches(RegExp('[\u0600-\u06FF]')));
+    }
+    expect({
+      for (final series in FilmSeries.known) series.english,
+    }, hasLength(FilmSeries.known.length));
+  });
+
+  test('a genre opens on what is watched of it, then all the rest', () async {
+    final vm = home();
+    final read = vm.readerOf(
+      const HomeTile(name: 'Drama', face: null, isGenre: true),
+    );
+    final first = await read(0);
+    expect([for (final item in first.take(3)) item.id], ['m28', 'm2', 'm1']);
+    final all = {for (final item in first) item.id};
+    expect(all, hasLength(first.length));
+    expect(all, hasLength(20));
+    expect(await read(first.length), isEmpty);
   });
 
   test('a hidden row is not asked for until it is shown', () async {
     await HomeLayout.instance.setShown(HomeSection.collections, false);
     final vm = home();
     await vm.load();
-    bool askedForSets() => items.asked.any(
-      (args) => (args[#includeItemTypes] as List).contains('BoxSet'),
+    bool askedForSeries() => items.asked.any(
+      (args) => '${args[#anyProviderIdEquals]}'.contains('imdb.tt0083944'),
     );
-    expect(askedForSets(), isFalse);
+    expect(askedForSeries(), isFalse);
     await HomeLayout.instance.setShown(HomeSection.collections, true);
     await pumpEventQueue();
-    expect(askedForSets(), isTrue);
+    expect(askedForSeries(), isTrue);
     expect(vm.shelf(HomeSection.collections), isNotNull);
   });
 

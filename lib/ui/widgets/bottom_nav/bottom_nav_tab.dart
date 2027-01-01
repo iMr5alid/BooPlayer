@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
+import '../amber/amber_avatars.dart';
 import '../unread_badge.dart';
 import 'bottom_nav_metrics.dart';
 import '../user_avatar_image.dart';
@@ -109,6 +110,9 @@ class BottomNavAvatar extends StatelessWidget {
   final Color ring;
   final Color fallbackColor;
 
+  /// The cartoon the viewer picked, shown in place of their account's picture.
+  final String? avatar;
+
   const BottomNavAvatar({
     super.key,
     required this.imageUrl,
@@ -116,6 +120,7 @@ class BottomNavAvatar extends StatelessWidget {
     required this.size,
     required this.ring,
     required this.fallbackColor,
+    this.avatar,
   });
 
   @override
@@ -145,8 +150,31 @@ class BottomNavAvatar extends StatelessWidget {
       ),
       child: ClipOval(
         clipBehavior: AppColorScheme.isPixel ? Clip.none : Clip.antiAlias,
-        child: UserAvatarImage(url: url, size: size, fallback: fallback),
+        child: AmberAvatars.has(avatar)
+            ? AmberAvatarFace(id: avatar!)
+            : UserAvatarImage(url: url, size: size, fallback: fallback),
       ),
     );
   }
+}
+
+/// The account behind a viewer's name, mostly an email address. It reads left
+/// to right in every language, and a long one gets smaller rather than cut.
+class AccountNameLine extends StatelessWidget {
+  final String account;
+  final TextStyle style;
+
+  const AccountNameLine(this.account, {super.key, required this.style});
+
+  @override
+  Widget build(BuildContext context) => FittedBox(
+    fit: BoxFit.scaleDown,
+    alignment: AlignmentDirectional.centerStart,
+    child: Text(
+      account,
+      maxLines: 1,
+      textDirection: TextDirection.ltr,
+      style: style,
+    ),
+  );
 }

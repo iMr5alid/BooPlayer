@@ -122,6 +122,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
   required VoidCallback openAdmin,
   required VoidCallback openThemeEditor,
 }) {
+  final own = AppScope.current.ownInterface;
   final prefs = GetIt.instance<UserPreferences>();
   final detailStyle = detailSettingsStyle(prefs);
   final seerrAvailable = GetIt.instance<PluginSyncService>().seerrAvailable;
@@ -461,7 +462,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
   );
   final about = _SearchSection(
     slug: 'about',
-    path: [l10n.aboutTitle],
+    path: [own ? l10n.settingsReportAnIssue : l10n.aboutTitle],
     icon: Icons.info_outline,
     open: () => push(const _AboutCategoryScreen()),
   );
@@ -490,7 +491,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
             '${l10n.administration} ${l10n.settingsAdministrationSubtitle} '
             'server dashboard users',
       ),
-    if (showThemeEditor)
+    if (showThemeEditor && !own)
       _SettingsSearchEntry(
         id: 'theme-editor',
         title: l10n.themeEditor,
@@ -511,7 +512,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
       subtitle: l10n.requirePasswordWithToken,
       keywords: ['password'],
     ),
-    if (!PlatformDetection.isWeb) ...[
+    if (!PlatformDetection.isWeb && !own) ...[
       account.leaf('pref_user_sort_by', l10n.settingsSortServersBy, keywords: [
         'server order',
       ]),
@@ -537,6 +538,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
     ),
     pin.leaf('change', l10n.changePin, subtitle: l10n.setNewPinCode),
     pin.leaf('remove', l10n.removePin, subtitle: l10n.removePinProtection),
+    if (!own) ...[
     kidsMode.screen(
       keywords: ['kids', 'child', 'children', 'simple', 'lock', 'pin'],
     ),
@@ -552,7 +554,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
       l10n.recommendationsApplyParentalRatingCap,
       subtitle: l10n.recommendationsApplyParentalRatingCapSubtitle,
     ),
-
+    ],
 
     general.screen(keywords: ['language', 'clock', 'input', 'keyboard']),
     general.leaf('pref_language_override', l10n.interfaceLanguage, keywords: [
@@ -632,16 +634,18 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
         subtitle: l10n.gamepadNavigationDescription,
         keywords: ['gamepad', 'controller', 'input'],
       ),
-    style.leaf('pref_interface_style', l10n.interfaceStyle, keywords: [
-      'classic',
-      'modern',
-    ]),
+    if (!own)
+      style.leaf('pref_interface_style', l10n.interfaceStyle, keywords: [
+        'classic',
+        'modern',
+      ]),
     if (PlatformDetection.canOverrideInterfaceLayout)
       style.leaf('pref_interface_layout', l10n.interfaceLayout, keywords: [
         'tv mode',
         'leanback',
         'force',
       ]),
+    if (!own) ...[
     if (AppIconService.isAvailable)
       style.leaf('app_icon', l10n.appIcon, keywords: [
         'home screen',
@@ -660,6 +664,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
       'highlight',
       'accent',
     ]),
+    ],
     if (!PlatformDetection.useMobileUi)
       style.leaf(
         'pref_card_focus_expansion',
@@ -974,112 +979,115 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
       keywords: ['spoiler', 'collection', 'boxset', 'description', 'overview'],
     ),
 
-    navigation.screen(keywords: ['navbar', 'toolbar', 'sidebar']),
-    navigation.leaf('pref_navbar_position', l10n.navigationStyle, keywords: [
-      'navbar position',
-      'top',
-      'left',
-      'bottom',
-    ]),
-    navigation.leaf(
-      'pref_top_navbar_style',
-      l10n.topNavbarStyle,
-      keywords: ['tabline', 'atlas', 'top bar', 'tabs'],
-    ),
-    navigation.leaf(
-      'pref_sidebar_style',
-      l10n.sidebarStyle,
-      keywords: ['reel', 'mosaic', 'sidebar', 'tiles', 'wheel'],
-    ),
-    // Device gate only: the entries stay findable while another position is
-    // picked, like every other setting here.
-    if (NavigationLayout.allowBottomNavbar) ...[
-      navigation.leaf(
-        'pref_bottom_navbar_style',
-        l10n.bottomNavbarStyle,
-        keywords: ['dock', 'split', 'strip', 'bottom bar', 'tab bar'],
-      ),
-      bottomNavTabs.screen(keywords: [
-        'pin',
-        'tabs',
-        'bottom bar',
-        'reorder',
+    // This app's own bar is the same for everyone.
+    if (!amberTouch) ...[
+      navigation.screen(keywords: ['navbar', 'toolbar', 'sidebar']),
+      navigation.leaf('pref_navbar_position', l10n.navigationStyle, keywords: [
+        'navbar position',
+        'top',
+        'left',
+        'bottom',
       ]),
+      navigation.leaf(
+        'pref_top_navbar_style',
+        l10n.topNavbarStyle,
+        keywords: ['tabline', 'atlas', 'top bar', 'tabs'],
+      ),
+      navigation.leaf(
+        'pref_sidebar_style',
+        l10n.sidebarStyle,
+        keywords: ['reel', 'mosaic', 'sidebar', 'tiles', 'wheel'],
+      ),
+      // Device gate only: the entries stay findable while another position is
+      // picked, like every other setting here.
+      if (NavigationLayout.allowBottomNavbar) ...[
+        navigation.leaf(
+          'pref_bottom_navbar_style',
+          l10n.bottomNavbarStyle,
+          keywords: ['dock', 'split', 'strip', 'bottom bar', 'tab bar'],
+        ),
+        bottomNavTabs.screen(keywords: [
+          'pin',
+          'tabs',
+          'bottom bar',
+          'reorder',
+        ]),
+      ],
+      navigation.leaf('navbarColor', l10n.navbarColor),
+      navigation.leaf('navbarOpacity', l10n.navbarOpacity, keywords: [
+        'transparency',
+      ]),
+      navigation.leaf(
+        'pref_show_shuffle_button',
+        l10n.showShuffleButton,
+        subtitle: l10n.settingsShowShuffleButtonInNavigation,
+        keywords: ['random'],
+      ),
+      navigation.leaf(
+        'pref_shuffle_content_type',
+        l10n.settingsShuffleContentTypeFilter,
+        keywords: ['movies', 'shows'],
+      ),
+      navigation.leaf(
+        'pref_show_genres_button',
+        l10n.showGenresButton,
+        subtitle: l10n.settingsShowGenresButtonInNavigation,
+      ),
+      navigation.leaf(
+        'pref_show_favorites_button',
+        l10n.showFavoritesButton,
+        subtitle: l10n.settingsShowFavoritesButtonInNavigation,
+      ),
+      if (liveTvOnAnyServer)
+        navigation.leaf(
+          'pref_show_live_tv_button',
+          l10n.showLiveTvButton,
+          subtitle: l10n.settingsShowLiveTvButtonInNavigation,
+          keywords: ['guide', 'channels'],
+        ),
+      navigation.leaf(
+        'pref_show_libraries_in_toolbar',
+        l10n.showLibrariesInButton,
+        subtitle: l10n.settingsShowLibrariesButtonInNavigation,
+      ),
+      navigation.leaf(
+        'pref_show_libraries_individually',
+        l10n.showLibrariesIndividually,
+        subtitle: l10n.showLibrariesIndividuallySubtitle,
+      ),
+      navigation.leaf(
+        'pref_show_syncplay_button',
+        l10n.settingsSyncplayButton,
+        subtitle: l10n.settingsSyncplayButtonSubtitle,
+      ),
+      navigation.leaf(
+        'pref_navbar_always_expanded',
+        l10n.navbarAlwaysExpanded,
+        subtitle: l10n.settingsAlwaysExpandNavbarLabels,
+        keywords: ['labels'],
+      ),
+      if (seerrAvailable)
+        navigation.leaf(
+          'pref_show_seerr_button',
+          seerrBrand(l10n.showSeerrButton),
+          subtitle: seerrBrand(l10n.settingsShowSeerrButtonInNavigation),
+          keywords: ['requests'],
+        ),
+      if (calendarAvailable)
+        navigation.leaf(
+          'pref_show_calendar_button',
+          l10n.showCalendarButton,
+          subtitle: l10n.showCalendarButtonSubtitle,
+          keywords: ['sonarr', 'radarr'],
+        ),
+      if (friendsAvailable)
+        navigation.leaf(
+          'pref_show_friends_button',
+          l10n.friendsShowButton,
+          subtitle: l10n.friendsShowButtonSubtitle,
+          keywords: ['chat', 'messages', 'achievements'],
+        ),
     ],
-    navigation.leaf('navbarColor', l10n.navbarColor),
-    navigation.leaf('navbarOpacity', l10n.navbarOpacity, keywords: [
-      'transparency',
-    ]),
-    navigation.leaf(
-      'pref_show_shuffle_button',
-      l10n.showShuffleButton,
-      subtitle: l10n.settingsShowShuffleButtonInNavigation,
-      keywords: ['random'],
-    ),
-    navigation.leaf(
-      'pref_shuffle_content_type',
-      l10n.settingsShuffleContentTypeFilter,
-      keywords: ['movies', 'shows'],
-    ),
-    navigation.leaf(
-      'pref_show_genres_button',
-      l10n.showGenresButton,
-      subtitle: l10n.settingsShowGenresButtonInNavigation,
-    ),
-    navigation.leaf(
-      'pref_show_favorites_button',
-      l10n.showFavoritesButton,
-      subtitle: l10n.settingsShowFavoritesButtonInNavigation,
-    ),
-    if (liveTvOnAnyServer)
-      navigation.leaf(
-        'pref_show_live_tv_button',
-        l10n.showLiveTvButton,
-        subtitle: l10n.settingsShowLiveTvButtonInNavigation,
-        keywords: ['guide', 'channels'],
-      ),
-    navigation.leaf(
-      'pref_show_libraries_in_toolbar',
-      l10n.showLibrariesInButton,
-      subtitle: l10n.settingsShowLibrariesButtonInNavigation,
-    ),
-    navigation.leaf(
-      'pref_show_libraries_individually',
-      l10n.showLibrariesIndividually,
-      subtitle: l10n.showLibrariesIndividuallySubtitle,
-    ),
-    navigation.leaf(
-      'pref_show_syncplay_button',
-      l10n.settingsSyncplayButton,
-      subtitle: l10n.settingsSyncplayButtonSubtitle,
-    ),
-    navigation.leaf(
-      'pref_navbar_always_expanded',
-      l10n.navbarAlwaysExpanded,
-      subtitle: l10n.settingsAlwaysExpandNavbarLabels,
-      keywords: ['labels'],
-    ),
-    if (seerrAvailable)
-      navigation.leaf(
-        'pref_show_seerr_button',
-        seerrBrand(l10n.showSeerrButton),
-        subtitle: seerrBrand(l10n.settingsShowSeerrButtonInNavigation),
-        keywords: ['requests'],
-      ),
-    if (calendarAvailable)
-      navigation.leaf(
-        'pref_show_calendar_button',
-        l10n.showCalendarButton,
-        subtitle: l10n.showCalendarButtonSubtitle,
-        keywords: ['sonarr', 'radarr'],
-      ),
-    if (friendsAvailable)
-      navigation.leaf(
-        'pref_show_friends_button',
-        l10n.friendsShowButton,
-        subtitle: l10n.friendsShowButtonSubtitle,
-        keywords: ['chat', 'messages', 'achievements'],
-      ),
 
     if (PlatformDetection.isTV) ...[
       screensaver.screen(keywords: ['idle', 'dim', 'burn in']),
@@ -1952,7 +1960,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
         subtitle: l10n.av1SoftwareUhdDirectPlaySubtitle,
         keywords: ['av1', '4k', 'uhd', 'software decode'],
       ),
-    if (PlatformDetection.isApple || PlatformDetection.isAppleTV) ...[
+    if (_upscalingOffered) ...[
       quality.leaf(
         'upscale_low_resolution_video',
         l10n.upscaleLowResolutionVideo,
@@ -2724,7 +2732,11 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
         ),
     ],
 
-    about.screen(keywords: ['version', 'update', 'discord', 'license']),
+    about.screen(
+      keywords: own
+          ? ['bug']
+          : ['version', 'update', 'discord', 'license'],
+    ),
     if (PlatformDetection.useDesktopUi)
       shortcuts.screen(
         keywords: ['keys', 'hotkeys', 'keybind', 'keyboard', 'player'],
@@ -2741,6 +2753,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
       subtitle: l10n.settingsReportAnIssueSubtitle,
       keywords: ['bug', 'github'],
     ),
+    if (!own) ...[
     about.leaf(
       'run_setup_again',
       l10n.runSetupAgain,
@@ -2752,6 +2765,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
       'Send Crash Reports to Server',
       keywords: ['error', 'bug', 'crashes'],
     ),
+    ],
   ];
 
   assert(() {

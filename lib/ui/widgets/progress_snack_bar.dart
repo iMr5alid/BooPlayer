@@ -1,3 +1,4 @@
+import 'amber/amber_notice.dart';
 import 'package:flutter/material.dart';
 
 /// A snack bar that sits there with a spinner while something is still
@@ -20,6 +21,16 @@ SnackBar _progressSnackBar(String message) {
       ],
     ),
   );
+}
+
+/// As long as a server may hold a download while it times a subtitle.
+const _longest = Duration(minutes: 6);
+
+/// Says [message] once, in this app's own small line where it has one and in
+/// a snack bar elsewhere.
+void sayBriefly(ScaffoldMessengerState messenger, String message) {
+  if (AmberNotice.show(message)) return;
+  trySnackBar(messenger, SnackBar(content: Text(message)));
 }
 
 /// Shows [snackBar], or gives up on saying anything at all.
@@ -51,6 +62,14 @@ Future<T> withProgressSnackBar<T>(
   String message,
   Future<T> Function() work,
 ) async {
+  if (AmberNotice.show(message, busy: true, stays: _longest)) {
+    try {
+      return await work();
+    } finally {
+      // The server may have taken the line over with news of its own.
+      AmberNotice.hide(only: message);
+    }
+  }
   final controller = trySnackBar(messenger, _progressSnackBar(message));
   try {
     return await work();

@@ -16,13 +16,17 @@ import '../logo_view.dart';
 import '../merged_copy_picker.dart';
 import '../offline_aware_image.dart';
 
+/// What was picked for [item], or for its show when it's an episode.
+String? _picked(AggregatedItem item, String kind, int width) {
+  final id = item.type == 'Episode' ? item.seriesId ?? item.id : item.id;
+  return PictureChoice.of(id, kind, width);
+}
+
 /// The upright picture for [item]: its poster, or its show's for a season or
 /// an episode.
 String? amberPosterUrl(AggregatedItem item, ImageApi api, {int width = 400}) {
   // One that was picked shows even where the server has none.
-  if (PictureChoice.of(item.id, 'Primary', width) case final picked?) {
-    return picked;
-  }
+  if (_picked(item, 'Primary', width) case final picked?) return picked;
   final showId = item.seriesId;
   final showTag = item.seriesPrimaryImageTag;
   if (item.type == 'Episode' && showId != null && showTag != null) {
@@ -40,9 +44,7 @@ String? amberPosterUrl(AggregatedItem item, ImageApi api, {int width = 400}) {
 
 /// The backdrop for [item], or its show's.
 String? amberBackdropUrl(AggregatedItem item, ImageApi api, {int width = 800}) {
-  if (PictureChoice.of(item.id, 'Backdrop', width) case final picked?) {
-    return picked;
-  }
+  if (_picked(item, 'Backdrop', width) case final picked?) return picked;
   if (item.backdropImageTags.isNotEmpty) {
     return api.getBackdropImageUrl(
       item.id,
@@ -63,9 +65,7 @@ String? amberBackdropUrl(AggregatedItem item, ImageApi api, {int width = 800}) {
 
 /// The logo for [item], or its show's.
 String? amberLogoUrl(AggregatedItem item, ImageApi api, {int width = 600}) {
-  if (PictureChoice.of(item.id, 'Logo', width) case final picked?) {
-    return picked;
-  }
+  if (_picked(item, 'Logo', width) case final picked?) return picked;
   if (item.logoImageTag case final tag?) {
     return api.getLogoImageUrl(item.id, maxWidth: width, tag: tag);
   }
@@ -141,6 +141,24 @@ class AmberPosterArt extends StatelessWidget {
   );
 }
 
+/// An upright picture with nothing to press.
+class AmberPicture extends StatelessWidget {
+  final String? imageUrl;
+  final String title;
+
+  const AmberPicture({super.key, required this.imageUrl, required this.title});
+
+  @override
+  Widget build(BuildContext context) => _AmberCardArt(
+    imageUrl: imageUrl,
+    title: title,
+    aspectRatio: 2 / 3,
+    sourceAspectRatio: 2 / 3,
+    onTap: null,
+    onLongPress: null,
+  );
+}
+
 /// The picture every card is made of, with a hairline edge and the ink of a
 /// press over it.
 class _AmberCardArt extends StatelessWidget {
@@ -149,8 +167,11 @@ class _AmberCardArt extends StatelessWidget {
   final double aspectRatio;
   final double sourceAspectRatio;
   final List<Widget> overlays;
-  final VoidCallback onTap;
+  final VoidCallback? onTap;
   final VoidCallback? onLongPress;
+
+  /// Recolors the picture, and nothing written on it.
+  final Widget Function(Widget picture)? finish;
 
   /// What its waiting color is made from, when that isn't [title].
   final String? tintFor;
@@ -163,6 +184,7 @@ class _AmberCardArt extends StatelessWidget {
     required this.sourceAspectRatio,
     required this.onTap,
     required this.onLongPress,
+    this.finish,
     this.overlays = const [],
   });
 
@@ -198,16 +220,17 @@ class _AmberCardArt extends StatelessWidget {
         child: Stack(
           fit: StackFit.expand,
           children: [
-            if (url == null)
-              placeholder
-            else
-              OfflineAwareImage(
-                imageUrl: url,
-                fit: BoxFit.cover,
-                sourceAspectRatio: sourceAspectRatio,
-                placeholder: (_, _) => ColoredBox(color: tint),
-                errorWidget: (_, _, _) => placeholder,
-              ),
+            (finish ?? (picture) => picture)(
+              url == null
+                  ? placeholder
+                  : OfflineAwareImage(
+                      imageUrl: url,
+                      fit: BoxFit.cover,
+                      sourceAspectRatio: sourceAspectRatio,
+                      placeholder: (_, _) => ColoredBox(color: tint),
+                      errorWidget: (_, _, _) => placeholder,
+                    ),
+            ),
             ...overlays,
             DecoratedBox(
               decoration: BoxDecoration(
@@ -253,6 +276,50 @@ class _FootShade extends StatelessWidget {
   );
 }
 
+/// Prints a picture in one gold, so the categories stand as one set whatever
+/// film is on them.
+class _GoldPrint extends StatelessWidget {
+  final Widget child;
+
+  const _GoldPrint({required this.child});
+
+  // Grey by how bright each color looks, with a little more contrast.
+  static const _grey = ColorFilter.matrix(<double>[
+    0.238, 0.801, 0.081, 0, -15, //
+    0.238, 0.801, 0.081, 0, -15,
+    0.238, 0.801, 0.081, 0, -15,
+    0, 0, 0, 1, 0,
+  ]);
+
+  @override
+  Widget build(BuildContext context) => ShaderMask(
+    blendMode: BlendMode.multiply,
+    shaderCallback: (bounds) => const LinearGradient(
+      begin: Alignment.topCenter,
+      end: Alignment.bottomCenter,
+      colors: [Color(0xFFE0B25C), Color(0xFF78521C)],
+    ).createShader(bounds),
+    child: ColorFiltered(colorFilter: _grey, child: child),
+  );
+}
+
+/// The dark foot of a gold picture, in its own brown rather than black.
+class _GoldShade extends StatelessWidget {
+  const _GoldShade();
+
+  @override
+  Widget build(BuildContext context) => const DecoratedBox(
+    decoration: BoxDecoration(
+      gradient: LinearGradient(
+        begin: Alignment.bottomCenter,
+        end: Alignment.topCenter,
+        colors: [Color(0xDB0A0703), Color(0x400A0703), Color(0x000A0703)],
+        stops: [0, 0.48, 0.7],
+      ),
+    ),
+  );
+}
+
 /// The thin line for how much has been watched.
 class AmberProgressLine extends StatelessWidget {
   final double value;
@@ -285,6 +352,9 @@ class AmberPosterCard extends StatelessWidget {
   final String? note;
   final VoidCallback? onChanged;
 
+  /// Told as the title's page is opened.
+  final VoidCallback? onOpened;
+
   const AmberPosterCard({
     super.key,
     required this.item,
@@ -293,6 +363,7 @@ class AmberPosterCard extends StatelessWidget {
     this.rank,
     this.note,
     this.onChanged,
+    this.onOpened,
   });
 
   /// The room the two lines under the art take, before the text is scaled.
@@ -338,7 +409,10 @@ class AmberPosterCard extends StatelessWidget {
           title: title,
           aspectRatio: square ? 1 : 2 / 3,
           sourceAspectRatio: square ? 1 : 2 / 3,
-          onTap: () => openAmberItem(context, item),
+          onTap: () {
+            onOpened?.call();
+            openAmberItem(context, item);
+          },
           onLongPress: () => unawaited(
             showContextMenu(context, item, onChanged: onChanged),
           ),
@@ -709,12 +783,13 @@ class AmberTileCard extends StatelessWidget {
         sourceAspectRatio: 16 / 9,
         onTap: onTap,
         onLongPress: null,
+        finish: (picture) => _GoldPrint(child: picture),
         overlays: [
-          const _FootShade(),
+          const _GoldShade(),
           PositionedDirectional(
-            start: 12,
-            end: 12,
-            bottom: 10,
+            start: 14,
+            end: 14,
+            bottom: 11,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -722,10 +797,10 @@ class AmberTileCard extends StatelessWidget {
                   name,
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
-                  style: text.titleMedium?.copyWith(
+                  style: text.titleLarge?.copyWith(
                     color: AppColors.white,
                     fontWeight: FontWeight.w800,
-                    height: 1.2,
+                    height: 1.15,
                     shadows: shadow,
                   ),
                 ),

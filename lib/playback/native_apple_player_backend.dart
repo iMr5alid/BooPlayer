@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:get_it/get_it.dart';
 import 'package:playback_core/playback_core.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../data/services/client_certificate_service.dart';
 import '../data/services/log_service.dart';
@@ -824,6 +825,7 @@ class NativeApplePlayerBackend
           _prefs.get(UserPreferences.gestureIndicatorPlacement) ==
           GestureIndicatorPlacement.inverted,
       'controlsLock': _prefs.get(UserPreferences.osdLockEnabled),
+      'airPlay': !AppScope.current.ownInterface,
       'keepClearOfIsland': _prefs.get(
         UserPreferences.keepVideoClearOfDynamicIsland,
       ),

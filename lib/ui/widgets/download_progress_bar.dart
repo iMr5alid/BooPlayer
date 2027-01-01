@@ -6,6 +6,8 @@ import '../../data/services/download_service.dart';
 import '../../l10n/app_localizations.dart';
 import '../../util/download_utils.dart';
 import '../screens/downloads/downloads_panel.dart';
+import 'amber/amber_downloads.dart';
+import 'amber/amber_surface.dart';
 
 class DownloadProgressBar extends StatelessWidget {
   const DownloadProgressBar({super.key});
@@ -15,6 +17,7 @@ class DownloadProgressBar extends StatelessWidget {
     if (!GetIt.instance.isRegistered<DownloadService>()) {
       return const SizedBox.shrink();
     }
+    if (amberTouch) return const AmberDownloadPill();
     final downloadService = GetIt.instance<DownloadService>();
 
     return ListenableBuilder(

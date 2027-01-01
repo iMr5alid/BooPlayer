@@ -318,6 +318,9 @@ flutter:
     - assets/icons/social/
     # Phosphor Icons duotone/fill set for BooPlayer (MIT, license beside them).
     - assets/icons/phosphor/
+    # Cartoon avatars, from Adventurer by Lisa Wischofsky (CC BY 4.0, license
+    # beside them).
+    - assets/avatars/
     - assets/fonts/
     # A font that only goes into builds. See the README beside it.
     - assets/brand_fonts/

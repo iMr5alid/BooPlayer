@@ -9,6 +9,7 @@ import 'package:server_core/server_core.dart' show MediaServerClient;
 
 import '../../../auth/repositories/user_repository.dart';
 import '../../../booplayer/artwork_choices.dart';
+import '../../../booplayer/boo_icons.dart';
 import '../../../booplayer/home_layout.dart';
 import '../../../booplayer/personal_marks.dart';
 import '../../../data/models/aggregated_item.dart';
@@ -33,50 +34,15 @@ import '../../widgets/bottom_nav/bottom_navbar.dart';
 import '../../widgets/focus/context_action.dart';
 import '../../widgets/logo_view.dart';
 import '../../widgets/offline_aware_image.dart';
+import '../../widgets/settings/settings_panel.dart';
 import '../../widgets/skeleton/skeleton_shimmer.dart';
+import '../../widgets/unread_badge.dart';
 import '../home/home_row_source.dart';
 import '../home/home_screen.dart';
+import '../settings/settings_side_panel.dart';
+import 'viewer_profile_screen.dart';
 import 'amber_list_screen.dart';
 import 'home_layout_sheet.dart';
-
-/// The titles the top of Home turns through: the newest of each library in
-/// turn, so one busy library can't fill it. Only titles with a picture to
-/// show count, and Continue Watching stands in for an empty library.
-@visibleForTesting
-List<AggregatedItem> amberHeroItems(List<HomeRow> rows, {int limit = 6}) {
-  bool drawable(AggregatedItem item) =>
-      const {'Movie', 'Series', 'Episode'}.contains(item.type) &&
-      (item.backdropImageTags.isNotEmpty ||
-          item.parentBackdropImageTags.isNotEmpty ||
-          item.primaryImageTag != null);
-  final latest = [
-    for (final row in rows)
-      if (row.rowType == HomeRowType.latestMedia ||
-          row.rowType == HomeRowType.recentlyReleased)
-        row.items.where(drawable).toList(),
-  ];
-  final sources = latest.any((items) => items.isNotEmpty)
-      ? latest
-      : [
-          for (final row in rows)
-            if (row.rowType == HomeRowType.resume)
-              row.items.where(drawable).toList(),
-        ];
-  final longest = sources.fold(0, (most, items) => math.max(most, items.length));
-  final seen = <String>{};
-  final out = <AggregatedItem>[];
-  for (var i = 0; i < longest; i++) {
-    for (final items in sources) {
-      if (i >= items.length) continue;
-      final item = items[i];
-      // Several new episodes of a show are one title here.
-      if (!seen.add(item.seriesId ?? item.id)) continue;
-      out.add(item);
-      if (out.length == limit) return out;
-    }
-  }
-  return out;
-}
 
 /// The newest titles of every library in one row, a title from each in turn.
 @visibleForTesting
@@ -142,6 +108,8 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
         GetIt.instance<UserRepository>().currentUser?.id,
       );
     }
+    // The page under it fills in meanwhile.
+    if (mounted) unawaited(offerViewerProfile(context));
     if (mounted) await _own.load();
   }
 
@@ -270,14 +238,13 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
   );
 
   void _openTile(BuildContext context, HomeTile tile) {
-    if (tile.collection case final set?) return openAmberItem(context, set);
     unawaited(
       Navigator.of(context).push(
         MaterialPageRoute<void>(
           builder: (_) => AmberListScreen.posters(
             title: tile.name,
             imageApi: _own.catalog.imageApi,
-            load: (start) => _own.titlesOf(tile, start: start),
+            load: _own.readerOf(tile),
           ),
         ),
       ),
@@ -313,9 +280,7 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
             title: title,
             imageApi: api,
             onOpen: _openTile,
-            load: section == HomeSection.collections
-                ? (start) => _own.collections(start: start)
-                : (start) async => start == 0 ? shelf.tiles : const [],
+            load: (start) async => start == 0 ? shelf.tiles : const [],
           ),
         ),
         card: (context, index) {
@@ -383,7 +348,7 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
         for (final row in source.rows)
           if (row.items.isNotEmpty || row.isLoading) row,
       ];
-      final hero = amberHeroItems(rows);
+      final hero = _own.hero;
       final parts = _parts(rows);
       // The server's rows held back until they're near are wanted at once:
       // the newest titles of every library go in one row close to the top.
@@ -406,7 +371,11 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
               controller: _scroll,
               physics: const AlwaysScrollableScrollPhysics(),
               slivers: [
-                if (hero.isNotEmpty)
+                if (hero == null)
+                  SliverToBoxAdapter(
+                    child: SizedBox(height: _Hero.heightOf(context)),
+                  )
+                else if (hero.isNotEmpty)
                   SliverToBoxAdapter(
                     child: _Hero(items: hero, source: source),
                   )
@@ -471,6 +440,16 @@ class _Hero extends StatefulWidget {
 
   const _Hero({required this.items, required this.source});
 
+  static bool isWide(Size size) =>
+      size.width > size.height || size.width >= 600;
+
+  static double heightOf(BuildContext context) {
+    final size = MediaQuery.sizeOf(context);
+    return isWide(size)
+        ? (size.height * 0.68).clamp(320.0, 640.0)
+        : math.min(size.width * 1.4, size.height * 0.68);
+  }
+
   @override
   State<_Hero> createState() => _HeroState();
 }
@@ -493,14 +472,10 @@ class _HeroState extends State<_Hero> {
 
   @override
   Widget build(BuildContext context) {
-    final size = MediaQuery.sizeOf(context);
-    final wide = size.width > size.height || size.width >= 600;
-    final height = wide
-        ? (size.height * 0.68).clamp(320.0, 640.0)
-        : math.min(size.width * 1.4, size.height * 0.68);
+    final wide = _Hero.isWide(MediaQuery.sizeOf(context));
     final on = AppColorScheme.onBackground;
     return SizedBox(
-      height: height,
+      height: _Hero.heightOf(context),
       child: Stack(
         children: [
           PageView.builder(
@@ -954,14 +929,16 @@ class _HomeHeaderState extends State<_HomeHeader> {
                 ),
                 const Spacer(),
                 AmberIconButton(
-                  icon: Icons.calendar_month_rounded,
-                  tooltip: l10n.calendar,
+                  asset: BooIcons.settings,
+                  tooltip: l10n.settings,
                   size: 40,
                   overArt: true,
-                  onPressed: () => unawaited(context.push(Destinations.calendar)),
+                  onPressed: () => unawaited(
+                    SettingsPanel.open(context, const SettingsSidePanel()),
+                  ),
                 ),
                 AmberIconButton(
-                  icon: Icons.bookmark_rounded,
+                  asset: BooIcons.bookmark,
                   tooltip: l10n.homeMyList,
                   size: 40,
                   overArt: true,
@@ -975,12 +952,16 @@ class _HomeHeaderState extends State<_HomeHeader> {
                   child: InkResponse(
                     radius: 26,
                     onTap: () => unawaited(context.push(Destinations.me)),
-                    child: BottomNavAvatar(
-                      imageUrl: _nav.userImageUrl,
-                      name: _nav.userName,
-                      size: 40,
-                      ring: AppColorScheme.accent.withValues(alpha: 0.7),
-                      fallbackColor: AppColorScheme.accent,
+                    child: UnreadBadge(
+                      count: _nav.unreadMessages,
+                      child: BottomNavAvatar(
+                        imageUrl: _nav.userImageUrl,
+                        name: _nav.userName,
+                        avatar: _nav.avatar,
+                        size: 40,
+                        ring: AppColorScheme.accent.withValues(alpha: 0.7),
+                        fallbackColor: AppColorScheme.accent,
+                      ),
                     ),
                   ),
                 ),

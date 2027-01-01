@@ -11122,10 +11122,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "Пасха",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "Прайд",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -19394,14 +19390,6 @@
     "siloSectionSeasonalChristmasRomcoms": "Рождественские ромкомы",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "Пасхальные истории",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "Пасхальные фильмы",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "Семейные хиты",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

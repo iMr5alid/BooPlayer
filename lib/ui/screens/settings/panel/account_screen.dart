@@ -6,11 +6,23 @@ class _AccountScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
+    final own = AppScope.current.ownInterface;
 
     return Scaffold(
       appBar: buildSettingsAppBar(context, Text(l10n.account)),
       body: ListView(
         children: [
+          if (own)
+            adaptiveListSection(
+              children: [
+                _TvSettingsListTile(
+                  leading: const Icon(Icons.face_rounded),
+                  title: Text(l10n.viewerEdit),
+                  subtitle: Text(l10n.viewerEditNote),
+                  onTap: () => unawaited(editViewerProfile(context)),
+                ),
+              ],
+            ),
           _SectionHeader(l10n.settingsSignInSection),
           adaptiveListSection(
             children: [
@@ -65,6 +77,9 @@ class _AccountScreen extends StatelessWidget {
               ),
             ],
           ),
+          // Emby alone, on a phone of one's own: nobody to keep out, and no
+          // list of servers to sort or trust by hand.
+          if (!own) ...[
           _SectionHeader(l10n.settingsFamilySection),
           adaptiveListSection(
             children: [
@@ -83,9 +98,10 @@ class _AccountScreen extends StatelessWidget {
               ),
             ],
           ),
+          ],
           // Certificate trust is the browser's job on web, so this is
           // native-only.
-          if (!PlatformDetection.isWeb) ...[
+          if (!PlatformDetection.isWeb && !own) ...[
             _SectionHeader(l10n.settingsServersSection),
             adaptiveListSection(
               children: [

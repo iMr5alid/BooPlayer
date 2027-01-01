@@ -12,6 +12,39 @@ class _AboutCategoryScreen extends StatelessWidget {
     final sourceUrl = own
         ? appSourceUrl
         : 'https://github.com/Moonfin-Client/Moonfin-Core';
+    final report = _TvSettingsListTile(
+      autofocus: own,
+      leading: const Icon(Icons.bug_report),
+      title: Text(l10n.settingsReportAnIssue),
+      subtitle: Text(l10n.settingsReportAnIssueSubtitle),
+      onTap: () => showQrOrLaunch(
+        context,
+        url: '$sourceUrl/issues',
+        title: l10n.settingsReportAnIssue,
+      ),
+    );
+    final licenses = _TvSettingsListTile(
+      leading: const Icon(Icons.description),
+      title: Text(l10n.settingsLicenses),
+      subtitle: Text(l10n.settingsOpenSourceLicenseNotices),
+      onTap: () => showQrOrLaunch(
+        context,
+        url: '$sourceUrl/blob/main/LICENSE',
+        title: l10n.settingsLicenses,
+      ),
+    );
+    if (own) {
+      return Scaffold(
+        appBar: buildSettingsAppBar(context, Text(l10n.settingsReportAnIssue)),
+        body: ListView(
+          children: [
+            // TODO(legal): the legal section comes back here once its text is
+            // ready. The notices themselves ship in assets and in the source.
+            adaptiveListSection(children: [report]),
+          ],
+        ),
+      );
+    }
     return Scaffold(
       appBar: buildSettingsAppBar(context, Text(l10n.aboutTitle)),
       body: ListView(
@@ -43,23 +76,14 @@ class _AboutCategoryScreen extends StatelessWidget {
               _TvSettingsListTile(
                 leading: const Icon(Icons.code),
                 title: Text(l10n.sourceCode),
-                subtitle: Text(own ? appSourceUrl : l10n.sourceCodeUrl),
+                subtitle: Text(l10n.sourceCodeUrl),
                 onTap: () => showQrOrLaunch(
                   context,
                   url: sourceUrl,
                   title: l10n.sourceCode,
                 ),
               ),
-              _TvSettingsListTile(
-                leading: const Icon(Icons.bug_report),
-                title: Text(l10n.settingsReportAnIssue),
-                subtitle: Text(l10n.settingsReportAnIssueSubtitle),
-                onTap: () => showQrOrLaunch(
-                  context,
-                  url: '$sourceUrl/issues',
-                  title: l10n.settingsReportAnIssue,
-                ),
-              ),
+              report,
               _TvSettingsListTile(
                 leading: const Icon(Icons.troubleshoot),
                 title: const Text('Diagnostics & Logging'),
@@ -80,8 +104,7 @@ class _AboutCategoryScreen extends StatelessWidget {
                     const _KeyboardShortcutsScreen(),
                   ),
                 ),
-              if (!own)
-                _TvSettingsListTile(
+              _TvSettingsListTile(
                   leading: const Icon(Icons.auto_awesome),
                   title: Text(l10n.runSetupAgain),
                   // Asking again on purpose says more than the stored answers do,
@@ -91,8 +114,7 @@ class _AboutCategoryScreen extends StatelessWidget {
                     context.navigateTopLevel(Destinations.setup);
                   },
                 ),
-              if (!own)
-                _TvSettingsListTile(
+              _TvSettingsListTile(
                   leading: const Icon(Icons.forum),
                   title: Text(l10n.settingsJoinDiscord),
                   subtitle: Text(l10n.settingsJoinDiscordSubtitle),
@@ -113,20 +135,8 @@ class _AboutCategoryScreen extends StatelessWidget {
           _SectionHeader(l10n.settingsLegal),
           adaptiveListSection(
             children: [
+              licenses,
               _TvSettingsListTile(
-                leading: const Icon(Icons.description),
-                title: Text(l10n.settingsLicenses),
-                subtitle: Text(l10n.settingsOpenSourceLicenseNotices),
-                onTap: () => showQrOrLaunch(
-                  context,
-                  url: own
-                      ? '$sourceUrl/blob/main/THIRD_PARTY_NOTICES.md'
-                      : '$sourceUrl/blob/main/LICENSE',
-                  title: l10n.settingsLicenses,
-                ),
-              ),
-              if (!own)
-                _TvSettingsListTile(
                   leading: const Icon(Icons.privacy_tip),
                   title: Text(l10n.settingsPrivacyPolicy),
                   subtitle: Text(l10n.settingsPrivacyPolicySubtitle),

@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:flutter/foundation.dart';
 import 'package:server_core/server_core.dart';
 
+import '../../booplayer/film_series.dart';
 import '../../booplayer/home_layout.dart';
 import '../../booplayer/personal_marks.dart';
 import '../../booplayer/trending_titles.dart';
@@ -41,10 +42,15 @@ class StreamingPlatform {
   ];
 }
 
-/// A wide card that stands for many titles: a platform, a genre or a
-/// collection.
+/// A wide card that stands for many titles: a platform, a genre or a series
+/// of films.
 class HomeTile {
-  final String name;
+  final String _name;
+
+  /// The series it stands for, which goes by either of its names.
+  final FilmSeries? series;
+
+  String get name => series?.name ?? _name;
 
   /// How many titles are behind it, or null when it isn't worth saying.
   final int? count;
@@ -54,16 +60,18 @@ class HomeTile {
   final StreamingPlatform? platform;
   final bool isGenre;
 
+  /// Everything behind it, when that's known already.
+  final List<AggregatedItem>? films;
+
   const HomeTile({
-    required this.name,
+    String name = '',
+    this.series,
     required this.face,
     this.count,
     this.platform,
     this.isGenre = false,
-  });
-
-  /// The collection it opens, when it's one.
-  AggregatedItem? get collection => platform == null && !isGenre ? face : null;
+    this.films,
+  }) : _name = name;
 }
 
 /// One of the rows this app fills by itself.
@@ -120,6 +128,7 @@ class AmberHomeViewModel extends ChangeNotifier {
   final DateTime Function() _clock;
 
   static const _size = 15;
+  static const _heroSize = 6;
 
   /// A row with fewer than this says nothing.
   static const _fewest = 3;
@@ -132,6 +141,13 @@ class AmberHomeViewModel extends ChangeNotifier {
   bool _disposed = false;
 
   HomeShelf? shelf(HomeSection section) => _shelves[section];
+
+  List<AggregatedItem>? _hero;
+
+  /// The titles at the top of Home: what people everywhere are watching now,
+  /// films and shows in turn, out of what this server has. Empty when it has
+  /// none of it, and null until that's known.
+  List<AggregatedItem>? get hero => _hero;
 
   /// Whether [section] may still turn up, so its place can be held.
   bool isPending(HomeSection section) =>
@@ -167,7 +183,41 @@ class AmberHomeViewModel extends ChangeNotifier {
     _loading.clear();
     _platforms = null;
     _genres = null;
-    await _loadMissing(generation, refresh: refresh, all: true);
+    _popular.clear();
+    await Future.wait([
+      _loadHero(generation, refresh),
+      _loadMissing(generation, refresh: refresh, all: true),
+    ]);
+  }
+
+  // The top of the page and the two numbered rows are after the same lists.
+  final Map<TrendingList, Future<List<AggregatedItem>>> _popular = {};
+
+  Future<List<AggregatedItem>> _popularHere(TrendingList list, bool refresh) =>
+      _popular[list] ??= catalog.trending(
+        list,
+        refresh: refresh,
+        enough: _size,
+      );
+
+  Future<void> _loadHero(int generation, bool refresh) async {
+    List<AggregatedItem>? found;
+    try {
+      final (movies, series) = await (
+        _popularHere(TrendingList.movies, refresh),
+        _popularHere(TrendingList.series, refresh),
+      ).wait;
+      found = [
+        for (final item in takingTurns([movies, series]))
+          if (item.backdropImageTags.isNotEmpty) item,
+      ].take(_heroSize).toList();
+    } catch (error) {
+      debugPrint('[Home] What is trending did not load: $error');
+    }
+    if (_disposed || generation != _generation) return;
+    // What's up there stays when this didn't get through.
+    _hero = found ?? _hero ?? const [];
+    _notify();
   }
 
   /// For coming back to an app that was left open overnight.
@@ -230,7 +280,7 @@ class AmberHomeViewModel extends ChangeNotifier {
         HomeSection.genre => _todaysGenre(),
         HomeSection.platform => _todaysPlatform(),
         HomeSection.platforms => _platformTiles(),
-        HomeSection.collections => _collectionTiles(),
+        HomeSection.collections => _seriesTiles(),
         HomeSection.genres => _genreTiles(),
         _ => Future.value(),
       };
@@ -240,14 +290,15 @@ class AmberHomeViewModel extends ChangeNotifier {
     TrendingList list,
     bool refresh,
   ) async {
-    final items = await catalog.trending(list, refresh: refresh, enough: _size);
+    final items = await _popularHere(list, refresh);
     return items.length < _fewest
         ? null
         : HomeShelf(section, items: items.take(_size).toList());
   }
 
   /// Titles close to what was watched, liked and saved, a few of each. With
-  /// nothing to go by yet, the best the server has.
+  /// nothing to go by yet, what people are watching that wasn't seen here, and
+  /// then the newest.
   Future<HomeShelf?> _forYou() async {
     final seeds = _shuffledToday(await _seeds(), 1).take(5).toList();
     final skip = {for (final seed in seeds) seed.id};
@@ -274,18 +325,33 @@ class AmberHomeViewModel extends ChangeNotifier {
       if (items.length == _size) break;
     }
     if (items.length < 6) {
-      final best = await catalog.ask(
-        sortBy: 'CommunityRating,SortName',
-        filters: const ['IsUnplayed'],
-        limit: 80,
-      );
       final taken = {for (final item in items) item.id};
-      items.addAll(
-        _shuffledToday([
-          for (final item in best)
-            if (_suits(item) && !taken.contains(item.id)) item,
-        ], 2).take(_size - items.length),
+      void fill(Iterable<AggregatedItem> more) => items.addAll(
+        [
+          for (final item in more)
+            if (_suits(item) && taken.add(item.id)) item,
+        ].take(_size - items.length),
       );
+      fill(
+        _shuffledToday(
+          takingTurns(
+            await Future.wait([
+              _popularHere(TrendingList.movies, false),
+              _popularHere(TrendingList.series, false),
+            ]),
+          ),
+          2,
+        ),
+      );
+      if (items.length < _size) {
+        fill(
+          await catalog.ask(
+            sortBy: 'DateCreated,SortName',
+            filters: const ['IsUnplayed'],
+            limit: 40,
+          ),
+        );
+      }
     }
     return items.length < _fewest
         ? null
@@ -381,7 +447,7 @@ class AmberHomeViewModel extends ChangeNotifier {
   }
 
   Future<HomeShelf?> _todays(HomeSection section, HomeTile tile, int salt) async {
-    final best = await titlesOf(tile, limit: 60);
+    final best = await readerOf(tile)(0);
     final items = _shuffledToday([
       for (final item in best)
         if (item.backdropImageTags.isNotEmpty) item,
@@ -391,28 +457,32 @@ class AmberHomeViewModel extends ChangeNotifier {
         : HomeShelf(section, items: items, today: tile);
   }
 
-  Future<HomeShelf?> _collectionTiles() async {
-    final sets = await collections(limit: 20);
-    return sets.isEmpty
+  /// The film series this server has more than three films of.
+  Future<HomeShelf?> _seriesTiles() async {
+    final here = await catalog.filmsByImdb({
+      for (final series in FilmSeries.known) ...series.films,
+    });
+    final tiles = <HomeTile>[];
+    for (final series in FilmSeries.known) {
+      final films = [for (final id in series.films) ?here[id]];
+      if (films.length < FilmSeries.fewest) continue;
+      // The newest one with a picture stands for them all.
+      final face = films.reversed
+          .where((film) => film.backdropImageTags.isNotEmpty)
+          .firstOrNull;
+      tiles.add(
+        HomeTile(
+          series: series,
+          count: films.length,
+          face: face ?? films.last,
+          films: films,
+        ),
+      );
+    }
+    return tiles.isEmpty
         ? null
-        : HomeShelf(HomeSection.collections, tiles: sets);
+        : HomeShelf(HomeSection.collections, tiles: tiles);
   }
-
-  Future<List<HomeTile>> collections({int start = 0, int limit = 60}) async => [
-    for (final set in await catalog.ask(
-      types: const ['BoxSet'],
-      sortBy: 'SortName',
-      sortOrder: 'Ascending',
-      start: start,
-      limit: limit,
-      extraFields: 'ChildCount',
-    ))
-      HomeTile(
-        name: set.name,
-        count: (set.rawData['ChildCount'] as num?)?.toInt(),
-        face: set,
-      ),
-  ];
 
   Future<HomeShelf?> _genreTiles() async {
     final genres = await _genresHere();
@@ -432,21 +502,24 @@ class AmberHomeViewModel extends ChangeNotifier {
     return tiles.isEmpty ? null : HomeShelf(HomeSection.genres, tiles: tiles);
   }
 
-  /// What's behind [tile], best first.
-  Future<List<AggregatedItem>> titlesOf(
-    HomeTile tile, {
-    int start = 0,
-    int limit = 60,
-  }) => catalog.ask(
-    sortBy: 'CommunityRating,SortName',
-    genres: tile.isGenre ? [tile.name] : null,
-    studios: tile.platform?.studios,
-    start: start,
-    limit: limit,
-  );
+  /// Reads what's behind [tile], a page at a time.
+  Future<List<AggregatedItem>> Function(int start) readerOf(HomeTile tile) {
+    if (tile.films case final films?) {
+      return (start) async => start == 0 ? films : const [];
+    }
+    return catalog.reader(
+      genre: tile.isGenre ? tile.name : null,
+      studios: tile.platform?.studios,
+    );
+  }
 
   void _onUserDataChanged() {
     var changed = false;
+    if (_hero case final hero?) {
+      final patched = userDataSync.applyAll(hero);
+      changed = !identical(patched, hero);
+      _hero = patched;
+    }
     for (final MapEntry(:key, value: shelf) in _shelves.entries.toList()) {
       final patched = userDataSync.applyAll(shelf.items);
       if (identical(patched, shelf.items)) continue;

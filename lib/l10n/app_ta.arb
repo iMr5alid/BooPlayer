@@ -11283,10 +11283,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "ஈஸ்டர்",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "பிரைட்",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -20600,14 +20596,6 @@
     "siloSectionSeasonalChristmasRomcoms": "கிறிஸ்துமஸ் காதல் நகைச்சுவைப் படங்கள்",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "ஈஸ்டர் கதைகள்",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "ஈஸ்டர் திரைப்படங்கள்",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "குடும்பப் பிடித்தவை",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

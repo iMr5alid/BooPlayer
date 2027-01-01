@@ -1,0 +1,9 @@
+Avatars m1-m12 and f1-f12
+
+Based on "Adventurer" by Lisa Wischofsky (https://www.instagram.com/lischi_art/)
+Source: https://www.figma.com/community/file/1184595184137881796
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Changed for this app: put together from the original parts through DiceBear
+(https://www.dicebear.com, MIT), recolored, shaded, and given beards, clothes,
+hijabs and backgrounds.

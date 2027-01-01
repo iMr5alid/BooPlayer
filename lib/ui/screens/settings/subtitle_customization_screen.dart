@@ -18,6 +18,7 @@ import '../../widgets/settings/preference_binding.dart';
 import '../../widgets/settings/preference_tiles.dart';
 import '../../widgets/settings/settings_preview_scope.dart';
 import '../../widgets/settings/settings_section_header.dart';
+import 'live_preview/settings_live_preview.dart' show SubtitleLookPreview;
 import 'settings_app_bar.dart';
 import '../../widgets/focus/request_initial_focus.dart';
 
@@ -167,13 +168,23 @@ class _SubtitleCustomizationScreenState
     return content;
   }
 
+  /// The look stays in sight on a phone while the list under it moves.
+  Widget _withPreview(Widget list) => amberTouch
+      ? Column(
+          children: [
+            SubtitleLookPreview(changes: GetIt.instance<UserPreferences>()),
+            Expanded(child: list),
+          ],
+        )
+      : list;
+
   Widget _buildContent(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     return withCleanSettingsTypography(
       context,
       Scaffold(
         appBar: buildSettingsAppBar(context, Text(l10n.subtitleCustomization)),
-        body: ListView(
+        body: _withPreview(ListView(
           padding: EdgeInsets.only(
             bottom: MediaQuery.of(context).padding.bottom + 16,
           ),
@@ -381,7 +392,7 @@ class _SubtitleCustomizationScreenState
                   : const SizedBox.shrink(),
             ),
           ],
-        ),
+        )),
       ),
     );
   }
@@ -427,7 +438,8 @@ class _SubtitleCustomizationScreenState
           child: AnimatedContainer(
             duration: const Duration(milliseconds: 90),
             curve: Curves.easeOut,
-            decoration: BoxDecoration(
+            // A phone's settings sit on the page itself, without a box.
+            decoration: amberTouch ? null : BoxDecoration(
               color: activeFocusStyling
                   ? AppColorScheme.onSurface
                   : colorScheme.surfaceContainerLow,

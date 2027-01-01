@@ -11283,10 +11283,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "Velika noč",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "Mesec ponosa",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -20600,14 +20596,6 @@
     "siloSectionSeasonalChristmasRomcoms": "Božične romantične komedije",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "Velikonočne zgodbe",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "Velikonočni filmi",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "Priljubljeni družinski naslovi",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

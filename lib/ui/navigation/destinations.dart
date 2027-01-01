@@ -75,6 +75,9 @@ class Destinations {
   static const watchParty = '/watch-party';
   static const search = '/search';
 
+  /// This app's own search page. [search] opens Explore on its phones.
+  static const find = '/find';
+
   /// Voice search, for when My Shows stands in for search in Kids Mode.
   static const searchVoice = '/search?typing=1&voice=1';
 

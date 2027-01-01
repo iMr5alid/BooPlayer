@@ -4974,10 +4974,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "Easter",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "Pride",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -20136,14 +20132,6 @@
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
     },
-    "siloSectionSeasonalEasterFaith": "Easter Stories",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "Easter Movies",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
     "siloSectionSeasonalFamilyMovieNightFavorites": "Family Favorites",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {
         "description": "Title of a seasonal row on a Silo server's Home (familyMovieNight)"
@@ -21609,18 +21597,6 @@
             }
         }
     },
-    "meTime": "Watch time",
-    "@meTime": {
-        "description": "Under the total time"
-    },
-    "meWatched": "Watched",
-    "@meWatched": {
-        "description": "Under the number of films and episodes watched"
-    },
-    "meTitles": "Titles",
-    "@meTitles": {
-        "description": "Under the number of titles watched"
-    },
     "meYear": "Your {year}",
     "@meYear": {
         "description": "Card with the summary of a year",
@@ -21645,14 +21621,6 @@
     "meRecent": "Watched lately",
     "@meRecent": {
         "description": "The last titles watched"
-    },
-    "meLiked": "Liked",
-    "@meLiked": {
-        "description": "Titles the viewer liked"
-    },
-    "meLikedHint": "Press Like on any title's page and it shows up here",
-    "@meLikedHint": {
-        "description": "Nothing liked yet"
     },
     "yearTimeNote": "in front of the screen",
     "@yearTimeNote": {
@@ -21713,11 +21681,11 @@
             }
         }
     },
-    "arabicTitles": "Arabic titles for movies and shows",
+    "arabicTitles": "Arabic titles, posters and logos",
     "@arabicTitles": {
         "description": "Switch in the appearance settings"
     },
-    "arabicTitlesNote": "Shows them by their Arabic names when there is one. Library names stay as they are.",
+    "arabicTitlesNote": "Shows the Arabic ones a movie or show has. Library names stay as they are.",
     "@arabicTitlesNote": {
         "description": "Under the switch for Arabic titles"
     },
@@ -21796,5 +21764,266 @@
     "orbitShow": "TV show",
     "@orbitShow": {
         "description": "What kind of title it is"
+    },
+    "showDownloadProgress": "Show download progress",
+    "@showDownloadProgress": {
+        "description": "Settings switch for the small pill over the tabs while something downloads"
+    },
+    "showDownloadProgressSubtitle": "A small pill above the tabs while something downloads",
+    "@showDownloadProgressSubtitle": {
+        "description": "Under showDownloadProgress"
+    },
+    "hideDownloadProgress": "Hide until the next download",
+    "@hideDownloadProgress": {
+        "description": "Tooltip of the X on the small download pill"
+    },
+    "downloadAdviceOpen": "Stay in the app for a faster download",
+    "@downloadAdviceOpen": {
+        "description": "Advice over the running downloads"
+    },
+    "downloadAdviceClose": "Closing the app stops the download",
+    "@downloadAdviceClose": {
+        "description": "Warning over the running downloads"
+    },
+    "downloadKeepOpenTitle": "Download in progress",
+    "@downloadKeepOpenTitle": {
+        "description": "Notification as the app is left with downloads running"
+    },
+    "downloadKeepOpenBody": "Stay in the app for a faster download. Closing it stops the download.",
+    "@downloadKeepOpenBody": {
+        "description": "Under downloadKeepOpenTitle"
+    },
+    "downloadStoppedTitle": "Download stopped",
+    "@downloadStoppedTitle": {
+        "description": "Notification after the app was closed with downloads running"
+    },
+    "downloadStoppedBody": "The download stopped because the app was closed",
+    "@downloadStoppedBody": {
+        "description": "Said after the app was closed with downloads running"
+    },
+    "waitGamesPlay": "Play while it downloads",
+    "@waitGamesPlay": {
+        "description": "Button on the downloads page that opens small games"
+    },
+    "waitGames": "Games",
+    "@waitGames": {
+        "description": "Title of the page with the small games"
+    },
+    "waitGameGuess": "Guess the title",
+    "@waitGameGuess": {
+        "description": "Name of a small game"
+    },
+    "waitGameGuessHint": "Name the title before the picture clears",
+    "@waitGameGuessHint": {
+        "description": "What the guessing game is"
+    },
+    "waitGamePairs": "Poster pairs",
+    "@waitGamePairs": {
+        "description": "Name of a small game"
+    },
+    "waitGamePairsHint": "Match the posters in the fewest turns",
+    "@waitGamePairsHint": {
+        "description": "What the pairs game is"
+    },
+    "waitGamePopcorn": "Catch the popcorn",
+    "@waitGamePopcorn": {
+        "description": "Name of a small game"
+    },
+    "waitGamePopcornHint": "Move the bucket and avoid the burnt ones",
+    "@waitGamePopcornHint": {
+        "description": "What the popcorn game is"
+    },
+    "waitGameBest": "Best: {score}",
+    "@waitGameBest": {
+        "description": "Best result of a small game",
+        "placeholders": {
+            "score": {
+                "type": "String"
+            }
+        }
+    },
+    "waitGamePoints": "points",
+    "@waitGamePoints": {
+        "description": "Under the score of a small game"
+    },
+    "waitGameTurns": "turns",
+    "@waitGameTurns": {
+        "description": "Under the number of turns the pairs game took"
+    },
+    "waitGameNewBest": "A new best!",
+    "@waitGameNewBest": {
+        "description": "When a small game's best result was beaten"
+    },
+    "waitGameAgain": "Play again",
+    "@waitGameAgain": {
+        "description": "Button after a small game"
+    },
+    "waitGameOther": "Another game",
+    "@waitGameOther": {
+        "description": "Button after a small game"
+    },
+    "waitGameHidden": "Face-down card",
+    "@waitGameHidden": {
+        "description": "Read out for a card that isn't turned over"
+    },
+    "waitGameDownloadDone": "Download complete",
+    "@waitGameDownloadDone": {
+        "description": "Over a small game once the download is done"
+    },
+    "searchRecent": "Recent searches",
+    "@searchRecent": {
+        "description": "Over the list of what was searched for last, on the search page"
+    },
+    "artworkNoSources": "The server has no picture sources for this library. Turn them on in Emby, in the library's settings, under Image fetchers.",
+    "@artworkNoSources": {
+        "description": "In the picture chooser. 'Image fetchers' is Emby's own name for the setting"
+    },
+    "artworkNoOthers": "The sources have no other pictures for this title",
+    "@artworkNoOthers": {
+        "description": "In the picture chooser"
+    },
+    "viewerNameTitle": "What should we call you?",
+    "@viewerNameTitle": {
+        "description": "Title over the field for the viewer's name, on the page shown once after signing in"
+    },
+    "viewerAvatarTitle": "Pick the avatar that suits you",
+    "@viewerAvatarTitle": {
+        "description": "Title over the cartoon avatars to pick from"
+    },
+    "viewerWelcome": "Welcome",
+    "@viewerWelcome": {
+        "description": "Said over the viewer's avatar and name once they picked them"
+    },
+    "viewerAvatarMen": "Men",
+    "@viewerAvatarMen": {
+        "description": "Tab with the avatars of men"
+    },
+    "viewerAvatarWomen": "Women",
+    "@viewerAvatarWomen": {
+        "description": "Tab with the avatars of women"
+    },
+    "viewerAvatarNumber": "Avatar {number}",
+    "@viewerAvatarNumber": {
+        "description": "Read out for an avatar to pick",
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "viewerSkip": "Skip",
+    "@viewerSkip": {
+        "description": "Leaves the page for a name and an avatar without picking any"
+    },
+    "viewerStart": "Start",
+    "@viewerStart": {
+        "description": "Button under the welcome that opens the app"
+    },
+    "viewerEdit": "Name and avatar",
+    "@viewerEdit": {
+        "description": "Opens the page that changes the viewer's name and avatar"
+    },
+    "viewerEditNote": "Shown on this device only",
+    "@viewerEditNote": {
+        "description": "Under the setting for the viewer's name and avatar"
+    },
+    "subtitleReady": "Subtitle is ready",
+    "@subtitleReady": {
+        "description": "Short message over the player once a downloaded subtitle is on"
+    },
+    "subtitleFetching": "Getting the subtitle…",
+    "@subtitleFetching": {
+        "description": "Short message over the player while a subtitle is downloaded"
+    },
+    "subtitleSearching": "Looking for subtitles…",
+    "@subtitleSearching": {
+        "description": "Short message over the player while subtitles are searched for"
+    },
+    "subtitleGet": "Download subtitles",
+    "@subtitleGet": {
+        "description": "Under Play, when the file has no subtitles and the server can fetch some"
+    },
+    "subtitleNone": "No subtitles",
+    "@subtitleNone": {
+        "description": "Under Play, when the file has no subtitles and none can be fetched"
+    },
+    "subtitlesHere": "Subtitles available: {count}",
+    "@subtitlesHere": {
+        "description": "Under Play, when the file has subtitles and none will be on. Opens the list",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "meViews": "{count, plural, =1{1 watched} other{{count} watched}}",
+    "@meViews": {
+        "description": "How many films and episodes the viewer has watched, in the one line under their name.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "meProfile": "Profile",
+    "@meProfile": {
+        "description": "Tab on the viewer's own page with their taste and what's coming."
+    },
+    "meHistory": "History",
+    "@meHistory": {
+        "description": "Tab on the viewer's own page with what they watched."
+    },
+    "meFullHistory": "Full watch history",
+    "@meFullHistory": {
+        "description": "Opens everything the viewer has watched."
+    },
+    "meNoHistory": "Nothing watched yet",
+    "@meNoHistory": {
+        "description": "Shown in the history tab before anything was watched."
+    },
+    "meNoRatings": "Nothing rated yet",
+    "@meNoRatings": {
+        "description": "Shown in the ratings tab before anything was liked or rated."
+    },
+    "meNoRatingsHint": "What you like or give stars to shows up here.",
+    "@meNoRatingsHint": {
+        "description": "Under the line that nothing was rated yet."
+    },
+    "meAccounts": "Accounts",
+    "@meAccounts": {
+        "description": "Opens the accounts signed in on this device, to switch between them or add one."
+    },
+    "historyEpisodePair": "Episodes {first} and {last}",
+    "@historyEpisodePair": {
+        "description": "Two episodes watched one after the other.",
+        "placeholders": {
+            "first": {
+                "type": "int"
+            },
+            "last": {
+                "type": "int"
+            }
+        }
+    },
+    "historyEpisodeRange": "Episodes {first} to {last}",
+    "@historyEpisodeRange": {
+        "description": "A run of episodes that were watched.",
+        "placeholders": {
+            "first": {
+                "type": "int"
+            },
+            "last": {
+                "type": "int"
+            }
+        }
+    },
+    "meHours": "{count, plural, =1{1 hour} other{{count} hours}}",
+    "@meHours": {
+        "description": "How long the viewer has watched for, in the one line under their name.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
     }
 }

@@ -3674,7 +3674,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get fallingLeaves => 'الأوراق المتساقطة';
 
   @override
-  String get seasonalChristmas => 'عيد الميلاد';
+  String get seasonalChristmas => 'يوم الميلاد';
 
   @override
   String get seasonalPetals => 'بتلات الربيع';
@@ -3750,10 +3750,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get holidayNewYear => 'رأس السنة';
 
   @override
-  String get holidayValentines => 'عيد الحب';
-
-  @override
-  String get holidayEaster => 'عيد الفصح';
+  String get holidayValentines => 'يوم الحب';
 
   @override
   String get holidayPride => 'الفخر';
@@ -3762,10 +3759,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get holidayHalloween => 'الهالوين';
 
   @override
-  String get holidayThanksgiving => 'عيد الشكر';
+  String get holidayThanksgiving => 'يوم الشكر';
 
   @override
-  String get holidayChristmas => 'أفلام عيد الميلاد';
+  String get holidayChristmas => 'أفلام يوم الميلاد';
 
   @override
   String get holidayLunarNewYear => 'رأس السنة القمرية';
@@ -19940,30 +19937,24 @@ class AppLocalizationsAr extends AppLocalizations {
   String get siloSectionReturningShows => 'المسلسلات العائدة';
 
   @override
-  String get siloSectionSeasonalChristmasClassics => 'كلاسيكيات عيد الميلاد';
+  String get siloSectionSeasonalChristmasClassics => 'كلاسيكيات يوم الميلاد';
 
   @override
-  String get siloSectionSeasonalChristmasComedies => 'كوميديا عيد الميلاد';
+  String get siloSectionSeasonalChristmasComedies => 'كوميديا يوم الميلاد';
 
   @override
-  String get siloSectionSeasonalChristmasFamily => 'عيد الميلاد للعائلة';
+  String get siloSectionSeasonalChristmasFamily => 'يوم الميلاد للعائلة';
 
   @override
   String get siloSectionSeasonalChristmasFavorites =>
-      'أعمال عيد الميلاد المفضلة';
+      'أعمال يوم الميلاد المفضلة';
 
   @override
-  String get siloSectionSeasonalChristmasHallmark => 'عيد الميلاد من Hallmark';
+  String get siloSectionSeasonalChristmasHallmark => 'يوم الميلاد من Hallmark';
 
   @override
   String get siloSectionSeasonalChristmasRomcoms =>
-      'كوميديا عيد الميلاد الرومانسية';
-
-  @override
-  String get siloSectionSeasonalEasterFaith => 'قصص عيد الفصح';
-
-  @override
-  String get siloSectionSeasonalEasterFamily => 'أفلام عيد الفصح';
+      'كوميديا يوم الميلاد الرومانسية';
 
   @override
   String get siloSectionSeasonalFamilyMovieNightFavorites => 'مفضلات العائلة';
@@ -20015,14 +20006,14 @@ class AppLocalizationsAr extends AppLocalizations {
   String get siloSectionSeasonalSummerNostalgia => 'حنين إلى الصيف';
 
   @override
-  String get siloSectionSeasonalThanksgivingFavorites => 'أفلام عيد الشكر';
+  String get siloSectionSeasonalThanksgivingFavorites => 'أفلام يوم الشكر';
 
   @override
   String get siloSectionSeasonalThanksgivingFeelGood =>
       'مفضلات تبعث على البهجة';
 
   @override
-  String get siloSectionSeasonalValentinesFavorites => 'مفضلات عيد الحب';
+  String get siloSectionSeasonalValentinesFavorites => 'مفضلات يوم الحب';
 
   @override
   String get siloSectionSeasonalValentinesLoveStories => 'قصص حب كلاسيكية';
@@ -20033,7 +20024,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get siloSectionSeasonalValentinesRomcoms =>
-      'كوميديا رومانسية لعيد الحب';
+      'كوميديا رومانسية ليوم الحب';
 
   @override
   String get siloSectionSeasonalPicks => 'مختارات موسمية';
@@ -21136,15 +21127,6 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get meTime => 'وقت المشاهدة';
-
-  @override
-  String get meWatched => 'ما شاهدته';
-
-  @override
-  String get meTitles => 'عنوان';
-
-  @override
   String meYear(String year) {
     return 'عامك $year';
   }
@@ -21160,12 +21142,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get meRecent => 'شوهد مؤخرًا';
-
-  @override
-  String get meLiked => 'أعجبني';
-
-  @override
-  String get meLikedHint => 'اضغط «أعجبني» في صفحة أي عمل ويطلع لك هنا';
 
   @override
   String get yearTimeNote => 'قضيتها قدّام الشاشة';
@@ -21229,11 +21205,11 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get arabicTitles => 'عناوين عربية للأعمال';
+  String get arabicTitles => 'عناوين وبوسترات وشعارات عربية';
 
   @override
   String get arabicTitlesNote =>
-      'تظهر الأفلام والمسلسلات بأسمائها العربية إذا لها اسم عربي. أسماء المكتبات ما تتغير.';
+      'يظهر اسم العمل وبوستره وشعاره بالعربية إن توفّرت. أسماء المكتبات لا تتغير.';
 
   @override
   String get orbitTitle => 'أوربت';
@@ -21291,4 +21267,204 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get orbitShow => 'مسلسل';
+
+  @override
+  String get showDownloadProgress => 'إظهار تقدم التنزيل';
+
+  @override
+  String get showDownloadProgressSubtitle =>
+      'شريط صغير فوق الأقسام أثناء التنزيل';
+
+  @override
+  String get hideDownloadProgress => 'إخفاء حتى التنزيل القادم';
+
+  @override
+  String get downloadAdviceOpen => 'ابقَ داخل التطبيق لتنزيل أسرع';
+
+  @override
+  String get downloadAdviceClose => 'إغلاق التطبيق يوقف التنزيل';
+
+  @override
+  String get downloadKeepOpenTitle => 'التنزيل مستمر';
+
+  @override
+  String get downloadKeepOpenBody =>
+      'ابقَ داخل التطبيق لتنزيل أسرع. إغلاقه يوقف التنزيل.';
+
+  @override
+  String get downloadStoppedTitle => 'توقف التنزيل';
+
+  @override
+  String get downloadStoppedBody => 'توقف التنزيل بسبب إغلاق التطبيق';
+
+  @override
+  String get waitGamesPlay => 'العب أثناء التنزيل';
+
+  @override
+  String get waitGames => 'ألعاب';
+
+  @override
+  String get waitGameGuess => 'خمّن العمل';
+
+  @override
+  String get waitGameGuessHint => 'اعرف العمل قبل أن تتضح الصورة';
+
+  @override
+  String get waitGamePairs => 'طابق البوسترات';
+
+  @override
+  String get waitGamePairsHint => 'طابق كل بوسترين بأقل عدد من المحاولات';
+
+  @override
+  String get waitGamePopcorn => 'صيد الفشار';
+
+  @override
+  String get waitGamePopcornHint => 'حرّك السطل وتجنّب المحروق';
+
+  @override
+  String waitGameBest(String score) {
+    return 'أفضل نتيجة: $score';
+  }
+
+  @override
+  String get waitGamePoints => 'نقطة';
+
+  @override
+  String get waitGameTurns => 'محاولة';
+
+  @override
+  String get waitGameNewBest => 'رقم قياسي جديد!';
+
+  @override
+  String get waitGameAgain => 'العب مجددًا';
+
+  @override
+  String get waitGameOther => 'لعبة أخرى';
+
+  @override
+  String get waitGameHidden => 'بطاقة مقلوبة';
+
+  @override
+  String get waitGameDownloadDone => 'اكتمل التنزيل';
+
+  @override
+  String get searchRecent => 'عمليات البحث الأخيرة';
+
+  @override
+  String get artworkNoSources =>
+      'لا توجد مصادر صور لهذه المكتبة على الخادم. فعّلها في Emby من إعدادات المكتبة ضمن Image fetchers.';
+
+  @override
+  String get artworkNoOthers => 'لا توجد صور أخرى لهذا العمل في المصادر';
+
+  @override
+  String get viewerNameTitle => 'اسمك الطيب ؟';
+
+  @override
+  String get viewerAvatarTitle => 'اختر الافاتار اللي يناسبك';
+
+  @override
+  String get viewerWelcome => 'ياهلا فيك';
+
+  @override
+  String get viewerAvatarMen => 'رجال';
+
+  @override
+  String get viewerAvatarWomen => 'نساء';
+
+  @override
+  String viewerAvatarNumber(int number) {
+    return 'أفاتار $number';
+  }
+
+  @override
+  String get viewerSkip => 'تخطي';
+
+  @override
+  String get viewerStart => 'ابدأ';
+
+  @override
+  String get viewerEdit => 'الاسم والأفاتار';
+
+  @override
+  String get viewerEditNote => 'تظهر على هذا الجهاز فقط';
+
+  @override
+  String get subtitleReady => 'الترجمة جاهزة';
+
+  @override
+  String get subtitleFetching => 'جارٍ تنزيل الترجمة…';
+
+  @override
+  String get subtitleSearching => 'جارٍ البحث عن ترجمات…';
+
+  @override
+  String get subtitleGet => 'تنزيل ترجمة';
+
+  @override
+  String get subtitleNone => 'بدون ترجمة';
+
+  @override
+  String subtitlesHere(int count) {
+    return 'الترجمات المتاحة: $count';
+  }
+
+  @override
+  String meViews(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count مشاهدة',
+      many: '$count مشاهدة',
+      few: '$count مشاهدات',
+      two: 'مشاهدتان',
+      one: 'مشاهدة واحدة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get meProfile => 'ملفي';
+
+  @override
+  String get meHistory => 'السجل';
+
+  @override
+  String get meFullHistory => 'سجل المشاهدة كاملًا';
+
+  @override
+  String get meNoHistory => 'لم تشاهد شيئًا بعد';
+
+  @override
+  String get meNoRatings => 'لم تقيّم أي عمل بعد';
+
+  @override
+  String get meNoRatingsHint => 'كل عمل يعجبك أو تقيّمه بالنجوم يظهر هنا.';
+
+  @override
+  String get meAccounts => 'الحسابات';
+
+  @override
+  String historyEpisodePair(int first, int last) {
+    return 'الحلقتان $first و$last';
+  }
+
+  @override
+  String historyEpisodeRange(int first, int last) {
+    return 'الحلقات $first إلى $last';
+  }
+
+  @override
+  String meHours(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ساعة',
+      many: '$count ساعة',
+      few: '$count ساعات',
+      two: 'ساعتان',
+      one: 'ساعة واحدة',
+    );
+    return '$_temp0';
+  }
 }

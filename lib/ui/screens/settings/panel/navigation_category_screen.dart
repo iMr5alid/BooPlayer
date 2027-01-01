@@ -221,7 +221,9 @@ class _NavigationCategoryScreenState extends State<_NavigationCategoryScreen> {
                       icon: Icons.theater_comedy,
                       onChanged: _pushPersonalizationSync,
                     ),
-                  if (!onBar.contains(BottomNavTab.favorites))
+                  // This app's own bar leaves Favorites to its row on Home.
+                  if (!AppScope.current.ownInterface &&
+                      !onBar.contains(BottomNavTab.favorites))
                     SwitchPreferenceTile(
                       key: const ValueKey(BottomNavTab.favorites),
                       preference: UserPreferences.showFavoritesButton,

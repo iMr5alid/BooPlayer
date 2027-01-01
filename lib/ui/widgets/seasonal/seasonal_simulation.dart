@@ -13,7 +13,6 @@ enum SeasonalEffect {
   fireflies,
   halloween,
   valentines,
-  easter,
   pride,
   lunar,
   diwali,
@@ -65,10 +64,7 @@ abstract final class SeasonalSprite {
   static const candy = ghost + 1;
   static const lantern = candy + 1;
 
-  /// White with a darker band, so it takes the particle's color like the confetti.
-  static const egg = lantern + 1;
-
-  static const count = egg + 1;
+  static const count = lantern + 1;
 }
 
 /// Where each sprite sits in the atlas image.
@@ -216,15 +212,6 @@ class SeasonalSimulation {
     0xFFFF8FAB,
     0xFFC2185B,
     0xFFFFB3C6,
-  ];
-
-  static const _easterColors = <int>[
-    0xFFB3E5FC,
-    0xFFF8BBD0,
-    0xFFFFF59D,
-    0xFFC5E1A5,
-    0xFFD1C4E9,
-    0xFFFFCCBC,
   ];
 
   /// The six rainbow stripes, then the light blue, pink and white of the transgender flag.
@@ -405,9 +392,10 @@ class SeasonalSimulation {
             final turn = math.cos(_flip0[i] + _flipRate[i] * age);
             sprite += (turn.abs() * (SeasonalSprite.flipFrames - 1)).round();
             if (turn < 0) {
-              final light = effect == SeasonalEffect.petals ||
-                  effect == SeasonalEffect.easter;
-              color = _shade(color, light ? 0.86 : 0.72);
+              color = _shade(
+                color,
+                effect == SeasonalEffect.petals ? 0.86 : 0.72,
+              );
             }
           }
           if (sprite == SeasonalSprite.star) {
@@ -559,9 +547,7 @@ class SeasonalSimulation {
     SeasonalEffect.snow || SeasonalEffect.christmas => (0.045, 0.10),
     SeasonalEffect.leaves || SeasonalEffect.halloween => (0.035, 0.07),
     SeasonalEffect.confetti || SeasonalEffect.pride => (0.07, 0.13),
-    SeasonalEffect.petals ||
-    SeasonalEffect.valentines ||
-    SeasonalEffect.easter => (0.04, 0.075),
+    SeasonalEffect.petals || SeasonalEffect.valentines => (0.04, 0.075),
     SeasonalEffect.lunar || SeasonalEffect.diwali => (0.03, 0.06),
     SeasonalEffect.fireworks || SeasonalEffect.fireflies => (1, 1),
   };
@@ -702,24 +688,6 @@ class SeasonalSimulation {
         color = _heartColors[(tint * _heartColors.length).floor()];
         flipRate = _lerp(1.2, 3, r.nextDouble());
         driftScale = 0.035;
-      case SeasonalEffect.easter:
-        amp = _lerp(12, 40, depth);
-        freq = _lerp(0.8, 1.5, wobble);
-        driftScale = 0.035;
-        color = _easterColors[(tint * _easterColors.length).floor()];
-        // About one in three is a painted egg among pastel petals.
-        if (shape < 0.35) {
-          sprite = SeasonalSprite.egg;
-          size = _lerp(16, 26, depth);
-          spin = (r.nextDouble() - 0.5) * 0.8;
-          alpha = _lerp(0.85, 1.0, depth);
-        } else {
-          sprite = SeasonalSprite.petal;
-          size = _lerp(12, 20, depth);
-          spin = (r.nextDouble() - 0.5) * 0.6;
-          alpha = _lerp(0.75, 1.0, depth);
-          flipRate = _lerp(1.5, 3.5, r.nextDouble());
-        }
       case SeasonalEffect.lunar:
         amp = _lerp(6, 18, depth);
         freq = _lerp(0.4, 0.9, wobble);
@@ -946,8 +914,7 @@ class SeasonalSimulation {
             effect == SeasonalEffect.halloween) {
           rot += 0.6 * math.cos(swing);
         } else if (effect == SeasonalEffect.petals ||
-            effect == SeasonalEffect.valentines ||
-            effect == SeasonalEffect.easter) {
+            effect == SeasonalEffect.valentines) {
           rot += 0.4 * math.cos(swing);
         } else if (effect == SeasonalEffect.lunar) {
           rot += 0.12 * math.cos(swing);

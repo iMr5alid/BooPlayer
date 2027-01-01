@@ -5,6 +5,7 @@ import 'package:jellyfin_preference/jellyfin_preference.dart';
 import 'package:moonfin/booplayer/show_calendar.dart';
 import 'package:moonfin/booplayer/watch_summary.dart';
 import 'package:moonfin/data/models/aggregated_item.dart';
+import 'package:moonfin/data/viewmodels/amber_me_view_model.dart';
 import 'package:moonfin/l10n/app_localizations.dart';
 import 'package:moonfin/preference/user_preferences.dart';
 import 'package:moonfin/ui/screens/amber/amber_year_story.dart';
@@ -73,6 +74,8 @@ EpisodeDate _date(String show, int season, int episode, DateTime airs) =>
       airs: airs,
     );
 
+class _NoClient extends Fake implements MediaServerClient {}
+
 void main() {
   setUp(() async {
     SharedPreferences.setMockInitialValues({});
@@ -108,6 +111,18 @@ void main() {
     await tester.pump();
     return lookupAppLocalizations(Locale(language));
   }
+
+  test("the year's summary is offered in December alone", () {
+    for (var month = 1; month <= 12; month++) {
+      final vm = AmberMeViewModel(
+        _NoClient(),
+        calendar: ShowCalendar(_NoClient()),
+        clock: () => DateTime(2026, month, 15),
+      );
+      addTearDown(vm.dispose);
+      expect(vm.isYearEnd, month == 12, reason: '$month');
+    }
+  });
 
   group('the calendar', () {
     late _Calendar calendar;

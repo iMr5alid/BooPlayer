@@ -12,6 +12,7 @@ import '../../../util/download_grouping.dart';
 import '../../../util/download_utils.dart';
 import '../../../util/focus/indexed_focus_nodes.dart';
 import '../../../util/platform_detection.dart';
+import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/focus/focusable_toolbar_button.dart';
 import '../../widgets/focus/request_initial_focus.dart';
 import '../../widgets/local_search_field.dart';
@@ -250,6 +251,8 @@ class _DownloadsHomeState extends ConsumerState<DownloadsHome> {
                     onChanged: (value) => setState(() => _query = value),
                   ),
                 ),
+              // With nothing saved it would only say nothing is.
+              if (!amberTouch || catalog.items.isNotEmpty)
               Padding(
                 padding: const EdgeInsets.fromLTRB(12, 0, 12, 6),
                 child: StorageStrip(

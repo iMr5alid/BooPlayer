@@ -16,9 +16,35 @@ import '../overlay_sheet.dart';
 import 'amber_cards.dart';
 import 'amber_surface.dart';
 
+/// What [item]'s pictures are picked for: itself, or the show of an episode or
+/// a season, which are drawn with the show's.
+AggregatedItem? artworkSubject(AggregatedItem item) {
+  if (const {'Movie', 'Series', 'BoxSet'}.contains(item.type)) return item;
+  final showId = item.seriesId;
+  if (!const {'Episode', 'Season'}.contains(item.type) ||
+      showId == null ||
+      showId.isEmpty) {
+    return null;
+  }
+  return AggregatedItem(
+    id: showId,
+    serverId: item.serverId,
+    rawData: {
+      'Id': showId,
+      'Name': item.serverSeriesName ?? '',
+      'Type': 'Series',
+      'ImageTags': {
+        'Primary': ?item.seriesPrimaryImageTag,
+        'Logo': ?item.seriesLogoImageTag,
+      },
+      'BackdropImageTags': item.parentBackdropImageTags,
+    },
+  );
+}
+
 /// What can have its pictures picked.
 bool canPickArtwork(AggregatedItem item) =>
-    const {'Movie', 'Series', 'Season', 'BoxSet'}.contains(item.type) &&
+    artworkSubject(item) != null &&
     GetIt.instance<MediaServerClientFactory>()
             .clientForServerOrActive(item.serverId)
             .serverType ==
@@ -39,7 +65,7 @@ Future<void> showArtworkSheet(BuildContext context, AggregatedItem item) =>
       clipBehavior: Clip.antiAlias,
       builder: (_) => FractionallySizedBox(
         heightFactor: 0.88,
-        child: ArtworkSheet(item: item),
+        child: ArtworkSheet(item: artworkSubject(item) ?? item),
       ),
     );
 
@@ -58,8 +84,8 @@ class _ArtworkSheetState extends State<ArtworkSheet> {
 
   late final List<ImageType> _types = [
     ImageType.primary,
-    if (widget.item.type != 'Season') ImageType.backdrop,
-    if (widget.item.type != 'Season') ImageType.logo,
+    ImageType.backdrop,
+    ImageType.logo,
   ];
   late ImageType _type = _types.first;
 
@@ -67,6 +93,9 @@ class _ArtworkSheetState extends State<ArtworkSheet> {
   String? _source;
 
   final _offers = <ImageType, List<ArtworkOffer>>{};
+
+  /// The server has nowhere to look for pictures of this kind of title.
+  bool _noSources = false;
   final _failed = <ImageType>{};
   bool _sharing = false;
 
@@ -89,13 +118,10 @@ class _ArtworkSheetState extends State<ArtworkSheet> {
         includeAllLanguages: true,
       );
       if (!mounted) return;
-      setState(
-        () => _offers[type] = ArtworkOffer.parse(
-          response,
-          type,
-          language: language,
-        ),
-      );
+      setState(() {
+        _offers[type] = ArtworkOffer.parse(response, type, language: language);
+        _noSources = (response['Providers'] as List?)?.isEmpty ?? false;
+      });
     } catch (error) {
       debugPrint('[Artwork] ${type.name} could not be listed: $error');
       if (mounted) setState(() => _failed.add(type));
@@ -257,6 +283,16 @@ class _ArtworkSheetState extends State<ArtworkSheet> {
                 ),
               ),
             const SizedBox(height: 6),
+            if (offers != null && offers.isEmpty)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 4, 20, 8),
+                child: Text(
+                  _noSources ? l10n.artworkNoSources : l10n.artworkNoOthers,
+                  style: text.bodyMedium?.copyWith(
+                    color: on.withValues(alpha: 0.75),
+                  ),
+                ),
+              ),
             Expanded(child: _grid(l10n, text, offers, picked)),
           ],
         );

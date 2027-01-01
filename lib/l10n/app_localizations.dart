@@ -6409,12 +6409,6 @@ abstract class AppLocalizations {
   /// **'Valentine\'s Day'**
   String get holidayValentines;
 
-  /// Seasonal row title for Easter
-  ///
-  /// In en, this message translates to:
-  /// **'Easter'**
-  String get holidayEaster;
-
   /// Seasonal row title for Pride month
   ///
   /// In en, this message translates to:
@@ -33863,18 +33857,6 @@ abstract class AppLocalizations {
   /// **'Christmas Rom-Coms'**
   String get siloSectionSeasonalChristmasRomcoms;
 
-  /// Title of a seasonal row on a Silo server's Home (easter)
-  ///
-  /// In en, this message translates to:
-  /// **'Easter Stories'**
-  String get siloSectionSeasonalEasterFaith;
-
-  /// Title of a seasonal row on a Silo server's Home (easter)
-  ///
-  /// In en, this message translates to:
-  /// **'Easter Movies'**
-  String get siloSectionSeasonalEasterFamily;
-
   /// Title of a seasonal row on a Silo server's Home (familyMovieNight)
   ///
   /// In en, this message translates to:
@@ -35765,24 +35747,6 @@ abstract class AppLocalizations {
   /// **'{minutes}m'**
   String runtimeMinutes(int minutes);
 
-  /// Under the total time
-  ///
-  /// In en, this message translates to:
-  /// **'Watch time'**
-  String get meTime;
-
-  /// Under the number of films and episodes watched
-  ///
-  /// In en, this message translates to:
-  /// **'Watched'**
-  String get meWatched;
-
-  /// Under the number of titles watched
-  ///
-  /// In en, this message translates to:
-  /// **'Titles'**
-  String get meTitles;
-
   /// Card with the summary of a year
   ///
   /// In en, this message translates to:
@@ -35812,18 +35776,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Watched lately'**
   String get meRecent;
-
-  /// Titles the viewer liked
-  ///
-  /// In en, this message translates to:
-  /// **'Liked'**
-  String get meLiked;
-
-  /// Nothing liked yet
-  ///
-  /// In en, this message translates to:
-  /// **'Press Like on any title\'s page and it shows up here'**
-  String get meLikedHint;
 
   /// Under the hours of the year
   ///
@@ -35882,13 +35834,13 @@ abstract class AppLocalizations {
   /// Switch in the appearance settings
   ///
   /// In en, this message translates to:
-  /// **'Arabic titles for movies and shows'**
+  /// **'Arabic titles, posters and logos'**
   String get arabicTitles;
 
   /// Under the switch for Arabic titles
   ///
   /// In en, this message translates to:
-  /// **'Shows them by their Arabic names when there is one. Library names stay as they are.'**
+  /// **'Shows the Arabic ones a movie or show has. Library names stay as they are.'**
   String get arabicTitlesNote;
 
   /// Name of the page with posters turning around the picked one
@@ -36004,6 +35956,336 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'TV show'**
   String get orbitShow;
+
+  /// Settings switch for the small pill over the tabs while something downloads
+  ///
+  /// In en, this message translates to:
+  /// **'Show download progress'**
+  String get showDownloadProgress;
+
+  /// Under showDownloadProgress
+  ///
+  /// In en, this message translates to:
+  /// **'A small pill above the tabs while something downloads'**
+  String get showDownloadProgressSubtitle;
+
+  /// Tooltip of the X on the small download pill
+  ///
+  /// In en, this message translates to:
+  /// **'Hide until the next download'**
+  String get hideDownloadProgress;
+
+  /// Advice over the running downloads
+  ///
+  /// In en, this message translates to:
+  /// **'Stay in the app for a faster download'**
+  String get downloadAdviceOpen;
+
+  /// Warning over the running downloads
+  ///
+  /// In en, this message translates to:
+  /// **'Closing the app stops the download'**
+  String get downloadAdviceClose;
+
+  /// Notification as the app is left with downloads running
+  ///
+  /// In en, this message translates to:
+  /// **'Download in progress'**
+  String get downloadKeepOpenTitle;
+
+  /// Under downloadKeepOpenTitle
+  ///
+  /// In en, this message translates to:
+  /// **'Stay in the app for a faster download. Closing it stops the download.'**
+  String get downloadKeepOpenBody;
+
+  /// Notification after the app was closed with downloads running
+  ///
+  /// In en, this message translates to:
+  /// **'Download stopped'**
+  String get downloadStoppedTitle;
+
+  /// Said after the app was closed with downloads running
+  ///
+  /// In en, this message translates to:
+  /// **'The download stopped because the app was closed'**
+  String get downloadStoppedBody;
+
+  /// Button on the downloads page that opens small games
+  ///
+  /// In en, this message translates to:
+  /// **'Play while it downloads'**
+  String get waitGamesPlay;
+
+  /// Title of the page with the small games
+  ///
+  /// In en, this message translates to:
+  /// **'Games'**
+  String get waitGames;
+
+  /// Name of a small game
+  ///
+  /// In en, this message translates to:
+  /// **'Guess the title'**
+  String get waitGameGuess;
+
+  /// What the guessing game is
+  ///
+  /// In en, this message translates to:
+  /// **'Name the title before the picture clears'**
+  String get waitGameGuessHint;
+
+  /// Name of a small game
+  ///
+  /// In en, this message translates to:
+  /// **'Poster pairs'**
+  String get waitGamePairs;
+
+  /// What the pairs game is
+  ///
+  /// In en, this message translates to:
+  /// **'Match the posters in the fewest turns'**
+  String get waitGamePairsHint;
+
+  /// Name of a small game
+  ///
+  /// In en, this message translates to:
+  /// **'Catch the popcorn'**
+  String get waitGamePopcorn;
+
+  /// What the popcorn game is
+  ///
+  /// In en, this message translates to:
+  /// **'Move the bucket and avoid the burnt ones'**
+  String get waitGamePopcornHint;
+
+  /// Best result of a small game
+  ///
+  /// In en, this message translates to:
+  /// **'Best: {score}'**
+  String waitGameBest(String score);
+
+  /// Under the score of a small game
+  ///
+  /// In en, this message translates to:
+  /// **'points'**
+  String get waitGamePoints;
+
+  /// Under the number of turns the pairs game took
+  ///
+  /// In en, this message translates to:
+  /// **'turns'**
+  String get waitGameTurns;
+
+  /// When a small game's best result was beaten
+  ///
+  /// In en, this message translates to:
+  /// **'A new best!'**
+  String get waitGameNewBest;
+
+  /// Button after a small game
+  ///
+  /// In en, this message translates to:
+  /// **'Play again'**
+  String get waitGameAgain;
+
+  /// Button after a small game
+  ///
+  /// In en, this message translates to:
+  /// **'Another game'**
+  String get waitGameOther;
+
+  /// Read out for a card that isn't turned over
+  ///
+  /// In en, this message translates to:
+  /// **'Face-down card'**
+  String get waitGameHidden;
+
+  /// Over a small game once the download is done
+  ///
+  /// In en, this message translates to:
+  /// **'Download complete'**
+  String get waitGameDownloadDone;
+
+  /// Over the list of what was searched for last, on the search page
+  ///
+  /// In en, this message translates to:
+  /// **'Recent searches'**
+  String get searchRecent;
+
+  /// In the picture chooser. 'Image fetchers' is Emby's own name for the setting
+  ///
+  /// In en, this message translates to:
+  /// **'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.'**
+  String get artworkNoSources;
+
+  /// In the picture chooser
+  ///
+  /// In en, this message translates to:
+  /// **'The sources have no other pictures for this title'**
+  String get artworkNoOthers;
+
+  /// Title over the field for the viewer's name, on the page shown once after signing in
+  ///
+  /// In en, this message translates to:
+  /// **'What should we call you?'**
+  String get viewerNameTitle;
+
+  /// Title over the cartoon avatars to pick from
+  ///
+  /// In en, this message translates to:
+  /// **'Pick the avatar that suits you'**
+  String get viewerAvatarTitle;
+
+  /// Said over the viewer's avatar and name once they picked them
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome'**
+  String get viewerWelcome;
+
+  /// Tab with the avatars of men
+  ///
+  /// In en, this message translates to:
+  /// **'Men'**
+  String get viewerAvatarMen;
+
+  /// Tab with the avatars of women
+  ///
+  /// In en, this message translates to:
+  /// **'Women'**
+  String get viewerAvatarWomen;
+
+  /// Read out for an avatar to pick
+  ///
+  /// In en, this message translates to:
+  /// **'Avatar {number}'**
+  String viewerAvatarNumber(int number);
+
+  /// Leaves the page for a name and an avatar without picking any
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get viewerSkip;
+
+  /// Button under the welcome that opens the app
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get viewerStart;
+
+  /// Opens the page that changes the viewer's name and avatar
+  ///
+  /// In en, this message translates to:
+  /// **'Name and avatar'**
+  String get viewerEdit;
+
+  /// Under the setting for the viewer's name and avatar
+  ///
+  /// In en, this message translates to:
+  /// **'Shown on this device only'**
+  String get viewerEditNote;
+
+  /// Short message over the player once a downloaded subtitle is on
+  ///
+  /// In en, this message translates to:
+  /// **'Subtitle is ready'**
+  String get subtitleReady;
+
+  /// Short message over the player while a subtitle is downloaded
+  ///
+  /// In en, this message translates to:
+  /// **'Getting the subtitle…'**
+  String get subtitleFetching;
+
+  /// Short message over the player while subtitles are searched for
+  ///
+  /// In en, this message translates to:
+  /// **'Looking for subtitles…'**
+  String get subtitleSearching;
+
+  /// Under Play, when the file has no subtitles and the server can fetch some
+  ///
+  /// In en, this message translates to:
+  /// **'Download subtitles'**
+  String get subtitleGet;
+
+  /// Under Play, when the file has no subtitles and none can be fetched
+  ///
+  /// In en, this message translates to:
+  /// **'No subtitles'**
+  String get subtitleNone;
+
+  /// Under Play, when the file has subtitles and none will be on. Opens the list
+  ///
+  /// In en, this message translates to:
+  /// **'Subtitles available: {count}'**
+  String subtitlesHere(int count);
+
+  /// How many films and episodes the viewer has watched, in the one line under their name.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 watched} other{{count} watched}}'**
+  String meViews(int count);
+
+  /// Tab on the viewer's own page with their taste and what's coming.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get meProfile;
+
+  /// Tab on the viewer's own page with what they watched.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get meHistory;
+
+  /// Opens everything the viewer has watched.
+  ///
+  /// In en, this message translates to:
+  /// **'Full watch history'**
+  String get meFullHistory;
+
+  /// Shown in the history tab before anything was watched.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing watched yet'**
+  String get meNoHistory;
+
+  /// Shown in the ratings tab before anything was liked or rated.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing rated yet'**
+  String get meNoRatings;
+
+  /// Under the line that nothing was rated yet.
+  ///
+  /// In en, this message translates to:
+  /// **'What you like or give stars to shows up here.'**
+  String get meNoRatingsHint;
+
+  /// Opens the accounts signed in on this device, to switch between them or add one.
+  ///
+  /// In en, this message translates to:
+  /// **'Accounts'**
+  String get meAccounts;
+
+  /// Two episodes watched one after the other.
+  ///
+  /// In en, this message translates to:
+  /// **'Episodes {first} and {last}'**
+  String historyEpisodePair(int first, int last);
+
+  /// A run of episodes that were watched.
+  ///
+  /// In en, this message translates to:
+  /// **'Episodes {first} to {last}'**
+  String historyEpisodeRange(int first, int last);
+
+  /// How long the viewer has watched for, in the one line under their name.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 hour} other{{count} hours}}'**
+  String meHours(int count);
 }
 
 class _AppLocalizationsDelegate

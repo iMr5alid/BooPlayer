@@ -45,8 +45,6 @@ const _siloTitles = <(String, Map<String, String>, String)>[
   ('home.section.seasonal.christmas.favorites', {}, 'Christmas Favorites'),
   ('home.section.seasonal.christmas.hallmark', {}, 'Hallmark Christmas'),
   ('home.section.seasonal.christmas.romcoms', {}, 'Christmas Rom-Coms'),
-  ('home.section.seasonal.easter.faith', {}, 'Easter Stories'),
-  ('home.section.seasonal.easter.family', {}, 'Easter Movies'),
   ('home.section.seasonal.familyMovieNight.favorites', {}, 'Family Favorites'),
   ('home.section.seasonal.familyMovieNight.liveAction', {}, 'Family Movie Night'),
   ('home.section.seasonal.familyMovieNight.new', {}, 'Family Movie Night'),

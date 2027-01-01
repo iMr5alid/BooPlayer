@@ -1232,12 +1232,61 @@ class SettingsPlayerPreview extends StatelessWidget {
 /// The sample line in each language the preview speaks, split around the word
 /// its author set in italics.
 (String, String, String) _subtitleLine(String language) => switch (language) {
+  'ara' => ('لحظة، هل ', 'سمعت', ' ذلك؟'),
   'jpn' => ('待って、今の', '聞こえた', '？'),
   'spa' => ('Espera, ¿', 'oíste', ' eso?'),
   'fre' || 'fra' => ('Attends, tu as ', 'entendu', ' ça ?'),
   'ger' || 'deu' => ('Warte, hast du das ', 'gehört', '?'),
   _ => ('Wait, did you ', 'hear', ' that?'),
 };
+
+/// Subtitles in the picked look on a plain black screen, over the settings
+/// that change them.
+class SubtitleLookPreview extends StatelessWidget {
+  /// The settings it follows.
+  final Listenable changes;
+  final bool hdr;
+
+  const SubtitleLookPreview({
+    super.key,
+    required this.changes,
+    this.hdr = false,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    // The player's own size, so a line takes the room it will take there.
+    final screen = _playerDesignSize;
+    final size = Size(screen.width, screen.width * 9 / 16);
+    return ExcludeSemantics(
+      child: AspectRatio(
+        aspectRatio: 16 / 9,
+        child: ColoredBox(
+          color: Colors.black,
+          child: _designCanvas(
+            size,
+            MediaQuery(
+              data: MediaQuery.of(context).copyWith(
+                size: size,
+                padding: EdgeInsets.zero,
+                viewPadding: EdgeInsets.zero,
+                viewInsets: EdgeInsets.zero,
+              ),
+              child: ListenableBuilder(
+                listenable: changes,
+                builder: (_, _) => Stack(
+                  children: [
+                    _PlayerSubtitles(hdr: hdr, ownSize: false, controls: false),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
 
 /// The subtitle line the way the player puts it on screen: the saved look, or
 /// the HDR one while an HDR setting has focus, at the size and height this
@@ -1367,7 +1416,10 @@ class _PlayerSubtitles extends StatelessWidget {
             SizedBox(height: secondaryGap),
           ],
           line(
-            read(UserPreferences.defaultSubtitleLanguage),
+            switch (read(UserPreferences.defaultSubtitleLanguage)) {
+              '' when AppLocalizations.of(context).localeName == 'ar' => 'ara',
+              final language => language,
+            },
             fontSize,
             style.textColor,
           ),

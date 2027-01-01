@@ -411,6 +411,20 @@ final appRouter = GoRouter(
       },
     ),
 
+    GoRoute(
+      path: Destinations.find,
+      // My Shows leads a child on to the plain search, and what's downloaded
+      // is searched there too.
+      builder: (context, state) => Consumer(
+        builder: (context, ref, _) =>
+            ref.watch(kidsModeProvider) ||
+                !PlatformDetection.useMobileUi ||
+                shouldUseOfflineCatalog()
+            ? const SearchScreen()
+            : const AmberExploreScreen.search(),
+      ),
+    ),
+
     // Browsing
     GoRoute(
       path: Destinations.libraryBrowse,

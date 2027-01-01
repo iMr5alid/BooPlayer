@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
+import 'package:server_core/server_core.dart' show AppScope;
+
 import '../../preference/preference_constants.dart';
 import '../../preference/user_preferences.dart';
 import 'oled_mode_tuning.dart';
@@ -110,6 +112,10 @@ class AppThemeController extends ChangeNotifier {
           jsonEncode(a.toStoredJson()) == jsonEncode(b.toStoredJson()));
 
   void _apply(VisualThemeId builtIn, String customId, OledMode oled) {
+    // This app has one look, so one picked before that is left behind.
+    if (AppScope.current.ownInterface) {
+      (builtIn, customId) = (VisualThemeId.amber, '');
+    }
     final (resolved, activeCustomId) = _resolve(builtIn, customId);
 
     // OLED Mode changes no theme id, so it has to be part of this guard or
@@ -197,6 +203,14 @@ class AppThemeController extends ChangeNotifier {
   }
 
   static AppThemeController fromPreferences(UserPreferences prefs) {
+    if (AppScope.current.ownInterface) {
+      return AppThemeController(
+        ThemeRegistry.resolveById(ThemeRegistry.amberId),
+        VisualThemeId.amber,
+        '',
+        prefs.get(UserPreferences.oledMode),
+      );
+    }
     final prefTheme = prefs.get(UserPreferences.visualTheme);
     final (initial, customId) =
         _resolve(prefTheme, prefs.get(UserPreferences.customThemeId));

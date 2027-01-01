@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show AppScope;
 
+import '../../../booplayer/boo_icons.dart';
 import '../../../util/platform_detection.dart';
 import '../bounded_network_image.dart';
 
@@ -51,7 +52,10 @@ class AmberGlass extends StatelessWidget {
 
 /// A round glass button with one icon in it, like Back over a poster.
 class AmberIconButton extends StatelessWidget {
-  final IconData icon;
+  final IconData? icon;
+
+  /// One of [BooIcons], in place of [icon].
+  final String? asset;
   final String tooltip;
   final VoidCallback? onPressed;
   final double size;
@@ -62,13 +66,14 @@ class AmberIconButton extends StatelessWidget {
 
   const AmberIconButton({
     super.key,
-    required this.icon,
+    this.icon,
+    this.asset,
     required this.tooltip,
     required this.onPressed,
     this.size = 44,
     this.color,
     this.overArt = false,
-  });
+  }) : assert((icon == null) != (asset == null));
 
   @override
   Widget build(BuildContext context) {
@@ -87,7 +92,12 @@ class AmberIconButton extends StatelessWidget {
           onTap: onPressed,
           child: SizedBox.square(
             dimension: size,
-            child: Icon(icon, size: size * 0.5, color: color ?? on),
+            child: switch (asset) {
+              final asset? => Center(
+                child: BooIcon(asset, size: size * 0.52, color: color ?? on),
+              ),
+              null => Icon(icon, size: size * 0.5, color: color ?? on),
+            },
           ),
         ),
       ),

@@ -55,8 +55,6 @@ String localizeServerSectionTitle(
     'home.section.seasonal.christmas.favorites' => l10n.siloSectionSeasonalChristmasFavorites,
     'home.section.seasonal.christmas.hallmark' => l10n.siloSectionSeasonalChristmasHallmark,
     'home.section.seasonal.christmas.romcoms' => l10n.siloSectionSeasonalChristmasRomcoms,
-    'home.section.seasonal.easter.faith' => l10n.siloSectionSeasonalEasterFaith,
-    'home.section.seasonal.easter.family' => l10n.siloSectionSeasonalEasterFamily,
     'home.section.seasonal.familyMovieNight.favorites' => l10n.siloSectionSeasonalFamilyMovieNightFavorites,
     'home.section.seasonal.familyMovieNight.liveAction' ||
     'home.section.seasonal.familyMovieNight.new' => l10n.siloSectionSeasonalFamilyMovieNight,

@@ -17,25 +17,20 @@ enum FollowerStyle {
   cupidArrow(60, Offset(0.5, 0.5)),
   sparkler(40, Offset(0.5, 0.5)),
   sleigh(64, Offset(0.5, 0.55)),
-  bunnyEars(40, Offset(0.5, 1)),
   lantern(46, Offset(0.5, 0)),
   diya(44, Offset(0.5, 0.94)),
-  rainbow(0, Offset.zero),
-  easterEgg(34, Offset(0.5, 0.96));
+  rainbow(0, Offset.zero);
 
   const FollowerStyle(this.extent, this.anchor);
 
   final double extent;
   final Offset anchor;
 
-  /// The top bar leaves no room above its buttons for ears, so Easter brings a second
-  /// follower for the nav and hands over between the two.
   static List<FollowerStyle> forEffect(SeasonalEffect effect) => switch (effect) {
     SeasonalEffect.halloween => const [planchette],
     SeasonalEffect.valentines => const [cupidArrow],
     SeasonalEffect.fireworks => const [sparkler],
     SeasonalEffect.christmas => const [sleigh],
-    SeasonalEffect.easter => const [bunnyEars, easterEgg],
     SeasonalEffect.lunar => const [lantern],
     SeasonalEffect.diwali => const [diya],
     SeasonalEffect.pride => const [rainbow],
@@ -43,10 +38,6 @@ enum FollowerStyle {
   };
 
   bool get points => this == planchette || this == cupidArrow || this == sparkler;
-
-  bool get onlyOnCards => this == bunnyEars;
-
-  bool get onlyOnNav => this == easterEgg;
 }
 
 /// Decorative state stepped by Home's seasonal animation clock.
@@ -117,14 +108,10 @@ class SeasonalFollower {
         FollowerArt.sparkler(canvas);
       case FollowerStyle.sleigh:
         FollowerArt.sleigh(canvas);
-      case FollowerStyle.bunnyEars:
-        FollowerArt.bunnyEars(canvas);
       case FollowerStyle.lantern:
         FollowerArt.lantern(canvas);
       case FollowerStyle.diya:
         FollowerArt.diya(canvas);
-      case FollowerStyle.easterEgg:
-        FollowerArt.easterEgg(canvas);
       case FollowerStyle.rainbow:
         break;
     }
@@ -156,7 +143,6 @@ class SeasonalFollower {
         focus.width > 0 &&
         focus.height > 0 &&
         (landing != FollowerLanding.card || focus.width < size.width * 0.9) &&
-        (landing == FollowerLanding.card ? !style.onlyOnNav : !style.onlyOnCards) &&
         bounds.overlaps(focus);
     opacity = (opacity + (valid ? elapsed * 2 : -elapsed * 3)).clamp(0.0, 1.0);
     if (!valid || elapsed == 0) return;
@@ -255,16 +241,12 @@ class SeasonalFollower {
           focus.center.dy,
         ),
       },
-      FollowerStyle.bunnyEars => Offset(
-        focus.right - math.min(focus.width * 0.3, 40),
-        focus.top,
-      ),
       FollowerStyle.lantern => switch (landing) {
         FollowerLanding.card => Offset(focus.left - 24, focus.top + 2),
         FollowerLanding.below => Offset(focus.center.dx, focus.bottom + 2),
         FollowerLanding.right => Offset(side + 40, focus.top),
       },
-      FollowerStyle.diya || FollowerStyle.easterEgg => switch (landing) {
+      FollowerStyle.diya => switch (landing) {
         FollowerLanding.card => Offset(focus.left - 26, focus.bottom),
         FollowerLanding.below => Offset(
           focus.center.dx,
@@ -316,8 +298,6 @@ class SeasonalFollower {
   void _swing(double elapsed) {
     final (stiffness, damping, lean) = switch (style) {
       FollowerStyle.lantern => (14.0, 1.6, 0.0016),
-      FollowerStyle.easterEgg => (40.0, 2.5, 0.001),
-      FollowerStyle.bunnyEars => (90.0, 6.0, 0.0006),
       _ => (120.0, 12.0, 0.0003),
     };
     _swayVelocity +=

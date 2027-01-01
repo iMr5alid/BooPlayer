@@ -77,8 +77,12 @@ class SettingsPanel extends StatelessWidget {
       pageBuilder: (_, anim, _) =>
           SettingsPanel(navigatorKey: navigatorKey, wide: wide, child: content),
       transitionBuilder: (context, anim, secondAnim, child) {
+        // A full page comes in from where the language's own pages do.
+        final fromLeft =
+            content is FullScreenSettingsContent &&
+            Directionality.of(context) == TextDirection.rtl;
         final slide = Tween<Offset>(
-          begin: const Offset(1.0, 0.0),
+          begin: Offset(fromLeft ? -1.0 : 1.0, 0.0),
           end: Offset.zero,
         ).animate(CurvedAnimation(parent: anim, curve: Curves.easeOutCubic));
         return SlideTransition(

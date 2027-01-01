@@ -1,5 +1,6 @@
 import 'package:get_it/get_it.dart';
 import 'package:playback_core/playback_core.dart';
+import 'package:server_core/server_core.dart' show AppScope;
 
 import '../data/models/aggregated_item.dart';
 import '../data/services/media_server_client_factory.dart';
@@ -8,6 +9,18 @@ import '../preference/user_preferences.dart';
 Future<Map<String, Object?>> aetherVideoProcessingArgs(
   UserPreferences prefs,
 ) async {
+  final toneMapPeakNits = int.tryParse(
+    prefs.get(UserPreferences.hdrToneMapPeakNits),
+  );
+  // The app's own look offers no enlarging, whatever was once chosen.
+  if (AppScope.current.ownInterface) {
+    return {
+      'upscaleLowResolution': false,
+      'upscaleFullHD': false,
+      'upscaleLineArt': false,
+      'toneMapPeakNits': toneMapPeakNits,
+    };
+  }
   final lineArt =
       prefs.get(UserPreferences.upscaleAnimationLineArt) &&
       await _currentItemIsDrawnAnimation();
@@ -16,9 +29,7 @@ Future<Map<String, Object?>> aetherVideoProcessingArgs(
         lineArt || prefs.get(UserPreferences.upscaleLowResolutionVideo),
     'upscaleFullHD': prefs.get(UserPreferences.upscaleFullHdVideo),
     'upscaleLineArt': lineArt,
-    'toneMapPeakNits': int.tryParse(
-      prefs.get(UserPreferences.hdrToneMapPeakNits),
-    ),
+    'toneMapPeakNits': toneMapPeakNits,
   };
 }
 

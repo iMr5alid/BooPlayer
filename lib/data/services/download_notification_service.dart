@@ -14,6 +14,7 @@ class DownloadNotificationService {
   static const _completionNotificationId = 1001;
   static const _remoteMessageNotificationId = 1002;
   static const _storageNotificationId = 1003;
+  static const _keepOpenNotificationId = 1004;
 
   FlutterLocalNotificationsPlugin get _plugin =>
       LocalNotificationBootstrap.instance.plugin;
@@ -162,6 +163,25 @@ class DownloadNotificationService {
       l10n.autoDownloadStorageFullTitle,
       l10n.autoDownloadStorageFullBody(count, firstLabel, firstSize),
     );
+  }
+
+  /// Said as the app is left with downloads running, since swiping it away on
+  /// an iPhone ends them. [stopped] is for when that already happened.
+  Future<void> showKeepOpen({bool stopped = false}) async {
+    if (!_initialized) return;
+    final l10n = currentAppLocalizations();
+    await _showSimple(
+      _keepOpenNotificationId,
+      stopped ? l10n.downloadStoppedTitle : l10n.downloadKeepOpenTitle,
+      stopped ? l10n.downloadStoppedBody : l10n.downloadKeepOpenBody,
+    );
+  }
+
+  Future<void> clearKeepOpen() async {
+    if (!_initialized) return;
+    try {
+      await _plugin.cancel(id: _keepOpenNotificationId);
+    } catch (_) {}
   }
 
   /// Says whether the message actually reached a notification. A device with

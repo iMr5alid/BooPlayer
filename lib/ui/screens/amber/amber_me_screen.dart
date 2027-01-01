@@ -9,27 +9,39 @@ import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi, MediaServerClient;
 
 import '../../../auth/repositories/user_repository.dart';
+import '../../../booplayer/artwork_choices.dart';
+import '../../../booplayer/boo_icons.dart';
 import '../../../booplayer/personal_marks.dart';
 import '../../../booplayer/watch_summary.dart';
 import '../../../data/models/aggregated_item.dart';
-import '../../../data/viewmodels/amber_home_view_model.dart' show HomeTile;
 import '../../../data/viewmodels/amber_me_view_model.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../navigation/destinations.dart';
 import '../../widgets/amber/amber_cards.dart';
 import '../../widgets/amber/amber_marks.dart';
 import '../../widgets/amber/amber_surface.dart';
+import '../../widgets/amber/gold_button.dart';
 import '../../widgets/bidi_text.dart';
 import '../../widgets/bottom_nav/bottom_nav_controller.dart';
 import '../../widgets/bottom_nav/bottom_nav_tab.dart';
 import '../../widgets/bottom_nav/bottom_navbar.dart';
 import '../../widgets/navigation_layout.dart';
 import '../../widgets/offline_aware_image.dart';
+import '../../widgets/server_messages_dialog.dart';
+import '../../widgets/settings/settings_panel.dart';
+import '../../widgets/shuffle_overlay.dart';
+import '../../widgets/sliding_pill_tabs.dart';
+import '../../widgets/unread_badge.dart';
+import '../../widgets/user_menu_dialog.dart';
+import '../downloads/downloads_panel.dart';
+import '../settings/settings_side_panel.dart';
+import 'amber_history.dart';
 import 'amber_list_screen.dart';
 import 'amber_year_story.dart';
+import 'viewer_profile_screen.dart';
 
-/// The viewer's own page: their year, how much they've watched and of what,
-/// what's coming, what they saw last and what they liked.
+/// The viewer's own page: who they are and how much they've watched, then
+/// what they like, what they saw and what they thought of it, a tab each.
 class AmberMeScreen extends StatefulWidget {
   /// For tests. Made here from the active server without one.
   final AmberMeViewModel? viewModel;
@@ -40,11 +52,18 @@ class AmberMeScreen extends StatefulWidget {
   State<AmberMeScreen> createState() => _AmberMeScreenState();
 }
 
+enum _Tab { profile, history, ratings }
+
 class _AmberMeScreenState extends State<AmberMeScreen> {
   late final AmberMeViewModel _vm;
   late final _nav = BottomNavController();
 
+  _Tab _tab = _Tab.profile;
+
   static const double _side = 20;
+
+  /// How much of the history is on the page itself.
+  static const _few = 12;
 
   @override
   void initState() {
@@ -71,30 +90,13 @@ class _AmberMeScreenState extends State<AmberMeScreen> {
 
   ImageApi get _images => _vm.catalog.imageApi;
 
-  void _openList(String title, List<AggregatedItem> items) => unawaited(
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) => AmberListScreen.posters(
-          title: title,
-          imageApi: _images,
-          load: (start) async => start == 0 ? items : const [],
-        ),
-      ),
-    ),
-  );
-
   void _openGenre(String genre) => unawaited(
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => AmberListScreen.posters(
           title: genre,
           imageApi: _images,
-          load: (start) => _vm.catalog.ask(
-            sortBy: 'CommunityRating,SortName',
-            genres: [HomeTile(name: genre, face: null, isGenre: true).name],
-            start: start,
-            limit: 60,
-          ),
+          load: _vm.catalog.reader(genre: genre),
         ),
       ),
     ),
@@ -105,13 +107,14 @@ class _AmberMeScreenState extends State<AmberMeScreen> {
     backgroundColor: AppColorScheme.background,
     body: NavigationLayout(
       child: ListenableBuilder(
-        listenable: Listenable.merge([_vm, _nav, PersonalMarks.instance]),
+        listenable: Listenable.merge([
+          _vm,
+          _nav,
+          PersonalMarks.instance,
+          ArtworkChoices.instance,
+        ]),
         builder: (context, _) {
           final l10n = AppLocalizations.of(context);
-          final all = _vm.all;
-          final year = _vm.year;
-          final soon = _vm.calendar.nextOfEach;
-          final liked = PersonalMarks.instance.liked;
           return RefreshIndicator(
             color: AppColorScheme.accent,
             backgroundColor: AppColorScheme.surface,
@@ -121,99 +124,23 @@ class _AmberMeScreenState extends State<AmberMeScreen> {
               physics: const AlwaysScrollableScrollPhysics(),
               children: [
                 _top(l10n),
-                if (all == null && _vm.isLoading)
-                  const Padding(
-                    padding: EdgeInsets.all(48),
-                    child: Center(child: CircularProgressIndicator()),
-                  )
-                else if (all == null)
-                  Padding(
-                    padding: const EdgeInsets.all(32),
-                    child: Column(
-                      children: [
-                        Text(l10n.failedToLoad),
-                        TextButton(
-                          onPressed: () => unawaited(_vm.load()),
-                          child: Text(l10n.retry),
-                        ),
-                      ],
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(_side, 26, _side, 0),
+                  child: Center(
+                    child: SlidingPillTabs(
+                      labels: [l10n.meProfile, l10n.meHistory, l10n.ratings],
+                      selectedIndex: _tab.index,
+                      onChanged: (index) => _show(_Tab.values[index]),
+                      alignment: Alignment.center,
+                      overFlatColor: true,
                     ),
-                  )
-                else ...[
-                  if (year != null && !year.isEmpty)
-                    _YearCard(
-                      year: _vm.yearNumber,
-                      summary: year,
-                      face: _vm.face,
-                      imageApi: _images,
-                    ),
-                  _Totals(summary: all),
-                  if (all.genres.isNotEmpty) ...[
-                    _title(l10n.meTaste),
-                    for (final genre in all.genres.take(5))
-                      _GenreLine(
-                        genre: genre,
-                        most: all.genres.first.share,
-                        onTap: () => _openGenre(genre.name),
-                      ),
-                  ],
-                ],
-                if (soon.isNotEmpty) ...[
-                  _title(
-                    l10n.meComing,
-                    onTap: () => unawaited(context.push(Destinations.calendar)),
                   ),
-                  _posters(
-                    [for (final date in soon) date.show],
-                    note: (index) {
-                      final airs = soon[index].airs;
-                      final month = DateFormat.MMMM(
-                        Localizations.localeOf(context).toString(),
-                      ).format(airs);
-                      return '${airs.day} $month · ${l10n.seasonEpisodeLabel(soon[index].season, soon[index].episode)}';
-                    },
-                  ),
-                ],
-                if (_vm.recent.isNotEmpty) ...[
-                  _title(
-                    l10n.meRecent,
-                    onTap: () => _openList(l10n.meRecent, _vm.recent),
-                  ),
-                  _posters(_vm.recent),
-                ],
-                _title(
-                  l10n.meLiked,
-                  onTap: liked.length > 3
-                      ? () => _openList(l10n.meLiked, liked)
-                      : null,
                 ),
-                if (liked.isEmpty)
-                  Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: _side),
-                    child: Row(
-                      spacing: 14,
-                      children: [
-                        Icon(
-                          Icons.thumb_up_alt_rounded,
-                          color: AppColorScheme.accent,
-                          size: 26,
-                        ),
-                        Expanded(
-                          child: Text(
-                            l10n.meLikedHint,
-                            style: Theme.of(context).textTheme.bodyMedium
-                                ?.copyWith(
-                                  color: AppColorScheme.onBackground.withValues(
-                                    alpha: 0.65,
-                                  ),
-                                ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  )
-                else
-                  _posters(liked),
+                ...switch (_tab) {
+                  _Tab.profile => _profile(l10n),
+                  _Tab.history => _history(l10n),
+                  _Tab.ratings => _ratings(l10n),
+                },
                 SizedBox(height: bottomNavContentPadding(context, 36)),
               ],
             ),
@@ -223,46 +150,358 @@ class _AmberMeScreenState extends State<AmberMeScreen> {
     ),
   );
 
-  Widget _top(AppLocalizations l10n) => Padding(
-    padding: EdgeInsets.fromLTRB(
-      14,
-      MediaQuery.paddingOf(context).top + 10,
-      14,
-      24,
-    ),
-    child: Column(
-      children: [
-        Align(
-          alignment: AlignmentDirectional.centerStart,
-          child: AmberIconButton(
-            // Turns with the reading direction by itself.
-            icon: Icons.arrow_back_rounded,
-            tooltip: l10n.back,
-            onPressed: () => context.canPop()
-                ? context.pop()
-                : context.go(Destinations.home),
+  void _show(_Tab tab) => setState(() => _tab = tab);
+
+  /// What stands in for the watching while there's none to show.
+  Widget _waiting(AppLocalizations l10n) => _vm.isLoading
+      ? const Padding(
+          padding: EdgeInsets.all(48),
+          child: Center(child: CircularProgressIndicator()),
+        )
+      : Padding(
+          padding: const EdgeInsets.all(32),
+          child: Column(
+            children: [
+              Text(l10n.failedToLoad),
+              TextButton(
+                onPressed: () => unawaited(_vm.load()),
+                child: Text(l10n.retry),
+              ),
+            ],
           ),
-        ),
-        BottomNavAvatar(
-          imageUrl: _nav.userImageUrl,
-          name: _nav.userName,
-          size: 104,
-          ring: AppColorScheme.accent,
-          fallbackColor: AppColorScheme.accent,
-        ),
-        const SizedBox(height: 14),
-        BidiText(
-          _nav.userName,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-          style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-            color: AppColorScheme.onBackground,
-            fontWeight: FontWeight.w700,
+        );
+
+  List<Widget> _profile(AppLocalizations l10n) {
+    final all = _vm.all;
+    final year = _vm.year;
+    final soon = _vm.calendar.nextOfEach;
+    return [
+      if (all == null)
+        _waiting(l10n)
+      else ...[
+        if (year != null && !year.isEmpty && _vm.isYearEnd)
+          Padding(
+            padding: const EdgeInsets.only(top: 26),
+            child: _YearCard(
+              year: _vm.yearNumber,
+              summary: year,
+              face: _vm.face,
+              imageApi: _images,
+            ),
           ),
+        if (all.genres.isNotEmpty) ...[
+          _title(l10n.meTaste),
+          for (final genre in all.genres.take(5))
+            _GenreLine(
+              genre: genre,
+              most: all.genres.first.share,
+              onTap: () => _openGenre(genre.name),
+            ),
+        ],
+      ],
+      if (soon.isNotEmpty) ...[
+        _title(
+          l10n.meComing,
+          onTap: () => unawaited(context.push(Destinations.calendar)),
+        ),
+        _posters(
+          [for (final date in soon) date.show],
+          note: (index) {
+            final airs = soon[index].airs;
+            final month = DateFormat.MMMM(
+              Localizations.localeOf(context).toString(),
+            ).format(airs);
+            return '${airs.day} $month · ${l10n.seasonEpisodeLabel(soon[index].season, soon[index].episode)}';
+          },
         ),
       ],
-    ),
-  );
+      if (_vm.recent.isNotEmpty) ...[
+        _title(l10n.meRecent, onTap: () => _show(_Tab.history)),
+        _posters(_vm.recent),
+      ],
+    ];
+  }
+
+  List<Widget> _history(AppLocalizations l10n) {
+    final history = _vm.history;
+    if (_vm.all == null) return [_waiting(l10n)];
+    if (history.isEmpty) {
+      return [
+        _Empty(
+          icon: BooIcons.history,
+          title: l10n.meNoHistory,
+          action: l10n.searchYourLibrary,
+          onAction: _search,
+        ),
+      ];
+    }
+    return [
+      const SizedBox(height: 16),
+      for (final stretch in history.take(_few))
+        HistoryLine(stretch: stretch, imageApi: _images),
+      if (history.length > _few)
+        Center(
+          child: TextButton(
+            onPressed: () => unawaited(
+              Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) =>
+                      AmberHistoryScreen(history: history, imageApi: _images),
+                ),
+              ),
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(l10n.meFullHistory),
+                const Icon(Icons.chevron_right_rounded, size: 20),
+              ],
+            ),
+          ),
+        ),
+    ];
+  }
+
+  List<Widget> _ratings(AppLocalizations l10n) {
+    final marks = PersonalMarks.instance;
+    final marked = marks.marked;
+    if (marked.isEmpty) {
+      return [
+        _Empty(
+          icon: BooIcons.like,
+          title: l10n.meNoRatings,
+          note: l10n.meNoRatingsHint,
+          action: l10n.searchYourLibrary,
+          onAction: _search,
+        ),
+      ];
+    }
+    return [
+      const SizedBox(height: 16),
+      for (final item in marked)
+        AmberTitleLine(
+          item: item,
+          imageApi: _images,
+          under: Row(
+            spacing: 10,
+            children: [
+              if (marks.isLiked(item))
+                BooIcon(
+                  BooIcons.likeFill,
+                  size: 18,
+                  color: AppColorScheme.accent,
+                ),
+              if (marks.starsOf(item) case final stars?)
+                AmberStars(
+                  stars: stars,
+                  onRate: null,
+                  label: l10n.ratings,
+                  size: 18,
+                ),
+            ],
+          ),
+        ),
+    ];
+  }
+
+  void _search() => unawaited(context.push(Destinations.find));
+
+  Widget _top(AppLocalizations l10n) {
+    final all = _vm.all;
+    final on = AppColorScheme.onBackground;
+    final text = Theme.of(context).textTheme;
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [
+            Color.alphaBlend(
+              AppColorScheme.accent.withValues(alpha: 0.34),
+              AppColorScheme.background,
+            ),
+            AppColorScheme.background,
+          ],
+        ),
+      ),
+      child: Padding(
+        padding: EdgeInsets.fromLTRB(
+          14,
+          MediaQuery.paddingOf(context).top + 10,
+          14,
+          0,
+        ),
+        child: Column(
+          children: [
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                AmberIconButton(
+                  // Turns with the reading direction by itself.
+                  icon: Icons.arrow_back_rounded,
+                  tooltip: l10n.back,
+                  onPressed: () => context.canPop()
+                      ? context.pop()
+                      : context.go(Destinations.home),
+                ),
+                AmberIconButton(
+                  asset: BooIcons.settings,
+                  tooltip: l10n.settings,
+                  onPressed: () => unawaited(
+                    SettingsPanel.open(context, const SettingsSidePanel()),
+                  ),
+                ),
+              ],
+            ),
+            Semantics(
+              button: true,
+              label: l10n.viewerEdit,
+              excludeSemantics: true,
+              child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTap: () => unawaited(editViewerProfile(context)),
+                child: Column(
+                  children: [
+                    Stack(
+                      clipBehavior: Clip.none,
+                      children: [
+                        BottomNavAvatar(
+                          imageUrl: _nav.userImageUrl,
+                          name: _nav.userName,
+                          avatar: _nav.avatar,
+                          size: 112,
+                          ring: AppColorScheme.accent,
+                          fallbackColor: AppColorScheme.accent,
+                        ),
+                        PositionedDirectional(
+                          end: 0,
+                          bottom: 0,
+                          child: Container(
+                            width: 34,
+                            height: 34,
+                            decoration: BoxDecoration(
+                              color: AppColorScheme.accent,
+                              shape: BoxShape.circle,
+                              border: Border.all(
+                                color: AppColorScheme.background,
+                                width: 3,
+                              ),
+                            ),
+                            child: Icon(
+                              Icons.edit_rounded,
+                              size: 16,
+                              color: AppColorScheme.onAccent,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 14),
+                    BidiText(
+                      _nav.userName,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: text.headlineSmall?.copyWith(
+                        color: on,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            if (_nav.accountName case final account?)
+              Padding(
+                padding: const EdgeInsets.only(top: 4),
+                child: AccountNameLine(
+                  account,
+                  style: TextStyle(
+                    color: on.withValues(alpha: 0.7),
+                    fontSize: 14,
+                  ),
+                ),
+              ),
+            if (all != null && !all.isEmpty)
+              Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: Text(
+                  [
+                    if (all.time.inHours case final hours && > 0)
+                      l10n.meHours(hours)
+                    else
+                      amberRuntime(l10n, all.time),
+                    l10n.meViews(all.watched),
+                    l10n.homeTitles(all.titles),
+                  ].join(' · '),
+                  textAlign: TextAlign.center,
+                  style: text.bodyMedium?.copyWith(
+                    color: on.withValues(alpha: 0.8),
+                  ),
+                ),
+              ),
+            const SizedBox(height: 22),
+            _places(l10n),
+          ],
+        ),
+      ),
+    );
+  }
+
+  /// Where the viewer can go from here, a round button each.
+  Widget _places(AppLocalizations l10n) {
+    final places = [
+      (
+        icon: BooIcons.calendar,
+        label: l10n.calendar,
+        badge: 0,
+        open: () => unawaited(context.push(Destinations.calendar)),
+      ),
+      if (_nav.savedVisible)
+        (
+          icon: BooIcons.download,
+          label: l10n.savedMedia,
+          badge: 0,
+          open: () => showDownloadsDialog(context),
+        ),
+      (
+        icon: BooIcons.shuffle,
+        label: l10n.shufflePickSurprise,
+        badge: 0,
+        open: () => unawaited(showShuffleOverlay(context)),
+      ),
+      if (_nav.messagesVisible)
+        (
+          icon: BooIcons.messages,
+          label: l10n.serverMessages,
+          badge: _nav.unreadMessages,
+          open: () => unawaited(showServerMessagesDialog(context)),
+        ),
+      (
+        icon: BooIcons.accounts,
+        label: l10n.meAccounts,
+        badge: 0,
+        open: () => showUserMenu(context),
+      ),
+    ];
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        for (final place in places)
+          Flexible(
+            child: SizedBox(
+              width: 88,
+              child: _Place(
+                icon: place.icon,
+                label: place.label,
+                badge: place.badge,
+                onTap: place.open,
+              ),
+            ),
+          ),
+      ],
+    );
+  }
 
   Widget _title(String title, {VoidCallback? onTap}) => Padding(
     padding: const EdgeInsets.fromLTRB(_side, 30, _side, 10),
@@ -431,49 +670,120 @@ class _YearCard extends StatelessWidget {
   }
 }
 
-/// Three numbers side by side.
-class _Totals extends StatelessWidget {
-  final WatchSummary summary;
+/// A round button with what it opens under it.
+class _Place extends StatelessWidget {
+  final String icon;
+  final String label;
+  final int badge;
+  final VoidCallback onTap;
 
-  const _Totals({required this.summary});
+  const _Place({
+    required this.icon,
+    required this.label,
+    required this.badge,
+    required this.onTap,
+  });
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
-    final text = Theme.of(context).textTheme;
     final on = AppColorScheme.onBackground;
-    Widget number(String value, String label) => Expanded(
-      child: Column(
-        children: [
-          FittedBox(
-            fit: BoxFit.scaleDown,
-            child: Text(
-              value,
-              maxLines: 1,
-              style: text.headlineSmall?.copyWith(
-                color: on,
-                fontWeight: FontWeight.w800,
+    return Semantics(
+      button: true,
+      label: label,
+      excludeSemantics: true,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: onTap,
+        child: Column(
+          spacing: 8,
+          children: [
+            UnreadBadge(
+              count: badge,
+              child: AmberIconButton(
+                asset: icon,
+                tooltip: label,
+                size: 52,
+                color: AppColorScheme.accent,
+                onPressed: onTap,
               ),
             ),
-          ),
-          const SizedBox(height: 2),
-          Text(
-            label,
-            textAlign: TextAlign.center,
-            style: text.bodySmall?.copyWith(color: on.withValues(alpha: 0.6)),
-          ),
-        ],
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 2),
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  label,
+                  maxLines: 1,
+                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                    color: on.withValues(alpha: 0.85),
+                    fontSize: 13,
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
       ),
     );
+  }
+}
+
+/// A tab with nothing in it yet, and the way to change that.
+class _Empty extends StatelessWidget {
+  final String icon;
+  final String title;
+  final String? note;
+  final String action;
+  final VoidCallback onAction;
+
+  const _Empty({
+    required this.icon,
+    required this.title,
+    this.note,
+    required this.action,
+    required this.onAction,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final on = AppColorScheme.onBackground;
+    final text = Theme.of(context).textTheme;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 24, 20, 0),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        spacing: 12,
+      padding: const EdgeInsets.fromLTRB(32, 44, 32, 0),
+      child: Column(
         children: [
-          number(amberRuntime(l10n, summary.time), l10n.meTime),
-          number('${summary.watched}', l10n.meWatched),
-          number('${summary.titles}', l10n.meTitles),
+          Container(
+            width: 84,
+            height: 84,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: on.withValues(alpha: 0.07),
+              shape: BoxShape.circle,
+            ),
+            child: BooIcon(icon, size: 38, color: AppColorScheme.accent),
+          ),
+          const SizedBox(height: 18),
+          Text(
+            title,
+            textAlign: TextAlign.center,
+            style: text.titleLarge?.copyWith(
+              color: on,
+              fontWeight: FontWeight.w700,
+            ),
+          ),
+          if (note case final note?)
+            Padding(
+              padding: const EdgeInsets.only(top: 6),
+              child: Text(
+                note,
+                textAlign: TextAlign.center,
+                style: text.bodyMedium?.copyWith(
+                  color: on.withValues(alpha: 0.65),
+                ),
+              ),
+            ),
+          const SizedBox(height: 24),
+          GoldButton(label: action, onPressed: onAction),
         ],
       ),
     );

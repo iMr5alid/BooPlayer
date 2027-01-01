@@ -11283,7 +11283,7 @@
     "@loadingAnimationPreview": {
         "description": "Label for loading animation preview window"
     },
-    "seasonalChristmas": "عيد الميلاد",
+    "seasonalChristmas": "يوم الميلاد",
     "@seasonalChristmas": {
         "description": "Seasonal effect: snow with falling baubles and stars"
     },
@@ -11363,13 +11363,9 @@
     "@holidayNewYear": {
         "description": "Seasonal row title for New Year's"
     },
-    "holidayValentines": "عيد الحب",
+    "holidayValentines": "يوم الحب",
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
-    },
-    "holidayEaster": "عيد الفصح",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
     },
     "holidayPride": "الفخر",
     "@holidayPride": {
@@ -11379,11 +11375,11 @@
     "@holidayHalloween": {
         "description": "Seasonal row title for Halloween"
     },
-    "holidayThanksgiving": "عيد الشكر",
+    "holidayThanksgiving": "يوم الشكر",
     "@holidayThanksgiving": {
         "description": "Seasonal row title for Thanksgiving"
     },
-    "holidayChristmas": "أفلام عيد الميلاد",
+    "holidayChristmas": "أفلام يوم الميلاد",
     "@holidayChristmas": {
         "description": "Seasonal row title for Christmas"
     },
@@ -20589,37 +20585,29 @@
     "@siloSectionReturningShows": {
         "description": "Title of a row a Silo server offers for Home"
     },
-    "siloSectionSeasonalChristmasClassics": "كلاسيكيات عيد الميلاد",
+    "siloSectionSeasonalChristmasClassics": "كلاسيكيات يوم الميلاد",
     "@siloSectionSeasonalChristmasClassics": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
     },
-    "siloSectionSeasonalChristmasComedies": "كوميديا عيد الميلاد",
+    "siloSectionSeasonalChristmasComedies": "كوميديا يوم الميلاد",
     "@siloSectionSeasonalChristmasComedies": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
     },
-    "siloSectionSeasonalChristmasFamily": "عيد الميلاد للعائلة",
+    "siloSectionSeasonalChristmasFamily": "يوم الميلاد للعائلة",
     "@siloSectionSeasonalChristmasFamily": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
     },
-    "siloSectionSeasonalChristmasFavorites": "أعمال عيد الميلاد المفضلة",
+    "siloSectionSeasonalChristmasFavorites": "أعمال يوم الميلاد المفضلة",
     "@siloSectionSeasonalChristmasFavorites": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
     },
-    "siloSectionSeasonalChristmasHallmark": "عيد الميلاد من Hallmark",
+    "siloSectionSeasonalChristmasHallmark": "يوم الميلاد من Hallmark",
     "@siloSectionSeasonalChristmasHallmark": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
     },
-    "siloSectionSeasonalChristmasRomcoms": "كوميديا عيد الميلاد الرومانسية",
+    "siloSectionSeasonalChristmasRomcoms": "كوميديا يوم الميلاد الرومانسية",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "قصص عيد الفصح",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "أفلام عيد الفصح",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "مفضلات العائلة",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {
@@ -20685,7 +20673,7 @@
     "@siloSectionSeasonalSummerNostalgia": {
         "description": "Title of a seasonal row on a Silo server's Home (summer)"
     },
-    "siloSectionSeasonalThanksgivingFavorites": "أفلام عيد الشكر",
+    "siloSectionSeasonalThanksgivingFavorites": "أفلام يوم الشكر",
     "@siloSectionSeasonalThanksgivingFavorites": {
         "description": "Title of a seasonal row on a Silo server's Home (thanksgiving)"
     },
@@ -20693,7 +20681,7 @@
     "@siloSectionSeasonalThanksgivingFeelGood": {
         "description": "Title of a seasonal row on a Silo server's Home (thanksgiving)"
     },
-    "siloSectionSeasonalValentinesFavorites": "مفضلات عيد الحب",
+    "siloSectionSeasonalValentinesFavorites": "مفضلات يوم الحب",
     "@siloSectionSeasonalValentinesFavorites": {
         "description": "Title of a seasonal row on a Silo server's Home (valentines)"
     },
@@ -20705,7 +20693,7 @@
     "@siloSectionSeasonalValentinesRomanticDramas": {
         "description": "Title of a seasonal row on a Silo server's Home (valentines)"
     },
-    "siloSectionSeasonalValentinesRomcoms": "كوميديا رومانسية لعيد الحب",
+    "siloSectionSeasonalValentinesRomcoms": "كوميديا رومانسية ليوم الحب",
     "@siloSectionSeasonalValentinesRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (valentines)"
     },
@@ -22147,18 +22135,6 @@
             }
         }
     },
-    "meTime": "وقت المشاهدة",
-    "@meTime": {
-        "description": "Under the total time"
-    },
-    "meWatched": "ما شاهدته",
-    "@meWatched": {
-        "description": "Under the number of films and episodes watched"
-    },
-    "meTitles": "عنوان",
-    "@meTitles": {
-        "description": "Under the number of titles watched"
-    },
     "meYear": "عامك {year}",
     "@meYear": {
         "description": "Card with the summary of a year",
@@ -22183,14 +22159,6 @@
     "meRecent": "شوهد مؤخرًا",
     "@meRecent": {
         "description": "The last titles watched"
-    },
-    "meLiked": "أعجبني",
-    "@meLiked": {
-        "description": "Titles the viewer liked"
-    },
-    "meLikedHint": "اضغط «أعجبني» في صفحة أي عمل ويطلع لك هنا",
-    "@meLikedHint": {
-        "description": "Nothing liked yet"
     },
     "yearTimeNote": "قضيتها قدّام الشاشة",
     "@yearTimeNote": {
@@ -22251,11 +22219,11 @@
             }
         }
     },
-    "arabicTitles": "عناوين عربية للأعمال",
+    "arabicTitles": "عناوين وبوسترات وشعارات عربية",
     "@arabicTitles": {
         "description": "Switch in the appearance settings"
     },
-    "arabicTitlesNote": "تظهر الأفلام والمسلسلات بأسمائها العربية إذا لها اسم عربي. أسماء المكتبات ما تتغير.",
+    "arabicTitlesNote": "يظهر اسم العمل وبوستره وشعاره بالعربية إن توفّرت. أسماء المكتبات لا تتغير.",
     "@arabicTitlesNote": {
         "description": "Under the switch for Arabic titles"
     },
@@ -22334,5 +22302,266 @@
     "orbitShow": "مسلسل",
     "@orbitShow": {
         "description": "What kind of title it is"
+    },
+    "showDownloadProgress": "إظهار تقدم التنزيل",
+    "@showDownloadProgress": {
+        "description": "Settings switch for the small pill over the tabs while something downloads"
+    },
+    "showDownloadProgressSubtitle": "شريط صغير فوق الأقسام أثناء التنزيل",
+    "@showDownloadProgressSubtitle": {
+        "description": "Under showDownloadProgress"
+    },
+    "hideDownloadProgress": "إخفاء حتى التنزيل القادم",
+    "@hideDownloadProgress": {
+        "description": "Tooltip of the X on the small download pill"
+    },
+    "downloadAdviceOpen": "ابقَ داخل التطبيق لتنزيل أسرع",
+    "@downloadAdviceOpen": {
+        "description": "Advice over the running downloads"
+    },
+    "downloadAdviceClose": "إغلاق التطبيق يوقف التنزيل",
+    "@downloadAdviceClose": {
+        "description": "Warning over the running downloads"
+    },
+    "downloadKeepOpenTitle": "التنزيل مستمر",
+    "@downloadKeepOpenTitle": {
+        "description": "Notification as the app is left with downloads running"
+    },
+    "downloadKeepOpenBody": "ابقَ داخل التطبيق لتنزيل أسرع. إغلاقه يوقف التنزيل.",
+    "@downloadKeepOpenBody": {
+        "description": "Under downloadKeepOpenTitle"
+    },
+    "downloadStoppedTitle": "توقف التنزيل",
+    "@downloadStoppedTitle": {
+        "description": "Notification after the app was closed with downloads running"
+    },
+    "downloadStoppedBody": "توقف التنزيل بسبب إغلاق التطبيق",
+    "@downloadStoppedBody": {
+        "description": "Said after the app was closed with downloads running"
+    },
+    "waitGamesPlay": "العب أثناء التنزيل",
+    "@waitGamesPlay": {
+        "description": "Button on the downloads page that opens small games"
+    },
+    "waitGames": "ألعاب",
+    "@waitGames": {
+        "description": "Title of the page with the small games"
+    },
+    "waitGameGuess": "خمّن العمل",
+    "@waitGameGuess": {
+        "description": "Name of a small game"
+    },
+    "waitGameGuessHint": "اعرف العمل قبل أن تتضح الصورة",
+    "@waitGameGuessHint": {
+        "description": "What the guessing game is"
+    },
+    "waitGamePairs": "طابق البوسترات",
+    "@waitGamePairs": {
+        "description": "Name of a small game"
+    },
+    "waitGamePairsHint": "طابق كل بوسترين بأقل عدد من المحاولات",
+    "@waitGamePairsHint": {
+        "description": "What the pairs game is"
+    },
+    "waitGamePopcorn": "صيد الفشار",
+    "@waitGamePopcorn": {
+        "description": "Name of a small game"
+    },
+    "waitGamePopcornHint": "حرّك السطل وتجنّب المحروق",
+    "@waitGamePopcornHint": {
+        "description": "What the popcorn game is"
+    },
+    "waitGameBest": "أفضل نتيجة: {score}",
+    "@waitGameBest": {
+        "description": "Best result of a small game",
+        "placeholders": {
+            "score": {
+                "type": "String"
+            }
+        }
+    },
+    "waitGamePoints": "نقطة",
+    "@waitGamePoints": {
+        "description": "Under the score of a small game"
+    },
+    "waitGameTurns": "محاولة",
+    "@waitGameTurns": {
+        "description": "Under the number of turns the pairs game took"
+    },
+    "waitGameNewBest": "رقم قياسي جديد!",
+    "@waitGameNewBest": {
+        "description": "When a small game's best result was beaten"
+    },
+    "waitGameAgain": "العب مجددًا",
+    "@waitGameAgain": {
+        "description": "Button after a small game"
+    },
+    "waitGameOther": "لعبة أخرى",
+    "@waitGameOther": {
+        "description": "Button after a small game"
+    },
+    "waitGameHidden": "بطاقة مقلوبة",
+    "@waitGameHidden": {
+        "description": "Read out for a card that isn't turned over"
+    },
+    "waitGameDownloadDone": "اكتمل التنزيل",
+    "@waitGameDownloadDone": {
+        "description": "Over a small game once the download is done"
+    },
+    "searchRecent": "عمليات البحث الأخيرة",
+    "@searchRecent": {
+        "description": "Over the list of what was searched for last, on the search page"
+    },
+    "artworkNoSources": "لا توجد مصادر صور لهذه المكتبة على الخادم. فعّلها في Emby من إعدادات المكتبة ضمن Image fetchers.",
+    "@artworkNoSources": {
+        "description": "In the picture chooser. 'Image fetchers' is Emby's own name for the setting"
+    },
+    "artworkNoOthers": "لا توجد صور أخرى لهذا العمل في المصادر",
+    "@artworkNoOthers": {
+        "description": "In the picture chooser"
+    },
+    "viewerNameTitle": "اسمك الطيب ؟",
+    "@viewerNameTitle": {
+        "description": "Title over the field for the viewer's name, on the page shown once after signing in"
+    },
+    "viewerAvatarTitle": "اختر الافاتار اللي يناسبك",
+    "@viewerAvatarTitle": {
+        "description": "Title over the cartoon avatars to pick from"
+    },
+    "viewerWelcome": "ياهلا فيك",
+    "@viewerWelcome": {
+        "description": "Said over the viewer's avatar and name once they picked them"
+    },
+    "viewerAvatarMen": "رجال",
+    "@viewerAvatarMen": {
+        "description": "Tab with the avatars of men"
+    },
+    "viewerAvatarWomen": "نساء",
+    "@viewerAvatarWomen": {
+        "description": "Tab with the avatars of women"
+    },
+    "viewerAvatarNumber": "أفاتار {number}",
+    "@viewerAvatarNumber": {
+        "description": "Read out for an avatar to pick",
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "viewerSkip": "تخطي",
+    "@viewerSkip": {
+        "description": "Leaves the page for a name and an avatar without picking any"
+    },
+    "viewerStart": "ابدأ",
+    "@viewerStart": {
+        "description": "Button under the welcome that opens the app"
+    },
+    "viewerEdit": "الاسم والأفاتار",
+    "@viewerEdit": {
+        "description": "Opens the page that changes the viewer's name and avatar"
+    },
+    "viewerEditNote": "تظهر على هذا الجهاز فقط",
+    "@viewerEditNote": {
+        "description": "Under the setting for the viewer's name and avatar"
+    },
+    "subtitleReady": "الترجمة جاهزة",
+    "@subtitleReady": {
+        "description": "Short message over the player once a downloaded subtitle is on"
+    },
+    "subtitleFetching": "جارٍ تنزيل الترجمة…",
+    "@subtitleFetching": {
+        "description": "Short message over the player while a subtitle is downloaded"
+    },
+    "subtitleSearching": "جارٍ البحث عن ترجمات…",
+    "@subtitleSearching": {
+        "description": "Short message over the player while subtitles are searched for"
+    },
+    "subtitleGet": "تنزيل ترجمة",
+    "@subtitleGet": {
+        "description": "Under Play, when the file has no subtitles and the server can fetch some"
+    },
+    "subtitleNone": "بدون ترجمة",
+    "@subtitleNone": {
+        "description": "Under Play, when the file has no subtitles and none can be fetched"
+    },
+    "subtitlesHere": "الترجمات المتاحة: {count}",
+    "@subtitlesHere": {
+        "description": "Under Play, when the file has subtitles and none will be on. Opens the list",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "meViews": "{count, plural, =1{مشاهدة واحدة} =2{مشاهدتان} few{{count} مشاهدات} many{{count} مشاهدة} other{{count} مشاهدة}}",
+    "@meViews": {
+        "description": "How many films and episodes the viewer has watched, in the one line under their name.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "meProfile": "ملفي",
+    "@meProfile": {
+        "description": "Tab on the viewer's own page with their taste and what's coming."
+    },
+    "meHistory": "السجل",
+    "@meHistory": {
+        "description": "Tab on the viewer's own page with what they watched."
+    },
+    "meFullHistory": "سجل المشاهدة كاملًا",
+    "@meFullHistory": {
+        "description": "Opens everything the viewer has watched."
+    },
+    "meNoHistory": "لم تشاهد شيئًا بعد",
+    "@meNoHistory": {
+        "description": "Shown in the history tab before anything was watched."
+    },
+    "meNoRatings": "لم تقيّم أي عمل بعد",
+    "@meNoRatings": {
+        "description": "Shown in the ratings tab before anything was liked or rated."
+    },
+    "meNoRatingsHint": "كل عمل يعجبك أو تقيّمه بالنجوم يظهر هنا.",
+    "@meNoRatingsHint": {
+        "description": "Under the line that nothing was rated yet."
+    },
+    "meAccounts": "الحسابات",
+    "@meAccounts": {
+        "description": "Opens the accounts signed in on this device, to switch between them or add one."
+    },
+    "historyEpisodePair": "الحلقتان {first} و{last}",
+    "@historyEpisodePair": {
+        "description": "Two episodes watched one after the other.",
+        "placeholders": {
+            "first": {
+                "type": "int"
+            },
+            "last": {
+                "type": "int"
+            }
+        }
+    },
+    "historyEpisodeRange": "الحلقات {first} إلى {last}",
+    "@historyEpisodeRange": {
+        "description": "A run of episodes that were watched.",
+        "placeholders": {
+            "first": {
+                "type": "int"
+            },
+            "last": {
+                "type": "int"
+            }
+        }
+    },
+    "meHours": "{count, plural, =1{ساعة واحدة} =2{ساعتان} few{{count} ساعات} many{{count} ساعة} other{{count} ساعة}}",
+    "@meHours": {
+        "description": "How long the viewer has watched for, in the one line under their name.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
     }
 }

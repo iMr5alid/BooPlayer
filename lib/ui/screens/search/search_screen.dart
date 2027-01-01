@@ -979,7 +979,9 @@ class _SearchScreenState extends State<SearchScreen>
     final scaffold = Scaffold(
       backgroundColor: AppColorScheme.background,
       body: NavigationLayout(
-        activeRoute: Destinations.search,
+        activeRoute: AppScope.current.ownInterface
+            ? Destinations.find
+            : Destinations.search,
         showBackButton: true,
         pinTopToolbar: true,
         child: ScrollGutterSafeArea(

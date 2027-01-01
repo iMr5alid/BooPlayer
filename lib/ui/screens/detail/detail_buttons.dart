@@ -118,12 +118,12 @@ enum DetailButton {
       DetailButton.like,
       DetailButton.favorite,
       DetailButton.download,
-      DetailButton.deleteFiles,
       DetailButton.playlist,
       DetailButton.artwork,
+      DetailButton.trailer,
       DetailButton.version,
       DetailButton.restart,
-      DetailButton.trailer,
+      DetailButton.deleteFiles,
     ];
     return [
       ...first,

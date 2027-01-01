@@ -5,6 +5,8 @@ import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'arabic_art.dart';
+
 /// Whether films and shows go by their Arabic names or their own.
 ///
 /// A server files a title under one name, in whatever language its owner set.
@@ -98,6 +100,7 @@ class WorkTitles extends ChangeNotifier {
   Future<void> setArabic(bool on) async {
     if (on == _wanted) return;
     _wanted = on;
+    ArabicArt.instance.on = on && active;
     _wantedNames.clear();
     _wantedShows.clear();
     _askedShows.clear();
@@ -108,10 +111,11 @@ class WorkTitles extends ChangeNotifier {
 
   /// The name to show for [raw], a film or a show as the server sent it. Null
   /// to leave the one it has.
-  String? nameOf(Map<String, dynamic> raw) {
+  String? nameOf(Map<String, dynamic> raw, [String serverId = '']) {
     if (!active) return null;
     final type = raw['Type'];
     if (type != 'Movie' && type != 'Series') return null;
+    if (_wanted) ArabicArt.instance.saw('${raw['Id']}', serverId);
     final name = raw['Name'];
     if (name is! String || name.isEmpty) return null;
     if (type == 'Series') {
@@ -133,7 +137,9 @@ class WorkTitles extends ChangeNotifier {
     if (!active) return null;
     final name = raw['SeriesName'];
     final id = raw['SeriesId'];
-    if (name is! String || id == null || !_isOff(name)) return null;
+    if (name is! String || id == null) return null;
+    if (_wanted) ArabicArt.instance.saw('$id', serverId);
+    if (!_isOff(name)) return null;
     final show = _shows['$id'];
     if (show != null) return nameOf(show);
     if (serverId.isNotEmpty && _askedShows.add('$id')) {

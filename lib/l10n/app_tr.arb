@@ -11813,10 +11813,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "Paskalya",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "Onur Ayı",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -19235,14 +19231,6 @@
     "siloSectionSeasonalChristmasRomcoms": "Noel Romantik Komedileri",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "Paskalya Hikâyeleri",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "Paskalya Filmleri",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "Ailenin Favorileri",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

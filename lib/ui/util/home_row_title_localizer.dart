@@ -29,7 +29,6 @@ String seasonalHolidayTitle(String holiday, AppLocalizations l10n) =>
     switch (holiday) {
       'newYear' => l10n.holidayNewYear,
       'valentines' => l10n.holidayValentines,
-      'easter' => l10n.holidayEaster,
       'pride' => l10n.holidayPride,
       'halloween' => l10n.holidayHalloween,
       'thanksgiving' => l10n.holidayThanksgiving,

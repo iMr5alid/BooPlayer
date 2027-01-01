@@ -3609,9 +3609,6 @@ class AppLocalizationsJa extends AppLocalizations {
   String get holidayValentines => 'バレンタインデー';
 
   @override
-  String get holidayEaster => 'イースター';
-
-  @override
   String get holidayPride => 'プライド';
 
   @override
@@ -19099,12 +19096,6 @@ class AppLocalizationsJa extends AppLocalizations {
   String get siloSectionSeasonalChristmasRomcoms => 'クリスマス・ラブコメ';
 
   @override
-  String get siloSectionSeasonalEasterFaith => 'イースターの物語';
-
-  @override
-  String get siloSectionSeasonalEasterFamily => 'イースター映画';
-
-  @override
   String get siloSectionSeasonalFamilyMovieNightFavorites => '家族のお気に入り';
 
   @override
@@ -20202,15 +20193,6 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get meTime => 'Watch time';
-
-  @override
-  String get meWatched => 'Watched';
-
-  @override
-  String get meTitles => 'Titles';
-
-  @override
   String meYear(String year) {
     return 'Your $year';
   }
@@ -20226,13 +20208,6 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get meRecent => 'Watched lately';
-
-  @override
-  String get meLiked => 'Liked';
-
-  @override
-  String get meLikedHint =>
-      'Press Like on any title\'s page and it shows up here';
 
   @override
   String get yearTimeNote => 'in front of the screen';
@@ -20288,11 +20263,11 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get arabicTitles => 'Arabic titles for movies and shows';
+  String get arabicTitles => 'Arabic titles, posters and logos';
 
   @override
   String get arabicTitlesNote =>
-      'Shows them by their Arabic names when there is one. Library names stay as they are.';
+      'Shows the Arabic ones a movie or show has. Library names stay as they are.';
 
   @override
   String get orbitTitle => 'Orbit';
@@ -20350,4 +20325,200 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get orbitShow => 'TV show';
+
+  @override
+  String get showDownloadProgress => 'Show download progress';
+
+  @override
+  String get showDownloadProgressSubtitle =>
+      'A small pill above the tabs while something downloads';
+
+  @override
+  String get hideDownloadProgress => 'Hide until the next download';
+
+  @override
+  String get downloadAdviceOpen => 'Stay in the app for a faster download';
+
+  @override
+  String get downloadAdviceClose => 'Closing the app stops the download';
+
+  @override
+  String get downloadKeepOpenTitle => 'Download in progress';
+
+  @override
+  String get downloadKeepOpenBody =>
+      'Stay in the app for a faster download. Closing it stops the download.';
+
+  @override
+  String get downloadStoppedTitle => 'Download stopped';
+
+  @override
+  String get downloadStoppedBody =>
+      'The download stopped because the app was closed';
+
+  @override
+  String get waitGamesPlay => 'Play while it downloads';
+
+  @override
+  String get waitGames => 'Games';
+
+  @override
+  String get waitGameGuess => 'Guess the title';
+
+  @override
+  String get waitGameGuessHint => 'Name the title before the picture clears';
+
+  @override
+  String get waitGamePairs => 'Poster pairs';
+
+  @override
+  String get waitGamePairsHint => 'Match the posters in the fewest turns';
+
+  @override
+  String get waitGamePopcorn => 'Catch the popcorn';
+
+  @override
+  String get waitGamePopcornHint => 'Move the bucket and avoid the burnt ones';
+
+  @override
+  String waitGameBest(String score) {
+    return 'Best: $score';
+  }
+
+  @override
+  String get waitGamePoints => 'points';
+
+  @override
+  String get waitGameTurns => 'turns';
+
+  @override
+  String get waitGameNewBest => 'A new best!';
+
+  @override
+  String get waitGameAgain => 'Play again';
+
+  @override
+  String get waitGameOther => 'Another game';
+
+  @override
+  String get waitGameHidden => 'Face-down card';
+
+  @override
+  String get waitGameDownloadDone => 'Download complete';
+
+  @override
+  String get searchRecent => 'Recent searches';
+
+  @override
+  String get artworkNoSources =>
+      'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
+
+  @override
+  String get artworkNoOthers =>
+      'The sources have no other pictures for this title';
+
+  @override
+  String get viewerNameTitle => 'What should we call you?';
+
+  @override
+  String get viewerAvatarTitle => 'Pick the avatar that suits you';
+
+  @override
+  String get viewerWelcome => 'Welcome';
+
+  @override
+  String get viewerAvatarMen => 'Men';
+
+  @override
+  String get viewerAvatarWomen => 'Women';
+
+  @override
+  String viewerAvatarNumber(int number) {
+    return 'Avatar $number';
+  }
+
+  @override
+  String get viewerSkip => 'Skip';
+
+  @override
+  String get viewerStart => 'Start';
+
+  @override
+  String get viewerEdit => 'Name and avatar';
+
+  @override
+  String get viewerEditNote => 'Shown on this device only';
+
+  @override
+  String get subtitleReady => 'Subtitle is ready';
+
+  @override
+  String get subtitleFetching => 'Getting the subtitle…';
+
+  @override
+  String get subtitleSearching => 'Looking for subtitles…';
+
+  @override
+  String get subtitleGet => 'Download subtitles';
+
+  @override
+  String get subtitleNone => 'No subtitles';
+
+  @override
+  String subtitlesHere(int count) {
+    return 'Subtitles available: $count';
+  }
+
+  @override
+  String meViews(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count watched',
+      one: '1 watched',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get meProfile => 'Profile';
+
+  @override
+  String get meHistory => 'History';
+
+  @override
+  String get meFullHistory => 'Full watch history';
+
+  @override
+  String get meNoHistory => 'Nothing watched yet';
+
+  @override
+  String get meNoRatings => 'Nothing rated yet';
+
+  @override
+  String get meNoRatingsHint => 'What you like or give stars to shows up here.';
+
+  @override
+  String get meAccounts => 'Accounts';
+
+  @override
+  String historyEpisodePair(int first, int last) {
+    return 'Episodes $first and $last';
+  }
+
+  @override
+  String historyEpisodeRange(int first, int last) {
+    return 'Episodes $first to $last';
+  }
+
+  @override
+  String meHours(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count hours',
+      one: '1 hour',
+    );
+    return '$_temp0';
+  }
 }

@@ -12708,10 +12708,6 @@
     "@seasonalRowSubtitle": {
         "description": "Source label shown under the seasonal row's title"
     },
-    "holidayEaster": "Pascua de Resurrección",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "Orgullo",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -13529,14 +13525,6 @@
     "siloSectionSeasonalChristmasRomcoms": "Comedias Románticas Navideñas",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "Cuentos de Pascua",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "Películas de Pascua",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "Favoritos de la familia",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

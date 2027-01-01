@@ -8697,10 +8697,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "Pascua",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "Orgullo",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -13132,14 +13128,6 @@
     "siloSectionSeasonalChristmasRomcoms": "Comedias románticas de Navidad",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "Historias de Pascua",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "Películas de Pascua",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "Favoritos familiares",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

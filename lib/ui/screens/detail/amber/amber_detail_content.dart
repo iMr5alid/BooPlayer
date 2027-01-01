@@ -4,7 +4,7 @@ import 'dart:math' as math;
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
-import 'package:server_core/server_core.dart' show PictureChoice;
+import 'package:server_core/server_core.dart' show ImageType, PictureChoice;
 
 import '../../../../booplayer/artwork_choices.dart';
 import '../../../../booplayer/personal_marks.dart';
@@ -13,7 +13,9 @@ import '../../../../data/viewmodels/item_detail_view_model.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../../../../preference/detail_section_layout.dart';
 import '../../../../preference/user_preferences.dart';
+import '../../../../util/detail_track_highlight.dart';
 import '../../../../util/item_watch_state.dart';
+import '../../../../util/media_source_summary.dart';
 import '../../../../util/original_title.dart';
 import '../../../../util/overview_text.dart';
 import '../../../../util/platform_detection.dart';
@@ -21,6 +23,7 @@ import '../../../../util/playback_time_label.dart';
 import '../../../widgets/amber/amber_cards.dart' show amberLogoUrl;
 import '../../../widgets/amber/amber_cards.dart' show amberRuntime;
 import '../../../widgets/amber/amber_marks.dart';
+import '../../../widgets/amber/amber_quality.dart';
 import '../../../widgets/amber/amber_surface.dart';
 import '../../../widgets/bidi_text.dart';
 import '../../../widgets/bottom_nav/bottom_navbar.dart';
@@ -30,6 +33,7 @@ import '../../../widgets/offline_aware_image.dart';
 import '../../../widgets/quick_return_wrapper.dart';
 import '../../../widgets/rating_display.dart';
 import '../detail_backdrop.dart';
+import '../detail_buttons.dart';
 import '../detail_hold.dart';
 import '../detail_layout_metrics.dart';
 import '../detail_logo.dart';
@@ -45,7 +49,7 @@ double amberArtHeight(BuildContext context, {required bool landscape}) {
   final size = MediaQuery.sizeOf(context);
   if (landscape) return math.max(size.height * 0.9, 420);
   // What stands under the picture's foot, down to the buttons' words.
-  const below = 236;
+  const below = 304;
   final room = size.height - bottomNavContentPadding(context, 24) - below;
   return math.min(
     size.width * 1.5,
@@ -294,7 +298,15 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     final backdrop = ownBackdropUrl(item);
     // A poster has the name printed on it, which the logo would repeat.
     final named = amberLogoUrl(item, _vm.imageApi) != null && backdrop != null;
-    final poster = landscape || named ? null : _posterUrl(item, 1080);
+    // One that was picked is there to be seen.
+    final subject = item.type == 'Episode' || item.type == 'Season'
+        ? item.seriesId ?? item.id
+        : item.id;
+    final chosen =
+        ArtworkChoices.instance.pickedLast(subject) == ImageType.primary;
+    final poster = landscape || (named && !chosen)
+        ? null
+        : _posterUrl(item, 1080);
     final Widget picture = poster != null
         ? OfflineAwareImage(
             imageUrl: poster,
@@ -309,7 +321,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
             builder: (context, value, _) => DetailBackdropImage(
               // The page's own picture is only looked up as it opens.
               url:
-                  PictureChoice.of(item.id, 'Backdrop', 1920) ??
+                  PictureChoice.of(subject, 'Backdrop', 1920) ??
                   value ??
                   backdrop,
               prefs: widget.prefs,
@@ -367,6 +379,10 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     final partOfShow = item.type == 'Episode' || item.type == 'Season';
     final showId = item.seriesId;
     final showTag = item.seriesPrimaryImageTag;
+    if (partOfShow && showId != null) {
+      final picked = PictureChoice.of(showId, 'Primary', width);
+      if (picked != null) return picked;
+    }
     if (partOfShow && showId != null && showTag != null) {
       return api.getPrimaryImageUrl(showId, maxWidth: width, tag: showTag);
     }
@@ -420,6 +436,10 @@ class _AmberDetailContentState extends State<AmberDetailContent>
               height: 1.4,
             ),
           ),
+        if (_quality(item) case final marks when marks.isNotEmpty) ...[
+          const SizedBox(height: 12),
+          AmberQuality(marks: marks, centered: !landscape),
+        ],
         if (ratings != null) ...[const SizedBox(height: 12), ratings],
         if (_rated.contains(item.type)) ...[
           const SizedBox(height: 10),
@@ -439,7 +459,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
         ],
         if (landscape && overview != null) ...[
           const SizedBox(height: 14),
-          Text(
+          BidiText(
             overview,
             maxLines: 3,
             overflow: TextOverflow.ellipsis,
@@ -468,6 +488,31 @@ class _AmberDetailContentState extends State<AmberDetailContent>
           ),
         ],
       ],
+    );
+  }
+
+  /// What the file Play opens is made of. Nothing for a title without one.
+  List<String> _quality(AggregatedItem item) {
+    final source = selectedMediaSourceForItem(
+      item,
+      widget.selectedMediaSourceId,
+    );
+    if (source == null) return const [];
+    final streams = mediaSourceStreams(source);
+    final audio = streams.where((s) => s['Type'] == 'Audio').toList();
+    final index = highlightedAudioIndex(
+      audioStreams: audio,
+      seriesId: item.seriesId,
+      originalLanguage: item.originalLanguage,
+      serverAudioIndex: source['DefaultAudioStreamIndex'],
+      selectedIndex: _vm.selectedAudioIndex,
+    );
+    return amberQualityOf(
+      resolution: resolutionFromStreams(streams),
+      video: streams.where((s) => s['Type'] == 'Video').firstOrNull,
+      audio:
+          audio.where((s) => s['Index'] == index).firstOrNull ??
+          audio.firstOrNull,
     );
   }
 
@@ -502,7 +547,11 @@ class _AmberDetailContentState extends State<AmberDetailContent>
             tag: logoRef.tag,
           )
         : sections.shows(DetailSection.logo)
-        ? PictureChoice.of(item.id, 'Logo', 800)
+        ? PictureChoice.of(
+            partOfShow ? item.seriesId ?? item.id : item.id,
+            'Logo',
+            800,
+          )
         : null;
     final showName = partOfShow ? (item.seriesName ?? item.name) : item.name;
     final subtitle = detailOriginalTitleLine(
@@ -705,11 +754,18 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     if (castSection(item, sections, l10n) case final cast?) out.add(cast);
     out.addAll(libraryRows(sections, l10n));
 
-    if (tracksSection(l10n) case final tracks?) {
+    // Subtitles are up under Play already, except for a remote.
+    final tracks = tracksSection(
+      l10n,
+      without: amberTouch ? const {DetailButton.subtitles} : const {},
+    );
+    if (tracks != null) {
       out.add(
         titled(
           tracks.node,
-          l10n.settingsAudioAndSubtitlesSection,
+          amberTouch
+              ? l10n.audio
+              : l10n.settingsAudioAndSubtitlesSection,
           tracks.child,
         ),
       );
@@ -747,9 +803,11 @@ class _AmberOverviewState extends State<AmberOverview> {
     );
     return LayoutBuilder(
       builder: (context, constraints) {
+        // An English text on an Arabic page still reads from its own side.
+        final direction = textDirectionOf(widget.text);
         final painter = TextPainter(
           text: TextSpan(text: widget.text, style: style),
-          textDirection: Directionality.of(context),
+          textDirection: direction,
           textScaler: MediaQuery.textScalerOf(context),
           maxLines: AmberOverview.lines,
         )..layout(maxWidth: constraints.maxWidth);
@@ -758,10 +816,11 @@ class _AmberOverviewState extends State<AmberOverview> {
         final text = Text(
           widget.text,
           style: style,
+          textDirection: direction,
           maxLines: _open ? null : AmberOverview.lines,
           overflow: _open ? null : TextOverflow.ellipsis,
         );
-        if (!long) return text;
+        if (!long) return SizedBox(width: double.infinity, child: text);
         return GestureDetector(
           behavior: HitTestBehavior.opaque,
           onTap: () => setState(() => _open = !_open),
@@ -772,7 +831,7 @@ class _AmberOverviewState extends State<AmberOverview> {
                 duration: const Duration(milliseconds: 200),
                 curve: Curves.easeOut,
                 alignment: Alignment.topCenter,
-                child: text,
+                child: SizedBox(width: double.infinity, child: text),
               ),
               const SizedBox(height: 6),
               Text(

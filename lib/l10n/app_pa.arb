@@ -11283,10 +11283,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "ਈਸਟਰ",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "ਪ੍ਰਾਈਡ",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -20600,14 +20596,6 @@
     "siloSectionSeasonalChristmasRomcoms": "ਕ੍ਰਿਸਮਸ ਰੋਮਾਂਟਿਕ ਕਾਮੇਡੀ",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "ਈਸਟਰ ਕਹਾਣੀਆਂ",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "ਈਸਟਰ ਫਿਲਮਾਂ",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "ਪਰਿਵਾਰਕ ਮਨਪਸੰਦ",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

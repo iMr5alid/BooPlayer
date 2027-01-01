@@ -5,6 +5,7 @@ import 'package:moonfin_design/moonfin_design.dart';
 import 'package:jellyfin_preference/jellyfin_preference.dart';
 import 'package:server_core/server_core.dart';
 
+import '../../../booplayer/viewer_profile.dart';
 import '../../widgets/app_brand.dart';
 import '../../../auth/models/login_state.dart';
 import '../../../auth/models/server.dart';
@@ -500,7 +501,7 @@ class _ServerScreenState extends State<ServerScreen> {
             ),
             if (user != null)
               ProfilePrimaryButton(
-                label: l10n.continueAsUser(user.name),
+                label: l10n.continueAsUser(_nameOf(user)),
                 onPressed: _signingIn ? null : () => _onUserTap(user),
               ),
             const SizedBox(height: 4),
@@ -667,9 +668,12 @@ class _ServerScreenState extends State<ServerScreen> {
           user.hasPassword &&
           _server?.serverType == ServerType.plex);
 
+  static String _nameOf(_MergedUser user) =>
+      ViewerProfiles.instance.nameOf(user.id, user.name);
+
   ProfileEntry _entryFor(_MergedUser user) => ProfileEntry(
     id: user.id,
-    name: user.name,
+    name: _nameOf(user),
     avatarUrl: _userImageUrl(user),
     badge: _asksForPin(user) ? ProfileBadge.pin : ProfileBadge.none,
   );

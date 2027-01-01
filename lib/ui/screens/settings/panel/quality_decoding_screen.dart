@@ -1,5 +1,11 @@
 part of '../settings_side_panel.dart';
 
+/// Whether the picture can be enlarged on this device. The app's own look plays
+/// the file as it is.
+bool get _upscalingOffered =>
+    !AppScope.current.ownInterface &&
+    (PlatformDetection.isApple || PlatformDetection.isAppleTV);
+
 class _QualityDecodingScreen extends StatelessWidget {
   const _QualityDecodingScreen();
 
@@ -108,7 +114,7 @@ class _QualityDecodingScreen extends StatelessWidget {
                   subtitle: l10n.av1SoftwareUhdDirectPlaySubtitle,
                   icon: Icons.memory,
                 ),
-              if (PlatformDetection.isApple || PlatformDetection.isAppleTV) ...[
+              if (_upscalingOffered) ...[
                 SwitchPreferenceTile(
                   preference: UserPreferences.upscaleLowResolutionVideo,
                   title: l10n.upscaleLowResolutionVideo,

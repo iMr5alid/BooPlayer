@@ -23,6 +23,7 @@ import '../../../util/subtitle_appearance_schedule.dart';
 import '../../../util/subtitle_track_logic.dart';
 import '../amber/amber_surface.dart';
 import '../overlay_sheet.dart';
+import '../amber/amber_notice.dart';
 import '../progress_snack_bar.dart';
 import '../track_selector_dialog.dart';
 import 'delay_footer.dart';
@@ -776,7 +777,7 @@ abstract final class TrackPicker {
     try {
       results = await withProgressSnackBar(
         messenger,
-        l10n.searchingSubtitles,
+        AmberNotice.ready ? l10n.subtitleSearching : l10n.searchingSubtitles,
         () => searchRemoteSubtitlesIn(
           client.itemsApi,
           item.id,
@@ -786,23 +787,16 @@ abstract final class TrackPicker {
       );
     } catch (error) {
       if (!context.mounted) return;
-      messenger.showSnackBar(
-        SnackBar(
-          content: Text(
-            remoteSubtitleErrorMessage(error, l10n, action: l10n.search),
-          ),
-        ),
+      sayBriefly(
+        messenger,
+        remoteSubtitleErrorMessage(error, l10n, action: l10n.search),
       );
       return;
     }
 
     if (!context.mounted) return;
     if (results.isEmpty) {
-      messenger.showSnackBar(
-        SnackBar(
-          content: Text(l10n.noRemoteSubtitlesFound(languages.join(', '))),
-        ),
-      );
+      sayBriefly(messenger, l10n.noRemoteSubtitlesFound(languages.join(', ')));
       return;
     }
 
@@ -812,10 +806,7 @@ abstract final class TrackPicker {
         context,
         title: l10n.downloadSubtitles,
         options: results.map((subtitle) {
-          final label =
-              subtitle['Name'] as String? ??
-              subtitle['Author'] as String? ??
-              l10n.subtitles;
+          final label = remoteSubtitleName(subtitle, l10n);
           final subtitleText = remoteSubtitleDetails(subtitle, l10n);
           return TrackOption(
             label: label,
@@ -833,9 +824,7 @@ abstract final class TrackPicker {
 
     final subtitleId = results[result]['Id']?.toString();
     if (subtitleId == null || subtitleId.isEmpty) {
-      messenger.showSnackBar(
-        SnackBar(content: Text(l10n.selectedSubtitleInvalid)),
-      );
+      sayBriefly(messenger, l10n.selectedSubtitleInvalid);
       return;
     }
 
@@ -847,7 +836,7 @@ abstract final class TrackPicker {
     try {
       final newStream = await withProgressSnackBar(
         messenger,
-        l10n.downloadingSubtitle,
+        AmberNotice.ready ? l10n.subtitleFetching : l10n.downloadingSubtitle,
         () async {
           await client.itemsApi.downloadRemoteSubtitle(item.id, subtitleId);
           return awaitNewSubtitleStream(
@@ -876,32 +865,26 @@ abstract final class TrackPicker {
             }),
           );
         }
-        messenger.showSnackBar(
-          SnackBar(
-            content: Text(
-              l10n.subtitleDownloadedSelected(
-                newStream['DisplayTitle'] as String? ??
-                    newStream['Title'] as String? ??
-                    newStream['Language'] as String? ??
-                    l10n.unknown,
-              ),
-            ),
-          ),
+        sayBriefly(
+          messenger,
+          AmberNotice.ready
+              ? l10n.subtitleReady
+              : l10n.subtitleDownloadedSelected(
+                  newStream['DisplayTitle'] as String? ??
+                      newStream['Title'] as String? ??
+                      newStream['Language'] as String? ??
+                      l10n.unknown,
+                ),
         );
         return;
       }
 
-      messenger.showSnackBar(
-        SnackBar(content: Text(l10n.subtitleDownloadedPending)),
-      );
+      sayBriefly(messenger, l10n.subtitleDownloadedPending);
     } catch (error) {
       if (!context.mounted) return;
-      messenger.showSnackBar(
-        SnackBar(
-          content: Text(
-            remoteSubtitleErrorMessage(error, l10n, action: l10n.download),
-          ),
-        ),
+      sayBriefly(
+        messenger,
+        remoteSubtitleErrorMessage(error, l10n, action: l10n.download),
       );
     }
   }

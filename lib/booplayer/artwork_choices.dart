@@ -4,6 +4,8 @@ import 'package:flutter/foundation.dart';
 import 'package:server_core/server_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'arabic_art.dart';
+
 /// The pictures this viewer picked for titles, in place of the server's. Only
 /// this device shows them, so nobody else on the server sees a change, and an
 /// account that can't edit the library can still have its own posters.
@@ -13,6 +15,10 @@ class ArtworkChoices extends ChangeNotifier {
   static final instance = ArtworkChoices._();
 
   static const _storageKey = 'boo_artwork_v1';
+
+  /// Kept in place of an address where the server's own was picked over the
+  /// Arabic one that stood there.
+  static const _servers = 'server';
 
   /// Address by `itemId/kind`.
   Map<String, String> _picked = {};
@@ -28,30 +34,71 @@ class ArtworkChoices extends ChangeNotifier {
       final raw = jsonDecode(prefs.getString(_storageKey) ?? '{}') as Map;
       _picked = {
         for (final MapEntry(:key, :value) in raw.entries)
-          if (_usable('$value')) '$key': '$value',
+          if (_usable('$value') || value == _servers) '$key': '$value',
       };
     } catch (error) {
       debugPrint('[Artwork] Could not be read: $error');
     }
   }
 
+  /// What's drawn for [itemId] in place of the server's picture, or null.
   String? of(String itemId, ImageType type) =>
-      _picked[_key(itemId, type.toServerString())];
+      _standIn(itemId, type.toServerString());
+
+  /// Whether the viewer picked it themselves.
+  bool isPicked(String itemId, ImageType type) {
+    final picked = _picked[_key(itemId, type.toServerString())];
+    return picked != null && picked != _servers;
+  }
+
+  /// Which of a title's poster and background was picked last, for a page that
+  /// only has room for one of them.
+  ImageType? pickedLast(String itemId) {
+    for (final key in _picked.keys.toList().reversed) {
+      if (_picked[key] == _servers) continue;
+      if (key == _key(itemId, 'Primary')) return ImageType.primary;
+      if (key == _key(itemId, 'Backdrop')) return ImageType.backdrop;
+    }
+    return null;
+  }
+
+  String? _standIn(String itemId, String kind) {
+    final picked = _picked[_key(itemId, kind)];
+    if (picked != null) return picked == _servers ? null : picked;
+    return switch (kind) {
+      'Primary' => ArabicArt.instance.of(itemId, ImageType.primary),
+      'Logo' => ArabicArt.instance.of(itemId, ImageType.logo),
+      _ => null,
+    };
+  }
 
   String? _lookup(String itemId, String kind, int? maxWidth) {
-    if (_picked.isEmpty) return null;
-    final url = _picked[_key(itemId, kind)];
-    return url == null ? null : sized(url, maxWidth);
+    final url = _standIn(itemId, kind);
+    return url == null ? null : sized(url, maxWidth, logo: kind == 'Logo');
   }
+
+  /// Draws everything again, for a picture that came from elsewhere.
+  void refresh() => notifyListeners();
 
   /// Picks [url] for [itemId], or goes back to the server's with null.
   Future<void> pick(String itemId, ImageType type, String? url) async {
     final key = _key(itemId, type.toServerString());
     if (url == null) {
-      if (_picked.remove(key) == null) return;
+      final arabic =
+          (type == ImageType.primary || type == ImageType.logo) &&
+          ArabicArt.instance.of(itemId, type) != null;
+      if (arabic) {
+        if (_picked[key] == _servers) return;
+        _picked[key] = _servers;
+      } else if (_picked.remove(key) == null) {
+        return;
+      }
     } else {
       if (!_usable(url) || _picked[key] == url) return;
-      _picked[key] = url;
+      // Last in the map, for [pickedLast].
+      _picked
+        ..remove(key)
+        ..[key] = url;
     }
     notifyListeners();
     final prefs = await SharedPreferences.getInstance();
@@ -65,16 +112,18 @@ class ArtworkChoices extends ChangeNotifier {
 
   /// [url] at a size near [maxWidth], from the sites that keep several. The
   /// originals run to many megabytes, and a card is a few hundred points wide.
-  static String sized(String url, int? maxWidth) {
+  static String sized(String url, int? maxWidth, {bool logo = false}) {
     if (maxWidth == null) return url;
     final tmdb = _tmdb.firstMatch(url);
     if (tmdb == null) return url;
-    // The widths TMDB keeps for every kind of picture.
-    const widths = [300, 500, 780, 1280];
+    // The widths TMDB keeps, which go no further than 500 for a logo.
+    final widths = logo ? const [300, 500] : const [300, 500, 780, 1280];
     final width = widths.where((width) => width >= maxWidth).firstOrNull;
-    return width == null
-        ? url
-        : url.replaceRange(tmdb.start, tmdb.end, '/t/p/w$width/');
+    return url.replaceRange(
+      tmdb.start,
+      tmdb.end,
+      width == null ? '/t/p/original/' : '/t/p/w$width/',
+    );
   }
 
   static final _tmdb = RegExp(r'/t/p/(original|w\d+)/');

@@ -624,6 +624,11 @@ final class AetherPlayerWrapper: NSObject, ObservableObject {
         engine.$currentAVPlayer
             .receive(on: DispatchQueue.main)
             .sink { [weak self] player in
+                #if os(iOS)
+                    // The app offers no AirPlay, so the system's own list
+                    // can't take the picture to a TV either.
+                    player?.allowsExternalPlayback = false
+                #endif
                 self?.externalPlaybackSubscription = player?
                     .publisher(for: \.isExternalPlaybackActive, options: [.initial, .new])
                     .receive(on: DispatchQueue.main)
@@ -1982,8 +1987,15 @@ final class AetherPlayerWrapper: NSObject, ObservableObject {
     /// PiP needs AVPlayer's selected rendition, because the on-screen overlay can't
     /// travel with its video layer. The existing native track remains the source.
     func setNativeSubtitlePresentationRequired(_ required: Bool) {
+        let changed = nativeSubtitlePresentationRequired != required
         nativeSubtitlePresentationRequired = required
         updateNativePrimaryBridge()
+        // A file the engine repackages for AVPlayer carries its text tracks
+        // along, and they stay off until the engine is told the overlay can't
+        // be seen. Without this the small window has no subtitles at all.
+        guard changed, ownsEngine, let engine = Self._sharedEngine,
+              engine.videoRoute == .loopback else { return }
+        engine.setNativeSubtitleRendering(required)
     }
 
     private func observeNativeSubtitleItem(_ item: AVPlayerItem?) {

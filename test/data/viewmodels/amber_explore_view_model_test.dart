@@ -102,12 +102,17 @@ class _Trending extends Fake implements TrendingTitles {
     TrendingList.bestMovies: ['tt1009', 'tt9999', 'tt1007'],
     TrendingList.bestSeries: ['tt2008'],
   };
+  Map<String, double> ratings = {'tt1007': 9.1, 'tt2008': 8.5, 'tt1009': 7.2};
   final refreshed = <TrendingList>[];
 
   @override
-  Future<List<String>> load(TrendingList list, {bool refresh = false}) async {
+  Future<OutsideList> load(
+    TrendingList list, {
+    String? genre,
+    bool refresh = false,
+  }) async {
     if (refresh) refreshed.add(list);
-    return lists[list] ?? const [];
+    return OutsideList(lists[list] ?? const [], ratings);
   }
 }
 
@@ -155,7 +160,8 @@ void main() {
     expect(ids(ExploreShelfKind.best), isNull);
   });
 
-  test('the best row goes by rating and skips what is missing', () async {
+  test('the best row goes by the outside rating, whatever the server says', () async {
+    api.ratings = {'m9': 9.9, 'm7': 1};
     await vm.load();
     expect(ids(ExploreShelfKind.best), ['m7', 's8', 'm9']);
   });
@@ -165,7 +171,7 @@ void main() {
     trending.lists[TrendingList.bestMovies] = [
       for (var i = 1; i <= 30; i++) 'tt${1000 + i}',
     ];
-    api.ratings = {...api.ratings, 'm1': 5.8, 'm30': 9.4};
+    trending.ratings = {...trending.ratings, 'tt1001': 5.8, 'tt1030': 9.4};
     await vm.load();
     expect(ids(ExploreShelfKind.best), ['m30', 'm7', 's8', 'm9']);
   });

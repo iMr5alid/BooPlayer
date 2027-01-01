@@ -2794,9 +2794,13 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
     final isRtl = Directionality.of(context) == TextDirection.rtl;
 
     final amberPhone = widget.amberStyle && compact;
+    final subtitleLine = widget.amberStyle && amberTouch
+        ? _subtitleLine()
+        : null;
     Widget amberRow(List<Widget> buttons) => AmberActionRow(
       primary: primaryAction == null ? null : buttons.firstOrNull,
       tiles: buttons.skip(primaryAction == null ? 0 : 1).toList(),
+      under: subtitleLine,
     );
 
     final Widget rowContent;
@@ -3254,6 +3258,16 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
               SeerrItemDownloadBars(state: downloads),
             ],
           );
+    // A phone has it between Play and the buttons under it.
+    final withSubtitles = subtitleLine == null || amberPhone
+        ? withDownloads
+        : Column(
+            crossAxisAlignment: widget.centerRow
+                ? CrossAxisAlignment.center
+                : CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [withDownloads, const SizedBox(height: 8), subtitleLine],
+          );
 
     return Focus(
       canRequestFocus: false,
@@ -3275,7 +3289,29 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
           );
         });
       },
-      child: withDownloads,
+      child: withSubtitles,
+    );
+  }
+
+  /// What this app's own page says about subtitles under Play. Null for
+  /// anything without a file of its own.
+  Widget? _subtitleLine() {
+    final item = viewModel.item;
+    if (item == null || item.mediaSources.isEmpty) return null;
+    const videoTypes = {'Movie', 'Episode', 'Video', 'MusicVideo'};
+    if (!videoTypes.contains(item.type)) return null;
+    final streams = _streamsForTrackSelectors(
+      item,
+      selectedMediaSourceForItem(item, widget.selectedMediaSourceId),
+    );
+    final audio = streams.where((s) => s['Type'] == 'Audio').toList();
+    final subtitles = streams.where((s) => s['Type'] == 'Subtitle').toList();
+    final index = _effectiveSubtitleStreamIndex(subtitles, audio);
+    return AmberSubtitleLine(
+      current: subtitles.where((s) => s['Index'] == index).firstOrNull,
+      count: subtitles.length,
+      canDownload: _canDownloadRemoteSubtitles(item),
+      onOpen: () => openTrackPicker(DetailButton.subtitles),
     );
   }
 
@@ -6009,7 +6045,9 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
     try {
       results = await withProgressSnackBar(
         messenger,
-        AppLocalizations.of(context).searchingSubtitles,
+        AmberNotice.ready
+            ? AppLocalizations.of(context).subtitleSearching
+            : AppLocalizations.of(context).searchingSubtitles,
         () => searchRemoteSubtitlesIn(
           client.itemsApi,
           item.id,
@@ -6024,16 +6062,12 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
       if (!context.mounted) {
         return;
       }
-      trySnackBar(
+      sayBriefly(
         messenger,
-        SnackBar(
-          content: Text(
-            remoteSubtitleErrorMessage(
-              error,
-              AppLocalizations.of(context),
-              action: AppLocalizations.of(context).search,
-            ),
-          ),
+        remoteSubtitleErrorMessage(
+          error,
+          AppLocalizations.of(context),
+          action: AppLocalizations.of(context).search,
         ),
       );
       return;
@@ -6043,15 +6077,11 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
       return;
     }
     if (results.isEmpty) {
-      trySnackBar(
+      sayBriefly(
         messenger,
-        SnackBar(
-          content: Text(
-            AppLocalizations.of(
-              context,
-            ).noRemoteSubtitlesFound(languages.join(', ')),
-          ),
-        ),
+        AppLocalizations.of(
+          context,
+        ).noRemoteSubtitlesFound(languages.join(', ')),
       );
       return;
     }
@@ -6061,10 +6091,7 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
       context,
       title: l10n.downloadSubtitles,
       options: results.map((subtitle) {
-        final label =
-            subtitle['Name'] as String? ??
-            subtitle['Author'] as String? ??
-            l10n.subtitles;
+        final label = remoteSubtitleName(subtitle, l10n);
         final subtitleText = remoteSubtitleDetails(subtitle, l10n);
         return TrackOption(
           label: label,
@@ -6081,11 +6108,9 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
 
     final subtitleId = results[result]['Id']?.toString();
     if (subtitleId == null || subtitleId.isEmpty) {
-      trySnackBar(
+      sayBriefly(
         messenger,
-        SnackBar(
-          content: Text(AppLocalizations.of(context).selectedSubtitleInvalid),
-        ),
+        AppLocalizations.of(context).selectedSubtitleInvalid,
       );
       return;
     }
@@ -6098,7 +6123,9 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
     try {
       final newStream = await withProgressSnackBar(
         messenger,
-        AppLocalizations.of(context).downloadingSubtitle,
+        AmberNotice.ready
+            ? AppLocalizations.of(context).subtitleFetching
+            : AppLocalizations.of(context).downloadingSubtitle,
         () async {
           await client.itemsApi.downloadRemoteSubtitle(item.id, subtitleId);
           return _awaitDownloadedSubtitle(item, client, existingIndexes);
@@ -6110,42 +6137,35 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
 
       if (newStream != null) {
         setState(() => _selectedSubtitleIndex = newStream['Index'] as int?);
-        trySnackBar(
+        final l10n = AppLocalizations.of(context);
+        sayBriefly(
           messenger,
-          SnackBar(
-            content: Text(
-              AppLocalizations.of(context).subtitleDownloadedSelected(
-                newStream['DisplayTitle'] as String? ??
-                    newStream['Title'] as String? ??
-                    newStream['Language'] as String? ??
-                    AppLocalizations.of(context).unknown,
-              ),
-            ),
-          ),
+          AmberNotice.ready
+              ? l10n.subtitleReady
+              : l10n.subtitleDownloadedSelected(
+                  newStream['DisplayTitle'] as String? ??
+                      newStream['Title'] as String? ??
+                      newStream['Language'] as String? ??
+                      l10n.unknown,
+                ),
         );
         return;
       }
 
-      trySnackBar(
+      sayBriefly(
         messenger,
-        SnackBar(
-          content: Text(AppLocalizations.of(context).subtitleDownloadedPending),
-        ),
+        AppLocalizations.of(context).subtitleDownloadedPending,
       );
     } catch (error) {
       if (!context.mounted) {
         return;
       }
-      trySnackBar(
+      sayBriefly(
         messenger,
-        SnackBar(
-          content: Text(
-            remoteSubtitleErrorMessage(
-              error,
-              AppLocalizations.of(context),
-              action: AppLocalizations.of(context).download,
-            ),
-          ),
+        remoteSubtitleErrorMessage(
+          error,
+          AppLocalizations.of(context),
+          action: AppLocalizations.of(context).download,
         ),
       );
     }

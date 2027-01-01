@@ -122,12 +122,12 @@ void main() {
     await pull({
       'seasonalRowEnabled': true,
       'seasonalRowCountry': 'ca',
-      'seasonalRowHiddenHolidays': ['pride', 'easter'],
+      'seasonalRowHiddenHolidays': ['pride', 'diwali'],
     });
 
     expect(prefs.get(UserPreferences.seasonalRowEnabled), isTrue);
     expect(prefs.get(UserPreferences.seasonalRowCountry), 'CA');
-    expect(prefs.get(UserPreferences.seasonalRowHiddenHolidays), 'pride,easter');
+    expect(prefs.get(UserPreferences.seasonalRowHiddenHolidays), 'pride,diwali');
   });
 
   test("a country this client can't read keeps the local choice", () async {

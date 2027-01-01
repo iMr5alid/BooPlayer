@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -23,6 +24,7 @@ import 'bottom_nav_theme.dart';
 import 'bottom_navbar_hub_sheet.dart';
 import 'dock_bar.dart';
 import 'libraries_sheet.dart';
+import 'own_bar.dart';
 import 'split_bar.dart';
 import 'strip_bar.dart';
 
@@ -106,6 +108,13 @@ class BottomNavbar extends StatefulWidget {
     this.onExpand,
   });
 
+  /// The style in use. This app's own bar stands in the room Split takes.
+  static BottomNavbarStyle get currentStyle => amberTouch
+      ? BottomNavbarStyle.split
+      : GetIt.instance<UserPreferences>().get(
+          UserPreferences.bottomNavbarStyle,
+        );
+
   /// Room the bar takes along the bottom of the screen, system inset and mini
   /// player included.
   static double heightFor(
@@ -114,10 +123,7 @@ class BottomNavbar extends StatefulWidget {
     bool? miniPlayer,
   }) {
     return BottomNavMetrics.heightFor(
-      style ??
-          GetIt.instance<UserPreferences>().get(
-            UserPreferences.bottomNavbarStyle,
-          ),
+      style ?? currentStyle,
       bottomInset: MediaQuery.paddingOf(context).bottom,
       miniPlayer: miniPlayer ?? bottomMiniPlayerHasTrack(),
     );
@@ -171,7 +177,7 @@ class _BottomNavbarState extends State<BottomNavbar> {
     super.dispose();
   }
 
-  BottomNavbarStyle get _style => _controller.style;
+  BottomNavbarStyle get _style => BottomNavbar.currentStyle;
 
   void _onTap(BottomNavBarItem item, BottomNavTheme theme) {
     final route = widget.activeRoute ?? '';
@@ -192,8 +198,6 @@ class _BottomNavbarState extends State<BottomNavbar> {
           );
         } else if (!bottomNavTabMatchesRoute(tab, route)) {
           openBottomNavTab(context, tab);
-        } else if (amberTouch) {
-          QuickReturnWrapper.returnCurrent();
         }
       case BottomNavItemKind.you:
         showBottomNavbarHub(
@@ -206,10 +210,99 @@ class _BottomNavbarState extends State<BottomNavbar> {
     }
   }
 
+  /// Where the mark stands on this frame: on [current], or for the first frame
+  /// of a new screen where the last one left it. [ids] are the bar's items.
+  int? _comingFrom(int? current, List<String> ids) {
+    var active = current;
+    if (!_settled) {
+      final from = ids.indexWhere((id) => id == _lastActiveId);
+      if (current != null && from >= 0 && from != current) {
+        active = from;
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted) setState(() => _settled = true);
+        });
+      } else {
+        _settled = true;
+      }
+    }
+    if (current != null) _lastActiveId = ids[current];
+    return active;
+  }
+
+  void _openOwn(OwnBarTab tab, BottomNavTheme theme) {
+    final route = widget.activeRoute ?? '';
+    HapticFeedback.selectionClick();
+    switch (tab) {
+      case OwnBarTab.home:
+        openBottomNavHome(context, alreadyHome: route == Destinations.home);
+      case OwnBarTab.libraries:
+        showBottomNavLibrariesSheet(
+          context: context,
+          controller: _controller,
+          theme: theme,
+          style: _style,
+          barHeight: BottomNavbar.heightFor(context),
+        );
+      case OwnBarTab.explore:
+        if (route == Destinations.search) {
+          QuickReturnWrapper.returnCurrent();
+        } else {
+          context.navigateTopLevel(Destinations.search);
+        }
+    }
+  }
+
+  Widget _ownBar(BottomNavTheme theme) {
+    // Kids Mode keeps its libraries on Home.
+    final tabs = [
+      for (final tab in OwnBarTab.values)
+        if (tab != OwnBarTab.libraries || !_controller.kidsMode) tab,
+    ];
+    final route = widget.activeRoute ?? '';
+    final current = tabs.indexWhere((tab) => tab.isAt(route));
+    final active = _comingFrom(current < 0 ? null : current, [
+      for (final tab in tabs) tab.name,
+    ]);
+    final padding = MediaQuery.paddingOf(context);
+    // Someone finding their way by touch or voice needs it to stay put.
+    final stays = MediaQuery.accessibleNavigationOf(context);
+    Widget bar(bool scrolledAway) => OwnBarView(
+      tabs: tabs,
+      activeIndex: active,
+      theme: theme,
+      bottomInset: padding.bottom,
+      horizontalInset: math.max(padding.left, padding.right),
+      hidden: !widget.chromeVisible || (scrolledAway && !stays),
+      onTap: (tab) => _openOwn(tab, theme),
+      searchActive: route == Destinations.find,
+      onSearch: () {
+        HapticFeedback.selectionClick();
+        if (route != Destinations.find) {
+          context.navigateTopLevel(Destinations.find);
+        }
+      },
+      header: widget.header,
+      miniPlayer: _hasTrack
+          ? BottomMiniPlayer(
+              variant: BottomMiniPlayerVariant.capsule,
+              theme: theme,
+            )
+          : null,
+    );
+    final minimized = widget.minimized;
+    return minimized == null
+        ? bar(false)
+        : ValueListenableBuilder(
+            valueListenable: minimized,
+            builder: (_, scrolledAway, _) => bar(scrolledAway),
+          );
+  }
+
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
     final theme = BottomNavTheme.resolve(context);
+    if (amberTouch) return _ownBar(theme);
+    final l10n = AppLocalizations.of(context);
     final items = _controller.barItems();
     final views = [
       for (final item in items)
@@ -220,6 +313,7 @@ class _BottomNavbarState extends State<BottomNavbar> {
           avatar: (active, size, color) => BottomNavAvatar(
             imageUrl: _controller.userImageUrl,
             name: _controller.userName,
+            avatar: _controller.avatar,
             size: BottomNavMetrics.avatarSize,
             ring: active ? color : theme.onBar.withValues(alpha: 0.18),
             fallbackColor: theme.onBar,
@@ -231,19 +325,7 @@ class _BottomNavbarState extends State<BottomNavbar> {
       widget.activeRoute,
       hubOpen: _controller.hubOpen,
     );
-    var active = current;
-    if (!_settled) {
-      final from = items.indexWhere((i) => i.id == _lastActiveId);
-      if (current != null && from >= 0 && from != current) {
-        active = from;
-        WidgetsBinding.instance.addPostFrameCallback((_) {
-          if (mounted) setState(() => _settled = true);
-        });
-      } else {
-        _settled = true;
-      }
-    }
-    if (current != null) _lastActiveId = items[current].id;
+    final active = _comingFrom(current, [for (final item in items) item.id]);
     final padding = MediaQuery.paddingOf(context);
     final horizontalInset =
         padding.left > padding.right ? padding.left : padding.right;

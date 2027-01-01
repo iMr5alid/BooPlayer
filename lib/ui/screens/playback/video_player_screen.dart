@@ -5481,8 +5481,6 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
         _controlButton(
           switch (casting) {
             CastTargetKind.googleCast => Icons.cast_connected,
-            CastTargetKind.airPlay => Icons.airplay_rounded,
-            null when PlatformDetection.isIOS => Icons.airplay_rounded,
             null => Icons.cast_rounded,
             _ => Icons.router,
           },

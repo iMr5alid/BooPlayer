@@ -250,6 +250,9 @@ final class NativeApplePlayerViewController: UIViewController {
     private var splitAtFold = false
     private var controlsLockAllowed = false
     private let lockButtonGlass = NativeApplePlayerViewController.makeGlass(radius: 52)
+    private var airPlayAllowed = true
+    private let airPlayGlass = NativeApplePlayerViewController.makeGlass(radius: 52)
+    private var lockTrailing: NSLayoutConstraint?
     private let lockedOverlay = UIView()
     private let unlockLabel = UILabel()
     private var builtCenterControls: [ControlId] = []
@@ -1419,6 +1422,8 @@ final class NativeApplePlayerViewController: UIViewController {
         swipeSeekEnabled = (args["swipeSeek"] as? Bool) ?? true
         controlsLockAllowed = (args["controlsLock"] as? Bool) ?? false
         lockButtonGlass.isHidden = !controlsLockAllowed
+        airPlayAllowed = (args["airPlay"] as? Bool) ?? true
+        layoutAirPlayButton()
         keepClearOfIsland = (args["keepClearOfIsland"] as? Bool) ?? false
         splitAtFold = (args["splitAtFold"] as? Bool) ?? false
         #endif
@@ -3840,7 +3845,6 @@ extension NativeApplePlayerViewController {
         topContainer.addSubview(lockButtonGlass)
         lockButtonGlass.contentView.addSubview(lock)
 
-        let airPlayGlass = Self.makeGlass(radius: 52)
         let airPlay = AVRoutePickerView()
         airPlay.translatesAutoresizingMaskIntoConstraints = false
         airPlay.tintColor = .white
@@ -3852,6 +3856,10 @@ extension NativeApplePlayerViewController {
         let closeTop = closeGlass.topAnchor.constraint(
             equalTo: topContainer.safeAreaLayoutGuide.topAnchor, constant: 36)
         self.closeTop = closeTop
+        let lockTrailing = lockButtonGlass.trailingAnchor.constraint(
+            equalTo: airPlayGlass.leadingAnchor)
+        self.lockTrailing = lockTrailing
+        layoutAirPlayButton()
         NSLayoutConstraint.activate([
             closeGlass.leadingAnchor.constraint(equalTo: titleBlock.leadingAnchor),
             closeTop,
@@ -3862,8 +3870,7 @@ extension NativeApplePlayerViewController {
             close.topAnchor.constraint(equalTo: closeGlass.contentView.topAnchor),
             close.bottomAnchor.constraint(equalTo: closeGlass.contentView.bottomAnchor),
 
-            lockButtonGlass.trailingAnchor.constraint(
-                equalTo: airPlayGlass.leadingAnchor, constant: -24),
+            lockTrailing,
             lockButtonGlass.centerYAnchor.constraint(equalTo: closeGlass.centerYAnchor),
             lockButtonGlass.widthAnchor.constraint(equalToConstant: 104),
             lockButtonGlass.heightAnchor.constraint(equalToConstant: 104),
@@ -3881,6 +3888,12 @@ extension NativeApplePlayerViewController {
             airPlay.widthAnchor.constraint(equalToConstant: 84),
             airPlay.heightAnchor.constraint(equalToConstant: 84),
         ])
+    }
+
+    /// Without AirPlay, the lock takes its place at the end of the bar.
+    private func layoutAirPlayButton() {
+        airPlayGlass.isHidden = !airPlayAllowed
+        lockTrailing?.constant = airPlayAllowed ? -24 : 104
     }
 
     /// Keeps the bottom bar, which the other side controls are pinned to, and

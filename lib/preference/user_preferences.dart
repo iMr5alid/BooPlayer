@@ -49,7 +49,6 @@ class UserPreferences extends ChangeNotifier {
   static const seasonalFireflies = 'fireflies';
   static const seasonalHalloween = 'halloween';
   static const seasonalValentines = 'valentines';
-  static const seasonalEaster = 'easter';
   static const seasonalPride = 'pride';
   static const seasonalLunar = 'lunar';
   static const seasonalDiwali = 'diwali';
@@ -64,7 +63,6 @@ class UserPreferences extends ChangeNotifier {
     seasonalFireflies,
     seasonalHalloween,
     seasonalValentines,
-    seasonalEaster,
     seasonalPride,
     seasonalLunar,
     seasonalDiwali,
@@ -102,7 +100,6 @@ class UserPreferences extends ChangeNotifier {
   static const seasonalHolidayIds = <String>[
     'newYear',
     'valentines',
-    'easter',
     'pride',
     'halloween',
     'thanksgiving',
@@ -3754,9 +3751,9 @@ class UserPreferences extends ChangeNotifier {
     // This app's own details page has room for four before its More button.
     // Every button is named, since one that isn't goes ahead of these.
     defaultValue: AppScope.current.ownInterface
-        ? 'watched,favorite,playlist,download,personalRating,restart,trailer,'
-              'audio,subtitles,version,server,shuffle,cast,deleteFiles,'
-              'goToSeries,watchWithGroup,seerrRequest,seerrRequest4k,'
+        ? 'watched,like,favorite,download,playlist,artwork,trailer,'
+              'personalRating,restart,audio,subtitles,version,server,shuffle,'
+              'cast,deleteFiles,goToSeries,watchWithGroup,seerrRequest,seerrRequest4k,'
               'seerrWatchlist,seerrReportIssue,seerrManage,keepAsComplete,'
               'addToMyRecordings,admin'
         : '',
@@ -5026,6 +5023,18 @@ class UserPreferences extends ChangeNotifier {
   static final downloadWifiOnly = Preference(
     key: 'download_wifi_only',
     defaultValue: false,
+  );
+
+  /// The best result of each small game, see [BestScores].
+  static final waitGameScores = Preference(
+    key: 'pref_wait_game_scores',
+    defaultValue: '',
+  );
+
+  /// Whether what's downloading shows above the tabs while it runs.
+  static final showDownloadProgress = Preference(
+    key: 'pref_show_download_progress',
+    defaultValue: true,
   );
 
   /// Master switch for auto-download subscriptions. Off pauses every

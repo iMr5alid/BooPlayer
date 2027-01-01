@@ -12180,10 +12180,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "复活节",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "骄傲月",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -20512,14 +20508,6 @@
     "siloSectionSeasonalChristmasRomcoms": "圣诞爱情喜剧",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "复活节故事",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "复活节电影",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "合家欢精选",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

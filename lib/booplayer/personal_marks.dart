@@ -118,6 +118,9 @@ class PersonalMarks extends ChangeNotifier {
   List<AggregatedItem> get loved =>
       _items((mark) => mark.liked || (mark.stars ?? 0) >= 4);
 
+  /// Everything that was liked or rated.
+  List<AggregatedItem> get marked => _items((mark) => !mark.isEmpty);
+
   List<AggregatedItem> _items(bool Function(PersonalMark) test) {
     final marks = _marks.entries.where((entry) => test(entry.value)).toList()
       ..sort((a, b) => b.value.at.compareTo(a.value.at));

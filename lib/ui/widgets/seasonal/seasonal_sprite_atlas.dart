@@ -114,8 +114,6 @@ class SeasonalSpriteAtlas {
         SeasonalArtwork.candy.paint(canvas, _logicalCell);
       case SeasonalSprite.lantern:
         _lantern(canvas);
-      case SeasonalSprite.egg:
-        _egg(canvas);
       default:
         if (sprite >= SeasonalSprite.bat) {
           _bat(canvas, sprite - SeasonalSprite.bat);
@@ -201,39 +199,6 @@ class SeasonalSpriteAtlas {
         );
         canvas.restore();
     }
-  }
-
-  /// A painted egg. The band and dots come out a darker shade of its color.
-  static void _egg(Canvas canvas) {
-    final egg = Rect.fromCenter(center: const Offset(16, 17), width: 20, height: 27);
-    canvas.drawOval(
-      egg,
-      Paint()
-        ..shader = ui.Gradient.radial(
-          const Offset(12, 11),
-          20,
-          const [_white, Color(0xFFDADADA)],
-        ),
-    );
-    canvas.save();
-    canvas.clipPath(Path()..addOval(egg));
-    final band = Path()..moveTo(4, 17);
-    for (var k = 0; k <= 8; k++) {
-      band.lineTo(4 + k * 3, k.isEven ? 15.5 : 19.5);
-    }
-    canvas.drawPath(
-      band,
-      Paint()
-        ..color = _vein
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 2.2
-        ..strokeJoin = StrokeJoin.round,
-    );
-    final dots = Paint()..color = _vein;
-    for (final dot in const [Offset(12, 9), Offset(20, 10), Offset(16, 25), Offset(11, 24), Offset(21, 24)]) {
-      canvas.drawCircle(dot, 1.3, dots);
-    }
-    canvas.restore();
   }
 
   /// A red paper lantern with gold caps and a tassel, lit from inside.

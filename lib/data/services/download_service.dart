@@ -9,6 +9,7 @@ import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:dio/dio.dart';
 import 'package:drift/drift.dart';
 import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart' show AppLifecycleListener;
 import 'package:get_it/get_it.dart';
 import 'package:path/path.dart' as p;
 import 'package:playback_core/playback_core.dart' show MediaStreamResolver;
@@ -39,6 +40,7 @@ import '../repositories/offline_repository.dart';
 import '../utils/next_up_enrichment.dart';
 import 'background_download_coordinator.dart';
 import 'book_reader_service.dart';
+import 'download_folder.dart';
 import 'download_notification_service.dart';
 import 'legacy_download_engine.dart';
 import 'media3_transmux_downloader.dart';
@@ -336,6 +338,42 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
   /// Who asked for each active download, for UI that treats automatic
   /// transfers differently. Kept for the entry's lifetime in the panel.
   final Map<String, DownloadSource> _sources = {};
+
+  /// The title behind each download since this launch, for its name and
+  /// picture.
+  final Map<String, AggregatedItem> _items = {};
+
+  AggregatedItem? itemOf(String itemId) => _items[itemId];
+
+  /// Whether the last launch ended with downloads running, which stopped them.
+  bool get stoppedByClosing => _stoppedByClosing;
+  bool _stoppedByClosing = false;
+  static bool _lookedForStopped = false;
+
+  AppLifecycleListener? _leaving;
+  final Set<String> _saidKeepOpenFor = {};
+
+  /// Warns, once for each lot of downloads, as the app goes to the background
+  /// while they run. The moment to say it is before it's swiped away.
+  void _watchForLeaving() {
+    if (_leaving != null ||
+        !AppScope.current.ownInterface ||
+        !PlatformDetection.isIOS) {
+      return;
+    }
+    _leaving = AppLifecycleListener(
+      onPause: () {
+        final running = {
+          for (final download in _activeDownloads.values)
+            if (download.isInFlight) download.itemId,
+        };
+        if (running.every(_saidKeepOpenFor.contains)) return;
+        _saidKeepOpenFor.addAll(running);
+        unawaited(_notificationService.showKeepOpen().catchError((_) {}));
+      },
+      onResume: () => unawaited(_notificationService.clearKeepOpen()),
+    );
+  }
 
   /// Who queued [itemId]: manual unless a subscription did.
   DownloadSource sourceOf(String itemId) =>
@@ -2404,7 +2442,9 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
       mediaSourceId,
       audioStreamIndex,
     );
+    _watchForLeaving();
     _sources[item.id] = source;
+    _items[item.id] = item;
     _pendingDownloadByItemId[item.id] = queued;
     _pendingDownloads.addLast(queued);
     // List the queued item immediately so download lists can show (and
@@ -2737,7 +2777,10 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
       }
       final reportActivity =
           transcodePlaySessionId != null &&
-          _prefs.get(UserPreferences.reportDownloadsAsActivity);
+          // Whoever runs the server always sees them here. There's no switch
+          // for it, and one turned off earlier no longer counts.
+          (AppScope.current.ownInterface ||
+              _prefs.get(UserPreferences.reportDownloadsAsActivity));
       if (reportActivity) {
         activityPlaySessionId = transcodePlaySessionId;
         activityMediaSourceId = _primaryMediaSourceId(fullItem);
@@ -4098,7 +4141,38 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
     notifyListeners();
   }
 
+  /// Renames the download folder after the app and finds files that moved,
+  /// before anything looks for them. See [DownloadFolder.settle].
+  Future<void> _settleFolder() async {
+    if (!AppScope.current.ownInterface) return;
+    try {
+      final base = await _storagePath.getDownloadBase();
+      if (base == null) return;
+      final items = await _offlineRepo.getItems();
+      var idle =
+          _activeDownloads.isEmpty &&
+          _pendingDownloads.isEmpty &&
+          items.every((item) => item.downloadStatus != 1);
+      if (idle && _pluginEngineSupported) {
+        idle = (await bgd.FileDownloader().allTasks(
+          group: BackgroundDownloadCoordinator.mediaGroup,
+        )).isEmpty;
+      }
+      final changed = await DownloadFolder.settle(
+        base: base,
+        repository: _offlineRepo,
+        items: items,
+        idle: idle,
+      );
+      _storagePath.clearCache();
+      if (changed) notifyListeners();
+    } catch (e) {
+      debugPrint('[DownloadService] download folder not settled: $e');
+    }
+  }
+
   Future<void> recoverIncompleteDownloads() async {
+    await _settleFolder();
     // Reconcile with the native engine's task database first: tasks may have
     // finished while the app was dead, still be running natively, or have
     // been rescheduled by the plugin at startup.
@@ -4120,11 +4194,23 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
     }
 
     final allItems = await _offlineRepo.getItems();
+    var stopped = false;
+    final native = AppScope.current.ownInterface && pluginRecords.isNotEmpty
+        ? await _coordinator!.nativeTasks()
+        : const <bgd.Task>{};
 
     for (final item in allItems) {
       if (refused.contains(item.itemId)) continue;
       if (item.downloadStatus == 1) {
         final record = pluginRecords[item.itemId];
+        // Nothing holds the transfer any more, so it ended with the app.
+        stopped |=
+            record == null ||
+            const {
+                  bgd.TaskStatus.enqueued,
+                  bgd.TaskStatus.running,
+                }.contains(record.status) &&
+                !native.contains(record.task);
         if (record != null && await _recoverFromTaskRecord(item, record)) {
           continue;
         }
@@ -4164,6 +4250,18 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
           }
         }
       }
+    }
+
+    // Only the first look of a launch can tell. Another account signing in
+    // looks again, with this launch's own downloads still about.
+    final firstLook = !_lookedForStopped;
+    _lookedForStopped = true;
+    if (stopped && firstLook && AppScope.current.ownInterface) {
+      _stoppedByClosing = true;
+      notifyListeners();
+      unawaited(
+        _notificationService.showKeepOpen(stopped: true).catchError((_) {}),
+      );
     }
 
     // Killed transfers that still fit come back now; the plugin no longer
@@ -4298,7 +4396,13 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
   /// progress shows in the UI and its completion is finalized.
   void _adoptRunningTask(DownloadedItem row, bgd.TaskRecord record) {
     _sources[row.itemId] = DownloadSource.fromName(row.downloadSource);
+    _watchForLeaving();
     final itemId = row.itemId;
+    _items[itemId] = AggregatedItem(
+      id: itemId,
+      serverId: row.serverId,
+      rawData: _offlineRepo.rowToRawData(row),
+    );
     if (_pluginContexts.containsKey(itemId)) return;
     final savePath = _savePathForTask(record.task);
     if (savePath == null) {
@@ -4441,6 +4545,7 @@ class DownloadService extends ChangeNotifier implements AutoDownloadDownloader {
 
   @override
   void dispose() {
+    _leaving?.dispose();
     _prefs.removeListener(_onPreferencesChanged);
     _coordinator?.detach(statusHandler: _onTaskStatus);
     cancelAll();

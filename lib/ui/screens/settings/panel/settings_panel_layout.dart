@@ -195,3 +195,80 @@ class _RoundButton extends StatelessWidget {
     ),
   );
 }
+
+/// Tells whether the list's navigator has a page open over its first one. What
+/// opens from the bottom over a page isn't one.
+class _PageDepth extends NavigatorObserver {
+  final inside = ValueNotifier<bool>(false);
+  int _pages = 0;
+  bool _disposed = false;
+
+  void _count(Route<dynamic> route, int by) {
+    if (route is! PageRoute) return;
+    _pages += by;
+    // Changing category opens a page and takes the last one away in one go,
+    // and the first page opens while the panel is being built.
+    scheduleMicrotask(() {
+      if (!_disposed) inside.value = _pages > 1;
+    });
+  }
+
+  @override
+  void didPush(Route<dynamic> route, Route<dynamic>? previousRoute) =>
+      _count(route, 1);
+
+  @override
+  void didPop(Route<dynamic> route, Route<dynamic>? previousRoute) =>
+      _count(route, -1);
+
+  @override
+  void didRemove(Route<dynamic> route, Route<dynamic>? previousRoute) =>
+      _count(route, -1);
+
+  void dispose() {
+    _disposed = true;
+    inside.dispose();
+  }
+}
+
+/// Goes back on a swipe from the edge the page came in over, as iPhone pages
+/// do.
+class _EdgeBack extends StatefulWidget {
+  final VoidCallback onBack;
+  final Widget child;
+
+  const _EdgeBack({required this.onBack, required this.child});
+
+  @override
+  State<_EdgeBack> createState() => _EdgeBackState();
+}
+
+class _EdgeBackState extends State<_EdgeBack> {
+  double _moved = 0;
+
+  @override
+  Widget build(BuildContext context) {
+    if (!PlatformDetection.isIOS) return widget.child;
+    final inward = Directionality.of(context) == TextDirection.rtl ? -1 : 1;
+    return Stack(
+      children: [
+        Positioned.fill(child: widget.child),
+        PositionedDirectional(
+          start: 0,
+          top: 0,
+          bottom: 0,
+          width: 22,
+          child: GestureDetector(
+            behavior: HitTestBehavior.translucent,
+            onHorizontalDragStart: (_) => _moved = 0,
+            onHorizontalDragUpdate: (d) => _moved += d.delta.dx * inward,
+            onHorizontalDragEnd: (d) {
+              final speed = d.velocity.pixelsPerSecond.dx * inward;
+              if (_moved > 70 || speed > 500) widget.onBack();
+            },
+          ),
+        ),
+      ],
+    );
+  }
+}

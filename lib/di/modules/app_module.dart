@@ -222,11 +222,14 @@ void registerAppModule() {
           _getIt<NativeCastChannel>(),
           _getIt<MediaServerClientFactory>(),
         ),
-        AirPlayProvider(
-          _getIt<NativeCastChannel>(),
-          _getIt<NativeAirPlayChannel>(),
-          _getIt<MediaServerClientFactory>(),
-        ),
+        // A TV on AirPlay can't open an MKV, so the server would convert most
+        // titles for it. This app leaves it out.
+        if (!AppScope.current.ownInterface)
+          AirPlayProvider(
+            _getIt<NativeCastChannel>(),
+            _getIt<NativeAirPlayChannel>(),
+            _getIt<MediaServerClientFactory>(),
+          ),
         DlnaProvider(
           _getIt<NativeDlnaChannel>(),
           _getIt<MediaServerClientFactory>(),

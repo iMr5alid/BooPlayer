@@ -11154,10 +11154,6 @@
     "@holidayValentines": {
         "description": "Seasonal row title for Valentine's Day"
     },
-    "holidayEaster": "부활절",
-    "@holidayEaster": {
-        "description": "Seasonal row title for Easter"
-    },
     "holidayPride": "프라이드",
     "@holidayPride": {
         "description": "Seasonal row title for Pride month"
@@ -20650,14 +20646,6 @@
     "siloSectionSeasonalChristmasRomcoms": "크리스마스 로맨틱 코미디",
     "@siloSectionSeasonalChristmasRomcoms": {
         "description": "Title of a seasonal row on a Silo server's Home (christmas)"
-    },
-    "siloSectionSeasonalEasterFaith": "부활절 이야기",
-    "@siloSectionSeasonalEasterFaith": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
-    },
-    "siloSectionSeasonalEasterFamily": "부활절 영화",
-    "@siloSectionSeasonalEasterFamily": {
-        "description": "Title of a seasonal row on a Silo server's Home (easter)"
     },
     "siloSectionSeasonalFamilyMovieNightFavorites": "가족 인기작",
     "@siloSectionSeasonalFamilyMovieNightFavorites": {

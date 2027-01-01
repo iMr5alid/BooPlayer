@@ -37,7 +37,15 @@ class AmberActionRow extends StatelessWidget {
   final Widget? primary;
   final List<Widget> tiles;
 
-  const AmberActionRow({super.key, required this.primary, required this.tiles});
+  /// What stands between Play and the rest.
+  final Widget? under;
+
+  const AmberActionRow({
+    super.key,
+    required this.primary,
+    required this.tiles,
+    this.under,
+  });
 
   static const double gap = 4;
 
@@ -58,7 +66,12 @@ class AmberActionRow extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               if (primary != null) SizedBox(width: double.infinity, child: primary),
-              if (primary != null && tiles.isNotEmpty)
+              if (under != null)
+                Padding(
+                  padding: const EdgeInsets.only(top: 6, bottom: 4),
+                  child: under,
+                )
+              else if (primary != null && tiles.isNotEmpty)
                 const SizedBox(height: 14),
               if (tiles.isNotEmpty)
                 Wrap(
