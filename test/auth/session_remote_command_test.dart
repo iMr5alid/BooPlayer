@@ -158,6 +158,13 @@ class _NativeApplePlayerBackend extends Fake implements NativeApplePlayerBackend
     String? actionLabel,
     required String closeLabel,
   }) async => alerts.add((message: message, title: title));
+  final notices = <({String text, bool busy})>[];
+  @override
+  Future<void> showNotice(
+    String text, {
+    bool busy = false,
+    required Duration stays,
+  }) async => notices.add((text: text, busy: busy));
 }
 
 class _FakeNotifications extends Fake implements DownloadNotificationService {
@@ -1510,6 +1517,32 @@ void main() {
 
     expect(backend.alerts.single.message, 'restarting at 9');
     expect(backend.alerts.single.title, 'From your admin');
+    expect(notifications.messages, isEmpty);
+  });
+
+  test("news of work that goes on is a line over this app's own player, "
+      'since an alert for each would stop the film', () async {
+    AppScope.current = const AppScope.embyPlayer();
+    addTearDown(() => AppScope.current = const AppScope.everything());
+    final backend = _NativeApplePlayerBackend();
+    manager.backend = backend;
+    for (final text in [
+      'Syncing the subtitle... | جارٍ مزامنة الترجمة 10%',
+      'Syncing the subtitle... | جارٍ مزامنة الترجمة 50%',
+      'Subtitle synced. | تمت مزامنة الترجمة',
+    ]) {
+      await sendGeneral(
+        'DisplayMessage',
+        args: {'Text': text, 'Header': 'Subtitles | الترجمة'},
+      );
+    }
+
+    expect(backend.notices, [
+      (text: 'Syncing the subtitle... 10%', busy: true),
+      (text: 'Syncing the subtitle... 50%', busy: true),
+      (text: 'Subtitle synced.', busy: false),
+    ]);
+    expect(backend.alerts, isEmpty);
     expect(notifications.messages, isEmpty);
   });
 

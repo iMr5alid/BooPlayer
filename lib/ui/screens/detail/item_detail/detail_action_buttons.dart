@@ -6154,7 +6154,9 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
 
       sayBriefly(
         messenger,
-        AppLocalizations.of(context).subtitleDownloadedPending,
+        AmberNotice.ready
+            ? AppLocalizations.of(context).subtitleOnItsWay
+            : AppLocalizations.of(context).subtitleDownloadedPending,
       );
     } catch (error) {
       if (!context.mounted) {

@@ -21541,4 +21541,7 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get playbackVideoRefused =>
       'لا يدعم هذا الجهاز صيغة هذا الفيديو، ولم يستطع السيرفر تجهيز نسخة تناسبه.';
+
+  @override
+  String get subtitleOnItsWay => 'تم تنزيل الترجمة، وستظهر بعد لحظات';
 }

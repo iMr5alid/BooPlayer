@@ -21558,6 +21558,10 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get playbackVideoRefused =>
       'This device can\'t play this video\'s format, and the server couldn\'t prepare a version that suits it.';
+
+  @override
+  String get subtitleOnItsWay =>
+      'Subtitle downloaded. It will show in a moment';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).

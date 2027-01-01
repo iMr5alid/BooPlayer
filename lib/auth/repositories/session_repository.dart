@@ -2019,6 +2019,17 @@ class SessionRepository {
           AmberNotice.show(text, busy: saysInProgress(text))) {
         return;
       }
+      // Work the server reports on sends a line every few seconds: an alert
+      // for each would stop the film over and over.
+      if (nativePlayer != null && !background) {
+        final busy = saysInProgress(text);
+        await nativePlayer.showNotice(
+          text.trim(),
+          busy: busy,
+          stays: AmberNotice.timeFor(text, busy: busy),
+        );
+        return;
+      }
     }
     final title = (header != null && header.trim().isNotEmpty)
         ? header.trim()

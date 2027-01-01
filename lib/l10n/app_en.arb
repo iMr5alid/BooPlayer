@@ -22129,5 +22129,9 @@
     "playbackVideoRefused": "This device can't play this video's format, and the server couldn't prepare a version that suits it.",
     "@playbackVideoRefused": {
         "description": "Shown in place of the picture when neither the file nor a converted version can play"
+    },
+    "subtitleOnItsWay": "Subtitle downloaded. It will show in a moment",
+    "@subtitleOnItsWay": {
+        "description": "Shown when a subtitle was downloaded but the server has yet to list it"
     }
 }

@@ -879,7 +879,12 @@ abstract final class TrackPicker {
         return;
       }
 
-      sayBriefly(messenger, l10n.subtitleDownloadedPending);
+      sayBriefly(
+        messenger,
+        AmberNotice.ready
+            ? l10n.subtitleOnItsWay
+            : l10n.subtitleDownloadedPending,
+      );
     } catch (error) {
       if (!context.mounted) return;
       sayBriefly(

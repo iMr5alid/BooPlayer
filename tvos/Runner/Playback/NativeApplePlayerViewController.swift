@@ -334,6 +334,7 @@ final class NativeApplePlayerViewController: UIViewController {
     /// What plays and how. It stands in the top left corner while the controls
     /// are up and for as long as the film is paused.
     private let streamBadge = StreamBadgeView()
+    private let noticeLine = NoticeLineView()
     private let pauseHeaderLabel = UILabel()
     private let pauseTitleLabel = UILabel()
     private let pauseTextLabel = UILabel()
@@ -2474,6 +2475,23 @@ final class NativeApplePlayerViewController: UIViewController {
         } else if let panel = partyPanel {
             (panel.parent ?? panel).dismiss(animated: true)
         }
+    }
+
+    /// One line at the top, in the place of whatever it said before.
+    func showNotice(_ text: String, busy: Bool, seconds: Double) {
+        if noticeLine.superview == nil {
+            view.insertSubview(noticeLine, aboveSubview: partyOverlay)
+            NSLayoutConstraint.activate([
+                noticeLine.topAnchor.constraint(equalTo: view.topAnchor, constant: 64),
+                noticeLine.centerXAnchor.constraint(equalTo: view.centerXAnchor),
+                noticeLine.widthAnchor.constraint(lessThanOrEqualToConstant: 1000),
+            ])
+        }
+        noticeLine.show(text, busy: busy, accent: themeAccent, seconds: seconds)
+    }
+
+    func hideNotice(only text: String) {
+        noticeLine.hide(only: text)
     }
 
     func showToast(_ text: String, seconds: Double? = nil) {
@@ -4798,6 +4816,72 @@ final class PaddedLabel: UILabel {
         return CGSize(
             width: size.width + insets.left + insets.right,
             height: size.height + insets.top + insets.bottom)
+    }
+}
+
+/// What the app or the server has to say while the film plays: one small line
+/// near the top, with a ring beside it for work that goes on. A newer message
+/// takes the place of the last, so a count goes up where it stands.
+private final class NoticeLineView: UIView {
+    private let ring = UIActivityIndicatorView(style: .medium)
+    private let label = UILabel()
+    private var leaving: DispatchWorkItem?
+
+    init() {
+        super.init(frame: .zero)
+        translatesAutoresizingMaskIntoConstraints = false
+        isUserInteractionEnabled = false
+        alpha = 0
+        backgroundColor = UIColor(white: 0, alpha: 0.72)
+        layer.cornerRadius = 30
+        label.font = .systemFont(ofSize: 29, weight: .medium)
+        label.textColor = .white
+        label.textAlignment = .center
+        label.numberOfLines = 3
+        ring.hidesWhenStopped = true
+        ring.setContentHuggingPriority(.required, for: .horizontal)
+        ring.setContentCompressionResistancePriority(.required, for: .horizontal)
+        let row = UIStackView(arrangedSubviews: [ring, label])
+        row.translatesAutoresizingMaskIntoConstraints = false
+        row.alignment = .center
+        row.spacing = 16
+        addSubview(row)
+        NSLayoutConstraint.activate([
+            row.leadingAnchor.constraint(equalTo: leadingAnchor, constant: 32),
+            row.trailingAnchor.constraint(equalTo: trailingAnchor, constant: -32),
+            row.topAnchor.constraint(equalTo: topAnchor, constant: 15),
+            row.bottomAnchor.constraint(equalTo: bottomAnchor, constant: -15),
+        ])
+    }
+
+    required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
+
+    func show(_ text: String, busy: Bool, accent: UIColor, seconds: Double) {
+        guard !text.isEmpty else { return }
+        leaving?.cancel()
+        // The ring stands where the sentence starts.
+        let arabic = text.unicodeScalars.contains { (0x0600...0x06FF).contains($0.value) }
+        semanticContentAttribute = arabic ? .forceRightToLeft : .forceLeftToRight
+        subviews.first?.semanticContentAttribute = semanticContentAttribute
+        label.text = text
+        ring.color = accent
+        if busy { ring.startAnimating() } else { ring.stopAnimating() }
+        UIAccessibility.post(notification: .announcement, argument: text)
+        if alpha < 1 { UIView.animate(withDuration: 0.22) { self.alpha = 1 } }
+        let leave = DispatchWorkItem { [weak self] in self?.fade() }
+        leaving = leave
+        DispatchQueue.main.asyncAfter(deadline: .now() + seconds, execute: leave)
+    }
+
+    func hide(only text: String) {
+        guard label.text == text else { return }
+        fade()
+    }
+
+    private func fade() {
+        leaving?.cancel()
+        leaving = nil
+        UIView.animate(withDuration: 0.22) { self.alpha = 0 }
     }
 }
 

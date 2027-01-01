@@ -50,6 +50,7 @@ import '../../../watch_party/silo_watch_party_manager.dart';
 import '../../widgets/watch_party/watch_party_player_overlay.dart';
 import '../watch_party/silo_watch_party_screen.dart';
 import '../../theme/app_theme_controller.dart';
+import '../../widgets/amber/amber_notice.dart';
 import '../../widgets/anime_marker_badge.dart';
 import '../../widgets/nav_styles/nav_art.dart';
 import '../../widgets/playback/native_player_picture.dart';
@@ -901,7 +902,10 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
       // refused or failed search can end on the reason. Left to itself the
       // native side could only fall through to "No Subtitles Found", which told
       // the viewer the film had none when the truth was a rejected request.
-      await backend.showSubtitleProgress(l10n.searchingSubtitles);
+      await _showSubtitleProgress(
+        l10n.searchingSubtitles,
+        line: l10n.subtitleSearching,
+      );
 
       List<Map<String, dynamic>> results;
       try {
@@ -912,7 +916,8 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
           mediaSourceId: manager.currentResolution?.mediaSourceId,
         );
       } catch (error) {
-        await backend.hideSubtitleProgress(
+        await _hideSubtitleProgress(
+          line: l10n.subtitleSearching,
           message: remoteSubtitleErrorMessage(
             error,
             l10n,
@@ -923,20 +928,16 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
       }
 
       if (!mounted) {
-        await backend.hideSubtitleProgress();
+        await _hideSubtitleProgress(line: l10n.subtitleSearching);
         return;
       }
 
       final mapped = results
           .map((s) {
             final id = (s['Id']?.toString()) ?? '';
-            final label =
-                (s['Name'] as String?) ??
-                (s['Author'] as String?) ??
-                l10n.subtitles;
             return {
               'id': id,
-              'label': label,
+              'label': remoteSubtitleName(s, l10n),
               'subtitle': remoteSubtitleSummary(s, l10n),
             };
           })
@@ -946,8 +947,55 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
       // The results sheet takes the progress alert down itself and waits for
       // the dismissal before presenting. Hiding it here instead leaves the
       // sheet presenting over an alert still animating out, which tvOS drops.
+      if (AppScope.current.ownInterface) {
+        await _hideSubtitleProgress(
+          line: l10n.subtitleSearching,
+          message: mapped.isEmpty
+              ? l10n.noRemoteSubtitlesFound(languages.join(', '))
+              : null,
+        );
+        if (mapped.isEmpty) return;
+      }
       backend.showRemoteSubtitles(mapped);
     }();
+  }
+
+  /// Says that a search or a download of subtitles goes on. It's an alert in
+  /// Moonfin. Here it's [line] over the film: a server that times the subtitle
+  /// first can take minutes, and the film plays on meanwhile.
+  Future<void> _showSubtitleProgress(
+    String message, {
+    required String line,
+  }) async {
+    if (!AppScope.current.ownInterface) {
+      await _backend?.showSubtitleProgress(message);
+      return;
+    }
+    await _backend?.showNotice(
+      line,
+      busy: true,
+      stays: const Duration(minutes: 6),
+    );
+  }
+
+  /// Takes that away, and leaves [message] where there is one. The server may
+  /// have put news of its own over [line], which stays up.
+  Future<void> _hideSubtitleProgress({
+    required String line,
+    String? message,
+  }) async {
+    if (!AppScope.current.ownInterface) {
+      await _backend?.hideSubtitleProgress(message: message);
+      return;
+    }
+    if (message == null) {
+      await _backend?.hideNotice(only: line);
+    } else {
+      await _backend?.showNotice(
+        message,
+        stays: AmberNotice.timeFor(message),
+      );
+    }
   }
 
   void _downloadSubtitle(String subtitleId) {
@@ -964,14 +1012,17 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
             .map((s) => s['Index'] as int?)
             .whereType<int>()
             .toSet();
-    final backend = _backend;
+    final own = AppScope.current.ownInterface;
     final l10n = AppLocalizations.of(context);
     () async {
       // The wait after the press is the server queueing a metadata refresh, so
       // it can run to twenty seconds. Every ending says something: swallowing
       // them left the viewer staring at a player that had gone back to normal
       // with no idea whether the subtitle was coming.
-      await backend?.showSubtitleProgress(l10n.downloadingSubtitle);
+      await _showSubtitleProgress(
+        l10n.downloadingSubtitle,
+        line: l10n.subtitleFetching,
+      );
       String? outcome;
       try {
         await client.itemsApi.downloadRemoteSubtitle(item.id, subtitleId);
@@ -983,8 +1034,11 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
         final index = newStream?['Index'] as int?;
         if (index != null) {
           await manager.changeSubtitleTrack(index, refreshStreams: true);
+          if (own) outcome = l10n.subtitleReady;
         } else {
-          outcome = l10n.subtitleDownloadedPending;
+          outcome = own
+              ? l10n.subtitleOnItsWay
+              : l10n.subtitleDownloadedPending;
         }
       } catch (error) {
         outcome = remoteSubtitleErrorMessage(
@@ -993,7 +1047,10 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
           action: l10n.download,
         );
       } finally {
-        await backend?.hideSubtitleProgress(message: outcome);
+        await _hideSubtitleProgress(
+          line: l10n.subtitleFetching,
+          message: outcome,
+        );
         if (mounted) _pushMetadata();
       }
     }();

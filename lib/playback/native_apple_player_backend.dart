@@ -201,13 +201,31 @@ class NativeApplePlayerBackend
     'closeLabel': closeLabel,
   });
 
+  /// One small line near the top of the video, where a newer one takes the
+  /// place of the last. With [busy] a ring turns beside it. Unlike
+  /// [showMessage] it asks nothing of the viewer and leaves the film alone.
+  Future<void> showNotice(
+    String text, {
+    bool busy = false,
+    required Duration stays,
+  }) => _invoke<void>('showNotice', {
+    'text': text,
+    'busy': busy,
+    'seconds': stays.inMilliseconds / 1000,
+  });
+
+  /// Takes that line away, if [only] is still what it says.
+  Future<void> hideNotice({required String only}) =>
+      _invoke<void>('hideNotice', {'only': only});
+
   bool get isPlayerPresented => _playerPresented && !_audioOnly;
 
   bool get isPlayerSuspended => isPlayerPresented && _suspended;
 
   /// Whether the video covers the screen now: presented and not suspended
   /// for the guide or a recording dialog. Anything Flutter draws is then
-  /// hidden behind it, so a message for the viewer belongs in [showMessage].
+  /// hidden behind it, so a message for the viewer belongs in [showMessage]
+  /// or [showNotice].
   bool get isPlayerOnScreen => isPlayerPresented && !_suspended;
 
   Future<void> sendRemoteNavigation(String command) =>

@@ -4,6 +4,7 @@ import 'package:moonfin/booplayer/one_language.dart';
 import 'package:moonfin/l10n/app_localizations.dart';
 import 'package:moonfin/ui/widgets/amber/amber_notice.dart';
 import 'package:moonfin/ui/widgets/progress_snack_bar.dart';
+import 'package:moonfin/util/platform_detection.dart';
 import 'package:moonfin/util/remote_subtitle_labels.dart';
 import 'package:server_core/server_core.dart' show AppScope;
 
@@ -79,6 +80,30 @@ void main() {
       await tester.pump(const Duration(seconds: 1));
       expect(find.text('تمت المزامنة'), findsNothing);
       await tester.pumpAndSettle();
+    });
+
+    testWidgets('a television has the same line, larger', (tester) async {
+      PlatformDetection.setTvMode(true);
+      addTearDown(() => PlatformDetection.setTvMode(false));
+      await pump(tester);
+      tester.view.physicalSize = const Size(1150, 647);
+      await tester.pump();
+      for (final count in ['10%', '50%', '90%']) {
+        expect(AmberNotice.show('مزامنة $count', busy: true), isTrue);
+        await tester.pump(const Duration(milliseconds: 300));
+      }
+      expect(find.textContaining('مزامنة'), findsOneWidget);
+      expect(find.byType(SnackBar), findsNothing);
+      final said = tester.widget<RichText>(
+        find.descendant(
+          of: find.text('مزامنة 90%'),
+          matching: find.byType(RichText),
+        ),
+      );
+      expect(said.text.style?.fontSize, 19);
+      AmberNotice.hide();
+      await tester.pump(const Duration(seconds: 1));
+      expect(find.textContaining('مزامنة'), findsNothing);
     });
 
     testWidgets("work that ends leaves the server's own news up", (

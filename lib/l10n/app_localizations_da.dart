@@ -21303,4 +21303,8 @@ class AppLocalizationsDa extends AppLocalizations {
   @override
   String get playbackVideoRefused =>
       'This device can\'t play this video\'s format, and the server couldn\'t prepare a version that suits it.';
+
+  @override
+  String get subtitleOnItsWay =>
+      'Subtitle downloaded. It will show in a moment';
 }

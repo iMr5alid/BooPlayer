@@ -22667,5 +22667,9 @@
     "playbackVideoRefused": "لا يدعم هذا الجهاز صيغة هذا الفيديو، ولم يستطع السيرفر تجهيز نسخة تناسبه.",
     "@playbackVideoRefused": {
         "description": "Shown in place of the picture when neither the file nor a converted version can play"
+    },
+    "subtitleOnItsWay": "تم تنزيل الترجمة، وستظهر بعد لحظات",
+    "@subtitleOnItsWay": {
+        "description": "Shown when a subtitle was downloaded but the server has yet to list it"
     }
 }

@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -80,13 +81,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get email => 'Электрондық пошта';
 
   @override
-  String get quickConnectInstruction => 'Бұл кодты серверіңіздің веб-бақылау тақтасына енгізіңіз:';
+  String get quickConnectInstruction =>
+      'Бұл кодты серверіңіздің веб-бақылау тақтасына енгізіңіз:';
 
   @override
-  String get quickConnectScanHint => 'Немесе серверіңізге кірген телефонмен осыны сканерлеңіз';
+  String get quickConnectScanHint =>
+      'Немесе серверіңізге кірген телефонмен осыны сканерлеңіз';
 
   @override
-  String get quickConnectTapOrScanHint => 'Браузерде растау үшін түртіңіз немесе мұны басқа құрылғымен сканерлеңіз';
+  String get quickConnectTapOrScanHint =>
+      'Браузерде растау үшін түртіңіз немесе мұны басқа құрылғымен сканерлеңіз';
 
   @override
   String get timesUpTitle => 'Уақыт аяқталды';
@@ -138,7 +142,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get loginFailed => 'Логин кірмеді';
 
   @override
-  String get loginForbidden => 'Бұл аккаунтпен қазір кіру мүмкін емес. Рұқсат етілген уақыттан тыс, құлыпталған немесе өшірілген болуы мүмкін. Кейінірек қайталап көріңіз немесе әкімшіге хабарласыңыз.';
+  String get loginForbidden =>
+      'Бұл аккаунтпен қазір кіру мүмкін емес. Рұқсат етілген уақыттан тыс, құлыпталған немесе өшірілген болуы мүмкін. Кейінірек қайталап көріңіз немесе әкімшіге хабарласыңыз.';
 
   @override
   String quickConnectUnavailable(String detail) {
@@ -201,7 +206,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get avatarPickerTitle => 'Аватар таңдау';
 
   @override
-  String get avatarPickerSubtitle => 'Бұл осы сервердегі профиль суретіңіз болады.';
+  String get avatarPickerSubtitle =>
+      'Бұл осы сервердегі профиль суретіңіз болады.';
 
   @override
   String get avatarPickerPeople => 'Адамдар';
@@ -289,7 +295,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get secureStorageUnavailable => 'Қауіпсіз жад қолжетімсіз';
 
   @override
-  String get secureStorageUnavailableMessage => 'BooPlayer жүйе кілттеріне қол жеткізе алмады. Жүйеге кіруді жалғастыруға болады, бірақ кілт сақинасының құлпы ашылғанша қауіпсіз таңбалауыш қоймасы қолжетімсіз болуы мүмкін.';
+  String get secureStorageUnavailableMessage =>
+      'BooPlayer жүйе кілттеріне қол жеткізе алмады. Жүйеге кіруді жалғастыруға болады, бірақ кілт сақинасының құлпы ашылғанша қауіпсіз таңбалауыш қоймасы қолжетімсіз болуы мүмкін.';
 
   @override
   String get ok => 'Жарайды';
@@ -301,7 +308,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get detailScreenStyle => 'Мәліметтер экранының стилі';
 
   @override
-  String get detailScreenStyleSubtitle => '«Классикалық» — BooPlayer бағдарламасының бастапқы, ортаға тураланған қалыбы. «Заманауи» — бейімделгіш кинематографиялық қалып.';
+  String get detailScreenStyleSubtitle =>
+      '«Классикалық» — BooPlayer бағдарламасының бастапқы, ортаға тураланған қалыбы. «Заманауи» — бейімделгіш кинематографиялық қалып.';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -321,7 +329,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get spotlightMoreActions => 'Қосымша әрекеттер';
 
   @override
-  String get spotlightCastCrewStudios => 'Актерлер құрамы, түсіру тобы және студиялар';
+  String get spotlightCastCrewStudios =>
+      'Актерлер құрамы, түсіру тобы және студиялар';
 
   @override
   String get spotlightChaptersExtras => 'Тараулар мен қосымша материалдар';
@@ -330,7 +339,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get spotlightFileDetails => 'Файл мәліметтері';
 
   @override
-  String get spotlightSimilarRecommendations => 'Ұқсас туындылар және ұсыныстар';
+  String get spotlightSimilarRecommendations =>
+      'Ұқсас туындылар және ұсыныстар';
 
   @override
   String get spotlightSeasonsEpisodes => 'Маусымдар мен бөлімдер';
@@ -557,25 +567,29 @@ class AppLocalizationsKk extends AppLocalizations {
   String get expandedTabs => 'Жайылған қойындылар';
 
   @override
-  String get expandedTabsSubtitle => 'Қойындыларды шолу кезінде олардың мазмұнын автоматты түрде көрсету. Әр қойындыны қолмен ашып-жабу үшін өшіріңіз.';
+  String get expandedTabsSubtitle =>
+      'Қойындыларды шолу кезінде олардың мазмұнын автоматты түрде көрсету. Әр қойындыны қолмен ашып-жабу үшін өшіріңіз.';
 
   @override
   String get showTechnicalDetails => 'Техникалық мәліметтер көрсетілсін бе?';
 
   @override
-  String get showTechnicalDetailsSubtitle => 'Баннер түйіндемесінде кодек, ажыратымдылық және ағын туралы мәліметтерді көрсету';
+  String get showTechnicalDetailsSubtitle =>
+      'Баннер түйіндемесінде кодек, ажыратымдылық және ағын туралы мәліметтерді көрсету';
 
   @override
   String get detailShowFullDate => 'Толық күнді көрсету';
 
   @override
-  String get detailShowFullDateSubtitle => 'Мәліметтер беттерінде тек жылдың орнына толық шығу немесе эфир күнін көрсету';
+  String get detailShowFullDateSubtitle =>
+      'Мәліметтер беттерінде тек жылдың орнына толық шығу немесе эфир күнін көрсету';
 
   @override
   String get recommendationSystem => 'Ұсыныс жүйесі';
 
   @override
-  String get recommendationSystemSubtitle => 'BooPlayer ұсынады жергілікті кітапхана алгоритмін немесе TMDb ұсынатын желілік ұқсастық метрикаларын пайдаланыңыз. Ескертпе: желілік ұсыныстар Seerr интеграциясын талап етеді.';
+  String get recommendationSystemSubtitle =>
+      'BooPlayer ұсынады жергілікті кітапхана алгоритмін немесе TMDb ұсынатын желілік ұқсастық метрикаларын пайдаланыңыз. Ескертпе: желілік ұсыныстар Seerr интеграциясын талап етеді.';
 
   @override
   String get recommendationSystemMoonfin => 'BooPlayer ұсынады';
@@ -590,16 +604,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get recommendationSystemHybrid => 'Гибридті';
 
   @override
-  String get recommendationsApplyParentalRatingCap => 'Жас шектеуі бойынша шек қойылсын ба?';
+  String get recommendationsApplyParentalRatingCap =>
+      'Жас шектеуі бойынша шек қойылсын ба?';
 
   @override
-  String get recommendationsApplyParentalRatingCapSubtitle => 'BooPlayer ұсынады тізіміндегі ұсыныстарды таңдалған медиафайлдың жас шектеуі бойынша шектеу';
+  String get recommendationsApplyParentalRatingCapSubtitle =>
+      'BooPlayer ұсынады тізіміндегі ұсыныстарды таңдалған медиафайлдың жас шектеуі бойынша шектеу';
 
   @override
   String get interfaceStyle => 'Интерфейс стилі';
 
   @override
-  String get interfaceStyleSubtitle => '«Автоматты» құрылғыңызға сәйкес келеді. Белгілі бір көріністі мәжбүрлеп орнату үшін Apple немесе Material таңдаңыз.';
+  String get interfaceStyleSubtitle =>
+      '«Автоматты» құрылғыңызға сәйкес келеді. Белгілі бір көріністі мәжбүрлеп орнату үшін Apple немесе Material таңдаңыз.';
 
   @override
   String get appIcon => 'Қолданба белгішесі';
@@ -641,7 +658,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get appIconStarlight => 'Жұлдыз сәулесі';
 
   @override
-  String get appIconAndroidCloses => 'Белгішесін өзгерту үшін BooPlayer жабылады. Оны жаңа белгішеден қайта ашыңыз.';
+  String get appIconAndroidCloses =>
+      'Белгішесін өзгерту үшін BooPlayer жабылады. Оны жаңа белгішеден қайта ашыңыз.';
 
   @override
   String get interfaceStyleAutomatic => 'Автоматты';
@@ -656,7 +674,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get interfaceLayout => 'Интерфейс макеті';
 
   @override
-  String get interfaceLayoutSubtitle => 'Құрылғы түрі қате анықталса, макетті қолмен таңдаңыз. Өзгерістер күшіне енуі үшін BooPlayer қолданбасын қайта іске қосыңыз.';
+  String get interfaceLayoutSubtitle =>
+      'Құрылғы түрі қате анықталса, макетті қолмен таңдаңыз. Өзгерістер күшіне енуі үшін BooPlayer қолданбасын қайта іске қосыңыз.';
 
   @override
   String get interfaceLayoutAutomatic => 'Автоматты';
@@ -677,7 +696,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get oledMode => 'OLED режимі';
 
   @override
-  String get oledModeSubtitle => 'Қара түсті тереңдетіп, суреттерді қанықтырады. OLED экрандарына өте қолайлы.';
+  String get oledModeSubtitle =>
+      'Қара түсті тереңдетіп, суреттерді қанықтырады. OLED экрандарына өте қолайлы.';
 
   @override
   String get oledModeSubtle => 'Жеңіл';
@@ -686,7 +706,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get oledModeVivid => 'Қанық';
 
   @override
-  String get glassQualitySubtitle => '«Авто» осы құрылғыға ең қолайлы шыны әсерін таңдайды. «Толық» нақты бұлдырлатуды қосады, «Азайтылған» GPU қуатын үнемдейтін жеңіл шыныны пайдаланады.';
+  String get glassQualitySubtitle =>
+      '«Авто» осы құрылғыға ең қолайлы шыны әсерін таңдайды. «Толық» нақты бұлдырлатуды қосады, «Азайтылған» GPU қуатын үнемдейтін жеңіл шыныны пайдаланады.';
 
   @override
   String get glassQualityAuto => 'Авто';
@@ -701,7 +722,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get performanceMode => 'Өнімділік';
 
   @override
-  String get performanceModeSubtitle => 'Авто режимі құрылғыны бағалап, жады аз құрылғыларда ресурстарды үнемдейді: жадта азырақ сурет сақтайды және трейлерлерді статикалық сурет ретінде көрсетеді. Толық әсері келесі іске қосқанда көрінеді.';
+  String get performanceModeSubtitle =>
+      'Авто режимі құрылғыны бағалап, жады аз құрылғыларда ресурстарды үнемдейді: жадта азырақ сурет сақтайды және трейлерлерді статикалық сурет ретінде көрсетеді. Толық әсері келесі іске қосқанда көрінеді.';
 
   @override
   String get performanceModeAuto => 'Авто';
@@ -716,7 +738,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get rendererMode => 'Рендерер';
 
   @override
-  String get rendererModeSubtitle => 'Авто режимі графикасы Impeller рендерерін бірқалыпты өңдейтін құрылғыларда соны, ал қалғандарында Skia рендерерін қолданады. Анимация немесе бейне дұрыс көрсетілмесе, Skia рендерерін таңдаңыз. Өзгеріс келесі іске қосқанда күшіне енеді.';
+  String get rendererModeSubtitle =>
+      'Авто режимі графикасы Impeller рендерерін бірқалыпты өңдейтін құрылғыларда соны, ал қалғандарында Skia рендерерін қолданады. Анимация немесе бейне дұрыс көрсетілмесе, Skia рендерерін таңдаңыз. Өзгеріс келесі іске қосқанда күшіне енеді.';
 
   @override
   String get rendererModeAuto => 'Авто';
@@ -725,22 +748,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get rendererModeSkia => 'Skia';
 
   @override
-  String get trailerPreviewHeldBack => 'Бұл құрылғыда өнімділік «Төмендетілген» күйіне қойылғандықтан өшірулі';
+  String get trailerPreviewHeldBack =>
+      'Бұл құрылғыда өнімділік «Төмендетілген» күйіне қойылғандықтан өшірулі';
 
   @override
-  String get settingsAppearanceThemeSubtitle => 'Қолданбаны қайта іске қоспай, BooPlayer және Neon Pulse арасында ауысыңыз';
+  String get settingsAppearanceThemeSubtitle =>
+      'Қолданбаны қайта іске қоспай, BooPlayer және Neon Pulse арасында ауысыңыз';
 
   @override
   String get customThemeTitle => 'Жеке тақырып';
 
   @override
-  String get customThemeSubtitle => 'Жеке тақырыптар Moonfin бойынша визуалды элементтерді өзгертеді. Өз стиліңізге сай нұсқаны таңдаңыз.';
+  String get customThemeSubtitle =>
+      'Жеке тақырыптар Moonfin бойынша визуалды элементтерді өзгертеді. Өз стиліңізге сай нұсқаны таңдаңыз.';
 
   @override
   String get keyboardStyle => 'Пернетақта стилі';
 
   @override
-  String get keyboardStyleDescription => '«Жүйелік» теледидарыңыздың өз пернетақтасын пайдаланады. «Классикалық» — бастапқы Moonfin пернетақтасы. «Шыны» — пернелері үлкенірек күңгірт мөлдір панель. «Бекітілген» экранның төменгі бөлігін алып, тергеніңізді пернелердің үстінен көрсетеді.';
+  String get keyboardStyleDescription =>
+      '«Жүйелік» теледидарыңыздың өз пернетақтасын пайдаланады. «Классикалық» — бастапқы Moonfin пернетақтасы. «Шыны» — пернелері үлкенірек күңгірт мөлдір панель. «Бекітілген» экранның төменгі бөлігін алып, тергеніңізді пернелердің үстінен көрсетеді.';
 
   @override
   String get keyboardStyleNative => 'Жүйелік';
@@ -770,7 +797,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get gamepadNavigation => 'Геймпадпен шарлау';
 
   @override
-  String get gamepadNavigationDescription => 'Қосылған ойын контроллерімен фокусты жылжытып, элементтерді таңдауға мүмкіндік береді';
+  String get gamepadNavigationDescription =>
+      'Қосылған ойын контроллерімен фокусты жылжытып, элементтерді таңдауға мүмкіндік береді';
 
   @override
   String get themeMoonfin => 'Moonfin';
@@ -782,22 +810,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get themeNeonPulse => 'Неон импульсі';
 
   @override
-  String get themeNeonPulseSubtitle => 'Күлгін түсті жарқыл, көгілдір мәтін және күшті хром контрастымен Synthwave стилі';
+  String get themeNeonPulseSubtitle =>
+      'Күлгін түсті жарқыл, көгілдір мәтін және күшті хром контрастымен Synthwave стилі';
 
   @override
   String get themeGlass => 'Шыны';
 
   @override
-  String get themeGlassSubtitle => 'Сұйық шыны стилі: жылжымалы градиент фоны, күңгірт беттер және Apple көк екпіні';
+  String get themeGlassSubtitle =>
+      'Сұйық шыны стилі: жылжымалы градиент фоны, күңгірт беттер және Apple көк екпіні';
 
   @override
   String get theme8BitHero => '8-биттік батыр';
 
   @override
-  String get theme8BitHeroSubtitle => 'Ретро пиксель-арт стилі: ірі палитра, блокты жиектер, қатты көлеңкелер және пиксельдік қаріп';
+  String get theme8BitHeroSubtitle =>
+      'Ретро пиксель-арт стилі: ірі палитра, блокты жиектер, қатты көлеңкелер және пиксельдік қаріп';
 
   @override
-  String get embyConnectSignInSubtitle => 'Emby Connect есептік жазбасымен кіріңіз';
+  String get embyConnectSignInSubtitle =>
+      'Emby Connect есептік жазбасымен кіріңіз';
 
   @override
   String get emailOrUsername => 'Электрондық пошта немесе пайдаланушы аты';
@@ -809,25 +841,31 @@ class AppLocalizationsKk extends AppLocalizations {
   String get tryAgain => 'Қайтадан байқап көріңіз';
 
   @override
-  String get noLinkedServers => 'Осы Emby Connect тіркелгісімен байланыстырылған серверлер жоқ';
+  String get noLinkedServers =>
+      'Осы Emby Connect тіркелгісімен байланыстырылған серверлер жоқ';
 
   @override
-  String get invalidEmbyConnectCredentials => 'Жарамсыз Emby Connect тіркелгі деректері';
+  String get invalidEmbyConnectCredentials =>
+      'Жарамсыз Emby Connect тіркелгі деректері';
 
   @override
-  String get invalidEmbyConnectLogin => 'Жарамсыз Emby Connect пайдаланушы аты немесе құпия сөз';
+  String get invalidEmbyConnectLogin =>
+      'Жарамсыз Emby Connect пайдаланушы аты немесе құпия сөз';
 
   @override
-  String get embyConnectExchangeNotSupported => 'Сервер Emby Connect алмасуын қолдамайды';
+  String get embyConnectExchangeNotSupported =>
+      'Сервер Emby Connect алмасуын қолдамайды';
 
   @override
-  String get embyConnectNetworkError => 'Emby Connect немесе таңдалған сервермен байланысу кезінде желі қатесі';
+  String get embyConnectNetworkError =>
+      'Emby Connect немесе таңдалған сервермен байланысу кезінде желі қатесі';
 
   @override
   String get signInWithPlex => 'Plex арқылы кіру';
 
   @override
-  String get plexLinkInstructions => 'Кез келген құрылғыда plex.tv/link сайтына кіріп, осы кодты енгізіңіз';
+  String get plexLinkInstructions =>
+      'Кез келген құрылғыда plex.tv/link сайтына кіріп, осы кодты енгізіңіз';
 
   @override
   String get plexOpenLink => 'plex.tv/link бетін ашу';
@@ -854,7 +892,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get noReachableAddress => 'Қолжетімді мекенжай көрсетілмеген';
 
   @override
-  String get invalidServerExchangeResponse => 'Сервер алмасудың соңғы нүктесінен жарамсыз жауап';
+  String get invalidServerExchangeResponse =>
+      'Сервер алмасудың соңғы нүктесінен жарамсыз жауап';
 
   @override
   String unableToConnectTo(String target) {
@@ -922,16 +961,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get gameSavingBeforeExit => 'Сақталуда…';
 
   @override
-  String get gameSaveFailedStillPlaying => 'Күйді сақтау мүмкін болмады. Ойын жалғасуда.';
+  String get gameSaveFailedStillPlaying =>
+      'Күйді сақтау мүмкін болмады. Ойын жалғасуда.';
 
   @override
-  String get gamePlaybackUnsupported => 'Ойындар бұл құрылғыда әзірге қолдау таппайды.';
+  String get gamePlaybackUnsupported =>
+      'Ойындар бұл құрылғыда әзірге қолдау таппайды.';
 
   @override
   String get noHomeRowsLoaded => 'Ешбір негізгі жолдарды жүктеу мүмкін болмады';
 
   @override
-  String get noHomeRowsHint => 'Белсенді үй бөлімдерін жаңартып немесе азайтып көріңіз.';
+  String get noHomeRowsHint =>
+      'Белсенді үй бөлімдерін жаңартып немесе азайтып көріңіз.';
 
   @override
   String get retryHomeRows => 'Басты жолдарды қайталап көріңіз';
@@ -961,19 +1003,22 @@ class AppLocalizationsKk extends AppLocalizations {
   String get genres => 'Жанрлар';
 
   @override
-  String get collectionPlaceholder => 'Жинақ элементтері осы жерде пайда болады';
+  String get collectionPlaceholder =>
+      'Жинақ элементтері осы жерде пайда болады';
 
   @override
   String get browseByLetter => 'Хат бойынша шолу';
 
   @override
-  String get alphabeticalBrowsePlaceholder => 'Мұнда алфавиттік шолу пайда болады';
+  String get alphabeticalBrowsePlaceholder =>
+      'Мұнда алфавиттік шолу пайда болады';
 
   @override
   String get suggestions => 'Ұсыныстар';
 
   @override
-  String get suggestionsPlaceholder => 'Ұсынылған элементтер осы жерде пайда болады';
+  String get suggestionsPlaceholder =>
+      'Ұсынылған элементтер осы жерде пайда болады';
 
   @override
   String get failedToLoadLibraries => 'Кітапханалар жүктелмеді';
@@ -1098,7 +1143,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get bookmarks => 'Бетбелгілер';
 
   @override
-  String get noSavedBookmarks => 'Бұл тақырып үшін әлі сақталған бетбелгілер жоқ.';
+  String get noSavedBookmarks =>
+      'Бұл тақырып үшін әлі сақталған бетбелгілер жоқ.';
 
   @override
   String get openBook => 'Ашық кітап';
@@ -1191,25 +1237,30 @@ class AppLocalizationsKk extends AppLocalizations {
   String get pickUpAgain => 'Қайтадан алыңыз';
 
   @override
-  String get bookHighlightsDescription => 'Маңызды жерлері, таңдаулылары немесе оқылу барысы бар кітаптарыңыз.';
+  String get bookHighlightsDescription =>
+      'Маңызды жерлері, таңдаулылары немесе оқылу барысы бар кітаптарыңыз.';
 
   @override
   String get handPickedFromLibrary => 'Кітапханаңыздан таңдалған.';
 
   @override
-  String get handPickedFromListeningQueue => 'Тыңдау кезегінен қолмен таңдалды.';
+  String get handPickedFromListeningQueue =>
+      'Тыңдау кезегінен қолмен таңдалды.';
 
   @override
-  String get booksWithHighlights => 'Маңызды жерлері, таңдаулылары немесе оқылу барысы бар кітаптар.';
+  String get booksWithHighlights =>
+      'Маңызды жерлері, таңдаулылары немесе оқылу барысы бар кітаптар.';
 
   @override
   String get jumpBackNarration => 'Орныңызды іздемей, әңгімеге қайта оралыңыз.';
 
   @override
-  String get unreadBooksReady => 'Оқылмаған кітаптар келесі тыныш сағатқа дайын.';
+  String get unreadBooksReady =>
+      'Оқылмаған кітаптар келесі тыныш сағатқа дайын.';
 
   @override
-  String get quickAccessFavorites => 'Қайта оралатын кітаптарға жылдам қол жеткізу.';
+  String get quickAccessFavorites =>
+      'Қайта оралатын кітаптарға жылдам қол жеткізу.';
 
   @override
   String get searchAudiobooks => 'Аудиокітаптарды іздеу';
@@ -1221,7 +1272,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get pickUpStory => 'Әңгімені тоқтаған жерден жалғастырыңыз';
 
   @override
-  String get savedPlacesChapters => 'Сақталған орындарыңыз бен аяқталмаған тарауларыңыз';
+  String get savedPlacesChapters =>
+      'Сақталған орындарыңыз бен аяқталмаған тарауларыңыз';
 
   @override
   String authorsCount(int count) {
@@ -1277,7 +1329,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get noBookmarkedItems => 'Әлі бетбелгі қойылған элементтер жоқ';
 
   @override
-  String get nothingMatchesSection => 'Бұл бөлімге әлі ештеңе сәйкес келмейді. Басқа қойындыны қолданып көріңіз немесе кітапхана синхрондауы аяқталғаннан кейін қайта оралыңыз.';
+  String get nothingMatchesSection =>
+      'Бұл бөлімге әлі ештеңе сәйкес келмейді. Басқа қойындыны қолданып көріңіз немесе кітапхана синхрондауы аяқталғаннан кейін қайта оралыңыз.';
 
   @override
   String get audiobooks => 'Аудиокітаптар';
@@ -1356,7 +1409,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get noBooksFound => 'Бұл авторға арналған кітаптар табылмады.';
 
   @override
-  String get noBooksFoundDescription => 'Бұл кітапханада әлі кітаптар, аудиокітаптар немесе комикстер жоқ.';
+  String get noBooksFoundDescription =>
+      'Бұл кітапханада әлі кітаптар, аудиокітаптар немесе комикстер жоқ.';
 
   @override
   String bookPercentRead(int percent) {
@@ -1387,7 +1441,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get overview => 'Шолу';
 
   @override
-  String get noLibrivoxDescription => 'Бұл тақырып үшін LibriVox әлі сипаттама бермеген.';
+  String get noLibrivoxDescription =>
+      'Бұл тақырып үшін LibriVox әлі сипаттама бермеген.';
 
   @override
   String get readers => 'Оқырмандар';
@@ -1418,7 +1473,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get noOpenLibraryOverview => 'Бұл тақырып үшін Open Library шолу әлі жоқ.';
+  String get noOpenLibraryOverview =>
+      'Бұл тақырып үшін Open Library шолу әлі жоқ.';
 
   @override
   String get subjects => 'Тақырыптар';
@@ -1432,7 +1488,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get couldNotLoadSubject => 'Бұл тақырыпты дәл қазір жүктеу мүмкін емес.';
+  String get couldNotLoadSubject =>
+      'Бұл тақырыпты дәл қазір жүктеу мүмкін емес.';
 
   @override
   String get audiobookDetails => 'Аудиокітап туралы мәліметтер';
@@ -1531,7 +1588,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get noBiographyAvailable => 'Бұл автордың өмірбаяны жоқ.';
 
   @override
-  String get unableToLoadAuthorDetails => 'Дәл қазір автор туралы мәліметтерді жүктеу мүмкін емес.';
+  String get unableToLoadAuthorDetails =>
+      'Дәл қазір автор туралы мәліметтерді жүктеу мүмкін емес.';
 
   @override
   String published(int year) {
@@ -1713,7 +1771,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get deletePlaylist => 'Ойнату тізімін жою';
 
   @override
-  String get deletePlaylistMessage => 'Бұл ойнату тізімін серверден жою керек пе?';
+  String get deletePlaylistMessage =>
+      'Бұл ойнату тізімін серверден жою керек пе?';
 
   @override
   String get deleteItemMessage => 'Бұл элементті серверден жою керек пе?';
@@ -1747,7 +1806,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get downloadedTracksDeleted => 'Жүктеп алынған тректер жойылды';
 
   @override
-  String get downloadedTracksDeleteFailed => 'Кейбір жүктеп алынған тректерді жою мүмкін болмады';
+  String get downloadedTracksDeleteFailed =>
+      'Кейбір жүктеп алынған тректерді жою мүмкін болмады';
 
   @override
   String get noTracksLoaded => 'Жүктелген тректер жоқ';
@@ -1794,7 +1854,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get downloadSubtitlesLabel => 'Субтитрлерді жүктеп алу...';
 
   @override
-  String get searchOpenSubtitlesPlugin => 'OpenSubtitles плагинін пайдаланып іздеңіз';
+  String get searchOpenSubtitlesPlugin =>
+      'OpenSubtitles плагинін пайдаланып іздеңіз';
 
   @override
   String get downloadSubtitles => 'Субтитрлерді жүктеп алыңыз';
@@ -1817,7 +1878,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get subtitleDownloadedPending => 'Субтитр жүктеп алынды. Jellyfin элементті жаңартқанда пайда болуына біраз уақыт кетуі мүмкін.';
+  String get subtitleDownloadedPending =>
+      'Субтитр жүктеп алынды. Jellyfin элементті жаңартқанда пайда болуына біраз уақыт кетуі мүмкін.';
 
   @override
   String noRemoteSubtitlesFound(String language) {
@@ -1884,7 +1946,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get downloadScopeLoading => 'Элементтер жүктелуде...';
 
   @override
-  String get downloadScopeLoadFailed => 'Жүктеп алынатын элементтерді алу мүмкін болмады';
+  String get downloadScopeLoadFailed =>
+      'Жүктеп алынатын элементтерді алу мүмкін болмады';
 
   @override
   String downloadEstimateTotal(String size) {
@@ -2126,7 +2189,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get deleteSeasonFiles => 'осы маусымдағы барлық жүктеп алынған эпизодтар';
+  String get deleteSeasonFiles =>
+      'осы маусымдағы барлық жүктеп алынған эпизодтар';
 
   @override
   String get stillWatching => 'Әлі қарайсыз ба?';
@@ -2135,7 +2199,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get unableToLoadTrailerStream => 'Трейлер ағынын жүктеу мүмкін емес.';
 
   @override
-  String get trailerTimedOut => 'Жүктеу кезінде трейлердің күту уақыты аяқталды.';
+  String get trailerTimedOut =>
+      'Жүктеу кезінде трейлердің күту уақыты аяқталды.';
 
   @override
   String get playbackFailedForTrailer => 'Бұл трейлер ойнатылмады.';
@@ -2146,7 +2211,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get castingUnavailableOffline => 'Офлайн ойнату кезінде трансляциялау мүмкін емес.';
+  String get castingUnavailableOffline =>
+      'Офлайн ойнату кезінде трансляциялау мүмкін емес.';
 
   @override
   String castActionFailed(String label, String error) {
@@ -2297,10 +2363,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get keyboardShortcutsTitle => 'Пернетақта тіркесімдері';
 
   @override
-  String get keyboardShortcutsSubtitle => 'Қолданба, бейнеойнатқыш және оқу құралына арналған пернелер';
+  String get keyboardShortcutsSubtitle =>
+      'Қолданба, бейнеойнатқыш және оқу құралына арналған пернелер';
 
   @override
-  String get keyboardShortcutsPlayerHint => 'Ойнатқыштан шықпай-ақ осы тізімді көру үшін бейне ойнап тұрғанда ? немесе F1 пернесін басыңыз.';
+  String get keyboardShortcutsPlayerHint =>
+      'Ойнатқыштан шықпай-ақ осы тізімді көру үшін бейне ойнап тұрғанда ? немесе F1 пернесін басыңыз.';
 
   @override
   String get keyboardShortcutsSectionApp => 'Барлық жерде';
@@ -2312,13 +2380,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get keyboardShortcutsSectionPlayer => 'Бейнеойнатқыш';
 
   @override
-  String get keyboardShortcutsSectionPlayerScope => 'Бейне ашық тұрғанда, ойнап немесе кідіртілген кезде';
+  String get keyboardShortcutsSectionPlayerScope =>
+      'Бейне ашық тұрғанда, ойнап немесе кідіртілген кезде';
 
   @override
   String get keyboardShortcutsSectionReader => 'Кітап пен комикс оқу құралы';
 
   @override
-  String get keyboardShortcutsSectionReaderScope => 'Кітап немесе комикс оқып отырғанда';
+  String get keyboardShortcutsSectionReaderScope =>
+      'Кітап немесе комикс оқып отырғанда';
 
   @override
   String get keyNameArrowKeys => 'Көрсеткі пернелер';
@@ -2381,13 +2451,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get shortcutPlayPause => 'Ойнату немесе кідірту';
 
   @override
-  String get shortcutShowControlsOrPlayPause => 'Басқару элементтерін көрсету, ал көрініп тұрса — ойнату/кідірту';
+  String get shortcutShowControlsOrPlayPause =>
+      'Басқару элементтерін көрсету, ал көрініп тұрса — ойнату/кідірту';
 
   @override
-  String get shortcutSeekBack => 'Артқа өткізу (қадамды үлкейту үшін басып тұрыңыз)';
+  String get shortcutSeekBack =>
+      'Артқа өткізу (қадамды үлкейту үшін басып тұрыңыз)';
 
   @override
-  String get shortcutSeekForward => 'Алға өткізу (қадамды үлкейту үшін басып тұрыңыз)';
+  String get shortcutSeekForward =>
+      'Алға өткізу (қадамды үлкейту үшін басып тұрыңыз)';
 
   @override
   String get shortcutVolumeUp => 'Дыбысты көбейту';
@@ -2417,7 +2490,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get shortcutRecropBlackBars => 'Қара жолақтарды қайта қию';
 
   @override
-  String get shortcutLeaveFullscreenOrStop => 'Толық экраннан шығу, ал толық экранда болмаса — тоқтату';
+  String get shortcutLeaveFullscreenOrStop =>
+      'Толық экраннан шығу, ал толық экранда болмаса — тоқтату';
 
   @override
   String get shortcutHideControls => 'Басқару элементтерін жасыру';
@@ -2432,7 +2506,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get shortcutPreviousItem => 'Алдыңғы элемент';
 
   @override
-  String get shortcutSkipSegment => 'Көрсетілгенде кіріспені немесе титрді өткізіп жіберу';
+  String get shortcutSkipSegment =>
+      'Көрсетілгенде кіріспені немесе титрді өткізіп жіберу';
 
   @override
   String get shortcutShowShortcuts => 'Осы тізімді көрсету';
@@ -2498,7 +2573,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get videoRenderer => 'Бейне көрсету тәсілі';
 
   @override
-  String get videoRendererDescription => 'Жүйелік терезе ең бірқалыпты қозғалысты қамтамасыз етеді және HDR сигналын дисплейге өзгеріссіз жібереді. Бейне дұрыс көрсетілмесе, басқа нұсқаны таңдап көріңіз.';
+  String get videoRendererDescription =>
+      'Жүйелік терезе ең бірқалыпты қозғалысты қамтамасыз етеді және HDR сигналын дисплейге өзгеріссіз жібереді. Бейне дұрыс көрсетілмесе, басқа нұсқаны таңдап көріңіз.';
 
   @override
   String get videoRendererNativeWindow => 'Жүйелік терезе (ұсынылады)';
@@ -2535,13 +2611,16 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get epubUnavailableOnPlatform => 'Қолданбада EPUB көрсету бұл платформада әлі қолжетімді емес.';
+  String get epubUnavailableOnPlatform =>
+      'Қолданбада EPUB көрсету бұл платформада әлі қолжетімді емес.';
 
   @override
-  String get bookReadingUnavailableTitle => 'Apple TV құрылғысында кітап оқу мүмкін емес';
+  String get bookReadingUnavailableTitle =>
+      'Apple TV құрылғысында кітап оқу мүмкін емес';
 
   @override
-  String get bookReadingUnavailableMessage => 'Оқу үшін оны телефонда, планшетте немесе компьютерде BooPlayer қолданбасында ашыңыз. Аудиокітаптар мұнда бұрынғыдай ойнатылады.';
+  String get bookReadingUnavailableMessage =>
+      'Оқу үшін оны телефонда, планшетте немесе компьютерде BooPlayer қолданбасында ашыңыз. Аудиокітаптар мұнда бұрынғыдай ойнатылады.';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -2549,10 +2628,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get embeddedRenderingUnavailable => 'Бұл платформада ендірілген құжатты көрсету мүмкін емес.';
+  String get embeddedRenderingUnavailable =>
+      'Бұл платформада ендірілген құжатты көрсету мүмкін емес.';
 
   @override
-  String get couldNotOpenExternalViewer => 'Сыртқы қарау құралын ашу мүмкін болмады.';
+  String get couldNotOpenExternalViewer =>
+      'Сыртқы қарау құралын ашу мүмкін болмады.';
 
   @override
   String failedToOpenInAppReader(String error) {
@@ -2570,7 +2651,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get noBookmarksYet => 'Әлі бетбелгілер жоқ.\nОрныңызды сақтау үшін оқу кезінде бетбелгі белгішесін түртіңіз.';
+  String get noBookmarksYet =>
+      'Әлі бетбелгілер жоқ.\nОрныңызды сақтау үшін оқу кезінде бетбелгі белгішесін түртіңіз.';
 
   @override
   String get noTableOfContentsAvailable => 'Мазмұны жоқ';
@@ -2655,7 +2737,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get themeSepia => 'Тақырыбы: Сепия';
 
   @override
-  String get invertColorsFixedLayout => 'Түстерді инверттеу (бекітілген орналасу)';
+  String get invertColorsFixedLayout =>
+      'Түстерді инверттеу (бекітілген орналасу)';
 
   @override
   String get invertColorsPdf => 'Түстерді өзгерту (PDF)';
@@ -2667,7 +2750,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get pdfDataNotAvailable => 'PDF деректері қолжетімді емес.';
 
   @override
-  String get readerFallbackModeActive => 'Оқырманның қалпына келтіру режимі белсенді';
+  String get readerFallbackModeActive =>
+      'Оқырманның қалпына келтіру режимі белсенді';
 
   @override
   String platformCannotHostDocumentEngine(String extension) {
@@ -2675,7 +2759,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get reloadReaderPlatformHint => 'Қолдау көрсетілетін платформа мақсатына (Android, iOS, macOS) ауысқаннан кейін Reload Reader бағдарламасын пайдаланыңыз.';
+  String get reloadReaderPlatformHint =>
+      'Қолдау көрсетілетін платформа мақсатына (Android, iOS, macOS) ауысқаннан кейін Reload Reader бағдарламасын пайдаланыңыз.';
 
   @override
   String get openExternally => 'Сырттай ашу';
@@ -2757,7 +2842,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get addedToFavoriteChannels => 'Таңдаулы арналарға қосылды';
 
   @override
-  String get failedToUpdateFavoriteChannel => 'Таңдаулы арнаны жаңарту мүмкін болмады';
+  String get failedToUpdateFavoriteChannel =>
+      'Таңдаулы арнаны жаңарту мүмкін болмады';
 
   @override
   String get unfavoriteChannel => 'Таңдаулы емес арна';
@@ -2774,10 +2860,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get noUpcomingSeriesRecording => 'Сериал жазбасы жоспарланған, бірақ телебағдарламада алдағы бөлімдер жоқ';
+  String get noUpcomingSeriesRecording =>
+      'Сериал жазбасы жоспарланған, бірақ телебағдарламада алдағы бөлімдер жоқ';
 
   @override
-  String get seriesRecordingSkipsShowing => 'Сериалды жазу ережесі бұл көрсетілімді өткізіп жібереді';
+  String get seriesRecordingSkipsShowing =>
+      'Сериалды жазу ережесі бұл көрсетілімді өткізіп жібереді';
 
   @override
   String get seriesRecordingEpisodesQuestion => 'Қай бөлімдер жазылсын?';
@@ -2786,19 +2874,22 @@ class AppLocalizationsKk extends AppLocalizations {
   String get seriesRecordingAllEpisodes => 'Барлық эпизодтар';
 
   @override
-  String get seriesRecordingAllEpisodesDescription => 'Қайталауларды қоса, барлық көрсетілімдер';
+  String get seriesRecordingAllEpisodesDescription =>
+      'Қайталауларды қоса, барлық көрсетілімдер';
 
   @override
   String get seriesRecordingNotRecordedEpisodes => 'Әлі жазылмаған бөлімдер';
 
   @override
-  String get seriesRecordingNotRecordedEpisodesDescription => 'Кітапханаңызда бар бөлімдерді өткізіп жіберіп, әр бөлімді бір рет қана жазады';
+  String get seriesRecordingNotRecordedEpisodesDescription =>
+      'Кітапханаңызда бар бөлімдерді өткізіп жіберіп, әр бөлімді бір рет қана жазады';
 
   @override
   String get seriesRecordingNewEpisodesOnly => 'Тек жаңа бөлімдер';
 
   @override
-  String get seriesRecordingNewEpisodesOnlyDescription => 'Тек алғашқы көрсетілімдер, қайталаусыз';
+  String get seriesRecordingNewEpisodesOnlyDescription =>
+      'Тек алғашқы көрсетілімдер, қайталаусыз';
 
   @override
   String get seriesRecordingSettings => 'Сериал баптаулары';
@@ -2807,7 +2898,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get seriesRecordingUpdated => 'Сериал жазбасы жаңартылды';
 
   @override
-  String get failedToUpdateSeriesRecording => 'Сериалды жазу ережесін жаңарту мүмкін болмады';
+  String get failedToUpdateSeriesRecording =>
+      'Сериалды жазу ережесін жаңарту мүмкін болмады';
 
   @override
   String get recordCurrentEpisode => 'Бұл бөлімді жазу';
@@ -2840,7 +2932,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get seriesRecordingCancelled => 'Сериал жазбасы тоқтатылды';
 
   @override
-  String get unableToCreateSeriesRecording => 'Сериалды жазу ережесін жасау мүмкін болмады';
+  String get unableToCreateSeriesRecording =>
+      'Сериалды жазу ережесін жасау мүмкін болмады';
 
   @override
   String get watch => 'Қарау';
@@ -2852,7 +2945,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get liveTvWatchFromStart => 'Басынан қарау';
 
   @override
-  String get liveTvRecordingFromStartPrompt => 'Бұл бағдарлама жазылуда, сондықтан оны басынан бастап қарауға болады.';
+  String get liveTvRecordingFromStartPrompt =>
+      'Бұл бағдарлама жазылуда, сондықтан оны басынан бастап қарауға болады.';
 
   @override
   String get close => 'Жабу';
@@ -2863,10 +2957,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get playbackStreamLost => 'Ойнату тоқтатылды және оны қалпына келтіру мүмкін болмады.';
+  String get playbackStreamLost =>
+      'Ойнату тоқтатылды және оны қалпына келтіру мүмкін болмады.';
 
   @override
-  String get playbackVideoUnsupported => 'Бұл құрылғы осы бейненің пішімін ойната алмайды. Сыртқы ойнатқышты пайдаланып көріңіз.';
+  String get playbackVideoUnsupported =>
+      'Бұл құрылғы осы бейненің пішімін ойната алмайды. Сыртқы ойнатқышты пайдаланып көріңіз.';
 
   @override
   String liveReconnecting(int attempt, int total) {
@@ -2932,7 +3028,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get cancelSeriesRecording => 'Сериялық жазудан бас тарту';
 
   @override
-  String get cancelSeriesRecordingQuestion => 'Сериялық жазудан бас тарту керек пе?';
+  String get cancelSeriesRecordingQuestion =>
+      'Сериялық жазудан бас тарту керек пе?';
 
   @override
   String stopRecordingName(String name) {
@@ -2940,7 +3037,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get failedToCancelSeriesRecording => 'Сериялық жазудан бас тарту мүмкін болмады';
+  String get failedToCancelSeriesRecording =>
+      'Сериялық жазудан бас тарту мүмкін болмады';
 
   @override
   String get searchThisLibrary => 'Осы кітапхананы іздеу...';
@@ -3143,7 +3241,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get savedMediaNoDownloads => 'Әзірге ештеңе сақталмаған';
 
   @override
-  String get savedMediaNoDownloadsDetail => 'Бастаған жүктеулеріңіз осында пайда болады және байланыссыз ойнатылады.';
+  String get savedMediaNoDownloadsDetail =>
+      'Бастаған жүктеулеріңіз осында пайда болады және байланыссыз ойнатылады.';
 
   @override
   String get savedMediaNoActiveDownloads => 'Қазір ештеңе жүктеліп жатқан жоқ';
@@ -3207,7 +3306,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get deleteAllDownloads => 'Барлық жүктеулерді жою';
 
   @override
-  String get deleteAllDownloadsWarning => 'Бұл барлық жүктелген медиа файлдарды жояды және оны қайтару мүмкін емес.';
+  String get deleteAllDownloadsWarning =>
+      'Бұл барлық жүктелген медиа файлдарды жояды және оны қайтару мүмкін емес.';
 
   @override
   String get deleteAll => 'Барлығын жою';
@@ -3244,7 +3344,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get authentication => 'Аутентификация';
 
   @override
-  String get autoLoginServerManagement => 'Автоматты түрде кіру, серверді басқару';
+  String get autoLoginServerManagement =>
+      'Автоматты түрде кіру, серверді басқару';
 
   @override
   String get pinCode => 'PIN коды';
@@ -3259,7 +3360,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get contentRatingRestrictions => 'Мазмұнды бағалауға шектеулер';
 
   @override
-  String get bitRateResolutionBehavior => 'Бит жылдамдығы, ажыратымдылық, мінез-құлық';
+  String get bitRateResolutionBehavior =>
+      'Бит жылдамдығы, ажыратымдылық, мінез-құлық';
 
   @override
   String get languageSizeAppearance => 'Тілі, көлемі, сыртқы түрі';
@@ -3289,7 +3391,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get administration => 'Әкімшілік';
 
   @override
-  String get serverSettingsUsersLibraries => 'Сервер параметрлері, пайдаланушылар, кітапханалар';
+  String get serverSettingsUsersLibraries =>
+      'Сервер параметрлері, пайдаланушылар, кітапханалар';
 
   @override
   String get customization => 'Баптау';
@@ -3304,7 +3407,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get pluginAndRequests => 'Плагин және сұраулар';
 
   @override
-  String get customizeAccountPlaybackInterface => 'Тіркелгіні, ойнатуды және интерфейс әрекетін теңшеңіз';
+  String get customizeAccountPlaybackInterface =>
+      'Тіркелгіні, ойнатуды және интерфейс әрекетін теңшеңіз';
 
   @override
   String optionsCount(int count) {
@@ -3327,7 +3431,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get showPosterLabels => 'Постер белгілері';
 
   @override
-  String get showPosterLabelsSubtitle => 'Постерлерде 4K немесе HDR сияқты белгілерді көрсету.';
+  String get showPosterLabelsSubtitle =>
+      'Постерлерде 4K немесе HDR сияқты белгілерді көрсету.';
 
   @override
   String get always => 'Әрқашан';
@@ -3348,22 +3453,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get focusExpansionAnimation => 'Фокусты кеңейту анимациясы';
 
   @override
-  String get desktopUiScale => 'Жұмыс үстелінің пайдаланушы интерфейсі масштабы';
+  String get desktopUiScale =>
+      'Жұмыс үстелінің пайдаланушы интерфейсі масштабы';
 
   @override
-  String get scaleFocusedCards => 'Фокусталған немесе жылжытылған карталар мен тақтайшаларды масштабтаңыз';
+  String get scaleFocusedCards =>
+      'Фокусталған немесе жылжытылған карталар мен тақтайшаларды масштабтаңыз';
 
   @override
   String get seriesThumbnails => 'Нобайлар сериясы';
 
   @override
-  String get seriesThumbnailsDescription => 'Тек эпизодтар: әр жол кескін түріне сәйкес келетін сериялық өнер туындысын пайдаланыңыз';
+  String get seriesThumbnailsDescription =>
+      'Тек эпизодтар: әр жол кескін түріне сәйкес келетін сериялық өнер туындысын пайдаланыңыз';
 
   @override
   String get homeRowInfoOverlay => 'Басты жол ақпаратының қабаттасуы';
 
   @override
-  String get showTitleMetadataOnHomeRows => 'Негізгі жолдарды шолу кезінде тақырып пен метадеректерді көрсету';
+  String get showTitleMetadataOnHomeRows =>
+      'Негізгі жолдарды шолу кезінде тақырып пен метадеректерді көрсету';
 
   @override
   String get clockDisplay => 'Сағат дисплейі';
@@ -3378,13 +3487,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get seasonalEffects => 'Маусымдық әсерлер';
 
   @override
-  String get seasonalEffectsDescription => 'Көрнекі әсерлер және маусымдық декорациялар';
+  String get seasonalEffectsDescription =>
+      'Көрнекі әсерлер және маусымдық декорациялар';
 
   @override
   String get loadingAnimation => 'Жүктелу анимациясы';
 
   @override
-  String get loadingAnimationDescription => 'Бүкіл BooPlayer қолданбасындағы жүктеу анимацияларын баптау';
+  String get loadingAnimationDescription =>
+      'Бүкіл BooPlayer қолданбасындағы жүктеу анимацияларын баптау';
 
   @override
   String get loadingAnimationConfiguration => 'Жүктелу анимациясын баптау';
@@ -3519,16 +3630,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get seasonalFollower => 'Фокус серігі';
 
   @override
-  String get seasonalFollowerDescription => 'Мерекелік белгі (мысалы, Хэллоуин планшеткасы) «Басты бет» бөлімінде таңдаған элементіңізге ілесіп отырады';
+  String get seasonalFollowerDescription =>
+      'Мерекелік белгі (мысалы, Хэллоуин планшеткасы) «Басты бет» бөлімінде таңдаған элементіңізге ілесіп отырады';
 
   @override
-  String get seasonalFollowerPointerDescription => 'Мерекелік белгі, мысалы, Хэллоуиннің планшеткасы, «Басты бет» бөлімінде тінтуір меңзегішін алмастырады';
+  String get seasonalFollowerPointerDescription =>
+      'Мерекелік белгі, мысалы, Хэллоуиннің планшеткасы, «Басты бет» бөлімінде тінтуір меңзегішін алмастырады';
 
   @override
   String get seasonalRow => 'Маусымдық жол';
 
   @override
-  String get seasonalRowDescription => 'Кітапханаңыздағы мерекелік фильмдер жолын, ал қолжетімді болғанда Seerr ұсыныстарын көрсету.';
+  String get seasonalRowDescription =>
+      'Кітапханаңыздағы мерекелік фильмдер жолын, ал қолжетімді болғанда Seerr ұсыныстарын көрсету.';
 
   @override
   String get seasonalRowSubtitle => 'Маусымдық';
@@ -3552,13 +3666,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get seasonalRowHolidays => 'Мерекелер';
 
   @override
-  String get seasonalRowHolidaysHint => 'Қатарын жасыру үшін мерекеден белгіні алып тастаңыз.';
+  String get seasonalRowHolidaysHint =>
+      'Қатарын жасыру үшін мерекеден белгіні алып тастаңыз.';
 
   @override
   String get seasonalRowAllYear => 'Жыл бойы көрсету';
 
   @override
-  String get seasonalRowAllYearDescription => 'Мереке қатарын мереке күндерінен тыс уақытта да көрсету — күн сайын белгіленген мерекелердің бірі ауысып шығады.';
+  String get seasonalRowAllYearDescription =>
+      'Мереке қатарын мереке күндерінен тыс уақытта да көрсету — күн сайын белгіленген мерекелердің бірі ауысып шығады.';
 
   @override
   String get holidayNewYear => 'Жаңа жыл';
@@ -3588,7 +3704,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get themeMusic => 'Тақырыптық музыка';
 
   @override
-  String get playThemeMusicOnDetailPages => 'Тақырыптық музыканы егжей-тегжейлі беттерде ойнатыңыз';
+  String get playThemeMusicOnDetailPages =>
+      'Тақырыптық музыканы егжей-тегжейлі беттерде ойнатыңыз';
 
   @override
   String get themeMusicVolume => 'Тақырыптық музыка көлемі';
@@ -3602,13 +3719,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get themeMusicOnHomeRows => 'Негізгі қатарлардағы тақырыптық музыка';
 
   @override
-  String get playWhenBrowsingHomeScreen => 'Негізгі экранды шолу кезінде ойнату';
+  String get playWhenBrowsingHomeScreen =>
+      'Негізгі экранды шолу кезінде ойнату';
 
   @override
   String get loopThemeMusic => 'Тақырыптық музыканы қайталау';
 
   @override
-  String get loopThemeMusicSubtitle => 'Тректі бір рет ойнатудың орнына циклмен қайталау';
+  String get loopThemeMusicSubtitle =>
+      'Тректі бір рет ойнатудың орнына циклмен қайталау';
 
   @override
   String get detailsBackgroundBlur => 'Мәліметтер Фонды бұлыңғырлау';
@@ -3637,7 +3756,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsScrollWheelAction => 'Тінтуір дөңгелегі';
 
   @override
-  String get settingsScrollWheelActionDescription => 'Ойнату кезінде бейне үстінде тінтуір дөңгелегін айналдыру не істейтінін таңдаңыз.';
+  String get settingsScrollWheelActionDescription =>
+      'Ойнату кезінде бейне үстінде тінтуір дөңгелегін айналдыру не істейтінін таңдаңыз.';
 
   @override
   String get scrollWheelActionOff => 'Өшірулі';
@@ -3661,7 +3781,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get cropBlackBars => 'Қара жолақтарды қию';
 
   @override
-  String get settingsCropBlackBarsDescription => 'Ойнату басталған соң бейнедегі қара жолақтарды анықтап, оларды қию және экранды толтыру. Қайта қиюды ойнатқыштың масштаб түймесінен орындаңыз.';
+  String get settingsCropBlackBarsDescription =>
+      'Ойнату басталған соң бейнедегі қара жолақтарды анықтап, оларды қию және экранды толтыру. Қайта қиюды ойнатқыштың масштаб түймесінен орындаңыз.';
 
   @override
   String get cropBlackBarsRecropInterval => 'Қайта қию аралығы';
@@ -3673,7 +3794,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get cropBlackBarsEverySecond => 'Әр секунд сайын';
 
   @override
-  String get settingsCropBlackBarsIntervalDescription => 'Ойнату барысында кескін арақатынасының өзгерістерін қадағалау.';
+  String get settingsCropBlackBarsIntervalDescription =>
+      'Ойнату барысында кескін арақатынасының өзгерістерін қадағалау.';
 
   @override
   String get playerRecroppingBlackBars => 'Қара жолақтар қайта қиылуда';
@@ -3685,7 +3807,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get playerNoBlackBarsFound => 'Қара жолақтар табылмады';
 
   @override
-  String get playerBlackBarsNotDetected => 'Қара жолақтар анықталмады. Жарығырақ көріністе қайта байқап көріңіз';
+  String get playerBlackBarsNotDetected =>
+      'Қара жолақтар анықталмады. Жарығырақ көріністе қайта байқап көріңіз';
 
   @override
   String get stretch => 'Созылу';
@@ -3712,7 +3835,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get trickPlay => 'Трик ойнау';
 
   @override
-  String get showPreviewThumbnailsWhenSeeking => 'Іздеу кезінде алдын ала қарау нобайларын көрсетіңіз';
+  String get showPreviewThumbnailsWhenSeeking =>
+      'Іздеу кезінде алдын ала қарау нобайларын көрсетіңіз';
 
   @override
   String get trickplayDisplayStyleSingle => 'Бір нобай';
@@ -3724,7 +3848,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get trickplayModeFull => 'Толық экран';
 
   @override
-  String get trickplaySettingsPreviewHint => 'Жылжытып алдын ала көру үшін жүгірткіні сүйреңіз';
+  String get trickplaySettingsPreviewHint =>
+      'Жылжытып алдын ала көру үшін жүгірткіні сүйреңіз';
 
   @override
   String get trickplayPreviewScale => 'Алдын ала көру өлшемі';
@@ -3736,49 +3861,57 @@ class AppLocalizationsKk extends AppLocalizations {
   String get trickplayFollowScrubPosition => 'Жүгірткі орнына ілесу';
 
   @override
-  String get trickplayFollowScrubPositionSubtitle => 'Алдын ала көру ортада тұра бермей, жылжытқан сайын уақыт жолағымен бірге сырғиды';
+  String get trickplayFollowScrubPositionSubtitle =>
+      'Алдын ала көру ортада тұра бермей, жылжытқан сайын уақыт жолағымен бірге сырғиды';
 
   @override
   String get trickplayPauseWhileScrubbing => 'Жылжыту кезінде кідірту';
 
   @override
-  String get trickplayPauseWhileScrubbingSubtitle => 'Жылжыту кезінде ойнату кідіртіліп, «Ойнату» түймесін басқанда жалғасады. Тоқтамай ойнатып, жаңа тұсқа бірден өту үшін бұл баптауды өшіріңіз';
+  String get trickplayPauseWhileScrubbingSubtitle =>
+      'Жылжыту кезінде ойнату кідіртіліп, «Ойнату» түймесін басқанда жалғасады. Тоқтамай ойнатып, жаңа тұсқа бірден өту үшін бұл баптауды өшіріңіз';
 
   @override
   String get showDescriptionOnPause => 'Сипаттаманы кідіртуде көрсету';
 
   @override
-  String get dimVideoShowOverview => 'Бейнені күңгірттеңіз және кідірту кезінде шолу мәтінін көрсетіңіз';
+  String get dimVideoShowOverview =>
+      'Бейнені күңгірттеңіз және кідірту кезінде шолу мәтінін көрсетіңіз';
 
   @override
   String get showChapterMarkers => 'Тарау белгілері';
 
   @override
-  String get showChapterMarkersDescription => 'Ойнату жолағында әр тараудың басталуын белгілеу';
+  String get showChapterMarkersDescription =>
+      'Ойнату жолағында әр тараудың басталуын белгілеу';
 
   @override
   String get osdLockButton => 'OSD құлыптау түймесі';
 
   @override
-  String get osdLockButtonDescription => 'Ұзақ басылғанша сенсорлық енгізуді блоктайтын құлыптау түймесін көрсетіңіз';
+  String get osdLockButtonDescription =>
+      'Ұзақ басылғанша сенсорлық енгізуді блоктайтын құлыптау түймесін көрсетіңіз';
 
   @override
   String get playerSwipeGestures => 'Дыбыс пен жарықтықты сырғытып басқару';
 
   @override
-  String get playerSwipeGesturesDescription => 'Сол жақта жарықтықты, оң жақта дыбысты өзгерту үшін ойнатқышта жоғары не төмен сырғытыңыз';
+  String get playerSwipeGesturesDescription =>
+      'Сол жақта жарықтықты, оң жақта дыбысты өзгерту үшін ойнатқышта жоғары не төмен сырғытыңыз';
 
   @override
   String get playerSwipeSeek => 'Сырғытып өткізу';
 
   @override
-  String get playerSwipeSeekDescription => 'Басқару элементтері жасырылған кезде артқа не алға өту үшін ойнатқышта солға не оңға сырғытыңыз';
+  String get playerSwipeSeekDescription =>
+      'Басқару элементтері жасырылған кезде артқа не алға өту үшін ойнатқышта солға не оңға сырғытыңыз';
 
   @override
   String get invertGestureIndicators => 'Қимыл индикаторларын кері орналастыру';
 
   @override
-  String get invertGestureIndicatorsDescription => 'Жарықтық пен дыбыстың көрнекі индикаторларын сырғыту жағына не қарама-қарсы жаққа орналастыру';
+  String get invertGestureIndicatorsDescription =>
+      'Жарықтық пен дыбыстың көрнекі индикаторларын сырғыту жағына не қарама-қарсы жаққа орналастыру';
 
   @override
   String get gestureIndicatorSame => 'Бірдей';
@@ -3790,28 +3923,34 @@ class AppLocalizationsKk extends AppLocalizations {
   String get osdButtons => 'Ойнатқыш түймелері';
 
   @override
-  String get osdButtonsDescription => 'Ойнатқышта көрсетілетін түймелерді таңдаңыз';
+  String get osdButtonsDescription =>
+      'Ойнатқышта көрсетілетін түймелерді таңдаңыз';
 
   @override
-  String get osdButtonsSectionDescription => 'Ойнатуды басқару элементтері әрдайым көрсетіледі. Төмендегілерді өзіңіз таңдайсыз, ал әр құрылғы түрінде бөлек тізім сақталады.';
+  String get osdButtonsSectionDescription =>
+      'Ойнатуды басқару элементтері әрдайым көрсетіледі. Төмендегілерді өзіңіз таңдайсыз, ал әр құрылғы түрінде бөлек тізім сақталады.';
 
   @override
   String get detailButtons => 'Әрекет түймелері';
 
   @override
-  String get detailButtonsDescription => 'Мәліметтер экранында көрсетілетін түймелерді таңдаңыз';
+  String get detailButtonsDescription =>
+      'Мәліметтер экранында көрсетілетін түймелерді таңдаңыз';
 
   @override
-  String get detailButtonsSectionDescription => '«Ойнату» әрдайым бірінші тұрады, ал құлыпталған түймелер әрдайым көрсетіледі. Қалғанын өзіңіз таңдайсыз, ал әр құрылғы түрінде бөлек тізім сақталады.';
+  String get detailButtonsSectionDescription =>
+      '«Ойнату» әрдайым бірінші тұрады, ал құлыпталған түймелер әрдайым көрсетіледі. Қалғанын өзіңіз таңдайсыз, ал әр құрылғы түрінде бөлек тізім сақталады.';
 
   @override
   String get actionButtonsOnScreen => 'Экрандағы әрекет түймелері';
 
   @override
-  String get actionButtonsOnScreenDescription => '«Қосымша әрекеттер» мәзіріне жиналмас бұрын қанша әрекет батырмасы көрсетілетінін баптаңыз.';
+  String get actionButtonsOnScreenDescription =>
+      '«Қосымша әрекеттер» мәзіріне жиналмас бұрын қанша әрекет батырмасы көрсетілетінін баптаңыз.';
 
   @override
-  String get actionButtonsOnScreenCappedDescription => '«Stage» ең көбі 5 түйме, «Quick Look» 6 түйме, ал «Frost» экранға байланысты 5 не 6 түйме көрсетеді. Қалғандары «Көбірек» бөлімінде орналасады.';
+  String get actionButtonsOnScreenCappedDescription =>
+      '«Stage» ең көбі 5 түйме, «Quick Look» 6 түйме, ал «Frost» экранға байланысты 5 не 6 түйме көрсетеді. Қалғандары «Көбірек» бөлімінде орналасады.';
 
   @override
   String get actionButtonsOnScreenAuto => 'Авто (безендірудегі әдепкі мән)';
@@ -3826,10 +3965,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get detailMetadata => 'Метадеректер жолы';
 
   @override
-  String get detailMetadataDescription => 'Мәліметтер экранында көрсетілетін метадеректерді таңдаңыз және олардың ретін өзгертіңіз';
+  String get detailMetadataDescription =>
+      'Мәліметтер экранында көрсетілетін метадеректерді таңдаңыз және олардың ретін өзгертіңіз';
 
   @override
-  String get detailMetadataSectionDescription => 'Метадеректер элементтерін қосып не өшіріңіз және олардың мәліметтер экранындағы орналасу ретін баптаңыз. Әр құрылғы түрінде бөлек тізім сақталады.';
+  String get detailMetadataSectionDescription =>
+      'Метадеректер элементтерін қосып не өшіріңіз және олардың мәліметтер экранындағы орналасу ретін баптаңыз. Әр құрылғы түрінде бөлек тізім сақталады.';
 
   @override
   String get detailMetadataYear => 'Шыққан жылы';
@@ -3844,7 +3985,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get detailMetadataStatus => 'Серия күйі';
 
   @override
-  String get detailMetadataStatusSubtitle => 'Сериалдың жалғасып жатқанын, аяқталғанын немесе қайта оралатынын көрсетеді';
+  String get detailMetadataStatusSubtitle =>
+      'Сериалдың жалғасып жатқанын, аяқталғанын немесе қайта оралатынын көрсетеді';
 
   @override
   String get detailMetadataGenres => 'Жанрлар';
@@ -3853,22 +3995,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get detailMetadataSeerrAvailability => 'Seerr қолжетімділігі';
 
   @override
-  String get detailMetadataSeerrAvailabilitySubtitle => 'Seerr жүйесіндегі сұраныс пен медиа қолжетімділігі күйін көрсетеді';
+  String get detailMetadataSeerrAvailabilitySubtitle =>
+      'Seerr жүйесіндегі сұраныс пен медиа қолжетімділігі күйін көрсетеді';
 
   @override
   String get detailMetadataUpcomingEpisodeDate => 'Алдағы бөлімдер';
 
   @override
-  String get detailMetadataUpcomingEpisodeDateSubtitle => 'Алдағы шығарылым күндерін көрсету үшін Sonarr мен TMDB деректерін пайдаланады';
+  String get detailMetadataUpcomingEpisodeDateSubtitle =>
+      'Алдағы шығарылым күндерін көрсету үшін Sonarr мен TMDB деректерін пайдаланады';
 
   @override
   String get detailSections => 'Бөлімдер';
 
   @override
-  String get detailSectionsDescription => 'Мәліметтер экранының көрсетілетін бөліктерін таңдаңыз';
+  String get detailSectionsDescription =>
+      'Мәліметтер экранының көрсетілетін бөліктерін таңдаңыз';
 
   @override
-  String get detailSectionsScreenDescription => 'Тізімде қазіргі мәліметтер бетінің стилі көрсете алатын бөлімдер ғана берілген. Біреуін жасырсаңыз, ол кездесетін барлық стильде жасырылады.';
+  String get detailSectionsScreenDescription =>
+      'Тізімде қазіргі мәліметтер бетінің стилі көрсете алатын бөлімдер ғана берілген. Біреуін жасырсаңыз, ол кездесетін барлық стильде жасырылады.';
 
   @override
   String get detailSectionGroupHeader => 'Тақырып аймағы';
@@ -3889,7 +4035,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get detailSectionLogo => 'Логотип';
 
   @override
-  String get detailSectionLogoSubtitle => 'Өшірулі кезде атауды мәтін түрінде көрсетеді';
+  String get detailSectionLogoSubtitle =>
+      'Өшірулі кезде атауды мәтін түрінде көрсетеді';
 
   @override
   String get detailSectionTagline => 'Таглайн';
@@ -3931,7 +4078,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get detailSectionMoreLikeThis => 'Осыған ұқсас';
 
   @override
-  String get detailSectionMoreLikeThisSubtitle => 'Ұқсас альбомдар мен орындаушыларды да көрсету';
+  String get detailSectionMoreLikeThisSubtitle =>
+      'Ұқсас альбомдар мен орындаушыларды да көрсету';
 
   @override
   String get detailSectionMoreEpisodes => 'Басқа бөлімдер';
@@ -3943,7 +4091,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get detailSectionMediaInfo => 'Медиа ақпараты';
 
   @override
-  String get detailSectionMediaInfoSubtitle => 'Файл, ағындар және тікелей ойнату тексерісі';
+  String get detailSectionMediaInfoSubtitle =>
+      'Файл, ағындар және тікелей ойнату тексерісі';
 
   @override
   String get detailSectionSeerrGenresTags => 'Жанрлар мен тегтер';
@@ -3985,10 +4134,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get detailSectionPersonLinks => 'Сілтемелер';
 
   @override
-  String get detailSectionPersonLinksSubtitle => 'IMDb, TMDB және әлеуметтік желілер';
+  String get detailSectionPersonLinksSubtitle =>
+      'IMDb, TMDB және әлеуметтік желілер';
 
   @override
-  String get detailSectionMinimalistFallbackSubtitle => '«Minimalist» стилі «Spotlight» стиліне беретін беттерде көрсетіледі';
+  String get detailSectionMinimalistFallbackSubtitle =>
+      '«Minimalist» стилі «Spotlight» стиліне беретін беттерде көрсетіледі';
 
   @override
   String get detailSectionGuestAppearances => 'Қонақ ретінде қатысқандары';
@@ -4059,16 +4210,20 @@ class AppLocalizationsKk extends AppLocalizations {
   String get upcomingCalendars => 'Алдағы шығарылым күнтізбелері';
 
   @override
-  String get upcomingCalendarsDescription => 'Radarr және Sonarr қатарларында не көрсетілетінін таңдаңыз.';
+  String get upcomingCalendarsDescription =>
+      'Radarr және Sonarr қатарларында не көрсетілетінін таңдаңыз.';
 
   @override
-  String get radarrCalendarShowCinema => 'Алдағы кинотеатр премьераларын көрсету';
+  String get radarrCalendarShowCinema =>
+      'Алдағы кинотеатр премьераларын көрсету';
 
   @override
-  String get radarrCalendarShowDigital => 'Алдағы цифрлық шығарылымдарды көрсету';
+  String get radarrCalendarShowDigital =>
+      'Алдағы цифрлық шығарылымдарды көрсету';
 
   @override
-  String get radarrCalendarShowPhysical => 'Алдағы дискілік шығарылымдарды көрсету';
+  String get radarrCalendarShowPhysical =>
+      'Алдағы дискілік шығарылымдарды көрсету';
 
   @override
   String get calendarShowReleaseDate => 'Басты бетте шығу күнін көрсету';
@@ -4083,7 +4238,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get sonarrCalendarHideDownloaded => 'Серверде бар бөлімдерді жасыру';
 
   @override
-  String get mergeRadarrSonarrCalendars => 'Sonarr және Radarr күнтізбелерін біріктіру';
+  String get mergeRadarrSonarrCalendars =>
+      'Sonarr және Radarr күнтізбелерін біріктіру';
 
   @override
   String get moveUp => 'Жоғары жылжыту';
@@ -4092,10 +4248,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get moveDown => 'Төменге жылжытыңыз';
 
   @override
-  String get buttonOrderHint => 'Ретін өзгерту үшін көрсеткілерді пайдаланыңыз. Пульттегі «Солға» және «Оңға» түймелері бөлектелген элементті жылжытады. Біреуін өшірсеңіз, ол қалғандарының астына түседі.';
+  String get buttonOrderHint =>
+      'Ретін өзгерту үшін көрсеткілерді пайдаланыңыз. Пульттегі «Солға» және «Оңға» түймелері бөлектелген элементті жылжытады. Біреуін өшірсеңіз, ол қалғандарының астына түседі.';
 
   @override
-  String get buttonShownInSyncPlayGroup => 'Бірге қарау тобында болғанда ғана көрсетіледі';
+  String get buttonShownInSyncPlayGroup =>
+      'Бірге қарау тобында болғанда ғана көрсетіледі';
 
   @override
   String get orientationLock => 'Бағдарды құлыптау';
@@ -4119,13 +4277,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get preferDefaultAudioTrack => 'Әдепкі аудиотрек таңдалсын';
 
   @override
-  String get preferFileDefaultAudioTrackDescription => 'Тілдерді сәйкестендірмес бұрын файлда әдепкі ретінде белгіленген жолды таңдау.';
+  String get preferFileDefaultAudioTrackDescription =>
+      'Тілдерді сәйкестендірмес бұрын файлда әдепкі ретінде белгіленген жолды таңдау.';
 
   @override
   String get preferAudioDescription => 'Аудиосипаттама тректері таңдалсын';
 
   @override
-  String get preferAudioDescriptionDescription => 'Қарапайым тректердің орнына аудиосипаттама тректерін таңдау.';
+  String get preferAudioDescriptionDescription =>
+      'Қарапайым тректердің орнына аудиосипаттама тректерін таңдау.';
 
   @override
   String get autoServerDefault => 'Авто (Сервердің әдепкі)';
@@ -4194,19 +4354,22 @@ class AppLocalizationsKk extends AppLocalizations {
   String get trueHdSupport => 'TrueHD қолдауы';
 
   @override
-  String get enableDtsPassthrough => 'DTS дыбысының биттік ағыны тек AVR үшін; ресивер қолдауын және DTS бастапқы жолын қажет етеді';
+  String get enableDtsPassthrough =>
+      'DTS дыбысының биттік ағыны тек AVR үшін; ресивер қолдауын және DTS бастапқы жолын қажет етеді';
 
   @override
   String get settingsAudioFallbackCodec => 'Резервтік аудиокодек';
 
   @override
-  String get settingsAudioFallbackCodecDescription => 'Бастапқы ағынды тікелей ойнату немесе транзитпен жіберу мүмкін болмағанда, көпарналы аудионы транскодтайтын мақсатты пішімді таңдаңыз.';
+  String get settingsAudioFallbackCodecDescription =>
+      'Бастапқы ағынды тікелей ойнату немесе транзитпен жіберу мүмкін болмағанда, көпарналы аудионы транскодтайтын мақсатты пішімді таңдаңыз.';
 
   @override
   String get transcodeAudioCodecs => 'Транскодталатын аудио кодектер';
 
   @override
-  String get transcodeAudioCodecsDescription => 'Сервер бұл пішімдердегі аудионы сол күйінде жібермей, түрлендіріп жібереді.';
+  String get transcodeAudioCodecsDescription =>
+      'Сервер бұл пішімдердегі аудионы сол күйінде жібермей, түрлендіріп жібереді.';
 
   @override
   String get settingsAudioFallbackCodecAuto => 'Автоанықтау\n(ұсынылады)';
@@ -4233,7 +4396,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsMaxAudioChannels => 'Ең көп аудиоарна';
 
   @override
-  String get settingsMaxAudioChannelsDescription => 'Аудиожүйеңіздің ең көп арна санын реттеңіз. Осы шектен асатын көпарналы ағындар араластырылады немесе транскодталады.';
+  String get settingsMaxAudioChannelsDescription =>
+      'Аудиожүйеңіздің ең көп арна санын реттеңіз. Осы шектен асатын көпарналы ағындар араластырылады немесе транскодталады.';
 
   @override
   String get settingsMaxAudioChannelsAuto => 'Автоанықтау\n(жабдық әдепкісі)';
@@ -4269,7 +4433,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsAudioCodecPassthrough => 'Кодек транзиті';
 
   @override
-  String get settingsAudioCodecPassthroughDescription => 'Тек AVR немесе HDMI қабылдағышыңыз қолдайтын пішімдерді қосыңыз.';
+  String get settingsAudioCodecPassthroughDescription =>
+      'Тек AVR немесе HDMI қабылдағышыңыз қолдайтын пішімдерді қосыңыз.';
 
   @override
   String get settingsAudioEac3Passthrough => 'EAC3 транзиті';
@@ -4284,88 +4449,111 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsAudioPassthroughMode => 'Транзит';
 
   @override
-  String get settingsAudioPassthroughModeDescription => 'Сығылған көлемді дыбыстың теледидарға немесе ресиверге қалай жеткізілетіні.';
+  String get settingsAudioPassthroughModeDescription =>
+      'Сығылған көлемді дыбыстың теледидарға немесе ресиверге қалай жеткізілетіні.';
 
   @override
   String get settingsAudioDelayDecoded => 'Аудио кідірісі (декодталған)';
 
   @override
-  String get settingsAudioDelayDecodedDescription => 'Осы құрылғы аудионы декодтағанда барлық бейнеге қолданылады. Теріс мән дыбысты ертерек ойнатады.';
+  String get settingsAudioDelayDecodedDescription =>
+      'Осы құрылғы аудионы декодтағанда барлық бейнеге қолданылады. Теріс мән дыбысты ертерек ойнатады.';
 
   @override
   String get settingsAudioDelayPassthrough => 'Аудио кідірісі (тікелей өткізу)';
 
   @override
-  String get settingsAudioDelayPassthroughDescription => 'Аудио теледидарға немесе ресиверге тікелей өткізілгенде барлық бейнеге қолданылады. Теріс мән дыбысты ертерек ойнатады.';
+  String get settingsAudioDelayPassthroughDescription =>
+      'Аудио теледидарға немесе ресиверге тікелей өткізілгенде барлық бейнеге қолданылады. Теріс мән дыбысты ертерек ойнатады.';
 
   @override
-  String get settingsAudioPassthroughModeDisabled => 'Өшірулі (әрдайым осы құрылғыда декодтау)';
+  String get settingsAudioPassthroughModeDisabled =>
+      'Өшірулі (әрдайым осы құрылғыда декодтау)';
 
   @override
-  String get settingsAudioPassthroughModeAuto => 'Авто (құрылғы қолдауына сәйкес)';
+  String get settingsAudioPassthroughModeAuto =>
+      'Авто (құрылғы қолдауына сәйкес)';
 
   @override
-  String get settingsAudioPassthroughModeManual => 'Қолмен (төмендегі пішімдерді таңдаңыз)';
+  String get settingsAudioPassthroughModeManual =>
+      'Қолмен (төмендегі пішімдерді таңдаңыз)';
 
   @override
-  String get settingsAudioPassthroughSystemNote => 'Қандай аудио ресиверге өзгеріссіз жететінін Apple құрылғыңыз өзі шешеді. DTS және TrueHD әрдайым алдымен құрылғыда декодталады.';
+  String get settingsAudioPassthroughSystemNote =>
+      'Қандай аудио ресиверге өзгеріссіз жететінін Apple құрылғыңыз өзі шешеді. DTS және TrueHD әрдайым алдымен құрылғыда декодталады.';
 
   @override
   String get settingsAudioPassthroughOutput => 'Тікелей өткізу шығысы';
 
   @override
-  String get settingsAudioPassthroughOutputDescription => 'HDMI қосылымына арналған бит ағынын пакеттеу тәсілі. Бұл құрылғыда тікелей өткізу дыбыссыз не ақаумен жұмыс істесе, қолданба пакеттеушісін қолданып көріңіз.';
+  String get settingsAudioPassthroughOutputDescription =>
+      'HDMI қосылымына арналған бит ағынын пакеттеу тәсілі. Бұл құрылғыда тікелей өткізу дыбыссыз не ақаумен жұмыс істесе, қолданба пакеттеушісін қолданып көріңіз.';
 
   @override
-  String get settingsAudioPassthroughOutputPlatform => 'Автоматты, жүйелік пакеттеуші (AudioTrack RAW)';
+  String get settingsAudioPassthroughOutputPlatform =>
+      'Автоматты, жүйелік пакеттеуші (AudioTrack RAW)';
 
   @override
-  String get settingsAudioPassthroughOutputIec => 'Қолданба пакеттеушісі (AudioTrack IEC)';
+  String get settingsAudioPassthroughOutputIec =>
+      'Қолданба пакеттеушісі (AudioTrack IEC)';
 
   @override
   String get settingsAudioPassthroughOutputIecLabel => 'Қолданба (IEC)';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHd => 'Тек TrueHD үшін қолданба пакеттеушісі';
+  String get settingsAudioPassthroughOutputIecTrueHd =>
+      'Тек TrueHD үшін қолданба пакеттеушісі';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdLabel => 'Қолданба (тек TrueHD)';
+  String get settingsAudioPassthroughOutputIecTrueHdLabel =>
+      'Қолданба (тек TrueHD)';
 
   @override
-  String get settingsAudioPassthroughOutputPlatformHint => 'Көптеген теледидарлар мен ресиверлерде жұмыс істейді. Осыдан бастаңыз.';
+  String get settingsAudioPassthroughOutputPlatformHint =>
+      'Көптеген теледидарлар мен ресиверлерде жұмыс істейді. Осыдан бастаңыз.';
 
   @override
-  String get settingsAudioPassthroughOutputIecHint => '«Автоматты» режимінде тікелей өткізу дыбыссыз не ақаумен жұмыс істесе, осыны қолданып көріңіз.';
+  String get settingsAudioPassthroughOutputIecHint =>
+      '«Автоматты» режимінде тікелей өткізу дыбыссыз не ақаумен жұмыс істесе, осыны қолданып көріңіз.';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdHint => '«Автоматты» режимінде TrueHD дыбысы Atmos қолдауынсыз ойнатылса, ал қолданба пакеттеушісімен басқа пішімдер іске қосылмаса, осыны қолданып көріңіз.';
+  String get settingsAudioPassthroughOutputIecTrueHdHint =>
+      '«Автоматты» режимінде TrueHD дыбысы Atmos қолдауынсыз ойнатылса, ал қолданба пакеттеушісімен басқа пішімдер іске қосылмаса, осыны қолданып көріңіз.';
 
   @override
-  String get settingsAudioPassthroughFallback => 'Дыбыссыз тікелей өткізуді декодтау';
+  String get settingsAudioPassthroughFallback =>
+      'Дыбыссыз тікелей өткізуді декодтау';
 
   @override
-  String get settingsAudioPassthroughFallbackDescription => 'Шығыс құрылғысы тікелей өткізу жолағын ойната алмай, дыбыссыз қалса, ол осы құрылғыда декодталады.';
+  String get settingsAudioPassthroughFallbackDescription =>
+      'Шығыс құрылғысы тікелей өткізу жолағын ойната алмай, дыбыссыз қалса, ол осы құрылғыда декодталады.';
 
   @override
-  String get settingsDownmixToStereoDescription => 'Барлық декодталған аудионы екі арнаға біріктіру.';
+  String get settingsDownmixToStereoDescription =>
+      'Барлық декодталған аудионы екі арнаға біріктіру.';
 
   @override
-  String get settingsAudioEac3IncludesAtmos => 'E-AC-3 ағынын, оның ішінде Dolby Atmos (JOC) форматын тікелей өткізу.';
+  String get settingsAudioEac3IncludesAtmos =>
+      'E-AC-3 ағынын, оның ішінде Dolby Atmos (JOC) форматын тікелей өткізу.';
 
   @override
-  String get settingsAudioDtsHdIncludesDtsX => 'DTS-HD ағынын, оның ішінде DTS:X форматын тікелей өткізу.';
+  String get settingsAudioDtsHdIncludesDtsX =>
+      'DTS-HD ағынын, оның ішінде DTS:X форматын тікелей өткізу.';
 
   @override
-  String get settingsAudioTrueHdIncludesAtmos => 'TrueHD ағынын, оның ішінде Dolby Atmos форматын тікелей өткізу.';
+  String get settingsAudioTrueHdIncludesAtmos =>
+      'TrueHD ағынын, оның ішінде Dolby Atmos форматын тікелей өткізу.';
 
   @override
   String get settingsAudioTrueHdPassthrough => 'TrueHD транзиті';
 
   @override
-  String get settingsDetectedAudioCapabilities => 'Анықталған аудио мүмкіндіктері';
+  String get settingsDetectedAudioCapabilities =>
+      'Анықталған аудио мүмкіндіктері';
 
   @override
-  String get settingsDetectedAudioCapabilitiesUnavailable => 'Орындалу кезіндегі мүмкіндіктер туралы дерек әзірге жоқ.';
+  String get settingsDetectedAudioCapabilitiesUnavailable =>
+      'Орындалу кезіндегі мүмкіндіктер туралы дерек әзірге жоқ.';
 
   @override
   String get settingsAudioRouteLabel => 'Бағыт';
@@ -4415,19 +4603,22 @@ class AppLocalizationsKk extends AppLocalizations {
   String get enableCustomMpvConf => 'Custom mpv.conf мүмкіндігін қосыңыз';
 
   @override
-  String get applyMpvConfBeforePlayback => 'Ойнату басталғанға дейін пайдаланушы көрсеткен mpv.conf файлын қолданыңыз';
+  String get applyMpvConfBeforePlayback =>
+      'Ойнату басталғанға дейін пайдаланушы көрсеткен mpv.conf файлын қолданыңыз';
 
   @override
   String get unsafeAdvancedMpvOptions => 'Қауіпті кеңейтілген mpv опциялары';
 
   @override
-  String get unsafeMpvOptionsDescription => 'mpv опцияларының кеңірек жинағына рұқсат етіңіз. Ойнату әрекетін бұзуы мүмкін.';
+  String get unsafeMpvOptionsDescription =>
+      'mpv опцияларының кеңірек жинағына рұқсат етіңіз. Ойнату әрекетін бұзуы мүмкін.';
 
   @override
   String get hardwareDecoding => 'Аппараттық құралдарды декодтау';
 
   @override
-  String get hardwareDecodingSubtitle => 'Өнімділікті жақсартуы мүмкін, бірақ кейбір құрылғыларда ойнату мәселелерін тудыруы мүмкін.';
+  String get hardwareDecodingSubtitle =>
+      'Өнімділікті жақсартуы мүмкін, бірақ кейбір құрылғыларда ойнату мәселелерін тудыруы мүмкін.';
 
   @override
   String get nextUpAndQueuing => 'Келесі және кезек';
@@ -4453,7 +4644,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get mediaQueuing => 'БАҚ кезегі';
 
   @override
-  String get autoQueueNextEpisodes => 'Келесі эпизодтарды автоматты түрде кезекке қою';
+  String get autoQueueNextEpisodes =>
+      'Келесі эпизодтарды автоматты түрде кезекке қою';
 
   @override
   String get stillWatchingPrompt => 'Сұрау әлі де қаралуда';
@@ -4494,7 +4686,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get customMpvConfPath => 'Теңшелетін mpv.conf жолы';
 
   @override
-  String get notSetMpvConf => 'Орнатылмаған. BooPlayer қолданба/деректер қалталарында әдепкі mpv.conf файлын қолданып көреді.';
+  String get notSetMpvConf =>
+      'Орнатылмаған. BooPlayer қолданба/деректер қалталарында әдепкі mpv.conf файлын қолданып көреді.';
 
   @override
   String get selectMpvConf => 'mpv.conf таңдаңыз';
@@ -4503,7 +4696,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get pathToMpvConf => '/path/to/mpv.conf';
 
   @override
-  String get subtitleStyleDescription => 'Мәнер параметрлері (өлшем, түс, офсет) мәтінге негізделген субтитрлерге (SRT, VTT, TTML) қолданылады. ASS/SSA субтитрлері \"ASS/SSA Direct Play\" өшірілмейінше, өздерінің кірістірілген стилін пайдаланады. Растрлық субтитрлерді (PGS, DVB, VobSub) қайта стильдеу мүмкін емес.';
+  String get subtitleStyleDescription =>
+      'Мәнер параметрлері (өлшем, түс, офсет) мәтінге негізделген субтитрлерге (SRT, VTT, TTML) қолданылады. ASS/SSA субтитрлері \"ASS/SSA Direct Play\" өшірілмейінше, өздерінің кірістірілген стилін пайдаланады. Растрлық субтитрлерді (PGS, DVB, VobSub) қайта стильдеу мүмкін емес.';
 
   @override
   String get defaultSubtitleLanguage => 'Әдепкі субтитр тілі';
@@ -4512,19 +4706,23 @@ class AppLocalizationsKk extends AppLocalizations {
   String get subtitleDownloadLanguages => 'Субтитр жүктеу тілдері';
 
   @override
-  String get subtitleDownloadLanguagesDescription => 'Субтитр жүктеу кезінде ізделетін тілдер (5 тілге дейін). «Авто» режимі әдепкі субтитр тіліне немесе бейнеге қарай бір тілді таңдап іздейді.';
+  String get subtitleDownloadLanguagesDescription =>
+      'Субтитр жүктеу кезінде ізделетін тілдер (5 тілге дейін). «Авто» режимі әдепкі субтитр тіліне немесе бейнеге қарай бір тілді таңдап іздейді.';
 
   @override
-  String get preferredSecondarySubtitleLanguage => 'Қосымша субтитрдің қалаулы тілі';
+  String get preferredSecondarySubtitleLanguage =>
+      'Қосымша субтитрдің қалаулы тілі';
 
   @override
-  String get secondarySubtitlesEnabledSubtitle => 'Бір уақытта екінші субтитр жолын көрсету. Одан кейін субтитрлер мәзірі алдымен негізгі немесе қосалқы жолды таңдауды сұрайды';
+  String get secondarySubtitlesEnabledSubtitle =>
+      'Бір уақытта екінші субтитр жолын көрсету. Одан кейін субтитрлер мәзірі алдымен негізгі немесе қосалқы жолды таңдауды сұрайды';
 
   @override
   String get defaultToNoSubtitles => 'Әдепкі бойынша Субтитрлер жоқ';
 
   @override
-  String get turnOffSubtitlesByDefault => 'Әдепкі бойынша субтитрлерді өшіріңіз';
+  String get turnOffSubtitlesByDefault =>
+      'Әдепкі бойынша субтитрлерді өшіріңіз';
 
   @override
   String get subtitleSize => 'Субтитр өлшемі';
@@ -4582,19 +4780,24 @@ class AppLocalizationsKk extends AppLocalizations {
   String get subtitleModeForced => 'Мәжбүрлі';
 
   @override
-  String get subtitleModeFlaggedDescription => 'Медиафайл метадеректерінде «default» немесе «forced» деп белгіленген тректерді ойнатады.';
+  String get subtitleModeFlaggedDescription =>
+      'Медиафайл метадеректерінде «default» немесе «forced» деп белгіленген тректерді ойнатады.';
 
   @override
-  String get subtitleModeAlwaysDescription => 'Бейне басталған сайын субтитрлерді автоматты түрде жүктеп көрсетеді.';
+  String get subtitleModeAlwaysDescription =>
+      'Бейне басталған сайын субтитрлерді автоматты түрде жүктеп көрсетеді.';
 
   @override
-  String get subtitleModeForeignDescription => 'Әдепкі аудиотрек шет тілінде болса, субтитрлерді автоматты түрде қосады.';
+  String get subtitleModeForeignDescription =>
+      'Әдепкі аудиотрек шет тілінде болса, субтитрлерді автоматты түрде қосады.';
 
   @override
-  String get subtitleModeForcedDescription => 'Тек метадеректерде forced деп белгіленген субтитрлерді жүктейді.';
+  String get subtitleModeForcedDescription =>
+      'Тек метадеректерде forced деп белгіленген субтитрлерді жүктейді.';
 
   @override
-  String get subtitleModeNoneDescription => 'Субтитрлерді автоматты жүктеуді толығымен өшіреді.';
+  String get subtitleModeNoneDescription =>
+      'Субтитрлерді автоматты жүктеуді толығымен өшіреді.';
 
   @override
   String get fallbackSubtitleLanguage => 'Резервтік субтитр тілі';
@@ -4603,7 +4806,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get subtitleStream => 'Субтитр ағыны';
 
   @override
-  String get subtitlePreviewText => 'Жылдам қоңыр түлкі жалқау иттің үстінен секіреді';
+  String get subtitlePreviewText =>
+      'Жылдам қоңыр түлкі жалқау иттің үстінен секіреді';
 
   @override
   String get verticalOffset => 'Тік ығысу';
@@ -4700,7 +4904,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get resetGlobalProfileDescription => 'Бұл әрекет сервердегі барлық сақталған профильді жояды және осы құрылғыдағы барлық синхрондалған баптауды әдепкі күйіне қайтарады.';
+  String get resetGlobalProfileDescription =>
+      'Бұл әрекет сервердегі барлық сақталған профильді жояды және осы құрылғыдағы барлық синхрондалған баптауды әдепкі күйіне қайтарады.';
 
   @override
   String profileReset(String profile) {
@@ -4711,7 +4916,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get resetRatingsTitle => 'Рейтингтер әдепкі күйіне қайтарылсын ба?';
 
   @override
-  String get resetRatingsDescription => 'Бұл әрекет барлық рейтинг баптауын, оның ішінде көрсетілетін дереккөздер мен олардың ретін әдепкі күйіне қайтарады.';
+  String get resetRatingsDescription =>
+      'Бұл әрекет барлық рейтинг баптауын, оның ішінде көрсетілетін дереккөздер мен олардың ретін әдепкі күйіне қайтарады.';
 
   @override
   String get ratingsReset => 'Рейтингтер әдепкі күйіне қайтарылды.';
@@ -4725,7 +4931,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get profileSyncHidden => 'Профильді синхрондау жасырын';
 
   @override
-  String get enablePluginSyncDescription => 'Профильді басқару элементтерін осы жерде көрсету үшін Плагин параметрлерінде Сервер плагинін синхрондауды қосыңыз.';
+  String get enablePluginSyncDescription =>
+      'Профильді басқару элементтерін осы жерде көрсету үшін Плагин параметрлерінде Сервер плагинін синхрондауды қосыңыз.';
 
   @override
   String get quality => 'Сапасы';
@@ -4743,16 +4950,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get tvOfflineDownloads => 'Офлайн жүктеп алуды қосу';
 
   @override
-  String get tvOfflineDownloadsSubtitle => 'Элемент беттерінде жүктеп алу әрекеттерін көрсету';
+  String get tvOfflineDownloadsSubtitle =>
+      'Элемент беттерінде жүктеп алу әрекеттерін көрсету';
 
   @override
   String get reportDownloadsActivity => 'Жүктеулерді серверде көрсету';
 
   @override
-  String get reportDownloadsActivitySubtitle => 'Сервер әкімшісіне басқару тақтасында транскодталған жүктеулеріңізді көруге рұқсат ету';
+  String get reportDownloadsActivitySubtitle =>
+      'Сервер әкімшісіне басқару тақтасында транскодталған жүктеулеріңізді көруге рұқсат ету';
 
   @override
-  String get onlyDownloadOnWifi => 'WiFi желісіне қосылған кезде ғана жүктеп алыңыз';
+  String get onlyDownloadOnWifi =>
+      'WiFi желісіне қосылған кезде ғана жүктеп алыңыз';
 
   @override
   String get storage => 'Сақтау';
@@ -4776,13 +4986,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get sdCard => 'SD карта';
 
   @override
-  String get downloadLocationLimitedByAndroid => 'Android жүйесі BooPlayer қолданбасына тек өзіне тиесілі қалталарға жазуға рұқсат етеді, ал бұл құрылғыда алмалы-салмалы жад жоқ. Жүктемелерді басқа қолданбалар қол жеткізе алатын жерде сақтау үшін жоғарыдағы «Жүктемелер қалтасына сақтау» баптауын қосыңыз.';
+  String get downloadLocationLimitedByAndroid =>
+      'Android жүйесі BooPlayer қолданбасына тек өзіне тиесілі қалталарға жазуға рұқсат етеді, ал бұл құрылғыда алмалы-салмалы жад жоқ. Жүктемелерді басқа қолданбалар қол жеткізе алатын жерде сақтау үшін жоғарыдағы «Жүктемелер қалтасына сақтау» баптауын қосыңыз.';
 
   @override
   String get saveToDownloadsFolder => 'Жүктеулер қалтасына сақтаңыз';
 
   @override
-  String get downloadsVisibleToOtherApps => 'Жүктеулер/Moonfin — басқа қолданбаларға көрінеді';
+  String get downloadsVisibleToOtherApps =>
+      'Жүктеулер/Moonfin — басқа қолданбаларға көрінеді';
 
   @override
   String get dangerZone => 'Қауіпті аймақ';
@@ -4797,28 +5009,34 @@ class AppLocalizationsKk extends AppLocalizations {
   String get changeDownloadLocation => 'Жүктеп алу орнын өзгерту';
 
   @override
-  String get changeDownloadLocationDescription => 'Жаңа жүктеп алынғандар таңдалған қалтаға сақталады. Бар жүктеп алынған файлдар ағымдағы орнында қалады және оларды Жад параметрлерінен басқаруға болады.';
+  String get changeDownloadLocationDescription =>
+      'Жаңа жүктеп алынғандар таңдалған қалтаға сақталады. Бар жүктеп алынған файлдар ағымдағы орнында қалады және оларды Жад параметрлерінен басқаруға болады.';
 
   @override
   String get confirm => 'Растау';
 
   @override
-  String get cannotWriteToFolder => 'Таңдалған қалтаға жазу мүмкін емес. Басқа орынды таңдаңыз немесе сақтау рұқсаттарын беріңіз.';
+  String get cannotWriteToFolder =>
+      'Таңдалған қалтаға жазу мүмкін емес. Басқа орынды таңдаңыз немесе сақтау рұқсаттарын беріңіз.';
 
   @override
-  String get saveToDownloadsFolderQuestion => 'Жүктеулер қалтасына сақтау керек пе?';
+  String get saveToDownloadsFolderQuestion =>
+      'Жүктеулер қалтасына сақтау керек пе?';
 
   @override
-  String get saveToDownloadsFolderDescription => 'Жүктеп алынған медиа құрылғыңыздағы Жүктеулер/Moonfin ішіне сақталады. Бұл файлдар галерея немесе музыка ойнатқышы сияқты басқа қолданбаларға көрінеді.\n\nБар жүктеп алынған файлдар ағымдағы орнында қалады.';
+  String get saveToDownloadsFolderDescription =>
+      'Жүктеп алынған медиа құрылғыңыздағы Жүктеулер/Moonfin ішіне сақталады. Бұл файлдар галерея немесе музыка ойнатқышы сияқты басқа қолданбаларға көрінеді.\n\nБар жүктеп алынған файлдар ағымдағы орнында қалады.';
 
   @override
-  String get transcodingTimeRemainingUnavailable => 'Транскодтау: қалған уақыт қолжетімсіз';
+  String get transcodingTimeRemainingUnavailable =>
+      'Транскодтау: қалған уақыт қолжетімсіз';
 
   @override
   String get enable => 'Қосу';
 
   @override
-  String get clearAllDownloadsWarning => 'Бұл барлық жүктеп алынған медианы жояды және оны кері қайтару мүмкін емес.';
+  String get clearAllDownloadsWarning =>
+      'Бұл барлық жүктеп алынған медианы жояды және оны кері қайтару мүмкін емес.';
 
   @override
   String get clearAll => 'Барлығын өшіру';
@@ -4848,16 +5066,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get showDownloadsButton => 'Жүктемелер түймесін көрсету';
 
   @override
-  String get showLibrariesInButton => 'Құралдар тақтасында кітапханаларды көрсету';
+  String get showLibrariesInButton =>
+      'Құралдар тақтасында кітапханаларды көрсету';
 
   @override
   String get showLibrariesIndividually => 'Кітапханаларды жеке-жеке көрсету';
 
   @override
-  String get showLibrariesIndividuallySubtitle => 'Әр кітапхананы «Кітапханалар» мәзірінде емес, шарлау жолағында жеке түйме ретінде көрсету';
+  String get showLibrariesIndividuallySubtitle =>
+      'Әр кітапхананы «Кітапханалар» мәзірінде емес, шарлау жолағында жеке түйме ретінде көрсету';
 
   @override
-  String get navbarAlwaysExpanded => 'Навигация жолағының белгілері әрқашан жайылсын';
+  String get navbarAlwaysExpanded =>
+      'Навигация жолағының белгілері әрқашан жайылсын';
 
   @override
   String get showSeerrButton => 'Seerr түймесін көрсету';
@@ -4920,22 +5141,27 @@ class AppLocalizationsKk extends AppLocalizations {
   String get bannerLabel => 'Баннер';
 
   @override
-  String get overridePerLibrarySettings => 'Әр кітапхана параметрлерін қайта анықтау';
+  String get overridePerLibrarySettings =>
+      'Әр кітапхана параметрлерін қайта анықтау';
 
   @override
-  String get applyImageTypeToAllLibraries => 'Кескін түрін барлық кітапханаларға қолданыңыз';
+  String get applyImageTypeToAllLibraries =>
+      'Кескін түрін барлық кітапханаларға қолданыңыз';
 
   @override
   String get multiServerLibraries => 'Көп серверлік кітапханалар';
 
   @override
-  String get showLibrariesFromAllServers => 'Барлық қосылған серверлерден кітапханаларды көрсету';
+  String get showLibrariesFromAllServers =>
+      'Барлық қосылған серверлерден кітапханаларды көрсету';
 
   @override
-  String get mergeLibrariesByType => 'Фильмдер мен сериалдар кітапханаларын біріктіру';
+  String get mergeLibrariesByType =>
+      'Фильмдер мен сериалдар кітапханаларын біріктіру';
 
   @override
-  String get mergeLibrariesByTypeDescription => 'Көпсерверлі кітапханалар қосылған кезде барлық серверге ортақ бір «Фильмдер» және бір «Сериалдар» кітапханасы көрсетіледі. Бірнеше серверде бар туынды тізімде бір рет қана шығады.';
+  String get mergeLibrariesByTypeDescription =>
+      'Көпсерверлі кітапханалар қосылған кезде барлық серверге ортақ бір «Фильмдер» және бір «Сериалдар» кітапханасы көрсетіледі. Бірнеше серверде бар туынды тізімде бір рет қана шығады.';
 
   @override
   String mergedServerCount(int count) {
@@ -4960,13 +5186,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get hideWatchedInRecentRows => 'Қаралғандарды жасыру';
 
   @override
-  String get hideWatchedInRecentRowsDescription => 'Басты беттегі «Жақында қосылғандар» және «Жақында шыққандар» қатарларынан қаралған мазмұнды жасыру.';
+  String get hideWatchedInRecentRowsDescription =>
+      'Басты беттегі «Жақында қосылғандар» және «Жақында шыққандар» қатарларынан қаралған мазмұнды жасыру.';
 
   @override
   String get mergeRecentRowsByType => 'Соңғы жолдарды түрі бойынша біріктіру';
 
   @override
-  String get mergeRecentRowsByTypeDescription => 'Басты беттегі «Жақында қосылғандар» және «Жақында шыққандар» жолдары үшін бірдей түрдегі бөлек кітапханаларды біріктіру.';
+  String get mergeRecentRowsByTypeDescription =>
+      'Басты беттегі «Жақында қосылғандар» және «Жақында шыққандар» жолдары үшін бірдей түрдегі бөлек кітапханаларды біріктіру.';
 
   @override
   String get libraryView => 'Кітапхана көрінісі';
@@ -4975,10 +5203,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get libraryStyle => 'Бейне кітапханасының стилі';
 
   @override
-  String get libraryStyleDescription => '«Классикалық» — белгіше түймелері бар бастапқы тақырып. «Заманауи» — іздеу мен атауы жазылған сұрыптау, топтастыру және сүзгі түймелері бір жолақта. «Бекітілген» — басқару элементтері мен әріптер бүйірлік панельде орналасады.';
+  String get libraryStyleDescription =>
+      '«Классикалық» — белгіше түймелері бар бастапқы тақырып. «Заманауи» — іздеу мен атауы жазылған сұрыптау, топтастыру және сүзгі түймелері бір жолақта. «Бекітілген» — басқару элементтері мен әріптер бүйірлік панельде орналасады.';
 
   @override
-  String get libraryStyleDescriptionPhone => '«Классикалық» — белгіше түймелері бар бастапқы тақырып. «Заманауи» — іздеу жолағының астында атауы жазылған сұрыптау, топтастыру және сүзгі белгілері бар. «Бекітілген» — басқару элементтері экранның төменгі жолағында орналасады.';
+  String get libraryStyleDescriptionPhone =>
+      '«Классикалық» — белгіше түймелері бар бастапқы тақырып. «Заманауи» — іздеу жолағының астында атауы жазылған сұрыптау, топтастыру және сүзгі белгілері бар. «Бекітілген» — басқару элементтері экранның төменгі жолағында орналасады.';
 
   @override
   String get libraryStyleClassic => 'Классикалық';
@@ -4993,7 +5223,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get bookLibraryStyle => 'Кітап кітапханасының стилі';
 
   @override
-  String get bookLibraryStyleDescription => '«Классикалық» — ұсынылған туындының астындағы бастапқы сөрелер. «Оқу залы» — қазір оқып жатқан кітаптарыңызды үлкен карталарда көрсетеді. «Кітап дүкені» — бүкіл кітапхананы тор түрінде шолуға мүмкіндік береді.';
+  String get bookLibraryStyleDescription =>
+      '«Классикалық» — ұсынылған туындының астындағы бастапқы сөрелер. «Оқу залы» — қазір оқып жатқан кітаптарыңызды үлкен карталарда көрсетеді. «Кітап дүкені» — бүкіл кітапхананы тор түрінде шолуға мүмкіндік береді.';
 
   @override
   String get bookLibraryStyleClassic => 'Классикалық';
@@ -5008,7 +5239,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get musicLibraryStyle => 'Музыкалық кітапхана стилі';
 
   @override
-  String get musicLibraryStyleDescription => '«Классикалық» — «Қайта оралу» картасының астындағы бастапқы жолдар. «Жылдам қол жеткізу» — соңғы альбомдар мен ойнату тізімдеріңіздің торынан басталады. «Әсерлі» — қазір тыңдап отырған альбомыңыздан басталады.';
+  String get musicLibraryStyleDescription =>
+      '«Классикалық» — «Қайта оралу» картасының астындағы бастапқы жолдар. «Жылдам қол жеткізу» — соңғы альбомдар мен ойнату тізімдеріңіздің торынан басталады. «Әсерлі» — қазір тыңдап отырған альбомыңыздан басталады.';
 
   @override
   String get musicLibraryStyleClassic => 'Классикалық';
@@ -5074,19 +5306,23 @@ class AppLocalizationsKk extends AppLocalizations {
   String get groupItemsIntoCollections => 'Элементтерді жинақтарға топтау';
 
   @override
-  String get hideCollectionAssociatedItems => 'Кітапханаларды шолу кезінде жинаққа байланысты элементтерді жасыру';
+  String get hideCollectionAssociatedItems =>
+      'Кітапханаларды шолу кезінде жинаққа байланысты элементтерді жасыру';
 
   @override
-  String get groupItemsIntoCollectionsDialogTitle => 'Кітапхананы топтау туралы ескертпе';
+  String get groupItemsIntoCollectionsDialogTitle =>
+      'Кітапхананы топтау туралы ескертпе';
 
   @override
-  String get groupItemsIntoCollectionsDialogMessage => 'Бұл параметрді пайдалану үшін Jellyfin немесе Emby серверіңіздегі кітапхананың «Көрсету» параметрлерінде «Фильмдерді жинақтарға топтау» және/немесе «Сериалдарды жинақтарға топтау» параметрлерінің қосулы екеніне көз жеткізіңіз.';
+  String get groupItemsIntoCollectionsDialogMessage =>
+      'Бұл параметрді пайдалану үшін Jellyfin немесе Emby серверіңіздегі кітапхананың «Көрсету» параметрлерінде «Фильмдерді жинақтарға топтау» және/немесе «Сериалдарды жинақтарға топтау» параметрлерінің қосулы екеніне көз жеткізіңіз.';
 
   @override
   String get libraryVisibility => 'Кітапхананың көрінуі';
 
   @override
-  String get libraryVisibilityDescription => 'Әрбір кітапхананың басты бетінің көріну мүмкіндігін ауыстырып-қосқыш. Өзгерістердің күшіне енуі үшін BooPlayer қолданбасын қайта іске қосыңыз.';
+  String get libraryVisibilityDescription =>
+      'Әрбір кітапхананың басты бетінің көріну мүмкіндігін ауыстырып-қосқыш. Өзгерістердің күшіне енуі үшін BooPlayer қолданбасын қайта іске қосыңыз.';
 
   @override
   String get showInNavigation => 'Навигацияда көрсету';
@@ -5101,10 +5337,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get libraryOrderSubtitle => 'Кітапханаларыңыздың ретін таңдаңыз';
 
   @override
-  String get libraryOrderDescription => 'Кітапханаларыңыз «Менің медиам» бөлімінде, жақында қосылғандар қатарларында және шарлау жолағында осы ретпен көрсетіледі. Бұл рет сервер аккаунтыңызға сақталады, сондықтан сіз кірген басқа қолданбалар да оны қолданады.';
+  String get libraryOrderDescription =>
+      'Кітапханаларыңыз «Менің медиам» бөлімінде, жақында қосылғандар қатарларында және шарлау жолағында осы ретпен көрсетіледі. Бұл рет сервер аккаунтыңызға сақталады, сондықтан сіз кірген басқа қолданбалар да оны қолданады.';
 
   @override
-  String get libraryOrderTvHint => 'Ерекшеленген кітапхананы жылжыту үшін солға немесе оңға басыңыз.';
+  String get libraryOrderTvHint =>
+      'Ерекшеленген кітапхананы жылжыту үшін солға немесе оңға басыңыз.';
 
   @override
   String get libraryOrderSaveFailed => 'Кітапхана ретін сақтау мүмкін болмады';
@@ -5142,13 +5380,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get mediaBarMode => 'Медиа жолақ стилі';
 
   @override
-  String get mediaBarModeDescription => 'Түрлі медиа жолақ мәнерлерінің бірін таңдаңыз немесе медиа жолағын өшіріңіз';
+  String get mediaBarModeDescription =>
+      'Түрлі медиа жолақ мәнерлерінің бірін таңдаңыз немесе медиа жолағын өшіріңіз';
 
   @override
   String get peekHomeRows => 'Басты бет қатарларын сәл көрсету';
 
   @override
-  String get peekHomeRowsDescription => 'Медиа жолағының төменгі жағында бірінші жолдың жоғарғы жартысын көрсету';
+  String get peekHomeRowsDescription =>
+      'Медиа жолағының төменгі жағында бірінші жолдың жоғарғы жартысын көрсету';
 
   @override
   String get mediaBarModeMoonfin => 'Moonfin';
@@ -5175,7 +5415,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get enableMediaBar => 'Медиа жолағын қосыңыз';
 
   @override
-  String get showFeaturedContentSlideshow => 'Үйде таңдаулы мазмұн слайдшоуын көрсету';
+  String get showFeaturedContentSlideshow =>
+      'Үйде таңдаулы мазмұн слайдшоуын көрсету';
 
   @override
   String get contentType => 'Мазмұн түрі';
@@ -5190,7 +5431,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get mediaBarSortOrder => 'Сұрыптау реті';
 
   @override
-  String get mediaBarSortOrderDescription => 'Таңдалған медиа жолағы слайдтарының көрсетілу реті';
+  String get mediaBarSortOrderDescription =>
+      'Таңдалған медиа жолағы слайдтарының көрсетілу реті';
 
   @override
   String get mediaBarSortDefault => 'Дереккөздің әдепкі реті';
@@ -5214,7 +5456,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get mediaBarNewReleaseBanner => 'Жаңа шығарылым баннері';
 
   @override
-  String get mediaBarNewReleaseDaysDescription => 'Бөлім шыққаннан кейін оның қанша уақыт бойы жаңа болып саналатыны.';
+  String get mediaBarNewReleaseDaysDescription =>
+      'Бөлім шыққаннан кейін оның қанша уақыт бойы жаңа болып саналатыны.';
 
   @override
   String get mediaBarNewSeries => 'Жаңа сериал';
@@ -5238,7 +5481,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get mediaBarSourceNewReleasesAll => 'Жаңа шығарылымдар';
 
   @override
-  String get mediaBarNewReleaseBannerAllDescription => 'Жаңа сериалдарды, маусымдарды, бөлімдерді және фильмдерді белгілеу.';
+  String get mediaBarNewReleaseBannerAllDescription =>
+      'Жаңа сериалдарды, маусымдарды, бөлімдерді және фильмдерді белгілеу.';
 
   @override
   String get mediaBarNewReleaseKinds => 'Белгілер';
@@ -5250,19 +5494,22 @@ class AppLocalizationsKk extends AppLocalizations {
   String get mediaBarNewMovieDays => 'Жаңа фильм мерзімі';
 
   @override
-  String get mediaBarNewMovieDaysDescription => 'Фильмнің шыққаннан кейін қанша уақыт жаңа болып саналатыны. Кинотеатр фильмдері серверлерге көбіне тұсаукесерінен біраз уақыт өткен соң түседі, сондықтан бөлімдерге қарағанда ұзағырақ мерзім қойыңыз.';
+  String get mediaBarNewMovieDaysDescription =>
+      'Фильмнің шыққаннан кейін қанша уақыт жаңа болып саналатыны. Кинотеатр фильмдері серверлерге көбіне тұсаукесерінен біраз уақыт өткен соң түседі, сондықтан бөлімдерге қарағанда ұзағырақ мерзім қойыңыз.';
 
   @override
   String get mediaBarNewMovieDetail => 'Слоганды көрсету';
 
   @override
-  String get mediaBarNewMovieDetailDescription => '«Жаңа фильм» белгісінің астында фильмнің слоганы көрсетіледі. Ол болмаса, тек белгінің өзі қалады.';
+  String get mediaBarNewMovieDetailDescription =>
+      '«Жаңа фильм» белгісінің астында фильмнің слоганы көрсетіледі. Ол болмаса, тек белгінің өзі қалады.';
 
   @override
   String get mediaBarFollowedFirst => 'Қарап жүрген сериалдар алдымен';
 
   @override
-  String get mediaBarFollowedFirstDescription => 'Бастаған немесе таңдаулыларға қосқан сериалдарыңыз алдымен көрсетіледі.';
+  String get mediaBarFollowedFirstDescription =>
+      'Бастаған немесе таңдаулыларға қосқан сериалдарыңыз алдымен көрсетіледі.';
 
   @override
   String get moviesAndTvShows => 'Фильмдер мен телешоулар';
@@ -5295,25 +5542,29 @@ class AppLocalizationsKk extends AppLocalizations {
   String get trailerPreview => 'Трейлерді алдын ала қарау';
 
   @override
-  String get autoPlayTrailers => '3 секундтан кейін медиа жолағында трейлерлерді автоматты түрде ойнату';
+  String get autoPlayTrailers =>
+      '3 секундтан кейін медиа жолағында трейлерлерді автоматты түрде ойнату';
 
   @override
   String get trailerAudio => 'Трейлер дыбысы';
 
   @override
-  String get enableTrailerAudio => 'Медиажолақтағы трейлерлер үшін дыбысты қосу';
+  String get enableTrailerAudio =>
+      'Медиажолақтағы трейлерлер үшін дыбысты қосу';
 
   @override
   String get trailerVolume => 'Трейлер дыбыс деңгейі';
 
   @override
-  String get trailerVolumeDescription => 'Медиа жолақтағы трейлерлердің дыбыс деңгейі';
+  String get trailerVolumeDescription =>
+      'Медиа жолақтағы трейлерлердің дыбыс деңгейі';
 
   @override
   String get trailerCaptions => 'Трейлер субтитрлері';
 
   @override
-  String get trailerCaptionsDescription => 'YouTube трейлерлерінде субтитрлерді көрсету';
+  String get trailerCaptionsDescription =>
+      'YouTube трейлерлерінде субтитрлерді көрсету';
 
   @override
   String get episodePreview => 'Эпизодты алдын ала қарау';
@@ -5322,22 +5573,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get mediaPreview => 'Медиа алдын ала қарау';
 
   @override
-  String get episodePreviewDescription => 'Фокусталған, меңзердегі немесе ұзақ басылған карталарда 30 секундтық кірістірілген алдын ала қарауды ойнатыңыз';
+  String get episodePreviewDescription =>
+      'Фокусталған, меңзердегі немесе ұзақ басылған карталарда 30 секундтық кірістірілген алдын ала қарауды ойнатыңыз';
 
   @override
-  String get mediaPreviewDescription => 'Фокусталған, жылжытылған немесе ұзақ басылған карталарда 30 секундтық кірістірілген алдын ала қарауды ойнатыңыз';
+  String get mediaPreviewDescription =>
+      'Фокусталған, жылжытылған немесе ұзақ басылған карталарда 30 секундтық кірістірілген алдын ала қарауды ойнатыңыз';
 
   @override
   String get previewAudio => 'Аудионы алдын ала қарау';
 
   @override
-  String get enablePreviewAudio => 'Трейлер мен эпизодты алдын ала қарау үшін дыбысты қосыңыз';
+  String get enablePreviewAudio =>
+      'Трейлер мен эпизодты алдын ала қарау үшін дыбысты қосыңыз';
 
   @override
   String get previewVolume => 'Алдын ала қарау дыбыс деңгейі';
 
   @override
-  String get previewVolumeDescription => 'Карточкалардағы медиа алдын ала қарау дыбысының деңгейі';
+  String get previewVolumeDescription =>
+      'Карточкалардағы медиа алдын ала қарау дыбысының деңгейі';
 
   @override
   String get latestMedia => 'Соңғы БАҚ';
@@ -5346,10 +5601,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get recentlyReleased => 'Жақында шығарылған';
 
   @override
-  String get recentlyReleasedSeriesType => 'Жақында шыққан сериалдарды сұрыптау';
+  String get recentlyReleasedSeriesType =>
+      'Жақында шыққан сериалдарды сұрыптау';
 
   @override
-  String get recentlyReleasedSeriesTypeDescription => 'Басты беттегі «Жақында шыққан сериалдар» жолдарын сериал, соңғы маусым немесе соңғы бөлімнің эфирге шыққан күні бойынша сұрыптау';
+  String get recentlyReleasedSeriesTypeDescription =>
+      'Басты беттегі «Жақында шыққан сериалдар» жолдарын сериал, соңғы маусым немесе соңғы бөлімнің эфирге шыққан күні бойынша сұрыптау';
 
   @override
   String get myMedia => 'Менің медиам';
@@ -5385,10 +5642,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get homeRowPosterSize => 'Негізгі қатардағы постер өлшемі';
 
   @override
-  String get configureImageTypeForEachRow => 'Әрбір қосылған басты жол үшін кескін түрін конфигурациялаңыз';
+  String get configureImageTypeForEachRow =>
+      'Әрбір қосылған басты жол үшін кескін түрін конфигурациялаңыз';
 
   @override
-  String get mergeContinueWatchingAndNextUp => 'Біріктіру «Көруді жалғастыру» және «Келесі';
+  String get mergeContinueWatchingAndNextUp =>
+      'Біріктіру «Көруді жалғастыру» және «Келесі';
 
   @override
   String get combineBothRows => 'Екі жолды бір үй бөліміне біріктіріңіз';
@@ -5397,7 +5656,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get continueWatchingDefaultAction => 'Әдепкі әрекет';
 
   @override
-  String get continueWatchingDefaultActionDescription => '«Қарауды жалғастыру» немесе «Келесі кезекте» бөліміндегі элементті таңдағандағы әрекет';
+  String get continueWatchingDefaultActionDescription =>
+      '«Қарауды жалғастыру» немесе «Келесі кезекте» бөліміндегі элементті таңдағандағы әрекет';
 
   @override
   String get goToDetailsScreen => 'Мәліметтерге өту';
@@ -5409,7 +5669,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get nextUpMaxDays => '«Келесі кезекте» жолындағы макс. күн саны';
 
   @override
-  String get nextUpMaxDaysDescription => 'Сериал соңғы рет қаралғаннан кейін «Келесі кезекте» қатарында қанша уақыт сақталатыны';
+  String get nextUpMaxDaysDescription =>
+      'Сериал соңғы рет қаралғаннан кейін «Келесі кезекте» қатарында қанша уақыт сақталатыны';
 
   @override
   String daysValue(int days) {
@@ -5420,13 +5681,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get fullScreenRows => 'Жайылған негізгі бет жолдары';
 
   @override
-  String get fullScreenRowsDescription => 'Негізгі бет жолдарын әр экранға бір жолмен шектеу';
+  String get fullScreenRowsDescription =>
+      'Негізгі бет жолдарын әр экранға бір жолмен шектеу';
 
   @override
   String get homeRowsPadding => 'Жол аралығы';
 
   @override
-  String get homeRowsPaddingDescription => 'Басты беттегі жолдар арасындағы аралықты баптау';
+  String get homeRowsPaddingDescription =>
+      'Басты беттегі жолдар арасындағы аралықты баптау';
 
   @override
   String get homeRowsPaddingClassic => 'Классикалық жол аралығы';
@@ -5459,25 +5722,31 @@ class AppLocalizationsKk extends AppLocalizations {
   String get alwaysAuthenticate => 'Әрқашан аутентификация';
 
   @override
-  String get requirePasswordWithToken => 'Сақталған таңбалауыш болса да құпия сөзді талап етіңіз';
+  String get requirePasswordWithToken =>
+      'Сақталған таңбалауыш болса да құпия сөзді талап етіңіз';
 
   @override
   String get confirmExit => 'Шығуды растау';
 
   @override
-  String get showConfirmationBeforeExiting => 'Шығу алдында растауды көрсетіңіз';
+  String get showConfirmationBeforeExiting =>
+      'Шығу алдында растауды көрсетіңіз';
 
   @override
-  String get blockContentWithRatings => 'Келесі рейтингтері бар мазмұнды блоктау:';
+  String get blockContentWithRatings =>
+      'Келесі рейтингтері бар мазмұнды блоктау:';
 
   @override
-  String get noContentRatingsFound => 'Бұл серверде әлі мазмұн рейтингтері табылмады.';
+  String get noContentRatingsFound =>
+      'Бұл серверде әлі мазмұн рейтингтері табылмады.';
 
   @override
-  String get couldNotLoadServerRatings => 'Сервер рейтингтерін жүктеу мүмкін болмады. Тек сақталған рейтингтерді көрсету.';
+  String get couldNotLoadServerRatings =>
+      'Сервер рейтингтерін жүктеу мүмкін болмады. Тек сақталған рейтингтерді көрсету.';
 
   @override
-  String get couldNotRefreshRatings => 'Серверден бағалауларды жаңарту мүмкін болмады. Сақталған рейтингтер көрсетілуде.';
+  String get couldNotRefreshRatings =>
+      'Серверден бағалауларды жаңарту мүмкін болмады. Сақталған рейтингтер көрсетілуде.';
 
   @override
   String get enablePinCode => 'PIN кодын қосыңыз';
@@ -5486,10 +5755,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get pinSynced => 'PIN синхрондалды';
 
   @override
-  String get pinResetFailed => 'Сервердегі PIN кодын өшіру мүмкін болмады. Ол әлі де орнатылған болса, сервер әкімшісінен алып тастауды сұраңыз.';
+  String get pinResetFailed =>
+      'Сервердегі PIN кодын өшіру мүмкін болмады. Ол әлі де орнатылған болса, сервер әкімшісінен алып тастауды сұраңыз.';
 
   @override
-  String get requirePinToAccess => 'Тіркелгіңізге кіру үшін PIN кодын талап етіңіз';
+  String get requirePinToAccess =>
+      'Тіркелгіңізге кіру үшін PIN кодын талап етіңіз';
 
   @override
   String get changePin => 'PIN кодын өзгерту';
@@ -5510,7 +5781,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get inAppScreensaver => 'Қолданба ішіндегі скринсейвер';
 
   @override
-  String get enableBuiltInScreensaver => 'Кірістірілген экран сақтағышын қосыңыз';
+  String get enableBuiltInScreensaver =>
+      'Кірістірілген экран сақтағышын қосыңыз';
 
   @override
   String get mode => 'Режим';
@@ -5536,19 +5808,23 @@ class AppLocalizationsKk extends AppLocalizations {
   String get dimmingLevel => 'Күңгірттеу деңгейі';
 
   @override
-  String get screensaverDuringAudio => 'Музыка мен аудиокітаптар кезінде көрсету';
+  String get screensaverDuringAudio =>
+      'Музыка мен аудиокітаптар кезінде көрсету';
 
   @override
-  String get screensaverDuringAudioDescription => 'Мұқаба суреті экранда сағаттап тұрып қалмауы үшін аудио ойнап жатқанда экран қорғағышты іске қосуға рұқсат беру.';
+  String get screensaverDuringAudioDescription =>
+      'Мұқаба суреті экранда сағаттап тұрып қалмауы үшін аудио ойнап жатқанда экран қорғағышты іске қосуға рұқсат беру.';
 
   @override
   String get sleepAfterIdle => 'Теледидардың ұйқыға кету уақыты';
 
   @override
-  String get sleepAfterIdleDescriptionAndroid => 'Теледидардың өз экран қорғағышы мен ұйқы таймері іске қосылуы үшін ешқандай батырма басылмай осы уақыт өткен соң Moonfin қолданбасын жабу. Кідіртілген мазмұн алдымен тоқтатылады, сондықтан жалғастыру нүктесі сақталады.';
+  String get sleepAfterIdleDescriptionAndroid =>
+      'Теледидардың өз экран қорғағышы мен ұйқы таймері іске қосылуы үшін ешқандай батырма басылмай осы уақыт өткен соң Moonfin қолданбасын жабу. Кідіртілген мазмұн алдымен тоқтатылады, сондықтан жалғастыру нүктесі сақталады.';
 
   @override
-  String get sleepAfterIdleDescriptionAppleTv => 'Осы уақыт ішінде ешбір түйме басылмаса, экран Apple TV құрылғысының өз экран қорғағышы мен ұйқы режиміне өтеді. Moonfin қолданбасы ашық қалады, сондықтан тоқтаған жеріңізден жалғастыра аласыз.';
+  String get sleepAfterIdleDescriptionAppleTv =>
+      'Осы уақыт ішінде ешбір түйме басылмаса, экран Apple TV құрылғысының өз экран қорғағышы мен ұйқы режиміне өтеді. Moonfin қолданбасы ашық қалады, сондықтан тоқтаған жеріңізден жалғастыра аласыз.';
 
   @override
   String get maxAgeRating => 'Максималды жас рейтингі';
@@ -5568,7 +5844,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get onlyShowRatedContent => 'Тек бағаланған мазмұнды көрсетіңіз';
 
   @override
-  String get displayClockDuringScreensaver => 'Скринсейвер кезінде сағатты көрсету';
+  String get displayClockDuringScreensaver =>
+      'Скринсейвер кезінде сағатты көрсету';
 
   @override
   String get clockModeStatic => 'Тұрақты';
@@ -5677,36 +5954,45 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String watchingNowLiveSummaryToday(String users, String movies, String shows) {
+  String watchingNowLiveSummaryToday(
+    String users,
+    String movies,
+    String shows,
+  ) {
     return 'Бүгін $users адам қарады · $movies фильм · $shows сериал';
   }
 
   @override
-  String get showMdbListAndTmdbRatings => 'MDBList және TMDB рейтингтерін көрсету';
+  String get showMdbListAndTmdbRatings =>
+      'MDBList және TMDB рейтингтерін көрсету';
 
   @override
   String get ratingLabels => 'Бағалау белгілері';
 
   @override
-  String get showLabelsNextToIcons => 'Бағалау белгішелерінің жанында белгілерді көрсетіңіз';
+  String get showLabelsNextToIcons =>
+      'Бағалау белгішелерінің жанында белгілерді көрсетіңіз';
 
   @override
   String get ratingBadges => 'Баға белгілері';
 
   @override
-  String get showDecorativeBadges => 'Бағалардың артында сәндік белгілерді көрсетіңіз';
+  String get showDecorativeBadges =>
+      'Бағалардың артында сәндік белгілерді көрсетіңіз';
 
   @override
   String get episodeRatings => 'Эпизод рейтингтері';
 
   @override
-  String get showRatingsOnEpisodes => 'Жеке эпизодтар бойынша рейтингтерді көрсету';
+  String get showRatingsOnEpisodes =>
+      'Жеке эпизодтар бойынша рейтингтерді көрсету';
 
   @override
   String get ratingSources => 'Бағалау көздері';
 
   @override
-  String get ratingSourcesDescription => 'Қолданбада көрсетілген бағалау көздерін қосыңыз және қайта реттеңіз';
+  String get ratingSourcesDescription =>
+      'Қолданбада көрсетілген бағалау көздерін қосыңыз және қайта реттеңіз';
 
   @override
   String get pluginDetected => 'Плагин анықталды';
@@ -5715,7 +6001,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get pluginNotDetected => 'Плагин анықталмады';
 
   @override
-  String get pluginNotDetectedDescription => 'Сервер плагині қазір анықталмаған. Жергілікті параметрлер әлі де өздерінің сақталған мәндерін немесе кірістірілген әдепкі параметрлерді пайдаланады.';
+  String get pluginNotDetectedDescription =>
+      'Сервер плагині қазір анықталмаған. Жергілікті параметрлер әлі де өздерінің сақталған мәндерін немесе кірістірілген әдепкі параметрлерді пайдаланады.';
 
   @override
   String get moonbaseAddress => 'Moonbase мекенжайы';
@@ -5735,7 +6022,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get pluginSyncOff => 'Синхрондау өшірулі';
 
   @override
-  String get syncProfileDescription => 'Басқасын таңдағанша осы құрылғы сіз таңдаған профильмен синхрондалады.';
+  String get syncProfileDescription =>
+      'Басқасын таңдағанша осы құрылғы сіз таңдаған профильмен синхрондалады.';
 
   @override
   String get profileAppliesEverywhere => 'Барлық жерде қолданылады';
@@ -5815,34 +6103,42 @@ class AppLocalizationsKk extends AppLocalizations {
   String get enableSeerr => 'Seerr қосыңыз';
 
   @override
-  String get showSeerrInNavigation => 'Навигацияда Seerr көрсету (сервер плагинін қажет етеді)';
+  String get showSeerrInNavigation =>
+      'Навигацияда Seerr көрсету (сервер плагинін қажет етеді)';
 
   @override
-  String get seerrUnavailable => 'Қолжетімсіз, себебі сервер плагині Seerr қолдауы өшірілген.';
+  String get seerrUnavailable =>
+      'Қолжетімсіз, себебі сервер плагині Seerr қолдауы өшірілген.';
 
   @override
   String get nsfwFilter => 'NSFW сүзгісі';
 
   @override
-  String get hideAdultContent => 'Нәтижелерде ересектерге арналған мазмұнды жасыру';
+  String get hideAdultContent =>
+      'Нәтижелерде ересектерге арналған мазмұнды жасыру';
 
   @override
-  String get showMissingCollectionItems => 'Жинақтағы жетіспейтін элементтерді көрсету';
+  String get showMissingCollectionItems =>
+      'Жинақтағы жетіспейтін элементтерді көрсету';
 
   @override
-  String get showMissingCollectionItemsDesc => 'Жинақ беттерінде жетіспейтін элементтерді қамту';
+  String get showMissingCollectionItemsDesc =>
+      'Жинақ беттерінде жетіспейтін элементтерді қамту';
 
   @override
-  String get showSeerrAvailabilityBadges => 'Seerr қолжетімділік белгілерін көрсету';
+  String get showSeerrAvailabilityBadges =>
+      'Seerr қолжетімділік белгілерін көрсету';
 
   @override
-  String get showSeerrAvailabilityBadgesDescription => 'Бүкіл қолданбадағы постерлер мен маусымдарда Seerr күйін көрсету';
+  String get showSeerrAvailabilityBadgesDescription =>
+      'Бүкіл қолданбадағы постерлер мен маусымдарда Seerr күйін көрсету';
 
   @override
   String get seerrBadgeStyle => 'Белгі стилі';
 
   @override
-  String get seerrBadgeStyleDescription => '«Белгі» Seerr күй нүктесін бұрышқа орналастырады. «Баннер» күйді постердің жоғарғы жағына жолақ етіп көрсетеді.';
+  String get seerrBadgeStyleDescription =>
+      '«Белгі» Seerr күй нүктесін бұрышқа орналастырады. «Баннер» күйді постердің жоғарғы жағына жолақ етіп көрсетеді.';
 
   @override
   String get seerrBadgeStyleBadge => 'Белгі';
@@ -5854,37 +6150,41 @@ class AppLocalizationsKk extends AppLocalizations {
   String get seerrNotifyNewRequestsTitle => 'Жаңа сұраныс хабарландырулары';
 
   @override
-  String get seerrNotifyNewRequestsSubtitle => 'Біреу сұраныс жібергенде маған хабарлау';
+  String get seerrNotifyNewRequestsSubtitle =>
+      'Біреу сұраныс жібергенде маған хабарлау';
 
   @override
   String get seerrNotifyLibraryAddedTitle => 'Сұраныс жаңартулары';
 
   @override
-  String get seerrNotifyLibraryAddedSubtitle => 'Мақұлданды, қабылданбады және кітапханаңызға қосылды';
+  String get seerrNotifyLibraryAddedSubtitle =>
+      'Мақұлданды, қабылданбады және кітапханаңызға қосылды';
 
   @override
   String get seerrNotifyIssuesTitle => 'Мәселе жаңартулары';
 
   @override
-  String get seerrNotifyIssuesSubtitle => 'Жаңа мәселелер, жауаптар және шешімдер';
+  String get seerrNotifyIssuesSubtitle =>
+      'Жаңа мәселелер, жауаптар және шешімдер';
 
   @override
   String get seerrNotifyNewMediaTitle => 'Жаңа медиа қосылды';
 
   @override
-  String get seerrNotifyNewMediaSubtitle => 'Сервер кітапханасына қосылған кез келген жаңа медиа';
+  String get seerrNotifyNewMediaSubtitle =>
+      'Сервер кітапханасына қосылған кез келген жаңа медиа';
 
   @override
   String get seerrTestNotification => 'Сынақ хабарландыруын жіберу';
 
   @override
-  String get seerrTestNotificationDesc => 'Қолданба ішіндегі және фондағы push хабарландыруларын тексеру';
+  String get seerrTestNotificationDesc =>
+      'Қолданба ішіндегі және фондағы push хабарландыруларын тексеру';
 
   @override
   String seerrTestNotificationSentBody(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -5898,10 +6198,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get seerrTestNotificationPushDisabled => 'Қолданба ішіндегі хабарландыру жіберілді. Сервердің push-хабарландырулары қосылмаған.';
+  String get seerrTestNotificationPushDisabled =>
+      'Қолданба ішіндегі хабарландыру жіберілді. Сервердің push-хабарландырулары қосылмаған.';
 
   @override
-  String get seerrTestNotificationFailed => 'Сынақ хабарландыруын жіберу сәтсіз аяқталды';
+  String get seerrTestNotificationFailed =>
+      'Сынақ хабарландыруын жіберу сәтсіз аяқталды';
 
   @override
   String get seerrPushServerStatus => 'Серверлік push';
@@ -5919,10 +6221,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get notificationsTitle => 'Хабарландырулар';
 
   @override
-  String get notificationsSettingsSubtitle => 'Серверіңізден келетін ескертулер, тыныш сағаттар және тарих';
+  String get notificationsSettingsSubtitle =>
+      'Серверіңізден келетін ескертулер, тыныш сағаттар және тарих';
 
   @override
-  String get notificationsSeerrLink => 'Қандай сұраныс, мәселе және кітапхана ескертулерін алатыныңызды таңдаңыз';
+  String get notificationsSeerrLink =>
+      'Қандай сұраныс, мәселе және кітапхана ескертулерін алатыныңызды таңдаңыз';
 
   @override
   String get notificationsLibrarySection => 'Медиатека';
@@ -5931,7 +6235,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get notificationsNewEpisodes => 'Жаңа бөлімдер';
 
   @override
-  String get notificationsNewEpisodesDescription => 'Фильмдер туралы хабарландырулар әрдайым келеді. Сіз қарайтын сериалдар — таңдаулыларға қосқан не бастап қойған сериалдарыңыз.';
+  String get notificationsNewEpisodesDescription =>
+      'Фильмдер туралы хабарландырулар әрдайым келеді. Сіз қарайтын сериалдар — таңдаулыларға қосқан не бастап қойған сериалдарыңыз.';
 
   @override
   String get notificationsNewEpisodesAll => 'Барлық сериалдар';
@@ -5943,7 +6248,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get notificationsRecordings => 'Жазбалар';
 
   @override
-  String get notificationsRecordingsSubtitle => 'Жоспарлаған жазбаңыз аяқталғанда не қате шыққанда';
+  String get notificationsRecordingsSubtitle =>
+      'Жоспарлаған жазбаңыз аяқталғанда не қате шыққанда';
 
   @override
   String get notificationsOtherSection => 'Басқа';
@@ -5952,7 +6258,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get quietHours => 'Тыныш сағаттар';
 
   @override
-  String get quietHoursSubtitle => 'Телефон хабарландыруларын кідіртіп, тыныш сағаттар аяқталғанда бір қорытынды жіберу';
+  String get quietHoursSubtitle =>
+      'Телефон хабарландыруларын кідіртіп, тыныш сағаттар аяқталғанда бір қорытынды жіберу';
 
   @override
   String get quietHoursStart => 'Басталуы';
@@ -5967,7 +6274,6 @@ class AppLocalizationsKk extends AppLocalizations {
   String notificationHistoryUnread(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -5988,7 +6294,6 @@ class AppLocalizationsKk extends AppLocalizations {
   String testNotificationSent(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6005,7 +6310,6 @@ class AppLocalizationsKk extends AppLocalizations {
   String testNotificationRemoved(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6022,7 +6326,6 @@ class AppLocalizationsKk extends AppLocalizations {
   String testNotificationUnreachable(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6036,7 +6339,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get testNotificationNoDevices => 'Қолданба ішіндегі хабарландыру жіберілді. Push-хабарландыруларға тіркелген құрылғылар жоқ.';
+  String get testNotificationNoDevices =>
+      'Қолданба ішіндегі хабарландыру жіберілді. Push-хабарландыруларға тіркелген құрылғылар жоқ.';
 
   @override
   String get notificationChannelGeneral => 'Жалпы';
@@ -6074,10 +6378,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get discoverRows => 'Seerr ашу беті';
 
   @override
-  String get discoverRowsDescriptionPlugin => 'Seerr негізгі бетінде көрсетілетін жолдарды қосыңыз. Ретін өзгерту үшін сүйреңіз. Жеке рет Moonbase-пен синхрондалады.';
+  String get discoverRowsDescriptionPlugin =>
+      'Seerr негізгі бетінде көрсетілетін жолдарды қосыңыз. Ретін өзгерту үшін сүйреңіз. Жеке рет Moonbase-пен синхрондалады.';
 
   @override
-  String get discoverRowsDescription => 'Seerr негізгі бетінде көрсетілетін жолдарды қосыңыз. Ретін өзгерту үшін сүйреңіз. Жеке рет Moonbase-пен синхрондалады.';
+  String get discoverRowsDescription =>
+      'Seerr негізгі бетінде көрсетілетін жолдарды қосыңыз. Ретін өзгерту үшін сүйреңіз. Жеке рет Moonbase-пен синхрондалады.';
 
   @override
   String get enabled => 'Қосылған';
@@ -6106,22 +6412,27 @@ class AppLocalizationsKk extends AppLocalizations {
   String get checkForUpdatesNow => 'Қазір жаңартуларды тексеріңіз';
 
   @override
-  String get checksLatestDesktopRelease => 'Осы платформа үшін соңғы жұмыс үстелі шығарылымын тексереді';
+  String get checksLatestDesktopRelease =>
+      'Осы платформа үшін соңғы жұмыс үстелі шығарылымын тексереді';
 
   @override
   String get youAreUpToDate => 'Сіз жаңасыз.';
 
   @override
-  String get couldNotCheckForUpdates => 'Дәл қазір жаңартуларды тексеру мүмкін емес.';
+  String get couldNotCheckForUpdates =>
+      'Дәл қазір жаңартуларды тексеру мүмкін емес.';
 
   @override
-  String get noCompatibleUpdate => 'Бұл платформа үшін үйлесімді жаңарту бумасы табылмады.';
+  String get noCompatibleUpdate =>
+      'Бұл платформа үшін үйлесімді жаңарту бумасы табылмады.';
 
   @override
-  String get updateChecksNotSupported => 'Бұл платформада жаңартуды тексеруге қолдау көрсетілмейді.';
+  String get updateChecksNotSupported =>
+      'Бұл платформада жаңартуды тексеруге қолдау көрсетілмейді.';
 
   @override
-  String get updateNotificationsDisabled => 'Жаңарту хабарландырулары өшірілген.';
+  String get updateNotificationsDisabled =>
+      'Жаңарту хабарландырулары өшірілген.';
 
   @override
   String get pleaseWaitBeforeChecking => 'Қайта тексермес бұрын күте тұрыңыз.';
@@ -6141,7 +6452,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get updateNotifications => 'Хабарландыруларды жаңарту';
 
   @override
-  String get showWhenUpdatesAvailable => 'Жаңартулар қолжетімді болған кезде көрсету';
+  String get showWhenUpdatesAvailable =>
+      'Жаңартулар қолжетімді болған кезде көрсету';
 
   @override
   String updateAvailableTitle(String version) {
@@ -6167,10 +6479,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get watchedIndicatorsBackdrops => 'Қаралған көрсеткіштер, фон';
 
   @override
-  String get focusColorWatchedIndicatorsBackdrops => 'Фокус түсі, қаралған индикаторлар, фон';
+  String get focusColorWatchedIndicatorsBackdrops =>
+      'Фокус түсі, қаралған индикаторлар, фон';
 
   @override
-  String get navbarStyleToolbarAppearance => 'Navbar стилі, құралдар тақтасының түймелері, сыртқы түрі';
+  String get navbarStyleToolbarAppearance =>
+      'Navbar стилі, құралдар тақтасының түймелері, сыртқы түрі';
 
   @override
   String get featuredContentAppearance => 'Таңдаулы мазмұн, сыртқы түрі';
@@ -6285,7 +6599,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get seerrGetDifferentReleaseFailed => 'Жүктеуді алып тастау мүмкін болмады';
+  String get seerrGetDifferentReleaseFailed =>
+      'Жүктеуді алып тастау мүмкін болмады';
 
   @override
   String itemsCount(int count) {
@@ -6370,7 +6685,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestRefused => 'Сұраныс алып тасталмады. Оған қайта әрекет жасалған немесе бір бөлігі келіп түскен.';
+  String get removeFailedRequestRefused =>
+      'Сұраныс алып тасталмады. Оған қайта әрекет жасалған немесе бір бөлігі келіп түскен.';
 
   @override
   String removeOthersFailedRequestForTitle(String title, String name) {
@@ -6378,10 +6694,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestError => 'Сұранысты алып тастау мүмкін болмады. Қайта әрекет етіңіз.';
+  String get removeFailedRequestError =>
+      'Сұранысты алып тастау мүмкін болмады. Қайта әрекет етіңіз.';
 
   @override
-  String get itemNotFoundInLibrary => 'Элемент BooPlayer кітапханасынан табылмады';
+  String get itemNotFoundInLibrary =>
+      'Элемент BooPlayer кітапханасынан табылмады';
 
   @override
   String get errorSearchingLibrary => 'Кітапхананы іздеу қатесі';
@@ -6418,22 +6736,27 @@ class AppLocalizationsKk extends AppLocalizations {
   String get allSeasons => 'Барлық маусымдар';
 
   @override
-  String get seerrSeriesContinuing => 'Сериал жалғасуда · Келесі маусымдарды сұрауға болады';
+  String get seerrSeriesContinuing =>
+      'Сериал жалғасуда · Келесі маусымдарды сұрауға болады';
 
   @override
-  String get seerrSeriesMatchDescription => 'Бұл сериалды автоматты түрде сәйкестендіру мүмкін болмады. Төменнен дұрысын таңдаңыз.';
+  String get seerrSeriesMatchDescription =>
+      'Бұл сериалды автоматты түрде сәйкестендіру мүмкін болмады. Төменнен дұрысын таңдаңыз.';
 
   @override
-  String get seerrSeriesNoMatch => 'Бұл сериалға сәйкестік табылмады, сондықтан оған сұраныс жіберу мүмкін емес.';
+  String get seerrSeriesNoMatch =>
+      'Бұл сериалға сәйкестік табылмады, сондықтан оған сұраныс жіберу мүмкін емес.';
 
   @override
-  String get seerrSeriesMatchFailed => 'Sonarr қызметі бұл сериалға сәйкестік таба алмады немесе оған қосылу мүмкін болмады. Қайта әрекет етіңіз немесе сериалды Seerr қызметінде тексеріңіз.';
+  String get seerrSeriesMatchFailed =>
+      'Sonarr қызметі бұл сериалға сәйкестік таба алмады немесе оған қосылу мүмкін болмады. Қайта әрекет етіңіз немесе сериалды Seerr қызметінде тексеріңіз.';
 
   @override
   String get advancedOptions => 'Қосымша опциялар';
 
   @override
-  String get noServiceServersConfigured => 'Ешбір қызмет серверлері конфигурацияланбаған';
+  String get noServiceServersConfigured =>
+      'Ешбір қызмет серверлері конфигурацияланбаған';
 
   @override
   String get server => 'Сервер';
@@ -6584,7 +6907,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get issueDetailsOptional => 'Толығырақ (міндетті емес)';
 
   @override
-  String get issueDetailsRequiredHint => '«Басқа» санатында хабарлау үшін мәселені сипаттаңыз.';
+  String get issueDetailsRequiredHint =>
+      '«Басқа» санатында хабарлау үшін мәселені сипаттаңыз.';
 
   @override
   String issueDetailsTooLong(int max) {
@@ -6592,10 +6916,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get issueReportPrivate => 'Хабарламаңызды тек сіз бен әкімшілер көреді.';
+  String get issueReportPrivate =>
+      'Хабарламаңызды тек сіз бен әкімшілер көреді.';
 
   @override
-  String get issueReportSharedWithTracker => 'Хабарламаңызды Silo ішінде тек сіз бен әкімшілер көреді. Ол сіздің атыңызбен бірге әкімшілер қолданатын мәселелер трекеріне де жіберіледі.';
+  String get issueReportSharedWithTracker =>
+      'Хабарламаңызды Silo ішінде тек сіз бен әкімшілер көреді. Ол сіздің атыңызбен бірге әкімшілер қолданатын мәселелер трекеріне де жіберіледі.';
 
   @override
   String get issueReported => 'Мәселе туралы хабарланды';
@@ -6620,34 +6946,42 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get issueCommentSharedWithTracker => 'Пікірлер сервер әкімшілері қолданатын мәселелер трекеріне де жіберіледі.';
+  String get issueCommentSharedWithTracker =>
+      'Пікірлер сервер әкімшілері қолданатын мәселелер трекеріне де жіберіледі.';
 
   @override
   String get withdrawIssueAction => 'Мәселені қайтарып алу';
 
   @override
-  String get withdrawIssueConfirm => 'Бұл мәселе қайтарып алынсын ба? Сіздің хабарламаңыз бен пікірлеріңіз жойылады.';
+  String get withdrawIssueConfirm =>
+      'Бұл мәселе қайтарып алынсын ба? Сіздің хабарламаңыз бен пікірлеріңіз жойылады.';
 
   @override
-  String get deleteSiloIssueConfirm => 'Бұл мәселе жойылсын ба? Оның хабарламалары мен хронологиясы жойылады. Мәселелер трекеріндегі көшірмесі сақталады.';
+  String get deleteSiloIssueConfirm =>
+      'Бұл мәселе жойылсын ба? Оның хабарламалары мен хронологиясы жойылады. Мәселелер трекеріндегі көшірмесі сақталады.';
 
   @override
-  String get issueReportDisabled => 'Бұл серверде мәселелер туралы хабарлау өшірілген.';
+  String get issueReportDisabled =>
+      'Бұл серверде мәселелер туралы хабарлау өшірілген.';
 
   @override
   String get issueReportUnavailable => 'Бұл мазмұн сізге енді қолжетімсіз.';
 
   @override
-  String get issueReportQuota => 'Сізде ашық мәселелер тым көп. Олардың біразы шешілгеннен кейін жаңасын жібере аласыз.';
+  String get issueReportQuota =>
+      'Сізде ашық мәселелер тым көп. Олардың біразы шешілгеннен кейін жаңасын жібере аласыз.';
 
   @override
-  String get issueReportLater => 'Қазір бұдан көп мәселе туралы хабарлай алмайсыз. Кейінірек қайта әрекет етіңіз.';
+  String get issueReportLater =>
+      'Қазір бұдан көп мәселе туралы хабарлай алмайсыз. Кейінірек қайта әрекет етіңіз.';
 
   @override
-  String get issueReportFailed => 'Бұл мәселе туралы хабарлау мүмкін болмады. Қайта әрекет етіңіз.';
+  String get issueReportFailed =>
+      'Бұл мәселе туралы хабарлау мүмкін болмады. Қайта әрекет етіңіз.';
 
   @override
-  String get issueActionFailed => 'Бұл мәселені жаңарту мүмкін болмады. Қайта әрекет етіңіз.';
+  String get issueActionFailed =>
+      'Бұл мәселені жаңарту мүмкін болмады. Қайта әрекет етіңіз.';
 
   @override
   String get whatsWrong => 'Не дұрыс емес?';
@@ -6945,37 +7279,46 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminExitTooltip => 'Әкімшіден шығыңыз';
 
   @override
-  String get adminPremiereNoteLiveTv => 'Тікелей эфир үшін Emby Premiere қажет. Онсыз сервер арналарды импорттамайды және ештеңе жазбайды.';
+  String get adminPremiereNoteLiveTv =>
+      'Тікелей эфир үшін Emby Premiere қажет. Онсыз сервер арналарды импорттамайды және ештеңе жазбайды.';
 
   @override
-  String get adminPremiereNoteBackups => 'Сынақ мерзімі аяқталғаннан кейін «Backup & Restore» үшін Emby Premiere қажет болады.';
+  String get adminPremiereNoteBackups =>
+      'Сынақ мерзімі аяқталғаннан кейін «Backup & Restore» үшін Emby Premiere қажет болады.';
 
   @override
   String get adminGeneralRunAtStartup => 'Жүйе қосылғанда серверді іске қосу';
 
   @override
-  String get adminGeneralLaunchWebApp => 'Сервер іске қосылғанда веб-қолданбаны браузерде ашу';
+  String get adminGeneralLaunchWebApp =>
+      'Сервер іске қосылғанда веб-қолданбаны браузерде ашу';
 
   @override
   String get adminGeneralBannerText => 'Басты экран баннерінің мәтіні';
 
   @override
-  String get adminGeneralBannerTextHelp => 'Барлық пайдаланушының басты экранында көрсетіледі';
+  String get adminGeneralBannerTextHelp =>
+      'Барлық пайдаланушының басты экранында көрсетіледі';
 
   @override
-  String get adminGeneralSectionMaintenance => 'Техникалық қызмет көрсету режимі';
+  String get adminGeneralSectionMaintenance =>
+      'Техникалық қызмет көрсету режимі';
 
   @override
-  String get adminGeneralMaintenanceMode => 'Серверді техникалық қызмет көрсету режиміне ауыстыру';
+  String get adminGeneralMaintenanceMode =>
+      'Серверді техникалық қызмет көрсету режиміне ауыстыру';
 
   @override
-  String get adminGeneralMaintenanceModeHelp => 'Пайдаланушылар тек техникалық қызмет көрсету хабарламасын көреді.';
+  String get adminGeneralMaintenanceModeHelp =>
+      'Пайдаланушылар тек техникалық қызмет көрсету хабарламасын көреді.';
 
   @override
-  String get adminGeneralMaintenanceMessage => 'Техникалық қызмет көрсету хабарламасы';
+  String get adminGeneralMaintenanceMessage =>
+      'Техникалық қызмет көрсету хабарламасы';
 
   @override
-  String get adminGeneralMaintenanceMessageHelp => 'Әр пайдаланушының өз тілінде жалпы хабарлама көрсету үшін бос қалдырыңыз.';
+  String get adminGeneralMaintenanceMessageHelp =>
+      'Әр пайдаланушының өз тілінде жалпы хабарлама көрсету үшін бос қалдырыңыз.';
 
   @override
   String get adminGeneralSectionUpdates => 'Автоматты жаңартулар';
@@ -6984,10 +7327,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminGeneralAutoUpdate => 'Серверді автоматты түрде жаңарту';
 
   @override
-  String get adminGeneralAutoRestart => 'Жаңартуларды қолдану үшін автоматты түрде қайта іске қосу';
+  String get adminGeneralAutoRestart =>
+      'Жаңартуларды қолдану үшін автоматты түрде қайта іске қосу';
 
   @override
-  String get adminGeneralAutoRestartHelp => 'Сервер тек белсенді пайдаланушылар болмаған кезде ғана қайта іске қосылады.';
+  String get adminGeneralAutoRestartHelp =>
+      'Сервер тек белсенді пайдаланушылар болмаған кезде ғана қайта іске қосылады.';
 
   @override
   String adminTaskTriggerSystemEvent(String event) {
@@ -6995,13 +7340,16 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get adminPluginNeedsPremiere => '14 күндік тегін сынақ мерзімінен кейін Emby Premiere қажет';
+  String get adminPluginNeedsPremiere =>
+      '14 күндік тегін сынақ мерзімінен кейін Emby Premiere қажет';
 
   @override
-  String get adminEmbyBackupsHelp => 'Emby сервері сақтық көшірмені өзінің «Backup & Restore» плагині арқылы жасайды.';
+  String get adminEmbyBackupsHelp =>
+      'Emby сервері сақтық көшірмені өзінің «Backup & Restore» плагині арқылы жасайды.';
 
   @override
-  String get adminEmbyBackupsNoPlugin => '«Backup & Restore» плагині орнатылмаған. Бұл сервердің сақтық көшірмесін жасау үшін оны плагиндер каталогынан орнатыңыз.';
+  String get adminEmbyBackupsNoPlugin =>
+      '«Backup & Restore» плагині орнатылмаған. Бұл сервердің сақтық көшірмесін жасау үшін оны плагиндер каталогынан орнатыңыз.';
 
   @override
   String get adminEmbyBackupNow => 'Қазір сақтық көшірме жасау';
@@ -7026,46 +7374,57 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminEmbyRestoreServerId => 'Сервер ID нөмірін қалпына келтіру';
 
   @override
-  String get adminEmbyRestoreServerIdHelp => 'Бір сақтық көшірмені бірнеше серверге қалпына келтірген кезде мұны өшіріп қойыңыз.';
+  String get adminEmbyRestoreServerIdHelp =>
+      'Бір сақтық көшірмені бірнеше серверге қалпына келтірген кезде мұны өшіріп қойыңыз.';
 
   @override
-  String get adminEmbyRestoreShuttingDown => 'Қалпына келтіру аяқталды, сервер өшірілуде. Өздігінен қайта іске қосылмаса, оны қолмен іске қосыңыз.';
+  String get adminEmbyRestoreShuttingDown =>
+      'Қалпына келтіру аяқталды, сервер өшірілуде. Өздігінен қайта іске қосылмаса, оны қолмен іске қосыңыз.';
 
   @override
-  String get adminHiddenRemotely => 'Қашықтан қосылғанда кіру экрандарынан жасыру';
+  String get adminHiddenRemotely =>
+      'Қашықтан қосылғанда кіру экрандарынан жасыру';
 
   @override
-  String get adminHiddenFromUnusedDevices => 'Бұрын кірмеген құрылғылардың кіру экрандарынан жасыру';
+  String get adminHiddenFromUnusedDevices =>
+      'Бұрын кірмеген құрылғылардың кіру экрандарынан жасыру';
 
   @override
-  String get adminSimultaneousStreamLimitHelp => 'Бұл пайдаланушының бір уақытта қанша бейне ойната алатынын шектейді.';
+  String get adminSimultaneousStreamLimitHelp =>
+      'Бұл пайдаланушының бір уақытта қанша бейне ойната алатынын шектейді.';
 
   @override
   String get adminUnlimited => 'Шексіз';
 
   @override
-  String get adminAutoRemoteQuality => 'Қашықтан ойнатудың автоматты сапасы (Мбит/с)';
+  String get adminAutoRemoteQuality =>
+      'Қашықтан ойнатудың автоматты сапасы (Мбит/с)';
 
   @override
-  String get adminAutoRemoteQualityHelp => 'Ойнатқышта автоматты сапа таңдалғанда қашықтан қосылу үшін қолданылады. Автоматты түрде анықтау үшін бос қалдырыңыз.';
+  String get adminAutoRemoteQualityHelp =>
+      'Ойнатқышта автоматты сапа таңдалғанда қашықтан қосылу үшін қолданылады. Автоматты түрде анықтау үшін бос қалдырыңыз.';
 
   @override
   String get adminAllowCameraUpload => 'Камерадан жүктеп салуға рұқсат беру';
 
   @override
-  String get adminAllowSubtitleDownloading => 'Субтитрлерді жүктеп алуға рұқсат беру';
+  String get adminAllowSubtitleDownloading =>
+      'Субтитрлерді жүктеп алуға рұқсат беру';
 
   @override
   String get adminAllowMediaConversion => 'Медианы түрлендіруге рұқсат беру';
 
   @override
-  String get adminAllowSyncTranscoding => 'Транскодтауды қажет ететін файлдарды жүктеп алуға рұқсат беру';
+  String get adminAllowSyncTranscoding =>
+      'Транскодтауды қажет ететін файлдарды жүктеп алуға рұқсат беру';
 
   @override
-  String get adminAllowSharingPersonalItems => 'Ойнату тізімдерін басқа пайдаланушылармен бөлісуге рұқсат беру';
+  String get adminAllowSharingPersonalItems =>
+      'Ойнату тізімдерін басқа пайдаланушылармен бөлісуге рұқсат беру';
 
   @override
-  String get adminAllowPreferenceAccess => 'Өз құпиясөзі мен профиль суретін өзгертуге рұқсат беру';
+  String get adminAllowPreferenceAccess =>
+      'Өз құпиясөзі мен профиль суретін өзгертуге рұқсат беру';
 
   @override
   String get adminTagMode => 'Тег режимі';
@@ -7074,10 +7433,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminEmbyConnect => 'Emby Қосылу';
 
   @override
-  String get adminEmbyConnectUser => 'Emby Connect пайдаланушы аты немесе эл. поштасы';
+  String get adminEmbyConnectUser =>
+      'Emby Connect пайдаланушы аты немесе эл. поштасы';
 
   @override
-  String get adminEmbyConnectHelp => 'Бұл пайдаланушыға сервер мекенжайын білмей-ақ кез келген Emby қолданбасынан кіруге мүмкіндік береді.';
+  String get adminEmbyConnectHelp =>
+      'Бұл пайдаланушыға сервер мекенжайын білмей-ақ кез келген Emby қолданбасынан кіруге мүмкіндік береді.';
 
   @override
   String get adminEmbyConnectLink => 'Байланыстыру';
@@ -7086,16 +7447,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminEmbyConnectUnlink => 'Байланысты үзу';
 
   @override
-  String get adminEmbyConnectLinked => 'Emby Connect есептік жазбасына байланыстырылған';
+  String get adminEmbyConnectLinked =>
+      'Emby Connect есептік жазбасына байланыстырылған';
 
   @override
-  String get adminEmbyConnectPending => 'Шақыру жіберілді. Оны қабылдағаннан кейін байланыс орнатылады.';
+  String get adminEmbyConnectPending =>
+      'Шақыру жіберілді. Оны қабылдағаннан кейін байланыс орнатылады.';
 
   @override
   String get adminEmbyConnectUnlinked => 'Emby Connect байланысы алып тасталды';
 
   @override
-  String get adminEmbyConnectNotFound => 'Мұндай пайдаланушы аты немесе эл. поштасы бар Emby Connect есептік жазбасы табылмады.';
+  String get adminEmbyConnectNotFound =>
+      'Мұндай пайдаланушы аты немесе эл. поштасы бар Emby Connect есептік жазбасы табылмады.';
 
   @override
   String get adminLibImportPlaylists => 'Ойнату тізімі файлдарын импорттау';
@@ -7104,13 +7468,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibExcludeFromSearch => 'Жалпы іздеуден алып тастау';
 
   @override
-  String get adminLibForcedSubtitlesOnly => 'Тек мәжбүрлі субтитрлерді жүктеп алу';
+  String get adminLibForcedSubtitlesOnly =>
+      'Тек мәжбүрлі субтитрлерді жүктеп алу';
 
   @override
-  String get adminLibImportCollections => 'Метадеректер жүктеушілерінен жинақтарды импорттау';
+  String get adminLibImportCollections =>
+      'Метадеректер жүктеушілерінен жинақтарды импорттау';
 
   @override
-  String get adminLibThumbnailInterval => 'Алдын ала қарау нобайларының аралығы';
+  String get adminLibThumbnailInterval =>
+      'Алдын ала қарау нобайларының аралығы';
 
   @override
   String adminLibThumbnailEverySeconds(int count) {
@@ -7121,7 +7488,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibThumbnailAtChapters => 'Тарау белгілерінде';
 
   @override
-  String get adminLibSaveThumbnailsWithMedia => 'Алдын ала қарау нобайларын медиа қалталарына сақтау';
+  String get adminLibSaveThumbnailsWithMedia =>
+      'Алдын ала қарау нобайларын медиа қалталарына сақтау';
 
   @override
   String get adminLibrarySectionMarkers => 'Кіріспе белгілері';
@@ -7130,13 +7498,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibIntroDetection => 'Кіріспелерді анықтау';
 
   @override
-  String get adminLibIntroDetectionDuringScan => 'Кітапхананы сканерлеу кезінде кіріспелерді анықтау';
+  String get adminLibIntroDetectionDuringScan =>
+      'Кітапхананы сканерлеу кезінде кіріспелерді анықтау';
 
   @override
   String get adminProviderEmbyGuide => 'Emby телебағдарлама деректері';
 
   @override
-  String get adminLiveTvEmbyGuideSelectLineup => 'Арналар топтамасын таңдаңыз. Егер ештеңе көрсетілмесе, пошта индексін тексеріңіз. Топтамалар үшін Emby Premiere қажет.';
+  String get adminLiveTvEmbyGuideSelectLineup =>
+      'Арналар топтамасын таңдаңыз. Егер ештеңе көрсетілмесе, пошта индексін тексеріңіз. Топтамалар үшін Emby Premiere қажет.';
 
   @override
   String get adminLiveTvWakeServer => 'Жазбалар үшін серверді ояту';
@@ -7145,16 +7515,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminDrawerLiveTvChannels => 'Тікелей эфир арналары';
 
   @override
-  String get adminPageDescLiveTvChannels => 'Арналарды қосып-өшіріп, ретін белгілеңіз';
+  String get adminPageDescLiveTvChannels =>
+      'Арналарды қосып-өшіріп, ретін белгілеңіз';
 
   @override
-  String get adminLiveTvChannelsEmpty => 'Әзірге арналар жоқ. Тюнер бапталған соң және сервер оның арналарын импорттағаннан кейін олар осында көрсетіледі.';
+  String get adminLiveTvChannelsEmpty =>
+      'Әзірге арналар жоқ. Тюнер бапталған соң және сервер оның арналарын импорттағаннан кейін олар осында көрсетіледі.';
 
   @override
   String get adminTranscodingHwaAdvanced => 'Кеңейтілген';
 
   @override
-  String get adminTranscodingHwaHelp => 'Кеңейтілген режим аппараттық кодектерді таңдауға және реттеуге мүмкіндік береді.';
+  String get adminTranscodingHwaHelp =>
+      'Кеңейтілген режим аппараттық кодектерді таңдауға және реттеуге мүмкіндік береді.';
 
   @override
   String get adminTranscodingHwDecoders => 'Қалаулы аппараттық декодерлер';
@@ -7163,76 +7536,95 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminTranscodingHwEncoders => 'Қалаулы аппараттық энкодерлер';
 
   @override
-  String get adminTranscodingTempPathHelp => 'Транскодер жұмыс файлдарын сақтайтын орын. Сервердің деректер қалтасын пайдалану үшін бос қалдырыңыз.';
+  String get adminTranscodingTempPathHelp =>
+      'Транскодер жұмыс файлдарын сақтайтын орын. Сервердің деректер қалтасын пайдалану үшін бос қалдырыңыз.';
 
   @override
-  String get adminTranscodingThrottleHelp => 'CPU жүктемесін азайту үшін жеткілікті буфер жиналған соң транскодтауды баяулатады.';
+  String get adminTranscodingThrottleHelp =>
+      'CPU жүктемесін азайту үшін жеткілікті буфер жиналған соң транскодтауды баяулатады.';
 
   @override
-  String get adminTranscodingDownmixHelp => 'Аудио арналары біріктірілгенде (downmix) дыбыс деңгейін арттырады. 1 мәні бастапқы дыбыс деңгейін сақтайды.';
+  String get adminTranscodingDownmixHelp =>
+      'Аудио арналары біріктірілгенде (downmix) дыбыс деңгейін арттырады. 1 мәні бастапқы дыбыс деңгейін сақтайды.';
 
   @override
-  String get adminTranscodingFontExtraction => 'Қаріптерді нақты уақытта бөліп алуға рұқсат беру';
+  String get adminTranscodingFontExtraction =>
+      'Қаріптерді нақты уақытта бөліп алуға рұқсат беру';
 
   @override
-  String get adminTranscodingMaxResolution => 'Ең жоғары транскодтау ажыратымдылығы';
+  String get adminTranscodingMaxResolution =>
+      'Ең жоғары транскодтау ажыратымдылығы';
 
   @override
-  String get adminTranscodingMaxResolutionHelp => 'Қолданба қандай сапаны сұраса да, әрбір транскодтауға қойылатын шектеу.';
+  String get adminTranscodingMaxResolutionHelp =>
+      'Қолданба қандай сапаны сұраса да, әрбір транскодтауға қойылатын шектеу.';
 
   @override
-  String get adminTranscodingToneMapSoftware => 'Бағдарламалық транскодтаудағы реңк сәйкестендіру';
+  String get adminTranscodingToneMapSoftware =>
+      'Бағдарламалық транскодтаудағы реңк сәйкестендіру';
 
   @override
-  String get adminTranscodingToneMapHardware => 'Аппараттық транскодтаудағы реңк сәйкестендіру';
+  String get adminTranscodingToneMapHardware =>
+      'Аппараттық транскодтаудағы реңк сәйкестендіру';
 
   @override
-  String get adminTranscodingToneMapHelp => 'HDR бейнесі транскодталған кезде күңгірт әрі солғын көрінбеуін қамтамасыз етеді.';
+  String get adminTranscodingToneMapHelp =>
+      'HDR бейнесі транскодталған кезде күңгірт әрі солғын көрінбеуін қамтамасыз етеді.';
 
   @override
   String get adminNetworkingLocalAddress => 'Жергілікті IP мекенжайы';
 
   @override
-  String get adminNetworkingLocalAddressHelp => 'Сервер қолданбаларға беретін жергілікті мекенжай. Автоматты түрде анықтау үшін бос қалдырыңыз.';
+  String get adminNetworkingLocalAddressHelp =>
+      'Сервер қолданбаларға беретін жергілікті мекенжай. Автоматты түрде анықтау үшін бос қалдырыңыз.';
 
   @override
-  String get adminNetworkingBehindProxy => 'HTTPS қосылымы кері прокси арқылы өңделеді';
+  String get adminNetworkingBehindProxy =>
+      'HTTPS қосылымы кері прокси арқылы өңделеді';
 
   @override
   String get adminNetworkingExternalDomain => 'Сыртқы домен';
 
   @override
-  String get adminNetworkingExternalDomainHelp => 'Қашықтан қосылуға арналған домен немесе динамикалық DNS атауы (протокол мен портсыз). Арнайы сертификат үшін қажет.';
+  String get adminNetworkingExternalDomainHelp =>
+      'Қашықтан қосылуға арналған домен немесе динамикалық DNS атауы (протокол мен портсыз). Арнайы сертификат үшін қажет.';
 
   @override
   String get adminNetworkingUpnp => 'Порттарды автоматты бағыттауды қосу';
 
   @override
-  String get adminNetworkingUpnpHelp => 'UPnP арқылы сыртқы портты жергілікті портқа бағыттауға тырысады. Кейбір роутерлер мұны қолдамайды.';
+  String get adminNetworkingUpnpHelp =>
+      'UPnP арқылы сыртқы портты жергілікті портқа бағыттауға тырысады. Кейбір роутерлер мұны қолдамайды.';
 
   @override
-  String get adminNetworkingProxyHeaders => 'Клиент мекенжайлары үшін прокси тақырыптарын оқу';
+  String get adminNetworkingProxyHeaders =>
+      'Клиент мекенжайлары үшін прокси тақырыптарын оқу';
 
   @override
-  String get adminNetworkingProxyHeadersHelp => 'Әр клиенттің мекенжайын табу үшін X-Forwarded-For сияқты тақырыптарды пайдаланады. Тек кері прокси арқылы жұмыс істегенде ғана қосыңыз.';
+  String get adminNetworkingProxyHeadersHelp =>
+      'Әр клиенттің мекенжайын табу үшін X-Forwarded-For сияқты тақырыптарды пайдаланады. Тек кері прокси арқылы жұмыс істегенде ғана қосыңыз.';
 
   @override
-  String get adminNetworkingProxyHeadersRemote => 'Тек қашықтағы мекенжайларды қамтығанда';
+  String get adminNetworkingProxyHeadersRemote =>
+      'Тек қашықтағы мекенжайларды қамтығанда';
 
   @override
   String get adminNetworkingIpv4Only => 'Шығыс сұраулар үшін IPv4 қолдану';
 
   @override
-  String get adminNetworkingIpv4OnlyHelp => 'Метадеректер провайдерлері мен басқа қызметтерге IPv6 арқылы қол жеткізу мүмкін болмаған кезде.';
+  String get adminNetworkingIpv4OnlyHelp =>
+      'Метадеректер провайдерлері мен басқа қызметтерге IPv6 арқылы қол жеткізу мүмкін болмаған кезде.';
 
   @override
   String get adminOnePerLine => 'Әр жолға біреуден';
 
   @override
-  String get adminStreamingStreamLimit => 'Бір уақыттағы бейне ағындарының ең көп саны';
+  String get adminStreamingStreamLimit =>
+      'Бір уақыттағы бейне ағындарының ең көп саны';
 
   @override
-  String get adminStreamingStreamLimitHelp => 'Серверде бір уақытта қанша бейне ойнатыла алатынын көрсетеді. 0 мәні шектеу жоқ екенін білдіреді.';
+  String get adminStreamingStreamLimitHelp =>
+      'Серверде бір уақытта қанша бейне ойнатыла алатынын көрсетеді. 0 мәні шектеу жоқ екенін білдіреді.';
 
   @override
   String get adminSyncJobsConversions => 'Түрлендіру жұмыстары';
@@ -7281,52 +7673,63 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPageDescDatabase => 'Кэш өлшемі және күтімі';
 
   @override
-  String get adminDatabaseWarning => 'Бұл кеңейтілген баптаулар. Өзгертуге нақты себеп болмаса, әдепкі мәндерінде қалдырыңыз.';
+  String get adminDatabaseWarning =>
+      'Бұл кеңейтілген баптаулар. Өзгертуге нақты себеп болмаса, әдепкі мәндерінде қалдырыңыз.';
 
   @override
   String get adminDatabaseCacheSize => 'Дерекқор кэшінің өлшемі (MB)';
 
   @override
-  String get adminDatabaseCacheSizeHelp => 'Сервер әр дерекқор файлының қанша бөлігін жадта сақтайтынын көрсетеді. Үлкен мән сервер жұмысын жылдамдатуы мүмкін. Қайта іске қосқаннан кейін күшіне енеді.';
+  String get adminDatabaseCacheSizeHelp =>
+      'Сервер әр дерекқор файлының қанша бөлігін жадта сақтайтынын көрсетеді. Үлкен мән сервер жұмысын жылдамдатуы мүмкін. Қайта іске қосқаннан кейін күшіне енеді.';
 
   @override
-  String get adminDatabaseOptimize => 'Сервер жұмысын аяқтағанда дерекқорды оңтайландыру';
+  String get adminDatabaseOptimize =>
+      'Сервер жұмысын аяқтағанда дерекқорды оңтайландыру';
 
   @override
-  String get adminDatabaseOptimizeHelp => 'Әдетте бұл ештеңе істемейді, бірақ кейде сервер сұрауларын жақсарту үшін талдау жүргізеді. Жұмысты аяқтау ұзағырақ созылуы мүмкін.';
+  String get adminDatabaseOptimizeHelp =>
+      'Әдетте бұл ештеңе істемейді, бірақ кейде сервер сұрауларын жақсарту үшін талдау жүргізеді. Жұмысты аяқтау ұзағырақ созылуы мүмкін.';
 
   @override
   String get adminDatabaseAnalysisLimit => 'Талдау жолдарының шегі';
 
   @override
-  String get adminDatabaseAnalysisLimitHelp => 'Оңтайландыру кезеңі әр индекстен шамамен қанша жол оқитынын көрсетеді. Көбірек жол дәлірек нәтиже береді, бірақ жұмысты аяқтауды баяулатуы мүмкін.';
+  String get adminDatabaseAnalysisLimitHelp =>
+      'Оңтайландыру кезеңі әр индекстен шамамен қанша жол оқитынын көрсетеді. Көбірек жол дәлірек нәтиже береді, бірақ жұмысты аяқтауды баяулатуы мүмкін.';
 
   @override
   String get adminDatabaseVacuum => 'Келесі іске қосуда дерекқорды ықшамдау';
 
   @override
-  String get adminDatabaseVacuumHelp => 'Дерекқор файлын ең аз орын алатындай етіп қайта құрастырады, бұл өнімділікті жақсартуы мүмкін. Бұл процесс кезінде серверді пайдалану мүмкін емес және барысы көрсетілмейді, сондықтан оны мәжбүрлеп жаппаңыз. Осы іске қосудан кейін бұл баптау өзі өшіріледі.';
+  String get adminDatabaseVacuumHelp =>
+      'Дерекқор файлын ең аз орын алатындай етіп қайта құрастырады, бұл өнімділікті жақсартуы мүмкін. Бұл процесс кезінде серверді пайдалану мүмкін емес және барысы көрсетілмейді, сондықтан оны мәжбүрлеп жаппаңыз. Осы іске қосудан кейін бұл баптау өзі өшіріледі.';
 
   @override
   String get adminDrawerCinemaIntros => 'Кино кіріспелері';
 
   @override
-  String get adminPageDescCinemaIntros => 'Ойнату алдындағы трейлерлер мен кіріспелер';
+  String get adminPageDescCinemaIntros =>
+      'Ойнату алдындағы трейлерлер мен кіріспелер';
 
   @override
-  String get adminCinemaIntrosPlayBefore => 'Кіріспелерді мыналардың алдында ойнату';
+  String get adminCinemaIntrosPlayBefore =>
+      'Кіріспелерді мыналардың алдында ойнату';
 
   @override
-  String get adminCinemaIntrosUpcoming => 'Жаңа және алдағы фильмдердің трейлерлерін қосу';
+  String get adminCinemaIntrosUpcoming =>
+      'Жаңа және алдағы фильмдердің трейлерлерін қосу';
 
   @override
   String get adminCinemaIntrosOlder => 'Ескі фильмдердің трейлерлерін қосу';
 
   @override
-  String get adminCinemaIntrosLibrary => 'Кітапханаларымдағы фильмдердің трейлерлерін қосу';
+  String get adminCinemaIntrosLibrary =>
+      'Кітапханаларымдағы фильмдердің трейлерлерін қосу';
 
   @override
-  String get adminCinemaIntrosLibraryHelp => 'Жергілікті трейлерлерді баптау қажет.';
+  String get adminCinemaIntrosLibraryHelp =>
+      'Жергілікті трейлерлерді баптау қажет.';
 
   @override
   String get adminCinemaIntrosCount => 'Ойнатылатын трейлерлер саны';
@@ -7335,16 +7738,20 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminCinemaIntrosParental => 'Ақылды ата-ана бақылауы';
 
   @override
-  String get adminCinemaIntrosParentalHelp => 'Тек қаралып жатқан контентпен бірдей немесе одан төмен рейтингтегі трейлерлерді таңдайды.';
+  String get adminCinemaIntrosParentalHelp =>
+      'Тек қаралып жатқан контентпен бірдей немесе одан төмен рейтингтегі трейлерлерді таңдайды.';
 
   @override
-  String get adminCinemaIntrosUnwatchedOnly => 'Кіріспелерді тек қаралмаған контенттің алдында ойнату';
+  String get adminCinemaIntrosUnwatchedOnly =>
+      'Кіріспелерді тек қаралмаған контенттің алдында ойнату';
 
   @override
-  String get adminCinemaIntrosSimilarOnly => 'Тек қаралып жатқан контентке ұқсас трейлерлерді ойнату';
+  String get adminCinemaIntrosSimilarOnly =>
+      'Тек қаралып жатқан контентке ұқсас трейлерлерді ойнату';
 
   @override
-  String get adminCinemaIntrosSimilarOnlyHelp => 'Ортақ жанрлар, тегтер, студиялар және т.б. негізінде.';
+  String get adminCinemaIntrosSimilarOnlyHelp =>
+      'Ортақ жанрлар, тегтер, студиялар және т.б. негізінде.';
 
   @override
   String get adminCinemaIntrosCustom => 'Арнайы кіріспелер';
@@ -7353,13 +7760,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminCinemaIntrosCustomPath => 'Арнайы кіріспелер қалтасы';
 
   @override
-  String get adminCinemaIntrosCustomPathHelp => 'Бейнелер сақталған қалта. Біреуі кездейсоқ таңдалып, трейлерлерден кейін ойнатылады.';
+  String get adminCinemaIntrosCustomPathHelp =>
+      'Бейнелер сақталған қалта. Біреуі кездейсоқ таңдалып, трейлерлерден кейін ойнатылады.';
 
   @override
   String get adminCinemaIntrosCodecPath => 'Кодек кіріспелерінің қалтасы';
 
   @override
-  String get adminCinemaIntrosCodecPathHelp => 'Бейнелер сақталған қалта. Файл атауы бейне кодегіне, аудио кодегіне, аудио профиліне немесе тегке сәйкес келетін біреуі негізгі контенттің алдында ойнатылады.';
+  String get adminCinemaIntrosCodecPathHelp =>
+      'Бейнелер сақталған қалта. Файл атауы бейне кодегіне, аудио кодегіне, аудио профиліне немесе тегке сәйкес келетін біреуі негізгі контенттің алдында ойнатылады.';
 
   @override
   String get adminDrawerDlna => 'DLNA';
@@ -7371,37 +7780,43 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminDlnaPlayTo => 'DLNA Play To функциясын қосу';
 
   @override
-  String get adminDlnaPlayToHelp => 'Emby желіңіздегі құрылғыларды тауып, оларды қашықтан басқара алады.';
+  String get adminDlnaPlayToHelp =>
+      'Emby желіңіздегі құрылғыларды тауып, оларды қашықтан басқара алады.';
 
   @override
   String get adminDlnaServer => 'DLNA серверін қосу';
 
   @override
-  String get adminDlnaServerHelp => 'Серверге DLNA құрылғыларына медиа ағынын жіберуге мүмкіндік береді.';
+  String get adminDlnaServerHelp =>
+      'Серверге DLNA құрылғыларына медиа ағынын жіберуге мүмкіндік береді.';
 
   @override
   String get adminDlnaDefaultUser => 'Әдепкі пайдаланушы';
 
   @override
-  String get adminDlnaDefaultUserHelp => 'Қосылған құрылғылар кімнің кітапханаларын көретінін белгілейді. Құрылғы профилі мұны алмастыра алады.';
+  String get adminDlnaDefaultUserHelp =>
+      'Қосылған құрылғылар кімнің кітапханаларын көретінін белгілейді. Құрылғы профилі мұны алмастыра алады.';
 
   @override
   String get adminDlnaDebugLog => 'DLNA жөндеу журналын қосу';
 
   @override
-  String get adminDlnaDebugLogHelp => 'Үлкен журнал файлдарын жасайды. Тек ақауларды жою кезінде ғана қосыңыз.';
+  String get adminDlnaDebugLogHelp =>
+      'Үлкен журнал файлдарын жасайды. Тек ақауларды жою кезінде ғана қосыңыз.';
 
   @override
   String get adminDrawerCameraUpload => 'Камерадан жүктеп салу';
 
   @override
-  String get adminPageDescCameraUpload => 'Телефондардағы фотосуреттер сақталатын орын';
+  String get adminPageDescCameraUpload =>
+      'Телефондардағы фотосуреттер сақталатын орын';
 
   @override
   String get adminCameraUploadPath => 'Камерадан жүктеп салу қалтасы';
 
   @override
-  String get adminCameraUploadPathHelp => 'Әдепкі қалтаны пайдалану үшін бос қалдырыңыз. Арнайы қалтаны кітапхана ретінде де қосу керек.';
+  String get adminCameraUploadPathHelp =>
+      'Әдепкі қалтаны пайдалану үшін бос қалдырыңыз. Арнайы қалтаны кітапхана ретінде де қосу керек.';
 
   @override
   String get adminCameraUploadSubfolders => 'Әр құрылғы үшін ішкі қалта жасау';
@@ -7410,19 +7825,22 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminDrawerConversions => 'Түрлендірулер';
 
   @override
-  String get adminPageDescConversions => 'Түрлендірілген медиа және жүктеп алулар';
+  String get adminPageDescConversions =>
+      'Түрлендірілген медиа және жүктеп алулар';
 
   @override
   String get adminConversionsTempPath => 'Уақытша файлдар қалтасы';
 
   @override
-  String get adminConversionsTempPathHelp => 'Медиа түрлендіру кезінде сақталатын орын.';
+  String get adminConversionsTempPathHelp =>
+      'Медиа түрлендіру кезінде сақталатын орын.';
 
   @override
   String get adminConversionsFullSpeed => 'Толық жылдамдықпен түрлендіру';
 
   @override
-  String get adminConversionsFullSpeedHelp => 'Жүктемені азайту үшін түрлендірулер әдепкі бойынша баяу орындалады.';
+  String get adminConversionsFullSpeedHelp =>
+      'Жүктемені азайту үшін түрлендірулер әдепкі бойынша баяу орындалады.';
 
   @override
   String get adminDrawerPremiere => 'Emby Premiere';
@@ -7437,7 +7855,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPremiereInactive => 'Бұл серверде Premiere кілті жоқ.';
 
   @override
-  String get adminPremiereKeyInvalid => 'Кілт орнатылған, бірақ белсенді емес. Ол қате терілген немесе мерзімі өтіп кеткен болуы мүмкін.';
+  String get adminPremiereKeyInvalid =>
+      'Кілт орнатылған, бірақ белсенді емес. Ол қате терілген немесе мерзімі өтіп кеткен болуы мүмкін.';
 
   @override
   String get adminPremiereCurrentKey => 'Ағымдағы кілт';
@@ -7446,7 +7865,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPremiereNewKey => 'Жаңа кілт';
 
   @override
-  String get adminPremiereNewKeyHint => 'Emby Premiere хатындағы кілтті қойыңыз.';
+  String get adminPremiereNewKeyHint =>
+      'Emby Premiere хатындағы кілтті қойыңыз.';
 
   @override
   String get adminPremiereSaveKey => 'Кілтті сақтау';
@@ -7455,7 +7875,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPremiereRemoveKey => 'Кілтті алып тастау';
 
   @override
-  String get adminPremiereKeyRejected => 'Emby кілтті сақтады, бірақ оны қабылдамады.';
+  String get adminPremiereKeyRejected =>
+      'Emby кілтті сақтады, бірақ оны қабылдамады.';
 
   @override
   String get adminPremiereLoadFailed => 'Premiere күйін жүктеу мүмкін болмады';
@@ -7464,10 +7885,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get embyPremiereRequiredTitle => 'Emby Premiere қажет';
 
   @override
-  String get embyPremiereRequiredBody => 'Бұл үшін серверде белсенді Emby Premiere жазылымы қажет.';
+  String get embyPremiereRequiredBody =>
+      'Бұл үшін серверде белсенді Emby Premiere жазылымы қажет.';
 
   @override
-  String get embyPremiereRequiredSaveBody => 'Бұл үшін белсенді Emby Premiere жазылымы қажет. Emby бұл баптауды сақтайды, бірақ Premiere белсенді болғанша оны қолданбайды.';
+  String get embyPremiereRequiredSaveBody =>
+      'Бұл үшін белсенді Emby Premiere жазылымы қажет. Emby бұл баптауды сақтайды, бірақ Premiere белсенді болғанша оны қолданбайды.';
 
   @override
   String get embyPremiereLearnMore => 'Толығырақ';
@@ -7479,7 +7902,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get embyPremiereEnterKey => 'Кілтті енгізу';
 
   @override
-  String get adminPremiereNote => 'Emby Premiere қажет. Сервер бұл баптауды сақтайды, бірақ Premiere белсенді болғанша оны қолданбайды.';
+  String get adminPremiereNote =>
+      'Emby Premiere қажет. Сервер бұл баптауды сақтайды, бірақ Premiere белсенді болғанша оны қолданбайды.';
 
   @override
   String adminExternalIdLabel(String name) {
@@ -7505,10 +7929,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminExternalIdTypeBook => 'Кітап';
 
   @override
-  String get adminPlaybackHwAccelWarning => 'Аппараттық үдету кейбір жүйелерде тұрақсыз жұмыс істеуі мүмкін. Операциялық жүйе мен бейнедрайверлерді жаңартып отырыңыз, ал бейне ойнатылмай қалса, бұл баптауды «Жоқ» күйіне қайтарыңыз.';
+  String get adminPlaybackHwAccelWarning =>
+      'Аппараттық үдету кейбір жүйелерде тұрақсыз жұмыс істеуі мүмкін. Операциялық жүйе мен бейнедрайверлерді жаңартып отырыңыз, ал бейне ойнатылмай қалса, бұл баптауды «Жоқ» күйіне қайтарыңыз.';
 
   @override
-  String get adminLibMetadataChangeHelp => 'Метадеректер баптауларындағы өзгерістер жаңа мазмұнға қолданылады. Бар мазмұнды жаңарту үшін оның мәліметтер бетінен «Жаңарту» пәрменін таңдаңыз немесе кітапхананы жаңартыңыз.';
+  String get adminLibMetadataChangeHelp =>
+      'Метадеректер баптауларындағы өзгерістер жаңа мазмұнға қолданылады. Бар мазмұнды жаңарту үшін оның мәліметтер бетінен «Жаңарту» пәрменін таңдаңыз немесе кітапхананы жаңартыңыз.';
 
   @override
   String get adminLibFetcherSettings => 'Жүктеуші баптаулары';
@@ -7522,7 +7948,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibFetchImages => 'Суреттерді жүктеу';
 
   @override
-  String get adminLibMaxBackdrops => 'Бір элементке арналған фондық суреттердің ең көп саны';
+  String get adminLibMaxBackdrops =>
+      'Бір элементке арналған фондық суреттердің ең көп саны';
 
   @override
   String get adminLibMinBackdropWidth => 'Фондық суретті жүктеудің ең аз ені';
@@ -7546,7 +7973,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminActivityMediaDetails => 'Медиа мәліметтері';
 
   @override
-  String get adminNetworkingOtherPublishedUriHint => 'мыс., 192.168.1.0/24=http://192.168.1.5:8096';
+  String get adminNetworkingOtherPublishedUriHint =>
+      'мыс., 192.168.1.0/24=http://192.168.1.5:8096';
 
   @override
   String get adminMetadataFieldOriginalLanguage => 'Түпнұсқа тілі';
@@ -7600,25 +8028,30 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminMetadataFieldAspectRatio => 'Түпнұсқа жақтар арақатынасы';
 
   @override
-  String get adminMetadataFieldAirsBeforeSeason => 'Маусымнан бұрын көрсетіледі';
+  String get adminMetadataFieldAirsBeforeSeason =>
+      'Маусымнан бұрын көрсетіледі';
 
   @override
   String get adminMetadataFieldAirsAfterSeason => 'Маусымнан кейін көрсетіледі';
 
   @override
-  String get adminMetadataFieldAirsBeforeEpisode => 'Бөлімнен бұрын көрсетіледі';
+  String get adminMetadataFieldAirsBeforeEpisode =>
+      'Бөлімнен бұрын көрсетіледі';
 
   @override
-  String get adminMetadataNamesHelp => 'Бірнеше атауды нүктелі үтірмен бөліңіз.';
+  String get adminMetadataNamesHelp =>
+      'Бірнеше атауды нүктелі үтірмен бөліңіз.';
 
   @override
   String get adminMetadataSectionRatings => 'Рейтингтер';
 
   @override
-  String get adminMetadataItemLocked => 'Бұл элементтің метадеректері құлыпталған. Оны сәйкестендірмес бұрын құлпын ашыңыз.';
+  String get adminMetadataItemLocked =>
+      'Бұл элементтің метадеректері құлыпталған. Оны сәйкестендірмес бұрын құлпын ашыңыз.';
 
   @override
-  String get adminMetadataNameOrIdRequired => 'Атауын немесе сыртқы ID нөмірін енгізіңіз.';
+  String get adminMetadataNameOrIdRequired =>
+      'Атауын немесе сыртқы ID нөмірін енгізіңіз.';
 
   @override
   String get adminLibMetadataReaders => 'Метадеректерді оқу құралдары';
@@ -7635,10 +8068,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibEnableLibrary => 'Кітапхананы қосу';
 
   @override
-  String get adminLibEnableLibraryHelp => 'Кітапхананы өшіру оны барлық пайдаланушы көріністерінен жасырады.';
+  String get adminLibEnableLibraryHelp =>
+      'Кітапхананы өшіру оны барлық пайдаланушы көріністерінен жасырады.';
 
   @override
-  String get adminLibSaveLyricsWithMedia => 'Ән мәтіндерін медиа қалталарына сақтау';
+  String get adminLibSaveLyricsWithMedia =>
+      'Ән мәтіндерін медиа қалталарына сақтау';
 
   @override
   String get adminLibUseCustomTagDelimiters => 'Арнайы тег бөлгішін қолдану';
@@ -7647,22 +8082,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibCustomTagDelimiters => 'Арнайы тег бөлгіші';
 
   @override
-  String get adminLibCustomTagDelimitersHelp => 'Тегтерді бөлетін бөлгіш ретінде қарастырылатын таңбалар.';
+  String get adminLibCustomTagDelimitersHelp =>
+      'Тегтерді бөлетін бөлгіш ретінде қарастырылатын таңбалар.';
 
   @override
   String get adminLibDelimiterWhitelist => 'Бөлгіштердің ақ тізімі';
 
   @override
-  String get adminLibDelimiterWhitelistHelp => 'Тегтерді бөлуден тыс қалдырылатын элементтер, әр жолға біреуден.';
+  String get adminLibDelimiterWhitelistHelp =>
+      'Тегтерді бөлуден тыс қалдырылатын элементтер, әр жолға біреуден.';
 
   @override
   String get adminLibDownloadLanguages => 'Жүктеп алу тілдері';
 
   @override
-  String get adminLibraryFolderRequired => 'Бұл кітапханаға кемінде бір қалта қосыңыз.';
+  String get adminLibraryFolderRequired =>
+      'Бұл кітапханаға кемінде бір қалта қосыңыз.';
 
   @override
-  String get adminRenameLibraryWarning => 'Кітапхана атауын өзгертсеңіз, оның барлық метадеректері жоғалады. Абайлап әрекет етіңіз.';
+  String get adminRenameLibraryWarning =>
+      'Кітапхана атауын өзгертсеңіз, оның барлық метадеректері жоғалады. Абайлап әрекет етіңіз.';
 
   @override
   String adminDeleteLibraryConfirm(String name) {
@@ -7670,13 +8109,15 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get adminDeleteLibraryLocations => 'Бұл медиа орындары кітапханадан алып тасталады:';
+  String get adminDeleteLibraryLocations =>
+      'Бұл медиа орындары кітапханадан алып тасталады:';
 
   @override
   String get adminRefreshMode => 'Жаңарту режимі';
 
   @override
-  String get adminRefreshModeScan => 'Жаңа және жаңартылған файлдарды сканерлеу';
+  String get adminRefreshModeScan =>
+      'Жаңа және жаңартылған файлдарды сканерлеу';
 
   @override
   String get adminRefreshModeMissing => 'Жетіспейтін метадеректерді іздеу';
@@ -7685,7 +8126,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminReplaceTrickplayImages => 'Бар trickplay суреттерін ауыстыру';
 
   @override
-  String get adminRefreshDialogHelp => 'Метадеректер басқару тақтасында қосылған баптаулар мен интернет қызметтері негізінде жаңартылады.';
+  String get adminRefreshDialogHelp =>
+      'Метадеректер басқару тақтасында қосылған баптаулар мен интернет қызметтері негізінде жаңартылады.';
 
   @override
   String adminActivityCount(String shown, String total) {
@@ -7723,13 +8165,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLiveTvDeleteTuner => 'Тюнер құрылғысын жою';
 
   @override
-  String get adminLiveTvDeleteTunerConfirm => 'Бұл тюнер құрылғысын жойғыңыз келетініне сенімдісіз бе?';
+  String get adminLiveTvDeleteTunerConfirm =>
+      'Бұл тюнер құрылғысын жойғыңыз келетініне сенімдісіз бе?';
 
   @override
   String get adminLiveTvDeleteProvider => 'Телебағдарлама провайдерін жою';
 
   @override
-  String get adminLiveTvDeleteProviderConfirm => 'Бұл телебағдарлама провайдерін жойғыңыз келетініне сенімдісіз бе?';
+  String get adminLiveTvDeleteProviderConfirm =>
+      'Бұл телебағдарлама провайдерін жойғыңыз келетініне сенімдісіз бе?';
 
   @override
   String get adminLiveTvProviderSaved => 'Телебағдарлама провайдері сақталды';
@@ -7747,7 +8191,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLiveTvNoTunerChannels => 'Тюнер арналары табылмады';
 
   @override
-  String get adminLiveTvXmltvPathHelp => 'XMLTV файлының жолы немесе URL мекенжайы. Сервер оны оқып, жаңартуларын тексереді. Файлды жасау мен жаңартуға өзіңіз жауаптысыз.';
+  String get adminLiveTvXmltvPathHelp =>
+      'XMLTV файлының жолы немесе URL мекенжайы. Сервер оны оқып, жаңартуларын тексереді. Файлды жасау мен жаңартуға өзіңіз жауаптысыз.';
 
   @override
   String adminLiveTvSdCreateAccount(String url) {
@@ -7761,19 +8206,23 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLiveTvSdLineup => 'Арналар тізімі';
 
   @override
-  String get adminLiveTvSdSelectLineup => 'Арналар тізімін таңдаңыз. Егер тізім бос болса, пайдаланушы атын, құпиясөзді және пошта индексін тексеріңіз.';
+  String get adminLiveTvSdSelectLineup =>
+      'Арналар тізімін таңдаңыз. Егер тізім бос болса, пайдаланушы атын, құпиясөзді және пошта индексін тексеріңіз.';
 
   @override
-  String get adminLiveTvGuideDays => 'Жүктеп алынатын телебағдарлама деректерінің күн саны';
+  String get adminLiveTvGuideDays =>
+      'Жүктеп алынатын телебағдарлама деректерінің күн саны';
 
   @override
-  String get adminLiveTvGuideDaysHelp => 'Күн саны көбірек болса, алдын ала жоспарлап, көбірек бағдарламаны көруге болады, бірақ жүктеу ұзағырақ уақыт алады. «Автоматты» режимі мәнді арналар санына қарай таңдайды.';
+  String get adminLiveTvGuideDaysHelp =>
+      'Күн саны көбірек болса, алдын ала жоспарлап, көбірек бағдарламаны көруге болады, бірақ жүктеу ұзағырақ уақыт алады. «Автоматты» режимі мәнді арналар санына қарай таңдайды.';
 
   @override
   String get adminLiveTvRecordingPath => 'Жазбалардың әдепкі жолы';
 
   @override
-  String get adminLiveTvRecordingPathHelp => 'Жазбалар сақталатын орын. Бос болса, сервердің бағдарлама деректері қалтасы қолданылады.';
+  String get adminLiveTvRecordingPathHelp =>
+      'Жазбалар сақталатын орын. Бос болса, сервердің бағдарлама деректері қалтасы қолданылады.';
 
   @override
   String get adminLiveTvStartWhenPossible => 'Мүмкін болғанда бастау';
@@ -7814,13 +8263,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminDeleteFromAllLibraries => 'Барлық кітапханалар';
 
   @override
-  String get adminUserDisabledBanner => 'Бұл пайдаланушы өшірілген. Қайта кіруге рұқсат беру үшін «Рұқсаттар» бөлімінде «Өшірілген» қосқышын өшіріңіз.';
+  String get adminUserDisabledBanner =>
+      'Бұл пайдаланушы өшірілген. Қайта кіруге рұқсат беру үшін «Рұқсаттар» бөлімінде «Өшірілген» қосқышын өшіріңіз.';
 
   @override
   String get adminNewPasswordEmpty => 'Жаңа құпиясөз бос болмауы керек';
 
   @override
-  String get adminScheduleStartBeforeEnd => 'Басталу уақыты аяқталу уақытынан бұрын болуы керек';
+  String get adminScheduleStartBeforeEnd =>
+      'Басталу уақыты аяқталу уақытынан бұрын болуы керек';
 
   @override
   String get adminDashboardAlerts => 'Ескертулер';
@@ -7884,7 +8335,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminDeleteTaskTrigger => 'Тапсырма триггерін жою';
 
   @override
-  String get adminDeleteTaskTriggerConfirm => 'Бұл тапсырма триггерін жойғыңыз келетініне сенімдісіз бе?';
+  String get adminDeleteTaskTriggerConfirm =>
+      'Бұл тапсырма триггерін жойғыңыз келетініне сенімдісіз бе?';
 
   @override
   String adminTaskTriggerEveryMinutes(String minutes) {
@@ -7910,10 +8362,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminTimeLimitHours => 'Уақыт шегі (сағат)';
 
   @override
-  String get adminTranscodingDecodingFor => 'Аппараттық декодтауды мыналар үшін қосу';
+  String get adminTranscodingDecodingFor =>
+      'Аппараттық декодтауды мыналар үшін қосу';
 
   @override
-  String get adminTranscodingThreadCountHelp => 'Транскодтау кезінде қолданылатын ең көп ағын саны. Ағын саны аз болса, CPU жүктемесі төмендейді, бірақ бірқалыпты ойнату үшін тым баяу болуы мүмкін.';
+  String get adminTranscodingThreadCountHelp =>
+      'Транскодтау кезінде қолданылатын ең көп ағын саны. Ағын саны аз болса, CPU жүктемесі төмендейді, бірақ бірқалыпты ойнату үшін тым баяу болуы мүмкін.';
 
   @override
   String get adminTranscodingThreadMax => 'Ең көп';
@@ -7922,13 +8376,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminTranscodingFfmpegPath => 'FFmpeg жолы';
 
   @override
-  String get adminTranscodingFfmpegPathHelp => 'Сервер пайдаланатын FFmpeg. Ол осында емес, серверде бапталады.';
+  String get adminTranscodingFfmpegPathHelp =>
+      'Сервер пайдаланатын FFmpeg. Ол осында емес, серверде бапталады.';
 
   @override
   String get adminTranscodingAudioSeek => 'Аудиода жылжыту тәсілі';
 
   @override
-  String get adminTranscodingAudioSeekHelp => 'HLS ағынында ойнату орнын жылжытқан кезде сервердің аудионы өңдеу тәсілі.';
+  String get adminTranscodingAudioSeekHelp =>
+      'HLS ағынында ойнату орнын жылжытқан кезде сервердің аудионы өңдеу тәсілі.';
 
   @override
   String get adminTranscodingTrimCopiedAudio => 'Көшірілген аудионы қию';
@@ -7937,16 +8393,20 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminTranscodingTranscodeAudio => 'Аудионы транскодтау';
 
   @override
-  String get adminResumeMinAudiobookMinutes => 'Аудиокітапты жалғастырудың ең аз уақыты (минут)';
+  String get adminResumeMinAudiobookMinutes =>
+      'Аудиокітапты жалғастырудың ең аз уақыты (минут)';
 
   @override
-  String get adminResumeMinAudiobookHelp => 'Осы уақыттан бұрын тоқтатылған аудиокітаптар тыңдалмаған болып саналады.';
+  String get adminResumeMinAudiobookHelp =>
+      'Осы уақыттан бұрын тоқтатылған аудиокітаптар тыңдалмаған болып саналады.';
 
   @override
-  String get adminResumeAudiobookRemaining => 'Аудиокітапты жалғастыру үшін қалған минут саны';
+  String get adminResumeAudiobookRemaining =>
+      'Аудиокітапты жалғастыру үшін қалған минут саны';
 
   @override
-  String get adminResumeAudiobookRemainingHelp => 'Аяқталуына осыдан аз минут қалғанда тоқтатылған аудиокітаптар тыңдалған болып саналады.';
+  String get adminResumeAudiobookRemainingHelp =>
+      'Аяқталуына осыдан аз минут қалғанда тоқтатылған аудиокітаптар тыңдалған болып саналады.';
 
   @override
   String get adminBrandingSplashSection => 'Бастапқы экран';
@@ -7955,16 +8415,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminBrandingSectionWebClient => 'Веб-клиент';
 
   @override
-  String get adminBrandingSplashSizeHint => 'Арнаулы суреттер 16x9 арақатынасында және кемінде 1920x1080 өлшемінде болуы керек.';
+  String get adminBrandingSplashSizeHint =>
+      'Арнаулы суреттер 16x9 арақатынасында және кемінде 1920x1080 өлшемінде болуы керек.';
 
   @override
-  String get adminNetworkingSectionServerAddress => 'Сервер мекенжайының баптаулары';
+  String get adminNetworkingSectionServerAddress =>
+      'Сервер мекенжайының баптаулары';
 
   @override
   String get adminNetworkingSectionHttps => 'HTTPS баптаулары';
 
   @override
-  String get adminNetworkingSectionRemoteAccess => 'Қашықтан қол жеткізу баптаулары';
+  String get adminNetworkingSectionRemoteAccess =>
+      'Қашықтан қол жеткізу баптаулары';
 
   @override
   String get adminNetworkingSectionIpProtocols => 'IP хаттамалары';
@@ -7973,118 +8436,149 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminNetworkingSectionDiscovery => 'Желіде анықтау';
 
   @override
-  String get adminNetworkingSectionFirewall => 'Желіаралық қалқан және прокси баптаулары';
+  String get adminNetworkingSectionFirewall =>
+      'Желіаралық қалқан және прокси баптаулары';
 
   @override
   String get adminNetworkingLocalHttpPort => 'Жергілікті HTTP портының нөмірі';
 
   @override
-  String get adminNetworkingLocalHttpPortHelp => 'HTTP серверіне арналған TCP портының нөмірі.';
+  String get adminNetworkingLocalHttpPortHelp =>
+      'HTTP серверіне арналған TCP портының нөмірі.';
 
   @override
-  String get adminNetworkingEnableHttpsHelp => 'HTTPS портын тыңдау. Бұл баптау жұмыс істеуі үшін жарамды сертификат та орнатылуы керек.';
+  String get adminNetworkingEnableHttpsHelp =>
+      'HTTPS портын тыңдау. Бұл баптау жұмыс істеуі үшін жарамды сертификат та орнатылуы керек.';
 
   @override
-  String get adminNetworkingLocalHttpsPort => 'Жергілікті HTTPS портының нөмірі';
+  String get adminNetworkingLocalHttpsPort =>
+      'Жергілікті HTTPS портының нөмірі';
 
   @override
-  String get adminNetworkingLocalHttpsPortHelp => 'HTTPS серверіне арналған TCP портының нөмірі.';
+  String get adminNetworkingLocalHttpsPortHelp =>
+      'HTTPS серверіне арналған TCP портының нөмірі.';
 
   @override
-  String get adminNetworkingBaseUrlHelp => 'Сервер URL мекенжайына ішкі қалта қосады, мысалы: https://example.com/jellyfin.';
+  String get adminNetworkingBaseUrlHelp =>
+      'Сервер URL мекенжайына ішкі қалта қосады, мысалы: https://example.com/jellyfin.';
 
   @override
-  String get adminNetworkingBindAddress => 'Жергілікті желі мекенжайына байланыстыру';
+  String get adminNetworkingBindAddress =>
+      'Жергілікті желі мекенжайына байланыстыру';
 
   @override
-  String get adminNetworkingBindAddressHelp => 'HTTP серверінің жергілікті IP мекенжайын ауыстырады. Барлық мекенжайларға байланыстыру үшін бос қалдырыңыз. Өзгерісті қолдану үшін қайта іске қосу қажет.';
+  String get adminNetworkingBindAddressHelp =>
+      'HTTP серверінің жергілікті IP мекенжайын ауыстырады. Барлық мекенжайларға байланыстыру үшін бос қалдырыңыз. Өзгерісті қолдану үшін қайта іске қосу қажет.';
 
   @override
-  String get adminNetworkingLanNetworksHelp => 'Өткізу қабілеті мен қашықтан қол жеткізу шектеулері үшін жергілікті деп саналатын желілердің IP мекенжайлары немесе IP/желі маскасы жазбалары. Барлық RFC1918 мекенжайларын жергілікті деп санау үшін бос қалдырыңыз.';
+  String get adminNetworkingLanNetworksHelp =>
+      'Өткізу қабілеті мен қашықтан қол жеткізу шектеулері үшін жергілікті деп саналатын желілердің IP мекенжайлары немесе IP/желі маскасы жазбалары. Барлық RFC1918 мекенжайларын жергілікті деп санау үшін бос қалдырыңыз.';
 
   @override
-  String get adminNetworkingKnownProxiesHelp => 'Осы сервердің алдындағы проксилердің IP мекенжайлары немесе хост атаулары. X-Forwarded-For тақырыптарын оқу үшін қажет. Өзгерісті қолдану үшін қайта іске қосу керек.';
+  String get adminNetworkingKnownProxiesHelp =>
+      'Осы сервердің алдындағы проксилердің IP мекенжайлары немесе хост атаулары. X-Forwarded-For тақырыптарын оқу үшін қажет. Өзгерісті қолдану үшін қайта іске қосу керек.';
 
   @override
   String get adminNetworkingCustomCertPath => 'Арнаулы SSL сертификатының жолы';
 
   @override
-  String get adminNetworkingCertPathHelp => 'Арнаулы доменде TLS қосуға арналған сертификаты мен жеке кілті бар PKCS #12 файлының жолы.';
+  String get adminNetworkingCertPathHelp =>
+      'Арнаулы доменде TLS қосуға арналған сертификаты мен жеке кілті бар PKCS #12 файлының жолы.';
 
   @override
-  String get adminNetworkingCertPasswordHelp => 'Сертификат құпиясөзді қажет етсе, оны енгізіңіз.';
+  String get adminNetworkingCertPasswordHelp =>
+      'Сертификат құпиясөзді қажет етсе, оны енгізіңіз.';
 
   @override
-  String get adminNetworkingAllowRemote => 'Осы серверге қашықтан қосылуға рұқсат беру';
+  String get adminNetworkingAllowRemote =>
+      'Осы серверге қашықтан қосылуға рұқсат беру';
 
   @override
-  String get adminNetworkingAllowRemoteHelp => 'Өшірулі тұрғанда барлық қашықтағы қосылымдар бұғатталады.';
+  String get adminNetworkingAllowRemoteHelp =>
+      'Өшірулі тұрғанда барлық қашықтағы қосылымдар бұғатталады.';
 
   @override
-  String get adminNetworkingRemoteIpFilterHelp => 'Қашықтағы желілердің IP мекенжайлары немесе IP/желі маскасы жазбалары. Барлық қашықтағы мекенжайларға рұқсат беру үшін бос қалдырыңыз.';
+  String get adminNetworkingRemoteIpFilterHelp =>
+      'Қашықтағы желілердің IP мекенжайлары немесе IP/желі маскасы жазбалары. Барлық қашықтағы мекенжайларға рұқсат беру үшін бос қалдырыңыз.';
 
   @override
-  String get adminNetworkingRemoteIpFilterMode => 'Қашықтағы IP мекенжайларын сүзу режимі';
+  String get adminNetworkingRemoteIpFilterMode =>
+      'Қашықтағы IP мекенжайларын сүзу режимі';
 
   @override
-  String get adminNetworkingPublicHttpPortHelp => 'Жергілікті HTTP портына сәйкестендірілген сыртқы порт.';
+  String get adminNetworkingPublicHttpPortHelp =>
+      'Жергілікті HTTP портына сәйкестендірілген сыртқы порт.';
 
   @override
-  String get adminNetworkingPublicHttpsPortHelp => 'Жергілікті HTTPS портына сәйкестендірілген сыртқы порт.';
+  String get adminNetworkingPublicHttpsPortHelp =>
+      'Жергілікті HTTPS портына сәйкестендірілген сыртқы порт.';
 
   @override
   String get adminNetworkingAutoDiscoveryLabel => 'Автоматты анықтауды қосу';
 
   @override
-  String get adminNetworkingAutoDiscoveryHelp => 'Қолданбаларға осы серверді UDP 7359 порты арқылы табуға мүмкіндік береді.';
+  String get adminNetworkingAutoDiscoveryHelp =>
+      'Қолданбаларға осы серверді UDP 7359 порты арқылы табуға мүмкіндік береді.';
 
   @override
-  String get adminNetworkingSamePublishedUri => 'Ішкі және сыртқы қолжетімділік үшін бірдей жарияланған сервер URI мекенжайын пайдалану';
+  String get adminNetworkingSamePublishedUri =>
+      'Ішкі және сыртқы қолжетімділік үшін бірдей жарияланған сервер URI мекенжайын пайдалану';
 
   @override
   String get adminNetworkingPublishedUri => 'Жарияланған сервер URI мекенжайы';
 
   @override
-  String get adminNetworkingPublishedUriHelp => 'Интерфейске немесе клиенттің IP мекенжайына қарай сервер беретін URI мекенжайын ауыстырады.';
+  String get adminNetworkingPublishedUriHelp =>
+      'Интерфейске немесе клиенттің IP мекенжайына қарай сервер беретін URI мекенжайын ауыстырады.';
 
   @override
   String get adminNetworkingInternalUri => 'Ішкі URI';
 
   @override
-  String get adminNetworkingInternalUriHelp => 'Ішкі қолжетімділікке арналған жарияланған сервер URI мекенжайы.';
+  String get adminNetworkingInternalUriHelp =>
+      'Ішкі қолжетімділікке арналған жарияланған сервер URI мекенжайы.';
 
   @override
   String get adminNetworkingExternalUri => 'Сыртқы URI';
 
   @override
-  String get adminNetworkingExternalUriHelp => 'Сыртқы қолжетімділікке арналған жарияланған сервер URI мекенжайы.';
+  String get adminNetworkingExternalUriHelp =>
+      'Сыртқы қолжетімділікке арналған жарияланған сервер URI мекенжайы.';
 
   @override
-  String get adminNetworkingOtherPublishedUris => 'Басқа жарияланған URI мекенжайлары';
+  String get adminNetworkingOtherPublishedUris =>
+      'Басқа жарияланған URI мекенжайлары';
 
   @override
-  String get adminNetworkingOtherPublishedUrisHelp => 'Бір ішкі желіге немесе интерфейске арналған, subnet=URI түрінде жазылған URI мекенжайлары.';
+  String get adminNetworkingOtherPublishedUrisHelp =>
+      'Бір ішкі желіге немесе интерфейске арналған, subnet=URI түрінде жазылған URI мекенжайлары.';
 
   @override
-  String get adminBackupsHelp => 'Сервердің лездік көшірмелерін жасаңыз және қалпына келтіріңіз. Оларға дерекқор, метадеректер, субтитрлер және trickplay суреттері кіруі мүмкін.';
+  String get adminBackupsHelp =>
+      'Сервердің лездік көшірмелерін жасаңыз және қалпына келтіріңіз. Оларға дерекқор, метадеректер, субтитрлер және trickplay суреттері кіруі мүмкін.';
 
   @override
-  String get adminBackupDisclaimer => 'Кітапханаңыздың көлеміне байланысты сақтық көшірме жасау біраз уақыт алуы мүмкін.';
+  String get adminBackupDisclaimer =>
+      'Кітапханаңыздың көлеміне байланысты сақтық көшірме жасау біраз уақыт алуы мүмкін.';
 
   @override
-  String get adminBackupTasksWarningTitle => 'Жоспарланған тапсырмалар орындалуда';
+  String get adminBackupTasksWarningTitle =>
+      'Жоспарланған тапсырмалар орындалуда';
 
   @override
-  String get adminBackupTasksWarning => 'Сақтық көшірме жасамас бұрын осы тапсырмаларды тоқтатыңыз немесе олардың аяқталуын күтіңіз.';
+  String get adminBackupTasksWarning =>
+      'Сақтық көшірме жасамас бұрын осы тапсырмаларды тоқтатыңыз немесе олардың аяқталуын күтіңіз.';
 
   @override
-  String get adminBackupArchiveNotFound => 'Сервер бұл сақтық көшірме мұрағатын таба алмады.';
+  String get adminBackupArchiveNotFound =>
+      'Сервер бұл сақтық көшірме мұрағатын таба алмады.';
 
   @override
   String get adminRestoreInProgress => 'Қалпына келтіру орындалуда';
 
   @override
-  String get adminRestoreWaitingForServer => 'Сервердің қайта іске қосылуын күтуде.';
+  String get adminRestoreWaitingForServer =>
+      'Сервердің қайта іске қосылуын күтуде.';
 
   @override
   String get adminRestoreSucceeded => 'Қалпына келтіру аяқталды';
@@ -8099,7 +8593,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPluginInstallConfirmTitle => 'Плагин орнатуды растау';
 
   @override
-  String get adminPluginInstallDisclaimer => 'Бөгде плагинді орнату белгілі бір тәуекелдермен байланысты. Онда тұрақсыз немесе зиянды код болуы мүмкін және ол кез келген уақытта өзгеруі ықтимал. Тек өзіңіз сенетін авторлардың плагиндерін орнатыңыз және олардың сыртқы қызметтерге сұраныс жіберу, кітапхананы сканерлеуді баяулату немесе фондық тапсырмалар қосу сияқты мүмкіндіктерін ескеріңіз.';
+  String get adminPluginInstallDisclaimer =>
+      'Бөгде плагинді орнату белгілі бір тәуекелдермен байланысты. Онда тұрақсыз немесе зиянды код болуы мүмкін және ол кез келген уақытта өзгеруі ықтимал. Тек өзіңіз сенетін авторлардың плагиндерін орнатыңыз және олардың сыртқы қызметтерге сұраныс жіберу, кітапхананы сканерлеуді баяулату немесе фондық тапсырмалар қосу сияқты мүмкіндіктерін ескеріңіз.';
 
   @override
   String get adminGroupOverview => 'Шолу';
@@ -8123,22 +8618,27 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPagesLabel => 'Беттер';
 
   @override
-  String get adminPageDescDashboard => 'Сервер күйі, сеанстар және соңғы белсенділік';
+  String get adminPageDescDashboard =>
+      'Сервер күйі, сеанстар және соңғы белсенділік';
 
   @override
-  String get adminPageDescAnalytics => 'Кітапхана көлемдері, кодектер және форматтар';
+  String get adminPageDescAnalytics =>
+      'Кітапхана көлемдері, кодектер және форматтар';
 
   @override
   String get adminPageDescActivity => 'Серверде болған барлық оқиғалар';
 
   @override
-  String get adminPageDescTasks => 'Сканерлеу, тазалау және олардың триггерлері';
+  String get adminPageDescTasks =>
+      'Сканерлеу, тазалау және олардың триггерлері';
 
   @override
-  String get adminPageDescLibraries => 'Қалталар, сканерлер және метадеректерді жүктеушілер';
+  String get adminPageDescLibraries =>
+      'Қалталар, сканерлер және метадеректерді жүктеушілер';
 
   @override
-  String get adminPageDescDisplay => 'Кітапханалардың пайдаланушыларға көрсетілуі';
+  String get adminPageDescDisplay =>
+      'Кітапханалардың пайдаланушыларға көрсетілуі';
 
   @override
   String get adminPageDescMetadata => 'Әдепкі тіл, ел және суреттер';
@@ -8147,37 +8647,46 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPageDescNfo => 'Kodi NFO файлдарын оқу және сақтау';
 
   @override
-  String get adminPageDescLiveTv => 'Тюнерлер, телебағдарлама деректері және жазбалар';
+  String get adminPageDescLiveTv =>
+      'Тюнерлер, телебағдарлама деректері және жазбалар';
 
   @override
-  String get adminPageDescTranscoding => 'Аппараттық жеделдету, кодтауыштар, реңктерді сәйкестендіру';
+  String get adminPageDescTranscoding =>
+      'Аппараттық жеделдету, кодтауыштар, реңктерді сәйкестендіру';
 
   @override
-  String get adminPageDescResume => 'Элементтердің қай кезде басталған немесе қаралған болып саналатыны';
+  String get adminPageDescResume =>
+      'Элементтердің қай кезде басталған немесе қаралған болып саналатыны';
 
   @override
   String get adminPageDescStreaming => 'Қашықтағы битрейт шегі';
 
   @override
-  String get adminPageDescTrickplay => 'Жылжыту кезіндегі алдын ала қарау нобайлары';
+  String get adminPageDescTrickplay =>
+      'Жылжыту кезіндегі алдын ала қарау нобайлары';
 
   @override
-  String get adminPageDescUsers => 'Аккаунттар, қолжетімділік және ата-ана бақылауы';
+  String get adminPageDescUsers =>
+      'Аккаунттар, қолжетімділік және ата-ана бақылауы';
 
   @override
-  String get adminPageDescDevices => 'Жүйеге кірген құрылғылар және олардың атаулары';
+  String get adminPageDescDevices =>
+      'Жүйеге кірген құрылғылар және олардың атаулары';
 
   @override
-  String get adminPageDescApiKeys => 'Қолданбалар мен скрипттерге арналған кілттер';
+  String get adminPageDescApiKeys =>
+      'Қолданбалар мен скрипттерге арналған кілттер';
 
   @override
   String get adminPageDescSettings => 'Сервер атауы, тіл, жолдар, өнімділік';
 
   @override
-  String get adminPageDescBranding => 'Кіру хабарламасы, арнаулы CSS, бастапқы экран';
+  String get adminPageDescBranding =>
+      'Кіру хабарламасы, арнаулы CSS, бастапқы экран';
 
   @override
-  String get adminPageDescNetworking => 'Порттар, HTTPS, LAN және қашықтан қол жеткізу';
+  String get adminPageDescNetworking =>
+      'Порттар, HTTPS, LAN және қашықтан қол жеткізу';
 
   @override
   String get adminPageDescPlugins => 'Орнатылған плагиндер және каталог';
@@ -8186,7 +8695,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPageDescRepositories => 'Плагиндер қайдан алынады';
 
   @override
-  String get adminPageDescBackups => 'Сервердің сақтық көшірмелерін жасау және қалпына келтіру';
+  String get adminPageDescBackups =>
+      'Сервердің сақтық көшірмелерін жасау және қалпына келтіру';
 
   @override
   String get adminPageDescLogs => 'Сервер журнал файлдары';
@@ -8224,10 +8734,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminMediaOverview => 'Бұқаралық ақпарат құралдарына шолу';
 
   @override
-  String get adminMediaTotalsError => 'Сервер медиасының жиынтықтары жүктелмеді.';
+  String get adminMediaTotalsError =>
+      'Сервер медиасының жиынтықтары жүктелмеді.';
 
   @override
-  String get adminMediaOverviewSubtitle => 'Бұл серверде қанша мазмұн бар екенін жылдам оқу.';
+  String get adminMediaOverviewSubtitle =>
+      'Бұл серверде қанша мазмұн бар екенін жылдам оқу.';
 
   @override
   String adminPluginUpdatesAvailable(int count) {
@@ -8304,7 +8816,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminServerRebootInProgress => 'Серверді қайта жүктеу орындалуда';
 
   @override
-  String get adminServerRebootMessage => 'Сервер қайта жүктелуде, BooPlayer қайта іске қосыңыз';
+  String get adminServerRebootMessage =>
+      'Сервер қайта жүктелуде, BooPlayer қайта іске қосыңыз';
 
   @override
   String get adminActiveSessions => 'Белсенді сессиялар';
@@ -8569,7 +9082,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get adminLibNoDownloaders => 'Бұл сервер кітапхананың осы түрі үшін жүктеушілер ұсынбайды.';
+  String get adminLibNoDownloaders =>
+      'Бұл сервер кітапхананың осы түрі үшін жүктеушілер ұсынбайды.';
 
   @override
   String get adminLibrarySectionGeneral => 'Жалпы';
@@ -8599,7 +9113,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibRealtimeMonitor => 'Нақты уақыттағы бақылауды қосу';
 
   @override
-  String get adminLibRealtimeMonitorHint => 'Файл өзгерістерін анықтап, оларды автоматты түрде өңдеу.';
+  String get adminLibRealtimeMonitorHint =>
+      'Файл өзгерістерін анықтап, оларды автоматты түрде өңдеу.';
 
   @override
   String get adminLibEnablePhotos => 'Фотосуреттерді көрсету';
@@ -8623,10 +9138,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibDisplaySection => 'Кітапхананы көрсету';
 
   @override
-  String get adminLibFolderView => 'Қарапайым медиақалталарды көрсету үшін қалталар көрінісін пайдалану';
+  String get adminLibFolderView =>
+      'Қарапайым медиақалталарды көрсету үшін қалталар көрінісін пайдалану';
 
   @override
-  String get adminLibSpecialsInSeasons => 'Арнайы шығарылымдарды шыққан маусымдарында көрсету';
+  String get adminLibSpecialsInSeasons =>
+      'Арнайы шығарылымдарды шыққан маусымдарында көрсету';
 
   @override
   String get adminLibGroupMovies => 'Фильмдерді жинақтарға топтау';
@@ -8635,7 +9152,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibGroupShows => 'Сериалдарды жинақтарға топтау';
 
   @override
-  String get adminLibExternalSuggestions => 'Ұсыныстарда сыртқы мазмұнды көрсету';
+  String get adminLibExternalSuggestions =>
+      'Ұсыныстарда сыртқы мазмұнды көрсету';
 
   @override
   String get adminLibDateAddedSection => 'Қосылған күн әрекеті';
@@ -8659,31 +9177,38 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibChaptersSection => 'Тараулар';
 
   @override
-  String get adminLibDummyChapterDuration => 'Жасанды тараудың ұзақтығы (секунд)';
+  String get adminLibDummyChapterDuration =>
+      'Жасанды тараудың ұзақтығы (секунд)';
 
   @override
-  String get adminLibDummyChapterDurationHint => 'Тараулары жоқ медиа үшін жасалатын тараулардың ұзақтығы. Өшіру үшін 0 мәнін қойыңыз.';
+  String get adminLibDummyChapterDurationHint =>
+      'Тараулары жоқ медиа үшін жасалатын тараулардың ұзақтығы. Өшіру үшін 0 мәнін қойыңыз.';
 
   @override
-  String get adminLibChapterImageResolution => 'Тарау кескінінің ажыратымдылығы';
+  String get adminLibChapterImageResolution =>
+      'Тарау кескінінің ажыратымдылығы';
 
   @override
   String get adminLibNfoTitle => 'NFO параметрлері';
 
   @override
-  String get adminLibNfoHelp => 'NFO метадеректері Kodi және ұқсас клиенттермен үйлесімді. Параметрлер NFO метадеректерін сақтайтын барлық кітапханаға қолданылады.';
+  String get adminLibNfoHelp =>
+      'NFO метадеректері Kodi және ұқсас клиенттермен үйлесімді. Параметрлер NFO метадеректерін сақтайтын барлық кітапханаға қолданылады.';
 
   @override
-  String get adminLibKodiUser => 'NFO файлдарында көру деректері сақталатын пайдаланушы';
+  String get adminLibKodiUser =>
+      'NFO файлдарында көру деректері сақталатын пайдаланушы';
 
   @override
   String get adminLibSaveImagePaths => 'Кескін жолдарын NFO файлдарында сақтау';
 
   @override
-  String get adminLibPathSubstitution => 'NFO кескін жолдары үшін жолды алмастыруды қосу';
+  String get adminLibPathSubstitution =>
+      'NFO кескін жолдары үшін жолды алмастыруды қосу';
 
   @override
-  String get adminLibExtraThumbs => 'extrafanart кескіндерін extrathumbs қалтасына көшіру';
+  String get adminLibExtraThumbs =>
+      'extrafanart кескіндерін extrathumbs қалтасына көшіру';
 
   @override
   String get adminLibNone => 'Жоқ';
@@ -8697,13 +9222,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibEmbeddedTitles => 'Кірістірілген атауларды пайдалану';
 
   @override
-  String get adminLibEmbeddedExtrasTitles => 'Қосымшалар үшін кірістірілген атауларды пайдалану';
+  String get adminLibEmbeddedExtrasTitles =>
+      'Қосымшалар үшін кірістірілген атауларды пайдалану';
 
   @override
-  String get adminLibEmbeddedEpisodeInfos => 'Кірістірілген эпизод мәліметтерін пайдалану';
+  String get adminLibEmbeddedEpisodeInfos =>
+      'Кірістірілген эпизод мәліметтерін пайдалану';
 
   @override
-  String get adminLibAllowEmbeddedSubtitles => 'Кірістірілген субтитрлерге рұқсат ету';
+  String get adminLibAllowEmbeddedSubtitles =>
+      'Кірістірілген субтитрлерге рұқсат ету';
 
   @override
   String get adminLibEmbeddedAllowAll => 'Барлығына рұқсат ету';
@@ -8718,46 +9246,58 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibEmbeddedAllowNone => 'Жоқ';
 
   @override
-  String get adminLibSkipIfEmbeddedSubs => 'Кірістірілген субтитрлер болса, жүктеуді өткізіп жіберу';
+  String get adminLibSkipIfEmbeddedSubs =>
+      'Кірістірілген субтитрлер болса, жүктеуді өткізіп жіберу';
 
   @override
-  String get adminLibSkipIfAudioMatches => 'Аудиотрек жүктеу тіліне сәйкес келсе, жүктеуді өткізіп жіберу';
+  String get adminLibSkipIfAudioMatches =>
+      'Аудиотрек жүктеу тіліне сәйкес келсе, жүктеуді өткізіп жіберу';
 
   @override
-  String get adminLibRequirePerfectMatch => 'Субтитрлердің дәл сәйкестігін талап ету';
+  String get adminLibRequirePerfectMatch =>
+      'Субтитрлердің дәл сәйкестігін талап ету';
 
   @override
-  String get adminLibSaveSubtitlesWithMedia => 'Субтитрлерді медиақалталарға сақтау';
+  String get adminLibSaveSubtitlesWithMedia =>
+      'Субтитрлерді медиақалталарға сақтау';
 
   @override
   String get adminLibChapterImageExtraction => 'Тарау кескіндерін шығарып алу';
 
   @override
-  String get adminLibChapterImagesDuringScan => 'Кітапхананы сканерлеу кезінде тарау кескіндерін шығарып алу';
+  String get adminLibChapterImagesDuringScan =>
+      'Кітапхананы сканерлеу кезінде тарау кескіндерін шығарып алу';
 
   @override
-  String get adminLibTrickplayExtraction => 'trickplay кескіндерін шығарып алуды қосу';
+  String get adminLibTrickplayExtraction =>
+      'trickplay кескіндерін шығарып алуды қосу';
 
   @override
-  String get adminLibTrickplayDuringScan => 'Кітапхананы сканерлеу кезінде trickplay кескіндерін шығарып алу';
+  String get adminLibTrickplayDuringScan =>
+      'Кітапхананы сканерлеу кезінде trickplay кескіндерін шығарып алу';
 
   @override
-  String get adminLibSaveTrickplayWithMedia => 'trickplay кескіндерін медиақалталарға сақтау';
+  String get adminLibSaveTrickplayWithMedia =>
+      'trickplay кескіндерін медиақалталарға сақтау';
 
   @override
-  String get adminLibAutomaticSeriesGrouping => 'Бірнеше қалтаға таралған сериалдарды автоматты түрде біріктіру';
+  String get adminLibAutomaticSeriesGrouping =>
+      'Бірнеше қалтаға таралған сериалдарды автоматты түрде біріктіру';
 
   @override
   String get adminLibSeasonZeroName => 'Нөлінші маусымның көрсетілетін атауы';
 
   @override
-  String get adminLibLufsScan => 'Дыбысты қалыпқа келтіру үшін LUFS сканерлеуін қосу';
+  String get adminLibLufsScan =>
+      'Дыбысты қалыпқа келтіру үшін LUFS сканерлеуін қосу';
 
   @override
-  String get adminLibPreferNonstandardArtist => 'Стандартты емес орындаушылар тегін таңдау';
+  String get adminLibPreferNonstandardArtist =>
+      'Стандартты емес орындаушылар тегін таңдау';
 
   @override
-  String get adminLibAutoAddToCollection => 'Фильмдерді жинақтарға автоматты түрде қосу';
+  String get adminLibAutoAddToCollection =>
+      'Фильмдерді жинақтарға автоматты түрде қосу';
 
   @override
   String get adminLibraryNameRequired => 'Кітапхана атауы қажет';
@@ -8859,7 +9399,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get admin => 'Админ';
 
   @override
-  String get adminFullAccessWarning => 'Әкімшілер серверге толық қол жеткізе алады. Сақтықпен беріңіз.';
+  String get adminFullAccessWarning =>
+      'Әкімшілер серверге толық қол жеткізе алады. Сақтықпен беріңіз.';
 
   @override
   String get administrator => 'Әкімші';
@@ -8871,28 +9412,34 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminAllowMediaPlayback => 'Медиа ойнатуға рұқсат беріңіз';
 
   @override
-  String get adminAllowAudioTranscoding => 'Дыбысты қайта кодтауға рұқсат етіңіз';
+  String get adminAllowAudioTranscoding =>
+      'Дыбысты қайта кодтауға рұқсат етіңіз';
 
   @override
-  String get adminAllowVideoTranscoding => 'Бейнені қайта кодтауға рұқсат беріңіз';
+  String get adminAllowVideoTranscoding =>
+      'Бейнені қайта кодтауға рұқсат беріңіз';
 
   @override
   String get adminAllowRemuxing => 'Ремукс жасауға рұқсат етіңіз';
 
   @override
-  String get adminForceRemoteTranscoding => 'Қашықтағы дереккөзді қайта кодтауды мәжбүрлеу';
+  String get adminForceRemoteTranscoding =>
+      'Қашықтағы дереккөзді қайта кодтауды мәжбүрлеу';
 
   @override
-  String get adminAllowContentDownloading => 'Мазмұнды жүктеп алуға рұқсат беріңіз';
+  String get adminAllowContentDownloading =>
+      'Мазмұнды жүктеп алуға рұқсат беріңіз';
 
   @override
   String get adminAllowPublicSharing => 'Жалпыға ортақ бөлісуге рұқсат беріңіз';
 
   @override
-  String get adminAllowRemoteControl => 'Басқа пайдаланушыларды қашықтан басқаруға рұқсат ету';
+  String get adminAllowRemoteControl =>
+      'Басқа пайдаланушыларды қашықтан басқаруға рұқсат ету';
 
   @override
-  String get adminAllowSharedDeviceControl => 'Ортақ құрылғыны басқаруға рұқсат етіңіз';
+  String get adminAllowSharedDeviceControl =>
+      'Ортақ құрылғыны басқаруға рұқсат етіңіз';
 
   @override
   String get adminAllowRemoteAccess => 'Қашықтан кіруге рұқсат беріңіз';
@@ -8904,22 +9451,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminMaxActiveSessions => 'Максималды белсенді сеанстар';
 
   @override
-  String get adminAllowLiveTvAccess => 'Тікелей теледидарға кіруге рұқсат беріңіз';
+  String get adminAllowLiveTvAccess =>
+      'Тікелей теледидарға кіруге рұқсат беріңіз';
 
   @override
   String get adminAllowLiveTvManagement => 'Live TV басқаруына рұқсат беріңіз';
 
   @override
-  String get adminAllowCollectionManagement => 'Коллекцияны басқаруға рұқсат етіңіз';
+  String get adminAllowCollectionManagement =>
+      'Коллекцияны басқаруға рұқсат етіңіз';
 
   @override
-  String get adminAllowSubtitleManagement => 'Субтитрлерді басқаруға рұқсат беріңіз';
+  String get adminAllowSubtitleManagement =>
+      'Субтитрлерді басқаруға рұқсат беріңіз';
 
   @override
   String get adminAllowLyricManagement => 'Лириканы басқаруға рұқсат етіңіз';
 
   @override
-  String get adminEnableAllLibraryAccess => 'Барлық кітапханаларға кіру мүмкіндігін қосыңыз';
+  String get adminEnableAllLibraryAccess =>
+      'Барлық кітапханаларға кіру мүмкіндігін қосыңыз';
 
   @override
   String get adminChangePassword => 'Құпия сөзді өзгерту';
@@ -8949,7 +9500,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLibraryAccess => 'Кітапханаға кіру';
 
   @override
-  String get adminEnableAllDevices => 'Барлық құрылғыларға кіру мүмкіндігін қосыңыз';
+  String get adminEnableAllDevices =>
+      'Барлық құрылғыларға кіру мүмкіндігін қосыңыз';
 
   @override
   String get adminEnableAllChannels => 'Барлық арналарға кіруді қосыңыз';
@@ -8961,13 +9513,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminMaxParentalRating => 'Рұқсат етілген ең жоғары жас шектеуі';
 
   @override
-  String get adminMaxParentalRatingHint => 'Одан жоғары шектеуі бар мазмұн бұл пайдаланушыдан жасырылады.';
+  String get adminMaxParentalRatingHint =>
+      'Одан жоғары шектеуі бар мазмұн бұл пайдаланушыдан жасырылады.';
 
   @override
   String get adminParentalRatingNone => 'Жоқ';
 
   @override
-  String get adminBlockUnratedItems => 'Шектеу туралы мәліметі жоқ немесе танылмаған элементтерді бұғаттау';
+  String get adminBlockUnratedItems =>
+      'Шектеу туралы мәліметі жоқ немесе танылмаған элементтерді бұғаттау';
 
   @override
   String get adminUnratedBook => 'Кітаптар';
@@ -8994,7 +9548,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminAccessSchedules => 'Қатынау кестелері';
 
   @override
-  String get adminAccessSchedulesHint => 'Қатынауға тек төмендегі кесте бойынша рұқсат ету. Кесте орнатылмаса, қатынауға күні бойы рұқсат етіледі.';
+  String get adminAccessSchedulesHint =>
+      'Қатынауға тек төмендегі кесте бойынша рұқсат ету. Кесте орнатылмаса, қатынауға күні бойы рұқсат етіледі.';
 
   @override
   String get adminAddSchedule => 'Кесте қосу';
@@ -9042,13 +9597,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminAllowedTags => 'Рұқсат етілген тегтер';
 
   @override
-  String get adminAllowedTagsHint => 'Тек осы тегтері бар мазмұн көрсетіледі. Барлығына рұқсат ету үшін бос қалдырыңыз.';
+  String get adminAllowedTagsHint =>
+      'Тек осы тегтері бар мазмұн көрсетіледі. Барлығына рұқсат ету үшін бос қалдырыңыз.';
 
   @override
   String get adminBlockedTags => 'Бұғатталған тегтер';
 
   @override
-  String get adminBlockedTagsHint => 'Осы тегтері бар мазмұн бұл пайдаланушыдан жасырылады.';
+  String get adminBlockedTagsHint =>
+      'Осы тегтері бар мазмұн бұл пайдаланушыдан жасырылады.';
 
   @override
   String get adminAddTag => 'Тег қосу';
@@ -9060,16 +9617,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPasswordResetProvider => 'Құпия сөзді ысыру провайдері';
 
   @override
-  String get adminLoginAttemptsBeforeLockout => 'Бұғаттауға дейінгі сәтсіз кіру әрекеттерінің ең көп саны';
+  String get adminLoginAttemptsBeforeLockout =>
+      'Бұғаттауға дейінгі сәтсіз кіру әрекеттерінің ең көп саны';
 
   @override
-  String get adminLoginAttemptsHint => 'Әдепкі мән үшін 0, бұғаттауды өшіру үшін -1 қойыңыз.';
+  String get adminLoginAttemptsHint =>
+      'Әдепкі мән үшін 0, бұғаттауды өшіру үшін -1 қойыңыз.';
 
   @override
   String get adminSyncPlayAccess => 'SyncPlay қатынауы';
 
   @override
-  String get adminSyncPlayCreateAndJoin => 'Топтар жасауға және оларға қосылуға рұқсат ету';
+  String get adminSyncPlayCreateAndJoin =>
+      'Топтар жасауға және оларға қосылуға рұқсат ету';
 
   @override
   String get adminSyncPlayJoin => 'Топтарға қосылуға рұқсат ету';
@@ -9081,7 +9641,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminContentDeletionFolders => 'Мазмұнды жоюға рұқсат ету көзі';
 
   @override
-  String get adminResetPasswordWarning => 'Бұл құпия сөзді жояды. Пайдаланушы парольсіз жүйеге кіре алады.';
+  String get adminResetPasswordWarning =>
+      'Бұл құпия сөзді жояды. Пайдаланушы парольсіз жүйеге кіре алады.';
 
   @override
   String adminServerReturnedHttp(int status) {
@@ -9113,7 +9674,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminApiKeyCreated => 'API кілті жасалды';
 
   @override
-  String get adminApiKeyCreatedNoToken => 'Кілт сәтті жасалды. Сервер таңбалауышты қайтармады. Сервер API кілттерін тексеріңіз.';
+  String get adminApiKeyCreatedNoToken =>
+      'Кілт сәтті жасалды. Сервер таңбалауышты қайтармады. Сервер API кілттерін тексеріңіз.';
 
   @override
   String get adminKeyCopied => 'Перне алмасу буферіне көшірілді';
@@ -9192,7 +9754,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get adminBackupPathMissing => 'Сервер жауабында сақтық көшірме жолы жоқ';
+  String get adminBackupPathMissing =>
+      'Сервер жауабында сақтық көшірме жолы жоқ';
 
   @override
   String adminBackupManifest(String name) {
@@ -9272,7 +9835,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminNoScheduledTasks => 'Жоспарланған тапсырмалар табылмады';
 
   @override
-  String get adminNoTasksMatchFilter => 'Ағымдағы сүзгіге сәйкес тапсырмалар жоқ';
+  String get adminNoTasksMatchFilter =>
+      'Ағымдағы сүзгіге сәйкес тапсырмалар жоқ';
 
   @override
   String adminTaskStartFailed(String error) {
@@ -9365,7 +9929,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get adminNoPluginsMatchSearch => 'Іздеуіңізге сәйкес келетін плагиндер жоқ';
+  String get adminNoPluginsMatchSearch =>
+      'Іздеуіңізге сәйкес келетін плагиндер жоқ';
 
   @override
   String get adminNoPluginsInstalled => 'Ешқандай плагин орнатылмаған';
@@ -9390,7 +9955,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminExperimentalIntegration => 'Эксперименттік интеграция';
 
   @override
-  String get adminExperimentalWarning => 'Плагин параметрлерін біріктіру әлі эксперименталды. Кейбір параметрлер беттері дұрыс көрсетілмеуі мүмкін.';
+  String get adminExperimentalWarning =>
+      'Плагин параметрлерін біріктіру әлі эксперименталды. Кейбір параметрлер беттері дұрыс көрсетілмеуі мүмкін.';
 
   @override
   String get continueAction => 'Жалғастыру';
@@ -9497,10 +10063,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminMetadataPath => 'Метадеректер жолы';
 
   @override
-  String get adminLibraryScanConcurrency => 'Кітапхананы сканерлеудің параллельдігі';
+  String get adminLibraryScanConcurrency =>
+      'Кітапхананы сканерлеудің параллельдігі';
 
   @override
-  String get adminParallelImageEncodingLimit => 'Параллель кескінді кодтау шегі';
+  String get adminParallelImageEncodingLimit =>
+      'Параллель кескінді кодтау шегі';
 
   @override
   String get adminSlowResponseThreshold => 'Баяу жауап шегі (мс)';
@@ -9512,28 +10080,34 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminLoginDisclaimer => 'Жүйеге кіруден бас тарту';
 
   @override
-  String get adminLoginDisclaimerHint => 'Жүйеге кіру пішінінің астында HTML көрсетіледі';
+  String get adminLoginDisclaimerHint =>
+      'Жүйеге кіру пішінінің астында HTML көрсетіледі';
 
   @override
   String get adminCustomCss => 'Арнаулы CSS';
 
   @override
-  String get adminCustomCssHint => 'Веб-интерфейске қолданылған пайдаланушы CSS';
+  String get adminCustomCssHint =>
+      'Веб-интерфейске қолданылған пайдаланушы CSS';
 
   @override
   String get adminEnableSplashScreen => 'Экранды қосу';
 
   @override
-  String get adminStreamingLoadFailed => 'Ағындық параметрлерді жүктеу мүмкін болмады';
+  String get adminStreamingLoadFailed =>
+      'Ағындық параметрлерді жүктеу мүмкін болмады';
 
   @override
-  String get adminStreamingDescription => 'Қашықтағы қосылымдар үшін жаһандық ағындық бит жылдамдығы шектеулерін орнатыңыз.';
+  String get adminStreamingDescription =>
+      'Қашықтағы қосылымдар үшін жаһандық ағындық бит жылдамдығы шектеулерін орнатыңыз.';
 
   @override
-  String get adminRemoteBitrateLimitMbps => 'Қашықтағы клиенттің бит жылдамдығының шегі (Мбит/с)';
+  String get adminRemoteBitrateLimitMbps =>
+      'Қашықтағы клиенттің бит жылдамдығының шегі (Мбит/с)';
 
   @override
-  String get adminLeaveEmptyForUnlimited => 'Бос қалдырыңыз немесе шектеусіз үшін 0 қалдырыңыз';
+  String get adminLeaveEmptyForUnlimited =>
+      'Бос қалдырыңыз немесе шектеусіз үшін 0 қалдырыңыз';
 
   @override
   String get adminPlaybackLoadFailed => 'Ойнату параметрлері жүктелмеді';
@@ -9548,7 +10122,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminEnableHardwareEncoding => 'Аппараттық кодтауды қосыңыз';
 
   @override
-  String get adminEnableHardwareDecoding => 'Аппараттық құралдардың декодтауын қосыңыз:';
+  String get adminEnableHardwareDecoding =>
+      'Аппараттық құралдардың декодтауын қосыңыз:';
 
   @override
   String get adminEncodingThreads => 'Жіптерді кодтау';
@@ -9575,13 +10150,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminThrottleBuffering => 'Дроссельді буферлеу';
 
   @override
-  String get adminTrickplayLoadFailed => 'Trickplay параметрлерін жүктеу мүмкін болмады';
+  String get adminTrickplayLoadFailed =>
+      'Trickplay параметрлерін жүктеу мүмкін болмады';
 
   @override
-  String get adminEnableHardwareAcceleration => 'Аппараттық жеделдетуді қосыңыз';
+  String get adminEnableHardwareAcceleration =>
+      'Аппараттық жеделдетуді қосыңыз';
 
   @override
-  String get adminEnableKeyFrameExtraction => 'Тек негізгі кадрды шығаруды қосыңыз';
+  String get adminEnableKeyFrameExtraction =>
+      'Тек негізгі кадрды шығаруды қосыңыз';
 
   @override
   String get adminKeyFrameSubtitle => 'Жылдамырақ, бірақ дәлдігі төмен';
@@ -9599,7 +10177,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminIntervalMs => 'Аралық (мс)';
 
   @override
-  String get adminCaptureFrameSubtitle => 'Жақтауларды қаншалықты жиі түсіру керек';
+  String get adminCaptureFrameSubtitle =>
+      'Жақтауларды қаншалықты жиі түсіру керек';
 
   @override
   String get adminWidthResolutions => 'Ені ажыратымдылықтары';
@@ -9611,7 +10190,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminTileHeight => 'Плитка биіктігі';
 
   @override
-  String get adminQualitySubtitle => 'Төменгі мәндер = жақсы сапа, үлкенірек файлдар';
+  String get adminQualitySubtitle =>
+      'Төменгі мәндер = жақсы сапа, үлкенірек файлдар';
 
   @override
   String get adminProcessThreads => 'Жіптерді өңдеу';
@@ -9620,37 +10200,44 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminResumeLoadFailed => 'Жалғастыру параметрлері жүктелмеді';
 
   @override
-  String get adminResumeDescription => 'Мазмұнның қашан жартылай ойнатылатын немесе толық ойнатылатыны белгіленетінін конфигурациялаңыз.';
+  String get adminResumeDescription =>
+      'Мазмұнның қашан жартылай ойнатылатын немесе толық ойнатылатыны белгіленетінін конфигурациялаңыз.';
 
   @override
   String get adminMinResumePercentage => 'Резюменің минималды пайызы';
 
   @override
-  String get adminMinResumeSubtitle => 'Прогрессті сақтау үшін мазмұн осы пайыздан жоғары ойнатылуы керек';
+  String get adminMinResumeSubtitle =>
+      'Прогрессті сақтау үшін мазмұн осы пайыздан жоғары ойнатылуы керек';
 
   @override
   String get adminMaxResumePercentage => 'Резюменің максималды пайызы';
 
   @override
-  String get adminMaxResumeSubtitle => 'Осы пайыздан кейін мазмұн толығымен ойнатылды деп саналады';
+  String get adminMaxResumeSubtitle =>
+      'Осы пайыздан кейін мазмұн толығымен ойнатылды деп саналады';
 
   @override
   String get adminMinResumeDuration => 'Ең аз түйіндеме ұзақтығы (секунд)';
 
   @override
-  String get adminMinResumeDurationSubtitle => 'Бұдан қысқа элементтерді қалпына келтіру мүмкін емес';
+  String get adminMinResumeDurationSubtitle =>
+      'Бұдан қысқа элементтерді қалпына келтіру мүмкін емес';
 
   @override
-  String get adminMinAudiobookResume => 'Аудиокітап түйіндемесінің ең аз пайызы';
+  String get adminMinAudiobookResume =>
+      'Аудиокітап түйіндемесінің ең аз пайызы';
 
   @override
-  String get adminMaxAudiobookResume => 'Аудиокітап түйіндемесінің максималды пайызы';
+  String get adminMaxAudiobookResume =>
+      'Аудиокітап түйіндемесінің максималды пайызы';
 
   @override
   String get adminNetworkingLoadFailed => 'Желі параметрлері жүктелмеді';
 
   @override
-  String get adminNetworkingWarning => 'Желі параметрлерін өзгерту серверді қайта іске қосуды қажет етуі мүмкін.';
+  String get adminNetworkingWarning =>
+      'Желі параметрлерін өзгерту серверді қайта іске қосуды қажет етуі мүмкін.';
 
   @override
   String get adminEnableRemoteAccess => 'Қашықтан қол жеткізуді қосыңыз';
@@ -9757,7 +10344,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataEditorLoadFailed => 'Метадеректер өңдегішін жүктеу сәтсіз аяқталды';
+  String get adminMetadataEditorLoadFailed =>
+      'Метадеректер өңдегішін жүктеу сәтсіз аяқталды';
 
   @override
   String get adminNoPeopleEntries => 'Ешқандай адам жоқ';
@@ -9776,7 +10364,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get adminUnsupportedImageFormat => 'Қолдау көрсетілмейтін кескін пішімі';
+  String get adminUnsupportedImageFormat =>
+      'Қолдау көрсетілмейтін кескін пішімі';
 
   @override
   String get adminImageReadFailed => 'Таңдалған кескінді оқу мүмкін болмады';
@@ -9839,22 +10428,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminTunerCount => 'Бір мезгілдегі қосылым шегі';
 
   @override
-  String get adminTunerCountHelp => 'Тюнер бір мезгілде рұқсат ететін ағындардың ең көп саны. Шектеусіз ету үшін 0 қойыңыз.';
+  String get adminTunerCountHelp =>
+      'Тюнер бір мезгілде рұқсат ететін ағындардың ең көп саны. Шектеусіз ету үшін 0 қойыңыз.';
 
   @override
   String get adminTunerFallbackBitrate => 'Резервтік ең жоғары ағын битрейті';
 
   @override
-  String get adminTunerImportFavoritesOnly => 'Тек таңдаулы арналарды импорттау';
+  String get adminTunerImportFavoritesOnly =>
+      'Тек таңдаулы арналарды импорттау';
 
   @override
-  String get adminTunerAllowHwTranscoding => 'Аппараттық транскодтауға рұқсат ету';
+  String get adminTunerAllowHwTranscoding =>
+      'Аппараттық транскодтауға рұқсат ету';
 
   @override
   String get adminTunerAllowFmp4 => 'fMP4 транскодтау контейнеріне рұқсат ету';
 
   @override
-  String get adminTunerAllowStreamSharing => 'Ағынды бірлесіп пайдалануға рұқсат ету';
+  String get adminTunerAllowStreamSharing =>
+      'Ағынды бірлесіп пайдалануға рұқсат ету';
 
   @override
   String get adminTunerEnableStreamLooping => 'Ағынды циклмен қайталауды қосу';
@@ -9863,7 +10456,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminTunerIgnoreDts => 'DTS елемеу';
 
   @override
-  String get adminTunerReadAtNativeFramerate => 'Кірісті бастапқы кадр жиілігімен оқу';
+  String get adminTunerReadAtNativeFramerate =>
+      'Кірісті бастапқы кадр жиілігімен оқу';
 
   @override
   String get adminProviderXmltv => 'XMLTV';
@@ -9881,7 +10475,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminXmltvMovieCategories => 'Фильм санаттары';
 
   @override
-  String get adminXmltvCategoriesHelp => 'Бірнеше санатты тік сызықпен бөліңіз.';
+  String get adminXmltvCategoriesHelp =>
+      'Бірнеше санатты тік сызықпен бөліңіз.';
 
   @override
   String get adminXmltvKidsCategories => 'Балалар санаттары';
@@ -9965,28 +10560,35 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminGuideProviders => 'Гид провайдерлері';
 
   @override
-  String get adminGuideRefreshStarted => 'Бағдарлама деректерін жаңарту басталды';
+  String get adminGuideRefreshStarted =>
+      'Бағдарлама деректерін жаңарту басталды';
 
   @override
-  String get adminGuideRefreshUnavailable => 'Бағдарламаны жаңарту тапсырмасы бұл серверде қолжетімсіз.';
+  String get adminGuideRefreshUnavailable =>
+      'Бағдарламаны жаңарту тапсырмасы бұл серверде қолжетімсіз.';
 
   @override
-  String get adminNoListingProviders => 'Листинг провайдерлері конфигурацияланбаған';
+  String get adminNoListingProviders =>
+      'Листинг провайдерлері конфигурацияланбаған';
 
   @override
   String get adminSettingsSaved => 'Параметрлер сақталды';
 
   @override
-  String get adminBackupsNotAvailable => 'Бұл сервер құрылымында сақтық көшірмелер қол жетімді емес.';
+  String get adminBackupsNotAvailable =>
+      'Бұл сервер құрылымында сақтық көшірмелер қол жетімді емес.';
 
   @override
-  String get adminRestoreWarning1 => 'Қалпына келтіру БАРЛЫҚ ағымдағы сервер деректерін сақтық көшірме деректерімен ауыстырады.';
+  String get adminRestoreWarning1 =>
+      'Қалпына келтіру БАРЛЫҚ ағымдағы сервер деректерін сақтық көшірме деректерімен ауыстырады.';
 
   @override
-  String get adminRestoreWarning2 => 'Ағымдағы сервер параметрлері, пайдаланушылар және кітапхана деректері қайта жазылады.';
+  String get adminRestoreWarning2 =>
+      'Ағымдағы сервер параметрлері, пайдаланушылар және кітапхана деректері қайта жазылады.';
 
   @override
-  String get adminRestoreWarning3 => 'Қалпына келтіруден кейін сервер қайта іске қосылады.';
+  String get adminRestoreWarning3 =>
+      'Қалпына келтіруден кейін сервер қайта іске қосылады.';
 
   @override
   String adminRestoreConfirmMessage(String name) {
@@ -10154,7 +10756,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminMetadataCountryRegion => 'Ел/аймақ';
 
   @override
-  String get adminMetadataInheritHelp => 'Баптауды жоғары деңгейдегі элементтен немесе сервердің әдепкі мәнінен алу үшін мұны «Әдепкі» күйінде қалдырыңыз.';
+  String get adminMetadataInheritHelp =>
+      'Баптауды жоғары деңгейдегі элементтен немесе сервердің әдепкі мәнінен алу үшін мұны «Әдепкі» күйінде қалдырыңыз.';
 
   @override
   String get adminMetadataField3DFormat => '3D пішімі';
@@ -10238,13 +10841,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminMetadataAirDays => 'Эфир күндері';
 
   @override
-  String get adminMetadataLockItem => 'Болашақта метадеректер өзгермеуі үшін бұл элементті құлыптау';
+  String get adminMetadataLockItem =>
+      'Болашақта метадеректер өзгермеуі үшін бұл элементті құлыптау';
 
   @override
   String get adminMetadataEnabledFields => 'Қосылған өрістер';
 
   @override
-  String get adminMetadataEnabledFieldsHelp => 'Өрісті құлыптап, оның деректері өзгермеуі үшін құсбелгісін алып тастаңыз.';
+  String get adminMetadataEnabledFieldsHelp =>
+      'Өрісті құлыптап, оның деректері өзгермеуі үшін құсбелгісін алып тастаңыз.';
 
   @override
   String get adminMetadataLockFieldName => 'Аты';
@@ -10345,7 +10950,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataImageReadFailed => 'Таңдалған кескінді оқу мүмкін болмады';
+  String get adminMetadataImageReadFailed =>
+      'Таңдалған кескінді оқу мүмкін болмады';
 
   @override
   String adminMetadataImageUploadFailed(String error) {
@@ -10358,7 +10964,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataDeleteImageContent => 'Бұл элементтен ағымдағы кескінді жояды.';
+  String get adminMetadataDeleteImageContent =>
+      'Бұл элементтен ағымдағы кескінді жояды.';
 
   @override
   String adminMetadataImageDeleteFailed(String error) {
@@ -10395,7 +11002,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPluginsRestartRequired => 'Қайта іске қосу қажет';
 
   @override
-  String get adminPluginsNoSearchResults => 'Іздеуіңізге сәйкес келетін плагиндер жоқ';
+  String get adminPluginsNoSearchResults =>
+      'Іздеуіңізге сәйкес келетін плагиндер жоқ';
 
   @override
   String get adminPluginsNoneInstalled => 'Ешқандай плагин орнатылмаған';
@@ -10404,7 +11012,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPluginsNoneActive => 'Белсенді плагиндер жоқ';
 
   @override
-  String get adminPluginsNoneRequireRestart => 'Серверді қайта іске қосуды қажет ететін плагиндер жоқ';
+  String get adminPluginsNoneRequireRestart =>
+      'Серверді қайта іске қосуды қажет ететін плагиндер жоқ';
 
   @override
   String adminPluginsUpdateAvailable(String version) {
@@ -10415,10 +11024,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPluginsUpdateAvailableGeneric => 'Жаңарту қолжетімді';
 
   @override
-  String get adminPluginsPendingRemoval => 'Қайта іске қосқаннан кейін жою күтілуде';
+  String get adminPluginsPendingRemoval =>
+      'Қайта іске қосқаннан кейін жою күтілуде';
 
   @override
-  String get adminPluginsChangesPending => 'Қайта іске қосуды күткен өзгерістер';
+  String get adminPluginsChangesPending =>
+      'Қайта іске қосуды күткен өзгерістер';
 
   @override
   String get adminPluginsEnable => 'Қосу';
@@ -10435,7 +11046,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get adminPluginsCatalogNoSearchResults => 'Іздеуіңізге сәйкес пакеттер жоқ';
+  String get adminPluginsCatalogNoSearchResults =>
+      'Іздеуіңізге сәйкес пакеттер жоқ';
 
   @override
   String get adminPluginsCatalogEmpty => 'Қолжетімді пакеттер жоқ';
@@ -10449,13 +11061,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPluginDetailExperimental => 'Эксперименттік интеграция';
 
   @override
-  String get adminPluginDetailExperimentalContent => 'Плагин параметрлерін біріктіру әлі эксперименталды. Кейбір өрістер немесе орналасулар әлі дұрыс көрсетілмеуі мүмкін.';
+  String get adminPluginDetailExperimentalContent =>
+      'Плагин параметрлерін біріктіру әлі эксперименталды. Кейбір өрістер немесе орналасулар әлі дұрыс көрсетілмеуі мүмкін.';
 
   @override
-  String get adminPluginDetailToggle404 => 'Плагинді ауыстырып қосу мүмкін болмады. Сервер бұл плагин нұсқасын таба алмады. Плагиндерді жаңартып көріңіз, содан кейін әрекетті қайталаңыз.';
+  String get adminPluginDetailToggle404 =>
+      'Плагинді ауыстырып қосу мүмкін болмады. Сервер бұл плагин нұсқасын таба алмады. Плагиндерді жаңартып көріңіз, содан кейін әрекетті қайталаңыз.';
 
   @override
-  String get adminPluginDetailToggleDioError => 'Плагинді ауыстырып қосу мүмкін болмады. Мәліметтер алу үшін сервер журналдарын тексеріңіз.';
+  String get adminPluginDetailToggleDioError =>
+      'Плагинді ауыстырып қосу мүмкін болмады. Мәліметтер алу үшін сервер журналдарын тексеріңіз.';
 
   @override
   String adminPluginDetailSettingsTitle(String name) {
@@ -10478,19 +11093,24 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPluginDetailEnablePlugin => 'Плагинді қосыңыз';
 
   @override
-  String get adminPluginDetailRestartRequired => 'Өзгерістердің күшіне енуі үшін серверді қайта іске қосу қажет.';
+  String get adminPluginDetailRestartRequired =>
+      'Өзгерістердің күшіне енуі үшін серверді қайта іске қосу қажет.';
 
   @override
-  String get adminPluginDetailRemovalPending => 'Бұл плагин серверді қайта іске қосқаннан кейін жойылады.';
+  String get adminPluginDetailRemovalPending =>
+      'Бұл плагин серверді қайта іске қосқаннан кейін жойылады.';
 
   @override
-  String get adminPluginDetailMalfunctioned => 'Бұл плагин дұрыс жұмыс істемеді және дұрыс жұмыс істемеуі мүмкін.';
+  String get adminPluginDetailMalfunctioned =>
+      'Бұл плагин дұрыс жұмыс істемеді және дұрыс жұмыс істемеуі мүмкін.';
 
   @override
-  String get adminPluginDetailNotSupported => 'Бұл плагинге ағымдағы сервер нұсқасы қолдау көрсетпейді.';
+  String get adminPluginDetailNotSupported =>
+      'Бұл плагинге ағымдағы сервер нұсқасы қолдау көрсетпейді.';
 
   @override
-  String get adminPluginDetailSuperseded => 'Бұл плагин жаңарақ нұсқасымен ауыстырылды.';
+  String get adminPluginDetailSuperseded =>
+      'Бұл плагин жаңарақ нұсқасымен ауыстырылды.';
 
   @override
   String adminReposLoadFailed(String error) {
@@ -10517,7 +11137,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminReposEmpty => 'Репозиторийлер конфигурацияланбаған';
 
   @override
-  String get adminReposEmptySubtitle => 'Қол жетімді плагиндерді шолу үшін репозиторий қосыңыз';
+  String get adminReposEmptySubtitle =>
+      'Қол жетімді плагиндерді шолу үшін репозиторий қосыңыз';
 
   @override
   String get adminReposUnnamed => '(аты жоқ)';
@@ -10553,7 +11174,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminGeneralMetadataCountryHint => 'мысалы АҚШ, DE, FR';
 
   @override
-  String get adminGeneralLibraryScanConcurrency => 'Кітапхананы сканерлеудің параллельдігі';
+  String get adminGeneralLibraryScanConcurrency =>
+      'Кітапхананы сканерлеудің параллельдігі';
 
   @override
   String get adminGeneralImageEncodingLimit => 'Параллель кескінді кодтау шегі';
@@ -10571,7 +11193,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminNetworkingTitle => 'Желі құру';
 
   @override
-  String get adminNetworkingRestartWarning => 'Желі параметрлерін өзгерту серверді қайта іске қосуды қажет етуі мүмкін.';
+  String get adminNetworkingRestartWarning =>
+      'Желі параметрлерін өзгерту серверді қайта іске қосуды қажет етуі мүмкін.';
 
   @override
   String get adminNetworkingEnableHttps => 'HTTPS қосыңыз';
@@ -10601,13 +11224,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminBrandingLoginDisclaimer => 'Жүйеге кіруден бас тарту';
 
   @override
-  String get adminBrandingLoginDisclaimerHint => 'Жүйеге кіру пішінінің астында HTML көрсетіледі';
+  String get adminBrandingLoginDisclaimerHint =>
+      'Жүйеге кіру пішінінің астында HTML көрсетіледі';
 
   @override
   String get adminBrandingCustomCss => 'Арнаулы CSS';
 
   @override
-  String get adminBrandingCustomCssHint => 'Веб-интерфейске қолданылған пайдаланушы CSS';
+  String get adminBrandingCustomCssHint =>
+      'Веб-интерфейске қолданылған пайдаланушы CSS';
 
   @override
   String get adminBrandingEnableSplash => 'Экранды қосу';
@@ -10619,7 +11244,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminBrandingSplashUploaded => 'Бастау экраны жаңартылды';
 
   @override
-  String get adminBrandingSplashUploadFailed => 'Бастау экранын жүктеп салу мүмкін болмады';
+  String get adminBrandingSplashUploadFailed =>
+      'Бастау экранын жүктеп салу мүмкін болмады';
 
   @override
   String get adminBrandingSplashDeleted => 'Бастау экраны жойылды';
@@ -10643,7 +11269,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPlaybackEnhancedNvdec => 'Кеңейтілген NVDEC декодерін қосу';
 
   @override
-  String get adminPlaybackPreferNativeDecoder => 'Жүйенің өз аппараттық декодерін таңдау';
+  String get adminPlaybackPreferNativeDecoder =>
+      'Жүйенің өз аппараттық декодерін таңдау';
 
   @override
   String get adminPlaybackColorDepth10Hevc => '10 биттік HEVC декодтауы';
@@ -10652,10 +11279,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPlaybackColorDepth10Vp9 => '10 биттік VP9 декодтауы';
 
   @override
-  String get adminPlaybackColorDepth10HevcRext => 'HEVC RExt 8/10 биттік декодтауы';
+  String get adminPlaybackColorDepth10HevcRext =>
+      'HEVC RExt 8/10 биттік декодтауы';
 
   @override
-  String get adminPlaybackColorDepth12HevcRext => 'HEVC RExt 12 биттік декодтауы';
+  String get adminPlaybackColorDepth12HevcRext =>
+      'HEVC RExt 12 биттік декодтауы';
 
   @override
   String get adminPlaybackHwEncodingSection => 'Аппараттық кодтау';
@@ -10667,10 +11296,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPlaybackAllowAv1Encoding => 'AV1 кодтауына рұқсат ету';
 
   @override
-  String get adminPlaybackIntelLowPowerH264 => 'Intel аз қуатты H.264 кодерін қосу';
+  String get adminPlaybackIntelLowPowerH264 =>
+      'Intel аз қуатты H.264 кодерін қосу';
 
   @override
-  String get adminPlaybackIntelLowPowerHevc => 'Intel аз қуатты HEVC кодерін қосу';
+  String get adminPlaybackIntelLowPowerHevc =>
+      'Intel аз қуатты HEVC кодерін қосу';
 
   @override
   String get adminPlaybackToneMapping => 'Тон салыстыру';
@@ -10682,7 +11313,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPlaybackEnableVppTonemapping => 'VPP тон салыстыруын қосу';
 
   @override
-  String get adminPlaybackEnableVtTonemapping => 'VideoToolbox тон салыстыруын қосу';
+  String get adminPlaybackEnableVtTonemapping =>
+      'VideoToolbox тон салыстыруын қосу';
 
   @override
   String get adminPlaybackTonemappingAlgorithm => 'Тон салыстыру алгоритмі';
@@ -10703,10 +11335,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPlaybackTonemappingParam => 'Тон салыстыру параметрі';
 
   @override
-  String get adminPlaybackVppTonemappingBrightness => 'VPP тон салыстыруының жарықтығы';
+  String get adminPlaybackVppTonemappingBrightness =>
+      'VPP тон салыстыруының жарықтығы';
 
   @override
-  String get adminPlaybackVppTonemappingContrast => 'VPP тон салыстыруының контрасты';
+  String get adminPlaybackVppTonemappingContrast =>
+      'VPP тон салыстыруының контрасты';
 
   @override
   String get adminPlaybackEncoderPreset => 'Кодер баптауы';
@@ -10721,7 +11355,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPlaybackDeinterlaceMethod => 'Деинтерлейс әдісі';
 
   @override
-  String get adminPlaybackDeinterlaceDoubleRate => 'Деинтерлейс кезінде кадр жиілігін екі есе арттыру';
+  String get adminPlaybackDeinterlaceDoubleRate =>
+      'Деинтерлейс кезінде кадр жиілігін екі есе арттыру';
 
   @override
   String get adminPlaybackAudioSection => 'Аудио';
@@ -10730,13 +11365,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPlaybackEnableAudioVbr => 'VBR аудиокодтауын қосу';
 
   @override
-  String get adminPlaybackDownmixBoost => 'Аудионы араластыру кезіндегі күшейту';
+  String get adminPlaybackDownmixBoost =>
+      'Аудионы араластыру кезіндегі күшейту';
 
   @override
   String get adminPlaybackDownmixAlgorithm => 'Стереоға араластыру алгоритмі';
 
   @override
-  String get adminPlaybackMaxMuxingQueue => 'Мультиплекстеу кезегінің ең үлкен өлшемі';
+  String get adminPlaybackMaxMuxingQueue =>
+      'Мультиплекстеу кезегінің ең үлкен өлшемі';
 
   @override
   String get adminPlaybackAutoOption => 'Авто';
@@ -10763,10 +11400,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminResumeAudiobooks => 'Аудиокітаптар';
 
   @override
-  String get adminStreamingBitrateLimit => 'Қашықтағы клиенттің бит жылдамдығының шегі (Мбит/с)';
+  String get adminStreamingBitrateLimit =>
+      'Қашықтағы клиенттің бит жылдамдығының шегі (Мбит/с)';
 
   @override
-  String get adminStreamingBitrateLimitHint => 'Бос қалдырыңыз немесе шектеусіз үшін 0 қалдырыңыз';
+  String get adminStreamingBitrateLimitHint =>
+      'Бос қалдырыңыз немесе шектеусіз үшін 0 қалдырыңыз';
 
   @override
   String get adminTrickplayHwAccel => 'Аппараттық жеделдетуді қосыңыз';
@@ -10775,10 +11414,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminTrickplayHwEncoding => 'Аппараттық кодтауды қосыңыз';
 
   @override
-  String get adminTrickplayKeyFrameOnly => 'Тек негізгі кадрды шығаруды қосыңыз';
+  String get adminTrickplayKeyFrameOnly =>
+      'Тек негізгі кадрды шығаруды қосыңыз';
 
   @override
-  String get adminTrickplayKeyFrameOnlySubtitle => 'Жылдамырақ, бірақ дәлдігі төмен';
+  String get adminTrickplayKeyFrameOnlySubtitle =>
+      'Жылдамырақ, бірақ дәлдігі төмен';
 
   @override
   String get adminTrickplayNonBlocking => 'Блокталмайтын';
@@ -10808,10 +11449,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminTrickplayInterval => 'Аралық (мс)';
 
   @override
-  String get adminTrickplayIntervalSubtitle => 'Жақтауларды қаншалықты жиі түсіру керек';
+  String get adminTrickplayIntervalSubtitle =>
+      'Жақтауларды қаншалықты жиі түсіру керек';
 
   @override
-  String get adminTrickplayWidthResolutionsHint => 'Үтірмен бөлінген пиксель ені (мысалы, 320)';
+  String get adminTrickplayWidthResolutionsHint =>
+      'Үтірмен бөлінген пиксель ені (мысалы, 320)';
 
   @override
   String get adminTrickplayQuality => 'Сапасы';
@@ -10820,7 +11463,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminTrickplayQScale => 'Сапа шкаласы';
 
   @override
-  String get adminTrickplayQScaleSubtitle => 'Төменгі мәндер = жақсы сапа, үлкенірек файлдар';
+  String get adminTrickplayQScaleSubtitle =>
+      'Төменгі мәндер = жақсы сапа, үлкенірек файлдар';
 
   @override
   String get adminTrickplayJpegQuality => 'JPEG сапасы';
@@ -10832,7 +11476,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminTasksEmpty => 'Жоспарланған тапсырмалар табылмады';
 
   @override
-  String get adminTasksNoFilterMatch => 'Ағымдағы сүзгіге сәйкес тапсырмалар жоқ';
+  String get adminTasksNoFilterMatch =>
+      'Ағымдағы сүзгіге сәйкес тапсырмалар жоқ';
 
   @override
   String get adminTaskCancelling => 'Бас тартуда...';
@@ -10963,7 +11608,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get adminTrickplayDescription => 'Айналдыру кезіндегі алдын ала қарау нобайлары үшін trickplay кескіндерін жасауды реттеңіз.';
+  String get adminTrickplayDescription =>
+      'Айналдыру кезіндегі алдын ала қарау нобайлары үшін trickplay кескіндерін жасауды реттеңіз.';
 
   @override
   String get adminNetworkingPublicHttpsPort => 'Қоғамдық HTTPS порты';
@@ -10981,7 +11627,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminNetworkingRequireHttps => 'HTTPS талап ету';
 
   @override
-  String get adminNetworkingRequireHttpsHint => 'Барлық қашықтағы сұраныстарды HTTPS-ке бағыттау. Серверде жарамды сертификат болмаса, әсер етпейді.';
+  String get adminNetworkingRequireHttpsHint =>
+      'Барлық қашықтағы сұраныстарды HTTPS-ке бағыттау. Серверде жарамды сертификат болмаса, әсер етпейді.';
 
   @override
   String get adminNetworkingCertPassword => 'Сертификат құпия сөзі';
@@ -11020,25 +11667,29 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminPlaybackThrottleDelay => 'Ағынды шектеу кідірісі (секунд)';
 
   @override
-  String get adminPlaybackEnableSubtitleExtraction => 'Субтитрлерді жүріп жатқанда шығарып алуға рұқсат ету';
+  String get adminPlaybackEnableSubtitleExtraction =>
+      'Субтитрлерді жүріп жатқанда шығарып алуға рұқсат ету';
 
   @override
   String get adminResumeMinPct => 'Резюменің минималды пайызы';
 
   @override
-  String get adminResumeMinPctSubtitle => 'Прогрессті сақтау үшін мазмұн осы пайыздан жоғары ойнатылуы керек';
+  String get adminResumeMinPctSubtitle =>
+      'Прогрессті сақтау үшін мазмұн осы пайыздан жоғары ойнатылуы керек';
 
   @override
   String get adminResumeMaxPct => 'Резюменің максималды пайызы';
 
   @override
-  String get adminResumeMaxPctSubtitle => 'Осы пайыздан кейін мазмұн толығымен ойнатылды деп саналады';
+  String get adminResumeMaxPctSubtitle =>
+      'Осы пайыздан кейін мазмұн толығымен ойнатылды деп саналады';
 
   @override
   String get adminResumeMinDuration => 'Ең аз түйіндеме ұзақтығы (секунд)';
 
   @override
-  String get adminResumeMinDurationSubtitle => 'Бұдан қысқа элементтерді қалпына келтіру мүмкін емес';
+  String get adminResumeMinDurationSubtitle =>
+      'Бұдан қысқа элементтерді қалпына келтіру мүмкін емес';
 
   @override
   String get adminTrickplayScanBehavior => 'Тәртіпті сканерлеу';
@@ -11073,7 +11724,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminGeneralSlowResponseThreshold => 'Баяу жауап шегі (мс)';
 
   @override
-  String get adminGeneralEnableSlowResponse => 'Баяу жауап туралы ескертулерді қосу';
+  String get adminGeneralEnableSlowResponse =>
+      'Баяу жауап туралы ескертулерді қосу';
 
   @override
   String get adminGeneralQuickConnect => 'Quick Connect қосу';
@@ -11128,13 +11780,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get syncPlayDisabledTitle => 'SyncPlay өшірілген';
 
   @override
-  String get syncPlayDisabledMessage => 'Синхрондалған ойнатуды пайдалану үшін SyncPlay параметрін Параметрлерде қосыңыз.';
+  String get syncPlayDisabledMessage =>
+      'Синхрондалған ойнатуды пайдалану үшін SyncPlay параметрін Параметрлерде қосыңыз.';
 
   @override
   String get syncPlayServerUnsupportedTitle => 'Серверге қолдау көрсетілмейді';
 
   @override
-  String get syncPlayServerUnsupportedMessage => 'SyncPlay үшін Jellyfin сервері қажет. Ағымдағы сервер оны қолдамайды.';
+  String get syncPlayServerUnsupportedMessage =>
+      'SyncPlay үшін Jellyfin сервері қажет. Ағымдағы сервер оны қолдамайды.';
 
   @override
   String get syncPlayGroupFallbackName => 'SyncPlay тобы';
@@ -11157,22 +11811,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get syncPlayIgnoreWait => 'Күтуді елемеу';
 
   @override
-  String get syncPlayIgnoreWaitSubtitle => 'Бұл құрылғы буферленген кезде топты жоғары ұстамаңыз';
+  String get syncPlayIgnoreWaitSubtitle =>
+      'Бұл құрылғы буферленген кезде топты жоғары ұстамаңыз';
 
   @override
-  String get syncPlayContinueLocallyNoWait => 'Баяу мүшелерді күтпестен жергілікті жерде жалғастырыңыз';
+  String get syncPlayContinueLocallyNoWait =>
+      'Баяу мүшелерді күтпестен жергілікті жерде жалғастырыңыз';
 
   @override
   String get syncPlayRepeat => 'Қайталау';
 
   @override
-  String get syncPlayRepeatSubtitle => 'Бір элементті немесе бүкіл кезекті қайта ойнату';
+  String get syncPlayRepeatSubtitle =>
+      'Бір элементті немесе бүкіл кезекті қайта ойнату';
 
   @override
   String get syncPlayRepeatOne => 'Бір';
 
   @override
-  String get syncPlayShuffleSubtitle => 'Кезекті ретімен немесе араластырып ойнату';
+  String get syncPlayShuffleSubtitle =>
+      'Кезекті ретімен немесе араластырып ойнату';
 
   @override
   String get syncPlayShuffleModeShuffled => 'Аралас';
@@ -11192,13 +11850,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get syncPlayNothingQueued => 'кезек әзірге бос';
 
   @override
-  String get syncPlayOthersCanJoinHint => 'Бұл топ бар кезде басқалар өз SyncPlay экранынан қосыла алады.';
+  String get syncPlayOthersCanJoinHint =>
+      'Бұл топ бар кезде басқалар өз SyncPlay экранынан қосыла алады.';
 
   @override
   String get syncPlaySyncCurrentQueue => 'Ағымдағы ойнату кезегін синхрондау';
 
   @override
-  String get syncPlaySyncCurrentQueueSubtitle => 'Топтық кезекті жергілікті жерде ойнайтын нәрсемен ауыстырыңыз';
+  String get syncPlaySyncCurrentQueueSubtitle =>
+      'Топтық кезекті жергілікті жерде ойнайтын нәрсемен ауыстырыңыз';
 
   @override
   String get syncPlayLeaveGroup => 'Топтан шығу';
@@ -11218,7 +11878,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get syncPlayCreateNewGroup => 'Жаңа топ құру';
 
   @override
-  String get syncPlayCreateGroupSubtitle => 'Қосылған барлық қатысушымен бірге қарау';
+  String get syncPlayCreateGroupSubtitle =>
+      'Қосылған барлық қатысушымен бірге қарау';
 
   @override
   String get syncPlayGroupName => 'Топ аты';
@@ -11241,16 +11902,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get syncPlayNoGroupsAvailable => 'Топтар жоқ';
 
   @override
-  String get syncPlayNoGroupsAvailableHint => 'Басқа пайдаланушылар осы серверде құрған топтар осында көрсетіледі.';
+  String get syncPlayNoGroupsAvailableHint =>
+      'Басқа пайдаланушылар осы серверде құрған топтар осында көрсетіледі.';
 
   @override
   String get syncPlayJoinGroupQuestion => 'SyncPlay тобына қосылу керек пе?';
 
   @override
-  String get syncPlayJoinGroupWarning => 'SyncPlay тобына қосылу ағымдағы ойнату кезегін ауыстыруы мүмкін. Жалғастыру керек пе?';
+  String get syncPlayJoinGroupWarning =>
+      'SyncPlay тобына қосылу ағымдағы ойнату кезегін ауыстыруы мүмкін. Жалғастыру керек пе?';
 
   @override
-  String get syncPlayJoinReplacesQueueNote => 'Топқа қосылу қазіргі ойнату кезегіңізді ауыстыруы мүмкін.';
+  String get syncPlayJoinReplacesQueueNote =>
+      'Топқа қосылу қазіргі ойнату кезегіңізді ауыстыруы мүмкін.';
 
   @override
   String get syncPlayJoin => 'Қосылыңыз';
@@ -11281,7 +11945,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get syncPlayAccessDeniedTitle => 'SyncPlay кіруге тыйым салынды';
 
   @override
-  String get syncPlayAccessDeniedMessage => 'Осы SyncPlay тобындағы бір немесе бірнеше элементтерге кіру рұқсатыңыз жоқ. Топ иесінен кітапхана рұқсаттарын тексеруді немесе басқа кезекті таңдауды сұраңыз.';
+  String get syncPlayAccessDeniedMessage =>
+      'Осы SyncPlay тобындағы бір немесе бірнеше элементтерге кіру рұқсатыңыз жоқ. Топ иесінен кітапхана рұқсаттарын тексеруді немесе басқа кезекті таңдауды сұраңыз.';
 
   @override
   String syncPlaySyncingPlaybackToGroup(String groupName) {
@@ -11292,19 +11957,23 @@ class AppLocalizationsKk extends AppLocalizations {
   String get voiceSearchUnavailable => 'Дауыспен іздеу қолжетімсіз.';
 
   @override
-  String get dolbyVisionDirectPlayFailedTitle => 'Dolby Vision тікелей ойнату сәтсіз аяқталды';
+  String get dolbyVisionDirectPlayFailedTitle =>
+      'Dolby Vision тікелей ойнату сәтсіз аяқталды';
 
   @override
-  String get dolbyVisionDirectPlayFailedMessage => 'Осы Dolby Vision ағыны үшін тікелей ойнатуды бастау мүмкін болмады. Серверді қайта кодтау арқылы қайталап көріңіз бе?';
+  String get dolbyVisionDirectPlayFailedMessage =>
+      'Осы Dolby Vision ағыны үшін тікелей ойнатуды бастау мүмкін болмады. Серверді қайта кодтау арқылы қайталап көріңіз бе?';
 
   @override
   String get retryWithTranscode => 'Транскод арқылы қайталап көріңіз';
 
   @override
-  String get dolbyVisionNotSupportedTitle => 'Dolby Vision қолданбасына қолдау көрсетілмейді';
+  String get dolbyVisionNotSupportedTitle =>
+      'Dolby Vision қолданбасына қолдау көрсетілмейді';
 
   @override
-  String get dolbyVisionNotSupportedMessage => 'Бұл құрылғы Dolby Vision мазмұнын тікелей шеше алмайды. HDR10 қалпына келтіру нұсқасын пайдаланыңыз немесе серверді қайта кодтауды сұраңыз.';
+  String get dolbyVisionNotSupportedMessage =>
+      'Бұл құрылғы Dolby Vision мазмұнын тікелей шеше алмайды. HDR10 қалпына келтіру нұсқасын пайдаланыңыз немесе серверді қайта кодтауды сұраңыз.';
 
   @override
   String get rememberMyChoice => 'Менің таңдауымды есте сақтаңыз';
@@ -11345,10 +12014,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get mediaBarError => 'Медиа жолақ жүктелмеді';
 
   @override
-  String get offlineServerUnavailable => 'Интернетке қосылған, бірақ ағымдағы сервер қолжетімсіз.';
+  String get offlineServerUnavailable =>
+      'Интернетке қосылған, бірақ ағымдағы сервер қолжетімсіз.';
 
   @override
-  String get offlineNoInternet => 'Сіз желіден тыссыз. Тек жүктеп алынған мазмұн қолжетімді.';
+  String get offlineNoInternet =>
+      'Сіз желіден тыссыз. Тек жүктеп алынған мазмұн қолжетімді.';
 
   @override
   String get offlineFileNotAvailable => 'Файл қолжетімді емес';
@@ -11369,7 +12040,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get serverUnreachableBannerTitle => 'Серверге қосылу мүмкін емес';
 
   @override
-  String get serverUnreachableBannerSubtitle => 'Ол қайта қосылғанша жүктеулерден ойнатылуда';
+  String get serverUnreachableBannerSubtitle =>
+      'Ол қайта қосылғанша жүктеулерден ойнатылуда';
 
   @override
   String get castGoogleCast => 'Google Cast';
@@ -11436,16 +12108,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get kidsMode => 'Балалар режимі';
 
   @override
-  String get kidsModeSubtitle => 'Қолданбаны жеңілдетіп, одан шығуды PIN кодымен құлыптау';
+  String get kidsModeSubtitle =>
+      'Қолданбаны жеңілдетіп, одан шығуды PIN кодымен құлыптау';
 
   @override
   String get kidsModeExit => 'Балалар режимінен шығу';
 
   @override
-  String get kidsModeExitSubtitle => 'Қолданбаны толық қалпына келтіру үшін PIN кодын енгізіңіз';
+  String get kidsModeExitSubtitle =>
+      'Қолданбаны толық қалпына келтіру үшін PIN кодын енгізіңіз';
 
   @override
-  String get kidsModeNoPin => 'Бұл құрылғыда балалар режимінің PIN коды жоқ, сондықтан балалар режимі қосулы қалады. Қолданба деректерін тазалау оны өшіреді.';
+  String get kidsModeNoPin =>
+      'Бұл құрылғыда балалар режимінің PIN коды жоқ, сондықтан балалар режимі қосулы қалады. Қолданба деректерін тазалау оны өшіреді.';
 
   @override
   String get kidsShowsTitle => 'Менің сериалдарым';
@@ -11468,7 +12143,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get kidsSpellTryAnother => 'Басқа әріпті байқап көріңіз немесе мыналардың бірін таңдаңыз';
+  String get kidsSpellTryAnother =>
+      'Басқа әріпті байқап көріңіз немесе мыналардың бірін таңдаңыз';
 
   @override
   String get kidsMoviesTitle => 'Менің фильмдерім';
@@ -11493,7 +12169,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get kidsModeAskSubtitle => 'Балалар режимін өшіру үшін оларға хабарлама жібереді';
+  String get kidsModeAskSubtitle =>
+      'Балалар режимін өшіру үшін оларға хабарлама жібереді';
 
   @override
   String kidsModeAskOr(String first, String last) {
@@ -11516,7 +12193,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get kidsModeAskEnded => 'Ешкім жауап бермеді. Кейінірек қайта сұрап көріңіз.';
+  String get kidsModeAskEnded =>
+      'Ешкім жауап бермеді. Кейінірек қайта сұрап көріңіз.';
 
   @override
   String get kidsModeAskFailed => 'Хабарлама жетпеді. Қайта байқап көріңіз.';
@@ -11550,7 +12228,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get kidsAskGone => 'Бұл өтініш аяқталды';
 
   @override
-  String get kidsAskInKidsMode => 'Бұл құрылғы балалар режимінде, сондықтан ересек адам өз құрылғысынан жауап беруі керек.';
+  String get kidsAskInKidsMode =>
+      'Бұл құрылғы балалар режимінде, сондықтан ересек адам өз құрылғысынан жауап беруі керек.';
 
   @override
   String kidsModePinToSwitchUser(String name) {
@@ -11587,22 +12266,27 @@ class AppLocalizationsKk extends AppLocalizations {
   String get quickConnectAuthorized => 'Quick Connect сұранысы расталды.';
 
   @override
-  String get quickConnectInvalidOrExpired => 'Quick Connect коды жарамсыз немесе мерзімі өткен.';
+  String get quickConnectInvalidOrExpired =>
+      'Quick Connect коды жарамсыз немесе мерзімі өткен.';
 
   @override
-  String get quickConnectNotSupported => 'Бұл серверде Quick Connect функциясына қолдау көрсетілмейді.';
+  String get quickConnectNotSupported =>
+      'Бұл серверде Quick Connect функциясына қолдау көрсетілмейді.';
 
   @override
-  String get quickConnectAuthorizeFailed => 'Quick Connect кодын растау мүмкін болмады.';
+  String get quickConnectAuthorizeFailed =>
+      'Quick Connect кодын растау мүмкін болмады.';
 
   @override
   String get quickConnectDisabled => 'Бұл серверде Quick Connect өшірілген.';
 
   @override
-  String get quickConnectForbidden => 'Тіркелгіңіз осы Quick Connect сұрауына рұқсат бере алмайды.';
+  String get quickConnectForbidden =>
+      'Тіркелгіңіз осы Quick Connect сұрауына рұқсат бере алмайды.';
 
   @override
-  String get quickConnectNotFound => 'Quick Connect коды табылмады. Жаңа кодты байқап көріңіз.';
+  String get quickConnectNotFound =>
+      'Quick Connect коды табылмады. Жаңа кодты байқап көріңіз.';
 
   @override
   String quickConnectFailedWithMessage(String message) {
@@ -11653,7 +12337,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get noRemoteDevices => 'Қашықтан ойнату құрылғылары қолжетімді емес.';
 
   @override
-  String get noRemoteDevicesIos => 'Қашықтан ойнату құрылғылары қолжетімді емес.\n\niOS жүйесінде AirPlay мақсаттары симуляторда қолжетімсіз болуы мүмкін.';
+  String get noRemoteDevicesIos =>
+      'Қашықтан ойнату құрылғылары қолжетімді емес.\n\niOS жүйесінде AirPlay мақсаттары симуляторда қолжетімсіз болуы мүмкін.';
 
   @override
   String get trackActionPlayNext => 'Келесі ойнату';
@@ -11700,7 +12385,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get trackActionDeletedFile => 'Жүктеп алынған файл жойылды';
 
   @override
-  String get trackActionDeleteFileFailed => 'Жүктеп алынған файлды жою мүмкін болмады';
+  String get trackActionDeleteFileFailed =>
+      'Жүктеп алынған файлды жою мүмкін болмады';
 
   @override
   String get shuffleBy => 'Араластыру';
@@ -11756,7 +12442,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get removeFromPlaylistFailed => 'Ойнату тізімінен алып тастау мүмкін болмады';
+  String get removeFromPlaylistFailed =>
+      'Ойнату тізімінен алып тастау мүмкін болмады';
 
   @override
   String get lyricsNotAvailable => 'Ән мәтіндері жоқ';
@@ -11768,7 +12455,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get playNext => 'Келесі ойнату';
 
   @override
-  String get stillWatchingContent => 'Ойнату кідіртілді. Сіз әлі қарап отырсыз ба?';
+  String get stillWatchingContent =>
+      'Ойнату кідіртілді. Сіз әлі қарап отырсыз ба?';
 
   @override
   String get stillWatchingStop => 'Тоқтату';
@@ -11828,10 +12516,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get playerTooltipPictureInPicture => 'Суреттегі сурет';
 
   @override
-  String get playerTooltipExitPictureInPicture => '«Суреттегі сурет» режимінен шығу';
+  String get playerTooltipExitPictureInPicture =>
+      '«Суреттегі сурет» режимінен шығу';
 
   @override
-  String get playerPlayingInPictureInPicture => '«Суреттегі сурет» режимінде ойнатылуда';
+  String get playerPlayingInPictureInPicture =>
+      '«Суреттегі сурет» режимінде ойнатылуда';
 
   @override
   String get playerTooltipLockLandscape => 'Пейзажды құлыптау';
@@ -11873,7 +12563,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get contextMenuGoToSeries => 'Серияға өтіңіз';
 
   @override
-  String get contextMenuHideFromContinueWatching => '«Көруді жалғастыру» бөлімінен жасыру';
+  String get contextMenuHideFromContinueWatching =>
+      '«Көруді жалғастыру» бөлімінен жасыру';
 
   @override
   String get contextMenuHideFromNextUp => '«Келесі» бөлімінен жасыру';
@@ -11890,19 +12581,23 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get removeFromCollectionFailed => 'Жинақтан алып тастау мүмкін болмады';
+  String get removeFromCollectionFailed =>
+      'Жинақтан алып тастау мүмкін болмады';
 
   @override
-  String get settingsAdministrationSubtitle => 'Серверді басқару тақтасына қол жеткізіңіз';
+  String get settingsAdministrationSubtitle =>
+      'Серверді басқару тақтасына қол жеткізіңіз';
 
   @override
   String get settingsDynamicContent => 'Динамикалық мазмұн';
 
   @override
-  String get settingsDynamicContentSubtitle => 'Медиа жолағы және көрнекі қабаттасмалар';
+  String get settingsDynamicContentSubtitle =>
+      'Медиа жолағы және көрнекі қабаттасмалар';
 
   @override
-  String get settingsAboutSubtitle => 'Қолданба нұсқасы, заңды ақпарат және несиелер';
+  String get settingsAboutSubtitle =>
+      'Қолданба нұсқасы, заңды ақпарат және несиелер';
 
   @override
   String get settingsSortServersBy => 'Серверлерді сұрыптау';
@@ -11914,13 +12609,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsAlphabetical => 'Алфавиттік';
 
   @override
-  String get settingsAllowSelfSignedCerts => 'Өздігінен қол қойылған сертификаттарға рұқсат ету';
+  String get settingsAllowSelfSignedCerts =>
+      'Өздігінен қол қойылған сертификаттарға рұқсат ету';
 
   @override
-  String get settingsAllowSelfSignedCertsSubtitle => 'Өздігінен қол қойылған немесе жеке ЦС берген TLS сертификаттарын пайдаланатын серверлерге сену. Тек өзіңіз басқаратын серверлер үшін қосыңыз. Бұл барлық қосылым үшін сертификатты тексеруді өшіреді.';
+  String get settingsAllowSelfSignedCertsSubtitle =>
+      'Өздігінен қол қойылған немесе жеке ЦС берген TLS сертификаттарын пайдаланатын серверлерге сену. Тек өзіңіз басқаратын серверлер үшін қосыңыз. Бұл барлық қосылым үшін сертификатты тексеруді өшіреді.';
 
   @override
-  String get untrustedServerCertificate => 'Бұл сервердің сертификаты сенімді емес. Егер бұл өз серверіңіз болса және ол өздігінен қол қойылған немесе жеке сертификатты пайдаланса, оған осы жерде рұқсат бере аласыз.';
+  String get untrustedServerCertificate =>
+      'Бұл сервердің сертификаты сенімді емес. Егер бұл өз серверіңіз болса және ол өздігінен қол қойылған немесе жеке сертификатты пайдаланса, оған осы жерде рұқсат бере аласыз.';
 
   @override
   String get clientCertTitle => 'Клиент сертификаты';
@@ -11940,31 +12638,39 @@ class AppLocalizationsKk extends AppLocalizations {
   String get clientCertStartUpload => 'Телефоннан жіберу';
 
   @override
-  String get clientCertUploadHint => 'Бұл кодты телефонмен сканерлеңіз немесе мекенжайды телефон браузерінде ашыңыз, содан кейін файлды таңдап, құпиясөзін енгізіңіз.';
+  String get clientCertUploadHint =>
+      'Бұл кодты телефонмен сканерлеңіз немесе мекенжайды телефон браузерінде ашыңыз, содан кейін файлды таңдап, құпиясөзін енгізіңіз.';
 
   @override
   String get clientCertStopUpload => 'Күтуді тоқтату';
 
   @override
-  String get clientCertNoFileData => 'Файлды оқу мүмкін болмады. Қайта әрекет етіңіз.';
+  String get clientCertNoFileData =>
+      'Файлды оқу мүмкін болмады. Қайта әрекет етіңіз.';
 
   @override
-  String get clientCertPickFailed => 'Файл таңдау терезесін ашу мүмкін болмады.';
+  String get clientCertPickFailed =>
+      'Файл таңдау терезесін ашу мүмкін болмады.';
 
   @override
-  String get clientCertUploadFailed => 'Жүктеп салу бетін іске қосу мүмкін болмады. Қайта әрекет етіңіз.';
+  String get clientCertUploadFailed =>
+      'Жүктеп салу бетін іске қосу мүмкін болмады. Қайта әрекет етіңіз.';
 
   @override
-  String get clientCertNoSecureStorage => 'Бұл құрылғыда қауіпсіз сақтау орны жоқ, сондықтан сертификатты сақтау мүмкін емес. Linux жүйесінде libsecret бумасын орнатып, қайта әрекет етіңіз.';
+  String get clientCertNoSecureStorage =>
+      'Бұл құрылғыда қауіпсіз сақтау орны жоқ, сондықтан сертификатты сақтау мүмкін емес. Linux жүйесінде libsecret бумасын орнатып, қайта әрекет етіңіз.';
 
   @override
-  String get clientCertDecodeFailed => 'Бұл файлды сертификат ретінде оқу мүмкін болмады. Оның .p12 немесе .pfx файл екеніне көз жеткізіңіз.';
+  String get clientCertDecodeFailed =>
+      'Бұл файлды сертификат ретінде оқу мүмкін болмады. Оның .p12 немесе .pfx файл екеніне көз жеткізіңіз.';
 
   @override
-  String get clientCertWrongPassword => 'Енгізілген құпиясөз бұл сертификатты ашпайды.';
+  String get clientCertWrongPassword =>
+      'Енгізілген құпиясөз бұл сертификатты ашпайды.';
 
   @override
-  String get clientCertRequired => 'Бұл серверге клиент сертификаты (mTLS) қажет. Жалғастыру үшін осы хостқа сертификат қосыңыз.';
+  String get clientCertRequired =>
+      'Бұл серверге клиент сертификаты (mTLS) қажет. Жалғастыру үшін осы хостқа сертификат қосыңыз.';
 
   @override
   String clientCertExpired(String date) {
@@ -11978,7 +12684,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsClientCertificates => 'Клиент сертификаттары';
 
   @override
-  String get settingsClientCertificatesSubtitle => 'Сертификат талап ететін серверлерге (mTLS) қолданба ұсынатын сертификаттар';
+  String get settingsClientCertificatesSubtitle =>
+      'Сертификат талап ететін серверлерге (mTLS) қолданба ұсынатын сертификаттар';
 
   @override
   String get clientCertSubject => 'Иесі';
@@ -12001,7 +12708,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get itemBlockedByParentalControls => 'Бұл қолжетімсіз';
 
   @override
-  String get blockedRatingsCeilingHint => 'Белгілі бір рейтингті бұғаттасаңыз, одан жоғары барлық рейтингтер де бұғатталады.';
+  String get blockedRatingsCeilingHint =>
+      'Белгілі бір рейтингті бұғаттасаңыз, одан жоғары барлық рейтингтер де бұғатталады.';
 
   @override
   String get blockedRatingsUnrankedSection => 'Тек өзін ғана бұғаттайды';
@@ -12013,13 +12721,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsTwentyFourHourClock => '24 сағаттық сағат';
 
   @override
-  String get settingsTwentyFourHourClockSubtitle => 'Сағат көрсетілген жерде 24 сағаттық уақыт пішімдеуін пайдаланыңыз';
+  String get settingsTwentyFourHourClockSubtitle =>
+      'Сағат көрсетілген жерде 24 сағаттық уақыт пішімдеуін пайдаланыңыз';
 
   @override
   String get settingsDateFormat => 'Күн пішімі';
 
   @override
-  String get settingsDateFormatDescription => 'Күнтізбе мен шыққан күндер үшін ай-күн, күн-ай немесе аймақ бойынша әдепкі пішімді таңдаңыз';
+  String get settingsDateFormatDescription =>
+      'Күнтізбе мен шыққан күндер үшін ай-күн, күн-ай немесе аймақ бойынша әдепкі пішімді таңдаңыз';
 
   @override
   String get dateFormatSystem => 'Аймақ бойынша әдепкі';
@@ -12031,31 +12741,40 @@ class AppLocalizationsKk extends AppLocalizations {
   String get dateFormatDayMonth => 'Күн / ай (10 қараша)';
 
   @override
-  String get settingsShowShuffleButtonInNavigation => 'Шарлау жолағында араластыру түймесін көрсетіңіз';
+  String get settingsShowShuffleButtonInNavigation =>
+      'Шарлау жолағында араластыру түймесін көрсетіңіз';
 
   @override
-  String get settingsShowGenresButtonInNavigation => 'Шарлау жолағында жанрлар түймесін көрсетіңіз';
+  String get settingsShowGenresButtonInNavigation =>
+      'Шарлау жолағында жанрлар түймесін көрсетіңіз';
 
   @override
-  String get settingsShowFavoritesButtonInNavigation => 'Навигация жолағында таңдаулылар түймесін көрсетіңіз';
+  String get settingsShowFavoritesButtonInNavigation =>
+      'Навигация жолағында таңдаулылар түймесін көрсетіңіз';
 
   @override
-  String get settingsShowLiveTvButtonInNavigation => 'Серверде тікелей эфир кітапханасы болса, шарлау жолағында «Тікелей эфир» түймесін көрсету';
+  String get settingsShowLiveTvButtonInNavigation =>
+      'Серверде тікелей эфир кітапханасы болса, шарлау жолағында «Тікелей эфир» түймесін көрсету';
 
   @override
-  String get settingsShowLibrariesButtonInNavigation => 'Шарлау жолағында кітапханалар түймесін көрсетіңіз';
+  String get settingsShowLibrariesButtonInNavigation =>
+      'Шарлау жолағында кітапханалар түймесін көрсетіңіз';
 
   @override
-  String get settingsShowSeerrButtonInNavigation => 'Навигация жолағында Seerr түймесін көрсету';
+  String get settingsShowSeerrButtonInNavigation =>
+      'Навигация жолағында Seerr түймесін көрсету';
 
   @override
-  String get settingsAlwaysExpandNavbarLabels => 'Жоғарғы навигация жолағында мәтіндік белгілерді әрқашан көрсету';
+  String get settingsAlwaysExpandNavbarLabels =>
+      'Жоғарғы навигация жолағында мәтіндік белгілерді әрқашан көрсету';
 
   @override
-  String get settingsLibraryVisibilitySubtitle => 'Әрбір кітапхананың басты бетінің көріну мүмкіндігін ауыстырып-қосқыш. Өзгерістердің күшіне енуі үшін BooPlayer қолданбасын қайта іске қосыңыз.';
+  String get settingsLibraryVisibilitySubtitle =>
+      'Әрбір кітапхананың басты бетінің көріну мүмкіндігін ауыстырып-қосқыш. Өзгерістердің күшіне енуі үшін BooPlayer қолданбасын қайта іске қосыңыз.';
 
   @override
-  String get settingsMediaBarAndLocalPreviews => 'Медиа жолағы және жергілікті алдын ала қараулар';
+  String get settingsMediaBarAndLocalPreviews =>
+      'Медиа жолағы және жергілікті алдын ала қараулар';
 
   @override
   String get settingsVisualOverlays => 'Көрнекі қабаттасулар';
@@ -12067,16 +12786,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get useNativeEmulator => 'Нативті эмуляция';
 
   @override
-  String get useNativeEmulatorSubtitle => 'Ойындарды EmulatorJS веб-ойнатқышының орнына нативті ядролармен ойнау';
+  String get useNativeEmulatorSubtitle =>
+      'Ойындарды EmulatorJS веб-ойнатқышының орнына нативті ядролармен ойнау';
 
   @override
   String get emulatorCores => 'Эмулятор ядролары';
 
   @override
-  String get emulatorCoresSubtitle => 'Ойындарды нативті түрде ойнау үшін жүйелерді жүктеп алыңыз';
+  String get emulatorCoresSubtitle =>
+      'Ойындарды нативті түрде ойнау үшін жүйелерді жүктеп алыңыз';
 
   @override
-  String get emulatorCoresDescription => 'Қай жүйелерді орнату керектігін таңдаңыз. Ядроларды libretro жобасы ұсынады және олар ойындарды браузер терезесінде емес, нативті түрде іске қосуға мүмкіндік береді.';
+  String get emulatorCoresDescription =>
+      'Қай жүйелерді орнату керектігін таңдаңыз. Ядроларды libretro жобасы ұсынады және олар ойындарды браузер терезесінде емес, нативті түрде іске қосуға мүмкіндік береді.';
 
   @override
   String get emulatorCoreDownloading => 'Жүктеп алынуда';
@@ -12085,7 +12807,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get emulatorCoreUnavailable => 'Бұл құрылғы үшін қолжетімсіз';
 
   @override
-  String get emulatorCoreDownloadFailed => 'Ядроны жүктеп алу мүмкін болмады. Байланысты тексеріп, қайта әрекет етіңіз.';
+  String get emulatorCoreDownloadFailed =>
+      'Ядроны жүктеп алу мүмкін болмады. Байланысты тексеріп, қайта әрекет етіңіз.';
 
   @override
   String emulatorCoreResetSettings(String system) {
@@ -12093,10 +12816,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get emulatorCoreSettingsReset => 'Баптаулар әдепкі мәндерге қайтарылды.';
+  String get emulatorCoreSettingsReset =>
+      'Баптаулар әдепкі мәндерге қайтарылды.';
 
   @override
-  String get emulatorCoreResetSettingsFailed => 'Баптауларды қайтару мүмкін болмады. Байланысты тексеріп, қайта әрекет етіңіз.';
+  String get emulatorCoreResetSettingsFailed =>
+      'Баптауларды қайтару мүмкін болмады. Байланысты тексеріп, қайта әрекет етіңіз.';
 
   @override
   String get downloadedGames => 'Жүктеп алынған ойындар';
@@ -12105,10 +12830,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get downloadedGamesSubtitle => 'Ойын файлдары алған орынды босату';
 
   @override
-  String get downloadedGamesDescription => 'Ойындар іске қосылмас бұрын осы құрылғыға көшіріледі. Орын босату үшін аяқтаған ойындарыңызды алып тастаңыз. Сақталған деректер серверде қалады және жойылмайды.';
+  String get downloadedGamesDescription =>
+      'Ойындар іске қосылмас бұрын осы құрылғыға көшіріледі. Орын босату үшін аяқтаған ойындарыңызды алып тастаңыз. Сақталған деректер серверде қалады және жойылмайды.';
 
   @override
-  String get downloadedGamesEmpty => 'Бұл құрылғыға әзірше бірде-бір ойын жүктеп алынбаған.';
+  String get downloadedGamesEmpty =>
+      'Бұл құрылғыға әзірше бірде-бір ойын жүктеп алынбаған.';
 
   @override
   String downloadedGamesTotal(int count, String size) {
@@ -12124,7 +12851,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get removeAllDownloadedGamesConfirm => 'Жүктеп алынған барлық ойынды осы құрылғыдан алып тастау керек пе? Келесі жолы ойнағанда олар қайта жүктеп алынады.';
+  String get removeAllDownloadedGamesConfirm =>
+      'Жүктеп алынған барлық ойынды осы құрылғыдан алып тастау керек пе? Келесі жолы ойнағанда олар қайта жүктеп алынады.';
 
   @override
   String get settingsHigh => 'Жоғары';
@@ -12136,13 +12864,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsCustomPath => 'Теңшелетін жол';
 
   @override
-  String get settingsEnterDownloadFolderPath => 'Жүктеп алу қалтасының жолын енгізіңіз';
+  String get settingsEnterDownloadFolderPath =>
+      'Жүктеп алу қалтасының жолын енгізіңіз';
 
   @override
   String get settingsConcurrentDownloads => 'Бір мезгілде жүктеулер';
 
   @override
-  String get settingsConcurrentDownloadsDescription => 'Бірден жүктеп алуға болатын элементтердің максималды саны.';
+  String get settingsConcurrentDownloadsDescription =>
+      'Бірден жүктеп алуға болатын элементтердің максималды саны.';
 
   @override
   String get settingsAppInfo => 'ҚОЛДАНБА АҚПАРАТЫ';
@@ -12151,7 +12881,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsReportAnIssue => 'Мәселе туралы хабарлау';
 
   @override
-  String get settingsReportAnIssueSubtitle => 'GitHub жүйесінде мәселені бақылау құралын ашыңыз';
+  String get settingsReportAnIssueSubtitle =>
+      'GitHub жүйесінде мәселені бақылау құралын ашыңыз';
 
   @override
   String get settingsJoinDiscord => 'Discord-қа қосылыңыз';
@@ -12166,7 +12897,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsSupportMoonfin => 'Қолдау Moonfin';
 
   @override
-  String get settingsSupportMoonfinSubtitle => 'Әзірлеушіге бір кесе кофеге қайыр беру';
+  String get settingsSupportMoonfinSubtitle =>
+      'Әзірлеушіге бір кесе кофеге қайыр беру';
 
   @override
   String get settingsLegal => 'ЗАҢДЫ';
@@ -12175,37 +12907,45 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsLicenses => 'Лицензиялар';
 
   @override
-  String get settingsOpenSourceLicenseNotices => 'Ашық бастапқы лицензия туралы ескертулер';
+  String get settingsOpenSourceLicenseNotices =>
+      'Ашық бастапқы лицензия туралы ескертулер';
 
   @override
   String get settingsPrivacyPolicy => 'Құпиялылық саясаты';
 
   @override
-  String get settingsPrivacyPolicySubtitle => 'BooPlayer деректеріңізді қалай өңдейді';
+  String get settingsPrivacyPolicySubtitle =>
+      'BooPlayer деректеріңізді қалай өңдейді';
 
   @override
   String get settingsCheckForUpdates => 'Жаңартуларды тексеріңіз';
 
   @override
-  String get settingsCheckForUpdatesSubtitle => 'Соңғы BooPlayer шығарылымын тексеріңіз';
+  String get settingsCheckForUpdatesSubtitle =>
+      'Соңғы BooPlayer шығарылымын тексеріңіз';
 
   @override
   String get settingsBoth => 'Екеуі де';
 
   @override
-  String get settingsShuffleContentTypeFilter => 'Мазмұн түрі сүзгісін араластыру';
+  String get settingsShuffleContentTypeFilter =>
+      'Мазмұн түрі сүзгісін араластыру';
 
   @override
-  String get settingsAudioPreferencesSubtitle => 'Аудио тректер, өңдеу және өту опциялары';
+  String get settingsAudioPreferencesSubtitle =>
+      'Аудио тректер, өңдеу және өту опциялары';
 
   @override
-  String get settingsAutomationAndQueueSubtitle => 'Автоматтандырылған ойнату және реттілік';
+  String get settingsAutomationAndQueueSubtitle =>
+      'Автоматтандырылған ойнату және реттілік';
 
   @override
-  String get settingsSyncplaySubtitle => 'Топтық сеанстар үшін синхрондау логикасы';
+  String get settingsSyncplaySubtitle =>
+      'Топтық сеанстар үшін синхрондау логикасы';
 
   @override
-  String get settingsSkipIntrosAndOutros => 'Кіріспелер мен шығыстарды өткізіп жіберу керек пе?';
+  String get settingsSkipIntrosAndOutros =>
+      'Кіріспелер мен шығыстарды өткізіп жіберу керек пе?';
 
   @override
   String settingsMediaSegmentTypeAction(String segment) {
@@ -12228,7 +12968,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsSkipButtonAutoHide => 'Өткізіп жіберу түймесін автожасыру';
 
   @override
-  String get settingsSkipButtonAutoHideDescription => 'Кіріспе мен титрді өткізіп жіберу түймесін бірнеше секундтан кейін автоматты түрде жасыру.';
+  String get settingsSkipButtonAutoHideDescription =>
+      'Кіріспе мен титрді өткізіп жіберу түймесін бірнеше секундтан кейін автоматты түрде жасыру.';
 
   @override
   String get settingsPromptUser => 'Шұғыл пайдаланушы';
@@ -12240,19 +12981,24 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsDoNothing => 'Ештеңе жасама';
 
   @override
-  String get settingsMaxBitrateDescription => 'Ағынның бит жылдамдығын шектеңіз. Осы шекті мәннен жоғары мазмұн сәйкестендіру үшін қайта кодталады.';
+  String get settingsMaxBitrateDescription =>
+      'Ағынның бит жылдамдығын шектеңіз. Осы шекті мәннен жоғары мазмұн сәйкестендіру үшін қайта кодталады.';
 
   @override
-  String get settingsMaxResolutionDescription => 'Ойыншы сұрайтын максималды ажыратымдылықты шектеңіз. Ажыратымдылығы жоғары мазмұн қайта кодталады.';
+  String get settingsMaxResolutionDescription =>
+      'Ойыншы сұрайтын максималды ажыратымдылықты шектеңіз. Ажыратымдылығы жоғары мазмұн қайта кодталады.';
 
   @override
-  String get settingsPlayerZoomDescription => 'Бейнені экранға сыйғызу үшін қалай масштабтау керек.';
+  String get settingsPlayerZoomDescription =>
+      'Бейнені экранға сыйғызу үшін қалай масштабтау керек.';
 
   @override
-  String get settingsPlaybackEngineAndroidTv => 'Ойнату механизмі (Android теледидары)';
+  String get settingsPlaybackEngineAndroidTv =>
+      'Ойнату механизмі (Android теледидары)';
 
   @override
-  String get settingsPlaybackEngineAndroidTvDescription => 'Android TV құрылғыларында әдепкі ойнату механизмін таңдаңыз. Өзгерістер келесі ойнату сеансына қолданылады.';
+  String get settingsPlaybackEngineAndroidTvDescription =>
+      'Android TV құрылғыларында әдепкі ойнату механизмін таңдаңыз. Өзгерістер келесі ойнату сеансына қолданылады.';
 
   @override
   String get settingsPlaybackEngineMedia3Recommended => 'Media3 (ұсынылады)';
@@ -12264,13 +13010,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsRedetectDisplay => 'Экранды қайта анықтау';
 
   @override
-  String get settingsRedetectDisplayDescription => 'Теледидардың қандай HDR пішімдерін қолдайтынын қайта тексеріңіз. Егер теледидар немесе ресивер кеш қосылғандықтан Dolby Vision немесе HDR10 бейнелері транскодталып жатса, осыны қолданыңыз.';
+  String get settingsRedetectDisplayDescription =>
+      'Теледидардың қандай HDR пішімдерін қолдайтынын қайта тексеріңіз. Егер теледидар немесе ресивер кеш қосылғандықтан Dolby Vision немесе HDR10 бейнелері транскодталып жатса, осыны қолданыңыз.';
 
   @override
   String get settingsDisplayIsSdr => 'Теледидарым HDR қолдамайды';
 
   @override
-  String get settingsDisplayIsSdrDescription => 'Бұл экранның HDR қолдауын хабарлауды тоқтатыңыз. Анықтау жүйесі теледидарыңыз іс жүзінде көрсете алмайтын HDR пішімін қайта-қайта көрсетіп жатса ғана қолданыңыз.';
+  String get settingsDisplayIsSdrDescription =>
+      'Бұл экранның HDR қолдауын хабарлауды тоқтатыңыз. Анықтау жүйесі теледидарыңыз іс жүзінде көрсете алмайтын HDR пішімін қайта-қайта көрсетіп жатса ғана қолданыңыз.';
 
   @override
   String settingsDisplayRedetected(String formats) {
@@ -12287,22 +13035,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsDolbyVisionFallback => 'Dolby Vision Қайта';
 
   @override
-  String get settingsDolbyVisionFallbackDescription => 'Dolby Vision декодтауы жоқ құрылғылардағы Dolby Vision тақырыптарының әрекеті.';
+  String get settingsDolbyVisionFallbackDescription =>
+      'Dolby Vision декодтауы жоқ құрылғылардағы Dolby Vision тақырыптарының әрекеті.';
 
   @override
   String get settingsAskEachTime => 'Әр жолы сұраңыз';
 
   @override
-  String get settingsPreferHdr10Fallback => 'HDR10 қалпына келтіруге артықшылық беріңіз';
+  String get settingsPreferHdr10Fallback =>
+      'HDR10 қалпына келтіруге артықшылық беріңіз';
 
   @override
   String get settingsPreferServerTranscode => 'Серверді транскодтауды ұнатыңыз';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlay => 'Dolby Vision профилі 7 тікелей ойнату';
+  String get settingsDolbyVisionProfile7DirectPlay =>
+      'Dolby Vision профилі 7 тікелей ойнату';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlayDescription => 'Dolby Vision профилінің 7 жақсарту қабатының ағындарының тікелей ойнату қажеттігін басқарады.';
+  String get settingsDolbyVisionProfile7DirectPlayDescription =>
+      'Dolby Vision профилінің 7 жақсарту қабатының ағындарының тікелей ойнату қажеттігін басқарады.';
 
   @override
   String get settingsAutoAftkrtEnabled => 'Авто';
@@ -12314,13 +13066,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsDisabledPreferTranscode => 'Өшірулі';
 
   @override
-  String get settingsResumeRewindDescription => 'Ойнатуды жалғастырған кезде (Көруді жалғастыру немесе мультимедиа элементі бетінен) қанша секундты кері айналдыру керек?';
+  String get settingsResumeRewindDescription =>
+      'Ойнатуды жалғастырған кезде (Көруді жалғастыру немесе мультимедиа элементі бетінен) қанша секундты кері айналдыру керек?';
 
   @override
-  String get settingsUnpauseRewindDescription => 'Кідірту түймесін басқаннан кейін ойнатуды жалғастырған кезде, неше секунд қайта оралу керек?';
+  String get settingsUnpauseRewindDescription =>
+      'Кідірту түймесін басқаннан кейін ойнатуды жалғастырған кезде, неше секунд қайта оралу керек?';
 
   @override
-  String get settingsSkipBackLengthDescription => 'Артқа айналдыру түймесін басқаннан кейін неше секунд артқа секіру керек.';
+  String get settingsSkipBackLengthDescription =>
+      'Артқа айналдыру түймесін басқаннан кейін неше секунд артқа секіру керек.';
 
   @override
   String get settingsOneSecond => '1 секунд';
@@ -12335,37 +13090,46 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsSixtySeconds => '60 секунд';
 
   @override
-  String get settingsSkipForwardLengthDescription => 'Жылдам алға түймесін басқаннан кейін қанша секунд алға секіру керек.';
+  String get settingsSkipForwardLengthDescription =>
+      'Жылдам алға түймесін басқаннан кейін қанша секунд алға секіру керек.';
 
   @override
   String get settingsHideControlsAfter => 'Басқару элементтерін жасыру уақыты';
 
   @override
-  String get settingsHideControlsAfterDescription => 'Түймені соңғы рет басқаннан, экранды түрткеннен немесе тінтуірді жылжытқаннан кейін ойнатқыштың басқару элементтерінің экранда тұру уақыты.';
+  String get settingsHideControlsAfterDescription =>
+      'Түймені соңғы рет басқаннан, экранды түрткеннен немесе тінтуірді жылжытқаннан кейін ойнатқыштың басқару элементтерінің экранда тұру уақыты.';
 
   @override
-  String get settingsHdrControlsDimming => 'HDR режимінде басқару элементтерін күңгірттеу';
+  String get settingsHdrControlsDimming =>
+      'HDR режимінде басқару элементтерін күңгірттеу';
 
   @override
-  String get settingsHdrControlsDimmingDescription => 'HDR бейнесінде ақ түс әлдеқайда жарық көрінеді, сондықтан ойнату кезінде басқару элементтері осы шамада күңгірттенеді.';
+  String get settingsHdrControlsDimmingDescription =>
+      'HDR бейнесінде ақ түс әлдеқайда жарық көрінеді, сондықтан ойнату кезінде басқару элементтері осы шамада күңгірттенеді.';
 
   @override
-  String get settingsBitstreamAc3ToExternalDecoder => 'AC3 биттік ағыны сыртқы декодерге';
+  String get settingsBitstreamAc3ToExternalDecoder =>
+      'AC3 биттік ағыны сыртқы декодерге';
 
   @override
   String get settingsCinemaMode => 'Кинотеатр режимі';
 
   @override
-  String get settingsCinemaModeSubtitle => 'Негізгі мүмкіндіктен бұрын трейлерлерді/алдын ала роликтерді ойнату';
+  String get settingsCinemaModeSubtitle =>
+      'Негізгі мүмкіндіктен бұрын трейлерлерді/алдын ала роликтерді ойнату';
 
   @override
-  String get settingsCinemaModeEpisodes => 'Бөлімдерге арналған кинотеатр режимі';
+  String get settingsCinemaModeEpisodes =>
+      'Бөлімдерге арналған кинотеатр режимі';
 
   @override
-  String get settingsCinemaModeEpisodesSubtitle => 'Сериал бөлімдерінің алдында кіріспе роликтерді де ойнату';
+  String get settingsCinemaModeEpisodesSubtitle =>
+      'Сериал бөлімдерінің алдында кіріспе роликтерді де ойнату';
 
   @override
-  String get settingsNextUpDisplayDescription => 'Кеңейтілген эпизод суреті мен сипаттамасы бар толық картаны көрсетеді. Минималды ықшам кері санақ қабатын көрсетеді. Өшірулі болса шақыруды толығымен жасырады.';
+  String get settingsNextUpDisplayDescription =>
+      'Кеңейтілген эпизод суреті мен сипаттамасы бар толық картаны көрсетеді. Минималды ықшам кері санақ қабатын көрсетеді. Өшірулі болса шақыруды толығымен жасырады.';
 
   @override
   String get settingsShort => 'Қысқа';
@@ -12388,55 +13152,64 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsLiveTvDirect => 'Тікелей тікелей эфир';
 
   @override
-  String get settingsLiveTvDirectSubtitle => 'Live TV үшін тікелей ойнатуды қосыңыз';
+  String get settingsLiveTvDirectSubtitle =>
+      'Live TV үшін тікелей ойнатуды қосыңыз';
 
   @override
   String get settingsOpenGroups => 'Топтарды ашыңыз';
 
   @override
-  String get settingsOpenGroupsSubtitle => 'SyncPlay топтарын жасаңыз, қосылыңыз немесе басқарыңыз';
+  String get settingsOpenGroupsSubtitle =>
+      'SyncPlay топтарын жасаңыз, қосылыңыз немесе басқарыңыз';
 
   @override
   String get settingsSyncplayEnabled => 'SyncPlay қосулы';
 
   @override
-  String get settingsSyncplayEnabledSubtitle => 'Топтық көру мүмкіндіктерін қосыңыз';
+  String get settingsSyncplayEnabledSubtitle =>
+      'Топтық көру мүмкіндіктерін қосыңыз';
 
   @override
   String get settingsSyncplayButton => 'SyncPlay түймесі';
 
   @override
-  String get settingsSyncplayButtonSubtitle => 'Шарлау жолағында SyncPlay түймесін көрсетіңіз';
+  String get settingsSyncplayButtonSubtitle =>
+      'Шарлау жолағында SyncPlay түймесін көрсетіңіз';
 
   @override
   String get settingsSyncplayAdvancedCorrection => 'Жетілдірілген түзету';
 
   @override
-  String get settingsSyncplayAdvancedCorrectionSubtitle => 'Ұқсас синхрондау логикасын қосыңыз';
+  String get settingsSyncplayAdvancedCorrectionSubtitle =>
+      'Ұқсас синхрондау логикасын қосыңыз';
 
   @override
   String get settingsSyncplaySyncCorrection => 'Синхронды түзету';
 
   @override
-  String get settingsSyncplaySyncCorrectionSubtitle => 'Синхронда болу үшін ойнатуды автоматты түрде реттеңіз';
+  String get settingsSyncplaySyncCorrectionSubtitle =>
+      'Синхронда болу үшін ойнатуды автоматты түрде реттеңіз';
 
   @override
   String get settingsSyncplaySpeedToSync => 'Синхрондау жылдамдығы';
 
   @override
-  String get settingsSyncplaySpeedToSyncSubtitle => 'Синхрондау үшін ойнату жылдамдығын реттеуді пайдаланыңыз';
+  String get settingsSyncplaySpeedToSyncSubtitle =>
+      'Синхрондау үшін ойнату жылдамдығын реттеуді пайдаланыңыз';
 
   @override
   String get settingsSyncplaySkipToSync => 'Синхрондауға өтіңіз';
 
   @override
-  String get settingsSyncplaySkipToSyncSubtitle => 'Синхрондау үшін іздеуді пайдаланыңыз';
+  String get settingsSyncplaySkipToSyncSubtitle =>
+      'Синхрондау үшін іздеуді пайдаланыңыз';
 
   @override
   String get settingsSyncplayMinimumSpeedDelay => 'Ең аз жылдамдықты кешіктіру';
 
   @override
-  String get settingsSyncplayMaximumSpeedDelay => 'Максималды жылдамдықты кешіктіру';
+  String get settingsSyncplayMaximumSpeedDelay =>
+      'Максималды жылдамдықты кешіктіру';
 
   @override
   String get settingsSyncplaySpeedDuration => 'Жылдамдық ұзақтығы';
@@ -12475,73 +13248,90 @@ class AppLocalizationsKk extends AppLocalizations {
   String get autoplayNextEpisode => 'Келесі эпизодты автоойнату';
 
   @override
-  String get autoplayNextEpisodeSubtitle => 'Қолжетімді болғанда келесі эпизодты автоматты түрде ойнату.';
+  String get autoplayNextEpisodeSubtitle =>
+      'Қолжетімді болғанда келесі эпизодты автоматты түрде ойнату.';
 
   @override
   String get skipSilenceTitle => 'Үнсіздікті өткізіп жіберу';
 
   @override
-  String get skipSilenceSubtitle => 'Ағын қолдаса, үнсіз аудиосегменттерді автоматты түрде өткізіп жіберу.';
+  String get skipSilenceSubtitle =>
+      'Ағын қолдаса, үнсіз аудиосегменттерді автоматты түрде өткізіп жіберу.';
 
   @override
-  String get allowExternalAudioEffectsTitle => 'Сыртқы аудиоәсерлерге рұқсат ету';
+  String get allowExternalAudioEffectsTitle =>
+      'Сыртқы аудиоәсерлерге рұқсат ету';
 
   @override
-  String get allowExternalAudioEffectsSubtitle => 'Эквалайзер мен әсер қолданбаларына (мыс. Wavelet) Media3 ойнату сеанстарына қосылуға рұқсат ету.';
+  String get allowExternalAudioEffectsSubtitle =>
+      'Эквалайзер мен әсер қолданбаларына (мыс. Wavelet) Media3 ойнату сеанстарына қосылуға рұқсат ету.';
 
   @override
   String get disableTunnelingTitle => 'Туннельдеуді өшіру';
 
   @override
-  String get disableTunnelingSubtitle => 'Туннельсіз ойнатуды мәжбүрлеу. Туннельдеу кезінде аудио/бейне үзілістері бар құрылғыларда пайдалы.';
+  String get disableTunnelingSubtitle =>
+      'Туннельсіз ойнатуды мәжбүрлеу. Туннельдеу кезінде аудио/бейне үзілістері бар құрылғыларда пайдалы.';
 
   @override
   String get enableTunnelingTitle => 'Туннельдеуді қосу';
 
   @override
-  String get enableTunnelingSubtitle => 'Кеңейтілген. Аудио мен бейнені байланысқан аппараттық жол арқылы бағыттайды. Кейбір құрылғыларда аудио/бейне үзілістерін тудыратындықтан әдепкіде өшірулі.';
+  String get enableTunnelingSubtitle =>
+      'Кеңейтілген. Аудио мен бейнені байланысқан аппараттық жол арқылы бағыттайды. Кейбір құрылғыларда аудио/бейне үзілістерін тудыратындықтан әдепкіде өшірулі.';
 
   @override
-  String get mapDolbyVisionP7Title => 'Dolby Vision 7-профилін HEVC-ке салыстыру';
+  String get mapDolbyVisionP7Title =>
+      'Dolby Vision 7-профилін HEVC-ке салыстыру';
 
   @override
-  String get mapDolbyVisionP7Subtitle => 'DV емес құрылғыларда Dolby Vision 7-профиль ағындарын HDR10-үйлесімді HEVC ретінде ойнату.';
+  String get mapDolbyVisionP7Subtitle =>
+      'DV емес құрылғыларда Dolby Vision 7-профиль ағындарын HDR10-үйлесімді HEVC ретінде ойнату.';
 
   @override
-  String get stripDolbyVisionHdr10PlusTitle => 'Dolby Vision және HDR10+ бар бейнені HDR10+ ретінде ойнату';
+  String get stripDolbyVisionHdr10PlusTitle =>
+      'Dolby Vision және HDR10+ бар бейнені HDR10+ ретінде ойнату';
 
   @override
-  String get stripDolbyVisionHdr10PlusSubtitle => 'Құрамында HDR10+ пішімі де бар бейнелерден Dolby Vision қабатын алып тастау. Мұндай бейнелердің дыбысы шығып, бірақ экран қара болып тұрса, осы баптауды қосыңыз.';
+  String get stripDolbyVisionHdr10PlusSubtitle =>
+      'Құрамында HDR10+ пішімі де бар бейнелерден Dolby Vision қабатын алып тастау. Мұндай бейнелердің дыбысы шығып, бірақ экран қара болып тұрса, осы баптауды қосыңыз.';
 
   @override
-  String get subtitlesUseEmbeddedStyles => 'Кірістірілген субтитр стильдерін пайдалану';
+  String get subtitlesUseEmbeddedStyles =>
+      'Кірістірілген субтитр стильдерін пайдалану';
 
   @override
-  String get subtitlesUseEmbeddedStylesSubtitle => 'Субтитр трегіне кірістірілген түстерді, қаріптерді және орналасуды қолдану. Оның орнына өз субтитр стилі параметрлеріңізді пайдалану үшін өшіріңіз.';
+  String get subtitlesUseEmbeddedStylesSubtitle =>
+      'Субтитр трегіне кірістірілген түстерді, қаріптерді және орналасуды қолдану. Оның орнына өз субтитр стилі параметрлеріңізді пайдалану үшін өшіріңіз.';
 
   @override
-  String get subtitlesUseEmbeddedFontSizes => 'Кірістірілген субтитр қаріп өлшемдерін пайдалану';
+  String get subtitlesUseEmbeddedFontSizes =>
+      'Кірістірілген субтитр қаріп өлшемдерін пайдалану';
 
   @override
-  String get subtitlesUseEmbeddedFontSizesSubtitle => 'Субтитр трегіне кірістірілген қаріп өлшемі кеңестерін қолдану. Стиль параметрлеріңіздегі субтитр өлшемін пайдалану үшін өшіріңіз.';
+  String get subtitlesUseEmbeddedFontSizesSubtitle =>
+      'Субтитр трегіне кірістірілген қаріп өлшемі кеңестерін қолдану. Стиль параметрлеріңіздегі субтитр өлшемін пайдалану үшін өшіріңіз.';
 
   @override
   String get showMediaDetailsOnLibraryPage => 'Медиа мәліметтерін көрсету';
 
   @override
-  String get showMediaDetailsOnLibraryPageDescription => 'Таңдалған элементтің мәліметтерін кітапхана беттерінің жоғарғы жағында көрсету.';
+  String get showMediaDetailsOnLibraryPageDescription =>
+      'Таңдалған элементтің мәліметтерін кітапхана беттерінің жоғарғы жағында көрсету.';
 
   @override
   String get libraryCardTitles => 'Постерлер астындағы атаулар';
 
   @override
-  String get libraryCardTitlesDescription => 'Кітапхана торларында әр элементтің атауы мен мәліметтерін суретінің астында көрсету.';
+  String get libraryCardTitlesDescription =>
+      'Кітапхана торларында әр элементтің атауы мен мәліметтерін суретінің астында көрсету.';
 
   @override
   String get useDetailedSubHeadings => 'Толық ішкі тақырыптарды пайдалану';
 
   @override
-  String get useDetailedSubHeadingsDescription => 'Кітапхана беттерінде толық немесе қысқа ішкі жолды көрсету.';
+  String get useDetailedSubHeadingsDescription =>
+      'Кітапхана беттерінде толық немесе қысқа ішкі жолды көрсету.';
 
   @override
   String get savedThemesDeleteDialogTitle => 'Сақталған тақырып жойылсын ба?';
@@ -12558,13 +13348,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get themeStoreSubtitle => 'Қауымдастық тақырыптарын шолу және сақтау';
 
   @override
-  String get themeStoreDescription => 'Тақырыпты басқа сақталған тақырыптарыңыздай пайдалану үшін оны сақтаңыз.';
+  String get themeStoreDescription =>
+      'Тақырыпты басқа сақталған тақырыптарыңыздай пайдалану үшін оны сақтаңыз.';
 
   @override
   String get themeStoreEmpty => 'Қазір қолжетімді тақырыптар жоқ.';
 
   @override
-  String get themeStoreLoadFailed => 'Тақырыптар дүкенін жүктеу мүмкін болмады. Қосылымыңызды тексеріп, қайталап көріңіз.';
+  String get themeStoreLoadFailed =>
+      'Тақырыптар дүкенін жүктеу мүмкін болмады. Қосылымыңызды тексеріп, қайталап көріңіз.';
 
   @override
   String get themeStoreSave => 'Сақтау';
@@ -12579,7 +13371,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get themeStoreInvalidMessage => 'Бұл тақырыпты жүктеу мүмкін болмады.';
 
   @override
-  String get themeStoreNetworkErrorMessage => 'Бұл безендіруді жүктеп алу мүмкін болмады. Қосылымды тексеріп, қайта әрекет етіңіз.';
+  String get themeStoreNetworkErrorMessage =>
+      'Бұл безендіруді жүктеп алу мүмкін болмады. Қосылымды тексеріп, қайта әрекет етіңіз.';
 
   @override
   String themeStoreSavedMessage(String themeName) {
@@ -12600,10 +13393,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get savedThemesTitle => 'Сақталған тақырыптар';
 
   @override
-  String get savedThemesEmpty => 'Бұл сервер үшін сақталған тақырыптар табылмады.';
+  String get savedThemesEmpty =>
+      'Бұл сервер үшін сақталған тақырыптар табылмады.';
 
   @override
-  String get savedThemesListDescription => 'Серверіңізден алынған және Безендірулер дүкенінен сақталған безендірулер. Мұнда тек Безендірулер дүкенінің безендірулерін жоюға болады.';
+  String get savedThemesListDescription =>
+      'Серверіңізден алынған және Безендірулер дүкенінен сақталған безендірулер. Мұнда тек Безендірулер дүкенінің безендірулерін жоюға болады.';
 
   @override
   String savedThemesCurrentThemeId(String themeId) {
@@ -12614,7 +13409,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get savedThemesDeleteTooltip => 'Сақталған тақырыпты жою';
 
   @override
-  String get savedThemesManageSubtitle => 'Осы құрылғыда жүктелген плагин тақырыптарын басқару';
+  String get savedThemesManageSubtitle =>
+      'Осы құрылғыда жүктелген плагин тақырыптарын басқару';
 
   @override
   String get themePreview => 'Алдын ала қарау';
@@ -12691,34 +13487,43 @@ class AppLocalizationsKk extends AppLocalizations {
   String get rowsType => 'Rows Type';
 
   @override
-  String get rowsTypeDescription => '«Классикалық» әр жолдың кескін түрі мен ақпарат қабатын сақтайды. «Заманауи» тік бағыттан фондық кескінге өтетін жолдарды пайдаланады.';
+  String get rowsTypeDescription =>
+      '«Классикалық» әр жолдың кескін түрі мен ақпарат қабатын сақтайды. «Заманауи» тік бағыттан фондық кескінге өтетін жолдарды пайдаланады.';
 
   @override
-  String get modernCardsOnMyMediaRow => '«Менің медиам» қатарындағы заманауи карточкалар';
+  String get modernCardsOnMyMediaRow =>
+      '«Менің медиам» қатарындағы заманауи карточкалар';
 
   @override
-  String get modernCardsOnMyMediaRowDescription => 'Фокус түскенде үлкейетін бапталатын постерлерді көрсету. Әрдайым көлденең нобайды көрсету үшін өшіріңіз.';
+  String get modernCardsOnMyMediaRowDescription =>
+      'Фокус түскенде үлкейетін бапталатын постерлерді көрсету. Әрдайым көлденең нобайды көрсету үшін өшіріңіз.';
 
   @override
   String get homeRowsAllRows => 'Барлық жолдар';
 
   @override
-  String get homeRowsAllRowsTypeDescription => '«Барлық жолдармен бірдей» деп таңдалған жолдар осыны қолданады';
+  String get homeRowsAllRowsTypeDescription =>
+      '«Барлық жолдармен бірдей» деп таңдалған жолдар осыны қолданады';
 
   @override
-  String get homeRowsAllRowsImageTypeDescription => '«Барлық жолдармен бірдей» деп таңдалған жолдарға арналған карточка суреті';
+  String get homeRowsAllRowsImageTypeDescription =>
+      '«Барлық жолдармен бірдей» деп таңдалған жолдарға арналған карточка суреті';
 
   @override
-  String get homeRowTypeCarouselDescription => 'Жолдың астындағы мәліметтер панелі';
+  String get homeRowTypeCarouselDescription =>
+      'Жолдың астындағы мәліметтер панелі';
 
   @override
-  String get homeRowTypeModernDescription => 'Карточка астындағы қысқа ақпарат жолы';
+  String get homeRowTypeModernDescription =>
+      'Карточка астындағы қысқа ақпарат жолы';
 
   @override
-  String get homeRowTypeClassicDescription => 'Сурет түрін таңдаңыз, мәліметтер басты беттің жоғарғы жағында';
+  String get homeRowTypeClassicDescription =>
+      'Сурет түрін таңдаңыз, мәліметтер басты беттің жоғарғы жағында';
 
   @override
-  String get homeRowTypeClassicPlainDescription => 'Карточкалар пішіні сақталады, мәліметтер көрсетілмейді';
+  String get homeRowTypeClassicPlainDescription =>
+      'Карточкалар пішіні сақталады, мәліметтер көрсетілмейді';
 
   @override
   String get homeRowFollowAllRows => 'Барлық жолдармен бірдей';
@@ -12740,16 +13545,20 @@ class AppLocalizationsKk extends AppLocalizations {
   String get homeRowDetailsOff => 'Мәліметтер өшірулі';
 
   @override
-  String get homeRowDetailsCarouselDescription => 'Таңдалған элементтің мәліметтерін жол астындағы панельде көрсету';
+  String get homeRowDetailsCarouselDescription =>
+      'Таңдалған элементтің мәліметтерін жол астындағы панельде көрсету';
 
   @override
-  String get homeRowDetailsModernDescription => 'Таңдалған элементтің рейтингтері мен сипаттамасын карточкасының астында көрсету';
+  String get homeRowDetailsModernDescription =>
+      'Таңдалған элементтің рейтингтері мен сипаттамасын карточкасының астында көрсету';
 
   @override
-  String get homeRowDetailsClassicDescription => 'Таңдалған элементтің мәліметтерін басты беттің жоғарғы жағында көрсету';
+  String get homeRowDetailsClassicDescription =>
+      'Таңдалған элементтің мәліметтерін басты беттің жоғарғы жағында көрсету';
 
   @override
-  String get homeRowImageTypeDescription => 'Осы жолға арналған карточка суреті';
+  String get homeRowImageTypeDescription =>
+      'Осы жолға арналған карточка суреті';
 
   @override
   String get homeRowOptions => 'Параметрлер';
@@ -12758,13 +13567,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get homeRowShowOnHome => 'Басты бетте көрсету';
 
   @override
-  String get homeRowMusicNote => 'Музыка жолдары шаршы мұқабаларды сақтайды және мәліметтерді көрсетпейді, сондықтан мұнда «Карусель», «Сурет түрі» және «Мәліметтер» баптаулары қолжетімсіз.';
+  String get homeRowMusicNote =>
+      'Музыка жолдары шаршы мұқабаларды сақтайды және мәліметтерді көрсетпейді, сондықтан мұнда «Карусель», «Сурет түрі» және «Мәліметтер» баптаулары қолжетімсіз.';
 
   @override
-  String get homeRowMyMediaNote => '«Менің медиам» жолы кітапхана тақташаларын сақтайды және мәліметтерді көрсетпейді, сондықтан мұнда «Карусель», «Сурет түрі» және «Мәліметтер» баптаулары қолжетімсіз.';
+  String get homeRowMyMediaNote =>
+      '«Менің медиам» жолы кітапхана тақташаларын сақтайды және мәліметтерді көрсетпейді, сондықтан мұнда «Карусель», «Сурет түрі» және «Мәліметтер» баптаулары қолжетімсіз.';
 
   @override
-  String get homeRowMergedNextUpNote => '«Қарауды жалғастыру» жолымен біріктірілген, бұл жолдың көрінісі сонда бапталады.';
+  String get homeRowMergedNextUpNote =>
+      '«Қарауды жалғастыру» жолымен біріктірілген, бұл жолдың көрінісі сонда бапталады.';
 
   @override
   String get sortOrder => 'Сұрыптау реті';
@@ -12779,64 +13591,76 @@ class AppLocalizationsKk extends AppLocalizations {
   String get displayFavoritesRows => 'Таңдаулылар жолдарын көрсету';
 
   @override
-  String get displayFavoritesRowsSubtitle => 'Негізгі бет бөлімдерінде таңдаулы фильмдер, сериалдар және басқа таңдаулы жолдарды көрсету.';
+  String get displayFavoritesRowsSubtitle =>
+      'Негізгі бет бөлімдерінде таңдаулы фильмдер, сериалдар және басқа таңдаулы жолдарды көрсету.';
 
   @override
   String get favoritesRowSorting => 'Таңдаулылар жолын сұрыптау';
 
   @override
-  String get favoritesRowSortingDescription => 'Таңдаулылар жолдарын қосылған күні, шығу күні, әліпби бойынша және басқаша сұрыптаңыз.';
+  String get favoritesRowSortingDescription =>
+      'Таңдаулылар жолдарын қосылған күні, шығу күні, әліпби бойынша және басқаша сұрыптаңыз.';
 
   @override
-  String get favoritesRowSortOrderDescription => 'Таңдаулылар жолдарын өсу немесе кему ретімен сұрыптау.';
+  String get favoritesRowSortOrderDescription =>
+      'Таңдаулылар жолдарын өсу немесе кему ретімен сұрыптау.';
 
   @override
   String get displayCollectionsRows => 'Жинақтар жолдарын көрсету';
 
   @override
-  String get displayCollectionsRowsSubtitle => 'Негізгі бет бөлімдерінде жинақтар жолдарын көрсету.';
+  String get displayCollectionsRowsSubtitle =>
+      'Негізгі бет бөлімдерінде жинақтар жолдарын көрсету.';
 
   @override
   String get collectionsRowSorting => 'Жинақтар жолын сұрыптау';
 
   @override
-  String get collectionsRowSortingDescription => 'Жинақтар жолдарын қосылған күні, шығу күні, әліпби бойынша және басқаша сұрыптаңыз.';
+  String get collectionsRowSortingDescription =>
+      'Жинақтар жолдарын қосылған күні, шығу күні, әліпби бойынша және басқаша сұрыптаңыз.';
 
   @override
-  String get collectionsRowSortOrderDescription => 'Жинақтар жолдарын өсу немесе кему ретімен сұрыптау.';
+  String get collectionsRowSortOrderDescription =>
+      'Жинақтар жолдарын өсу немесе кему ретімен сұрыптау.';
 
   @override
   String get collectionsRowShowEpisodes => 'Жеке бөлімдерді көрсету';
 
   @override
-  String get collectionsRowShowEpisodesSubtitle => 'Әр бөлімді бөлек көрсету үшін сериалдарды жайып ашу.';
+  String get collectionsRowShowEpisodesSubtitle =>
+      'Әр бөлімді бөлек көрсету үшін сериалдарды жайып ашу.';
 
   @override
   String get displayGenresRows => 'Жанрлар жолдарын көрсету';
 
   @override
-  String get displayGenresRowsSubtitle => 'Негізгі бет бөлімдерінде жанрлар жолдарын көрсету.';
+  String get displayGenresRowsSubtitle =>
+      'Негізгі бет бөлімдерінде жанрлар жолдарын көрсету.';
 
   @override
   String get genresRowSorting => 'Жанрлар жолын сұрыптау';
 
   @override
-  String get genresRowSortingDescription => 'Жанрлар жолдарын қосылған күні, шығу күні, әліпби бойынша және басқаша сұрыптаңыз.';
+  String get genresRowSortingDescription =>
+      'Жанрлар жолдарын қосылған күні, шығу күні, әліпби бойынша және басқаша сұрыптаңыз.';
 
   @override
-  String get genresRowSortOrderDescription => 'Жанрлар жолдарын өсу немесе кему ретімен сұрыптау.';
+  String get genresRowSortOrderDescription =>
+      'Жанрлар жолдарын өсу немесе кему ретімен сұрыптау.';
 
   @override
   String get genresRowItems => 'Жанрлар жолының элементтері';
 
   @override
-  String get genresRowItemsDescription => 'Жанрлар жолдарында фильмдерді, сериалдарды немесе екеуін де көрсету.';
+  String get genresRowItemsDescription =>
+      'Жанрлар жолдарында фильмдерді, сериалдарды немесе екеуін де көрсету.';
 
   @override
   String get displayStudiosRows => 'Студиялар қатарын көрсету';
 
   @override
-  String get displayStudiosRowsSubtitle => 'Басты бет бөлімдерінде «Студия» қатарын көрсету.';
+  String get displayStudiosRowsSubtitle =>
+      'Басты бет бөлімдерінде «Студия» қатарын көрсету.';
 
   @override
   String get sinceYouWatched => 'Қарағаныңыз бойынша';
@@ -12855,16 +13679,19 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get displaySinceYouWatchedRows => '«Қарағаныңыз бойынша» жолдарын көрсету';
+  String get displaySinceYouWatchedRows =>
+      '«Қарағаныңыз бойынша» жолдарын көрсету';
 
   @override
-  String get displaySinceYouWatchedRowsSubtitle => '«Басты бет бөлімдері» ішінде «Қарағаныңыз бойынша» жолдарын көрсету және баптау.';
+  String get displaySinceYouWatchedRowsSubtitle =>
+      '«Басты бет бөлімдері» ішінде «Қарағаныңыз бойынша» жолдарын көрсету және баптау.';
 
   @override
   String get sinceYouWatchedSource => 'Ұсыныстар дереккөзі';
 
   @override
-  String get sinceYouWatchedSourceDescription => 'Ұсыныс дереккөзін таңдаңыз («BooPlayer ұсынады» арнайы жергілікті алгоритмі, медиасерверіңізден «Сервер ұсынады» немесе TMDb ұқсастық көрсеткіштері. Ескерту: онлайн ұсыныстар үшін Seerr интеграциясы қажет).';
+  String get sinceYouWatchedSourceDescription =>
+      'Ұсыныс дереккөзін таңдаңыз («BooPlayer ұсынады» арнайы жергілікті алгоритмі, медиасерверіңізден «Сервер ұсынады» немесе TMDb ұқсастық көрсеткіштері. Ескерту: онлайн ұсыныстар үшін Seerr интеграциясы қажет).';
 
   @override
   String get sinceYouWatchedSourceLocal => 'BooPlayer ұсынады';
@@ -12879,13 +13706,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get sinceYouWatchedSourceType => 'Дереккөз түрі';
 
   @override
-  String get sinceYouWatchedSourceTypeDescription => 'Ұсынылатын элементтер түрін таңдаңыз';
+  String get sinceYouWatchedSourceTypeDescription =>
+      'Ұсынылатын элементтер түрін таңдаңыз';
 
   @override
   String get sinceYouWatchedSourceItem => 'Дереккөз элементі';
 
   @override
-  String get sinceYouWatchedSourceItemDescription => 'Ұсыныстар негізделетін бастапқы элементті таңдаңыз';
+  String get sinceYouWatchedSourceItemDescription =>
+      'Ұсыныстар негізделетін бастапқы элементті таңдаңыз';
 
   @override
   String get sinceYouWatchedRecentlyWatched => 'Жақында қаралған';
@@ -12894,28 +13723,33 @@ class AppLocalizationsKk extends AppLocalizations {
   String get sinceYouWatchedNumRows => 'Қосылатын жолдар саны';
 
   @override
-  String get sinceYouWatchedNumRowsDescription => 'Көрсетілетін «Қарағаныңыз бойынша» жолдарының санын таңдаңыз (1-5)';
+  String get sinceYouWatchedNumRowsDescription =>
+      'Көрсетілетін «Қарағаныңыз бойынша» жолдарының санын таңдаңыз (1-5)';
 
   @override
   String get sinceYouWatchedIncludeWatched => 'Бұрын қаралғандарды қосу';
 
   @override
-  String get sinceYouWatchedIncludeWatchedSubtitle => 'Ұсыныстарға қаралған элементтерді қосу';
+  String get sinceYouWatchedIncludeWatchedSubtitle =>
+      'Ұсыныстарға қаралған элементтерді қосу';
 
   @override
   String get studiosRowSorting => 'Студия жолын сұрыптау';
 
   @override
-  String get studiosRowSortingDescription => 'Атауы, жақында қосылғандары және т.б. бойынша студия жолы.';
+  String get studiosRowSortingDescription =>
+      'Атауы, жақында қосылғандары және т.б. бойынша студия жолы.';
 
   @override
-  String get studiosRowSortOrderDescription => 'Өсу немесе кему ретімен сұрыптауды таңдаңыз.';
+  String get studiosRowSortOrderDescription =>
+      'Өсу немесе кему ретімен сұрыптауды таңдаңыз.';
 
   @override
   String get selectStudiosToInclude => 'Қосылатын студияларды таңдау';
 
   @override
-  String get selectStudiosToIncludeDescription => 'Басты бет жолына қосылатын студияларды таңдаңыз.';
+  String get selectStudiosToIncludeDescription =>
+      'Басты бет жолына қосылатын студияларды таңдаңыз.';
 
   @override
   String get selectAllStudios => 'Барлығын таңдаңыз';
@@ -12945,37 +13779,44 @@ class AppLocalizationsKk extends AppLocalizations {
   String get displayPlaylistsRows => 'Ойнату тізімі жолдарын көрсету';
 
   @override
-  String get displayPlaylistsRowsSubtitle => 'Негізгі бет бөлімдерінде ойнату тізімі жолдарын көрсету.';
+  String get displayPlaylistsRowsSubtitle =>
+      'Негізгі бет бөлімдерінде ойнату тізімі жолдарын көрсету.';
 
   @override
   String get playlistsRowSorting => 'Ойнату тізімі жолын сұрыптау';
 
   @override
-  String get playlistsRowSortingDescription => 'Ойнату тізімі жолдарын қосылған күні, шығу күні, әліпби бойынша және басқаша сұрыптаңыз.';
+  String get playlistsRowSortingDescription =>
+      'Ойнату тізімі жолдарын қосылған күні, шығу күні, әліпби бойынша және басқаша сұрыптаңыз.';
 
   @override
-  String get playlistsRowSortOrderDescription => 'Ойнату тізімі жолдарын өсу немесе кему ретімен сұрыптау.';
+  String get playlistsRowSortOrderDescription =>
+      'Ойнату тізімі жолдарын өсу немесе кему ретімен сұрыптау.';
 
   @override
   String get playlistsRowShowEpisodes => 'Жеке бөлімдерді көрсету';
 
   @override
-  String get playlistsRowShowEpisodesSubtitle => 'Әр бөлімді бөлек көрсету үшін сериалдарды жайып ашу.';
+  String get playlistsRowShowEpisodesSubtitle =>
+      'Әр бөлімді бөлек көрсету үшін сериалдарды жайып ашу.';
 
   @override
   String get displayAudioRows => 'Аудио жолдарын көрсету';
 
   @override
-  String get displayAudioRowsSubtitle => 'Негізгі бет бөлімдерінде аудио жолдарын көрсету.';
+  String get displayAudioRowsSubtitle =>
+      'Негізгі бет бөлімдерінде аудио жолдарын көрсету.';
 
   @override
   String get audioRowsSorting => 'Аудио жолдарын сұрыптау';
 
   @override
-  String get audioRowsSortingDescription => 'Аудио жолдарын қосылған күні, шығу күні, әліпби бойынша және басқаша сұрыптаңыз.';
+  String get audioRowsSortingDescription =>
+      'Аудио жолдарын қосылған күні, шығу күні, әліпби бойынша және басқаша сұрыптаңыз.';
 
   @override
-  String get audioRowsSortOrderDescription => 'Аудио жолдарын өсу немесе кему ретімен сұрыптау.';
+  String get audioRowsSortOrderDescription =>
+      'Аудио жолдарын өсу немесе кему ретімен сұрыптау.';
 
   @override
   String get sorting => 'Сұрыптау';
@@ -12984,28 +13825,34 @@ class AppLocalizationsKk extends AppLocalizations {
   String get imdbRowsSorting => 'IMDb жолдарын сұрыптау';
 
   @override
-  String get imdbRowsSortingDescription => 'IMDb жолдарын атауы, шыққан күні, рейтингі және басқа өлшемдер бойынша сұрыптау.';
+  String get imdbRowsSortingDescription =>
+      'IMDb жолдарын атауы, шыққан күні, рейтингі және басқа өлшемдер бойынша сұрыптау.';
 
   @override
-  String get imdbRowsSortOrderDescription => 'IMDb жолдарын өсу немесе кему ретімен сұрыптау.';
+  String get imdbRowsSortOrderDescription =>
+      'IMDb жолдарын өсу немесе кему ретімен сұрыптау.';
 
   @override
   String get tmdbRowsSorting => 'TMDB жолдарын сұрыптау';
 
   @override
-  String get tmdbRowsSortingDescription => 'TMDB жолдарын атауы, шыққан күні, рейтингі және басқа да өлшемдер бойынша сұрыптау.';
+  String get tmdbRowsSortingDescription =>
+      'TMDB жолдарын атауы, шыққан күні, рейтингі және басқа да өлшемдер бойынша сұрыптау.';
 
   @override
-  String get tmdbRowsSortOrderDescription => 'TMDB жолдарын өсу немесе кему ретімен сұрыптау.';
+  String get tmdbRowsSortOrderDescription =>
+      'TMDB жолдарын өсу немесе кему ретімен сұрыптау.';
 
   @override
   String get seerrRowsSorting => 'Seerr жолдарын сұрыптау';
 
   @override
-  String get seerrRowsSortingDescription => 'Seerr жолдарын атауы, шыққан күні, рейтингі және басқа өлшемдер бойынша сұрыптау.';
+  String get seerrRowsSortingDescription =>
+      'Seerr жолдарын атауы, шыққан күні, рейтингі және басқа өлшемдер бойынша сұрыптау.';
 
   @override
-  String get seerrRowsSortOrderDescription => 'Seerr жолдарын өсу немесе кему ретімен сұрыптау.';
+  String get seerrRowsSortOrderDescription =>
+      'Seerr жолдарын өсу немесе кему ретімен сұрыптау.';
 
   @override
   String get externalRowSortDefault => 'Әдепкі (тізім реті)';
@@ -13056,10 +13903,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get externalPlayerApp => 'Сыртқы ойнатқыш қолданбасы';
 
   @override
-  String get externalPlayerAppDescription => 'Ұзақ басу арқылы ойнату опциясын қосу үшін сыртқы ойнатқышты орнатыңыз';
+  String get externalPlayerAppDescription =>
+      'Ұзақ басу арқылы ойнату опциясын қосу үшін сыртқы ойнатқышты орнатыңыз';
 
   @override
-  String get externalPlayerAskEachTimeSubtitle => 'Ойнату басталғанда қолданба таңдағышын көрсету.';
+  String get externalPlayerAskEachTimeSubtitle =>
+      'Ойнату басталғанда қолданба таңдағышын көрсету.';
 
   @override
   String get loadingInstalledPlayers => 'Орнатылған ойнатқыштар жүктелуде...';
@@ -13092,10 +13941,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get alwaysOn => 'Әрқашан қосулы.';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplay => '«Титрді өткізу» орнына «Келесі» көрінісін қолдану';
+  String get replaceSkipOutroWithNextUpDisplay =>
+      '«Титрді өткізу» орнына «Келесі» көрінісін қолдану';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplaySubtitle => '«Титрді өткізу» түймесінің орнына «Келесі» қабатын көрсету.';
+  String get replaceSkipOutroWithNextUpDisplaySubtitle =>
+      '«Титрді өткізу» түймесінің орнына «Келесі» қабатын көрсету.';
 
   @override
   String get playerRouting => 'Ойнатқыш бағыттауы';
@@ -13104,67 +13955,81 @@ class AppLocalizationsKk extends AppLocalizations {
   String get preferSoftwareDecoders => 'Бағдарламалық декодерлерді таңдау';
 
   @override
-  String get preferSoftwareDecodersSubtitle => 'Аппараттық декодерлерден бұрын FFmpeg (аудио) және libgav1 (AV1) пайдалану. HDMI аудио транзиті бұзылса, өшіріңіз.';
+  String get preferSoftwareDecodersSubtitle =>
+      'Аппараттық декодерлерден бұрын FFmpeg (аудио) және libgav1 (AV1) пайдалану. HDMI аудио транзиті бұзылса, өшіріңіз.';
 
   @override
-  String get hevcSoftwareDirectPlay => 'HEVC тікелей ойнату (бағдарламалық декодтау)';
+  String get hevcSoftwareDirectPlay =>
+      'HEVC тікелей ойнату (бағдарламалық декодтау)';
 
   @override
-  String get hevcSoftwareDirectPlaySubtitle => 'Серверден транскодтауды сұраудың орнына, 1080p дейінгі HEVC бейнесін түпнұсқа файлдан ойнату. Бұл Apple TV құрылғысы оны бағдарламалық түрде декодтайтындықтан, ауыр 10 биттік немесе жоғары битрейтті файлдар кідіріп қалуы мүмкін.';
+  String get hevcSoftwareDirectPlaySubtitle =>
+      'Серверден транскодтауды сұраудың орнына, 1080p дейінгі HEVC бейнесін түпнұсқа файлдан ойнату. Бұл Apple TV құрылғысы оны бағдарламалық түрде декодтайтындықтан, ауыр 10 биттік немесе жоғары битрейтті файлдар кідіріп қалуы мүмкін.';
 
   @override
-  String get av1SoftwareUhdDirectPlay => '4K AV1 тікелей ойнату (бағдарламалық декодтау)';
+  String get av1SoftwareUhdDirectPlay =>
+      '4K AV1 тікелей ойнату (бағдарламалық декодтау)';
 
   @override
-  String get av1SoftwareUhdDirectPlaySubtitle => 'Серверден транскодтауды сұраудың орнына, 1080p ажыратымдылығынан жоғары AV1 бейнесін (HDR10 қосқанда) түпнұсқа файлдан ойнату. Бұл құрылғы AV1 форматын бағдарламалық түрде декодтайтындықтан, ауыр 4K немесе жоғары битрейтті файлдар кідіріп қалуы мүмкін.';
+  String get av1SoftwareUhdDirectPlaySubtitle =>
+      'Серверден транскодтауды сұраудың орнына, 1080p ажыратымдылығынан жоғары AV1 бейнесін (HDR10 қосқанда) түпнұсқа файлдан ойнату. Бұл құрылғы AV1 форматын бағдарламалық түрде декодтайтындықтан, ауыр 4K немесе жоғары битрейтті файлдар кідіріп қалуы мүмкін.';
 
   @override
   String get cadenceSlowdown => '60 Гц теледидарда 24 fps бірқалыпты ойнату';
 
   @override
-  String get cadenceSlowdownSubtitle => '«Кадр жиілігін сәйкестендіру» өшірулі болғанда, кадрлар жоғалмай теледидарға дәл келуі үшін 24 fps бейнені 0,1% баяулатып ойнату. Аудио ресиверге тікелей өткізілгенде қолданылмайды.';
+  String get cadenceSlowdownSubtitle =>
+      '«Кадр жиілігін сәйкестендіру» өшірулі болғанда, кадрлар жоғалмай теледидарға дәл келуі үшін 24 fps бейнені 0,1% баяулатып ойнату. Аудио ресиверге тікелей өткізілгенде қолданылмайды.';
 
   @override
   String get upscaleLowResolutionVideo => '1080p төмен бейнені масштабтау';
 
   @override
-  String get upscaleLowResolutionVideoSubtitle => 'SD және 720p бейненің анықтығын экраныңызға сай арттырады. iOS, tvOS немесе macOS 26 қажет және қуатты көбірек тұтынады. HDR мен Dolby Vision әдеттегідей ойнатылады.';
+  String get upscaleLowResolutionVideoSubtitle =>
+      'SD және 720p бейненің анықтығын экраныңызға сай арттырады. iOS, tvOS немесе macOS 26 қажет және қуатты көбірек тұтынады. HDR мен Dolby Vision әдеттегідей ойнатылады.';
 
   @override
   String get upscaleFullHdVideo => '1080p бейнені масштабтау';
 
   @override
-  String get upscaleFullHdVideoSubtitle => '4K теледидар сияқты 1080p ажыратымдылығынан жоғары экрандарда 1080p бейненің анықтығын арттырады. iOS, tvOS немесе macOS 26 қажет және қуатты көбірек тұтынады. Apple TV құрылғысында Dolby Digital Plus ішіндегі Dolby Atmos қарапайым көлемді дыбыс ретінде ойнатылады.';
+  String get upscaleFullHdVideoSubtitle =>
+      '4K теледидар сияқты 1080p ажыратымдылығынан жоғары экрандарда 1080p бейненің анықтығын арттырады. iOS, tvOS немесе macOS 26 қажет және қуатты көбірек тұтынады. Apple TV құрылғысында Dolby Digital Plus ішіндегі Dolby Atmos қарапайым көлемді дыбыс ретінде ойнатылады.';
 
   @override
-  String get upscaleAnimationLineArt => 'Анимені сызықтық графикамен масштабтау';
+  String get upscaleAnimationLineArt =>
+      'Анимені сызықтық графикамен масштабтау';
 
   @override
-  String get upscaleAnimationLineArtSubtitle => 'Анимациялық сериалдар мен «Аниме» жанрындағы 1080p дейінгі барлық туындыларда суретті анимацияға арналған масштабтағышты қолданады. iOS, tvOS немесе macOS 26 қажет және қуатты көбірек тұтынады.';
+  String get upscaleAnimationLineArtSubtitle =>
+      'Анимациялық сериалдар мен «Аниме» жанрындағы 1080p дейінгі барлық туындыларда суретті анимацияға арналған масштабтағышты қолданады. iOS, tvOS немесе macOS 26 қажет және қуатты көбірек тұтынады.';
 
   @override
   String get hdrToneMapping => 'HDR реңк карталау';
 
   @override
-  String get hdrToneMappingDescription => 'Бұл мәнді экраныңыздың ең жоғары жарықтығына сәйкес орнатыңыз — сонда одан жарығырақ өңделген HDR10 туындыларының реңктері экранның өзінде емес, BooPlayer қолданбасында бейнеленеді. tvOS немесе macOS 26 қажет. Dolby Vision және HDR10+ әдеттегідей ойнатылады. Apple TV құрылғысында Dolby Digital Plus ішіндегі Dolby Atmos қарапайым көлемді дыбыс ретінде ойнатылады.';
+  String get hdrToneMappingDescription =>
+      'Бұл мәнді экраныңыздың ең жоғары жарықтығына сәйкес орнатыңыз — сонда одан жарығырақ өңделген HDR10 туындыларының реңктері экранның өзінде емес, BooPlayer қолданбасында бейнеленеді. tvOS немесе macOS 26 қажет. Dolby Vision және HDR10+ әдеттегідей ойнатылады. Apple TV құрылғысында Dolby Digital Plus ішіндегі Dolby Atmos қарапайым көлемді дыбыс ретінде ойнатылады.';
 
   @override
   String get binauralHeadphones => 'Құлаққапқа арналған бинауралды аудио';
 
   @override
-  String get binauralHeadphonesSubtitle => '5.1 және 7.1 аудионы 3D стерео ретінде ойнатады, сондықтан көлемді дыбыс айналаңыздан естіледі. Тек құлаққап жалғанған кезде қолданылады.';
+  String get binauralHeadphonesSubtitle =>
+      '5.1 және 7.1 аудионы 3D стерео ретінде ойнатады, сондықтан көлемді дыбыс айналаңыздан естіледі. Тек құлаққап жалғанған кезде қолданылады.';
 
   @override
   String get atmosSpeakerLayout => 'Atmos динамиктерінің орналасуы';
 
   @override
-  String get atmosSpeakerLayoutDescription => 'Apple TV өзі декодтайтын бейнелерде (мысалы, AV1) Dolby Atmos дыбысын сақтайды. Ресиверіңіздің немесе саундбарыңыздың динамиктер орналасуын таңдаңыз, ал онда Atmos болмаса, өшірулі қалдырыңыз.';
+  String get atmosSpeakerLayoutDescription =>
+      'Apple TV өзі декодтайтын бейнелерде (мысалы, AV1) Dolby Atmos дыбысын сақтайды. Ресиверіңіздің немесе саундбарыңыздың динамиктер орналасуын таңдаңыз, ал онда Atmos болмаса, өшірулі қалдырыңыз.';
 
   @override
   String get loudnessTarget => 'Мақсатты дыбыс деңгейі';
 
   @override
-  String get loudnessTargetDescription => 'Дыбысы бәсең фильмдер мен сериалдарды біркелкі дыбыс деңгейіне дейін көтереді. Ештеңенің дыбысын бәсеңдетпейді. Бұл функция қосулы кезде Atmos қарапайым көлемді дыбыс ретінде ойнатылады, ал тікелей өткізу өшіріледі.';
+  String get loudnessTargetDescription =>
+      'Дыбысы бәсең фильмдер мен сериалдарды біркелкі дыбыс деңгейіне дейін көтереді. Ештеңенің дыбысын бәсеңдетпейді. Бұл функция қосулы кезде Atmos қарапайым көлемді дыбыс ретінде ойнатылады, ал тікелей өткізу өшіріледі.';
 
   @override
   String get loudnessTargetStandard => 'Стандартты (-24 LUFS)';
@@ -13176,7 +14041,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get bufferAhead => 'Алдын ала буферлеу';
 
   @override
-  String get bufferAheadDescription => 'Ойнату кезінде бейненің қаншалықты алдын ала жүктелетінін анықтайды. Көбірек мәні әлсіз байланыста көмектеседі, бірақ жадты көбірек алады. Тікелей эфир мен транскодталған бейнелерге әсер етпейді.';
+  String get bufferAheadDescription =>
+      'Ойнату кезінде бейненің қаншалықты алдын ала жүктелетінін анықтайды. Көбірек мәні әлсіз байланыста көмектеседі, бірақ жадты көбірек алады. Тікелей эфир мен транскодталған бейнелерге әсер етпейді.';
 
   @override
   String get bufferAheadWholeVideo => 'Бүкіл бейне';
@@ -13185,22 +14051,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get cadenceTipTitle => 'Кадр жиілігін сәйкестендіруді қосу';
 
   @override
-  String get cadenceTipMessage => 'Бұл бейне теледидарыңыздың қазіргі жаңарту жиілігінде бірқалыпты ойнатылмайды. Apple TV құрылғыңызда «Баптаулар > Бейне және аудио > Контентті сәйкестендіру» бөлімін ашып, «Кадр жиілігін сәйкестендіру» опциясын қосыңыз.';
+  String get cadenceTipMessage =>
+      'Бұл бейне теледидарыңыздың қазіргі жаңарту жиілігінде бірқалыпты ойнатылмайды. Apple TV құрылғыңызда «Баптаулар > Бейне және аудио > Контентті сәйкестендіру» бөлімін ашып, «Кадр жиілігін сәйкестендіру» опциясын қосыңыз.';
 
   @override
-  String get cadenceTipSlowdownHint => 'Немесе BooPlayer қолданбасында «Ойнату > Сапа және декодтау» бөлімінен «60 Гц теледидарда 24 fps бірқалыпты ойнату» опциясын қосыңыз.';
+  String get cadenceTipSlowdownHint =>
+      'Немесе BooPlayer қолданбасында «Ойнату > Сапа және декодтау» бөлімінен «60 Гц теледидарда 24 fps бірқалыпты ойнату» опциясын қосыңыз.';
 
   @override
   String get useExternalPlayer => 'Use external player';
 
   @override
-  String get useExternalPlayerSubtitle => 'Android TV-де бейнені таңдалған сыртқы қолданбада ойнату.';
+  String get useExternalPlayerSubtitle =>
+      'Android TV-де бейнені таңдалған сыртқы қолданбада ойнату.';
 
   @override
   String get externalPlayerLiveTvOnly => 'Тек тікелей эфир';
 
   @override
-  String get externalPlayerLiveTvOnlySubtitle => 'Сыртқы ойнатқышты тек тікелей эфир үшін пайдалану, ал қалғанының барлығын кіріктірілген ойнатқышта қалдыру.';
+  String get externalPlayerLiveTvOnlySubtitle =>
+      'Сыртқы ойнатқышты тек тікелей эфир үшін пайдалану, ал қалғанының барлығын кіріктірілген ойнатқышта қалдыру.';
 
   @override
   String get automaticQueuing => 'Автоматты кезекке қою';
@@ -13209,43 +14079,52 @@ class AppLocalizationsKk extends AppLocalizations {
   String get preferSdhSubtitles => 'SDH субтитрлерін таңдау';
 
   @override
-  String get preferSdhSubtitlesSubtitle => 'Автоматты таңдау кезінде SDH/CC субтитр тректеріне басымдық беру.';
+  String get preferSdhSubtitlesSubtitle =>
+      'Автоматты таңдау кезінде SDH/CC субтитр тректеріне басымдық беру.';
 
   @override
   String get preferTextSubtitles => 'Мәтіндік субтитрлерге басымдық беру';
 
   @override
-  String get preferTextSubtitlesSubtitle => 'Кескіндік пішімдерге (PGS, VobSub) қарағанда мәтіндік субтитрлерге (SRT, VTT) басымдық беру.';
+  String get preferTextSubtitlesSubtitle =>
+      'Кескіндік пішімдерге (PGS, VobSub) қарағанда мәтіндік субтитрлерге (SRT, VTT) басымдық беру.';
 
   @override
   String get preferExternalSubtitles => 'Сыртқы субтитрлерге басымдық беру';
 
   @override
-  String get preferExternalSubtitlesSubtitle => 'Кіріктірілген жолдарға қарағанда сыртқы субтитр файлдарына басымдық беру.';
+  String get preferExternalSubtitlesSubtitle =>
+      'Кіріктірілген жолдарға қарағанда сыртқы субтитр файлдарына басымдық беру.';
 
   @override
   String get rewindSubtitles => 'Артқа қысқа жылжытқандағы субтитрлер';
 
   @override
-  String get rewindSubtitlesDescription => 'Субтитрлер өшірулі болса, 30 секундқа немесе одан аз артқа жылжытқанда, ойнату бұрынғы тұсқа жеткенше олар көрсетіліп тұрады.';
+  String get rewindSubtitlesDescription =>
+      'Субтитрлер өшірулі болса, 30 секундқа немесе одан аз артқа жылжытқанда, ойнату бұрынғы тұсқа жеткенше олар көрсетіліп тұрады.';
 
   @override
   String get quickSubtitleToggle => 'Субтитрлерді жылдам қосу/өшіру';
 
   @override
-  String get quickSubtitleToggleDescriptionTv => 'Субтитрлерді қосу немесе өшіру үшін басқару элементтері жасырын кезде «Жоғары» пернесін не қашықтан басқару пультіндегі CC түймесін қысқа басыңыз. Жолды таңдау үшін CC түймесін ұзақ басып тұрыңыз.';
+  String get quickSubtitleToggleDescriptionTv =>
+      'Субтитрлерді қосу немесе өшіру үшін басқару элементтері жасырын кезде «Жоғары» пернесін не қашықтан басқару пультіндегі CC түймесін қысқа басыңыз. Жолды таңдау үшін CC түймесін ұзақ басып тұрыңыз.';
 
   @override
-  String get quickSubtitleToggleDescriptionMobile => 'Субтитрлерді қосу немесе өшіру үшін субтитр түймесін түртіңіз. Жолды таңдау үшін оны ұзақ басып тұрыңыз.';
+  String get quickSubtitleToggleDescriptionMobile =>
+      'Субтитрлерді қосу немесе өшіру үшін субтитр түймесін түртіңіз. Жолды таңдау үшін оны ұзақ басып тұрыңыз.';
 
   @override
-  String get quickSubtitleToggleDescriptionDesktop => 'Субтитрлерді қосу немесе өшіру үшін C пернесін басыңыз немесе субтитр түймесін шертіңіз. Жолды таңдау үшін түймені ұзақ басып тұрыңыз.';
+  String get quickSubtitleToggleDescriptionDesktop =>
+      'Субтитрлерді қосу немесе өшіру үшін C пернесін басыңыз немесе субтитр түймесін шертіңіз. Жолды таңдау үшін түймені ұзақ басып тұрыңыз.';
 
   @override
-  String get quickSubtitleToggleToast => 'Субтитрлерді қосу/өшіру хабарландыруы';
+  String get quickSubtitleToggleToast =>
+      'Субтитрлерді қосу/өшіру хабарландыруы';
 
   @override
-  String get quickSubtitleToggleToastDescription => 'Субтитрлерді жылдам қосқанда немесе өшіргенде қысқа хабарландыру көрсету.';
+  String get quickSubtitleToggleToastDescription =>
+      'Субтитрлерді жылдам қосқанда немесе өшіргенде қысқа хабарландыру көрсету.';
 
   @override
   String get playerSubtitlesOff => 'Субтитрлер: өшірулі';
@@ -13265,19 +14144,24 @@ class AppLocalizationsKk extends AppLocalizations {
   String get webDiagnosticsTitle => 'BooPlayer веб-диагностикасы';
 
   @override
-  String get webDiagnosticsIntro => 'Браузердің қосылым мәселелерін (CORS, аралас мазмұн және табу параметрлері) диагностикалау үшін осы бетті пайдаланыңыз.';
+  String get webDiagnosticsIntro =>
+      'Браузердің қосылым мәселелерін (CORS, аралас мазмұн және табу параметрлері) диагностикалау үшін осы бетті пайдаланыңыз.';
 
   @override
-  String get webDiagnosticsDetectedMixedContentFailure => 'Аралас мазмұн қатесі анықталды';
+  String get webDiagnosticsDetectedMixedContentFailure =>
+      'Аралас мазмұн қатесі анықталды';
 
   @override
-  String get webDiagnosticsDetectedCorsPreflightFailure => 'CORS/Preflight қатесі анықталды';
+  String get webDiagnosticsDetectedCorsPreflightFailure =>
+      'CORS/Preflight қатесі анықталды';
 
   @override
-  String get webDiagnosticsMixedContentFailureBody => 'BooPlayer HTTPS бетінің HTTP сервер URL-іне қоңырау шалу әрекетін анықтады. Браузерлер бұл сұранысты серверіңізге жетпей тұрып бұғаттайды.';
+  String get webDiagnosticsMixedContentFailureBody =>
+      'BooPlayer HTTPS бетінің HTTP сервер URL-іне қоңырау шалу әрекетін анықтады. Браузерлер бұл сұранысты серверіңізге жетпей тұрып бұғаттайды.';
 
   @override
-  String get webDiagnosticsCorsFailureBody => 'BooPlayer браузер деңгейіндегі сұраныс қатесін анықтады, ол әдетте медиасервердегі CORS немесе preflight тақырыптарының болмауынан туындайды.';
+  String get webDiagnosticsCorsFailureBody =>
+      'BooPlayer браузер деңгейіндегі сұраныс қатесін анықтады, ол әдетте медиасервердегі CORS немесе preflight тақырыптарының болмауынан туындайды.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -13290,7 +14174,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get webDiagnosticsCurrentRuntimeContext => 'Ағымдағы орындалу контексті';
+  String get webDiagnosticsCurrentRuntimeContext =>
+      'Ағымдағы орындалу контексті';
 
   @override
   String get webDiagnosticsOrigin => 'Бастапқы көзі';
@@ -13320,37 +14205,46 @@ class AppLocalizationsKk extends AppLocalizations {
   String get webDiagnosticsMixedContent => 'Аралас мазмұн';
 
   @override
-  String get webDiagnosticsMixedContentDetected => 'Бұл бет HTTPS арқылы жүктелген, бірақ бір немесе бірнеше конфигурацияланған URL — HTTP. Браузерлер HTTPS беттеріне HTTP API-ге қоңырау шалуды бұғаттайды.';
+  String get webDiagnosticsMixedContentDetected =>
+      'Бұл бет HTTPS арқылы жүктелген, бірақ бір немесе бірнеше конфигурацияланған URL — HTTP. Браузерлер HTTPS беттеріне HTTP API-ге қоңырау шалуды бұғаттайды.';
 
   @override
-  String get webDiagnosticsMixedContentFix => 'Түзету: медиасерверіңізді немесе прокси нүктеңізді HTTPS арқылы ұсыныңыз, немесе BooPlayer-ді HTTP арқылы тек сенімді жергілікті желілерде жүктеңіз.';
+  String get webDiagnosticsMixedContentFix =>
+      'Түзету: медиасерверіңізді немесе прокси нүктеңізді HTTPS арқылы ұсыныңыз, немесе BooPlayer-ді HTTP арқылы тек сенімді жергілікті желілерде жүктеңіз.';
 
   @override
-  String get webDiagnosticsNoMixedContentDetected => 'Ағымдағы орындалу параметрлерінен айқын аралас мазмұн конфигурациясы анықталмады.';
+  String get webDiagnosticsNoMixedContentDetected =>
+      'Ағымдағы орындалу параметрлерінен айқын аралас мазмұн конфигурациясы анықталмады.';
 
   @override
   String get webDiagnosticsCorsChecklist => 'CORS тексеру тізімі';
 
   @override
-  String get webDiagnosticsCorsChecklistItem1 => '• Браузердің бастапқы көзіне Access-Control-Allow-Origin ішінде рұқсат етіңіз.';
+  String get webDiagnosticsCorsChecklistItem1 =>
+      '• Браузердің бастапқы көзіне Access-Control-Allow-Origin ішінде рұқсат етіңіз.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem2 => '• Access-Control-Allow-Headers ішіне Authorization, X-Emby-Authorization және X-Emby-Token қосыңыз.';
+  String get webDiagnosticsCorsChecklistItem2 =>
+      '• Access-Control-Allow-Headers ішіне Authorization, X-Emby-Authorization және X-Emby-Token қосыңыз.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem3 => '• Ағын мен айналдыру әрекеті үшін Content-Range және Accept-Ranges ашыңыз.';
+  String get webDiagnosticsCorsChecklistItem3 =>
+      '• Ағын мен айналдыру әрекеті үшін Content-Range және Accept-Ranges ашыңыз.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem4 => '• OPTIONS preflight сұраныстарына 204 қайтарыңыз.';
+  String get webDiagnosticsCorsChecklistItem4 =>
+      '• OPTIONS preflight сұраныстарына 204 қайтарыңыз.';
 
   @override
-  String get webDiagnosticsHeaderSnippetTitle => 'Тақырып үзіндісінің мысалы (nginx стилінде)';
+  String get webDiagnosticsHeaderSnippetTitle =>
+      'Тақырып үзіндісінің мысалы (nginx стилінде)';
 
   @override
   String get note => 'Ескертпе';
 
   @override
-  String get webDiagnosticsNonWebNote => 'Бұл диагностика бағыты веб-құрастырылымдарға арналған. Мұны басқа платформада көріп тұрсаңыз, бұл тексерулер қолданылмауы мүмкін.';
+  String get webDiagnosticsNonWebNote =>
+      'Бұл диагностика бағыты веб-құрастырылымдарға арналған. Мұны басқа платформада көріп тұрсаңыз, бұл тексерулер қолданылмауы мүмкін.';
 
   @override
   String get backToServerSelect => 'Сервер таңдауға оралу';
@@ -13359,10 +14253,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get signOutAllUsers => 'Барлық пайдаланушыны шығару';
 
   @override
-  String get voiceSearchPermissionPermanentlyDenied => 'Микрофон рұқсаты біржола қабылданбады. Оны жүйе параметрлерінде қосыңыз.';
+  String get voiceSearchPermissionPermanentlyDenied =>
+      'Микрофон рұқсаты біржола қабылданбады. Оны жүйе параметрлерінде қосыңыз.';
 
   @override
-  String get voiceSearchPermissionRequired => 'Дауыстық іздеу үшін микрофон рұқсаты қажет.';
+  String get voiceSearchPermissionRequired =>
+      'Дауыстық іздеу үшін микрофон рұқсаты қажет.';
 
   @override
   String get voiceSearchNoMatch => 'Түсінбедім. Қайталап көріңіз.';
@@ -13377,22 +14273,26 @@ class AppLocalizationsKk extends AppLocalizations {
   String get voiceSearchNeedsInternet => 'Дауыстық іздеу үшін интернет қажет.';
 
   @override
-  String get voiceSearchServiceBusy => 'Дауыстық қызмет бос емес. Қайталап көріңіз.';
+  String get voiceSearchServiceBusy =>
+      'Дауыстық қызмет бос емес. Қайталап көріңіз.';
 
   @override
-  String get microphonePermissionPermanentlyDenied => 'Микрофон рұқсаты біржола қабылданбады.';
+  String get microphonePermissionPermanentlyDenied =>
+      'Микрофон рұқсаты біржола қабылданбады.';
 
   @override
   String get microphonePermissionDenied => 'Микрофон рұқсаты қабылданбады.';
 
   @override
-  String get speechRecognitionUnavailable => 'Сөйлеуді тану бұл құрылғыда қолжетімсіз.';
+  String get speechRecognitionUnavailable =>
+      'Сөйлеуді тану бұл құрылғыда қолжетімсіз.';
 
   @override
   String get openIosRoutePicker => 'iOS бағыт таңдағышын ашу';
 
   @override
-  String get airPlayRoutePickerUnavailable => 'AirPlay бағыт таңдағышы бұл құрылғыда қолжетімсіз.';
+  String get airPlayRoutePickerUnavailable =>
+      'AirPlay бағыт таңдағышы бұл құрылғыда қолжетімсіз.';
 
   @override
   String get videos => 'Бейнелер';
@@ -13458,13 +14358,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get watchPartyInviteCopied => 'Шақыру сілтемесі көшірілді';
 
   @override
-  String get watchPartyLetEveryoneVote => 'Фильмдерге барлығының дауыс беруіне рұқсат ету';
+  String get watchPartyLetEveryoneVote =>
+      'Фильмдерге барлығының дауыс беруіне рұқсат ету';
 
   @override
-  String get watchPartyVoteHelp => 'Барлығы дауыс беруі үшін фильмдер қосып, кейін қалағаныңызды ойнатыңыз. Сериал бөлімдерін бұрынғыдай өзіңіз таңдайсыз.';
+  String get watchPartyVoteHelp =>
+      'Барлығы дауыс беруі үшін фильмдер қосып, кейін қалағаныңызды ойнатыңыз. Сериал бөлімдерін бұрынғыдай өзіңіз таңдайсыз.';
 
   @override
-  String get watchPartyGuestVoteHelp => 'Қарағыңыз келетін туындыға дауыс беріңіз. Ұйымдастырушы біреуін ойнатады.';
+  String get watchPartyGuestVoteHelp =>
+      'Қарағыңыз келетін туындыға дауыс беріңіз. Ұйымдастырушы біреуін ойнатады.';
 
   @override
   String get watchPartySearchMovies => 'Фильмдерді іздеу';
@@ -13490,7 +14393,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get watchParty => 'Бірге қарау';
 
   @override
-  String get watchPartyUnavailable => 'Бұл серверде «Бірге қарау» мүмкіндігі жоқ.';
+  String get watchPartyUnavailable =>
+      'Бұл серверде «Бірге қарау» мүмкіндігі жоқ.';
 
   @override
   String get watchPartyRoomCode => 'Бөлме коды';
@@ -13499,13 +14403,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get watchPartyStart => 'Бірге қарауды бастау';
 
   @override
-  String get watchPartyPickTitle => 'Барлығы бірге қарайтын туындыны белгілеу үшін оны ашып, «Топпен қарау» тармағын таңдаңыз.';
+  String get watchPartyPickTitle =>
+      'Барлығы бірге қарайтын туындыны белгілеу үшін оны ашып, «Топпен қарау» тармағын таңдаңыз.';
 
   @override
   String get watchPartyWaitingForHost => 'Ұйымдастырушының таңдауын күтуде.';
 
   @override
-  String get watchPartyShareCode => 'Басқалар «Бірге қарау» экранынан осы код арқылы қосылады.';
+  String get watchPartyShareCode =>
+      'Басқалар «Бірге қарау» экранынан осы код арқылы қосылады.';
 
   @override
   String get watchPartyReconnecting => 'Қайта қосылуда...';
@@ -13530,10 +14436,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get watchPartyResumeEarliest => 'Осындағы қатысушылардың жеткен ең алғашқы тұсы.';
+  String get watchPartyResumeEarliest =>
+      'Осындағы қатысушылардың жеткен ең алғашқы тұсы.';
 
   @override
-  String get watchPartyResumeYours => 'Тоқтаған жеріңізден. Барлығы осы жерден бастайды.';
+  String get watchPartyResumeYours =>
+      'Тоқтаған жеріңізден. Барлығы осы жерден бастайды.';
 
   @override
   String watchPartyResumeNotStarted(int count) {
@@ -13573,13 +14481,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get watchPartyStartWith => 'Бірге қарау түрі';
 
   @override
-  String get watchPartyServiceMoonbaseHint => 'Чат, реакциялар және дауыс беру. Moonbase негізінде жұмыс істейді.';
+  String get watchPartyServiceMoonbaseHint =>
+      'Чат, реакциялар және дауыс беру. Moonbase негізінде жұмыс істейді.';
 
   @override
-  String get watchPartyServiceSyncPlayHint => 'Jellyfin ұсынған шешім. Басқа Jellyfin қолданбаларындағы достар қосыла алады.';
+  String get watchPartyServiceSyncPlayHint =>
+      'Jellyfin ұсынған шешім. Басқа Jellyfin қолданбаларындағы достар қосыла алады.';
 
   @override
-  String get watchPartyServiceNote => 'Бөлменің екі түріне де қосыла аласыз. Бұл тек өзіңіз бастайтын түрді таңдайды.';
+  String get watchPartyServiceNote =>
+      'Бөлменің екі түріне де қосыла аласыз. Бұл тек өзіңіз бастайтын түрді таңдайды.';
 
   @override
   String get watchPartyDuringParty => 'Бірлескен қарау кезінде';
@@ -13588,13 +14499,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get watchPartyChatOverlay => 'Бейне үстінде чатты көрсету';
 
   @override
-  String get watchPartyChatOverlaySubtitle => 'Жаңа хабарламалар бірнеше секунд көрсетіледі';
+  String get watchPartyChatOverlaySubtitle =>
+      'Жаңа хабарламалар бірнеше секунд көрсетіледі';
 
   @override
   String get watchPartyAlerts => 'Бірлесіп қарау хабарландырулары';
 
   @override
-  String get watchPartyAlertsSubtitle => 'Осы серверде біреу бірлескен қарау бастағанда хабарлау';
+  String get watchPartyAlertsSubtitle =>
+      'Осы серверде біреу бірлескен қарау бастағанда хабарлау';
 
   @override
   String get watchPartyJoinWithCode => 'Код арқылы қосылу';
@@ -13608,13 +14521,16 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get watchPartyRoomsHint => 'Қосылу үшін осы туындыға қолжетімділігіңіз болуы керек. Соңғы адам шыққанда бөлме жабылады.';
+  String get watchPartyRoomsHint =>
+      'Қосылу үшін осы туындыға қолжетімділігіңіз болуы керек. Соңғы адам шыққанда бөлме жабылады.';
 
   @override
-  String get watchPartyRoomsEmpty => 'Қосылуға болатын бірлескен қарау бөлмелері осында көрсетіледі. Біреуден код алдыңыз ба? «Код арқылы қосылу» тармағын таңдаңыз.';
+  String get watchPartyRoomsEmpty =>
+      'Қосылуға болатын бірлескен қарау бөлмелері осында көрсетіледі. Біреуден код алдыңыз ба? «Код арқылы қосылу» тармағын таңдаңыз.';
 
   @override
-  String get watchPartyPasteHint => 'Мұнда шақыру сілтемесін қоюға да болады. Телефонда сілтеме BooPlayer қолданбасын бірден бірлескен қарау бөлмесіне ашады.';
+  String get watchPartyPasteHint =>
+      'Мұнда шақыру сілтемесін қоюға да болады. Телефонда сілтеме BooPlayer қолданбасын бірден бірлескен қарау бөлмесіне ашады.';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -13639,16 +14555,20 @@ class AppLocalizationsKk extends AppLocalizations {
   String get watchPartyVotingNow => 'Қаралатын туындыға дауыс беру';
 
   @override
-  String get watchPartyNeedsMoonbase => '«Бірге қарау» үшін бұл серверде Moonbase қажет';
+  String get watchPartyNeedsMoonbase =>
+      '«Бірге қарау» үшін бұл серверде Moonbase қажет';
 
   @override
-  String get watchPartyNeedsMoonbaseHint => 'Сервер әкімшісінен Moonbase плагинін орнатуды сұраңыз. Jellyfin серверінде SyncPlay онсыз да жұмыс істей береді.';
+  String get watchPartyNeedsMoonbaseHint =>
+      'Сервер әкімшісінен Moonbase плагинін орнатуды сұраңыз. Jellyfin серверінде SyncPlay онсыз да жұмыс істей береді.';
 
   @override
-  String get watchPartyWrongPin => 'Бұл PIN код сәйкес келмеді. Қайта әрекет етіңіз.';
+  String get watchPartyWrongPin =>
+      'Бұл PIN код сәйкес келмеді. Қайта әрекет етіңіз.';
 
   @override
-  String get watchPartyTooManyTries => 'Тым көп әрекет жасалды. Бір минут күтіңіз.';
+  String get watchPartyTooManyTries =>
+      'Тым көп әрекет жасалды. Бір минут күтіңіз.';
 
   @override
   String get watchPartyFull => 'Бұл бірге қарау бөлмесі толы.';
@@ -13657,25 +14577,30 @@ class AppLocalizationsKk extends AppLocalizations {
   String get watchPartyNoSuchCode => 'Мұндай коды бар бөлме жоқ.';
 
   @override
-  String get watchPartyNoAccess => 'Олар қарап отырған мазмұнға қолжетімділігіңіз жоқ.';
+  String get watchPartyNoAccess =>
+      'Олар қарап отырған мазмұнға қолжетімділігіңіз жоқ.';
 
   @override
-  String get watchPartyRemoved => 'Ұйымдастырушы сізді бірге қараудан шығарып жіберді.';
+  String get watchPartyRemoved =>
+      'Ұйымдастырушы сізді бірге қараудан шығарып жіберді.';
 
   @override
   String get watchPartyYours => 'Бірге қарау бөлмеңіз';
 
   @override
-  String get watchPartyInviteHint => 'Кез келген чатқа қойыңыз. Ол осы серверде «BooPlayer ішінде ашу» түймесі бар бетті ашады.';
+  String get watchPartyInviteHint =>
+      'Кез келген чатқа қойыңыз. Ол осы серверде «BooPlayer ішінде ашу» түймесі бар бетті ашады.';
 
   @override
   String get watchPartySendInvite => 'Шақыруды жіберу';
 
   @override
-  String get watchPartyScanInvite => 'Шақыру сілтемесін алу үшін телефонмен сканерлеп, сол жерден жіберіңіз. Немесе жай ғана кодпен бөлісіңіз.';
+  String get watchPartyScanInvite =>
+      'Шақыру сілтемесін алу үшін телефонмен сканерлеп, сол жерден жіберіңіз. Немесе жай ғана кодпен бөлісіңіз.';
 
   @override
-  String get watchPartyStartsTogether => 'Ойнату барлық қатысушының ойнатқышын ең көбі 10 секунд күтеді, содан кейін 3, 2, 1 деп кері санайды.';
+  String get watchPartyStartsTogether =>
+      'Ойнату барлық қатысушының ойнатқышын ең көбі 10 секунд күтеді, содан кейін 3, 2, 1 деп кері санайды.';
 
   @override
   String get watchPartyStatusInSync => 'Синхрондалған';
@@ -13761,16 +14686,20 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get watchPartyToastEveryoneControls => 'Енді барлығы ойнатуды басқара алады';
+  String get watchPartyToastEveryoneControls =>
+      'Енді барлығы ойнатуды басқара алады';
 
   @override
-  String get watchPartyToastHostControls => 'Енді ойнатуды тек ұйымдастырушы басқарады';
+  String get watchPartyToastHostControls =>
+      'Енді ойнатуды тек ұйымдастырушы басқарады';
 
   @override
-  String get watchPartyOnlyHostControls => 'Ойнатуды тек ұйымдастырушы басқара алады.';
+  String get watchPartyOnlyHostControls =>
+      'Ойнатуды тек ұйымдастырушы басқара алады.';
 
   @override
-  String get watchPartyToastReconnecting => 'Бірлесіп қарау бөлмесіне қайта қосылуда...';
+  String get watchPartyToastReconnecting =>
+      'Бірлесіп қарау бөлмесіне қайта қосылуда...';
 
   @override
   String get watchPartyToastReconnected => 'Бөлмеге қайта қосылдыңыз';
@@ -13832,7 +14761,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get watchPartyEveryoneControls => 'Барлығы ойнатуды басқара алады';
 
   @override
-  String get watchPartyEveryoneControlsHint => 'Кез келгені ойната, кідірте және өткізіп жібере алады';
+  String get watchPartyEveryoneControlsHint =>
+      'Кез келгені ойната, кідірте және өткізіп жібере алады';
 
   @override
   String get watchPartyRoomPin => 'Бөлме PIN коды';
@@ -13868,7 +14798,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get watchPartyFirstOnHome => 'Ол «Басты бет» экранындағы «Бірлесіп қарау» қатарында бірінші тұр';
+  String get watchPartyFirstOnHome =>
+      'Ол «Басты бет» экранындағы «Бірлесіп қарау» қатарында бірінші тұр';
 
   @override
   String watchPartyAddServerQuestion(String address) {
@@ -13885,7 +14816,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementBadges => 'Жетістік төсбелгілері';
 
   @override
-  String get achievementBadgesSubtitle => 'Қарағаныңыз үшін берілетін төсбелгілер, дәрежелер және тапсырмалар';
+  String get achievementBadgesSubtitle =>
+      'Қарағаныңыз үшін берілетін төсбелгілер, дәрежелер және тапсырмалар';
 
   @override
   String get achievementsBadges => 'Төсбелгілер';
@@ -13899,7 +14831,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementsUnlockToasts => 'Төсбелгі ашылғанда хабарлау';
 
   @override
-  String get achievementsUnlockToastsSubtitle => 'Төсбелгі ашқанда хабарландыру көрсету';
+  String get achievementsUnlockToastsSubtitle =>
+      'Төсбелгі ашқанда хабарландыру көрсету';
 
   @override
   String get achievementsUnlockedNotification => 'Жетістік ашылды';
@@ -13932,7 +14865,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementsLeaderboard => 'Көшбасшылар тақтасы';
 
   @override
-  String get achievementsLeaderboardSubtitle => 'Осы сервердегі басқа пайдаланушылармен салыстырғандағы нәтижеңіз';
+  String get achievementsLeaderboardSubtitle =>
+      'Осы сервердегі басқа пайдаланушылармен салыстырғандағы нәтижеңіз';
 
   @override
   String get achievementsRecap => 'Қысқаша мазмұн';
@@ -14020,25 +14954,31 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementsRerollOffer => 'Бұл жиынтықты басқасына ауыстыру';
 
   @override
-  String get achievementsRerollSpentDaily => 'Бүгін пайдаланылды, UTC бойынша түн ортасында жаңарады';
+  String get achievementsRerollSpentDaily =>
+      'Бүгін пайдаланылды, UTC бойынша түн ортасында жаңарады';
 
   @override
-  String get achievementsRerollSpentWeekly => 'Осы аптада пайдаланылды, UTC бойынша дүйсенбіде жаңарады';
+  String get achievementsRerollSpentWeekly =>
+      'Осы аптада пайдаланылды, UTC бойынша дүйсенбіде жаңарады';
 
   @override
-  String get achievementsRerollConfirm => 'Бұл тапсырмаларды ауыстыру керек пе?';
+  String get achievementsRerollConfirm =>
+      'Бұл тапсырмаларды ауыстыру керек пе?';
 
   @override
-  String get achievementsRerollConfirmBody => 'Сізге күніне бір рет және аптасына бір рет ауыстыру мүмкіндігі беріледі, бұл әрекет соны жұмсайды.';
+  String get achievementsRerollConfirmBody =>
+      'Сізге күніне бір рет және аптасына бір рет ауыстыру мүмкіндігі беріледі, бұл әрекет соны жұмсайды.';
 
   @override
-  String get achievementsRerollFailed => 'Бұл тапсырмаларды ауыстыру мүмкін болмады.';
+  String get achievementsRerollFailed =>
+      'Бұл тапсырмаларды ауыстыру мүмкін болмады.';
 
   @override
   String get achievementsSuggested => 'Қарауға ұсынылатын элементтер';
 
   @override
-  String get achievementsNoSuggestions => 'Бұл төсбелгі үшін ұсынатын ештеңе жоқ.';
+  String get achievementsNoSuggestions =>
+      'Бұл төсбелгі үшін ұсынатын ештеңе жоқ.';
 
   @override
   String get achievementsProgressLabel => 'Прогресс';
@@ -14047,13 +14987,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementsLoadout => 'Жабдықтар';
 
   @override
-  String get achievementsLoadoutSubtitle => 'Жұмсалатын ұпай және сіздегі күшейткіштер';
+  String get achievementsLoadoutSubtitle =>
+      'Жұмсалатын ұпай және сіздегі күшейткіштер';
 
   @override
   String get achievementsAppearance => 'Сыртқы түрі';
 
   @override
-  String get achievementsAppearanceSubtitle => 'Профильдегі аватарыңыз бен атағыңыз';
+  String get achievementsAppearanceSubtitle =>
+      'Профильдегі аватарыңыз бен атағыңыз';
 
   @override
   String get achievementsAvatars => 'Аватарлар';
@@ -14073,10 +15015,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get achievementsAppearanceEmpty => 'Бұл серверде қолдануға болатын аватарлар мен атақтар жоқ.';
+  String get achievementsAppearanceEmpty =>
+      'Бұл серверде қолдануға болатын аватарлар мен атақтар жоқ.';
 
   @override
-  String get achievementsAppearanceFailed => 'Профиль көрінісін өзгерту мүмкін болмады.';
+  String get achievementsAppearanceFailed =>
+      'Профиль көрінісін өзгерту мүмкін болмады.';
 
   @override
   String get achievementsPowerUps => 'Күшейткіштер';
@@ -14085,7 +15029,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementsStats => 'Статистика';
 
   @override
-  String get achievementsStatsSubtitle => 'Рекордтарыңыз бен сервердің жай-күйі';
+  String get achievementsStatsSubtitle =>
+      'Рекордтарыңыз бен сервердің жай-күйі';
 
   @override
   String get achievementsStatsWatched => 'Қаралған';
@@ -14184,7 +15129,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementsActivity => 'Белсенділік';
 
   @override
-  String get achievementsActivitySubtitle => 'Серверде соңғы уақытта ашылғандар';
+  String get achievementsActivitySubtitle =>
+      'Серверде соңғы уақытта ашылғандар';
 
   @override
   String achievementsActivityUnlocked(String user, String badge) {
@@ -14195,7 +15141,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementsShop => 'Дүкен';
 
   @override
-  String get achievementsShopSubtitle => 'Ұпайыңызды қосымша күшейткіштерге жұмсаңыз';
+  String get achievementsShopSubtitle =>
+      'Ұпайыңызды қосымша күшейткіштерге жұмсаңыз';
 
   @override
   String achievementsShopPack(String name, int count) {
@@ -14209,7 +15156,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementsBuyConfirm => 'Осыны сатып аласыз ба?';
 
   @override
-  String get achievementsBuyConfirmBody => 'Ол тікелей ұпай қорыңыздан шегеріледі.';
+  String get achievementsBuyConfirmBody =>
+      'Ол тікелей ұпай қорыңыздан шегеріледі.';
 
   @override
   String get achievementsBuyFailed => 'Сатып алу мүмкін болмады.';
@@ -14221,19 +15169,22 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementsBoost => 'XP күшейткіші';
 
   @override
-  String get achievementsBoostBody => 'Ұпайды бір сағатқа екі еселейді. Қайта қолданғанда уақыт жаңадан басталады.';
+  String get achievementsBoostBody =>
+      'Ұпайды бір сағатқа екі еселейді. Қайта қолданғанда уақыт жаңадан басталады.';
 
   @override
   String get achievementsDoubleCredit => 'Екі есе есептеу';
 
   @override
-  String get achievementsDoubleCreditBody => 'Келесі аяқтағаныңыз төсбелгілер үшін екі есе есептеледі.';
+  String get achievementsDoubleCreditBody =>
+      'Келесі аяқтағаныңыз төсбелгілер үшін екі есе есептеледі.';
 
   @override
   String get achievementsStreakFreeze => 'Үздіксіз тізбекті қатыру';
 
   @override
-  String get achievementsStreakFreezeBody => 'Өткізіп алған бір күнді өтейді. Қорда тек біреуін сақтауға болады.';
+  String get achievementsStreakFreezeBody =>
+      'Өткізіп алған бір күнді өтейді. Қорда тек біреуін сақтауға болады.';
 
   @override
   String achievementsPowerUpHeld(int count) {
@@ -14257,7 +15208,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementsUsePowerUpBody => 'Растаған бойда бірден жұмсалады.';
 
   @override
-  String get achievementsPowerUpFailed => 'Бұл күшейткішті қолдану мүмкін болмады.';
+  String get achievementsPowerUpFailed =>
+      'Бұл күшейткішті қолдану мүмкін болмады.';
 
   @override
   String get achievementsHours => 'Сағат';
@@ -14291,19 +15243,22 @@ class AppLocalizationsKk extends AppLocalizations {
   String get achievementsTopActors => 'Үздік актерлер';
 
   @override
-  String get achievementsLoadFailed => 'Жетістіктеріңізді жүктеу мүмкін болмады.';
+  String get achievementsLoadFailed =>
+      'Жетістіктеріңізді жүктеу мүмкін болмады.';
 
   @override
   String get friends => 'Достар';
 
   @override
-  String get friendsSubtitle => 'Кімнің желіде екенін көріп, осы сервердегі адамдармен сөйлесіңіз';
+  String get friendsSubtitle =>
+      'Кімнің желіде екенін көріп, осы сервердегі адамдармен сөйлесіңіз';
 
   @override
   String get friendsShowButton => 'Достар батырмасын көрсету';
 
   @override
-  String get friendsShowButtonSubtitle => 'Achievement Badges плагиніндегі достар мен чат';
+  String get friendsShowButtonSubtitle =>
+      'Achievement Badges плагиніндегі достар мен чат';
 
   @override
   String get friendsMessages => 'Хабарламалар';
@@ -14354,7 +15309,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get friendsOffline => 'Желіде жоқ';
 
   @override
-  String get friendsNone => 'Әзірге достар жоқ. Оларды осы жерде көру үшін бұл серверден адамдар қосыңыз.';
+  String get friendsNone =>
+      'Әзірге достар жоқ. Оларды осы жерде көру үшін бұл серверден адамдар қосыңыз.';
 
   @override
   String friendsWatching(String title) {
@@ -14372,10 +15328,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get friendsLoadFailed => 'Жүктеу мүмкін болмады. Байланысты тексеріп, қайта әрекет етіңіз.';
+  String get friendsLoadFailed =>
+      'Жүктеу мүмкін болмады. Байланысты тексеріп, қайта әрекет етіңіз.';
 
   @override
-  String get friendsActionFailed => 'Әрекет орындалмады. Сәлден кейін қайта әрекет етіңіз.';
+  String get friendsActionFailed =>
+      'Әрекет орындалмады. Сәлден кейін қайта әрекет етіңіз.';
 
   @override
   String get friendsIncoming => 'Сіздің жауабыңызды күтуде';
@@ -14463,31 +15421,36 @@ class AppLocalizationsKk extends AppLocalizations {
   String get friendsAppearOffline => 'Офлайн болып көріну';
 
   @override
-  String get friendsAppearOfflineSubtitle => 'Достарыңызға әрдайым желіде емес болып көрінесіз';
+  String get friendsAppearOfflineSubtitle =>
+      'Достарыңызға әрдайым желіде емес болып көрінесіз';
 
   @override
   String get friendsHideNowPlaying => 'Қарап жатқанымды жасыру';
 
   @override
-  String get friendsHideNowPlayingSubtitle => 'Достарыңыз желіде екеніңізді көреді, бірақ не ойнатылып жатқанын көрмейді';
+  String get friendsHideNowPlayingSubtitle =>
+      'Достарыңыз желіде екеніңізді көреді, бірақ не ойнатылып жатқанын көрмейді';
 
   @override
   String get friendsHideLastWatched => 'Соңғы қарағанымды жасыру';
 
   @override
-  String get friendsHideLastWatchedSubtitle => 'Желіде емес кезіңізде достарыңыз соңғы қарағаныңызды көрмейді';
+  String get friendsHideLastWatchedSubtitle =>
+      'Желіде емес кезіңізде достарыңыз соңғы қарағаныңызды көрмейді';
 
   @override
   String get friendsMessageNotifications => 'Хабарлама ескертулері';
 
   @override
-  String get friendsMessageNotificationsSubtitle => 'Досыңыз хабарлама жібергенде баннер көрсету';
+  String get friendsMessageNotificationsSubtitle =>
+      'Досыңыз хабарлама жібергенде баннер көрсету';
 
   @override
   String get friendsMuteDuringPlayback => 'Ойнату кезінде хабарландыруды өшіру';
 
   @override
-  String get friendsMuteDuringPlaybackSubtitle => 'Бейне ойнап тұрғанда немесе ойын кезінде хабарлама баннерлері көрсетілмейді';
+  String get friendsMuteDuringPlaybackSubtitle =>
+      'Бейне ойнап тұрғанда немесе ойын кезінде хабарлама баннерлері көрсетілмейді';
 
   @override
   String get friendsSaveFailed => 'Баптауларыңызды сақтау мүмкін болмады.';
@@ -14558,7 +15521,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get chatClear => 'Чатты тазарту';
 
   @override
-  String get chatClearBody => 'Осы чаттағы барлық хабарламаны барлық қатысушылар үшін жою керек пе?';
+  String get chatClearBody =>
+      'Осы чаттағы барлық хабарламаны барлық қатысушылар үшін жою керек пе?';
 
   @override
   String get chatGroupInfo => 'Топ ақпараты';
@@ -14602,7 +15566,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get chatLeave => 'Топтан шығу';
 
   @override
-  String get chatLeaveBody => 'Осы топтан шығасыз ба? Қайта қосылу үшін біреу сізді қайтадан қосуы керек болады.';
+  String get chatLeaveBody =>
+      'Осы топтан шығасыз ба? Қайта қосылу үшін біреу сізді қайтадан қосуы керек болады.';
 
   @override
   String get chatCreate => 'Топ құру';
@@ -14619,16 +15584,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get chatImageTooLarge => 'Бұл суреттің көлемі 8 МБ-тан асады.';
 
   @override
-  String get chatImageUnsupported => 'Тек PNG, JPEG, GIF және WebP суреттерін жіберуге болады.';
+  String get chatImageUnsupported =>
+      'Тек PNG, JPEG, GIF және WebP суреттерін жіберуге болады.';
 
   @override
-  String get embeddedBrowserNotAvailable => 'Кірістірілген браузер бұл платформада қолжетімсіз.';
+  String get embeddedBrowserNotAvailable =>
+      'Кірістірілген браузер бұл платформада қолжетімсіз.';
 
   @override
   String get adminRestartServerConfirmation => 'Сервер қайта іске қосылсын ба?';
 
   @override
-  String get adminShutdownServerConfirmation => 'Сервер өшірілсін бе? Оны қолмен қайта іске қосу қажет болады.';
+  String get adminShutdownServerConfirmation =>
+      'Сервер өшірілсін бе? Оны қолмен қайта іске қосу қажет болады.';
 
   @override
   String get internal => 'Ішкі';
@@ -14649,7 +15617,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminNoDevicesFound => 'Құрылғылар табылмады';
 
   @override
-  String get adminNoDevicesMatchCurrentFilters => 'Ағымдағы сүзгілерге сәйкес құрылғы жоқ';
+  String get adminNoDevicesMatchCurrentFilters =>
+      'Ағымдағы сүзгілерге сәйкес құрылғы жоқ';
 
   @override
   String get remoteAccess => 'Қашықтан қатынау';
@@ -14658,10 +15627,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get localOnly => 'Тек жергілікті';
 
   @override
-  String get adminMediaAnalyticsLoadFailed => 'Медиа аналитикасын жүктеу мүмкін болмады';
+  String get adminMediaAnalyticsLoadFailed =>
+      'Медиа аналитикасын жүктеу мүмкін болмады';
 
   @override
-  String get analyticsCombinedAcrossLibraries => 'Барлық медиакітапхана бойынша біріктірілген аналитика.';
+  String get analyticsCombinedAcrossLibraries =>
+      'Барлық медиакітапхана бойынша біріктірілген аналитика.';
 
   @override
   String get analyticsTopArtists => 'Үздік орындаушылар';
@@ -14684,7 +15655,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get analyticsNoIndexedMediaTotals => 'Бұл таңдау үшін индекстелген медиа қосындылары әзірге қолжетімсіз.';
+  String get analyticsNoIndexedMediaTotals =>
+      'Бұл таңдау үшін индекстелген медиа қосындылары әзірге қолжетімсіз.';
 
   @override
   String get analyticsLibraryDetails => 'Кітапхана мәліметтері';
@@ -14734,7 +15706,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get adminServerPathWeb => 'Web';
 
   @override
-  String get adminNoServerPathsReturned => 'Бұл сервер сервер жолдарын қайтармады.';
+  String get adminNoServerPathsReturned =>
+      'Бұл сервер сервер жолдарын қайтармады.';
 
   @override
   String adminPercentUsed(int percent) {
@@ -14794,7 +15767,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get noReadableBookEndpointAvailable => 'Оқуға болатын кітап нүктесі қолжетімсіз';
+  String get noReadableBookEndpointAvailable =>
+      'Оқуға болатын кітап нүктесі қолжетімсіз';
 
   @override
   String unsupportedComicArchiveFormat(String extension) {
@@ -14802,22 +15776,27 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get cbrExtractionPluginUnavailable => 'CBR шығарып алу плагині бұл платформада қолжетімсіз.';
+  String get cbrExtractionPluginUnavailable =>
+      'CBR шығарып алу плагині бұл платформада қолжетімсіз.';
 
   @override
-  String get failedToExtractCbrArchive => '.cbr архивін шығарып алу мүмкін болмады.';
+  String get failedToExtractCbrArchive =>
+      '.cbr архивін шығарып алу мүмкін болмады.';
 
   @override
-  String get cb7ExtractionUnavailable => 'CB7 шығарып алу бұл платформада қолжетімсіз.';
+  String get cb7ExtractionUnavailable =>
+      'CB7 шығарып алу бұл платформада қолжетімсіз.';
 
   @override
-  String get cb7ExtractionPluginUnavailable => 'CB7 шығарып алу плагині бұл платформада қолжетімсіз.';
+  String get cb7ExtractionPluginUnavailable =>
+      'CB7 шығарып алу плагині бұл платформада қолжетімсіз.';
 
   @override
   String get autoHdrSwitching => 'Автоматты HDR ауыстыру';
 
   @override
-  String get autoHdrSwitchingDescription => 'HDR бейнесін ойнату үшін HDR-ды автоматты түрде қосу және шыққанда дисплей режимін қалпына келтіру.';
+  String get autoHdrSwitchingDescription =>
+      'HDR бейнесін ойнату үшін HDR-ды автоматты түрде қосу және шыққанда дисплей режимін қалпына келтіру.';
 
   @override
   String get whenFullscreen => 'Толық экран кезінде';
@@ -14832,7 +15811,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get clearAllArtworkButton => 'Барлық мұқаба тазалансын ба?';
 
   @override
-  String get clearAllArtworkWarning => 'Барлық жүктелген мұқабаны тазалағыңыз келе ме?';
+  String get clearAllArtworkWarning =>
+      'Барлық жүктелген мұқабаны тазалағыңыз келе ме?';
 
   @override
   String get confirmClear => 'Тазалауды растау';
@@ -14849,7 +15829,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get resolutionLabel => 'Ажыратымдылық: ';
 
   @override
-  String get onlyShowInterfaceLanguage => 'Мұқабаларды тек интерфейс тілінде көрсету';
+  String get onlyShowInterfaceLanguage =>
+      'Мұқабаларды тек интерфейс тілінде көрсету';
 
   @override
   String get confirmClearAll => 'Барлығын тазалауды растау';
@@ -15109,7 +16090,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get audiobookDelete => 'Жою';
 
   @override
-  String get subtitlePreferencesDescription => 'Субтитр режимдерін, әдепкі тілдерді, сыртқы түрін және көрсету параметрлерін өзгертіңіз.';
+  String get subtitlePreferencesDescription =>
+      'Субтитр режимдерін, әдепкі тілдерді, сыртқы түрін және көрсету параметрлерін өзгертіңіз.';
 
   @override
   String get subtitleRendering => 'Субтитрлерді көрсету';
@@ -15130,24 +16112,30 @@ class AppLocalizationsKk extends AppLocalizations {
   String get groupMultipleRoles => 'Бірнеше рөлді топтау';
 
   @override
-  String get libraryWriteAccessWarningTitle => 'Кітапханаға жазу рұқсаты туралы ескерту';
+  String get libraryWriteAccessWarningTitle =>
+      'Кітапханаға жазу рұқсаты туралы ескерту';
 
   @override
   String get libraryWriteAccessHowToFix => 'Мұны қалай түзетуге болады:';
 
   @override
-  String get libraryWriteAccessFixSteps => '1. Серверіңіздегі медиакітапхана қалталары үшін Jellyfin қызметінің пайдаланушысына (мыс. jellyfin немесе Docker PUID/PGID) жазу рұқсатын беріңіз.\n\n2. Немесе Jellyfin басқару тақтасы -> Кітапханалар бөліміне өтіп, осы кітапхананы өңдеп, мұқабаны Jellyfin ішкі дерекқорында сақтау үшін «Мұқабаларды медиақалталарға сақтау» параметрін өшіріңіз.';
+  String get libraryWriteAccessFixSteps =>
+      '1. Серверіңіздегі медиакітапхана қалталары үшін Jellyfin қызметінің пайдаланушысына (мыс. jellyfin немесе Docker PUID/PGID) жазу рұқсатын беріңіз.\n\n2. Немесе Jellyfin басқару тақтасы -> Кітапханалар бөліміне өтіп, осы кітапхананы өңдеп, мұқабаны Jellyfin ішкі дерекқорында сақтау үшін «Мұқабаларды медиақалталарға сақтау» параметрін өшіріңіз.';
 
   @override
   String get dismiss => 'Жабу';
 
   @override
-  String libraryWriteAccessProactiveBody(String libraryName, String failedPath) {
+  String libraryWriteAccessProactiveBody(
+    String libraryName,
+    String failedPath,
+  ) {
     return '«$libraryName» кітапханаңыз мұқабаларды тікелей медиақалталарға сақтауға конфигурацияланған («Мұқабаларды медиақалталарға сақтау» қосулы). Алайда Jellyfin жазу рұқсатын тексерді және осы каталогқа файлдар жазуға рұқсаты жоқ:\n\n$failedPath';
   }
 
   @override
-  String get libraryWriteAccessReactiveBody => 'Jellyfin мұқабаны жаңарта алмаған сияқты. Кітапханаңыз мұқабаларды тікелей медиақалталарға сақтауға конфигурацияланған («Мұқабаларды медиақалталарға сақтау» қосулы). Бұл қате әдетте Jellyfin сервер процесінің медиакаталогтарыңызға файлдар жазуға рұқсаты болмағанда орын алады.';
+  String get libraryWriteAccessReactiveBody =>
+      'Jellyfin мұқабаны жаңарта алмаған сияқты. Кітапханаңыз мұқабаларды тікелей медиақалталарға сақтауға конфигурацияланған («Мұқабаларды медиақалталарға сақтау» қосулы). Бұл қате әдетте Jellyfin сервер процесінің медиакаталогтарыңызға файлдар жазуға рұқсаты болмағанда орын алады.';
 
   @override
   String get replay => 'Қайта ойнату';
@@ -15185,7 +16173,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get forced => 'Мәжбүрлі';
 
   @override
-  String get transcodeContainerNotSupported => 'Контейнер пішімі ойнатқышта қолдау таппайды.';
+  String get transcodeContainerNotSupported =>
+      'Контейнер пішімі ойнатқышта қолдау таппайды.';
 
   @override
   String get transcodeVideoCodecNotSupported => 'Видеокодек қолдау таппайды.';
@@ -15194,37 +16183,48 @@ class AppLocalizationsKk extends AppLocalizations {
   String get transcodeAudioCodecNotSupported => 'Аудиокодек қолдау таппайды.';
 
   @override
-  String get transcodeSubtitleCodecNotSupported => 'Субтитр пішімі қолдау таппайды (қаттауды қажет етеді).';
+  String get transcodeSubtitleCodecNotSupported =>
+      'Субтитр пішімі қолдау таппайды (қаттауды қажет етеді).';
 
   @override
-  String get transcodeAudioProfileNotSupported => 'Аудиопрофиль қолдау таппайды.';
+  String get transcodeAudioProfileNotSupported =>
+      'Аудиопрофиль қолдау таппайды.';
 
   @override
-  String get transcodeVideoProfileNotSupported => 'Видеопрофиль қолдау таппайды.';
+  String get transcodeVideoProfileNotSupported =>
+      'Видеопрофиль қолдау таппайды.';
 
   @override
-  String get transcodeVideoLevelNotSupported => 'Бейне деңгейі қолдау таппайды.';
+  String get transcodeVideoLevelNotSupported =>
+      'Бейне деңгейі қолдау таппайды.';
 
   @override
-  String get transcodeVideoResolutionNotSupported => 'Бейне ажыратымдылығы бұл құрылғыда қолдау таппайды.';
+  String get transcodeVideoResolutionNotSupported =>
+      'Бейне ажыратымдылығы бұл құрылғыда қолдау таппайды.';
 
   @override
-  String get transcodeVideoBitDepthNotSupported => 'Бейне түс тереңдігі қолдау таппайды.';
+  String get transcodeVideoBitDepthNotSupported =>
+      'Бейне түс тереңдігі қолдау таппайды.';
 
   @override
-  String get transcodeVideoFramerateNotSupported => 'Бейне кадр жиілігі қолдау таппайды.';
+  String get transcodeVideoFramerateNotSupported =>
+      'Бейне кадр жиілігі қолдау таппайды.';
 
   @override
-  String get transcodeContainerBitrateExceedsLimit => 'Файл битрейті ойнатқыштың ағын шегінен асады.';
+  String get transcodeContainerBitrateExceedsLimit =>
+      'Файл битрейті ойнатқыштың ағын шегінен асады.';
 
   @override
-  String get transcodeVideoBitrateExceedsLimit => 'Бейне битрейті ағын шегінен асады.';
+  String get transcodeVideoBitrateExceedsLimit =>
+      'Бейне битрейті ағын шегінен асады.';
 
   @override
-  String get transcodeAudioBitrateExceedsLimit => 'Аудио битрейті ағын шегінен асады.';
+  String get transcodeAudioBitrateExceedsLimit =>
+      'Аудио битрейті ағын шегінен асады.';
 
   @override
-  String get transcodeAudioChannelsNotSupported => 'Аудиоарналар саны қолдау таппайды.';
+  String get transcodeAudioChannelsNotSupported =>
+      'Аудиоарналар саны қолдау таппайды.';
 
   @override
   String transcodeAudioCodecWithCodec(String codec) {
@@ -15242,19 +16242,24 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get transcodeAudioChannelsHint => 'Кеңес: «Аудио» баптауларында «Ең көп аудио арналары» немесе көпарналы дыбысты араластыру (downmixing) опциясын реттеңіз.';
+  String get transcodeAudioChannelsHint =>
+      'Кеңес: «Аудио» баптауларында «Ең көп аудио арналары» немесе көпарналы дыбысты араластыру (downmixing) опциясын реттеңіз.';
 
   @override
-  String get transcodeSubtitleBurnInAssDisabled => 'Тікелей ойнату өшірулі болғандықтан, ASS/SSA субтитрлері транскодтауды қажет етеді.';
+  String get transcodeSubtitleBurnInAssDisabled =>
+      'Тікелей ойнату өшірулі болғандықтан, ASS/SSA субтитрлері транскодтауды қажет етеді.';
 
   @override
-  String get transcodeSubtitleBurnInAssHint => 'Кеңес: транскодтаусыз тікелей ойнату үшін «Ойнату» баптауларында «ASS/SSA тікелей ойнату» опциясын қосыңыз.';
+  String get transcodeSubtitleBurnInAssHint =>
+      'Кеңес: транскодтаусыз тікелей ойнату үшін «Ойнату» баптауларында «ASS/SSA тікелей ойнату» опциясын қосыңыз.';
 
   @override
-  String get transcodeSubtitleBurnInPgsDisabled => 'Тікелей ойнату өшірулі болғандықтан, PGS субтитрлері транскодтауды қажет етеді.';
+  String get transcodeSubtitleBurnInPgsDisabled =>
+      'Тікелей ойнату өшірулі болғандықтан, PGS субтитрлері транскодтауды қажет етеді.';
 
   @override
-  String get transcodeSubtitleBurnInPgsHint => 'Кеңес: транскодтаусыз тікелей ойнату үшін «Ойнату» баптауларында «PGS тікелей ойнату» опциясын қосыңыз.';
+  String get transcodeSubtitleBurnInPgsHint =>
+      'Кеңес: транскодтаусыз тікелей ойнату үшін «Ойнату» баптауларында «PGS тікелей ойнату» опциясын қосыңыз.';
 
   @override
   String transcodeSubtitleNotSupportedWithCodec(String codec) {
@@ -15262,62 +16267,84 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String transcodeBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
+  String transcodeBitrateExceededWithValues(
+    String fileBitrate,
+    String maxBitrate,
+  ) {
     return 'Файл битрейті ($fileBitrate) бапталған ағын шегінен ($maxBitrate) асып тұр.';
   }
 
   @override
-  String transcodeServerBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
+  String transcodeServerBitrateExceededWithValues(
+    String fileBitrate,
+    String maxBitrate,
+  ) {
     return 'Файл битрейті ($fileBitrate) серверде орнатылған ағын шегінен ($maxBitrate) асады.';
   }
 
   @override
-  String get transcodeBitrateHint => 'Кеңес: тікелей ағынға рұқсат беру үшін «Ойнату» баптауларында «Ең жоғары ағын битрейті» мәнін арттырыңыз.';
+  String get transcodeBitrateHint =>
+      'Кеңес: тікелей ағынға рұқсат беру үшін «Ойнату» баптауларында «Ең жоғары ағын битрейті» мәнін арттырыңыз.';
 
   @override
-  String get transcodeResolutionHint => 'Кеңес: тікелей ағынға рұқсат беру үшін «Ойнату» баптауларында «Ең жоғары ажыратымдылық» мәнін арттырыңыз.';
+  String get transcodeResolutionHint =>
+      'Кеңес: тікелей ағынға рұқсат беру үшін «Ойнату» баптауларында «Ең жоғары ажыратымдылық» мәнін арттырыңыз.';
 
   @override
-  String get transcodeVideoRangeNotSupported => 'Бұл экран бейненің динамикалық диапазонын (мысалы, Dolby Vision / HDR) қолдамайды.';
+  String get transcodeVideoRangeNotSupported =>
+      'Бұл экран бейненің динамикалық диапазонын (мысалы, Dolby Vision / HDR) қолдамайды.';
 
   @override
-  String get transcodeDolbyVisionProfile7ElDisabled => 'Dolby Vision Profile 7 жақсарту қабатын тікелей ойнату өшірілген.';
+  String get transcodeDolbyVisionProfile7ElDisabled =>
+      'Dolby Vision Profile 7 жақсарту қабатын тікелей ойнату өшірілген.';
 
   @override
-  String get transcodeDolbyVisionProfile7ElHint => 'Кеңес: экраныңыз қолдаса, «Ойнату» баптауларында «Dolby Vision Profile 7 тікелей ойнату» опциясын қосыңыз.';
+  String get transcodeDolbyVisionProfile7ElHint =>
+      'Кеңес: экраныңыз қолдаса, «Ойнату» баптауларында «Dolby Vision Profile 7 тікелей ойнату» опциясын қосыңыз.';
 
   @override
-  String get transcodeDolbyVisionFallbackPreferenceTranscode => 'Пайдаланушы баптаулары бойынша Dolby Vision резервтік режимі үшін транскодтауға басымдық беріледі.';
+  String get transcodeDolbyVisionFallbackPreferenceTranscode =>
+      'Пайдаланушы баптаулары бойынша Dolby Vision резервтік режимі үшін транскодтауға басымдық беріледі.';
 
   @override
-  String get transcodeDolbyVisionFallbackHint => 'Кеңес: транскодтауды болдырмау үшін «Ойнату» баптауларында «Dolby Vision резервтік режимі» опциясын «HDR10 ретінде ойнату» күйіне орнатыңыз.';
+  String get transcodeDolbyVisionFallbackHint =>
+      'Кеңес: транскодтауды болдырмау үшін «Ойнату» баптауларында «Dolby Vision резервтік режимі» опциясын «HDR10 ретінде ойнату» күйіне орнатыңыз.';
 
   @override
-  String get transcodeDisplayReportsNoHdr => 'Қосылған экран HDR немесе Dolby Vision қолдауы туралы хабарламайды.';
+  String get transcodeDisplayReportsNoHdr =>
+      'Қосылған экран HDR немесе Dolby Vision қолдауы туралы хабарламайды.';
 
   @override
-  String get transcodeDisplayLacksHdr10ForFallback => 'Қосылған экранда Dolby Vision резервтік режиміне қажетті HDR10 қолдауы жоқ.';
+  String get transcodeDisplayLacksHdr10ForFallback =>
+      'Қосылған экранда Dolby Vision резервтік режиміне қажетті HDR10 қолдауы жоқ.';
 
   @override
-  String get transcodeAudioSampleRateNotSupported => 'Аудионың дискреттеу жиілігіне қолдау көрсетілмейді.';
+  String get transcodeAudioSampleRateNotSupported =>
+      'Аудионың дискреттеу жиілігіне қолдау көрсетілмейді.';
 
   @override
-  String get transcodeAudioBitDepthNotSupported => 'Аудионың бит тереңдігіне қолдау көрсетілмейді.';
+  String get transcodeAudioBitDepthNotSupported =>
+      'Аудионың бит тереңдігіне қолдау көрсетілмейді.';
 
   @override
-  String get transcodeRefFramesNotSupported => 'Бейненің тірек кадрлары ойнатқыш шегінен асады.';
+  String get transcodeRefFramesNotSupported =>
+      'Бейненің тірек кадрлары ойнатқыш шегінен асады.';
 
   @override
-  String get transcodeAnamorphicVideoNotSupported => 'Анаморфты бейнеге қолдау көрсетілмейді.';
+  String get transcodeAnamorphicVideoNotSupported =>
+      'Анаморфты бейнеге қолдау көрсетілмейді.';
 
   @override
-  String get transcodeInterlacedVideoNotSupported => 'Жоларалық бейнеге қолдау көрсетілмейді.';
+  String get transcodeInterlacedVideoNotSupported =>
+      'Жоларалық бейнеге қолдау көрсетілмейді.';
 
   @override
-  String get transcodeSecondaryAudioNotSupported => 'Қосалқы аудио ағынды транскодтау қажет.';
+  String get transcodeSecondaryAudioNotSupported =>
+      'Қосалқы аудио ағынды транскодтау қажет.';
 
   @override
-  String get transcodeDirectPlayError => 'Бұл медиа пішімінде тікелей ойнатуға қолдау көрсетілмейді.';
+  String get transcodeDirectPlayError =>
+      'Бұл медиа пішімінде тікелей ойнатуға қолдау көрсетілмейді.';
 
   @override
   String get sortServerOrder => 'Сервердегі рет';
@@ -15373,7 +16400,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get impellerRendering => 'Рендеринг қозғалтқышы (Impeller)';
 
   @override
-  String get impellerRenderingSubtitle => 'Impeller — плавнырақ анимациялар мен азырақ кідірістер үшін Flutter-дің заманауи GPU рендерері. Кейбір ТД-приставкаларда және ескі GPU-ларда ол ақаулар немесе қара бейне тудыруы мүмкін; мұны көрсеңіз, өшіріңіз. «Автоматты» құрылғыңызға ең қолайлы әдепкіні таңдайды. Қолдану үшін BooPlayer-ді қайта іске қосыңыз.';
+  String get impellerRenderingSubtitle =>
+      'Impeller — плавнырақ анимациялар мен азырақ кідірістер үшін Flutter-дің заманауи GPU рендерері. Кейбір ТД-приставкаларда және ескі GPU-ларда ол ақаулар немесе қара бейне тудыруы мүмкін; мұны көрсеңіз, өшіріңіз. «Автоматты» құрылғыңызға ең қолайлы әдепкіні таңдайды. Қолдану үшін BooPlayer-ді қайта іске қосыңыз.';
 
   @override
   String get impellerAuto => 'Автоматты';
@@ -15388,7 +16416,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get impellerRestartTitle => 'Қайта іске қосу қажет';
 
   @override
-  String get impellerRestartMessage => 'Рендеринг қозғалтқышын өзгерту үшін BooPlayer-ді қайта іске қосу қажет. Қолдану үшін қолданбаны қазір жауып, содан кейін қайта ашыңыз.';
+  String get impellerRestartMessage =>
+      'Рендеринг қозғалтқышын өзгерту үшін BooPlayer-ді қайта іске қосу қажет. Қолдану үшін қолданбаны қазір жауып, содан кейін қайта ашыңыз.';
 
   @override
   String get impellerCloseNow => 'Қолданбаны қазір жабу';
@@ -15435,7 +16464,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get imdbLowestRatedMovies => 'IMDb ең төмен бағаланған фильмдер';
 
   @override
-  String get imdbTopEnglishMovies => 'IMDb ең жоғары бағаланған ағылшын фильмдері';
+  String get imdbTopEnglishMovies =>
+      'IMDb ең жоғары бағаланған ағылшын фильмдері';
 
   @override
   String get addToWatchlist => 'Қарау тізіміне қосу';
@@ -15519,7 +16549,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get playbackTimeDisplay => 'Орындалу жолағындағы уақыт';
 
   @override
-  String get settingsPlaybackTimeDisplayDescription => 'Ойнату жолағының жанында қандай уақыт белгілері көрсетілетінін таңдаңыз.';
+  String get settingsPlaybackTimeDisplayDescription =>
+      'Ойнату жолағының жанында қандай уақыт белгілері көрсетілетінін таңдаңыз.';
 
   @override
   String get playbackTimeTotal => 'Жалпы ұзақтығы';
@@ -15540,7 +16571,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get playbackTimeMusicSection => 'Музыка ойнатқышы';
 
   @override
-  String get playbackTimeSlotDescription => 'Мұнда не көрсетілетінін таңдаңыз немесе оны жасырыңыз.';
+  String get playbackTimeSlotDescription =>
+      'Мұнда не көрсетілетінін таңдаңыз немесе оны жасырыңыз.';
 
   @override
   String get playbackTimeAboveBarLeft => 'Жолақтың үстінде, сол жақта';
@@ -15561,7 +16593,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get playbackTimeBelowBarRight => 'Жолақтың астында, оң жақта';
 
   @override
-  String get settingsMusicPlaybackTimeDescription => 'Музыка ойнату жолағының оң жағында не көрсетілетінін таңдаңыз.';
+  String get settingsMusicPlaybackTimeDescription =>
+      'Музыка ойнату жолағының оң жағында не көрсетілетінін таңдаңыз.';
 
   @override
   String get groupByTitle => 'Топтастыру';
@@ -15742,7 +16775,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get subtitleHdrSeparate => 'Бөлек HDR стилі';
 
   @override
-  String get subtitleHdrSeparateSubtitle => 'HDR режимінде ақ түс SDR режиміне қарағанда әлдеқайда жарық болады, сондықтан мұнда күңгірттеу стиль көз қарықтырмайды';
+  String get subtitleHdrSeparateSubtitle =>
+      'HDR режимінде ақ түс SDR режиміне қарағанда әлдеқайда жарық болады, сондықтан мұнда күңгірттеу стиль көз қарықтырмайды';
 
   @override
   String get subtitleBold => 'Қалың мәтін';
@@ -15754,7 +16788,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get subtitleFont => 'Қаріп';
 
   @override
-  String get subtitleFontDescription => 'Қаріптер оларды алғаш таңдағанда Google Fonts қызметінен жүктеп алынады';
+  String get subtitleFontDescription =>
+      'Қаріптер оларды алғаш таңдағанда Google Fonts қызметінен жүктеп алынады';
 
   @override
   String subtitleFontDownloadFailed(String font) {
@@ -15777,7 +16812,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get scrollSensitivity => 'Айналдыру сезімталдығы';
 
   @override
-  String get scrollSensitivitySubtitle => 'Тінтуір дөңгелегінің бір қадамы бетті қаншалықты жылжытатыны';
+  String get scrollSensitivitySubtitle =>
+      'Тінтуір дөңгелегінің бір қадамы бетті қаншалықты жылжытатыны';
 
   @override
   String get mediaDetailsAndSpoilers => 'Медиа мәліметтері мен спойлерлер';
@@ -15786,19 +16822,23 @@ class AppLocalizationsKk extends AppLocalizations {
   String get openTrailersExternally => 'Трейлерлерді сыртқы қолданбада ашу';
 
   @override
-  String get openTrailersExternallySubtitle => 'Трейлерлер кіріктірілген ойнатқыштың орнына YouTube қолданбасында немесе браузерде ашылады';
+  String get openTrailersExternallySubtitle =>
+      'Трейлерлер кіріктірілген ойнатқыштың орнына YouTube қолданбасында немесе браузерде ашылады';
 
   @override
   String get hideDetailsMediaDescription => 'Медиа сипаттамасын жасыру';
 
   @override
-  String get hideDetailsMediaDescriptionSubtitle => 'Фильм немесе бөлім сипаттамасын жасыру.';
+  String get hideDetailsMediaDescriptionSubtitle =>
+      'Фильм немесе бөлім сипаттамасын жасыру.';
 
   @override
-  String get toggleMediaDescriptionVisibility => 'Медиа сипаттамасының көрінуін ауыстыру';
+  String get toggleMediaDescriptionVisibility =>
+      'Медиа сипаттамасының көрінуін ауыстыру';
 
   @override
-  String get toggleMediaDescriptionVisibilityDescription => 'Түрлі мәліметтер беттерінде медиа сипаттамаларын жасыру.';
+  String get toggleMediaDescriptionVisibilityDescription =>
+      'Түрлі мәліметтер беттерінде медиа сипаттамаларын жасыру.';
 
   @override
   String get mediaDescriptionVisibilityTitle => 'Медиа сипаттамасының көрінуі';
@@ -15807,64 +16847,76 @@ class AppLocalizationsKk extends AppLocalizations {
   String get hideMediaDescriptionMovie => 'Фильм беттері';
 
   @override
-  String get hideMediaDescriptionMovieSubtitle => 'Фильм мәліметтері беттерінде сипаттамаларды жасыру';
+  String get hideMediaDescriptionMovieSubtitle =>
+      'Фильм мәліметтері беттерінде сипаттамаларды жасыру';
 
   @override
   String get hideMediaDescriptionShow => 'Сериал беттері';
 
   @override
-  String get hideMediaDescriptionShowSubtitle => 'Сериал мәліметтері беттерінде сипаттамаларды жасыру';
+  String get hideMediaDescriptionShowSubtitle =>
+      'Сериал мәліметтері беттерінде сипаттамаларды жасыру';
 
   @override
   String get hideMediaDescriptionSeason => 'Маусым беттері';
 
   @override
-  String get hideMediaDescriptionSeasonSubtitle => 'Маусым мәліметтері беттерінде сипаттамаларды жасыру';
+  String get hideMediaDescriptionSeasonSubtitle =>
+      'Маусым мәліметтері беттерінде сипаттамаларды жасыру';
 
   @override
   String get hideMediaDescriptionEpisode => 'Бөлім беттері';
 
   @override
-  String get hideMediaDescriptionEpisodeSubtitle => 'Бөлім мәліметтері беттерінде, маусымдағы бөлімдер тізімінде және ойнатқыш панелінде сипаттамаларды жасыру';
+  String get hideMediaDescriptionEpisodeSubtitle =>
+      'Бөлім мәліметтері беттерінде, маусымдағы бөлімдер тізімінде және ойнатқыш панелінде сипаттамаларды жасыру';
 
   @override
   String get hideMediaDescriptionBoxSet => 'Жинақ беттері';
 
   @override
-  String get hideMediaDescriptionBoxSetSubtitle => 'Жинақтар мен топтамалар беттерінде сипаттамаларды жасыру';
+  String get hideMediaDescriptionBoxSetSubtitle =>
+      'Жинақтар мен топтамалар беттерінде сипаттамаларды жасыру';
 
   @override
   String get detailUseSeriesThumbnails => 'Сериал нобайларын қолдану';
 
   @override
-  String get detailUseSeriesThumbnailsSubtitle => 'Классикалық мәліметтер бетіндегі барлық нобайды сериал нобайымен ауыстыру';
+  String get detailUseSeriesThumbnailsSubtitle =>
+      'Классикалық мәліметтер бетіндегі барлық нобайды сериал нобайымен ауыстыру';
 
   @override
-  String get minimalistEpisodeDetails => '«Минималистік» стиліндегі бөлім деректері';
+  String get minimalistEpisodeDetails =>
+      '«Минималистік» стиліндегі бөлім деректері';
 
   @override
-  String get minimalistEpisodeDetailsSubtitle => '«Минималистік» стиліндегі бөлім карточкаларында әр бөлімнің сипаттамасын, ұзақтығын және барысын көрсету.';
+  String get minimalistEpisodeDetailsSubtitle =>
+      '«Минималистік» стиліндегі бөлім карточкаларында әр бөлімнің сипаттамасын, ұзақтығын және барысын көрсету.';
 
   @override
   String get hideHomeMediaDescription => 'Медиа сипаттамасын жасыру';
 
   @override
-  String get hideHomeMediaDescriptionSubtitle => 'Фильм немесе бөлім сипаттамасын жасыру.';
+  String get hideHomeMediaDescriptionSubtitle =>
+      'Фильм немесе бөлім сипаттамасын жасыру.';
 
   @override
   String get hideHomeWatchProgress => 'Қарау барысын жасыру';
 
   @override
-  String get hideHomeWatchProgressSubtitle => 'Қарауды бастаған постерлердегі барыс жолағын жасыру.';
+  String get hideHomeWatchProgressSubtitle =>
+      'Қарауды бастаған постерлердегі барыс жолағын жасыру.';
 
   @override
   String get hideHomeUnwatchedCount => 'Қаралмағандар санын жасыру';
 
   @override
-  String get hideHomeUnwatchedCountSubtitle => 'Қарауға қалған бөлім санын көрсететін белгіні жасыру.';
+  String get hideHomeUnwatchedCountSubtitle =>
+      'Қарауға қалған бөлім санын көрсететін белгіні жасыру.';
 
   @override
-  String get continueWatchingAndNextUpHeader => 'Қарауды жалғастыру және келесі кезекте';
+  String get continueWatchingAndNextUpHeader =>
+      'Қарауды жалғастыру және келесі кезекте';
 
   @override
   String get setupSkip => 'Баптауды өткізіп жіберу';
@@ -15873,16 +16925,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get setupNavbarQuestion => 'Навигация жолағы қайда орналассын?';
 
   @override
-  String get setupMediaBarQuestion => 'Басты беттің жоғарғы бөлігі қалай көрінуі керек?';
+  String get setupMediaBarQuestion =>
+      'Басты беттің жоғарғы бөлігі қалай көрінуі керек?';
 
   @override
   String get setupHomeRowsQuestion => 'Қатарлар қалай көрінуі керек?';
 
   @override
-  String get setupDetailQuestion => 'Фильмді немесе сериалды ашқанда ол қалай көрінуі керек?';
+  String get setupDetailQuestion =>
+      'Фильмді немесе сериалды ашқанда ол қалай көрінуі керек?';
 
   @override
-  String get setupTourQuestion => 'Бәрі дайын. Мұнда тағы не бар екенін көріңіз.';
+  String get setupTourQuestion =>
+      'Бәрі дайын. Мұнда тағы не бар екенін көріңіз.';
 
   @override
   String get setupPlaybackLanguages => 'Ойнату тілдері';
@@ -15900,64 +16955,76 @@ class AppLocalizationsKk extends AppLocalizations {
   String get setupRowsClassicHint => 'Ықшам. Экранда бірден көбірек жол сыяды.';
 
   @override
-  String get setupRowsModernHint => 'Атауы астында орналасқан үлкенірек карточкалар.';
+  String get setupRowsModernHint =>
+      'Атауы астында орналасқан үлкенірек карточкалар.';
 
   @override
-  String get setupRowsCarouselHint => 'Астында үлкен мәліметтер тақтасы бар постерлер.';
+  String get setupRowsCarouselHint =>
+      'Астында үлкен мәліметтер тақтасы бар постерлер.';
 
   @override
-  String get setupDetailClassicHint => 'Барлық элементтер бір бағанда ортаға тураланады.';
+  String get setupDetailClassicHint =>
+      'Барлық элементтер бір бағанда ортаға тураланады.';
 
   @override
-  String get setupDetailModernHint => 'Актерлер құрамы мен қосымша материалдар қойындылары бар кинематографиялық стиль.';
+  String get setupDetailModernHint =>
+      'Актерлер құрамы мен қосымша материалдар қойындылары бар кинематографиялық стиль.';
 
   @override
   String get setupStyleSpotlight => 'Назарда';
 
   @override
-  String get setupDetailSpotlightHint => 'Басты бейне бірінші орында, актерлер құрамы мен қосымша материалдар қалқымалы карточкаларда.';
+  String get setupDetailSpotlightHint =>
+      'Басты бейне бірінші орында, актерлер құрамы мен қосымша материалдар қалқымалы карточкаларда.';
 
   @override
   String get setupStyleNouveau => 'Nouveau';
 
   @override
-  String get setupDetailNouveauHint => 'Толық экранда, қойындылардың орнына бөлімдер бірінен соң бірі орналасқан.';
+  String get setupDetailNouveauHint =>
+      'Толық экранда, қойындылардың орнына бөлімдер бірінен соң бірі орналасқан.';
 
   @override
   String get setupStyleMinimalist => 'Минималистік';
 
   @override
-  String get setupDetailMinimalistHint => 'Сурет, бір ойнату түймесі және бөлімдер.';
+  String get setupDetailMinimalistHint =>
+      'Сурет, бір ойнату түймесі және бөлімдер.';
 
   @override
   String get setupStyleStage => 'Сахна';
 
   @override
-  String get setupDetailStageHint => 'Постер алда тұрады, астында ойнату батырмасы, ал жанында мәліметтері орналасады.';
+  String get setupDetailStageHint =>
+      'Постер алда тұрады, астында ойнату батырмасы, ал жанында мәліметтері орналасады.';
 
   @override
   String get setupStylePremiere => 'Премьера';
 
   @override
-  String get setupDetailPremiereHint => 'Атауы толық экранды фондық суреттің ортасында, ал қалған ақпарат төменгі жағында орналасады.';
+  String get setupDetailPremiereHint =>
+      'Атауы толық экранды фондық суреттің ортасында, ал қалған ақпарат төменгі жағында орналасады.';
 
   @override
   String get setupStyleQuickLook => 'Жылдам шолу';
 
   @override
-  String get setupDetailQuickLookHint => 'Ағымдағы экранның үстінен ашылатын панель: мұнда ойнату мен негізгі ақпарат бар, ал толық бет бір басу арқылы ашылады.';
+  String get setupDetailQuickLookHint =>
+      'Ағымдағы экранның үстінен ашылатын панель: мұнда ойнату мен негізгі ақпарат бар, ал толық бет бір басу арқылы ашылады.';
 
   @override
   String get setupStyleFrost => 'Қырау';
 
   @override
-  String get setupDetailFrostHint => 'Атауы бұлыңғыр сурет үстіндегі әйнек терезеде, ал қойындылар батырмалардың астында орналасады.';
+  String get setupDetailFrostHint =>
+      'Атауы бұлыңғыр сурет үстіндегі әйнек терезеде, ал қойындылар батырмалардың астында орналасады.';
 
   @override
   String get setupStyleMarquee => 'Афиша';
 
   @override
-  String get setupDetailMarqueeHint => 'Атаудың үстіндегі жарқыраған қойындылар, билет пішінді ойнату батырмасы және жеке қойындылардағы бет бөліктері.';
+  String get setupDetailMarqueeHint =>
+      'Атаудың үстіндегі жарқыраған қойындылар, билет пішінді ойнату батырмасы және жеке қойындылардағы бет бөліктері.';
 
   @override
   String get marqueeNowShowing => 'Қазір экранда';
@@ -16067,19 +17134,24 @@ class AppLocalizationsKk extends AppLocalizations {
   String get setupNavbarStyleQuestion => 'Төменгі тақта қалай көрінсін?';
 
   @override
-  String get setupTopNavbarStyleQuestion => 'Жоғарғы панель қалай көрінуі керек?';
+  String get setupTopNavbarStyleQuestion =>
+      'Жоғарғы панель қалай көрінуі керек?';
 
   @override
-  String get setupSidebarStyleQuestion => 'Бүйірлік панель қалай көрінуі керек?';
+  String get setupSidebarStyleQuestion =>
+      'Бүйірлік панель қалай көрінуі керек?';
 
   @override
-  String get setupNavbarStyleDockHint => 'Әр қойындының астында жазуы бар қалқымалы капсула.';
+  String get setupNavbarStyleDockHint =>
+      'Әр қойындының астында жазуы бар қалқымалы капсула.';
 
   @override
-  String get setupNavbarStyleSplitHint => 'Іздеуге бөлек түйме беріледі, ал айналдырғанда тақта ықшамдалады.';
+  String get setupNavbarStyleSplitHint =>
+      'Іздеуге бөлек түйме беріледі, ал айналдырғанда тақта ықшамдалады.';
 
   @override
-  String get setupNavbarStyleStripHint => 'Төменгі жиек бойындағы толық енді жолақ.';
+  String get setupNavbarStyleStripHint =>
+      'Төменгі жиек бойындағы толық енді жолақ.';
 
   @override
   String get setupPickALook => 'Безендіруді таңдаңыз';
@@ -16111,25 +17183,31 @@ class AppLocalizationsKk extends AppLocalizations {
   String get setupMoonbaseTitle => 'Серверіңізге Moonbase қосу';
 
   @override
-  String get setupMoonbaseHint => 'BooPlayer мүмкіндіктерін кеңейтетін тегін серверлік плагин';
+  String get setupMoonbaseHint =>
+      'BooPlayer мүмкіндіктерін кеңейтетін тегін серверлік плагин';
 
   @override
-  String get setupMoonbaseIntro => 'Moonbase тегін және серверіңізде жұмыс істейді. Оның көмегімен BooPlayer мына мүмкіндіктерге қол жеткізеді:';
+  String get setupMoonbaseIntro =>
+      'Moonbase тегін және серверіңізде жұмыс істейді. Оның көмегімен BooPlayer мына мүмкіндіктерге қол жеткізеді:';
 
   @override
-  String get setupMoonbaseAskAdmin => 'Оны тек сервер әкімшісі орната алады. Оған осы сілтемені жіберіңіз.';
+  String get setupMoonbaseAskAdmin =>
+      'Оны тек сервер әкімшісі орната алады. Оған осы сілтемені жіберіңіз.';
 
   @override
-  String get setupMoonbaseManualSteps => 'Оны серверіңізде орнату үшін бірнеше қадам қажет. Барлығы осы сілтемеде берілген.';
+  String get setupMoonbaseManualSteps =>
+      'Оны серверіңізде орнату үшін бірнеше қадам қажет. Барлығы осы сілтемеде берілген.';
 
   @override
   String get setupMoonbaseInstalling => 'Moonbase орнатылуда...';
 
   @override
-  String get setupMoonbaseInstalled => 'Moonbase орнатылды. Ол сервер қайта іске қосылғанда белсенді болады, ал бұл қазір ойнап тұрғанның бәрін тоқтатады.';
+  String get setupMoonbaseInstalled =>
+      'Moonbase орнатылды. Ол сервер қайта іске қосылғанда белсенді болады, ал бұл қазір ойнап тұрғанның бәрін тоқтатады.';
 
   @override
-  String get setupMoonbaseRestarting => 'Сервер қайта жүктелуде. Ол дайын болғанда Moonbase қосылады.';
+  String get setupMoonbaseRestarting =>
+      'Сервер қайта жүктелуде. Ол дайын болғанда Moonbase қосылады.';
 
   @override
   String get moonbaseFeatureSync => 'Баптаулар құрылғыларыңызда синхрондалады';
@@ -16138,10 +17216,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get moonbaseFeatureRatings => 'Қосымша рейтингтер және TMDB пікірлері';
 
   @override
-  String get moonbaseFeatureRows => 'Таңдаулы тізімдеріңізден жасалған арнаулы жолдар';
+  String get moonbaseFeatureRows =>
+      'Таңдаулы тізімдеріңізден жасалған арнаулы жолдар';
 
   @override
-  String get moonbaseFeatureGames => 'Сақталған деректері синхрондалатын ретро ойындар';
+  String get moonbaseFeatureGames =>
+      'Сақталған деректері синхрондалатын ретро ойындар';
 
   @override
   String get moonbaseFeatureCalendar => 'Алдағы шығарылымдар күнтізбесі';
@@ -16150,7 +17230,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get moonbaseFeatureCollections => 'Әр жинақ үшін өз ретіңіз';
 
   @override
-  String get moonbaseFeatureMessages => 'Сервер әкімшісінен келген хабарламалар';
+  String get moonbaseFeatureMessages =>
+      'Сервер әкімшісінен келген хабарламалар';
 
   @override
   String setupMoonbaseInstallFailed(String error) {
@@ -16158,37 +17239,47 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get setupTvHint => 'Жоғары және төмен — алдын ала көру · OK — таңдау · Екі рет «Артқа» — өткізіп жіберу';
+  String get setupTvHint =>
+      'Жоғары және төмен — алдын ала көру · OK — таңдау · Екі рет «Артқа» — өткізіп жіберу';
 
   @override
-  String get setupNavbarTopHint => 'Қойындылар экранның жоғарғы жағында орналасады.';
+  String get setupNavbarTopHint =>
+      'Қойындылар экранның жоғарғы жағында орналасады.';
 
   @override
   String get setupNavbarLeftHint => 'Сол жақтағы жіңішке белгішелер жолағы.';
 
   @override
-  String get setupNavbarBottomHint => 'Қойындылар төменгі жиекте, бас бармақ оңай жететін жерде.';
+  String get setupNavbarBottomHint =>
+      'Қойындылар төменгі жиекте, бас бармақ оңай жететін жерде.';
 
   @override
-  String get setupMediaBarMoonfinHint => 'Үстіне атауы, деректері және қысқаша сипаттамасы орналасқан ірі сурет.';
+  String get setupMediaBarMoonfinHint =>
+      'Үстіне атауы, деректері және қысқаша сипаттамасы орналасқан ірі сурет.';
 
   @override
-  String get setupMediaBarMakdHint => 'Үлкен атау логотипі басты орын алатын ірі сурет.';
+  String get setupMediaBarMakdHint =>
+      'Үлкен атау логотипі басты орын алатын ірі сурет.';
 
   @override
-  String get setupMediaBarBookshelfHint => 'Туындылар сөредегі кітаптар сияқты қырынан тізіліп, таңдалғаны мұқабасымен алға қарап тұрады.';
+  String get setupMediaBarBookshelfHint =>
+      'Туындылар сөредегі кітаптар сияқты қырынан тізіліп, таңдалғаны мұқабасымен алға қарап тұрады.';
 
   @override
-  String get setupMediaBarGalleryHint => 'Ұсынылған туынды ашылып көрсетіліп, келесілері оның қатарына тізіледі.';
+  String get setupMediaBarGalleryHint =>
+      'Ұсынылған туынды ашылып көрсетіліп, келесілері оның қатарына тізіледі.';
 
   @override
-  String get setupMediaBarBannerHint => 'Қатарлар үстіндегі ықшам баннер, соның арқасында экранға көбірек қатар сыяды.';
+  String get setupMediaBarBannerHint =>
+      'Қатарлар үстіндегі ықшам баннер, соның арқасында экранға көбірек қатар сыяды.';
 
   @override
-  String get setupMediaBarAyaHint => 'Алдымен жиектелген панельде сурет, ал дәл астында қатарларыңыз орналасады.';
+  String get setupMediaBarAyaHint =>
+      'Алдымен жиектелген панельде сурет, ал дәл астында қатарларыңыз орналасады.';
 
   @override
-  String get setupMediaBarOffHint => 'Көрнекі аймақ болмайды. Басты бет бірден қатарларыңыздан ашылады.';
+  String get setupMediaBarOffHint =>
+      'Көрнекі аймақ болмайды. Басты бет бірден қатарларыңыздан ашылады.';
 
   @override
   String get runSetupAgain => 'Баптауды қайта іске қосу';
@@ -16206,19 +17297,23 @@ class AppLocalizationsKk extends AppLocalizations {
   String get serverMessagesShowButton => 'Хабарламалар батырмасын көрсету';
 
   @override
-  String get serverMessagesShowButtonSubtitle => 'Мәзірге сервер әкімшісі жіберген хабарламалар түймесін қосады';
+  String get serverMessagesShowButtonSubtitle =>
+      'Мәзірге сервер әкімшісі жіберген хабарламалар түймесін қосады';
 
   @override
   String get showBookDiscoverTab => 'Кітап кітапханасындағы шолуды көрсету';
 
   @override
-  String get showBookDiscoverTabDescription => 'Кітап және аудиокітап кітапханаларында Open Library және LibriVox каталогтарындағы туындыларды шолу';
+  String get showBookDiscoverTabDescription =>
+      'Кітап және аудиокітап кітапханаларында Open Library және LibriVox каталогтарындағы туындыларды шолу';
 
   @override
-  String get bookFoldersAsSeries => 'Кітап қалталарын топтама ретінде қарастыру';
+  String get bookFoldersAsSeries =>
+      'Кітап қалталарын топтама ретінде қарастыру';
 
   @override
-  String get bookFoldersAsSeriesDescription => 'Жеке кітаптардың метадеректеріне сүйенудің орнына, кітаптары бар қалталарды топтама ретінде қарастыру';
+  String get bookFoldersAsSeriesDescription =>
+      'Жеке кітаптардың метадеректеріне сүйенудің орнына, кітаптары бар қалталарды топтама ретінде қарастыру';
 
   @override
   String get autoDownloadNewEpisodes => 'Жаңа бөлімдерді автоматты жүктеп алу';
@@ -16231,8 +17326,10 @@ class AppLocalizationsKk extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Жаңа бөлімдерді бір уақытта $count қаралмаған бөлімге дейін жүктеп алады',
-      one: 'Жаңа бөлімдерді бір уақытта $count қаралмаған бөлімге дейін жүктеп алады',
+      other:
+          'Жаңа бөлімдерді бір уақытта $count қаралмаған бөлімге дейін жүктеп алады',
+      one:
+          'Жаңа бөлімдерді бір уақытта $count қаралмаған бөлімге дейін жүктеп алады',
       zero: 'Әрбір жаңа бөлімді жүктеп алады',
     );
     return '$_temp0';
@@ -16244,13 +17341,16 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadTranscodedForegroundNote => 'Транскодталған сапа тек BooPlayer ашық тұрғанда жүктеледі. Түпнұсқа сапа фонда да жүктеледі.';
+  String get autoDownloadTranscodedForegroundNote =>
+      'Транскодталған сапа тек BooPlayer ашық тұрғанда жүктеледі. Түпнұсқа сапа фонда да жүктеледі.';
 
   @override
-  String get autoDownloadTranscodedRunningNote => 'Транскодталған жүктеулер үзіліп қалса, басынан басталады. Түпнұсқа сападағы жүктеуді жалғастыруға болады.';
+  String get autoDownloadTranscodedRunningNote =>
+      'Транскодталған жүктеулер үзіліп қалса, басынан басталады. Түпнұсқа сападағы жүктеуді жалғастыруға болады.';
 
   @override
-  String get autoDownloadForegroundOnly => 'Тек BooPlayer ашық тұрғанда жүктеледі';
+  String get autoDownloadForegroundOnly =>
+      'Тек BooPlayer ашық тұрғанда жүктеледі';
 
   @override
   String get autoDownloadQualityTitle => 'Автоматты жүктеп алу сапасы';
@@ -16272,7 +17372,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get smartDownloadsEnable => 'Келесі бөлімдерді жүктеп алу';
 
   @override
-  String get smartDownloadsEnableDescription => 'Кез келген құрылғыда бөлімді аяқтағанда, BooPlayer келесі бөлімдерді жүктеп алады. Ол жүктеген бөлімдер қаралған соң жойылады.';
+  String get smartDownloadsEnableDescription =>
+      'Кез келген құрылғыда бөлімді аяқтағанда, BooPlayer келесі бөлімдерді жүктеп алады. Ол жүктеген бөлімдер қаралған соң жойылады.';
 
   @override
   String get smartDownloadsKeepReady => 'Сақталатын жүктелген бөлімдер саны';
@@ -16289,7 +17390,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get smartDownloadsKeepReadyLowered => 'Бұрыннан жүктелген бөлімдер құрылғыңызда қалады. Жаңа сан алдағы жүктеулерге қолданылады.';
+  String get smartDownloadsKeepReadyLowered =>
+      'Бұрыннан жүктелген бөлімдер құрылғыңызда қалады. Жаңа сан алдағы жүктеулерге қолданылады.';
 
   @override
   String get autoDownloadSection => 'Автоматты жүктеулер';
@@ -16298,7 +17400,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get autoDownloadEnable => 'Автоматты жүктеп алуды қосу';
 
   @override
-  String get autoDownloadEnableSubtitle => 'Жазылған сериалдарыңыздың жаңа бөлімдерін жүктеп алады. Бұрынғы бөлімдерді қолмен жүктеп алуға болады.';
+  String get autoDownloadEnableSubtitle =>
+      'Жазылған сериалдарыңыздың жаңа бөлімдерін жүктеп алады. Бұрынғы бөлімдерді қолмен жүктеп алуға болады.';
 
   @override
   String get autoDownloadKeepUnwatched => 'Қаралмаған бөлімдерді сақтау';
@@ -16310,13 +17413,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get autoDownloadDelete => 'Жүктелген бөлімдерді жою';
 
   @override
-  String get autoDownloadDeleteFollowedSubtitle => 'Жазылған сериалдардың жүктелген бөлімдерін қараған соң қашан алып тастау керектігі';
+  String get autoDownloadDeleteFollowedSubtitle =>
+      'Жазылған сериалдардың жүктелген бөлімдерін қараған соң қашан алып тастау керектігі';
 
   @override
   String get removeWatchedDownloads => 'Қаралған жүктеулерді алып тастау';
 
   @override
-  String get removeWatchedDownloadsSubtitle => 'Өзіңіз жүктеген бөлімдер мен фильмдерді қашан алып тастау керектігі. Тек осы баптауды қосқаннан кейін қарағандарыңыз алып тасталады';
+  String get removeWatchedDownloadsSubtitle =>
+      'Өзіңіз жүктеген бөлімдер мен фильмдерді қашан алып тастау керектігі. Тек осы баптауды қосқаннан кейін қарағандарыңыз алып тасталады';
 
   @override
   String get removeWatchedAsk => 'Менен сұрау';
@@ -16336,7 +17441,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get keepDownloaded => 'Жүктелген күйінде сақтау';
 
   @override
-  String get keepDownloadedSubtitle => 'Қараған соң автоматты түрде ешқашан алып тастамау';
+  String get keepDownloadedSubtitle =>
+      'Қараған соң автоматты түрде ешқашан алып тастамау';
 
   @override
   String get autoDownloadDeleteNever => 'Ешқашан';
@@ -16354,13 +17460,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get autoDownloadBackgroundRefresh => 'Фонда тексеру';
 
   @override
-  String get autoDownloadBackgroundRefreshSubtitle => 'BooPlayer жабық тұрғанда жүйеге жаңа бөлімдерді мезгіл-мезгіл тексеруге рұқсат беру';
+  String get autoDownloadBackgroundRefreshSubtitle =>
+      'BooPlayer жабық тұрғанда жүйеге жаңа бөлімдерді мезгіл-мезгіл тексеруге рұқсат беру';
 
   @override
-  String get autoDownloadBackgroundRefreshDenied => 'BooPlayer үшін қолданбаны фонда жаңарту өшірілген. Оны iOS баптауларында қосыңыз.';
+  String get autoDownloadBackgroundRefreshDenied =>
+      'BooPlayer үшін қолданбаны фонда жаңарту өшірілген. Оны iOS баптауларында қосыңыз.';
 
   @override
-  String get autoDownloadBackgroundRestrictedAndroid => 'Android баптауларында BooPlayer үшін фонда пайдалану шектелген.';
+  String get autoDownloadBackgroundRestrictedAndroid =>
+      'Android баптауларында BooPlayer үшін фонда пайдалану шектелген.';
 
   @override
   String get autoDownloadCheckNow => 'Қазір тексеру';
@@ -16392,7 +17501,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get autoDownloadFollowedSeries => 'Жазылған сериалдар';
 
   @override
-  String get autoDownloadNoSubscriptions => 'Сериалды ашып, оның жүктеп алу мәзірінен «Жаңа бөлімдерді автоматты жүктеп алу» пәрменін таңдаңыз';
+  String get autoDownloadNoSubscriptions =>
+      'Сериалды ашып, оның жүктеп алу мәзірінен «Жаңа бөлімдерді автоматты жүктеп алу» пәрменін таңдаңыз';
 
   @override
   String get autoDownloadRemove => 'Жазылымнан шығу';
@@ -16417,7 +17527,11 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String downloadNotificationTransfer(String name, String progress, String timeRemaining) {
+  String downloadNotificationTransfer(
+    String name,
+    String progress,
+    String timeRemaining,
+  ) {
     return '$name — $progress · $timeRemaining';
   }
 
@@ -16479,7 +17593,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get serverMessagesNotificationReceived => 'Хабарлама алынды';
 
   @override
-  String get downloadStorageLimitReached => 'Жад шегі толды. Орын босатыңыз немесе шекті арттырыңыз.';
+  String get downloadStorageLimitReached =>
+      'Жад шегі толды. Орын босатыңыз немесе шекті арттырыңыз.';
 
   @override
   String downloadNotEnoughStorage(String needed, String free) {
@@ -16504,19 +17619,23 @@ class AppLocalizationsKk extends AppLocalizations {
   String get pageTransitions => 'Бет ауысулары';
 
   @override
-  String get pageTransitionsSubtitle => 'Беттер арасында өткенде біртіндеп өшу уақытын реттейді';
+  String get pageTransitionsSubtitle =>
+      'Беттер арасында өткенде біртіндеп өшу уақытын реттейді';
 
   @override
   String get navigationSpeed => 'Шарлау жылдамдығы';
 
   @override
-  String get navigationSpeedSubtitle => 'Фокус көрсеткішінің элементтер мен қатарлар арасында қаншалықты жылдам ауысатынын реттейді';
+  String get navigationSpeedSubtitle =>
+      'Фокус көрсеткішінің элементтер мен қатарлар арасында қаншалықты жылдам ауысатынын реттейді';
 
   @override
-  String get modernCardsTransitionSpeed => 'Заманауи карточкалардың ауысу жылдамдығы';
+  String get modernCardsTransitionSpeed =>
+      'Заманауи карточкалардың ауысу жылдамдығы';
 
   @override
-  String get modernCardsTransitionSpeedSubtitle => 'Ерекшеленген заманауи карточкаларды үлкейту анимациясының жылдамдығын реттейді';
+  String get modernCardsTransitionSpeedSubtitle =>
+      'Ерекшеленген заманауи карточкаларды үлкейту анимациясының жылдамдығын реттейді';
 
   @override
   String get animationSpeedExtraSlow => 'Өте баяу';
@@ -16546,10 +17665,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get pageTransitionFadeLong => 'Ұзақ өшу';
 
   @override
-  String get siriRemoteSwipeSensitivity => 'Сенсорлық тақтаны сырғыту сезімталдығы';
+  String get siriRemoteSwipeSensitivity =>
+      'Сенсорлық тақтаны сырғыту сезімталдығы';
 
   @override
-  String get siriRemoteSwipeSensitivityDescription => 'Siri Remote сенсорлық тақтасында әр сырғытқанда фокус қаншалықты жылжитыны';
+  String get siriRemoteSwipeSensitivityDescription =>
+      'Siri Remote сенсорлық тақтасында әр сырғытқанда фокус қаншалықты жылжитыны';
 
   @override
   String get appleTvHomeScreen => 'Apple TV басты экраны';
@@ -16558,7 +17679,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get topShelf => 'Top Shelf';
 
   @override
-  String get topShelfDescription => 'BooPlayer белгішесі таңдалғанда Apple TV басты экранында оның үстінде не көрсетілетіні. Бұл баптау тек осы құрылғыда сақталады.';
+  String get topShelfDescription =>
+      'BooPlayer белгішесі таңдалғанда Apple TV басты экранында оның үстінде не көрсетілетіні. Бұл баптау тек осы құрылғыда сақталады.';
 
   @override
   String get topShelfLatestMedia => 'Соңғы медиа';
@@ -16567,10 +17689,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get topShelfAppBanner => 'BooPlayer баннері';
 
   @override
-  String get keepVideoClearOfDynamicIsland => 'Бейнені Dynamic Island аймағынан аулақ ұстау';
+  String get keepVideoClearOfDynamicIsland =>
+      'Бейнені Dynamic Island аймағынан аулақ ұстау';
 
   @override
-  String get keepVideoClearOfDynamicIslandDescription => 'Көлденең бағдарда камера ойығы экранның бір жиегін жабады. Бұл баптау кескінді одан алшақтатады; тек экран жиегіне дейін жететін кең бейнелерге әсер етеді.';
+  String get keepVideoClearOfDynamicIslandDescription =>
+      'Көлденең бағдарда камера ойығы экранның бір жиегін жабады. Бұл баптау кескінді одан алшақтатады; тек экран жиегіне дейін жететін кең бейнелерге әсер етеді.';
 
   @override
   String get bottomNavbarStyle => 'Төменгі тақта стилі';
@@ -16588,7 +17712,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get bottomNavbarTabs => 'Төменгі тақта қойындылары';
 
   @override
-  String get bottomNavbarTabsDescription => '«Басты бет» пен «Сіз» арасына 3 қойындыға дейін бекітіңіз. Қалғанының бәрі төменгі тақта орталығында орналасқан.';
+  String get bottomNavbarTabsDescription =>
+      '«Басты бет» пен «Сіз» арасына 3 қойындыға дейін бекітіңіз. Қалғанының бәрі төменгі тақта орталығында орналасқан.';
 
   @override
   String get bottomNavbarTabsAutomatic => 'Автоматты';
@@ -16603,16 +17728,19 @@ class AppLocalizationsKk extends AppLocalizations {
   String get bottomNavbarTabsReset => 'Автоматты күйге қайтару';
 
   @override
-  String get bottomNavbarTabsLimit => '3 қойындыға дейін бекітуге болады. Басқасын бекіту үшін біреуін алып тастаңыз.';
+  String get bottomNavbarTabsLimit =>
+      '3 қойындыға дейін бекітуге болады. Басқасын бекіту үшін біреуін алып тастаңыз.';
 
   @override
   String get bottomNavbarTabTurnedOff => '«Түймелер» бөлімінде өшірілген';
 
   @override
-  String get bottomNavbarSplitSearchNote => '«Бөлінген» стилінде «Іздеу» әрқашан бөлек түймеде болады.';
+  String get bottomNavbarSplitSearchNote =>
+      '«Бөлінген» стилінде «Іздеу» әрқашан бөлек түймеде болады.';
 
   @override
-  String get bottomNavbarButtonsNote => 'Бұл баптаулар төменгі тақта орталығында не көрсетілетінін және оған қандай қойындыларды бекітуге болатынын анықтайды. Тақтада бұрыннан тұрған қойындылар мұнда көрсетілмейді.';
+  String get bottomNavbarButtonsNote =>
+      'Бұл баптаулар төменгі тақта орталығында не көрсетілетінін және оған қандай қойындыларды бекітуге болатынын анықтайды. Тақтада бұрыннан тұрған қойындылар мұнда көрсетілмейді.';
 
   @override
   String get navYou => 'Сіз';
@@ -16621,7 +17749,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get cinemaSkipPrerolls => 'Кинотеатр режимін өткізіп жіберу түймесі';
 
   @override
-  String get cinemaSkipPrerollsDescription => 'Кинотеатр режиміндегі трейлерлер, жарнамалар және басқа да кіріспе роликтер кезінде «Өткізіп жіберу» түймесін көрсету.';
+  String get cinemaSkipPrerollsDescription =>
+      'Кинотеатр режиміндегі трейлерлер, жарнамалар және басқа да кіріспе роликтер кезінде «Өткізіп жіберу» түймесін көрсету.';
 
   @override
   String get detailsPage => 'Мәліметтер беті';
@@ -16636,7 +17765,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsSync => 'Баптауларды синхрондау';
 
   @override
-  String get settingsSyncSubtitle => 'Moonbase плагині арқылы синхрондау және жекешелендіру профильдері';
+  String get settingsSyncSubtitle =>
+      'Moonbase плагині арқылы синхрондау және жекешелендіру профильдері';
 
   @override
   String get navigationBar => 'Шарлау жолағы';
@@ -16648,10 +17778,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get arrangeRows => 'Қатарларды реттеу';
 
   @override
-  String get arrangeRowsSubtitle => 'Қатарларды қосып-өшіру және «Солға», «Оңға» түймелерімен жылжыту';
+  String get arrangeRowsSubtitle =>
+      'Қатарларды қосып-өшіру және «Солға», «Оңға» түймелерімен жылжыту';
 
   @override
-  String get homeRowsSubtitle => 'Қатарларды қосу немесе өшіру және ретін өзгерту';
+  String get homeRowsSubtitle =>
+      'Қатарларды қосу немесе өшіру және ретін өзгерту';
 
   @override
   String get rowOptions => 'Жол баптаулары';
@@ -16669,7 +17801,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get qualityAndDecoding => 'Сапа және декодтау';
 
   @override
-  String get qualityAndDecodingSubtitle => 'Битрейт, ажыратымдылық, декодтау, HDR және Dolby Vision';
+  String get qualityAndDecodingSubtitle =>
+      'Битрейт, ажыратымдылық, декодтау, HDR және Dolby Vision';
 
   @override
   String get skippingAndAutoplay => 'Өткізіп жіберу және автоойнату';
@@ -16678,43 +17811,54 @@ class AppLocalizationsKk extends AppLocalizations {
   String get advancedPlayback => 'Кеңейтілген ойнату';
 
   @override
-  String get advancedPlaybackSubtitle => 'Ойнатқышты бағыттау, сыртқы ойнатқыштар және mpv';
+  String get advancedPlaybackSubtitle =>
+      'Ойнатқышты бағыттау, сыртқы ойнатқыштар және mpv';
 
   @override
   String get advancedPlaybackOpenInExternalPlayer => 'Сыртқы ойнатқышта ашу';
 
   @override
-  String get advancedPlaybackTranscodeHigh => 'Ағынды транскодтау: жоғары сапа (1080p)';
+  String get advancedPlaybackTranscodeHigh =>
+      'Ағынды транскодтау: жоғары сапа (1080p)';
 
   @override
-  String get advancedPlaybackTranscodeMedium => 'Ағынды транскодтау: орташа сапа (720p)';
+  String get advancedPlaybackTranscodeMedium =>
+      'Ағынды транскодтау: орташа сапа (720p)';
 
   @override
-  String get advancedPlaybackTranscodeLow => 'Ағынды транскодтау: төмен сапа (480p)';
+  String get advancedPlaybackTranscodeLow =>
+      'Ағынды транскодтау: төмен сапа (480p)';
 
   @override
-  String get settingsAccountSubtitle => 'Кіру, PIN код, Балалар режимі, ата-ана бақылауы және баптауларды синхрондау';
+  String get settingsAccountSubtitle =>
+      'Кіру, PIN код, Балалар режимі, ата-ана бақылауы және баптауларды синхрондау';
 
   @override
   String get settingsGeneralSubtitle => 'Тіл, сағат, енгізу және өнімділік';
 
   @override
-  String get settingsAppearanceSubtitle => 'Шарлау, басты бет, кітапханалар, мәліметтер беті және безендіру';
+  String get settingsAppearanceSubtitle =>
+      'Шарлау, басты бет, кітапханалар, мәліметтер беті және безендіру';
 
   @override
-  String get settingsHomeScreenSubtitle => 'Жолдар, медиа жолақ, көрініс және сыртқы дереккөздер';
+  String get settingsHomeScreenSubtitle =>
+      'Жолдар, медиа жолақ, көрініс және сыртқы дереккөздер';
 
   @override
-  String get settingsLibrariesEntrySubtitle => 'Кітапханалардың көрінуі, реті және кітапхана беттері';
+  String get settingsLibrariesEntrySubtitle =>
+      'Кітапханалардың көрінуі, реті және кітапхана беттері';
 
   @override
-  String get settingsDetailsPageSubtitle => 'Орналасуы, түймелер, бөлімдер, рейтингтер және фондық музыка';
+  String get settingsDetailsPageSubtitle =>
+      'Орналасуы, түймелер, бөлімдер, рейтингтер және фондық музыка';
 
   @override
-  String get settingsPlaybackSubtitle => 'Ойнатқыш, сапа, аудио, субтитрлер, өткізіп жіберу және бірге қарау';
+  String get settingsPlaybackSubtitle =>
+      'Ойнатқыш, сапа, аудио, субтитрлер, өткізіп жіберу және бірге қарау';
 
   @override
-  String get settingsStorageSubtitle => 'Жүктеулер, сақтау орны және суреттер кэші';
+  String get settingsStorageSubtitle =>
+      'Жүктеулер, сақтау орны және суреттер кэші';
 
   @override
   String get settingsServicesSubtitle => 'Seerr және жетістік төсбелгілері';
@@ -16768,10 +17912,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get settingsPassthroughSettingsSection => 'Тікелей өткізу баптаулары';
 
   @override
-  String get settingsSeerrHomePageRowsSection => 'Басты беттегі Seerr қатарлары';
+  String get settingsSeerrHomePageRowsSection =>
+      'Басты беттегі Seerr қатарлары';
 
   @override
-  String get settingsSavedCustomHomeRowsSection => 'Басты беттегі сақталған арнаулы қатарлар';
+  String get settingsSavedCustomHomeRowsSection =>
+      'Басты беттегі сақталған арнаулы қатарлар';
 
   @override
   String get settingsRewatchSection => 'Қайта қарау';
@@ -16780,13 +17926,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get favoritesSwitchViewSection => 'Көріністі ауыстыру';
 
   @override
-  String get playerSettingsSubtitle => 'Басқару элементтері, жылжыту, ойнатқыш батырмалары және кадрлық алдын ала қарау';
+  String get playerSettingsSubtitle =>
+      'Басқару элементтері, жылжыту, ойнатқыш батырмалары және кадрлық алдын ала қарау';
 
   @override
   String get siloPasswordChangeTitle => 'Жаңа құпиясөзді таңдаңыз';
 
   @override
-  String get siloPasswordChangeMessage => 'Бұл аккаунтта уақытша құпиясөз орнатылған. Кіруді аяқтау үшін жаңа құпиясөзді таңдаңыз.';
+  String get siloPasswordChangeMessage =>
+      'Бұл аккаунтта уақытша құпиясөз орнатылған. Кіруді аяқтау үшін жаңа құпиясөзді таңдаңыз.';
 
   @override
   String get siloPasswordChangeNew => 'Жаңа құпиясөз';
@@ -16815,16 +17963,20 @@ class AppLocalizationsKk extends AppLocalizations {
   String get siloPasswordChangeMismatch => 'Құпиясөздер сәйкес келмейді';
 
   @override
-  String get siloPasswordChangeSameAsTemporary => 'Уақытша құпиясөзден өзгеше құпиясөз таңдаңыз';
+  String get siloPasswordChangeSameAsTemporary =>
+      'Уақытша құпиясөзден өзгеше құпиясөз таңдаңыз';
 
   @override
-  String get siloPasswordChangeFailed => 'Құпиясөзді өзгерту мүмкін болмады. Қайта әрекет етіңіз.';
+  String get siloPasswordChangeFailed =>
+      'Құпиясөзді өзгерту мүмкін болмады. Қайта әрекет етіңіз.';
 
   @override
-  String get siloPasswordChangeUnavailable => 'Бұл аккаунтта уақытша құпиясөз орнатылған, ал бұл сервер оны осында өзгертуге рұқсат бермейді. Құпиясөзді Silo веб-қолданбасында өзгертіп, қайта кіріңіз.';
+  String get siloPasswordChangeUnavailable =>
+      'Бұл аккаунтта уақытша құпиясөз орнатылған, ал бұл сервер оны осында өзгертуге рұқсат бермейді. Құпиясөзді Silo веб-қолданбасында өзгертіп, қайта кіріңіз.';
 
   @override
-  String get siloPasswordChangedSignInAgain => 'Құпиясөзіңіз өзгертілді. Жаңа құпиясөзбен кіріңіз.';
+  String get siloPasswordChangedSignInAgain =>
+      'Құпиясөзіңіз өзгертілді. Жаңа құпиясөзбен кіріңіз.';
 
   @override
   String get siloServerRowSubtitle => 'Серверіңізден';
@@ -16859,7 +18011,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get playlistNoMatchingTracks => 'Белсенді сүзгілерге сәйкес келетін тректер жоқ';
+  String get playlistNoMatchingTracks =>
+      'Белсенді сүзгілерге сәйкес келетін тректер жоқ';
 
   @override
   String get librarySortPlaylistOrder => 'Ойнату тізімінің реті';
@@ -16916,7 +18069,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get shuffleBackdrops => 'Фондық суреттерді араластыру';
 
   @override
-  String get shuffleBackdropsDescription => 'Фондық суреттерді сервер ретімен немесе кездейсоқ тәртіппен көрсету';
+  String get shuffleBackdropsDescription =>
+      'Фондық суреттерді сервер ретімен немесе кездейсоқ тәртіппен көрсету';
 
   @override
   String get backdropDuration => 'Фондық суретті көрсету ұзақтығы';
@@ -16943,7 +18097,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get playbackInfoWhy => 'Себебі';
 
   @override
-  String get playbackInfoServerCompatibilityCheck => 'Сервер үйлесімділігін тексеру';
+  String get playbackInfoServerCompatibilityCheck =>
+      'Сервер үйлесімділігін тексеру';
 
   @override
   String get playbackInfoBitrateUnavailable => 'Битрейт қолжетімсіз';
@@ -16994,18 +18149,25 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String playbackInfoResolutionConverted(String name, String size, String source) {
+  String playbackInfoResolutionConverted(
+    String name,
+    String size,
+    String source,
+  ) {
     return '$name ($size, $source нұсқасынан түрлендірілген)';
   }
 
   @override
-  String get playbackInfoNoteDirectPlay => 'Түпнұсқа файл өзгеріссіз ойнатылуда.';
+  String get playbackInfoNoteDirectPlay =>
+      'Түпнұсқа файл өзгеріссіз ойнатылуда.';
 
   @override
-  String get playbackInfoNoteDirectStream => 'Сервер файлды түрлендірмей, қайта бумалауда.';
+  String get playbackInfoNoteDirectStream =>
+      'Сервер файлды түрлендірмей, қайта бумалауда.';
 
   @override
-  String get playbackInfoNoteLiveRelay => 'Сервер арнаны түрлендірмей тікелей таратуда.';
+  String get playbackInfoNoteLiveRelay =>
+      'Сервер арнаны түрлендірмей тікелей таратуда.';
 
   @override
   String playbackInfoFrameRateFrom(String rate, String source) {
@@ -17061,52 +18223,66 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoNoteTranscodeVideo => 'Бұл құрылғыда ойнату үшін сервер бейнені түрлендіруде.';
+  String get playbackInfoNoteTranscodeVideo =>
+      'Бұл құрылғыда ойнату үшін сервер бейнені түрлендіруде.';
 
   @override
-  String get playbackInfoNoteTranscodeAudio => 'Бұл құрылғыда ойнату үшін сервер аудионы түрлендіруде.';
+  String get playbackInfoNoteTranscodeAudio =>
+      'Бұл құрылғыда ойнату үшін сервер аудионы түрлендіруде.';
 
   @override
-  String get playbackInfoNoteTranscodeBoth => 'Бұл құрылғыда ойнату үшін сервер бейне мен аудионы түрлендіруде.';
+  String get playbackInfoNoteTranscodeBoth =>
+      'Бұл құрылғыда ойнату үшін сервер бейне мен аудионы түрлендіруде.';
 
   @override
-  String get playbackInfoNoteTranscodeUnknown => 'Бұл құрылғыда ойнату үшін сервер осы файлды түрлендіруде.';
+  String get playbackInfoNoteTranscodeUnknown =>
+      'Бұл құрылғыда ойнату үшін сервер осы файлды түрлендіруде.';
 
   @override
-  String get playbackInfoNoteTranscodeVideoBitrate => 'Ағын шегінен аспау үшін сервер бейнені түрлендіріп жатыр.';
+  String get playbackInfoNoteTranscodeVideoBitrate =>
+      'Ағын шегінен аспау үшін сервер бейнені түрлендіріп жатыр.';
 
   @override
-  String get playbackInfoNoteTranscodeAudioBitrate => 'Ағын шегінен аспау үшін сервер аудионы түрлендіріп жатыр.';
+  String get playbackInfoNoteTranscodeAudioBitrate =>
+      'Ағын шегінен аспау үшін сервер аудионы түрлендіріп жатыр.';
 
   @override
-  String get playbackInfoNoteTranscodeBothBitrate => 'Ағын шегінен аспау үшін сервер бейне мен аудионы түрлендіріп жатыр.';
+  String get playbackInfoNoteTranscodeBothBitrate =>
+      'Ағын шегінен аспау үшін сервер бейне мен аудионы түрлендіріп жатыр.';
 
   @override
-  String get playbackInfoNoteTranscodeUnknownBitrate => 'Ағын шегінен аспау үшін сервер бұл файлды түрлендіріп жатыр.';
+  String get playbackInfoNoteTranscodeUnknownBitrate =>
+      'Ағын шегінен аспау үшін сервер бұл файлды түрлендіріп жатыр.';
 
   @override
   String get playbackInfoNoteOffline => 'Жүктеп алынған көшірме ойнатылуда.';
 
   @override
-  String get playbackInfoWhyForced => 'Баптауларда транскодтау мәжбүрлі түрде қосылған';
+  String get playbackInfoWhyForced =>
+      'Баптауларда транскодтау мәжбүрлі түрде қосылған';
 
   @override
   String get playbackInfoWhyBitrate => 'Битрейт ағын шегінен жоғары';
 
   @override
-  String get playbackInfoWhyContainer => 'Бұл құрылғы осы файл түрін ойната алмайды';
+  String get playbackInfoWhyContainer =>
+      'Бұл құрылғы осы файл түрін ойната алмайды';
 
   @override
-  String get playbackInfoWhyVideo => 'Бұл құрылғы осы бейне пішімін ойната алмайды';
+  String get playbackInfoWhyVideo =>
+      'Бұл құрылғы осы бейне пішімін ойната алмайды';
 
   @override
-  String get playbackInfoWhyHdr => 'Бұл құрылғы осы HDR пішімін көрсете алмайды';
+  String get playbackInfoWhyHdr =>
+      'Бұл құрылғы осы HDR пішімін көрсете алмайды';
 
   @override
-  String get playbackInfoWhyAudio => 'Бұл құрылғы осы аудио пішімін ойната алмайды';
+  String get playbackInfoWhyAudio =>
+      'Бұл құрылғы осы аудио пішімін ойната алмайды';
 
   @override
-  String get playbackInfoWhySubtitles => 'Субтитрлер бейнеге кіріктіріліп жатыр';
+  String get playbackInfoWhySubtitles =>
+      'Субтитрлер бейнеге кіріктіріліп жатыр';
 
   @override
   String get playbackInfoWhyOther => 'Файлды тікелей ойнату мүмкін болмады';
@@ -17157,10 +18333,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoWhyInterlaced => 'Бұл құрылғы жоларалық бейнені ойната алмайды';
+  String get playbackInfoWhyInterlaced =>
+      'Бұл құрылғы жоларалық бейнені ойната алмайды';
 
   @override
-  String get playbackInfoWhyAnamorphic => 'Бұл құрылғы анаморфты бейнені ойната алмайды';
+  String get playbackInfoWhyAnamorphic =>
+      'Бұл құрылғы анаморфты бейнені ойната алмайды';
 
   @override
   String playbackInfoWhyHdrName(String range) {
@@ -17196,7 +18374,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get playbackInfoWhyAudioExternal => 'Аудиожол бөлек файлда орналасқан';
 
   @override
-  String get playbackInfoWhySecondaryAudio => 'Бұл құрылғы тек бірінші аудиожолды ойната алады';
+  String get playbackInfoWhySecondaryAudio =>
+      'Бұл құрылғы тек бірінші аудиожолды ойната алады';
 
   @override
   String playbackInfoWhySubtitleFormat(String format) {
@@ -17222,7 +18401,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get playerTransportPosition => 'Ойнату түймелері';
 
   @override
-  String get playerTransportPositionDescription => 'Ойнату, өткізіп жіберу және жылжыту түймелерін бейне ортасында немесе төменгі жолақта көрсету';
+  String get playerTransportPositionDescription =>
+      'Ойнату, өткізіп жіберу және жылжыту түймелерін бейне ортасында немесе төменгі жолақта көрсету';
 
   @override
   String get playerTransportOnScreen => 'Экранда';
@@ -17270,17 +18450,21 @@ class AppLocalizationsKk extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       minutes,
       locale: localeName,
-      other: 'Бұл көрсетілім $minutes минут бұрын басталған, сондықтан жазбаға басы түспей қалады.',
-      one: 'Бұл көрсетілім $minutes минут бұрын басталған, сондықтан жазбаға басы түспей қалады.',
+      other:
+          'Бұл көрсетілім $minutes минут бұрын басталған, сондықтан жазбаға басы түспей қалады.',
+      one:
+          'Бұл көрсетілім $minutes минут бұрын басталған, сондықтан жазбаға басы түспей қалады.',
     );
     return '$_temp0';
   }
 
   @override
-  String get recordPromptAlsoRecordLater => 'Жазба толық болуы үшін алдағы көрсетілімді де жазу керек пе?';
+  String get recordPromptAlsoRecordLater =>
+      'Жазба толық болуы үшін алдағы көрсетілімді де жазу керек пе?';
 
   @override
-  String get recordPromptSearchLater => 'Толық жазба алу үшін алдағы көрсетілім табылғанда оны да автоматты түрде жазу керек пе?';
+  String get recordPromptSearchLater =>
+      'Толық жазба алу үшін алдағы көрсетілім табылғанда оны да автоматты түрде жазу керек пе?';
 
   @override
   String get recordPromptNow => 'Қазір';
@@ -17300,10 +18484,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get recordPromptUncertainMatch => 'Тек атауы мен сипаттамасы бойынша сәйкестендірілді. Бұл сол бағдарлама екеніне көз жеткізіңіз.';
+  String get recordPromptUncertainMatch =>
+      'Тек атауы мен сипаттамасы бойынша сәйкестендірілді. Бұл сол бағдарлама екеніне көз жеткізіңіз.';
 
   @override
-  String get recordPromptDescriptionsDiffer => 'Сипаттамалар әртүрлі, сондықтан бұл басқа бағдарлама болуы мүмкін.';
+  String get recordPromptDescriptionsDiffer =>
+      'Сипаттамалар әртүрлі, сондықтан бұл басқа бағдарлама болуы мүмкін.';
 
   @override
   String recordPromptSameEpisode(int season, int episode) {
@@ -17339,13 +18525,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get laterShowingOnlyRequested => 'Алдағы көрсетілім жазылады.';
 
   @override
-  String get unableToRequestLaterShowingOnly => 'Алдағы көрсетілімге сұраныс жіберілмеді, сондықтан ештеңе жазылмайды.';
+  String get unableToRequestLaterShowingOnly =>
+      'Алдағы көрсетілімге сұраныс жіберілмеді, сондықтан ештеңе жазылмайды.';
 
   @override
-  String get laterShowingRequested => 'Жазба басталды. Кейінгі көрсетілім де жазылады.';
+  String get laterShowingRequested =>
+      'Жазба басталды. Кейінгі көрсетілім де жазылады.';
 
   @override
-  String get unableToRequestLaterShowing => 'Жазба басталды, бірақ кейінгі көрсетілімді сұрау мүмкін болмады.';
+  String get unableToRequestLaterShowing =>
+      'Жазба басталды, бірақ кейінгі көрсетілімді сұрау мүмкін болмады.';
 
   @override
   String get siloCodeSignIn => 'Кодпен кіру';
@@ -17356,10 +18545,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get siloCodeSignInInstructionNoLink => 'Кіріп тұрған құрылғыдағы Silo қолданбасына осы кодты енгізіңіз:';
+  String get siloCodeSignInInstructionNoLink =>
+      'Кіріп тұрған құрылғыдағы Silo қолданбасына осы кодты енгізіңіз:';
 
   @override
-  String get siloCodeSignInOpened => 'Код табылды. Екінші құрылғыңызда кіруді растаңыз.';
+  String get siloCodeSignInOpened =>
+      'Код табылды. Екінші құрылғыңызда кіруді растаңыз.';
 
   @override
   String get siloCodeSignInDenied => 'Бұл кіру сұранысы қабылданбады.';
@@ -17371,7 +18562,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get siloCodeSignInOff => 'Бұл серверде кодпен кіру өшірілген.';
 
   @override
-  String get siloCodeSignInPasswordChangeRequired => 'Бұл аккаунтта уақытша құпиясөз орнатылған. Оны ауыстыру үшін құпиясөзбен бір рет кіріңіз.';
+  String get siloCodeSignInPasswordChangeRequired =>
+      'Бұл аккаунтта уақытша құпиясөз орнатылған. Оны ауыстыру үшін құпиясөзбен бір рет кіріңіз.';
 
   @override
   String get siloApproveSignIn => 'Кіруді растау';
@@ -17386,7 +18578,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get siloApproveSignInDone => 'Расталды. Екінші құрылғы кіріп жатыр.';
 
   @override
-  String get siloApproveSignInNoRequest => 'Бұл код бойынша күтудегі кіру сұранысы жоқ. Кодты тексеріңіз немесе екінші құрылғыда жаңа код алыңыз.';
+  String get siloApproveSignInNoRequest =>
+      'Бұл код бойынша күтудегі кіру сұранысы жоқ. Кодты тексеріңіз немесе екінші құрылғыда жаңа код алыңыз.';
 
   @override
   String get siloNativeOfferTitle => 'Silo серверіне тікелей қосылу керек пе?';
@@ -17403,13 +18596,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get siloNativeOfferKeep => 'Jellyfin қалдыру';
 
   @override
-  String get siloAppUpdateRequired => 'Бұл Silo сервері үшін Moonfin қолданбасының жаңарақ нұсқасы қажет. Пайдалану үшін оны жаңартыңыз.';
+  String get siloAppUpdateRequired =>
+      'Бұл Silo сервері үшін Moonfin қолданбасының жаңарақ нұсқасы қажет. Пайдалану үшін оны жаңартыңыз.';
 
   @override
-  String get siloServerUpdateRequired => 'Бұл Silo сервері осы Moonfin нұсқасы үшін тым ескі. Пайдалану үшін Silo серверін жаңартыңыз.';
+  String get siloServerUpdateRequired =>
+      'Бұл Silo сервері осы Moonfin нұсқасы үшін тым ескі. Пайдалану үшін Silo серверін жаңартыңыз.';
 
   @override
-  String get siloTooManyAttempts => 'Әрекеттер тым көп. Кейінірек қайта әрекет етіңіз.';
+  String get siloTooManyAttempts =>
+      'Әрекеттер тым көп. Кейінірек қайта әрекет етіңіз.';
 
   @override
   String siloTooManyAttemptsWait(String wait) {
@@ -17417,7 +18613,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get siloServerBusy => 'Сервер бос емес немесе әлі іске қосылуда. Кейінірек қайта әрекет етіңіз.';
+  String get siloServerBusy =>
+      'Сервер бос емес немесе әлі іске қосылуда. Кейінірек қайта әрекет етіңіз.';
 
   @override
   String siloServerBusyWait(String wait) {
@@ -17447,16 +18644,19 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get siloPlaybackUnavailable => 'Бұл Silo серверінде ойнату қолжетімсіз.';
+  String get siloPlaybackUnavailable =>
+      'Бұл Silo серверінде ойнату қолжетімсіз.';
 
   @override
-  String get siloPlaybackUpdateRequired => 'Ойнату үшін бұл Silo серверіне Moonfin қолданбасының жаңарақ нұсқасы қажет.';
+  String get siloPlaybackUpdateRequired =>
+      'Ойнату үшін бұл Silo серверіне Moonfin қолданбасының жаңарақ нұсқасы қажет.';
 
   @override
   String get siloPlaybackEndedOnServer => 'Ойнату Silo серверінде тоқтатылды.';
 
   @override
-  String get siloPlaybackStoppedOnServer => 'Ойнату Silo серверінде тоқтатылды.';
+  String get siloPlaybackStoppedOnServer =>
+      'Ойнату Silo серверінде тоқтатылды.';
 
   @override
   String siloPinTitle(String name) {
@@ -17476,7 +18676,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get siloPinWrong => 'Бұл PIN коды дұрыс емес.';
 
   @override
-  String get siloPinLocked => 'Қате PIN коды тым көп енгізілді. Кейінірек қайта әрекет етіңіз.';
+  String get siloPinLocked =>
+      'Қате PIN коды тым көп енгізілді. Кейінірек қайта әрекет етіңіз.';
 
   @override
   String siloPinLockedWait(String wait) {
@@ -17484,7 +18685,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get siloPinFailed => 'PIN кодын тексеру мүмкін болмады. Қайта әрекет етіңіз.';
+  String get siloPinFailed =>
+      'PIN кодын тексеру мүмкін болмады. Қайта әрекет етіңіз.';
 
   @override
   String trailerCount(int count) {
@@ -17509,13 +18711,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get rommAccount => 'RomM аккаунты';
 
   @override
-  String get rommAccountIntro => 'Өз RomM кітапханаңыздағы ойындарды ойнау және сақталған деректерді RomM жүйесінде сақтау үшін RomM аккаунтын байланыстырыңыз.';
+  String get rommAccountIntro =>
+      'Өз RomM кітапханаңыздағы ойындарды ойнау және сақталған деректерді RomM жүйесінде сақтау үшін RomM аккаунтын байланыстырыңыз.';
 
   @override
   String get rommLinkAccount => 'RomM аккаунтын байланыстыру';
 
   @override
-  String get rommLinkInstructions => 'Аккаунтыңызды байланыстыру үшін RomM жүйесіне кіріп, осы кодты енгізіңіз.';
+  String get rommLinkInstructions =>
+      'Аккаунтыңызды байланыстыру үшін RomM жүйесіне кіріп, осы кодты енгізіңіз.';
 
   @override
   String rommLinkScanOrVisit(String url) {
@@ -17526,7 +18730,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get rommOpen => 'RomM ашу';
 
   @override
-  String get rommWaitingForApproval => 'RomM жүйесінде кодты растауыңызды күтуде...';
+  String get rommWaitingForApproval =>
+      'RomM жүйесінде кодты растауыңызды күтуде...';
 
   @override
   String rommLinkedAs(String username) {
@@ -17537,25 +18742,30 @@ class AppLocalizationsKk extends AppLocalizations {
   String get rommLinked => 'RomM аккаунтыңыз байланыстырылды.';
 
   @override
-  String get rommUnlinkNote => 'Байланысты үзсеңіз, BooPlayer енді RomM кілтіңізді пайдаланбайды. Кілтті RomM жүйесіндегі API токендеріңізден өзіңіз алып тастағанша, ол сонда қала береді.';
+  String get rommUnlinkNote =>
+      'Байланысты үзсеңіз, BooPlayer енді RomM кілтіңізді пайдаланбайды. Кілтті RomM жүйесіндегі API токендеріңізден өзіңіз алып тастағанша, ол сонда қала береді.';
 
   @override
   String get rommUnlink => 'Байланысты үзу';
 
   @override
-  String get rommLinkExpired => 'Код расталмай тұрып мерзімі өтіп кетті. Жаңа код алу үшін қайта байланыстырыңыз.';
+  String get rommLinkExpired =>
+      'Код расталмай тұрып мерзімі өтіп кетті. Жаңа код алу үшін қайта байланыстырыңыз.';
 
   @override
-  String get rommLinkDenied => 'Байланыстыру сұранысы RomM жүйесінде қабылданбады.';
+  String get rommLinkDenied =>
+      'Байланыстыру сұранысы RomM жүйесінде қабылданбады.';
 
   @override
-  String get rommUnreachable => 'BooPlayer қолданбасы RomM серверіне қосыла алмады. Сәлден соң қайта әрекет етіңіз.';
+  String get rommUnreachable =>
+      'BooPlayer қолданбасы RomM серверіне қосыла алмады. Сәлден соң қайта әрекет етіңіз.';
 
   @override
   String get rommNotAvailable => 'Бұл серверде RomM кітапханасы жоқ.';
 
   @override
-  String get rommAccountLoadFailed => 'RomM аккаунтыңызды жүктеу мүмкін болмады.';
+  String get rommAccountLoadFailed =>
+      'RomM аккаунтыңызды жүктеу мүмкін болмады.';
 
   @override
   String get reviews => 'Пікірлер';
@@ -17578,10 +18788,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get readOnTmdb => 'TMDB сайтынан оқу';
 
   @override
-  String get embyOnlyAddServerSubtitle => 'With your Emby Connect account, or by address';
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
 
   @override
-  String get embyOnlyAddressChoice => 'An Emby server on your network or online';
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
 
   @override
   String get embyOnlyDetectNote => 'Works with Emby servers.';
@@ -17592,22 +18804,27 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get addServerButtonSubtitle => 'Мекенжай арқылы немесе Plex не Emby Connect аккаунтымен';
+  String get addServerButtonSubtitle =>
+      'Мекенжай арқылы немесе Plex не Emby Connect аккаунтымен';
 
   @override
   String get addServerChooseHow => 'Қосылу тәсілін таңдаңыз.';
 
   @override
-  String get addServerAddressChoice => 'Желіңіздегі немесе онлайн Jellyfin, Emby не Silo';
+  String get addServerAddressChoice =>
+      'Желіңіздегі немесе онлайн Jellyfin, Emby не Silo';
 
   @override
-  String get addServerPlexChoice => 'Серверлерін табу үшін Plex аккаунтыңызды қолданыңыз';
+  String get addServerPlexChoice =>
+      'Серверлерін табу үшін Plex аккаунтыңызды қолданыңыз';
 
   @override
-  String get addServerAddressHelp => 'Браузерде ашатын дәл сол мекенжай, портын қоса алғанда.';
+  String get addServerAddressHelp =>
+      'Браузерде ашатын дәл сол мекенжай, портын қоса алғанда.';
 
   @override
-  String get addServerDetectNote => 'Jellyfin, Emby және Silo серверлерімен жұмыс істейді. Plex мекенжайы енгізілсе, Plex жүйесіне кіру беті ашылады.';
+  String get addServerDetectNote =>
+      'Jellyfin, Emby және Silo серверлерімен жұмыс істейді. Plex мекенжайы енгізілсе, Plex жүйесіне кіру беті ашылады.';
 
   @override
   String addServerChecking(String address) {
@@ -17615,7 +18832,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get addServerUnreachableDetail => 'Мекенжай мен портты және сервердің жұмыс істеп тұрғанын тексеріңіз.';
+  String get addServerUnreachableDetail =>
+      'Мекенжай мен портты және сервердің жұмыс істеп тұрғанын тексеріңіз.';
 
   @override
   String get addServerFound => 'Сервер табылды';
@@ -17719,7 +18937,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get musicMixRediscover => 'Қайта ашу';
 
   @override
-  String get musicMixRediscoverSubtitle => 'Соңғы кезде ойнатпаған таңдаулыларыңыз';
+  String get musicMixRediscoverSubtitle =>
+      'Соңғы кезде ойнатпаған таңдаулыларыңыз';
 
   @override
   String get musicSortMostAlbums => 'Альбомдары ең көп';
@@ -17768,10 +18987,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get bookDiscoverFeatured => 'Ұсынылған';
 
   @override
-  String get bookReaderControlsAutoHide => 'Басқару элементтері автоматты түрде жасырылады';
+  String get bookReaderControlsAutoHide =>
+      'Басқару элементтері автоматты түрде жасырылады';
 
   @override
-  String get bookReaderControlsStayVisible => 'Басқару элементтері көрініп тұрады';
+  String get bookReaderControlsStayVisible =>
+      'Басқару элементтері көрініп тұрады';
 
   @override
   String get settingsLivePreview => 'Тікелей алдын ала қарау';
@@ -17796,22 +19017,34 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
+  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(
+    String setting,
+    String group,
+    String disabled,
+  ) {
     return 'Басты бетте «Альбомдар», «Орындаушылар» немесе «Аудио ойнату тізімдері» қатарларын көру үшін алдымен «$setting» баптауын қосыңыз. Содан кейін «Қатарлар» бөліміне өтіп, «$disabled» астындағы «$group» тобын ашыңыз да, біреуін қосыңыз.';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRows(String group, String disabled) {
+  String settingsPreviewCollectionsOffInHomeRows(
+    String group,
+    String disabled,
+  ) {
     return '«Жинақтар» жолы өшірулі. Оны көрсету үшін «Жолдар» бөліміне өтіп, $disabled астынан $group тобын ашып, оны қосыңыз.';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
+  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(
+    String setting,
+    String group,
+    String disabled,
+  ) {
     return 'Басты бетте «Жинақтар» жолын көру үшін алдымен $setting параметрін қосыңыз. Содан кейін «Жолдар» бөліміне өтіп, $disabled астынан $group тобын ашып, оны қосыңыз.';
   }
 
   @override
-  String get settingsPreviewRowsOffInKidsMode => 'Балалар режимі бұл қатарларды «Басты бет» экранынан жасырады, сондықтан бұл баптаулар оны өзгертпейді.';
+  String get settingsPreviewRowsOffInKidsMode =>
+      'Балалар режимі бұл қатарларды «Басты бет» экранынан жасырады, сондықтан бұл баптаулар оны өзгертпейді.';
 
   @override
   String settingsPreviewNeedsRowInRows(String disabled) {
@@ -17824,19 +19057,24 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get settingsPreviewKeptOffByKidsMode => 'Балалар режимі мұны «Басты бет» экранынан жасырады';
+  String get settingsPreviewKeptOffByKidsMode =>
+      'Балалар режимі мұны «Басты бет» экранынан жасырады';
 
   @override
-  String get settingsPreviewAudioRowsEmpty => 'Көрсететін музыка жоқ, сондықтан Басты бетте бұл жолдар көрсетілмейді.';
+  String get settingsPreviewAudioRowsEmpty =>
+      'Көрсететін музыка жоқ, сондықтан Басты бетте бұл жолдар көрсетілмейді.';
 
   @override
-  String get settingsPreviewRowsEmpty => 'Бұл қатарларда көрсететін ештеңе жоқ, сондықтан олар Басты бетте көрсетілмейді.';
+  String get settingsPreviewRowsEmpty =>
+      'Бұл қатарларда көрсететін ештеңе жоқ, сондықтан олар Басты бетте көрсетілмейді.';
 
   @override
-  String get settingsPreviewCollectionsEmpty => 'Көрсететін жинақтар жоқ, сондықтан Басты бетте бұл жол көрсетілмейді.';
+  String get settingsPreviewCollectionsEmpty =>
+      'Көрсететін жинақтар жоқ, сондықтан Басты бетте бұл жол көрсетілмейді.';
 
   @override
-  String get settingsPreviewShowEpisodesNote => 'Бұл тек «Жолдар» бөліміне қосылған жеке жинақ жолдарын өзгертеді. «Жинақтар» жолы бұрынғыдай қалады.';
+  String get settingsPreviewShowEpisodesNote =>
+      'Бұл тек «Жолдар» бөліміне қосылған жеке жинақ жолдарын өзгертеді. «Жинақтар» жолы бұрынғыдай қалады.';
 
   @override
   String get settingsPreviewSaved => 'Сақталды';
@@ -17856,7 +19094,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get showCalendarButton => 'Күнтізбе батырмасын көрсету';
 
   @override
-  String get showCalendarButtonSubtitle => 'Навигация жолағында алдағы бөлімдер мен фильмдер күнтізбесін көрсету';
+  String get showCalendarButtonSubtitle =>
+      'Навигация жолағында алдағы бөлімдер мен фильмдер күнтізбесін көрсету';
 
   @override
   String get calendarFullCalendar => 'Толық күнтізбе';
@@ -17939,19 +19178,23 @@ class AppLocalizationsKk extends AppLocalizations {
   String get calendarMovieDetails => 'Фильм мәліметтері';
 
   @override
-  String get calendarProblemAdminsOnly => 'Бұл серверде күнтізбе тек әкімшілерге қолжетімді.';
+  String get calendarProblemAdminsOnly =>
+      'Бұл серверде күнтізбе тек әкімшілерге қолжетімді.';
 
   @override
-  String get calendarProblemNeedsSeerr => 'Күнтізбені жүктеу үшін әкімші BooPlayer қолданбасында Seerr сервисіне кіруі керек.';
+  String get calendarProblemNeedsSeerr =>
+      'Күнтізбені жүктеу үшін әкімші BooPlayer қолданбасында Seerr сервисіне кіруі керек.';
 
   @override
-  String get calendarProblemNotConfigured => 'Әзірге Sonarr немесе Radarr сервері байланыстырылмаған.';
+  String get calendarProblemNotConfigured =>
+      'Әзірге Sonarr немесе Radarr сервері байланыстырылмаған.';
 
   @override
   String get calendarProblemFailed => 'Күнтізбені жүктеу мүмкін болмады.';
 
   @override
-  String get calendarSettingsSubtitle => 'Күнтізбе стилі, сүзгілері және әрекеттері';
+  String get calendarSettingsSubtitle =>
+      'Күнтізбе стилі, сүзгілері және әрекеттері';
 
   @override
   String get calendarSettingsView => 'Көру';
@@ -17960,7 +19203,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get calendarSettingsStyle => 'Күнтізбе стилі';
 
   @override
-  String get calendarSettingsStyleDescription => '«Күнтізбе» түймесі арқылы ашылатын көрініс. Екі режимде де толық ай бір басуда қолжетімді.';
+  String get calendarSettingsStyleDescription =>
+      '«Күнтізбе» түймесі арқылы ашылатын көрініс. Екі режимде де толық ай бір басуда қолжетімді.';
 
   @override
   String get calendarSettingsStyleAgenda => 'Күн тәртібі';
@@ -17978,7 +19222,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get calendarSettingsScope => 'Көрсету';
 
   @override
-  String get calendarSettingsScopeDescription => '«Менің сериалдарым» таңдауы таңдаулыларға қосқан немесе қарауды бастаған сериалдарыңызды ғана көрсетеді';
+  String get calendarSettingsScopeDescription =>
+      '«Менің сериалдарым» таңдауы таңдаулыларға қосқан немесе қарауды бастаған сериалдарыңызды ғана көрсетеді';
 
   @override
   String get calendarSettingsScopeEverything => 'Барлығы';
@@ -17990,25 +19235,29 @@ class AppLocalizationsKk extends AppLocalizations {
   String get calendarSettingsUnmonitored => 'Бақыланбайтындарды қосу';
 
   @override
-  String get calendarSettingsUnmonitoredSubtitle => 'Sonarr мен Radarr жүктеуге белгілемеген бөлімдер мен фильмдерді де көрсету';
+  String get calendarSettingsUnmonitoredSubtitle =>
+      'Sonarr мен Radarr жүктеуге белгілемеген бөлімдер мен фильмдерді де көрсету';
 
   @override
   String get calendarSettingsSpecials => 'Ерекшеліктер';
 
   @override
-  String get calendarSettingsSpecialsSubtitle => '0 маусым бөлімдері, мысалы, қосымша материалдар мен мерекелік шығарылымдар';
+  String get calendarSettingsSpecialsSubtitle =>
+      '0 маусым бөлімдері, мысалы, қосымша материалдар мен мерекелік шығарылымдар';
 
   @override
   String get calendarSettingsBadges => 'Премьера және финал белгілері';
 
   @override
-  String get calendarSettingsBadgesSubtitle => 'Премьераларды, финалдарды және жаңа маусымдарды белгілеу';
+  String get calendarSettingsBadgesSubtitle =>
+      'Премьераларды, финалдарды және жаңа маусымдарды белгілеу';
 
   @override
   String get calendarSettingsColorBy => 'Түспен белгілеу';
 
   @override
-  String get calendarSettingsColorByDescription => '«Түр» бөлімдер мен фильмдерді ажыратады. «Күй» кітапханаңызда барын, жақында шығатынын немесе жоғын көрсетеді.';
+  String get calendarSettingsColorByDescription =>
+      '«Түр» бөлімдер мен фильмдерді ажыратады. «Күй» кітапханаңызда барын, жақында шығатынын немесе жоғын көрсетеді.';
 
   @override
   String get calendarSettingsColorByType => 'Түр';
@@ -18017,13 +19266,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get calendarSettingsImageType => 'Карточка суреті';
 
   @override
-  String get calendarSettingsImageTypeDescription => '«Кері санақ» жолдарындағы сурет';
+  String get calendarSettingsImageTypeDescription =>
+      '«Кері санақ» жолдарындағы сурет';
 
   @override
   String get calendarSettingsSpoilerSafe => 'Спойлерсіз';
 
   @override
-  String get calendarSettingsSpoilerSafeSubtitle => 'Әлі қарамаған сериал бөлімдерінің атаулары мен кадрларын жасыру';
+  String get calendarSettingsSpoilerSafeSubtitle =>
+      'Әлі қарамаған сериал бөлімдерінің атаулары мен кадрларын жасыру';
 
   @override
   String get calendarSettingsActions => 'Әрекеттер';
@@ -18032,7 +19283,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get calendarSettingsSelectAction => 'Элементті таңдау';
 
   @override
-  String get calendarSettingsSelectActionDescription => 'Кітапханаңызда бар элементке OK басқанда немесе түрткенде орындалатын әрекет';
+  String get calendarSettingsSelectActionDescription =>
+      'Кітапханаңызда бар элементке OK басқанда немесе түрткенде орындалатын әрекет';
 
   @override
   String get calendarSettingsSelectDetails => 'Мәліметтерді ашу';
@@ -18044,25 +19296,29 @@ class AppLocalizationsKk extends AppLocalizations {
   String get calendarSettingsRequestButton => 'Сұраныс түймесі';
 
   @override
-  String get calendarSettingsRequestButtonSubtitle => 'Жетіспейтін фильмдер мен маусымдарда Seerr сұраныс түймесін көрсету';
+  String get calendarSettingsRequestButtonSubtitle =>
+      'Жетіспейтін фильмдер мен маусымдарда Seerr сұраныс түймесін көрсету';
 
   @override
   String get calendarSettingsReminders => 'Еске салулар';
 
   @override
-  String get calendarSettingsRemindersSubtitle => 'Туынды кітапханаңызға қосылғанда хабарлама жіберетін «Еске салу» түймесін көрсету';
+  String get calendarSettingsRemindersSubtitle =>
+      'Туынды кітапханаңызға қосылғанда хабарлама жіберетін «Еске салу» түймесін көрсету';
 
   @override
   String get calendarRowSeeAll => '«Барлығын көру» картасы';
 
   @override
-  String get calendarRowSeeAllSubtitle => 'Алдағы жолдардың соңына күнтізбені ашатын карта қосу';
+  String get calendarRowSeeAllSubtitle =>
+      'Алдағы жолдардың соңына күнтізбені ашатын карта қосу';
 
   @override
   String get showNextAirDate => 'Соңында келесі бөлімнің шығу күні';
 
   @override
-  String get showNextAirDateSubtitle => 'Келесі бөлім кітапханаңызда әлі жоқ болса, бөлім соңындағы карточкада оның эфир уақыты көрсетіледі';
+  String get showNextAirDateSubtitle =>
+      'Келесі бөлім кітапханаңызда әлі жоқ болса, бөлім соңындағы карточкада оның эфир уақыты көрсетіледі';
 
   @override
   String get afterHoursTitle => 'After Hours';
@@ -18127,7 +19383,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursArcade => 'Аркада';
 
   @override
-  String get afterHoursLandscapeNote => 'Ойын кезінде экран көлденең қалыпқа бұрылады';
+  String get afterHoursLandscapeNote =>
+      'Ойын кезінде экран көлденең қалыпқа бұрылады';
 
   @override
   String get afterHoursTouch => 'Сенсор';
@@ -18148,16 +19405,20 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursBufferRun => 'Буферлік жүгіріс';
 
   @override
-  String get afterHoursBufferRunGenre => 'Тартылыс күші ауысатын шексіз жүгіріс';
+  String get afterHoursBufferRunGenre =>
+      'Тартылыс күші ауысатын шексіз жүгіріс';
 
   @override
-  String get afterHoursBufferRunPitch => 'Жүктеу экранындағы жүгірушіге ақыры барар жер табылды. Қос секіру мен гравитация оны төбеге аударып түсіреді.';
+  String get afterHoursBufferRunPitch =>
+      'Жүктеу экранындағы жүгірушіге ақыры барар жер табылды. Қос секіру мен гравитация оны төбеге аударып түсіреді.';
 
   @override
-  String get afterHoursBufferRunRemote => 'OK: секіру, ауада қайта — жақ ауыстыру. Төмен: сырғу. Төбеде Жоғары мен Төмен ауысады.';
+  String get afterHoursBufferRunRemote =>
+      'OK: секіру, ауада қайта — жақ ауыстыру. Төмен: сырғу. Төбеде Жоғары мен Төмен ауысады.';
 
   @override
-  String get afterHoursBufferRunTouch => 'Түртіп секіріңіз, ауада қайта түртіп аударылыңыз. Сырғанау үшін өз жағыңызға сырғытыңыз.';
+  String get afterHoursBufferRunTouch =>
+      'Түртіп секіріңіз, ауада қайта түртіп аударылыңыз. Сырғанау үшін өз жағыңызға сырғытыңыз.';
 
   @override
   String get afterHoursFastForward => 'Жылдам алға';
@@ -18166,13 +19427,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursFastForwardGenre => 'Үш жолақты жүгіріс';
 
   @override
-  String get afterHoursFastForwardPitch => 'Кинотеатр фойесіндегі үш қатар бойымен жылдам жүгіріс. Аласа кедергілерден секіріп өтіңіз, бірақ попкорн арбалары ешкімге жол бермейтінін ұмытпаңыз.';
+  String get afterHoursFastForwardPitch =>
+      'Кинотеатр фойесіндегі үш қатар бойымен жылдам жүгіріс. Аласа кедергілерден секіріп өтіңіз, бірақ попкорн арбалары ешкімге жол бермейтінін ұмытпаңыз.';
 
   @override
-  String get afterHoursFastForwardRemote => 'Жоғары және Төмен — жолақ ауыстыру. OK — секіру.';
+  String get afterHoursFastForwardRemote =>
+      'Жоғары және Төмен — жолақ ауыстыру. OK — секіру.';
 
   @override
-  String get afterHoursFastForwardTouch => 'Жолақты ауыстыру үшін жоғары-төмен сырғытыңыз. Секіру үшін түртіңіз.';
+  String get afterHoursFastForwardTouch =>
+      'Жолақты ауыстыру үшін жоғары-төмен сырғытыңыз. Секіру үшін түртіңіз.';
 
   @override
   String get afterHoursCableCrawl => 'Кабель ирелеңі';
@@ -18181,10 +19445,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursCableCrawlGenre => 'Тордағы жыланша ойын';
 
   @override
-  String get afterHoursCableCrawlPitch => 'Теледидар тумбасының артымен HDMI кабелін басқарып, сигналға жалғаңыз. Әрбір сигнал сызығы оны ұзартады.';
+  String get afterHoursCableCrawlPitch =>
+      'Теледидар тумбасының артымен HDMI кабелін басқарып, сигналға жалғаңыз. Әрбір сигнал сызығы оны ұзартады.';
 
   @override
-  String get afterHoursCableCrawlRemote => 'Көрсеткілер — бұрылу. Кабель ешқашан тоқтамайды.';
+  String get afterHoursCableCrawlRemote =>
+      'Көрсеткілер — бұрылу. Кабель ешқашан тоқтамайды.';
 
   @override
   String get afterHoursCableCrawlTouch => 'Бұрылу үшін сырғытыңыз.';
@@ -18196,13 +19462,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursCaseStackGenre => 'Бір түймелі мұнара ойыны';
 
   @override
-  String get afterHoursCaseStackPitch => 'Өз кітапханаңыздағы туындылардың Blu-ray қораптарынан сөре биіктігіндей мұнара тұрғызыңыз. Жиектен шығып тұрған бөлігі кесіліп қалады, сондықтан дәл үстіне түсіріңіз.';
+  String get afterHoursCaseStackPitch =>
+      'Өз кітапханаңыздағы туындылардың Blu-ray қораптарынан сөре биіктігіндей мұнара тұрғызыңыз. Жиектен шығып тұрған бөлігі кесіліп қалады, сондықтан дәл үстіне түсіріңіз.';
 
   @override
   String get afterHoursCaseStackRemote => 'OK қорапты түсіреді.';
 
   @override
-  String get afterHoursCaseStackTouch => 'Түсіру үшін кез келген жерді түртіңіз.';
+  String get afterHoursCaseStackTouch =>
+      'Түсіру үшін кез келген жерді түртіңіз.';
 
   @override
   String get afterHoursPixelPurge => 'Пиксель тазалау';
@@ -18211,10 +19479,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursPixelPurgeGenre => 'Қалақшалы кірпіш қиратқыш';
 
   @override
-  String get afterHoursPixelPurgePitch => 'Сапасыз кодтаудан кескін төртбұрышты ақауларға толып кетті, олар секунд сайын төмен жылжиды. Ақаулар жетіп үлгермей тұрып тазалау үшін ойнату түймесін жылжыту жолағынан серпіп қайтарыңыз.';
+  String get afterHoursPixelPurgePitch =>
+      'Сапасыз кодтаудан кескін төртбұрышты ақауларға толып кетті, олар секунд сайын төмен жылжиды. Ақаулар жетіп үлгермей тұрып тазалау үшін ойнату түймесін жылжыту жолағынан серпіп қайтарыңыз.';
 
   @override
-  String get afterHoursPixelPurgeRemote => 'Солға/Оңға жылжыту жолағын қозғалтады. Доп өзі ұшады.';
+  String get afterHoursPixelPurgeRemote =>
+      'Солға/Оңға жылжыту жолағын қозғалтады. Доп өзі ұшады.';
 
   @override
   String get afterHoursPixelPurgeTouch => 'Жылжыту жолағын сүйреп қозғалтыңыз.';
@@ -18247,31 +19517,36 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursCastLagBat => 'Іркіліс жарқанаты';
 
   @override
-  String get afterHoursCastLagBatLine => 'Бас деңгейімен шүйлігеді. Астымен сырғып өтіңіз.';
+  String get afterHoursCastLagBatLine =>
+      'Бас деңгейімен шүйлігеді. Астымен сырғып өтіңіз.';
 
   @override
   String get afterHoursCastGremlin => 'Шуыл гремлині';
 
   @override
-  String get afterHoursCastGremlinLine => 'Еден не төбемен секіріп келеді. Секіріп өтіңіз.';
+  String get afterHoursCastGremlinLine =>
+      'Еден не төбемен секіріп келеді. Секіріп өтіңіз.';
 
   @override
   String get afterHoursCastCable => 'Кабель орамы';
 
   @override
-  String get afterHoursCastCableLine => 'Еден не төбеде аласа жатыр. Секіріп өтіңіз.';
+  String get afterHoursCastCableLine =>
+      'Еден не төбеде аласа жатыр. Секіріп өтіңіз.';
 
   @override
   String get afterHoursCastBanner => 'Буферлеу баннері';
 
   @override
-  String get afterHoursCastBannerLine => 'Белгі астынан сырғыңыз. Оның бағанасы арғы жақта қабырға.';
+  String get afterHoursCastBannerLine =>
+      'Белгі астынан сырғыңыз. Оның бағанасы арғы жақта қабырға.';
 
   @override
   String get afterHoursCastSkipIntro => 'Кіріспені өткізіп жіберу';
 
   @override
-  String get afterHoursCastSkipIntroLine => 'Бәрін қирататын үш секундтық серпін.';
+  String get afterHoursCastSkipIntroLine =>
+      'Бәрін қирататын үш секундтық серпін.';
 
   @override
   String get afterHoursCastPopcorn => 'Попкорн';
@@ -18280,25 +19555,29 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursCastRollingReel => 'Босаған катушка';
 
   @override
-  String get afterHoursCastRollingReelLine => 'Жолақта сізден жылдам домалайды. Секіріп өтіңіз.';
+  String get afterHoursCastRollingReelLine =>
+      'Жолақта сізден жылдам домалайды. Секіріп өтіңіз.';
 
   @override
   String get afterHoursCastUsher => 'Зал бақылаушысы';
 
   @override
-  String get afterHoursCastUsherLine => 'Қарсы жүріп, жолағын бір рет ауыстырады.';
+  String get afterHoursCastUsherLine =>
+      'Қарсы жүріп, жолағын бір рет ауыстырады.';
 
   @override
   String get afterHoursCastVelvetRope => 'Барқыт арқан';
 
   @override
-  String get afterHoursCastVelvetRopeLine => 'Аласа. Секіріп өтіңіз немесе жолақ ауыстырыңыз.';
+  String get afterHoursCastVelvetRopeLine =>
+      'Аласа. Секіріп өтіңіз немесе жолақ ауыстырыңыз.';
 
   @override
   String get afterHoursCastPopcornCart => 'Попкорн арбасы';
 
   @override
-  String get afterHoursCastPopcornCartLine => 'Секіруге тым биік. Жолақты ауыстырыңыз.';
+  String get afterHoursCastPopcornCartLine =>
+      'Секіруге тым биік. Жолақты ауыстырыңыз.';
 
   @override
   String get afterHoursCastFrontRowPass => 'Алдыңғы қатар билеті';
@@ -18307,7 +19586,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursCastMagnet => 'Магнит';
 
   @override
-  String get afterHoursCastMagnetLine => 'Сегіз секунд бойы барлық жолақтағы билеттерді тартады.';
+  String get afterHoursCastMagnetLine =>
+      'Сегіз секунд бойы барлық жолақтағы билеттерді тартады.';
 
   @override
   String get afterHoursCastTicket => 'Билет';
@@ -18328,7 +19608,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursCastStatic => 'Тұрақты';
 
   @override
-  String get afterHoursCastStaticLine => 'Сөнген ұяшық. Әр үшінші сигналда біреуі шығады.';
+  String get afterHoursCastStaticLine =>
+      'Сөнген ұяшық. Әр үшінші сигналда біреуі шығады.';
 
   @override
   String get afterHoursCastBrick => 'Қуат блогы';
@@ -18340,13 +19621,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursCastGhost => 'Елес';
 
   @override
-  String get afterHoursCastGhostLine => 'Бес секунд бойы жиектен басқа бәрінен өтуге болады.';
+  String get afterHoursCastGhostLine =>
+      'Бес секунд бойы жиектен басқа бәрінен өтуге болады.';
 
   @override
   String get afterHoursCastSnip => 'Қию';
 
   @override
-  String get afterHoursCastSnipLine => 'Кабельді қақ бөліп, қосымша ұпай береді.';
+  String get afterHoursCastSnipLine =>
+      'Кабельді қақ бөліп, қосымша ұпай береді.';
 
   @override
   String get afterHoursCastSignal => 'Сигнал';
@@ -18358,37 +19641,43 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursCastShelfCat => 'Сөредегі мысық';
 
   @override
-  String get afterHoursCastShelfCatLine => 'Келген қорапты қағып, оны тезірек сырғытады.';
+  String get afterHoursCastShelfCatLine =>
+      'Келген қорапты қағып, оны тезірек сырғытады.';
 
   @override
   String get afterHoursCastBluCase => 'Blu-ray қорабы';
 
   @override
-  String get afterHoursCastBluCaseLine => 'Кітапханаңыздағы туынды. Артық шеті қиылады.';
+  String get afterHoursCastBluCaseLine =>
+      'Кітапханаңыздағы туынды. Артық шеті қиылады.';
 
   @override
   String get afterHoursCastSteelbook => 'Металл қорап';
 
   @override
-  String get afterHoursCastSteelbookLine => 'Әр оныншы қорап. Әлдеқайда жылдам сырғиды.';
+  String get afterHoursCastSteelbookLine =>
+      'Әр оныншы қорап. Әлдеқайда жылдам сырғиды.';
 
   @override
   String get afterHoursCastPerfect => 'Дәл түсіру';
 
   @override
-  String get afterHoursCastPerfectLine => 'Дәл үстіне түсірсеңіз, баған сәл кеңейеді.';
+  String get afterHoursCastPerfectLine =>
+      'Дәл үстіне түсірсеңіз, баған сәл кеңейеді.';
 
   @override
   String get afterHoursCastBoxSet => 'Диск жинағы';
 
   @override
-  String get afterHoursCastBoxSetLine => 'Үш рет қатарынан дәл түсірсеңіз, баған едәуір кеңейеді.';
+  String get afterHoursCastBoxSetLine =>
+      'Үш рет қатарынан дәл түсірсеңіз, баған едәуір кеңейеді.';
 
   @override
   String get afterHoursCastDeadPixel => 'Өлі пиксель';
 
   @override
-  String get afterHoursCastDeadPixelLine => 'Жойылған блоктан түседі. Ұстасаңыз, сырғытпа кішірейеді.';
+  String get afterHoursCastDeadPixelLine =>
+      'Жойылған блоктан түседі. Ұстасаңыз, сырғытпа кішірейеді.';
 
   @override
   String get afterHoursCastMacroblock => 'Макроблок';
@@ -18400,28 +19689,34 @@ class AppLocalizationsKk extends AppLocalizations {
   String get afterHoursCastKeyframe => 'Тірек кадр';
 
   @override
-  String get afterHoursCastKeyframeLine => 'Үш соққыдан жойылып, күшейткіш түсіреді.';
+  String get afterHoursCastKeyframeLine =>
+      'Үш соққыдан жойылып, күшейткіш түсіреді.';
 
   @override
-  String get afterHoursCastHdrLine => 'Сегіз секундқа сырғытпа екі есе кеңейеді.';
+  String get afterHoursCastHdrLine =>
+      'Сегіз секундқа сырғытпа екі есе кеңейеді.';
 
   @override
   String get afterHoursCastBufferNet => 'Буфер';
 
   @override
-  String get afterHoursCastBufferNetLine => 'Сырғытпа астында бір рет құтқаратын тор.';
+  String get afterHoursCastBufferNetLine =>
+      'Сырғытпа астында бір рет құтқаратын тор.';
 
   @override
-  String get afterHoursBufferRunCardTouch => 'Түртіп секіріңіз, ауада қайта түртіп аударылыңыз. Өз жағыңызға сырғытып сырғанаңыз.';
+  String get afterHoursBufferRunCardTouch =>
+      'Түртіп секіріңіз, ауада қайта түртіп аударылыңыз. Өз жағыңызға сырғытып сырғанаңыз.';
 
   @override
-  String get afterHoursPixelPurgeCardRemote => 'Солға және Оңға сырғытпаны жылжытады.';
+  String get afterHoursPixelPurgeCardRemote =>
+      'Солға және Оңға сырғытпаны жылжытады.';
 
   @override
   String get remoteMediaNotificationTitle => 'Қашықтан ойнату хабарламасы';
 
   @override
-  String get remoteMediaNotificationSubtitle => 'Басқа құрылғыда қараған кезде жүйелік медиа басқару түймелерін көрсету';
+  String get remoteMediaNotificationSubtitle =>
+      'Басқа құрылғыда қараған кезде жүйелік медиа басқару түймелерін көрсету';
 
   @override
   String get remoteActivityWatching => 'BooPlayer қолданбасында қаралуда';
@@ -18433,7 +19728,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get clickpadSeeking => 'Clickpad арқылы жылжытуға рұқсат ету';
 
   @override
-  String get clickpadSeekingDescription => 'Солға, Оңға түймелері мен сенсорлық тақта сырғытулары қашан жылжыта алатынын анықтайды. Әйтпесе, бірінші басу тек басқару элементтерін ашады.';
+  String get clickpadSeekingDescription =>
+      'Солға, Оңға түймелері мен сенсорлық тақта сырғытулары қашан жылжыта алатынын анықтайды. Әйтпесе, бірінші басу тек басқару элементтерін ашады.';
 
   @override
   String get clickpadSeekingControlsVisible => 'Басқару элементтері көрінгенде';
@@ -18457,10 +19753,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get topNavbarStyleClassicHint => 'Стандартты панель';
 
   @override
-  String get topNavbarStyleTablineHint => 'Жақтаусыз, асты сызылған мәтіндік қойындылар';
+  String get topNavbarStyleTablineHint =>
+      'Жақтаусыз, асты сызылған мәтіндік қойындылар';
 
   @override
-  String get topNavbarStyleAtlasHint => 'Қойындылар таңбашалары мен суреттері бар панельді ашады';
+  String get topNavbarStyleAtlasHint =>
+      'Қойындылар таңбашалары мен суреттері бар панельді ашады';
 
   @override
   String get sidebarStyle => 'Бүйірлік панель стилі';
@@ -18481,7 +19779,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get sidebarStyleReelHint => 'Бөлімдер арасында айналатын дөңгелек';
 
   @override
-  String get sidebarStyleMosaicHint => 'Кітапхана суреттері бар тақтайшалар панелі';
+  String get sidebarStyleMosaicHint =>
+      'Кітапхана суреттері бар тақтайшалар панелі';
 
   @override
   String navContinueIn(String section) {
@@ -18497,7 +19796,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get navOpenMenu => 'Мәзірді ашу';
 
   @override
-  String get navReelSwipeHint => 'Айналдыру үшін сырғытыңыз, өту үшін ортасын түртіңіз';
+  String get navReelSwipeHint =>
+      'Айналдыру үшін сырғытыңыз, өту үшін ортасын түртіңіз';
 
   @override
   String siloSectionBecauseYouEnjoy(String genres) {
@@ -18519,28 +19819,33 @@ class AppLocalizationsKk extends AppLocalizations {
   String get siloSectionHiddenGems => 'Жасырын жауһарлар';
 
   @override
-  String get siloSectionHighlyRatedInLibrary => 'Кітапханаңыздағы рейтингі жоғары туындылар';
+  String get siloSectionHighlyRatedInLibrary =>
+      'Кітапханаңыздағы рейтингі жоғары туындылар';
 
   @override
   String get siloSectionNextInYourSeries => 'Сериалдарыңыздың жалғасы';
 
   @override
-  String get siloSectionPickedFromYourHistory => 'Қарау тарихыңыз бойынша таңдалған';
+  String get siloSectionPickedFromYourHistory =>
+      'Қарау тарихыңыз бойынша таңдалған';
 
   @override
   String get siloSectionPopularOnServer => 'Осы серверде танымал';
 
   @override
-  String get siloSectionProfilesLikeYouEnjoyed => 'Сізге ұқсас профильдер ұнатқан';
+  String get siloSectionProfilesLikeYouEnjoyed =>
+      'Сізге ұқсас профильдер ұнатқан';
 
   @override
   String get siloSectionRandomPicks => 'Кездейсоқ таңдау';
 
   @override
-  String get siloSectionRecentlyAddedAudiobooks => 'Жақында қосылған аудиокітаптар';
+  String get siloSectionRecentlyAddedAudiobooks =>
+      'Жақында қосылған аудиокітаптар';
 
   @override
-  String get siloSectionRecentlyAddedEbooks => 'Жақында қосылған электронды кітаптар';
+  String get siloSectionRecentlyAddedEbooks =>
+      'Жақында қосылған электронды кітаптар';
 
   @override
   String siloSectionRecentlyAddedIn(String library) {
@@ -18557,10 +19862,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get siloSectionRecentlyAddedTv => 'Жақында қосылған сериалдар';
 
   @override
-  String get siloSectionRecentlyReleasedAudiobooks => 'Жақында шыққан аудиокітаптар';
+  String get siloSectionRecentlyReleasedAudiobooks =>
+      'Жақында шыққан аудиокітаптар';
 
   @override
-  String get siloSectionRecentlyReleasedEbooks => 'Жақында шыққан электронды кітаптар';
+  String get siloSectionRecentlyReleasedEbooks =>
+      'Жақында шыққан электронды кітаптар';
 
   @override
   String siloSectionRecentlyReleasedEpisodesIn(String library) {
@@ -18600,10 +19907,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get siloSectionSeasonalChristmasHallmark => 'Hallmark Рождествосы';
 
   @override
-  String get siloSectionSeasonalChristmasRomcoms => 'Рождестволық романтикалық комедиялар';
+  String get siloSectionSeasonalChristmasRomcoms =>
+      'Рождестволық романтикалық комедиялар';
 
   @override
-  String get siloSectionSeasonalFamilyMovieNightFavorites => 'Отбасылық таңдаулылар';
+  String get siloSectionSeasonalFamilyMovieNightFavorites =>
+      'Отбасылық таңдаулылар';
 
   @override
   String get siloSectionSeasonalFamilyMovieNight => 'Отбасылық кино кеші';
@@ -18618,7 +19927,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get siloSectionSeasonalHalloweenFavorites => 'Хэллоуин таңдаулылары';
 
   @override
-  String get siloSectionSeasonalHalloweenHorror => 'Хэллоуин қорқынышты фильмдері';
+  String get siloSectionSeasonalHalloweenHorror =>
+      'Хэллоуин қорқынышты фильмдері';
 
   @override
   String get siloSectionSeasonalHalloweenTv => 'Хэллоуин сериалдары';
@@ -18627,13 +19937,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get siloSectionSeasonalNewYearFavorites => 'Жаңа жылдық фильмдер';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningCartoons => 'Сенбі таңының мультфильмдері';
+  String get siloSectionSeasonalSaturdayMorningCartoons =>
+      'Сенбі таңының мультфильмдері';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningModern => 'Сенбі таңының таңдаулылары';
+  String get siloSectionSeasonalSaturdayMorningModern =>
+      'Сенбі таңының таңдаулылары';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningNineties => '90-жылдардың сенбі таңы';
+  String get siloSectionSeasonalSaturdayMorningNineties =>
+      '90-жылдардың сенбі таңы';
 
   @override
   String get siloSectionSeasonalStPatricksIrishFilm => 'Ирландия киносы';
@@ -18645,28 +19958,35 @@ class AppLocalizationsKk extends AppLocalizations {
   String get siloSectionSeasonalSummerBlockbusters => 'Жазғы блокбастерлер';
 
   @override
-  String get siloSectionSeasonalSummerClassicSummer => 'Классикалық жазғы фильмдер';
+  String get siloSectionSeasonalSummerClassicSummer =>
+      'Классикалық жазғы фильмдер';
 
   @override
   String get siloSectionSeasonalSummerNostalgia => 'Жазғы сағыныш';
 
   @override
-  String get siloSectionSeasonalThanksgivingFavorites => 'Алғыс айту күніне арналған фильмдер';
+  String get siloSectionSeasonalThanksgivingFavorites =>
+      'Алғыс айту күніне арналған фильмдер';
 
   @override
-  String get siloSectionSeasonalThanksgivingFeelGood => 'Көңіл көтеретін таңдаулылар';
+  String get siloSectionSeasonalThanksgivingFeelGood =>
+      'Көңіл көтеретін таңдаулылар';
 
   @override
-  String get siloSectionSeasonalValentinesFavorites => 'Валентин күнінің таңдаулылары';
+  String get siloSectionSeasonalValentinesFavorites =>
+      'Валентин күнінің таңдаулылары';
 
   @override
-  String get siloSectionSeasonalValentinesLoveStories => 'Классикалық махаббат хикаялары';
+  String get siloSectionSeasonalValentinesLoveStories =>
+      'Классикалық махаббат хикаялары';
 
   @override
-  String get siloSectionSeasonalValentinesRomanticDramas => 'Романтикалық драмалар';
+  String get siloSectionSeasonalValentinesRomanticDramas =>
+      'Романтикалық драмалар';
 
   @override
-  String get siloSectionSeasonalValentinesRomcoms => 'Валентин күнінің романтикалық комедиялары';
+  String get siloSectionSeasonalValentinesRomcoms =>
+      'Валентин күнінің романтикалық комедиялары';
 
   @override
   String get siloSectionSeasonalPicks => 'Маусымдық таңдау';
@@ -18704,7 +20024,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get myRecordings => 'Менің жазбаларым';
 
   @override
-  String get myRecordingsEmpty => 'Сіз жоспарлаған жазбалар осы жерде көрсетіледі.';
+  String get myRecordingsEmpty =>
+      'Сіз жоспарлаған жазбалар осы жерде көрсетіледі.';
 
   @override
   String get addToMyRecordings => 'Менің жазбаларыма қосу';
@@ -18772,8 +20093,10 @@ class AppLocalizationsKk extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Бұл басқа $count пайдаланушының «Менің жазбаларым» тізімінде де бар. Бас тартсаңыз, жазба барлығы үшін тоқтатылады.',
-      one: 'Бұл басқа $count пайдаланушының «Менің жазбаларым» тізімінде де бар. Бас тартсаңыз, жазба барлығы үшін тоқтатылады.',
+      other:
+          'Бұл басқа $count пайдаланушының «Менің жазбаларым» тізімінде де бар. Бас тартсаңыз, жазба барлығы үшін тоқтатылады.',
+      one:
+          'Бұл басқа $count пайдаланушының «Менің жазбаларым» тізімінде де бар. Бас тартсаңыз, жазба барлығы үшін тоқтатылады.',
     );
     return '$_temp0';
   }
@@ -18793,8 +20116,10 @@ class AppLocalizationsKk extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Бұл басқа $count пайдаланушының «Менің жазбаларым» тізімінде де бар. Жойсаңыз, ол барлығынан алып тасталады.',
-      one: 'Бұл басқа $count пайдаланушының «Менің жазбаларым» тізімінде де бар. Жойсаңыз, ол барлығынан алып тасталады.',
+      other:
+          'Бұл басқа $count пайдаланушының «Менің жазбаларым» тізімінде де бар. Жойсаңыз, ол барлығынан алып тасталады.',
+      one:
+          'Бұл басқа $count пайдаланушының «Менің жазбаларым» тізімінде де бар. Жойсаңыз, ол барлығынан алып тасталады.',
     );
     return '$_temp0';
   }
@@ -18809,7 +20134,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get sharedDeleteForEveryone => 'Барлығы үшін жою';
 
   @override
-  String get sharedSeriesChange => 'Басқа пайдаланушылар да бұл сериалды жазады. Өзгерістер барлығына қолданылады.';
+  String get sharedSeriesChange =>
+      'Басқа пайдаланушылар да бұл сериалды жазады. Өзгерістер барлығына қолданылады.';
 
   @override
   String get sharedKeepAsIs => 'Өзгеріссіз қалдыру';
@@ -18821,10 +20147,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get showOriginalTitle => 'Түпнұсқа атауын көрсету';
 
   @override
-  String get showOriginalTitleDetailsDescription => 'Түпнұсқа атауы жергілікті атауынан ерекшеленсе, оны мәліметтер беттерінде көрсету';
+  String get showOriginalTitleDetailsDescription =>
+      'Түпнұсқа атауы жергілікті атауынан ерекшеленсе, оны мәліметтер беттерінде көрсету';
 
   @override
-  String get showOriginalTitleLibraryDescription => 'Түпнұсқа атауы жергілікті атауынан ерекшеленсе, оны кітапхана элементтерінде көрсету';
+  String get showOriginalTitleLibraryDescription =>
+      'Түпнұсқа атауы жергілікті атауынан ерекшеленсе, оны кітапхана элементтерінде көрсету';
 
   @override
   String get originalTitleModeOff => 'Өшірулі';
@@ -18977,7 +20305,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get shufflePickTypeTitle => 'Фильм бе, сериал ма?';
 
   @override
-  String get shufflePickTypeSub => 'Біреуін таңдаңыз немесе кез келгенін қалдырыңыз.';
+  String get shufflePickTypeSub =>
+      'Біреуін таңдаңыз немесе кез келгенін қалдырыңыз.';
 
   @override
   String get shufflePickMovie => 'Фильм';
@@ -18996,7 +20325,8 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String shufflePickMovieCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19010,7 +20340,8 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String shufflePickShowCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19024,7 +20355,8 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String shufflePickTitleCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19040,13 +20372,16 @@ class AppLocalizationsKk extends AppLocalizations {
   String get shufflePickLibraryTitle => 'Қай кітапхана?';
 
   @override
-  String get shufflePickLibrarySubMovies => 'Тек фильмдері бар кітапханалар көрсетілген.';
+  String get shufflePickLibrarySubMovies =>
+      'Тек фильмдері бар кітапханалар көрсетілген.';
 
   @override
-  String get shufflePickLibrarySubShows => 'Тек сериалдары бар кітапханалар көрсетілген.';
+  String get shufflePickLibrarySubShows =>
+      'Тек сериалдары бар кітапханалар көрсетілген.';
 
   @override
-  String get shufflePickLibrarySubBoth => 'Тек фильмдері немесе сериалдары бар кітапханалар көрсетілген.';
+  String get shufflePickLibrarySubBoth =>
+      'Тек фильмдері немесе сериалдары бар кітапханалар көрсетілген.';
 
   @override
   String get shufflePickAllLibraries => 'Барлық кітапханалар';
@@ -19064,7 +20399,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get shufflePickTimeTitle => 'Қанша уақытыңыз бар?';
 
   @override
-  String get shufflePickTimeSub => 'Тек осы уақытқа сыятын фильмдерді таңдаймыз.';
+  String get shufflePickTimeSub =>
+      'Тек осы уақытқа сыятын фильмдерді таңдаймыз.';
 
   @override
   String get shufflePickTimeShort => '90 минуттан аз';
@@ -19094,7 +20430,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get shufflePickSeenTitle => 'Бұрын қарағансыз ба?';
 
   @override
-  String get shufflePickSeenSub => 'Жаңасын таңдаңыз немесе бұрыннан ұнайтын туындыны қайта қараңыз.';
+  String get shufflePickSeenSub =>
+      'Жаңасын таңдаңыз немесе бұрыннан ұнайтын туындыны қайта қараңыз.';
 
   @override
   String get shufflePickSomethingNew => 'Жаңасы';
@@ -19112,10 +20449,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get shufflePickSeenOrNot => 'Қаралған не қаралмаған';
 
   @override
-  String get shufflePickProgressTitle => 'Жаңасын бастайсыз ба, әлде қарауды жалғастырасыз ба?';
+  String get shufflePickProgressTitle =>
+      'Жаңасын бастайсыз ба, әлде қарауды жалғастырасыз ба?';
 
   @override
-  String get shufflePickProgressSub => 'Жаңа сериал бастаңыз немесе бастағаныңызды жалғастырыңыз.';
+  String get shufflePickProgressSub =>
+      'Жаңа сериал бастаңыз немесе бастағаныңызды жалғастырыңыз.';
 
   @override
   String get shufflePickStartNew => 'Жаңасын бастау';
@@ -19146,8 +20485,10 @@ class AppLocalizationsKk extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Барлық жауапқа сәйкес келетін ештеңе табылмады, сондықтан бұл таңдауда $answers бойынша жауаптарыңыз ескерілмеді.',
-      one: 'Барлық жауапқа сәйкес келетін ештеңе табылмады, сондықтан бұл таңдауда $answers бойынша жауабыңыз ескерілмеді.',
+      other:
+          'Барлық жауапқа сәйкес келетін ештеңе табылмады, сондықтан бұл таңдауда $answers бойынша жауаптарыңыз ескерілмеді.',
+      one:
+          'Барлық жауапқа сәйкес келетін ештеңе табылмады, сондықтан бұл таңдауда $answers бойынша жауабыңыз ескерілмеді.',
     );
     return '$_temp0';
   }
@@ -19186,7 +20527,8 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String shufflePickCount(int current, int total) {
-    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19223,7 +20565,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get subtitleSyncOriginalTiming => 'Бастапқы уақыт үйлесімі';
 
   @override
-  String get subtitleSyncHint => 'Сервер аудионы тыңдап, субтитрлерді соған сәйкестендіріп жылжытады. Ұзақ бейнелерде бұл бірнеше минутқа созылуы мүмкін.';
+  String get subtitleSyncHint =>
+      'Сервер аудионы тыңдап, субтитрлерді соған сәйкестендіріп жылжытады. Ұзақ бейнелерде бұл бірнеше минутқа созылуы мүмкін.';
 
   @override
   String get subtitleSyncQueued => 'Серверді күтуде';
@@ -19235,31 +20578,38 @@ class AppLocalizationsKk extends AppLocalizations {
   String get subtitleSyncMatching => 'Субтитрлерді сәйкестендіруде';
 
   @override
-  String get subtitleSyncAlreadySynced => 'Субтитрлер аудиомен онсыз да сәйкес келеді.';
+  String get subtitleSyncAlreadySynced =>
+      'Субтитрлер аудиомен онсыз да сәйкес келеді.';
 
   @override
-  String get subtitleSyncNoMatch => 'Бұл субтитрлер аудиоға сәйкес келмейді. Олар басқа шығарылымға арналған болуы мүмкін.';
+  String get subtitleSyncNoMatch =>
+      'Бұл субтитрлер аудиоға сәйкес келмейді. Олар басқа шығарылымға арналған болуы мүмкін.';
 
   @override
   String get subtitleSyncNoAudio => 'Сервер бұл бейненің аудиосын оқи алмайды.';
 
   @override
-  String get subtitleSyncUnavailable => 'Сервер дәл қазір субтитрлерді синхрондай алмайды. Кейінірек қайта әрекет етіңіз.';
+  String get subtitleSyncUnavailable =>
+      'Сервер дәл қазір субтитрлерді синхрондай алмайды. Кейінірек қайта әрекет етіңіз.';
 
   @override
-  String get subtitleSyncChanged => 'Синхрондау кезінде субтитрлер өзгеріп кетті. Қайта әрекет етіңіз.';
+  String get subtitleSyncChanged =>
+      'Синхрондау кезінде субтитрлер өзгеріп кетті. Қайта әрекет етіңіз.';
 
   @override
   String get subtitleSyncFailed => 'Субтитрлерді синхрондау мүмкін болмады.';
 
   @override
-  String get subtitleSyncResetDone => 'Бастапқы уақыт үйлесімі қалпына келтірілді.';
+  String get subtitleSyncResetDone =>
+      'Бастапқы уақыт үйлесімі қалпына келтірілді.';
 
   @override
-  String get subtitleSyncError => 'Сервердің субтитр синхрондау қызметіне қосылу мүмкін болмады.';
+  String get subtitleSyncError =>
+      'Сервердің субтитр синхрондау қызметіне қосылу мүмкін болмады.';
 
   @override
-  String get subtitleSyncForbidden => 'Бұл аккаунт субтитрлерді синхрондай алмайды.';
+  String get subtitleSyncForbidden =>
+      'Бұл аккаунт субтитрлерді синхрондай алмайды.';
 
   @override
   String subtitleSyncSynced(String offset) {
@@ -19267,7 +20617,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get subtitleSyncStillRunning => 'Сервер әлі синхрондап жатыр. Жаңа уақыт белгілері субтитрлер келесі рет жүктелгенде көрінеді.';
+  String get subtitleSyncStillRunning =>
+      'Сервер әлі синхрондап жатыр. Жаңа уақыт белгілері субтитрлер келесі рет жүктелгенде көрінеді.';
 
   @override
   String get favoriteMoviesRow => 'Таңдаулы фильмдер';
@@ -19306,7 +20657,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get tmdbListsSubtitle => 'TMDB рейтинг қатарларын сұрыптаңыз.';
 
   @override
-  String get tmdbListsNeedsKey => 'Бұл мүмкіндікті пайдалану үшін Moonbase баптауларында TMDB API кілтін орнату қажет.';
+  String get tmdbListsNeedsKey =>
+      'Бұл мүмкіндікті пайдалану үшін Moonbase баптауларында TMDB API кілтін орнату қажет.';
 
   @override
   String get seerrRowsTitle => 'Seerr қатарлары';
@@ -19318,25 +20670,29 @@ class AppLocalizationsKk extends AppLocalizations {
   String get customRowsTitle => 'Арнаулы жолдар';
 
   @override
-  String get customRowsSubtitle => 'КЕҢЕЙТІЛГЕН: Әртүрлі дереккөздерден басты беттің арнаулы қатарларын баптау.';
+  String get customRowsSubtitle =>
+      'КЕҢЕЙТІЛГЕН: Әртүрлі дереккөздерден басты беттің арнаулы қатарларын баптау.';
 
   @override
   String get mediaTypeBadgesTitle => 'Медиа түрінің белгілері';
 
   @override
-  String get mediaTypeBadgesSubtitle => 'Басты беттің сыртқы жолдарындағы карталарда «ФИЛЬМ» / «СЕРИАЛ» белгілерін көрсету';
+  String get mediaTypeBadgesSubtitle =>
+      'Басты беттің сыртқы жолдарындағы карталарда «ФИЛЬМ» / «СЕРИАЛ» белгілерін көрсету';
 
   @override
   String get refreshCustomRowsTitle => 'Арнаулы қатарларды жаңарту';
 
   @override
-  String get refreshCustomRowsSubtitle => 'Арнаулы қатарлар кэшін мәжбүрлі түрде толық жаңарту.';
+  String get refreshCustomRowsSubtitle =>
+      'Арнаулы қатарлар кэшін мәжбүрлі түрде толық жаңарту.';
 
   @override
   String get refreshCustomRowsProgressTitle => 'Арнаулы қатарлар жаңартылуда';
 
   @override
-  String get refreshCustomRowsProgressBody => 'Арнаулы қатарларыңыз бен олардың кэштері жаңартылуда...';
+  String get refreshCustomRowsProgressBody =>
+      'Арнаулы қатарларыңыз бен олардың кэштері жаңартылуда...';
 
   @override
   String get refreshCustomRowsDone => 'Арнаулы қатарларыңыз жаңартылды.';
@@ -19353,10 +20709,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get displayRewatchRow => '«Қайта қарау» қатарын көрсету';
 
   @override
-  String get displayRewatchRowSubtitle => 'Басты бет бөлімдерінде «Қайта қарау» қатарын көрсету.';
+  String get displayRewatchRowSubtitle =>
+      'Басты бет бөлімдерінде «Қайта қарау» қатарын көрсету.';
 
   @override
-  String get rewatchSortDescription => 'Аяқталған элементтерді сұрыптау әдісін таңдаңыз';
+  String get rewatchSortDescription =>
+      'Аяқталған элементтерді сұрыптау әдісін таңдаңыз';
 
   @override
   String get rewatchSortRecentlyWatched => 'Жақында қаралған';
@@ -19368,19 +20726,22 @@ class AppLocalizationsKk extends AppLocalizations {
   String get rewatchIncludeMovies => 'Фильмдерді қосу';
 
   @override
-  String get rewatchIncludeMoviesSubtitle => '«Қайта қарау» қатарында қаралған фильмдерді көрсету';
+  String get rewatchIncludeMoviesSubtitle =>
+      '«Қайта қарау» қатарында қаралған фильмдерді көрсету';
 
   @override
   String get rewatchIncludeShows => 'Сериалдарды қосу';
 
   @override
-  String get rewatchIncludeShowsSubtitle => '«Қайта қарау» қатарында қаралған сериалдарды көрсету';
+  String get rewatchIncludeShowsSubtitle =>
+      '«Қайта қарау» қатарында қаралған сериалдарды көрсету';
 
   @override
   String get rewatchIncludeCollections => 'Жинақтарды қосу';
 
   @override
-  String get rewatchIncludeCollectionsSubtitle => '«Қайта қарау» қатарында қаралған жинақтарды көрсету';
+  String get rewatchIncludeCollectionsSubtitle =>
+      '«Қайта қарау» қатарында қаралған жинақтарды көрсету';
 
   @override
   String get homeRowKindCollections => 'Жинақтар жолы';
@@ -19400,19 +20761,22 @@ class AppLocalizationsKk extends AppLocalizations {
   String get homeRowKindAudio => 'Аудио қатары';
 
   @override
-  String get stillWatchingPromptDescription => 'Қатарынан X бөлімнен кейін «Қарауды жалғастыру» сұрауын көрсету.';
+  String get stillWatchingPromptDescription =>
+      'Қатарынан X бөлімнен кейін «Қарауды жалғастыру» сұрауын көрсету.';
 
   @override
   String get audioRedetectTitle => 'Қайта анықтап, ұсынылғандарын қолдану';
 
   @override
-  String get audioRedetectSubtitle => 'Аудионы қайта анықтап, ұсынылған баптауларды қалпына келтіру.';
+  String get audioRedetectSubtitle =>
+      'Аудионы қайта анықтап, ұсынылған баптауларды қалпына келтіру.';
 
   @override
   String get detailScreenStyleAmber => 'Amber';
 
   @override
-  String get setupDetailAmberHint => 'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
 
   @override
   String get themeAmber => 'Amber';
@@ -19456,7 +20820,8 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get exploreSearchEverything => 'Search everything, with people and episodes';
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 
   @override
   String get playerCaptionSleep => 'Sleep';
@@ -19502,10 +20867,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get playerTroubleGeneric => 'The player couldn\'t open this file.';
 
   @override
-  String get playerTroubleNothingCame => 'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
+  String get playerTroubleNothingCame =>
+      'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
 
   @override
-  String get playerTroubleServerRefused => 'The server wouldn\'t send this file.';
+  String get playerTroubleServerRefused =>
+      'The server wouldn\'t send this file.';
 
   @override
   String playerTroubleLower(String rate) {
@@ -19566,7 +20933,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get artworkForEveryone => 'Use for everyone';
 
   @override
-  String get artworkForEveryoneNote => 'This replaces the picture on the server for everyone who uses it.';
+  String get artworkForEveryoneNote =>
+      'This replaces the picture on the server for everyone who uses it.';
 
   @override
   String get artworkShared => 'The picture is on the server now';
@@ -19666,7 +21034,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get calendarCaughtUp => 'You haven\'t missed a thing';
 
   @override
-  String get calendarFollowNothing => 'Shows you watch or add to your list turn up here with the dates of their next episodes';
+  String get calendarFollowNothing =>
+      'Shows you watch or add to your list turn up here with the dates of their next episodes';
 
   @override
   String get calendarFindShow => 'Find a title';
@@ -19761,7 +21130,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get arabicTitles => 'Arabic titles, posters and logos';
 
   @override
-  String get arabicTitlesNote => 'Shows the Arabic ones a movie or show has. Library names stay as they are.';
+  String get arabicTitlesNote =>
+      'Shows the Arabic ones a movie or show has. Library names stay as they are.';
 
   @override
   String get orbitTitle => 'Orbit';
@@ -19824,7 +21194,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get showDownloadProgress => 'Show download progress';
 
   @override
-  String get showDownloadProgressSubtitle => 'A small pill above the tabs while something downloads';
+  String get showDownloadProgressSubtitle =>
+      'A small pill above the tabs while something downloads';
 
   @override
   String get hideDownloadProgress => 'Hide until the next download';
@@ -19839,13 +21210,15 @@ class AppLocalizationsKk extends AppLocalizations {
   String get downloadKeepOpenTitle => 'Download in progress';
 
   @override
-  String get downloadKeepOpenBody => 'Stay in the app for a faster download. Closing it stops the download.';
+  String get downloadKeepOpenBody =>
+      'Stay in the app for a faster download. Closing it stops the download.';
 
   @override
   String get downloadStoppedTitle => 'Download stopped';
 
   @override
-  String get downloadStoppedBody => 'The download stopped because the app was closed';
+  String get downloadStoppedBody =>
+      'The download stopped because the app was closed';
 
   @override
   String get waitGamesPlay => 'Play while it downloads';
@@ -19901,10 +21274,12 @@ class AppLocalizationsKk extends AppLocalizations {
   String get searchRecent => 'Recent searches';
 
   @override
-  String get artworkNoSources => 'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
+  String get artworkNoSources =>
+      'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
 
   @override
-  String get artworkNoOthers => 'The sources have no other pictures for this title';
+  String get artworkNoOthers =>
+      'The sources have no other pictures for this title';
 
   @override
   String get viewerNameTitle => 'What should we call you?';
@@ -20015,7 +21390,8 @@ class AppLocalizationsKk extends AppLocalizations {
   String get arabicArtCheck => 'Check Arabic posters';
 
   @override
-  String get arabicArtCheckNote => 'Asks your server about a few titles and shows what it answered.';
+  String get arabicArtCheckNote =>
+      'Asks your server about a few titles and shows what it answered.';
 
   @override
   String get arabicArtCheckStart => 'Start';
@@ -20035,10 +21411,12 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get arabicArtCheckContents => 'The copied result has the names of the titles below. It has no server address and no account name.';
+  String get arabicArtCheckContents =>
+      'The copied result has the names of the titles below. It has no server address and no account name.';
 
   @override
-  String get arabicArtCheckOff => 'Arabic titles and posters are turned off in Appearance.';
+  String get arabicArtCheckOff =>
+      'Arabic titles and posters are turned off in Appearance.';
 
   @override
   String arabicArtCheckWorking(int count, int total) {
@@ -20046,16 +21424,20 @@ class AppLocalizationsKk extends AppLocalizations {
   }
 
   @override
-  String get arabicArtCheckBlocked => 'Your server has Arabic posters, but this device couldn\'t load the picture. The network may be blocking its source.';
+  String get arabicArtCheckBlocked =>
+      'Your server has Arabic posters, but this device couldn\'t load the picture. The network may be blocking its source.';
 
   @override
-  String get arabicArtCheckNone => 'The picture sources answered, but had no Arabic poster for these titles.';
+  String get arabicArtCheckNone =>
+      'The picture sources answered, but had no Arabic poster for these titles.';
 
   @override
-  String get arabicArtCheckNoPictures => 'Your server found no pictures at all. It may not be able to reach its picture sources, or they\'re turned off for the library.';
+  String get arabicArtCheckNoPictures =>
+      'Your server found no pictures at all. It may not be able to reach its picture sources, or they\'re turned off for the library.';
 
   @override
-  String get arabicArtCheckRefused => 'Your server doesn\'t let this account look for pictures.';
+  String get arabicArtCheckRefused =>
+      'Your server doesn\'t let this account look for pictures.';
 
   @override
   String get arabicArtCheckUnreachable => 'Your server didn\'t answer.';
@@ -20075,5 +21457,10 @@ class AppLocalizationsKk extends AppLocalizations {
   String get playerLoweredTitle => 'Quality lowered for this screen';
 
   @override
-  String get playbackVideoRefused => 'This device can\'t play this video\'s format, and the server couldn\'t prepare a version that suits it.';
+  String get playbackVideoRefused =>
+      'This device can\'t play this video\'s format, and the server couldn\'t prepare a version that suits it.';
+
+  @override
+  String get subtitleOnItsWay =>
+      'Subtitle downloaded. It will show in a moment';
 }
