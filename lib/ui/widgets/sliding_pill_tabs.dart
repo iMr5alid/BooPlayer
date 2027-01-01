@@ -239,6 +239,11 @@ class _SlidingPillTabsState extends State<SlidingPillTabs> {
 
   double get _trackWidth => _widths.fold<double>(0, (sum, w) => sum + w);
 
+  /// At the left means where reading starts, which is the right in Arabic.
+  AlignmentGeometry get _placed => widget.alignment == Alignment.centerLeft
+      ? AlignmentDirectional.centerStart
+      : widget.alignment;
+
   bool get _isRtl => Directionality.of(context) == TextDirection.rtl;
 
   /// The segments are laid out from the reading direction's start, so right
@@ -409,9 +414,7 @@ class _SlidingPillTabsState extends State<SlidingPillTabs> {
     focusNode: _node,
     onKeyEvent: _onKeyEvent,
     child: Align(
-      alignment: widget.alignment == Alignment.centerLeft
-          ? AlignmentDirectional.centerStart
-          : widget.alignment,
+      alignment: _placed,
       heightFactor: 1,
       child: SingleChildScrollView(
         controller: _scroll,
@@ -620,7 +623,7 @@ class _SlidingPillTabsState extends State<SlidingPillTabs> {
           // and let the segments scroll inside.
           final pillWidth = content < available ? content : available;
           return Align(
-            alignment: widget.alignment,
+            alignment: _placed,
             child: SizedBox(width: pillWidth, child: framed),
           );
         },

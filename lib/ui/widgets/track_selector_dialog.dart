@@ -252,8 +252,8 @@ class TrackSelectorDialog {
     int? selectedIndex,
     int? dividerBefore,
 
-    /// The option to show above all the others, with a line under it.
-    int? firstRow,
+    /// The options to show above all the others, with a line under them.
+    List<int> topRows = const [],
     Widget? footer,
     bool useRootNavigator = true,
     Set<LogicalKeyboardKey> closeKeys = const {},
@@ -279,11 +279,11 @@ class TrackSelectorDialog {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             for (final i in [
-              ?firstRow,
+              ...topRows,
               for (var i = 0; i < options.length; i++)
-                if (i != firstRow) i,
+                if (!topRows.contains(i)) i,
             ]) ...[
-              if (i == dividerBefore && i != firstRow) line,
+              if (i == dividerBefore && !topRows.contains(i)) line,
               _TrackRow(
                 option: options[i],
                 isSelected: selectedIndex == i,
@@ -291,7 +291,7 @@ class TrackSelectorDialog {
                     selectedIndex == i || (selectedIndex == null && i == 0),
                 onTap: () => Navigator.pop(dialogCtx, i),
               ),
-              if (i == firstRow && options.length > 1) line,
+              if (i == topRows.lastOrNull && options.length > topRows.length) line,
             ],
             ?footer,
           ],

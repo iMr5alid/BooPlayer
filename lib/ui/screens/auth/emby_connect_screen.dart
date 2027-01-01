@@ -14,9 +14,11 @@ import '../../navigation/destinations.dart';
 import '../../widgets/credential_field.dart';
 import '../../widgets/login_scaffold.dart';
 import '../../widgets/server_type_icon.dart';
+import 'emby_connect_code.dart';
 import '../../widgets/focus/request_initial_focus.dart';
 
 enum _EmbyConnectPhase {
+  code,
   credentials,
   authenticating,
   serverList,
@@ -37,7 +39,11 @@ class _EmbyConnectScreenState extends State<EmbyConnectScreen> {
   final _passwordFocus = FocusNode();
   final _connectRepository = GetIt.instance<EmbyConnectRepository>();
 
-  _EmbyConnectPhase _phase = _EmbyConnectPhase.credentials;
+  /// A television starts with the code, as a remote is slow to type with.
+  final bool _offersCode = PlatformDetection.isTV;
+  late _EmbyConnectPhase _phase = _offersCode
+      ? _EmbyConnectPhase.code
+      : _EmbyConnectPhase.credentials;
   List<EmbyConnectServer> _servers = const [];
   String? _errorMessage;
   EmbyConnectAuthSession? _session;
@@ -58,7 +64,43 @@ class _EmbyConnectScreenState extends State<EmbyConnectScreen> {
         _phase == _EmbyConnectPhase.connectingToServer) {
       return;
     }
+    if (_offersCode && _phase == _EmbyConnectPhase.credentials) {
+      _show(_EmbyConnectPhase.code);
+      return;
+    }
     context.go(Destinations.serverSelect);
+  }
+
+  void _show(_EmbyConnectPhase phase) {
+    setState(() {
+      _phase = phase;
+      _errorMessage = null;
+    });
+    if (phase != _EmbyConnectPhase.credentials) return;
+    // The button that was pressed is gone, and the remote would be nowhere.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _usernameFocus.requestFocus();
+    });
+  }
+
+  /// The code page stays up until the account behind [pin] has a server open,
+  /// and shows what went wrong when it doesn't get that far.
+  Future<void> _signInWithPin(EmbyConnectPin pin) async {
+    _usernameController.clear();
+    final result = await _connectRepository.signInWithPin(pin);
+    if (!mounted || _phase != _EmbyConnectPhase.code) return;
+    final session = result.session;
+    if (session == null) {
+      setState(() => _errorMessage = _messageForFailure(result.failure));
+      return;
+    }
+    _session = session;
+    _servers = session.servers;
+    if (_servers.length == 1) {
+      await _connectToServer(_servers.first);
+    } else {
+      _show(_EmbyConnectPhase.serverList);
+    }
   }
 
   Future<void> _signIn() async {
@@ -107,7 +149,7 @@ class _EmbyConnectScreenState extends State<EmbyConnectScreen> {
   Future<void> _connectToServer(EmbyConnectServer server) async {
     final session = _session;
     final username = _usernameController.text.trim();
-    if (session == null || username.isEmpty) return;
+    if (session == null) return;
 
     setState(() {
       _phase = _EmbyConnectPhase.connectingToServer;
@@ -197,6 +239,20 @@ class _EmbyConnectScreenState extends State<EmbyConnectScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (_phase == _EmbyConnectPhase.code) {
+      return SignInBackScope(
+        onBack: _goBack,
+        child: RequestInitialFocus(
+          child: EmbyConnectCode(
+            createPin: _connectRepository.createPin,
+            checkPin: _connectRepository.checkPin,
+            onConfirmed: _signInWithPin,
+            onUsePassword: () => _show(_EmbyConnectPhase.credentials),
+            error: _errorMessage,
+          ),
+        ),
+      );
+    }
     final showingCredentials =
         _phase == _EmbyConnectPhase.credentials ||
         _phase == _EmbyConnectPhase.authenticating;
@@ -255,6 +311,7 @@ class _EmbyConnectScreenState extends State<EmbyConnectScreen> {
 
   Widget _buildBody() {
     switch (_phase) {
+      case _EmbyConnectPhase.code:
       case _EmbyConnectPhase.credentials:
       case _EmbyConnectPhase.authenticating:
         return _buildCredentialsView();
@@ -305,11 +362,15 @@ class _EmbyConnectScreenState extends State<EmbyConnectScreen> {
           children: [
             Expanded(
               child: OutlinedButton.icon(
-                onPressed: isBusy
-                    ? null
-                    : () => context.go(Destinations.serverSelect),
-                icon: const Icon(Icons.arrow_back, size: 18),
-                label: FittedBox(fit: BoxFit.scaleDown, child: Text(l10n.back)),
+                onPressed: isBusy ? null : _goBack,
+                icon: Icon(
+                  _offersCode ? Icons.qr_code_2 : Icons.arrow_back,
+                  size: 18,
+                ),
+                label: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(_offersCode ? l10n.embyPinUseCode : l10n.back),
+                ),
                 style: _focusableButtonStyle(),
               ),
             ),

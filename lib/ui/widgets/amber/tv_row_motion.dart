@@ -1,16 +1,45 @@
-import 'dart:ui' show lerpDouble;
+import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/rendering.dart';
 
+/// A number on its way to another as if a spring drew it there. Sent somewhere
+/// else on the way, it turns without a jerk, which is what keeps a page smooth
+/// under a remote that is pressed again and again.
+class TvGlide {
+  TvGlide([this.at = 0]) : to = at;
+
+  /// How firmly the spring draws. Most of the way takes a quarter of a second.
+  static const double _pull = 15.5;
+
+  double at;
+  double to;
+  double _speed = 0;
+
+  bool get isStill => at == to && _speed == 0;
+
+  /// Goes on for [seconds], and stops once it's [near] enough.
+  void step(double seconds, {double near = 0.0015}) {
+    if (isStill) return;
+    final away = at - to;
+    final turn = _speed + _pull * away;
+    final left = math.exp(-_pull * seconds);
+    at = to + (away + turn * seconds) * left;
+    _speed = (_speed - _pull * turn * seconds) * left;
+    if ((at - to).abs() < near && _speed.abs() < near * 12) stop();
+  }
+
+  void stop() {
+    at = to;
+    _speed = 0;
+  }
+}
+
 /// How large a row is drawn, and which of its cards stands open beside its
 /// picture. It tells the row each time either moves.
 class TvRowMotion extends ChangeNotifier {
-  double _grown = 0;
-  double _grownFrom = 0;
-  double _grownTo = 0;
-  Map<int, double> _open = const {};
-  Map<int, double> _openFrom = const {};
+  final _grown = TvGlide();
+  final Map<int, TvGlide> _open = {};
 
   /// Whether it's the large row, or on its way there.
   final large = ValueNotifier(false);
@@ -22,40 +51,42 @@ class TvRowMotion extends ChangeNotifier {
   final shown = ValueNotifier<int?>(null);
 
   /// How large it is, from 0 for a row among the others to 1.
-  double get grown => _grown;
+  double get grown => _grown.at;
+
+  /// How large it's going to be.
+  double get willBe => _grown.to;
 
   /// How far the card at [index] has opened, up to 1.
-  double openOf(int index) => _open[index] ?? 0;
+  double openOf(int index) => _open[index]?.at ?? 0;
 
-  /// Sets where it's going from where it is now.
+  bool get isStill => _grown.isStill && _open.values.every((o) => o.isStill);
+
+  /// Says where it goes from where it is now.
   void aim({required bool grown, required int? open}) {
-    _grownFrom = _grown;
-    _grownTo = grown ? 1 : 0;
-    _openFrom = {..._open, ?open: _open[open] ?? 0};
+    _grown.to = grown ? 1 : 0;
     large.value = grown;
+    for (final glide in _open.values) {
+      glide.to = 0;
+    }
+    if (open != null) {
+      (_open[open] ??= TvGlide()).to = 1;
+      shown.value = open;
+    }
     telling.value = open;
-    if (open != null) shown.value = open;
   }
 
-  /// Goes [share] of the way. Says whether its height changed.
-  bool step(double share) {
-    final grown = lerpDouble(_grownFrom, _grownTo, share)!;
-    final taller = grown != _grown;
-    final moves = taller || _openFrom.isNotEmpty;
-    _grown = grown;
-    if (_openFrom.isNotEmpty) {
-      _open = {
-        for (final MapEntry(key: index, value: from) in _openFrom.entries)
-          index: lerpDouble(from, index == telling.value ? 1 : 0, share)!,
-      };
+  /// Goes on for [seconds]. Says whether its height changed.
+  bool step(double seconds) {
+    if (isStill) return false;
+    final was = _grown.at;
+    _grown.step(seconds);
+    for (final glide in _open.values) {
+      glide.step(seconds);
     }
-    if (share >= 1) {
-      _open = {?telling.value: 1};
-      _openFrom = const {};
-      if (telling.value == null) shown.value = null;
-    }
-    if (moves) notifyListeners();
-    return taller;
+    _open.removeWhere((_, glide) => glide.isStill && glide.at == 0);
+    if (telling.value == null && _open.isEmpty) shown.value = null;
+    notifyListeners();
+    return _grown.at != was;
   }
 
   @override

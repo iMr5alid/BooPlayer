@@ -1,10 +1,12 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show OverflowBoxFit;
 import 'package:go_router/go_router.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi, PictureChoice;
 
+import '../../../booplayer/genre_names.dart';
 import '../../../booplayer/artwork_choices.dart';
 import '../../../booplayer/boo_icons.dart';
 import '../../../data/models/aggregated_item.dart';
@@ -141,6 +143,18 @@ String amberRuntime(AppLocalizations l10n, Duration time) {
   return '\u2068$words\u2069';
 }
 
+/// The line under a poster in a library: its year and how long it is. Short
+/// enough to be read whole under a phone's small poster.
+String? amberLibraryCaption(AppLocalizations l10n, AggregatedItem item) {
+  final runtime = item.runtime;
+  final words = [
+    if (item.productionYear != null) '${item.productionYear}',
+    // Servers often send a series with a length of 0.
+    if (runtime != null && runtime.inMinutes > 0) amberRuntime(l10n, runtime),
+  ];
+  return words.isEmpty ? null : words.join(' · ');
+}
+
 /// A title's poster by itself, for a page that writes its own words under it.
 class AmberPosterArt extends StatelessWidget {
   final AggregatedItem item;
@@ -270,7 +284,8 @@ class _Caption extends StatelessWidget {
     TextStyle? sized(TextStyle? style) => by == 1
         ? style
         : style?.copyWith(fontSize: (style.fontSize ?? 14) * by);
-    return Column(
+    final sizes = AmberCardSizes.of(context);
+    final words = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisSize: MainAxisSize.min,
       children: [
@@ -297,6 +312,19 @@ class _Caption extends StatelessWidget {
                 ?.copyWith(color: on.withValues(alpha: 0.55), height: 1.3),
           ),
       ],
+    );
+    if (sizes == null || sizes.most <= 1) return words;
+    // Laid out once, for the size the card is on its way to. Text that is
+    // measured again on every step is most of what a growing row costs.
+    final width = sizes.width * (by == 1 ? 1 : sizes.most);
+    return ClipRect(
+      child: OverflowBox(
+        fit: OverflowBoxFit.deferToChild,
+        alignment: AlignmentDirectional.topStart,
+        minWidth: width,
+        maxWidth: width,
+        child: words,
+      ),
     );
   }
 }
@@ -710,7 +738,7 @@ class AmberPosterCard extends StatelessWidget {
         [
           if (item.type == 'Episode') ?item.seasonEpisodeLabel(l10n),
           if (item.type != 'Episode' && item.genres.isNotEmpty)
-            item.genres.first,
+            genreWords(item.genres.first, l10n.localeName),
           if (item.productionYear != null) '${item.productionYear}',
         ].join(' · ');
     final footNote = text.labelSmall?.copyWith(
@@ -801,32 +829,53 @@ class AmberNumbered extends StatelessWidget {
   static double roomOf(int rank) => rank > 9 ? 1.28 : 0.64;
 
   @override
-  Widget build(BuildContext context) => LayoutBuilder(
-    builder: (context, constraints) {
-      final poster = constraints.maxWidth / (1 + roomOf(rank));
-      return Stack(
-        children: [
-          PositionedDirectional(
-            start: 0,
-            top: poster * 0.195,
-            width: poster * roomOf(rank) + 5,
-            height: poster * 1.305,
-            child: _AmberNumber(rank: rank),
-          ),
-          PositionedDirectional(
-            top: 0,
-            bottom: 0,
-            end: 0,
-            width: poster,
-            child: child,
-          ),
-        ],
-      );
-    },
+  Widget build(BuildContext context) => CustomMultiChildLayout(
+    delegate: _NumberedLayout(
+      room: roomOf(rank),
+      rtl: Directionality.of(context) == TextDirection.rtl,
+    ),
+    children: [
+      LayoutId(id: _NumberedPart.number, child: _AmberNumber(rank: rank)),
+      LayoutId(id: _NumberedPart.poster, child: child),
+    ],
   );
 }
 
 /// The number itself, drawn once and sized with the room it's given.
+enum _NumberedPart { number, poster }
+
+/// The number at the side the row reads from, and the poster over its edge.
+/// Nothing is built again while the card changes size.
+class _NumberedLayout extends MultiChildLayoutDelegate {
+  final double room;
+  final bool rtl;
+
+  _NumberedLayout({required this.room, required this.rtl});
+
+  @override
+  void performLayout(Size size) {
+    final poster = size.width / (1 + room);
+    final number = Size(poster * room + 5, poster * 1.305);
+    layoutChild(_NumberedPart.number, BoxConstraints.tight(number));
+    positionChild(
+      _NumberedPart.number,
+      Offset(rtl ? size.width - number.width : 0, poster * 0.195),
+    );
+    layoutChild(
+      _NumberedPart.poster,
+      BoxConstraints.tight(Size(poster, size.height)),
+    );
+    positionChild(
+      _NumberedPart.poster,
+      Offset(rtl ? 0 : size.width - poster, 0),
+    );
+  }
+
+  @override
+  bool shouldRelayout(_NumberedLayout old) =>
+      room != old.room || rtl != old.rtl;
+}
+
 class _AmberNumber extends StatelessWidget {
   final int rank;
 
@@ -1231,7 +1280,8 @@ class AmberWideCard extends StatelessWidget {
               [
                 item.type == 'Series' ? l10n.homeKindSeries : l10n.movie,
                 if (item.productionYear != null) '${item.productionYear}',
-                ...item.genres.take(1),
+                for (final genre in item.genres.take(1))
+                  genreWords(genre, l10n.localeName),
               ].join(' · '),
         ),
       ],

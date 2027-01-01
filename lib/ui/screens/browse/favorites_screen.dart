@@ -17,6 +17,8 @@ import '../../../util/safe_side_padding.dart';
 import '../../../util/focus/grid_focus_node_mixin.dart';
 import '../../../util/focus/dpad_keys.dart';
 import '../../navigation/destinations.dart';
+import '../../widgets/amber/amber_cards.dart'
+    show amberLibraryCaption, amberRuntime;
 import '../../widgets/amber/amber_choices.dart';
 import '../../widgets/amber/amber_page_header.dart';
 import '../../widgets/amber/amber_surface.dart';
@@ -311,7 +313,7 @@ class _FavoritesScreenState extends State<FavoritesScreen>
     final key = event.logicalKey;
     final column = index % columns;
 
-    if (key.isLeftKey) {
+    if (key.isBackwardKey(context)) {
       if (column == 0) {
         if (event is KeyDownEvent) {
           return _tryFocusSidebar()
@@ -323,7 +325,7 @@ class _FavoritesScreenState extends State<FavoritesScreen>
       _focusGridCell(index - 1);
       return KeyEventResult.handled;
     }
-    if (key.isRightKey) {
+    if (key.isOnwardKey(context)) {
       if (column == columns - 1 || index >= count - 1) {
         return KeyEventResult.handled;
       }
@@ -816,7 +818,7 @@ class _FavoritesScreenState extends State<FavoritesScreen>
                         ? null
                         : () => _vm.focused.show(null),
                     onKeyEvent: (_, event) {
-                      if (event.isActionable && event.logicalKey.isRightKey) {
+                      if (event.isActionable && event.logicalKey.isOnwardKey(context)) {
                         final isLastColumn =
                             (index % crossAxisCount) == crossAxisCount - 1;
                         final isLastItem = index == _vm.gridItems.length - 1;
@@ -885,14 +887,13 @@ class _FavoritesScreenState extends State<FavoritesScreen>
       return item.productionYear != null ? '${item.productionYear}' : null;
     }
 
+    final l10n = AppLocalizations.of(context);
+    if (amberLook) return amberLibraryCaption(l10n, item);
+
     if (item.productionYear != null) parts.add('${item.productionYear}');
     if (item.officialRating != null) parts.add(item.officialRating!);
     final rt = item.runtime;
-    if (rt != null) {
-      final h = rt.inHours;
-      final m = rt.inMinutes % 60;
-      parts.add(h > 0 ? '${h}h ${m}m' : '${m}m');
-    }
+    if (rt != null && rt > Duration.zero) parts.add(amberRuntime(l10n, rt));
     if (item.communityRating != null) {
       parts.add('★ ${item.communityRating!.toStringAsFixed(1)}');
     }
@@ -1101,11 +1102,10 @@ class _MetadataRow extends StatelessWidget {
 
     if (item.type != 'Series') {
       final rt = item.runtime;
-      if (rt != null) {
-        final h = rt.inHours;
-        final m = rt.inMinutes % 60;
-        final timeStr = h > 0 ? '${h}h ${m}m' : '${m}m';
-        children.add(_infoText(timeStr));
+      if (rt != null && rt > Duration.zero) {
+        children.add(
+          _infoText(amberRuntime(AppLocalizations.of(context), rt)),
+        );
       }
     }
 

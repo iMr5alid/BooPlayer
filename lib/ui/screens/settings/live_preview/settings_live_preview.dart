@@ -1372,6 +1372,11 @@ class _PlayerSubtitles extends StatelessWidget {
             TextSpan(text: after),
           ],
         ),
+        // The line reads its own way, whatever language the app is in, as the
+        // player has it.
+        textDirection: language == 'ara'
+            ? TextDirection.rtl
+            : TextDirection.ltr,
         textAlign: view.textAlign,
         textScaler: scaler,
         style: view.style.copyWith(

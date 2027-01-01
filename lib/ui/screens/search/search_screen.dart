@@ -10,6 +10,8 @@ import 'package:moonfin_design/moonfin_design.dart';
 import 'package:permission_handler/permission_handler.dart';
 import 'package:server_core/server_core.dart';
 
+import '../../widgets/amber/tv_rows.dart' show tvRailWidth;
+import '../../widgets/amber/amber_surface.dart' show amberTv;
 import '../../../data/models/aggregated_item.dart';
 import '../../../data/offline/connectivity_aware_media_server_client.dart';
 import '../../../data/repositories/multi_server_repository.dart';
@@ -493,7 +495,7 @@ class _SearchScreenState extends State<SearchScreen>
     final key = event.logicalKey;
     final column = index % columns;
 
-    if (key.isLeftKey) {
+    if (key.isBackwardKey(context)) {
       if (column == 0) {
         if (event is KeyDownEvent) {
           return _tryFocusSidebar()
@@ -505,7 +507,7 @@ class _SearchScreenState extends State<SearchScreen>
       _focusGridCell(index - 1);
       return KeyEventResult.handled;
     }
-    if (key.isRightKey) {
+    if (key.isOnwardKey(context)) {
       if (column == columns - 1 || index >= count - 1) {
         return KeyEventResult.handled;
       }
@@ -765,7 +767,7 @@ class _SearchScreenState extends State<SearchScreen>
       }
       return KeyEventResult.handled;
     }
-    if (event.logicalKey == LogicalKeyboardKey.arrowLeft) {
+    if (event.logicalKey.isBackwardKey(context)) {
       _searchFocus.requestFocus();
       return KeyEventResult.handled;
     }
@@ -798,12 +800,12 @@ class _SearchScreenState extends State<SearchScreen>
       _tabsFocusNode.requestFocus();
       return KeyEventResult.handled;
     }
-    if (event.logicalKey == LogicalKeyboardKey.arrowLeft) {
+    if (event.logicalKey.isBackwardKey(context)) {
       return _tryFocusSidebar()
           ? KeyEventResult.handled
           : KeyEventResult.ignored;
     }
-    if (event.logicalKey == LogicalKeyboardKey.arrowRight &&
+    if (event.logicalKey.isOnwardKey(context) &&
         VoiceSearchController.isSupported) {
       _voiceFocus.requestFocus();
       return KeyEventResult.handled;
@@ -985,7 +987,12 @@ class _SearchScreenState extends State<SearchScreen>
         showBackButton: true,
         pinTopToolbar: true,
         child: ScrollGutterSafeArea(
-          child: Column(
+          child: Padding(
+            // The menu stands over the page on a TV.
+            padding: EdgeInsetsDirectional.only(
+              start: amberTv ? tvRailWidth : 0,
+            ),
+            child: Column(
             children: [
               const SizedBox(height: 30),
               if (topbar || !PlatformDetection.isTV)
@@ -1102,6 +1109,7 @@ class _SearchScreenState extends State<SearchScreen>
               ),
               Expanded(child: _buildBody()),
             ],
+          ),
           ),
         ),
       ),
@@ -1230,7 +1238,11 @@ class _SearchScreenState extends State<SearchScreen>
     ];
 
     final isMobile = PlatformDetection.useMobileUi;
-    final horizontalPadding = isMobile ? 20.0 : 48.0;
+    final horizontalPadding = isMobile
+        ? 20.0
+        : amberTv
+        ? 32.0
+        : 48.0;
     // Index of the tabs pill in the coordinator's entries (field is 0).
     const tabsIndex = 1;
 
@@ -1269,7 +1281,7 @@ class _SearchScreenState extends State<SearchScreen>
               4,
             ),
             child: Align(
-              alignment: Alignment.centerLeft,
+              alignment: AlignmentDirectional.centerStart,
               child: _buildStillSearching(),
             ),
           ),
@@ -1385,7 +1397,7 @@ class _SearchScreenState extends State<SearchScreen>
   ) {
     if (!event.isActionable) return KeyEventResult.ignored;
     final key = event.logicalKey;
-    if (key.isLeftKey) {
+    if (key.isBackwardKey(context)) {
       if (col == 0) {
         if (event is KeyDownEvent) {
           return _tryFocusSidebar()
@@ -1397,7 +1409,7 @@ class _SearchScreenState extends State<SearchScreen>
       _focusAllCard(row, col - 1, changedRow: false);
       return KeyEventResult.handled;
     }
-    if (key.isRightKey) {
+    if (key.isOnwardKey(context)) {
       if (col < rowLens[row] - 1) {
         _focusAllCard(row, col + 1, changedRow: false);
       }
@@ -1586,7 +1598,12 @@ class _SearchScreenState extends State<SearchScreen>
       builder: (context, bottom) => ListView(
         controller: _resultsScrollController,
         physics: const AlwaysScrollableScrollPhysics(),
-        padding: EdgeInsets.fromLTRB(horizontalPadding, 8, 0, bottom),
+        padding: EdgeInsetsDirectional.fromSTEB(
+          horizontalPadding,
+          8,
+          0,
+          bottom,
+        ),
         children: rows,
       ),
     );
@@ -1793,7 +1810,8 @@ class _SearchScreenState extends State<SearchScreen>
           physics: const AlwaysScrollableScrollPhysics(),
           padding: EdgeInsets.fromLTRB(
             horizontalPadding,
-            12,
+            // A card the remote is on grows, and the first row's into here.
+            amberTv ? 28 : 12,
             horizontalPadding,
             32,
           ),

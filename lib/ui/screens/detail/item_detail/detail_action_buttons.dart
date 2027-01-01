@@ -80,6 +80,11 @@ class DetailActionButtons extends StatefulWidget {
   /// [DetailActionButtonsState.trackChoices].
   final bool omitTrackButtons;
 
+  /// The other qualities the title is there in, and where one of them is gone
+  /// to. This app's own page finds them.
+  final List<TitleVersion> otherVersions;
+  final ValueChanged<TitleVersion>? onVersion;
+
   /// Leaves out the download status when the page shows its own.
   final bool omitDownloads;
 
@@ -134,6 +139,8 @@ class DetailActionButtons extends StatefulWidget {
     this.onCollectionsPressed,
     this.collectionsLabel,
     this.omitTrackButtons = false,
+    this.otherVersions = const [],
+    this.onVersion,
     this.omitDownloads = false,
     this.labelsUnderCircles = false,
     this.centerRow = false,
@@ -778,6 +785,19 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
     if (leftAtStart != null) return leftAtStart();
     _tryFocusSidebar();
   }
+
+  /// This app's menu stands where reading starts. Moonfin's is at the left in
+  /// every language, so read from the right it's past the last button.
+  bool get _menuAtEnd =>
+      !amberTv && Directionality.of(context) == TextDirection.rtl;
+
+  void _leaveAtStart() {
+    if (!_menuAtEnd) _focusSidebar();
+  }
+
+  void _leaveAtEnd() => _menuAtEnd && widget.onArrowRightAtEnd == null
+      ? _focusSidebar()
+      : widget.onArrowRightAtEnd?.call();
 
   void _focusTarget(FocusNode? target, {double alignment = 0.2}) {
     if (target == null) {
@@ -1732,6 +1752,13 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
       final displayFocusNode = canFavorite
           ? _primaryFocusNode(1)
           : favoriteFocusNode;
+      final isRtl = Directionality.of(context) == TextDirection.rtl;
+      void beforeDisplay() => canFavorite
+          ? (widget.tvPlayFocusNode ?? _primaryFocusNode(0)).requestFocus()
+          : _leaveAtStart();
+      void pastDisplay() => hasSeerrButton
+          ? _primaryFocusNode(2).requestFocus()
+          : _leaveAtEnd();
       final normalizedPrimaryButtons = [
         if (canFavorite)
           _DetailActionButton(
@@ -1749,10 +1776,12 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
                 ? _focusUpTarget
                 : null,
             onArrowDown: widget.downTarget != null ? _focusDownTarget : null,
-            onArrowLeft: _focusSidebar,
-            onArrowRight: () {
-              _primaryFocusNode(1).requestFocus();
-            },
+            onArrowLeft: isRtl
+                ? _primaryFocusNode(1).requestFocus
+                : _leaveAtStart,
+            onArrowRight: isRtl
+                ? _leaveAtStart
+                : _primaryFocusNode(1).requestFocus,
           ),
         _DetailActionButton(
           label: l10n.display,
@@ -1774,15 +1803,8 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
               ? _focusUpTarget
               : null,
           onArrowDown: widget.downTarget != null ? _focusDownTarget : null,
-          onArrowLeft: canFavorite
-              ? () {
-                  (widget.tvPlayFocusNode ?? _primaryFocusNode(0))
-                      .requestFocus();
-                }
-              : _focusSidebar,
-          onArrowRight: hasSeerrButton
-              ? () => _primaryFocusNode(2).requestFocus()
-              : widget.onArrowRightAtEnd ?? () {},
+          onArrowLeft: isRtl ? pastDisplay : beforeDisplay,
+          onArrowRight: isRtl ? beforeDisplay : pastDisplay,
         ),
         if (hasSeerrButton)
           _DetailActionButton(
@@ -1800,8 +1822,12 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
                 ? _focusUpTarget
                 : null,
             onArrowDown: widget.downTarget != null ? _focusDownTarget : null,
-            onArrowLeft: () => displayFocusNode.requestFocus(),
-            onArrowRight: widget.onArrowRightAtEnd ?? () {},
+            onArrowLeft: isRtl
+                ? _leaveAtEnd
+                : displayFocusNode.requestFocus,
+            onArrowRight: isRtl
+                ? displayFocusNode.requestFocus
+                : widget.onArrowRightAtEnd ?? () {},
           ),
       ];
 
@@ -2028,6 +2054,19 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
     final copies = openedCopiesOf(item.serverId, item.id);
 
     final byButton = <DetailButton, Widget>{
+      if (widget.otherVersions case [final first, ...final rest]
+          when shows(DetailButton.otherVersion))
+        DetailButton.otherVersion: _DetailActionButton(
+          label: l10n.otherVersion(first.name),
+          iconBuilder: (size, color) => AmberVersionMark(
+            name: rest.isEmpty ? first.name : null,
+            size: size,
+            color: color,
+          ),
+          onPressed: () => unawaited(
+            pickVersion(context, widget.otherVersions, widget.onVersion!),
+          ),
+        ),
       if (_supportsShuffle(item) && shows(DetailButton.shuffle))
         DetailButton.shuffle: _DetailActionButton(
           label: (item.type == 'MusicArtist' || item.type == 'AlbumArtist')
@@ -2814,6 +2853,14 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
         final fNode = index == allButtons.length - 1
             ? (widget.actionRowRightFocusNode ?? _primaryNodePlain(index))
             : _primaryNodePlain(index);
+        bool step(int by) => _focusAdjacent(
+          (i) => _primaryNodeAt(i, allButtons.length),
+          index + by,
+          by,
+          allButtons.length,
+        );
+        void back() => step(-1) ? null : _leaveAtStart();
+        void onward() => step(1) ? null : _leaveAtEnd();
         final wired = _wireButton(
           button,
           focusNode: fNode,
@@ -2823,32 +2870,14 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
                       widget.upTarget != null
                   ? _focusUpTarget
                   : null),
-          onArrowLeft: () {
-            final step = isRtl ? 1 : -1;
-            if (!_focusAdjacent(
-              (i) => _primaryNodeAt(i, allButtons.length),
-              index + step,
-              step,
-              allButtons.length,
-            )) {
-              _focusSidebar();
-            }
-          },
+          onArrowLeft: () => isRtl ? onward() : back(),
           onArrowDown: widget.downTarget != null ? _focusDownTarget : null,
           onArrowRight: () {
             if (index == 0 && _rightFromPlayLeavesRow) {
               widget.onArrowRightAtEnd!();
               return;
             }
-            final step = isRtl ? -1 : 1;
-            if (!_focusAdjacent(
-              (i) => _primaryNodeAt(i, allButtons.length),
-              index + step,
-              step,
-              allButtons.length,
-            )) {
-              (widget.onArrowRightAtEnd ?? () {})();
-            }
+            isRtl ? back() : onward();
           },
         );
         return keyed(button, wired, fNode);
@@ -2910,6 +2939,19 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
             ? button.onArrowUp
             : null;
         final fNode = _primaryNodePlain(index);
+        bool step(int by) => _focusAdjacent(
+          _primaryNodePlain,
+          index + by,
+          by,
+          primaryButtons.length,
+        );
+        void back() => step(-1) ? null : _leaveAtStart();
+        // Skips any unmounted slot (e.g. hidden delete-download) and falls
+        // through to the More button, so it's always reachable.
+        void onward() => step(1)
+            ? null
+            : (widget.actionRowRightFocusNode ?? _overflowMoreFocusNode)
+                  .requestFocus();
         final wired = _wireButton(
           button,
           focusNode: fNode,
@@ -2920,34 +2962,13 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
                       widget.upTarget != null
                   ? _focusUpTarget
                   : null),
-          onArrowLeft: () {
-            final step = isRtl ? 1 : -1;
-            if (!_focusAdjacent(
-              _primaryNodePlain,
-              index + step,
-              step,
-              primaryButtons.length,
-            )) {
-              _focusSidebar();
-            }
-          },
+          onArrowLeft: () => isRtl ? onward() : back(),
           onArrowRight: () {
             if (index == 0 && _rightFromPlayLeavesRow) {
               widget.onArrowRightAtEnd!();
               return;
             }
-            // Skip any unmounted slot (e.g. hidden delete-download) and fall
-            // through to the More button so it's always reachable.
-            final step = isRtl ? -1 : 1;
-            if (!_focusAdjacent(
-              _primaryNodePlain,
-              index + step,
-              step,
-              primaryButtons.length,
-            )) {
-              (widget.actionRowRightFocusNode ?? _overflowMoreFocusNode)
-                  .requestFocus();
-            }
+            isRtl ? back() : onward();
           },
           onArrowDown: _expanded
               ? () => _focusSecondRowButton(index, extraButtons.length)
@@ -2960,6 +2981,14 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
         final index = entry.key;
         final button = entry.value;
         final fNode = _extraFocusNode(index);
+        bool step(int by) => _focusAdjacent(
+          _extraFocusNode,
+          index + by,
+          by,
+          extraButtons.length,
+        );
+        void back() => step(-1) ? null : _leaveAtStart();
+        void onward() => step(1) ? null : _leaveAtEnd();
         final wired = _wireButton(
           button,
           focusNode: fNode,
@@ -2976,34 +3005,23 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
             }
           },
           onArrowDown: widget.downTarget != null ? _focusDownTarget : null,
-          onArrowLeft: () {
-            final step = isRtl ? 1 : -1;
-            if (!_focusAdjacent(
-              _extraFocusNode,
-              index + step,
-              step,
-              extraButtons.length,
-            )) {
-              _focusSidebar();
-            }
-          },
-          onArrowRight: () {
-            final step = isRtl ? -1 : 1;
-            if (!_focusAdjacent(
-              _extraFocusNode,
-              index + step,
-              step,
-              extraButtons.length,
-            )) {
-              (widget.onArrowRightAtEnd ?? () {})();
-            }
-          },
+          onArrowLeft: () => isRtl ? onward() : back(),
+          onArrowRight: () => isRtl ? back() : onward(),
           suppressAutoScrollToTop: true,
         );
         return keyed(button, wired, fNode);
       }).toList();
 
       _overflowButtons = extraButtons;
+      // Scans back from the last primary slot, skipping any unmounted button
+      // (e.g. hidden delete-download) so More can always return to the row.
+      void backFromMore() => _focusAdjacent(
+        _primaryNodePlain,
+        primaryButtons.length - 1,
+        -1,
+        primaryButtons.length,
+      );
+      void fromMore() => widget.onArrowRightAtEnd?.call();
       final moreButton = _DetailActionButton(
         label: widget.overflowAsMenu
             ? (widget.amberStyle ? l10n.more : l10n.spotlightMoreActions)
@@ -3023,17 +3041,8 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
                 _extraFocusNode(extraButtons.length - 1).requestFocus();
               }
             : (widget.downTarget != null ? _focusDownTarget : null),
-        onArrowLeft: () {
-          // Scan back from the last primary slot, skipping any unmounted button
-          // (e.g. hidden delete-download) so More can always return to the row.
-          _focusAdjacent(
-            _primaryNodePlain,
-            isRtl ? 0 : primaryButtons.length - 1,
-            isRtl ? 1 : -1,
-            primaryButtons.length,
-          );
-        },
-        onArrowRight: widget.onArrowRightAtEnd ?? () {},
+        onArrowLeft: isRtl ? fromMore : backFromMore,
+        onArrowRight: isRtl ? backFromMore : fromMore,
         onPressed: widget.overflowAsMenu
             ? () => unawaited(_showOverflowMenu(context, extraButtons))
             : () => setState(() => _expanded = !_expanded),

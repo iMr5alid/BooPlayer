@@ -370,6 +370,12 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
     icon: Icons.high_quality_outlined,
     open: () => push(const _QualityDecodingScreen()),
   );
+  final tvSupport = _SearchSection(
+    slug: 'tv-support',
+    path: [l10n.playback, l10n.tvSupports],
+    icon: Icons.fact_check_outlined,
+    open: () => push(const _DeviceSupportScreen()),
+  );
   final playbackTime = _SearchSection(
     slug: 'playback-time',
     path: [l10n.playback, l10n.player, l10n.playbackTimeDisplay],
@@ -1908,6 +1914,10 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
         keywords: ['docked', 'on screen', 'play button', 'center', 'controls'],
       ),
     quality.screen(keywords: ['bitrate', 'resolution', 'hdr', 'decoder']),
+    if (_DeviceSupportScreen.isOffered)
+      tvSupport.screen(
+        keywords: ['4k', 'hdr', 'dolby vision', 'atmos', 'dts', 'hevc', 'av1'],
+      ),
     quality.leaf('pref_max_bitrate', l10n.maxStreamingBitrate, keywords: [
       'quality',
       'bandwidth',

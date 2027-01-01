@@ -35567,11 +35567,47 @@ abstract class AppLocalizations {
   /// **'Changes every day'**
   String get homeEveryDay;
 
-  /// Home row
+  /// Goes to the same title in another quality, such as 4K
   ///
   /// In en, this message translates to:
-  /// **'Recently added'**
-  String get homeAdded;
+  /// **'Also in {quality}'**
+  String otherVersion(String quality);
+
+  /// Settings page that lists what the television plays as it is
+  ///
+  /// In en, this message translates to:
+  /// **'What this TV supports'**
+  String get tvSupports;
+
+  /// Beside a picture or sound format on the page of what the television supports
+  ///
+  /// In en, this message translates to:
+  /// **'Supported'**
+  String get tvSupported;
+
+  /// Beside a picture format on the page of what the television supports
+  ///
+  /// In en, this message translates to:
+  /// **'Not supported'**
+  String get tvNotSupported;
+
+  /// Beside a sound format the television can't pass on, which is decoded instead
+  ///
+  /// In en, this message translates to:
+  /// **'Plays as regular sound'**
+  String get tvSoundPlain;
+
+  /// Home row of the films that came out lately, from every library
+  ///
+  /// In en, this message translates to:
+  /// **'New movies'**
+  String get homeNewMovies;
+
+  /// Home row of the shows with new episodes, from every library
+  ///
+  /// In en, this message translates to:
+  /// **'New shows'**
+  String get homeNewSeries;
 
   /// Home row, numbered
   ///
@@ -36754,6 +36790,78 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Ignore'**
   String get qualityWarnIgnore;
+
+  /// Title of the television page that shows a code to sign in with from a phone
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in from your phone'**
+  String get embyPinTitle;
+
+  /// First step: above the address emby.media/pin
+  ///
+  /// In en, this message translates to:
+  /// **'Scan the QR code with your phone, or open this address:'**
+  String get embyPinScan;
+
+  /// Second step: above the code. The page on the phone is in English and calls the field Pin
+  ///
+  /// In en, this message translates to:
+  /// **'Write your email and password there, and this code under Pin:'**
+  String get embyPinType;
+
+  /// Under the code, until it has been confirmed on the phone
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for your phone…'**
+  String get embyPinWaiting;
+
+  /// Button that leaves the code for the form with email and password
+  ///
+  /// In en, this message translates to:
+  /// **'Type email and password here'**
+  String get embyPinUsePassword;
+
+  /// Button that leaves the form for the code
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in from my phone'**
+  String get embyPinUseCode;
+
+  /// Row in the player's subtitle menu that opens the font, size, color and background of the subtitles
+  ///
+  /// In en, this message translates to:
+  /// **'Subtitle look'**
+  String get subtitleLookRow;
+
+  /// Row of the subtitle look: the box behind the words
+  ///
+  /// In en, this message translates to:
+  /// **'Black box'**
+  String get subtitleLookBox;
+
+  /// The box behind the subtitles, half see-through
+  ///
+  /// In en, this message translates to:
+  /// **'See-through'**
+  String get subtitleLookBoxSoft;
+
+  /// The box behind the subtitles, solid black
+  ///
+  /// In en, this message translates to:
+  /// **'Solid'**
+  String get subtitleLookBoxFull;
+
+  /// Row of the subtitle look: how far above the bottom the subtitles are
+  ///
+  /// In en, this message translates to:
+  /// **'Height on screen'**
+  String get subtitleLookHeight;
+
+  /// Under the title of the subtitle look on a television
+  ///
+  /// In en, this message translates to:
+  /// **'Up and down picks, left and right changes it'**
+  String get subtitleLookNoteRemote;
 }
 
 class _AppLocalizationsDelegate

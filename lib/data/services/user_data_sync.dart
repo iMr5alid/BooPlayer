@@ -31,6 +31,10 @@ class UserDataSync extends ChangeNotifier {
   final Map<String, int> _itemRevisions = {};
   final Map<String, bool> _pendingFavorites = {};
   final Map<String, bool> _confirmedFavorites = {};
+  /// Goes up when a title is saved or taken off the viewer's list.
+  int get favoritesRevision => _favoritesRevision;
+  int _favoritesRevision = 0;
+
   int _revision = 0;
   int get revision => _revision;
   int revisionFor(String itemId) => _itemRevisions[itemId] ?? 0;
@@ -114,6 +118,11 @@ class UserDataSync extends ChangeNotifier {
         merged['IsFavorite'] = _pendingFavorites[itemId];
       }
       if (existing != null && mapEquals(existing, merged)) return;
+      if (patch['IsFavorite'] case final saved?) {
+        // Nothing known of it before, and this client's own word, is a change.
+        final before = existing?['IsFavorite'] ?? (replace ? false : null);
+        if (saved != before) _favoritesRevision++;
+      }
       _userData[itemId] = merged;
       _itemRevisions[itemId] = ++_revision;
       changed = true;

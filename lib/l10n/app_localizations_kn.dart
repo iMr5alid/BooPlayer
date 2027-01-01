@@ -20973,7 +20973,27 @@ class AppLocalizationsKn extends AppLocalizations {
   String get homeEveryDay => 'Changes every day';
 
   @override
-  String get homeAdded => 'Recently added';
+  String otherVersion(String quality) {
+    return 'Also in $quality';
+  }
+
+  @override
+  String get tvSupports => 'What this TV supports';
+
+  @override
+  String get tvSupported => 'Supported';
+
+  @override
+  String get tvNotSupported => 'Not supported';
+
+  @override
+  String get tvSoundPlain => 'Plays as regular sound';
+
+  @override
+  String get homeNewMovies => 'New movies';
+
+  @override
+  String get homeNewSeries => 'New shows';
 
   @override
   String get homeTopMovies => 'Movies this week';
@@ -21674,4 +21694,43 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get qualityWarnIgnore => 'Ignore';
+
+  @override
+  String get embyPinTitle => 'Sign in from your phone';
+
+  @override
+  String get embyPinScan =>
+      'Scan the QR code with your phone, or open this address:';
+
+  @override
+  String get embyPinType =>
+      'Write your email and password there, and this code under Pin:';
+
+  @override
+  String get embyPinWaiting => 'Waiting for your phone…';
+
+  @override
+  String get embyPinUsePassword => 'Type email and password here';
+
+  @override
+  String get embyPinUseCode => 'Sign in from my phone';
+
+  @override
+  String get subtitleLookRow => 'Subtitle look';
+
+  @override
+  String get subtitleLookBox => 'Black box';
+
+  @override
+  String get subtitleLookBoxSoft => 'See-through';
+
+  @override
+  String get subtitleLookBoxFull => 'Solid';
+
+  @override
+  String get subtitleLookHeight => 'Height on screen';
+
+  @override
+  String get subtitleLookNoteRemote =>
+      'Up and down picks, left and right changes it';
 }

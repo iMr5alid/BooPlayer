@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:moonfin/booplayer/home_layout.dart';
+import 'package:moonfin/util/platform_detection.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -12,11 +13,12 @@ void main() {
     await layout.reset();
   });
 
-  test('starts with everything but the two that repeat the rest', () {
+  test('starts with everything but what is somewhere else too', () {
     expect(layout.order, HomeSection.values);
+    expect(layout.shows(HomeSection.myList), isFalse, reason: 'a button');
     expect(layout.shows(HomeSection.libraries), isFalse);
     expect(layout.shows(HomeSection.libraryRows), isFalse);
-    expect(layout.visible, hasLength(HomeSection.values.length - 2));
+    expect(layout.visible, hasLength(HomeSection.values.length - 3));
   });
 
   test('keeps what was moved and hidden', () async {
@@ -55,6 +57,41 @@ void main() {
     expect(layout.shows(HomeSection.resume), isFalse, reason: 'hidden before');
     expect(layout.shows(HomeSection.forYou), isTrue, reason: 'new');
     expect(layout.shows(HomeSection.libraries), isFalse);
+  });
+
+  test('a TV has the list of the viewer among the rows', () async {
+    PlatformDetection.setTvMode(true);
+    addTearDown(() => PlatformDetection.setTvMode(false));
+    await layout.reset();
+    expect(layout.shows(HomeSection.myList), isTrue);
+  });
+
+  test('the newest films and shows stand third and sixth', () {
+    expect(layout.visible.indexOf(HomeSection.newMovies), 2);
+    expect(layout.visible.indexOf(HomeSection.newSeries), 5);
+  });
+
+  test('what was added is two rows where there was one', () async {
+    Future<void> load(List<String> order, List<String> shown) async {
+      SharedPreferences.setMockInitialValues({
+        'boo_home_layout_v1': jsonEncode({'order': order, 'shown': shown}),
+      });
+      await layout.load();
+    }
+
+    await load(['added', 'resume', 'genre'], ['added', 'resume', 'genre']);
+    expect(layout.order.first, HomeSection.newMovies);
+    expect(
+      layout.order.indexOf(HomeSection.newSeries),
+      layout.order.indexOf(HomeSection.genre) + 1,
+    );
+    expect(layout.shows(HomeSection.newMovies), isTrue);
+    expect(layout.shows(HomeSection.newSeries), isTrue);
+    expect(layout.order.toSet(), hasLength(HomeSection.values.length));
+
+    await load(['added', 'resume'], ['resume']);
+    expect(layout.shows(HomeSection.newMovies), isFalse);
+    expect(layout.shows(HomeSection.newSeries), isFalse, reason: 'hidden');
   });
 
   test('something unreadable leaves the usual order', () async {

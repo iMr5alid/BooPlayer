@@ -6,6 +6,7 @@ import '../../booplayer/award_winners.dart';
 import '../../booplayer/trending_titles.dart';
 import '../models/aggregated_item.dart';
 import '../utils/blocked_ratings.dart';
+import '../utils/merged_copies.dart' show titleMatchKeys;
 import '../utils/quality_marks.dart';
 import 'user_data_sync.dart';
 
@@ -68,11 +69,15 @@ class AmberCatalog {
     List<String>? genres,
     List<String>? studios,
     String extraFields = '',
+    List<String>? ids,
+    DateTime? releasedSince,
   }) async => parse(
     await _client.itemsApi.getItems(
       includeItemTypes: types,
       recursive: true,
       collapseBoxSetItems: false,
+      ids: ids,
+      minPremiereDate: releasedSince,
       sortBy: sortBy,
       sortOrder: sortOrder,
       filters: filters,
@@ -308,6 +313,100 @@ class AmberCatalog {
     return AwardedTitles(items, {
       for (final item in items) item.id: byId[item.imdbId!.toLowerCase()]!,
     });
+  }
+
+  /// How long ago something may have come out and still be new.
+  static const _newFor = Duration(days: 540);
+
+  /// Reads the films or the shows that came out lately, the last ones added
+  /// first, a page at a time, and then everything else by when it was added.
+  /// A title that's in two libraries, such as in 4K and in Full HD, is there
+  /// once. An empty page is the end.
+  Future<List<AggregatedItem>> Function(int start) newest({
+    required bool movies,
+    DateTime? now,
+  }) {
+    final since = (now ?? DateTime.now()).subtract(_newFor);
+    final seen = <String>{};
+    var read = 0;
+    var old = false;
+    var ended = false;
+    List<AggregatedItem> once(List<AggregatedItem> items) => [
+      for (final item in items)
+        if (_firstOf(item, seen)) item,
+    ];
+    return (start) async {
+      if (start == 0) {
+        seen.clear();
+        read = 0;
+        old = ended = false;
+      }
+      final page = <AggregatedItem>[];
+      while (!ended && page.length < _page ~/ 3) {
+        if (!old && !movies) {
+          page.addAll(once(await _showsGoingOn(since)));
+          old = true;
+          continue;
+        }
+        final more = await ask(
+          types: [movies ? 'Movie' : 'Series'],
+          sortBy: movies
+              ? 'DateCreated,SortName'
+              : 'DateLastContentAdded,SortName',
+          releasedSince: old ? null : since,
+          start: read,
+          limit: _page,
+        );
+        read += _page;
+        page.addAll(once(more));
+        if (more.length >= _page) continue;
+        ended = old;
+        old = true;
+        read = 0;
+      }
+      return page;
+    };
+  }
+
+  /// Whether [item] is the first of its title, going by [seen].
+  static bool _firstOf(AggregatedItem item, Set<String> seen) {
+    final keys = {item.id, ...titleMatchKeys(item)};
+    final first = !keys.any(seen.contains);
+    // The ids a second copy has beside the one they share lead on to a third.
+    seen.addAll(keys);
+    return first;
+  }
+
+  /// The shows with episodes that came out [since], the last one added first.
+  /// A show that's been on for years is as new as its last episode.
+  Future<List<AggregatedItem>> _showsGoingOn(DateTime since) async {
+    final episodes = parse(
+      await _client.itemsApi.getItems(
+        includeItemTypes: const ['Episode'],
+        recursive: true,
+        collapseBoxSetItems: false,
+        minPremiereDate: since,
+        sortBy: 'DateCreated,SortName',
+        sortOrder: 'Descending',
+        fields: '',
+        limit: 300,
+        enableTotalRecordCount: false,
+        enableUserData: false,
+      ),
+    );
+    final ids = {for (final episode in episodes) ?episode.seriesId};
+    final wanted = ids.take(_page).toList();
+    if (wanted.isEmpty) return const [];
+    final shows = {
+      for (final show in await ask(
+        types: const ['Series'],
+        ids: wanted,
+        sortBy: 'SortName',
+        limit: wanted.length,
+      ))
+        show.id: show,
+    };
+    return [for (final id in wanted) ?shows[id]];
   }
 
   static const _page = 60;

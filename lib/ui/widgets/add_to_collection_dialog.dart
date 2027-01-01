@@ -291,11 +291,11 @@ class _AddToCollectionDialogState extends State<AddToCollectionDialog> {
                       _createNameFocus.requestFocus();
                       return KeyEventResult.handled;
                     }
-                    if (key.isLeftKey && _createCreateFocus.hasFocus) {
+                    if (key.isBackwardKey(context) && _createCreateFocus.hasFocus) {
                       _createCancelFocus.requestFocus();
                       return KeyEventResult.handled;
                     }
-                    if (key.isRightKey && _createCancelFocus.hasFocus) {
+                    if (key.isOnwardKey(context) && _createCancelFocus.hasFocus) {
                       _createCreateFocus.requestFocus();
                       return KeyEventResult.handled;
                     }

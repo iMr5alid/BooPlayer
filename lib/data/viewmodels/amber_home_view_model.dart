@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:flutter/foundation.dart';
 import 'package:server_core/server_core.dart';
 
+import '../../booplayer/genre_names.dart';
 import '../../booplayer/film_series.dart';
 import '../../booplayer/home_layout.dart';
 import '../../booplayer/personal_marks.dart';
@@ -51,6 +52,9 @@ class HomeTile {
   final FilmSeries? series;
 
   String get name => series?.name ?? _name;
+
+  /// [name] as it's read in an app whose language is [locale].
+  String label(String locale) => isGenre ? genreWords(name, locale) : name;
 
   /// How many titles are behind it, or null when it isn't worth saying.
   final int? count;
@@ -160,6 +164,7 @@ class AmberHomeViewModel extends ChangeNotifier {
   final Set<HomeSection> _done = {};
   int _generation = 0;
   int? _loadedOn;
+  DateTime? _newestAt;
   bool _disposed = false;
 
   HomeShelf? shelf(HomeSection section) => _shelves[section];
@@ -178,10 +183,13 @@ class AmberHomeViewModel extends ChangeNotifier {
   /// The rows this fills. The rest come from the server's own.
   static const _fills = {
     HomeSection.forYou,
+    HomeSection.newMovies,
     HomeSection.topMovies,
     HomeSection.genre,
+    HomeSection.newSeries,
     HomeSection.topSeries,
     HomeSection.platforms,
+    HomeSection.myList,
     HomeSection.platform,
     HomeSection.collections,
     HomeSection.genres,
@@ -197,6 +205,7 @@ class AmberHomeViewModel extends ChangeNotifier {
   Future<void> load({bool refresh = false}) async {
     final generation = ++_generation;
     _loadedOn = _day;
+    _newestAt = _clock();
     _loading.clear();
     _platforms = null;
     _genres = null;
@@ -237,9 +246,15 @@ class AmberHomeViewModel extends ChangeNotifier {
     _notify();
   }
 
-  /// For coming back to an app that was left open overnight.
-  void refreshIfNewDay() {
-    if (_loadedOn != null && _loadedOn != _day) unawaited(load());
+  /// For coming back to an app that was left open. Overnight everything
+  /// changes, and after half an hour something may have been added.
+  void refreshIfStale() {
+    if (_loadedOn == null) return;
+    if (_loadedOn != _day) return unawaited(load());
+    if (_clock().difference(_newestAt!) < const Duration(minutes: 30)) return;
+    _newestAt = _clock();
+    _done.removeAll(const {HomeSection.newMovies, HomeSection.newSeries});
+    unawaited(_loadMissing(_generation));
   }
 
   void _onLayoutChanged() {
@@ -292,6 +307,9 @@ class AmberHomeViewModel extends ChangeNotifier {
   Future<HomeShelf?> _build(HomeSection section, {required bool refresh}) =>
       switch (section) {
         HomeSection.forYou => _forYou(),
+        HomeSection.newMovies => _newest(section, movies: true),
+        HomeSection.newSeries => _newest(section, movies: false),
+        HomeSection.myList => _myList(),
         HomeSection.topMovies => _top(section, TrendingList.movies, refresh),
         HomeSection.topSeries => _top(section, TrendingList.series, refresh),
         HomeSection.genre => _todaysGenre(),
@@ -311,6 +329,53 @@ class AmberHomeViewModel extends ChangeNotifier {
     return items.length < _fewest
         ? null
         : HomeShelf(section, items: items.take(_size).toList());
+  }
+
+  Future<HomeShelf?> _newest(
+    HomeSection section, {
+    required bool movies,
+  }) async {
+    final items = await catalog.newest(movies: movies, now: _clock())(0);
+    return items.length < _fewest
+        ? null
+        : HomeShelf(section, items: items.take(20).toList());
+  }
+
+  /// What [section] goes on with past the titles in its row, a page at a
+  /// time. Null for a row that has them all.
+  Future<List<AggregatedItem>> Function(int start)? readerOfAll(
+    HomeSection section,
+  ) => switch (section) {
+    HomeSection.newMovies => catalog.newest(movies: true),
+    HomeSection.newSeries => catalog.newest(movies: false),
+    HomeSection.myList => (start) => _saved(start, 60),
+    _ => null,
+  };
+
+  Future<List<AggregatedItem>> _saved(int start, int limit) => catalog.ask(
+    filters: const ['IsFavorite'],
+    sortBy: 'DateCreated,SortName',
+    start: start,
+    limit: limit,
+  );
+
+  Future<HomeShelf?> _myList() async =>
+      HomeShelf(HomeSection.myList, items: await _saved(0, 20));
+
+  int _savedRevision = userDataSync.favoritesRevision;
+  Timer? _savedSoon;
+
+  /// Reads the viewer's list again once the server knows of the change.
+  void _followSaved() {
+    final revision = userDataSync.favoritesRevision;
+    if (revision == _savedRevision) return;
+    _savedRevision = revision;
+    if (!_done.contains(HomeSection.myList)) return;
+    _savedSoon?.cancel();
+    _savedSoon = Timer(const Duration(seconds: 2), () {
+      _done.remove(HomeSection.myList);
+      unawaited(_loadMissing(_generation));
+    });
   }
 
   /// Titles close to what was watched, liked and saved, a few of each. With
@@ -518,6 +583,7 @@ class AmberHomeViewModel extends ChangeNotifier {
   }
 
   void _onUserDataChanged() {
+    _followSaved();
     var changed = false;
     if (_hero case final hero?) {
       final patched = userDataSync.applyAll(hero);
@@ -540,6 +606,7 @@ class AmberHomeViewModel extends ChangeNotifier {
   @override
   void dispose() {
     _disposed = true;
+    _savedSoon?.cancel();
     userDataSync.removeListener(_onUserDataChanged);
     _layout.removeListener(_onLayoutChanged);
     super.dispose();

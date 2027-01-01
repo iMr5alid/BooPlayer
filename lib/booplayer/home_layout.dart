@@ -3,27 +3,38 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../util/platform_detection.dart';
+
 /// The parts of Home, in the order it starts with. The names are what's
 /// stored, so renaming one drops what the viewer had set for it.
 enum HomeSection {
   resume,
   forYou,
-  added,
+  newMovies,
   topMovies,
   genre,
+  newSeries,
   topSeries,
   platforms,
+  myList(onTvAtFirst: true, shownAtFirst: false),
   platform,
   collections,
   genres,
   libraries(shownAtFirst: false),
   libraryRows(shownAtFirst: false);
 
-  const HomeSection({this.shownAtFirst = true});
+  const HomeSection({bool shownAtFirst = true, bool onTvAtFirst = false})
+    : _shownAtFirst = shownAtFirst,
+      _onTvAtFirst = onTvAtFirst;
+
+  final bool _shownAtFirst;
+  final bool _onTvAtFirst;
 
   /// The last two repeat what the others and the menu hold, so they wait to
-  /// be asked for.
-  final bool shownAtFirst;
+  /// be asked for. So does the viewer's list on a phone, which has a button
+  /// for it at the top.
+  bool get shownAtFirst =>
+      _shownAtFirst || (_onTvAtFirst && PlatformDetection.isTV);
 }
 
 /// Which parts of Home this viewer wants, and in what order.
@@ -58,7 +69,11 @@ class HomeLayout extends ChangeNotifier {
       final raw = prefs.getString(_storageKey);
       if (raw == null) return;
       final data = jsonDecode(raw) as Map;
-      final names = HomeSection.values.asNameMap();
+      final names = {
+        ...HomeSection.values.asNameMap(),
+        // What was added, before it became a row of films and one of shows.
+        'added': HomeSection.newMovies,
+      };
       final order = [
         for (final name in data['order'] as List) ?names['$name'],
       ].toSet().toList();
@@ -71,10 +86,14 @@ class HomeLayout extends ChangeNotifier {
             .lastOrNull;
         order.insert(before == null ? 0 : order.indexOf(before) + 1, section);
       }
-      final known = {for (final name in data['order'] as List) names['$name']};
+      final known = {
+        for (final name in data['order'] as List) names['$name'],
+        if ((data['order'] as List).contains('added')) HomeSection.newSeries,
+      };
       _order = order;
       _shown = {
         for (final name in data['shown'] as List) ?names['$name'],
+        if ((data['shown'] as List).contains('added')) HomeSection.newSeries,
         for (final section in _shownAtFirst())
           if (!known.contains(section)) section,
       };

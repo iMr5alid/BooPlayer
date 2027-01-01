@@ -21019,7 +21019,27 @@ class AppLocalizationsAr extends AppLocalizations {
   String get homeEveryDay => 'يتغيّر كل يوم';
 
   @override
-  String get homeAdded => 'أُضيف حديثًا';
+  String otherVersion(String quality) {
+    return 'متوفر أيضًا بـ $quality';
+  }
+
+  @override
+  String get tvSupports => 'ما تدعمه هذه الشاشة';
+
+  @override
+  String get tvSupported => 'مدعوم';
+
+  @override
+  String get tvNotSupported => 'غير مدعوم';
+
+  @override
+  String get tvSoundPlain => 'يشتغل كصوت عادي';
+
+  @override
+  String get homeNewMovies => 'أحدث الأفلام';
+
+  @override
+  String get homeNewSeries => 'أحدث المسلسلات';
 
   @override
   String get homeTopMovies => 'أفلام هذا الأسبوع';
@@ -21730,4 +21750,41 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get qualityWarnIgnore => 'تجاهل';
+
+  @override
+  String get embyPinTitle => 'سجّل دخولك من جوالك';
+
+  @override
+  String get embyPinScan => 'صوّر الباركود بكاميرا جوالك، أو افتح هذا العنوان:';
+
+  @override
+  String get embyPinType =>
+      'اكتب إيميلك وكلمة المرور هناك، وهذا الرمز بخانة Pin:';
+
+  @override
+  String get embyPinWaiting => 'ننتظر جوالك…';
+
+  @override
+  String get embyPinUsePassword => 'أكتب الإيميل وكلمة المرور هنا';
+
+  @override
+  String get embyPinUseCode => 'الدخول من الجوال';
+
+  @override
+  String get subtitleLookRow => 'شكل الترجمة';
+
+  @override
+  String get subtitleLookBox => 'المربع الأسود';
+
+  @override
+  String get subtitleLookBoxSoft => 'شفاف';
+
+  @override
+  String get subtitleLookBoxFull => 'كامل';
+
+  @override
+  String get subtitleLookHeight => 'ارتفاعها عن الأسفل';
+
+  @override
+  String get subtitleLookNoteRemote => 'فوق وتحت تختار، ويمين ويسار تغيّر';
 }

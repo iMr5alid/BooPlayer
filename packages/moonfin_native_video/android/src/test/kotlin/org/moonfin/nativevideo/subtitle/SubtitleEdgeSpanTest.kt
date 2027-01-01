@@ -48,7 +48,7 @@ class SubtitleEdgeSpanTest {
             ),
         )
         val cues = listOf(cue.withEdges(span))
-        if (asPair) view.setEdgedCues(cues) else view.setCues(cues)
+        if (asPair) view.setEdgedCues(cues) else view.setCues(cues.map { it.withSpansSettled() })
         val bitmap = Bitmap.createBitmap(1280, 720, Bitmap.Config.ARGB_8888)
         view.measure(
             View.MeasureSpec.makeMeasureSpec(1280, View.MeasureSpec.EXACTLY),

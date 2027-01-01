@@ -106,8 +106,8 @@ internal fun SubtitleView.setEdgedCues(cues: List<Cue>) {
     setCues(
         cues.flatMap { cue ->
             val text = cue.text
-            // Media3 moves spans when it wraps right to left text and can leave
-            // the end of a line out of both cues, so that text stays one cue.
+            // Media3 moves spans when it wraps right to left text, so that text
+            // stays one cue, with its spans placed for the move.
             val asPair = text is Spanned &&
                 text.getSpans(0, text.length, SubtitleEdgeSpan::class.java).any { it.castsShadow } &&
                 !Bidi.requiresBidi(text.toString().toCharArray(), 0, text.length)
@@ -117,7 +117,7 @@ internal fun SubtitleView.setEdgedCues(cues: List<Cue>) {
                     cue.withSpan(LettersOnlySpan).buildUpon().clearWindowColor().build(),
                 )
             } else {
-                listOf(cue)
+                listOf(cue.withSpansSettled())
             }
         },
     )

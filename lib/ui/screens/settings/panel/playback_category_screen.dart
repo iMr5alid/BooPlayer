@@ -35,6 +35,15 @@ class _PlaybackCategoryScreen extends StatelessWidget {
                       const _QualityDecodingScreen(),
                     ),
                   ),
+                  if (_DeviceSupportScreen.isOffered)
+                    _TvSettingsListTile(
+                      leading: const Icon(Icons.fact_check_outlined),
+                      title: Text(l10n.tvSupports),
+                      subtitle: const Text('4K · HDR · Dolby Vision · Atmos'),
+                      onTap: () => context.pushSettingsScreen(
+                        const _DeviceSupportScreen(),
+                      ),
+                    ),
                 ],
               ),
               _SectionHeader(l10n.settingsAudioAndSubtitlesSection),

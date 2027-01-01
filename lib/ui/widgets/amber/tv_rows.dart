@@ -27,7 +27,9 @@ import '../overlay_sheet.dart';
 import 'amber_cards.dart';
 import 'amber_surface.dart';
 import 'tv_banner.dart';
+import 'tv_growth.dart';
 import 'tv_row_motion.dart';
+import 'tv_soft_edge.dart';
 
 /// One card of a row that isn't one after the other: where it stands, and what
 /// it does.
@@ -304,24 +306,27 @@ class TvRowsPageState extends State<TvRowsPage>
   /// belongs at the top, whichever row came in first.
   bool _used = false;
 
-  /// How long the page takes to bring a row up, to make it the large one, and
-  /// to open a card.
-  static const _bringing = Duration(milliseconds: 260);
+  /// How long the cards beside an open one take to step back.
   static const _growing = Duration(milliseconds: 340);
-  static const _opening = Duration(milliseconds: 420);
 
   /// How long a remote that is kept down has to rest on a row for it to grow.
   static const _rest = Duration(milliseconds: 170);
 
-  late final AnimationController _run = AnimationController(vsync: this)
-    ..addListener(_step)
-    ..addStatusListener((status) {
-      if (status.isCompleted) _step();
-    });
+  /// A frame that took long slows the page down rather than making it skip.
+  static const _longestStep = 1 / 30;
+
+  late final Ticker _run = createTicker(_step);
+  Duration _ranTo = Duration.zero;
   final _heights = ValueNotifier(0);
   final Map<Object, TvRowMotion> _motions = {};
-  double _scrollFrom = 0;
+  final _place = TvGlide();
   bool _stepsOnce = false;
+
+  /// Whether every row gets large under the remote, or the numbered ones alone.
+  bool _everyRowGrows = TvGrowth.instance.everyRow;
+
+  /// Whether a row has gone on under the icons.
+  final _underIcons = ValueNotifier(false);
 
   /// The large row, and the card of it that stands open.
   Object? _large;
@@ -390,11 +395,13 @@ class TvRowsPageState extends State<TvRowsPage>
     widget.headFocus?.removeListener(_onHeadFocus);
     _artTimer?.cancel();
     _restTimer?.cancel();
+    TvGrowth.instance.end();
     _run.dispose();
     for (final motion in _motions.values) {
       motion.dispose();
     }
     _heights.dispose();
+    _underIcons.dispose();
     _scroll.dispose();
     for (final node in _nodes.values) {
       node.dispose();
@@ -516,43 +523,53 @@ class TvRowsPageState extends State<TvRowsPage>
 
   double _titleRoom(TvRow row) => row.title == null ? 0 : _titleHeight(context);
 
-  /// How many times as large [row] is now.
-  double _scaleOf(TvRow row) => 1 + (row.most - 1) * _motionOf(row).grown;
+  /// How many times as large [row] gets.
+  double _mostOf(TvRow row) => _everyRowGrows || row.numbered ? row.most : 1;
 
-  double _heightOf(TvRow row) {
+  /// How many times as large [row] is now.
+  double _scaleOf(TvRow row) => _scaleAt(row, _motionOf(row).grown);
+
+  double _scaleAt(TvRow row, double grown) => 1 + (_mostOf(row) - 1) * grown;
+
+  double _heightOf(TvRow row) => _heightAt(row, _motionOf(row).grown);
+
+  double _heightAt(TvRow row, double grown) {
     final words = row.cardHeight - row.artHeight;
-    return row.artHeight * _scaleOf(row) +
-        words * (1 + (AmberLargeWords.by - 1) * _motionOf(row).grown);
+    return row.artHeight * _scaleAt(row, grown) +
+        words * (1 + (AmberLargeWords.by - 1) * grown);
   }
 
-  double _extentOf(TvRow row) =>
-      _rowGap + _titleRoom(row) + _heightOf(row) + tvPx(8);
+  double _extentOf(TvRow row) => _extentAt(row, _motionOf(row).grown);
+
+  double _extentAt(TvRow row, double grown) =>
+      _rowGap + _titleRoom(row) + _heightAt(row, grown) + tvPx(8);
 
   static final double _tucked = tvPx(30);
 
   /// How much wider a card of [row] is when it's open.
-  double _moreOf(TvRow row) => tvPx(row.most > 1 ? 760 : 710);
+  double _moreOf(TvRow row) => tvPx(_mostOf(row) > 1 ? 760 : 710);
 
   double get _topRoom => _hasHead
       ? widget.headHeight
       : tvPx(44) + MediaQuery.textScalerOf(context).scale(44);
 
-  /// The scroll offset that brings row [index] to the top.
+  /// The scroll offset that brings row [index] to the top, by the sizes the
+  /// rows are going to have.
   double _offsetOf(int index) {
     if (index < 0 || (index == 0 && !_hasHead)) return 0;
     var offset = _topRoom;
     for (final row in widget.rows.take(index)) {
-      offset += _extentOf(row);
+      offset += _extentAt(row, _motionOf(row).willBe);
     }
     // A little of the page stays over it.
     return math.max(0, offset - tvPx(22));
   }
 
-  /// Where the page rests with the remote where it is, by the sizes of now.
+  /// Where the page comes to rest with the remote where it is.
   double _restingOffset() {
     var length = _topRoom + _bottomRoom;
     for (final row in widget.rows) {
-      length += _extentOf(row);
+      length += _extentAt(row, _motionOf(row).willBe);
     }
     final most = length - _scroll.position.viewportDimension;
     return math.min(_offsetOf(_at), math.max(0, most));
@@ -576,42 +593,58 @@ class TvRowsPageState extends State<TvRowsPage>
   /// the card at [open] of it open.
   void _moveTo({required Object? large, int? open}) {
     if (!mounted || !_scroll.hasClients) return;
-    final grows = large != _large, opens = open != _open;
+    if (large != _large) {
+      if (_everyRowGrows != TvGrowth.instance.everyRow) {
+        setState(() => _everyRowGrows = TvGrowth.instance.everyRow);
+      }
+      if (_everyRowGrows) TvGrowth.instance.begin();
+    }
     _large = large;
     _open = open;
     for (final row in widget.rows) {
       _motionOf(row)
           .aim(grown: row.id == large, open: row.id == large ? open : null);
     }
-    _scrollFrom = _scroll.offset - _restingOffset();
-    if (!grows && !opens && _scrollFrom.abs() < 1 && !_run.isAnimating) return;
-    _run
-      ..duration = open != null
-          ? _opening
-          : grows || opens
-          ? _growing
-          : _bringing
-      ..forward(from: 0);
+    // Under a finger or a jump it isn't where it was left.
+    if (!_run.isActive) _place.at = _scroll.offset;
+    _place.to = _restingOffset();
+    if (MediaQuery.disableAnimationsOf(context)) return _advance(10);
+    if (_run.isActive || _isStill) return;
+    _ranTo = Duration.zero;
+    unawaited(_run.start());
   }
 
-  static const _curve = Cubic(0.2, 0.7, 0.2, 1);
+  bool get _isStill =>
+      _place.isStill && _motions.values.every((motion) => motion.isStill);
 
-  void _step() {
+  void _step(Duration now) {
+    final seconds = (now - _ranTo).inMicroseconds / 1e6;
+    _ranTo = now;
+    if (seconds > 0) _advance(math.min(seconds, _longestStep));
+    if (!_isStill) return;
+    _run.stop();
+    TvGrowth.instance.end();
+    _underIcons.value = _rowKeys.values.any(
+      (key) => key.currentState?.hasScrolled ?? false,
+    );
+  }
+
+  void _advance(double seconds) {
     if (!mounted) return;
-    final share = _curve.transform(_run.value);
     var taller = false;
     for (final motion in _motions.values) {
-      taller = motion.step(share) || taller;
+      taller = motion.step(seconds) || taller;
     }
+    _place.step(seconds, near: 0.2);
     if (taller) _heights.value++;
-    _keep(share);
+    _keep();
   }
 
-  /// Keeps the page on its row while the rows change size.
-  void _keep(double share) {
+  /// Puts the page where it has got to.
+  void _keep() {
     if (!mounted || !_scroll.hasClients) return;
     final position = _scroll.position;
-    final wanted = _restingOffset() + _scrollFrom * (1 - share);
+    final wanted = _place.at;
     final to = wanted.clamp(position.minScrollExtent, position.maxScrollExtent);
     if (to != position.pixels) position.jumpTo(to);
     // The page isn't as long yet as it's about to be.
@@ -619,7 +652,7 @@ class TvRowsPageState extends State<TvRowsPage>
     _stepsOnce = true;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       _stepsOnce = false;
-      _keep(_curve.transform(_run.value));
+      _keep();
     });
   }
 
@@ -644,6 +677,7 @@ class TvRowsPageState extends State<TvRowsPage>
             )
           : _moveTo(large: _large);
     }
+    if (index > 0) _underIcons.value = true;
     if (index < row.entries.length) {
       row.onReached?.call(index);
       final art = row.art?.call(row.entries[index]);
@@ -741,14 +775,10 @@ class TvRowsPageState extends State<TvRowsPage>
   /// weak device gets the plain edge.
   Widget _softEdge(Widget rows) => !_soft
       ? rows
-      : ShaderMask(
-          blendMode: BlendMode.dstIn,
-          shaderCallback: (bounds) => LinearGradient(
-            begin: AlignmentDirectional.centerStart,
-            end: AlignmentDirectional.centerEnd,
-            colors: const [Color(0x00FFFFFF), Color(0xFFFFFFFF)],
-            stops: [0, tvPx(64) / math.max(1, bounds.width)],
-          ).createShader(bounds, textDirection: Directionality.of(context)),
+      : ValueListenableBuilder(
+          valueListenable: _underIcons,
+          builder: (context, under, child) =>
+              TvSoftEdge(soft: under, width: tvPx(64), child: child),
           child: rows,
         );
 
@@ -901,7 +931,7 @@ class TvRowsPageState extends State<TvRowsPage>
         large: large,
         child: AmberCardSizes(
           width: row.cardWidth,
-          most: row.most,
+          most: _mostOf(row),
           child: AmberCardFocus(lit: focused, open: open, child: card),
         ),
       ),
@@ -945,7 +975,7 @@ class TvRowsPageState extends State<TvRowsPage>
                   words: words,
                   radius: corners.topLeft,
                   tucked: _tucked,
-                  low: row.numbered || row.most == 1,
+                  low: row.numbered || _mostOf(row) == 1,
                 ),
               ),
             LayoutId(

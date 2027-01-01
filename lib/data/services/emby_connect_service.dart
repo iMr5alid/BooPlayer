@@ -60,6 +60,94 @@ class EmbyConnectService {
     return EmbyConnectAuthResult.fromJson(data);
   }
 
+  /// A code for the viewer to enter at [EmbyConnectPin.entryAddress], which
+  /// signs this device in without typing a password on it.
+  Future<EmbyConnectPin> createPin() async {
+    final response = await _dio.post<dynamic>(
+      'pin',
+      data: {'deviceId': _deviceInfo.id},
+      options: _pinOptions(form: true),
+    );
+    final code = _asJsonMap(response.data, context: 'pin')['Pin']?.toString();
+    if (code == null || code.isEmpty) {
+      throw const FormatException('Invalid Emby Connect pin response: no pin');
+    }
+    return EmbyConnectPin(code);
+  }
+
+  Future<EmbyConnectPinState> checkPin(EmbyConnectPin pin) async {
+    try {
+      final response = await _dio.get<dynamic>(
+        'pin',
+        queryParameters: {'deviceId': _deviceInfo.id, 'pin': pin.code},
+        options: _pinOptions(),
+      );
+      final data = _asJsonMap(response.data, context: 'pin');
+      if (data['IsConfirmed'] == true) return EmbyConnectPinState.confirmed;
+      if (data['IsExpired'] == true) return EmbyConnectPinState.expired;
+      return EmbyConnectPinState.waiting;
+    } on DioException catch (e) {
+      // An old code is no longer known there.
+      final status = e.response?.statusCode;
+      if (status == 400 || status == 404) return EmbyConnectPinState.expired;
+      rethrow;
+    }
+  }
+
+  /// Trades a confirmed [pin] for the account that confirmed it.
+  Future<EmbyConnectAuthResult> authenticatePin(EmbyConnectPin pin) async {
+    final response = await _dio.post<dynamic>(
+      'pin/authenticate',
+      data: {'deviceId': _deviceInfo.id, 'pin': pin.code},
+      options: _pinOptions(form: true),
+    );
+    final data = _asJsonMap(response.data, context: 'pin');
+    return EmbyConnectAuthResult(
+      accessToken: data['AccessToken']?.toString() ?? '',
+      user: EmbyConnectUser(
+        id: data['UserId']?.toString() ?? '',
+        name: data['DisplayName']?.toString() ?? '',
+      ),
+    );
+  }
+
+  /// The name of [userId] on the server at [baseUrl], or empty when it won't
+  /// say. A code signs in without a name being typed.
+  Future<String> userName({
+    required String baseUrl,
+    required String userId,
+    required String accessToken,
+  }) async {
+    final dio = Dio(
+      BaseOptions(
+        connectTimeout: const Duration(seconds: 8),
+        receiveTimeout: const Duration(seconds: 8),
+      ),
+    );
+    configureServerDio(dio);
+    try {
+      final response = await dio.get<dynamic>(
+        '$baseUrl/Users/$userId',
+        options: Options(
+          headers: {'X-Emby-Token': accessToken, 'Accept': 'application/json'},
+          responseType: ResponseType.json,
+        ),
+      );
+      return _asJsonMap(response.data, context: 'user')['Name']?.toString() ??
+          '';
+    } catch (_) {
+      return '';
+    } finally {
+      dio.close();
+    }
+  }
+
+  Options _pinOptions({bool form = false}) => Options(
+    headers: {'X-Application': _applicationHeader, 'Accept': 'application/json'},
+    contentType: form ? Headers.formUrlEncodedContentType : null,
+    responseType: ResponseType.json,
+  );
+
   Object? _decodeJsonIfString(Object? data) {
     if (data is! String) return data;
     final trimmed = data.trim();
@@ -214,6 +302,18 @@ class EmbyConnectService {
     );
     return base.toString();
   }
+}
+
+enum EmbyConnectPinState { waiting, confirmed, expired }
+
+class EmbyConnectPin {
+  final String code;
+
+  const EmbyConnectPin(this.code);
+
+  /// Where a phone enters the code, as it is read off the screen.
+  static const entryAddress = 'emby.media/pin';
+  static const entryUrl = 'https://emby.media/pin.html';
 }
 
 class EmbyConnectAuthResult {

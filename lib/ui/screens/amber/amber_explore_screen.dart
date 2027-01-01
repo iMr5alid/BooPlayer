@@ -337,7 +337,7 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
       ),
       ExploreShelfKind.newHere => l10n.exploreNewHere,
       ExploreShelfKind.firstGenre ||
-      ExploreShelfKind.secondGenre => shelf.genre?.name,
+      ExploreShelfKind.secondGenre => shelf.genre?.label(l10n.localeName),
     };
     final poster = _posterWidth;
     final wide = poster * 1.75;
@@ -364,7 +364,7 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
             key: ValueKey(tile.name),
             width: wide,
             child: AmberTileCard(
-              name: tile.name,
+              name: tile.label(l10n.localeName),
               note: null,
               face: tile.face,
               imageApi: _vm.imageApi,
@@ -501,7 +501,7 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => AmberListScreen.posters(
-          title: genre.name,
+          title: genre.label(AppLocalizations.of(context).localeName),
           imageApi: _vm.imageApi,
           load: _vm.readerOf(genre),
         ),

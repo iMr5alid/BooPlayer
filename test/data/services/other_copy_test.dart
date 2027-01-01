@@ -229,4 +229,66 @@ void main() {
     expect(copy?.item.id, 'b5');
     expect(copy?.sourceId, 'five');
   });
+
+  group('the versions of a title', () {
+    Future<List<(String, String?, String)>> versions(
+      List<Map<String, dynamic>> items, {
+      String? current,
+      bool deaf = false,
+    }) async => [
+      for (final version in await findVersions(
+        _Client(_Items(items)..deaf = deaf),
+        AggregatedItem(id: 'it', serverId: 's', rawData: items.first),
+        current: current,
+      ))
+        (version.item.id, version.sourceId, version.name),
+    ];
+
+    test('are its files and the ones in another library', () async {
+      expect(
+        await versions([
+          film('it', [_fullHd('fhd')]),
+          film('there', [_file('4k', range: 'HDR10')]),
+        ]),
+        [('there', '4k', '4K'), ('it', 'fhd', 'FHD')],
+      );
+      expect(
+        await versions([
+          film('it', [_fullHd('fhd'), fourK]),
+        ]),
+        [('it', '4k', '4K'), ('it', 'fhd', 'FHD')],
+      );
+    });
+
+    test('are none for a title there in one', () async {
+      expect(
+        await versions([
+          film('it', [_fullHd('a'), _fullHd('b')]),
+          film('there', [_fullHd('c')]),
+          film('other', [fourK], tmdb: '99'),
+        ], deaf: true),
+        isEmpty,
+      );
+    });
+
+    test('leave out a copy as good as the one that is open', () async {
+      expect(
+        await versions([
+          film('it', [_fullHd('a'), _fullHd('b')]),
+          film('there', [_fullHd('c'), fourK]),
+        ], current: 'b'),
+        [('there', '4k', '4K'), ('it', 'b', 'FHD')],
+      );
+    });
+
+    test('say how two in 4K differ', () async {
+      final found = await versions([
+        film('it', [fourK, _file('hdr', range: 'HDR10'), _fullHd('fhd')]),
+      ]);
+      expect(found, hasLength(3));
+      expect({for (final (_, _, name) in found) name}, hasLength(3));
+      expect(found.last.$3, 'FHD');
+      expect(found.first.$3, startsWith('4K '));
+    });
+  });
 }

@@ -6,6 +6,7 @@ import 'package:intl/intl.dart' hide TextDirection;
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi;
 
+import '../../../booplayer/genre_names.dart';
 import '../../../booplayer/watch_summary.dart';
 import '../../../data/models/aggregated_item.dart';
 import '../../../l10n/app_localizations.dart';
@@ -150,7 +151,7 @@ class _AmberYearStoryState extends State<AmberYearStory>
         (
           icon: Icons.theater_comedy_rounded,
           over: l10n.yearTopGenre,
-          big: genre.name,
+          big: genreWords(genre.name, l10n.localeName),
           under: l10n.yearShare((genre.share * 100).round()),
         ),
       if (day != null && month != null)

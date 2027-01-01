@@ -690,7 +690,7 @@ class _IdentifyDialogState extends State<IdentifyDialog> {
                             _fieldFocusNodes[_lastFieldIndex].requestFocus();
                             return KeyEventResult.handled;
                           }
-                          if (key.isRightKey) {
+                          if (key.isOnwardKey(context)) {
                             _searchButtonFocusNode.requestFocus();
                             return KeyEventResult.handled;
                           }
@@ -734,7 +734,7 @@ class _IdentifyDialogState extends State<IdentifyDialog> {
                             _arrowFocusNodes[_lastFieldIndex].requestFocus();
                             return KeyEventResult.handled;
                           }
-                          if (key.isLeftKey) {
+                          if (key.isBackwardKey(context)) {
                             _cancelButtonFocusNode.requestFocus();
                             return KeyEventResult.handled;
                           }
@@ -925,7 +925,7 @@ class _IdentifyDialogState extends State<IdentifyDialog> {
                         tvFieldKey.currentState?.openKeyboard();
                         return KeyEventResult.handled;
                       }
-                      if (key.isRightKey) {
+                      if (key.isOnwardKey(context)) {
                         arrowFocusNode.requestFocus();
                         return KeyEventResult.handled;
                       }
@@ -1035,11 +1035,11 @@ class _IdentifyDialogState extends State<IdentifyDialog> {
                 }
                 return KeyEventResult.handled;
               }
-              if (key.isRightKey) {
+              if (key.isOnwardKey(context)) {
                 _searchButtonFocusNode.requestFocus();
                 return KeyEventResult.handled;
               }
-              if (key.isLeftKey) {
+              if (key.isBackwardKey(context)) {
                 fieldFocusNode.requestFocus();
                 return KeyEventResult.handled;
               }

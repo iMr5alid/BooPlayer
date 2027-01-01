@@ -21995,9 +21995,38 @@
     "@homeEveryDay": {
         "description": "Small note beside the title of a row"
     },
-    "homeAdded": "أُضيف حديثًا",
-    "@homeAdded": {
-        "description": "Home row"
+    "otherVersion": "متوفر أيضًا بـ {quality}",
+    "@otherVersion": {
+        "description": "Goes to the same title in another quality, such as 4K",
+        "placeholders": {
+            "quality": {
+                "type": "String"
+            }
+        }
+    },
+    "tvSupports": "ما تدعمه هذه الشاشة",
+    "@tvSupports": {
+        "description": "Settings page that lists what the television plays as it is"
+    },
+    "tvSupported": "مدعوم",
+    "@tvSupported": {
+        "description": "Beside a picture or sound format on the page of what the television supports"
+    },
+    "tvNotSupported": "غير مدعوم",
+    "@tvNotSupported": {
+        "description": "Beside a picture format on the page of what the television supports"
+    },
+    "tvSoundPlain": "يشتغل كصوت عادي",
+    "@tvSoundPlain": {
+        "description": "Beside a sound format the television can't pass on, which is decoded instead"
+    },
+    "homeNewMovies": "أحدث الأفلام",
+    "@homeNewMovies": {
+        "description": "Home row of the films that came out lately, from every library"
+    },
+    "homeNewSeries": "أحدث المسلسلات",
+    "@homeNewSeries": {
+        "description": "Home row of the shows with new episodes, from every library"
     },
     "homeTopMovies": "أفلام هذا الأسبوع",
     "@homeTopMovies": {
@@ -22900,5 +22929,53 @@
     "qualityWarnIgnore": "تجاهل",
     "@qualityWarnIgnore": {
         "description": "Button that takes the lower quality despite the warning"
+    },
+    "embyPinTitle": "سجّل دخولك من جوالك",
+    "@embyPinTitle": {
+        "description": "Title of the television page that shows a code to sign in with from a phone"
+    },
+    "embyPinScan": "صوّر الباركود بكاميرا جوالك، أو افتح هذا العنوان:",
+    "@embyPinScan": {
+        "description": "First step: above the address emby.media/pin"
+    },
+    "embyPinType": "اكتب إيميلك وكلمة المرور هناك، وهذا الرمز بخانة Pin:",
+    "@embyPinType": {
+        "description": "Second step: above the code. The page on the phone is in English and calls the field Pin"
+    },
+    "embyPinWaiting": "ننتظر جوالك…",
+    "@embyPinWaiting": {
+        "description": "Under the code, until it has been confirmed on the phone"
+    },
+    "embyPinUsePassword": "أكتب الإيميل وكلمة المرور هنا",
+    "@embyPinUsePassword": {
+        "description": "Button that leaves the code for the form with email and password"
+    },
+    "embyPinUseCode": "الدخول من الجوال",
+    "@embyPinUseCode": {
+        "description": "Button that leaves the form for the code"
+    },
+    "subtitleLookRow": "شكل الترجمة",
+    "@subtitleLookRow": {
+        "description": "Row in the player's subtitle menu that opens the font, size, color and background of the subtitles"
+    },
+    "subtitleLookBox": "المربع الأسود",
+    "@subtitleLookBox": {
+        "description": "Row of the subtitle look: the box behind the words"
+    },
+    "subtitleLookBoxSoft": "شفاف",
+    "@subtitleLookBoxSoft": {
+        "description": "The box behind the subtitles, half see-through"
+    },
+    "subtitleLookBoxFull": "كامل",
+    "@subtitleLookBoxFull": {
+        "description": "The box behind the subtitles, solid black"
+    },
+    "subtitleLookHeight": "ارتفاعها عن الأسفل",
+    "@subtitleLookHeight": {
+        "description": "Row of the subtitle look: how far above the bottom the subtitles are"
+    },
+    "subtitleLookNoteRemote": "فوق وتحت تختار، ويمين ويسار تغيّر",
+    "@subtitleLookNoteRemote": {
+        "description": "Under the title of the subtitle look on a television"
     }
 }

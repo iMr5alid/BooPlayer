@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi;
 
+import '../../../booplayer/genre_names.dart';
 import '../../../booplayer/artwork_choices.dart';
 import '../../../booplayer/boo_icons.dart';
 import '../../../data/models/aggregated_item.dart';
@@ -124,7 +125,7 @@ class TvHeroWords extends StatelessWidget {
     final runtime = item.type == 'Series' ? null : item.runtime;
     final facts = [
       if (item.productionYear != null) '${item.productionYear}',
-      ...item.genres.take(2),
+      for (final genre in item.genres.take(2)) genreWords(genre, l10n.localeName),
       if (runtime != null && runtime > Duration.zero)
         amberRuntime(l10n, runtime),
       if (item.type == 'Series') l10n.homeKindSeries,

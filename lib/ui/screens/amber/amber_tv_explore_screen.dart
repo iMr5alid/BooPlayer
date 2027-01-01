@@ -97,7 +97,7 @@ class _AmberTvExploreScreenState extends State<AmberTvExploreScreen> {
       ),
       ExploreShelfKind.newHere => l10n.exploreNewHere,
       ExploreShelfKind.firstGenre ||
-      ExploreShelfKind.secondGenre => shelf.genre?.name,
+      ExploreShelfKind.secondGenre => shelf.genre?.label(l10n.localeName),
     };
     final api = _vm.imageApi;
     final opens = (apiOf: (AggregatedItem _) => api, whole: _vm.whole);
@@ -136,7 +136,9 @@ class _AmberTvExploreScreenState extends State<AmberTvExploreScreen> {
         },
         onOpen: (tile) => _openGenre(tile as HomeTile),
         card: (_, tile, _) => AmberTileCard(
-          name: (tile as HomeTile).name,
+          name: (tile as HomeTile).label(
+            AppLocalizations.of(context).localeName,
+          ),
           note: null,
           face: tile.face,
           imageApi: api,
@@ -169,7 +171,7 @@ class _AmberTvExploreScreenState extends State<AmberTvExploreScreen> {
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => AmberListScreen.posters(
-          title: genre.name,
+          title: genre.label(AppLocalizations.of(context).localeName),
           imageApi: _vm.imageApi,
           load: _vm.readerOf(genre),
         ),

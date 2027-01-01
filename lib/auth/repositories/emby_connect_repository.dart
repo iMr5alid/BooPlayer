@@ -1,6 +1,8 @@
 import 'package:dio/dio.dart';
 
-import '../../data/services/emby_connect_service.dart';
+import '../../data/services/emby_connect_service.dart' as service;
+import '../../data/services/emby_connect_service.dart'
+    hide EmbyConnectAuthResult;
 import '../models/user.dart';
 import '../store/authentication_store.dart';
 import 'server_repository.dart';
@@ -97,11 +99,27 @@ class EmbyConnectRepository {
     required String username,
     required String password,
   }) async {
+    return _loadServers(
+      () =>
+          _connectService.authenticate(username: username, password: password),
+    );
+  }
+
+  /// A code to confirm on a phone, in place of typing a password here.
+  Future<EmbyConnectPin> createPin() => _connectService.createPin();
+
+  Future<EmbyConnectPinState> checkPin(EmbyConnectPin pin) =>
+      _connectService.checkPin(pin);
+
+  /// Signs in as whoever confirmed [pin].
+  Future<EmbyConnectAuthResult> signInWithPin(EmbyConnectPin pin) =>
+      _loadServers(() => _connectService.authenticatePin(pin));
+
+  Future<EmbyConnectAuthResult> _loadServers(
+    Future<service.EmbyConnectAuthResult> Function() signIn,
+  ) async {
     try {
-      final auth = await _connectService.authenticate(
-        username: username,
-        password: password,
-      );
+      final auth = await signIn();
 
       if (auth.accessToken.isEmpty || auth.user.id.isEmpty) {
         return const EmbyConnectAuthResult.failure(
@@ -175,10 +193,20 @@ class EmbyConnectRepository {
           continue;
         }
 
+        var name = fallbackUsername;
+        if (name.isEmpty) {
+          name = await _connectService.userName(
+            baseUrl: exchange.resolvedBaseUrl,
+            userId: exchange.localUserId,
+            accessToken: exchange.accessToken,
+          );
+          if (name.isEmpty) name = server.name;
+        }
+
         await _authStore.putUser(
           PrivateUser(
             id: exchange.localUserId,
-            name: fallbackUsername,
+            name: name,
             serverId: connectedServer.id,
             accessToken: exchange.accessToken,
             lastUsed: DateTime.now(),
@@ -188,7 +216,7 @@ class EmbyConnectRepository {
         final switched = await _sessionRepository.switchCurrentSession(
           serverId: connectedServer.id,
           userId: exchange.localUserId,
-          username: fallbackUsername,
+          username: name,
         );
 
         return EmbyConnectConnectionResult.success(

@@ -9,6 +9,7 @@ import '../../../playback/subtitle_fonts.dart';
 import '../../../playback/subtitle_style.dart';
 import '../../../preference/user_preferences.dart';
 import '../../../l10n/app_localizations.dart';
+import '../../../util/focus/dpad_keys.dart';
 import '../../../util/idiom/app_ui_idiom.dart';
 import '../../../util/platform_detection.dart';
 import '../../widgets/amber/amber_surface.dart';
@@ -125,7 +126,8 @@ class _SubtitleCustomizationScreenState
     }
     if (key == LogicalKeyboardKey.arrowLeft ||
         key == LogicalKeyboardKey.arrowRight) {
-      final delta = key == LogicalKeyboardKey.arrowLeft ? -step : step;
+      // The slider fills from where the line starts.
+      final delta = key.isBackwardKey(context) ? -step : step;
       final proposed = binding.value + delta;
       final next = normalizeStepGrid
           ? normalizeSteppedSubtitleOffsetChange(
@@ -168,15 +170,44 @@ class _SubtitleCustomizationScreenState
     return content;
   }
 
-  /// The look stays in sight while the list under it moves.
-  Widget _withPreview(Widget list) => amberLook
-      ? Column(
-          children: [
-            SubtitleLookPreview(changes: GetIt.instance<UserPreferences>()),
-            Expanded(child: list),
-          ],
-        )
-      : list;
+  /// The look stays in sight while the list moves: over it on a screen that
+  /// stands, and beside it on one that lies down, such as a television, where
+  /// a picture as wide as the screen would leave the list no room at all.
+  Widget _withPreview(Widget list) {
+    if (!amberLook) return list;
+    final preview = SubtitleLookPreview(
+      changes: GetIt.instance<UserPreferences>(),
+    );
+    return LayoutBuilder(
+      builder: (context, constraints) =>
+          constraints.maxWidth * 9 / 16 > constraints.maxHeight * 0.5
+          ? Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(child: list),
+                Expanded(
+                  child: Padding(
+                    padding: const EdgeInsetsDirectional.only(
+                      start: 8,
+                      end: 24,
+                      top: 8,
+                    ),
+                    child: ClipRRect(
+                      borderRadius: AppRadius.circular(14),
+                      child: preview,
+                    ),
+                  ),
+                ),
+              ],
+            )
+          : Column(
+              children: [
+                preview,
+                Expanded(child: list),
+              ],
+            ),
+    );
+  }
 
   Widget _buildContent(BuildContext context) {
     final l10n = AppLocalizations.of(context);

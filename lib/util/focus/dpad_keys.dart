@@ -1,4 +1,5 @@
 import 'package:flutter/services.dart';
+import 'package:flutter/widgets.dart';
 
 extension KeyEventActionable on KeyEvent {
   bool get isActionable => this is KeyDownEvent || this is KeyRepeatEvent;
@@ -60,6 +61,19 @@ extension DpadKeyExtension on LogicalKeyboardKey {
   bool get isDownKey => this == LogicalKeyboardKey.arrowDown;
   bool get isLeftKey => this == LogicalKeyboardKey.arrowLeft;
   bool get isRightKey => this == LogicalKeyboardKey.arrowRight;
+
+  /// Goes on along a line the way [context] reads: right in English, and left
+  /// in Arabic, where a row's first card is the rightmost one.
+  bool isOnwardKey(BuildContext context) =>
+      _rtl(context) ? isLeftKey : isRightKey;
+
+  /// Goes back towards where a line in [context] starts.
+  bool isBackwardKey(BuildContext context) =>
+      _rtl(context) ? isRightKey : isLeftKey;
+
+  static bool _rtl(BuildContext context) =>
+      Directionality.maybeOf(context) == TextDirection.rtl;
+
   bool get isSelectKey => _selectKeys.contains(this);
   bool get isBackKey => _backKeys.contains(this);
   bool get isContextMenuKey => _contextMenuKeys.contains(this);

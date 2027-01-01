@@ -173,11 +173,11 @@ class _MetadataGroupCellState extends State<_MetadataGroupCell>
         }
         // onLeft/onRight are null at the row edges, so returning handled there
         // caps focus inside the category row.
-        if (event.logicalKey.isLeftKey) {
+        if (event.logicalKey.isBackwardKey(context)) {
           widget.onLeft?.call();
           return KeyEventResult.handled;
         }
-        if (event.logicalKey.isRightKey) {
+        if (event.logicalKey.isOnwardKey(context)) {
           widget.onRight?.call();
           return KeyEventResult.handled;
         }

@@ -4258,9 +4258,9 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
             event.logicalKey == LogicalKeyboardKey.select)) {
       // A prompt above the player owns navigation even when the OSD is hidden.
       if (_showNextUp) {
-        if (event.logicalKey == LogicalKeyboardKey.arrowRight) {
+        if (event.logicalKey.isOnwardKey(context)) {
           _tvNextUpDismissFocus.requestFocus();
-        } else if (event.logicalKey == LogicalKeyboardKey.arrowLeft ||
+        } else if (event.logicalKey.isBackwardKey(context) ||
             (primaryFocus != _tvNextUpPlayFocus &&
                 primaryFocus != _tvNextUpDismissFocus)) {
           _tvNextUpPlayFocus.requestFocus();
@@ -4298,12 +4298,13 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
       if (_showNextUp) {
         switch (event.logicalKey) {
           case LogicalKeyboardKey.arrowLeft:
-            if (primaryFocus == _tvNextUpDismissFocus) {
-              _tvNextUpPlayFocus.requestFocus();
-            }
-            return KeyEventResult.handled;
           case LogicalKeyboardKey.arrowRight:
-            if (primaryFocus == _tvNextUpPlayFocus) {
+            // The card isn't under the seek bar, and reads the app's way.
+            if (event.logicalKey.isBackwardKey(context)) {
+              if (primaryFocus == _tvNextUpDismissFocus) {
+                _tvNextUpPlayFocus.requestFocus();
+              }
+            } else if (primaryFocus == _tvNextUpPlayFocus) {
               _tvNextUpDismissFocus.requestFocus();
             }
             return KeyEventResult.handled;

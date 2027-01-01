@@ -11,6 +11,7 @@ import 'package:go_router/go_router.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi, MediaServerClient;
 
+import '../../../booplayer/genre_names.dart';
 import '../../../booplayer/orbit_sky.dart';
 import '../../../data/models/aggregated_item.dart';
 import '../../../data/services/amber_catalog.dart';
@@ -1022,7 +1023,12 @@ class _AmberOrbitState extends State<AmberOrbit>
       if (item.productionYear case final year?) Text('$year', style: style),
       Text(item.type == 'Series' ? l10n.orbitShow : l10n.movie, style: style),
       if (item.genres.firstOrNull case final genre?)
-        Text(genre, maxLines: 1, overflow: TextOverflow.ellipsis, style: style),
+        Text(
+          genreWords(genre, l10n.localeName),
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: style,
+        ),
       if (item.communityRating case final rating?)
         Row(
           mainAxisSize: MainAxisSize.min,

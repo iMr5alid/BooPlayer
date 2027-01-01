@@ -188,6 +188,9 @@ class _PersonalRatingDialogState extends State<PersonalRatingDialog> {
               _formatRating(l10n, _draftRating / 2),
             ),
             child: Row(
+              // Half a star is its left half, so they fill from the left in
+              // every language.
+              textDirection: TextDirection.ltr,
               mainAxisAlignment: MainAxisAlignment.center,
               children: List.generate(5, (index) {
                 final remaining = _draftRating / 2 - index;

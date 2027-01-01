@@ -9,6 +9,7 @@ import 'package:go_router/go_router.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:playback_core/playback_core.dart';
 
+import '../../../booplayer/genre_names.dart';
 import '../../../data/models/aggregated_item.dart';
 import '../../../data/utils/alphabet_bucket.dart';
 import '../../../data/repositories/mdblist_repository.dart';
@@ -33,6 +34,8 @@ import '../../../util/wheel_scroll_controller.dart';
 import '../../../util/tv_ui_scale.dart';
 import '../../navigation/destinations.dart';
 import '../../navigation/route_lifecycle_observer.dart';
+import '../../widgets/amber/amber_cards.dart'
+    show amberLibraryCaption, amberRuntime;
 import '../../widgets/amber/amber_choices.dart';
 import '../../widgets/amber/amber_menu.dart';
 import '../../widgets/amber/amber_page_header.dart';
@@ -2037,7 +2040,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
             onTvDown();
             return KeyEventResult.handled;
           }
-          if (event.isActionable && event.logicalKey.isRightKey) {
+          if (event.isActionable && event.logicalKey.isOnwardKey(context)) {
             // Measured against the section the card sits in, so the end of a
             // ragged last row holds focus instead of jumping to the next
             // category's first card.
@@ -2281,7 +2284,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
                             return KeyEventResult.ignored;
                           }
                           if (!event.isActionable ||
-                              !event.logicalKey.isRightKey) {
+                              !event.logicalKey.isOnwardKey(context)) {
                             return KeyEventResult.ignored;
                           }
                           final col = index ~/ rowCount;
@@ -2369,19 +2372,14 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
       return item.productionYear != null ? '${item.productionYear}' : null;
     }
 
+    final l10n = AppLocalizations.of(context);
+    if (amberLook) return amberLibraryCaption(l10n, item);
+
     if (item.productionYear != null) parts.add('${item.productionYear}');
     if (item.officialRating != null) parts.add(item.officialRating!);
     final rt = item.runtime;
     // Servers often send a series with a runtime of 0.
-    if (rt != null && rt > Duration.zero) {
-      final h = rt.inHours;
-      final m = rt.inMinutes % 60;
-      if (h > 0) {
-        parts.add('${h}h ${m}m');
-      } else {
-        parts.add('${m}m');
-      }
-    }
+    if (rt != null && rt > Duration.zero) parts.add(amberRuntime(l10n, rt));
     final resolution = item.videoResolution;
     if (resolution != null) parts.add('• $resolution');
     if (item.communityRating != null) {
@@ -2891,10 +2889,9 @@ class _MetadataRow extends StatelessWidget {
     if (item.type != 'Series') {
       final rt = item.runtime;
       if (rt != null && rt > Duration.zero) {
-        final h = rt.inHours;
-        final m = rt.inMinutes % 60;
-        final timeStr = h > 0 ? '${h}h ${m}m' : '${m}m';
-        children.add(_infoText(timeStr));
+        children.add(
+          _infoText(amberRuntime(AppLocalizations.of(context), rt)),
+        );
       }
     }
 
@@ -2910,7 +2907,9 @@ class _MetadataRow extends StatelessWidget {
             borderRadius: AppRadius.circular(4),
           ),
           child: Text(
-            continuing ? 'Continuing' : 'Ended',
+            continuing
+                ? AppLocalizations.of(context).continuing
+                : AppLocalizations.of(context).ended,
             style: const TextStyle(
               fontSize: 11,
               fontWeight: FontWeight.w900,
@@ -3386,6 +3385,10 @@ class _FilterSortDialogState extends State<_FilterSortDialog> {
               group: LibraryFilterGroup.genres,
               title: l10n.genres,
               values: vm.facetValues.genres,
+              labels: {
+                for (final genre in vm.facetValues.genres)
+                  genre: genreWords(genre, l10n.localeName),
+              },
               selected: vm.genreFilters,
               onToggle: vm.toggleGenreFilter,
             ),

@@ -8,6 +8,7 @@ import 'package:intl/intl.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi, MediaServerClient;
 
+import '../../../booplayer/genre_names.dart';
 import '../../../auth/repositories/user_repository.dart';
 import '../../../booplayer/artwork_choices.dart';
 import '../../../booplayer/boo_icons.dart';
@@ -98,7 +99,7 @@ class _AmberMeScreenState extends State<AmberMeScreen> {
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => AmberListScreen.posters(
-          title: genre,
+          title: genreWords(genre, AppLocalizations.of(context).localeName),
           imageApi: _images,
           load: _vm.catalog.reader(genre: genre),
         ),
@@ -856,7 +857,10 @@ class _GenreLine extends StatelessWidget {
             Expanded(
               flex: 5,
               child: BidiText(
-                genre.name,
+                genreWords(
+                  genre.name,
+                  AppLocalizations.of(context).localeName,
+                ),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: text.bodyLarge?.copyWith(

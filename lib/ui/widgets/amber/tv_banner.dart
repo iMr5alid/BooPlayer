@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi;
 
+import '../../../booplayer/genre_names.dart';
 import '../../../booplayer/artwork_choices.dart';
 import '../../../data/models/aggregated_item.dart';
 import '../../../data/services/amber_catalog.dart';
@@ -237,7 +238,7 @@ class TvBanner extends StatelessWidget {
         l10n.homeKindSeries
       else if (runtime != null && runtime > Duration.zero)
         amberRuntime(l10n, runtime),
-      ...item.genres.take(1),
+      for (final genre in item.genres.take(1)) genreWords(genre, l10n.localeName),
     ].join(' · ');
     final line = TextStyle(
       color: white.withValues(alpha: 0.86),

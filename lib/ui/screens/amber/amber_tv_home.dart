@@ -101,7 +101,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.resumed) _own.refreshIfNewDay();
+    if (state == AppLifecycleState.resumed) _own.refreshIfStale();
   }
 
   void returnToTop() => _page.currentState?.returnToTop();
@@ -109,7 +109,6 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
   // --- The rows ----------------------------------------------------------
 
   List<TvRow> _rows(List<HomeRow> rows) {
-    final latest = rows.where(homeRowIsLatest).toList();
     return [
       for (final section in HomeLayout.instance.visible)
         ...switch (section) {
@@ -122,7 +121,6 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
                   (row) => !homeRowIsResume(row) && !homeRowIsLibraries(row),
                 )
                 .map(_serverRow),
-          HomeSection.added => [?_addedRow(latest)],
           _ => switch (_own.shelf(section)) {
             final shelf? => [_ownRow(shelf)],
             null => const <TvRow>[],
@@ -230,28 +228,6 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
     square: row.isAudio,
   );
 
-  TvRow? _addedRow(List<HomeRow> latest) {
-    final items = amberAddedItems(latest);
-    if (items.isEmpty) return null;
-    final title = AppLocalizations.of(context).homeAdded;
-    return _posters(
-      id: HomeSection.added,
-      title: title,
-      items: items,
-      onAll: () => _open(
-        AmberListScreen.posters(
-          title: title,
-          imageApi: _own.catalog.imageApi,
-          load: (start) => _own.catalog.ask(
-            sortBy: 'DateCreated,SortName',
-            start: start,
-            limit: 60,
-          ),
-        ),
-      ),
-    );
-  }
-
   TvRow _librariesRow(HomeRow row) {
     final api = _own.catalog.imageApi;
     final height = TvRow.wideWidth * 9 / 16;
@@ -292,7 +268,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
 
   void _openTile(HomeTile tile) => _open(
     AmberListScreen.posters(
-      title: tile.name,
+      title: tile.label(AppLocalizations.of(context).localeName),
       imageApi: _own.catalog.imageApi,
       load: _own.readerOf(tile),
     ),
@@ -305,12 +281,15 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
     final today = shelf.today;
     final title = switch (section) {
       HomeSection.forYou => l10n.homeForYou,
+      HomeSection.newMovies => l10n.homeNewMovies,
+      HomeSection.newSeries => l10n.homeNewSeries,
+      HomeSection.myList => l10n.homeMyList,
       HomeSection.topMovies => l10n.homeTopMovies,
       HomeSection.topSeries => l10n.homeTopSeries,
       HomeSection.platforms => l10n.homePlatforms,
       HomeSection.collections => l10n.homeCollections,
       HomeSection.genres => l10n.genres,
-      _ => today?.name ?? '',
+      _ => today?.label(l10n.localeName) ?? '',
     };
     final wide = TvRow.wideWidth;
     if (shelf.tiles.isNotEmpty) {
@@ -336,11 +315,25 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
           ),
         ),
         card: (_, tile, _) => AmberTileCard(
-          name: (tile as HomeTile).name,
+          name: (tile as HomeTile).label(
+            AppLocalizations.of(context).localeName,
+          ),
           note: tile.count == null ? null : l10n.homeTitles(tile.count!),
           face: tile.face,
           imageApi: api,
           onTap: () {},
+        ),
+      );
+    }
+    final Future<List<AggregatedItem>> Function(int start)? more =
+        _own.readerOfAll(section);
+    if (more != null) {
+      return _posters(
+        id: section,
+        title: title,
+        items: shelf.items,
+        onAll: () => _open(
+          AmberListScreen.posters(title: title, imageApi: api, load: more),
         ),
       );
     }
@@ -400,8 +393,8 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
         for (final row in source.rows)
           if (row.items.isNotEmpty) row,
       ];
-      // The server's rows held back until they're near are wanted at once:
-      // the newest titles of every library go in one row close to the top.
+      // The server's rows held back until they're near are wanted at once, as
+      // the viewer may have put any of them at the top.
       if (source.hasDeferredSections) {
         WidgetsBinding.instance.addPostFrameCallback((_) {
           if (mounted) source.loadSectionsNear(server);

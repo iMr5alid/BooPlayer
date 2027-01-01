@@ -12,18 +12,24 @@ const double secondarySubtitleMaxOffset =
     PlaybackManager.secondarySubtitleMaxOffset;
 
 
+/// Whether the picture takes the subtitle look kept for HDR.
+bool usesHdrSubtitleLook(
+  UserPreferences prefs,
+  StreamResolutionResult? resolution,
+) =>
+    prefs.get(UserPreferences.subtitlesHdrSeparate) &&
+    isHdrSubtitleOutput(
+      videoRangeType: resolution?.videoRangeType,
+      isTranscoding: resolution?.playMethod == StreamPlayMethod.transcode,
+    );
+
 /// Returns the stored primary offset for the active SDR/HDR profile without
 /// clamping or snapping it. Legacy values remain untouched until the user edits them.
 double storedPrimarySubtitleOffset(
   UserPreferences prefs,
   StreamResolutionResult? resolution,
 ) {
-  final useHdr =
-      prefs.get(UserPreferences.subtitlesHdrSeparate) &&
-      isHdrSubtitleOutput(
-        videoRangeType: resolution?.videoRangeType,
-        isTranscoding: resolution?.playMethod == StreamPlayMethod.transcode,
-      );
+  final useHdr = usesHdrSubtitleLook(prefs, resolution);
   return prefs.get(
     useHdr
         ? UserPreferences.subtitlesHdrOffsetPosition
@@ -81,12 +87,7 @@ Future<void> setPrimarySubtitleAppearance(
 }) async {
   if (fontSize?.isFinite == false || verticalOffset?.isFinite == false) return;
   final resolution = manager.currentResolution;
-  final useHdr =
-      prefs.get(UserPreferences.subtitlesHdrSeparate) &&
-      isHdrSubtitleOutput(
-        videoRangeType: resolution?.videoRangeType,
-        isTranscoding: resolution?.playMethod == StreamPlayMethod.transcode,
-      );
+  final useHdr = usesHdrSubtitleLook(prefs, resolution);
   if (fontSize != null) {
     await prefs.set(
       useHdr

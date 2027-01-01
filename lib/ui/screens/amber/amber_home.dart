@@ -7,6 +7,7 @@ import 'package:go_router/go_router.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show MediaServerClient;
 
+import '../../../booplayer/genre_names.dart';
 import '../../../auth/repositories/user_repository.dart';
 import '../../../booplayer/artwork_choices.dart';
 import '../../../booplayer/boo_icons.dart';
@@ -14,7 +15,6 @@ import '../../../booplayer/home_layout.dart';
 import '../../../booplayer/personal_marks.dart';
 import '../../../data/models/aggregated_item.dart';
 import '../../../data/models/home_row.dart';
-import '../../../data/services/amber_catalog.dart';
 import '../../../data/services/user_data_sync.dart';
 import '../../../data/viewmodels/amber_home_view_model.dart';
 import '../../../l10n/app_localizations.dart';
@@ -46,11 +46,6 @@ import 'viewer_profile_screen.dart';
 import 'amber_list_screen.dart';
 import 'home_layout_sheet.dart';
 
-/// Whether [row] holds the newest titles of a library.
-bool homeRowIsLatest(HomeRow row) =>
-    row.rowType == HomeRowType.latestMedia ||
-    row.rowType == HomeRowType.recentlyReleased;
-
 /// Whether [row] holds the libraries themselves.
 bool homeRowIsLibraries(HomeRow row) =>
     row.rowType == HomeRowType.libraryTiles ||
@@ -59,15 +54,6 @@ bool homeRowIsLibraries(HomeRow row) =>
 /// Whether [row] holds what to carry on with.
 bool homeRowIsResume(HomeRow row) =>
     row.rowType == HomeRowType.resume || row.rowType == HomeRowType.nextUp;
-
-/// The newest titles of every library in one row, a title from each in turn.
-List<AggregatedItem> amberAddedItems(List<HomeRow> latest, {int limit = 20}) {
-  final seen = <String>{};
-  return takingTurns([
-    for (final row in latest)
-      if (!row.isAudio) row.items,
-  ]).where((item) => seen.add(item.seriesId ?? item.id)).take(limit).toList();
-}
 
 /// This app's own Home for phones and tablets: a few new titles to turn
 /// through at the top, each melting into the page, and the viewer's rows
@@ -136,7 +122,7 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.resumed) _own.refreshIfNewDay();
+    if (state == AppLifecycleState.resumed) _own.refreshIfStale();
   }
 
   void _onScroll() {
@@ -180,40 +166,6 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
                 )
                 .map(serverRow),
           );
-        case HomeSection.added:
-          final latest = rows.where(homeRowIsLatest).toList();
-          final items = amberAddedItems(latest);
-          if (items.isNotEmpty) {
-            parts.add(
-              _Shelf(
-                key: const ValueKey(HomeSection.added),
-                title: l10n.homeAdded,
-                height: _Shelf.posterHeight,
-                width: _Shelf.posterWidth,
-                count: items.length,
-                onSeeAll: () => _open(
-                  AmberListScreen.posters(
-                    title: l10n.homeAdded,
-                    imageApi: _own.catalog.imageApi,
-                    load: (start) => _own.catalog.ask(
-                      sortBy: 'DateCreated,SortName',
-                      start: start,
-                      limit: 60,
-                    ),
-                  ),
-                ),
-                card: (context, index) => AmberPosterCard(
-                  key: ValueKey(items[index].id),
-                  item: items[index],
-                  imageApi: widget.source.imageApiForServer(
-                    items[index].serverId,
-                  ),
-                ),
-              ),
-            );
-          } else if (latest.any((row) => row.isLoading)) {
-            parts.add(const _ShelfSkeleton(key: ValueKey('added')));
-          }
         default:
           final shelf = _own.shelf(section);
           if (shelf != null) {
@@ -223,6 +175,9 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
               _ShelfSkeleton(
                 key: ValueKey(section),
                 wide: !const {
+                  HomeSection.newMovies,
+                  HomeSection.newSeries,
+                  HomeSection.myList,
                   HomeSection.topMovies,
                   HomeSection.topSeries,
                 }.contains(section),
@@ -243,7 +198,7 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
       Navigator.of(context).push(
         MaterialPageRoute<void>(
           builder: (_) => AmberListScreen.posters(
-            title: tile.name,
+            title: tile.label(AppLocalizations.of(context).localeName),
             imageApi: _own.catalog.imageApi,
             load: _own.readerOf(tile),
           ),
@@ -258,15 +213,19 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
     final today = shelf.today;
     final title = switch (section) {
       HomeSection.forYou => l10n.homeForYou,
+      HomeSection.newMovies => l10n.homeNewMovies,
+      HomeSection.newSeries => l10n.homeNewSeries,
+      HomeSection.myList => l10n.homeMyList,
       HomeSection.topMovies => l10n.homeTopMovies,
       HomeSection.topSeries => l10n.homeTopSeries,
       HomeSection.platforms => l10n.homePlatforms,
       HomeSection.collections => l10n.homeCollections,
       HomeSection.genres => l10n.genres,
-      _ => today?.name ?? '',
+      _ => today?.label(l10n.localeName) ?? '',
     };
     final ranked =
         section == HomeSection.topMovies || section == HomeSection.topSeries;
+    final more = _own.readerOfAll(section), posters = more != null;
     final daily = section == HomeSection.forYou || today != null;
 
     if (shelf.tiles.isNotEmpty) {
@@ -288,7 +247,7 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
           final tile = shelf.tiles[index];
           return AmberTileCard(
             key: ValueKey(tile.name),
-            name: tile.name,
+            name: tile.label(AppLocalizations.of(context).localeName),
             note: tile.count == null ? null : l10n.homeTitles(tile.count!),
             face: tile.face,
             imageApi: api,
@@ -302,12 +261,12 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
       key: ValueKey(section),
       title: title,
       note: daily ? l10n.homeEveryDay : null,
-      width: ranked
+      width: ranked || posters
           ? _Shelf.posterWidth
           : section == HomeSection.forYou
           ? _Shelf.widestWidth
           : _Shelf.wideWidth,
-      height: ranked ? _Shelf.posterHeight : _Shelf.wideHeight,
+      height: ranked || posters ? _Shelf.posterHeight : _Shelf.wideHeight,
       numbered: ranked,
       count: shelf.items.length,
       onSeeAll: today != null
@@ -317,12 +276,14 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
                 title: title,
                 imageApi: api,
                 numbered: ranked,
-                load: (start) async => start == 0 ? shelf.items : const [],
+                load:
+                    more ??
+                    (start) async => start == 0 ? shelf.items : const [],
               ),
             ),
       card: (context, index) {
         final item = shelf.items[index];
-        if (ranked) {
+        if (ranked || posters) {
           return AmberPosterCard(
             key: ValueKey(item.id),
             item: item,
@@ -558,7 +519,7 @@ class _HeroPage extends StatelessWidget {
     final art = wide || logo != null ? backdrop ?? poster : poster ?? backdrop;
     final facts = [
       if (episode) ?item.seasonEpisodeLabel(l10n),
-      ...item.genres.take(2),
+      for (final genre in item.genres.take(2)) genreWords(genre, l10n.localeName),
       if (item.productionYear != null) '${item.productionYear}',
     ].join(' · ');
     final cross = wide ? CrossAxisAlignment.start : CrossAxisAlignment.center;

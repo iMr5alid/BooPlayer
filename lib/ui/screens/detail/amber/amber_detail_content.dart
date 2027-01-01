@@ -3,12 +3,17 @@ import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:get_it/get_it.dart';
+import 'package:go_router/go_router.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageType, PictureChoice;
 
+import '../../../../booplayer/genre_names.dart';
 import '../../../../booplayer/artwork_choices.dart';
 import '../../../../booplayer/personal_marks.dart';
 import '../../../../data/models/aggregated_item.dart';
+import '../../../../data/services/media_server_client_factory.dart';
+import '../../../../data/services/other_copy.dart';
 import '../../../../data/viewmodels/item_detail_view_model.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../../../../preference/detail_section_layout.dart';
@@ -18,6 +23,7 @@ import '../../../../util/item_watch_state.dart';
 import '../../../../util/media_source_summary.dart';
 import '../../../../util/original_title.dart';
 import '../../../../util/overview_text.dart';
+import '../../../navigation/destinations.dart';
 import '../../../widgets/amber/amber_about.dart';
 import '../../../../util/platform_detection.dart';
 import '../../../../util/playback_time_label.dart';
@@ -43,6 +49,7 @@ import '../detail_logo.dart';
 import '../detail_page.dart';
 import '../item_detail_screen.dart';
 import 'amber_button_face.dart';
+import 'amber_version.dart';
 
 /// How tall the picture at the top of the page is. A phone shows the whole
 /// poster, unless that would push Play and the buttons under it off the first
@@ -103,6 +110,66 @@ class _AmberDetailContentState extends State<AmberDetailContent>
   List<FocusNode> _stops = const [];
 
   ItemDetailViewModel get _vm => widget.viewModel;
+
+  /// Every quality the title is there in, and the title that goes for.
+  List<TitleVersion> _versions = const [];
+  String? _versionsOf;
+
+  /// Looked up once the page is in, which it doesn't wait for.
+  void _findVersions(AggregatedItem item) {
+    if (_versionsOf == item.id ||
+        _vm.isSeerrOnly ||
+        !GetIt.instance.isRegistered<MediaServerClientFactory>()) {
+      return;
+    }
+    _versionsOf = item.id;
+    final client = GetIt.instance<MediaServerClientFactory>().getClientIfExists(
+      item.serverId,
+    );
+    if (client == null) return;
+    unawaited(
+      findVersions(client, item, current: widget.selectedMediaSourceId)
+          .then((found) {
+            if (mounted && _versionsOf == item.id) {
+              setState(() => _versions = found);
+            }
+          })
+          .catchError((Object error) {
+            debugPrint('[Title] Its other versions did not load: $error');
+          }),
+    );
+  }
+
+  /// The qualities Play doesn't open now.
+  List<TitleVersion> _otherVersions(AggregatedItem item) {
+    if (_versionsOf != item.id) return const [];
+    final playing =
+        selectedMediaSourceForItem(item, widget.selectedMediaSourceId)?['Id'];
+    final others = [
+      for (final version in _versions)
+        if (version.item.id != item.id ||
+            (version.sourceId != null && version.sourceId != '$playing'))
+          version,
+    ];
+    // One that's as good as another was left out, and may be the one playing.
+    return others.length == _versions.length && others.length > 1
+        ? [
+            for (final version in others)
+              if (version.name != _quality(item).firstOrNull) version,
+          ]
+        : others;
+  }
+
+  void _goTo(TitleVersion version) {
+    final item = _vm.item;
+    if (version.item.id == item?.id) {
+      _vm.pickedMediaSourceId = version.sourceId;
+      return widget.onSelectedMediaSourceChanged(version.sourceId);
+    }
+    context.pushReplacement(
+      Destinations.item(version.item.id, serverId: version.item.serverId),
+    );
+  }
 
   /// What gets a row of stars.
   static const _rated = {'Movie', 'Series', 'Season', 'Episode'};
@@ -181,6 +248,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
   Widget _page(BuildContext context) {
     final item = _vm.item;
     if (item == null) return const SizedBox.shrink();
+    _findVersions(item);
 
     final l10n = AppLocalizations.of(context);
     final landscape = detailUsesLandscapeLayout(context);
@@ -483,8 +551,27 @@ class _AmberDetailContentState extends State<AmberDetailContent>
           ),
         if (_quality(item) case final marks when marks.isNotEmpty) ...[
           const SizedBox(height: 12),
-          AmberQuality(marks: marks, centered: !landscape),
+          Wrap(
+            spacing: 18,
+            runSpacing: 8,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            alignment: landscape ? WrapAlignment.start : WrapAlignment.center,
+            children: [
+              AmberQuality(marks: marks, centered: !landscape),
+              // What the button beside Play that goes to it is for.
+              if (!amberTouch)
+                if (_otherVersions(item) case final versions
+                    when versions.isNotEmpty)
+                  AmberVersionNote(versions: versions),
+            ],
+          ),
         ],
+        if (amberTouch)
+          if (_otherVersions(item) case final versions
+              when versions.isNotEmpty) ...[
+            const SizedBox(height: 6),
+            AmberVersionChip(versions: versions, onPicked: _goTo),
+          ],
         if (ratings != null) ...[const SizedBox(height: 12), ratings],
         if (_rated.contains(item.type)) ...[
           const SizedBox(height: 10),
@@ -571,7 +658,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     final runtime = item.type == 'Series' ? null : item.runtime;
     final seasons = item.type == 'Series' ? item.childCount : null;
     return [
-      ...item.genres.take(2),
+      for (final genre in item.genres.take(2)) genreWords(genre, l10n.localeName),
       if (item.productionYear != null) '${item.productionYear}',
       if (seasons != null && seasons > 0) l10n.seasonCount(seasons),
       if (runtime != null && runtime > Duration.zero)
@@ -728,6 +815,8 @@ class _AmberDetailContentState extends State<AmberDetailContent>
             actionsExpanded: widget.actionsExpanded,
             onActionsExpandedChanged: widget.onActionsExpandedChanged,
             omitTrackButtons: true,
+            otherVersions: amberTouch ? const [] : _otherVersions(item),
+            onVersion: _goTo,
           ),
         ],
       ),

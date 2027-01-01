@@ -189,7 +189,8 @@ class _DoubleSliderTileState extends State<_DoubleSliderTile> {
     }
     if (key == LogicalKeyboardKey.arrowLeft ||
         key == LogicalKeyboardKey.arrowRight) {
-      final delta = key == LogicalKeyboardKey.arrowLeft ? -_step : _step;
+      // The slider fills from where the line starts.
+      final delta = key.isBackwardKey(context) ? -_step : _step;
       final current = widget.binding.value;
       final next = (current + delta).clamp(widget.min, widget.max);
       if (next != current) {

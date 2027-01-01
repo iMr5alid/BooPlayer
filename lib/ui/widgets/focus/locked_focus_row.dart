@@ -229,6 +229,10 @@ class LockedFocusRowState<T> extends State<LockedFocusRow<T>>
   bool get hasFocusedItem => _hasRowFocus;
   int get focusedIndex => _focusedIndex;
 
+  /// Whether the row has moved on from its first card.
+  bool get hasScrolled =>
+      _scrollController.hasClients && _scrollController.offset > 0.5;
+
   /// The selected card's layout, while keyboard focus remains on the row.
   BuildContext? get focusedItemContext =>
       _hasRowFocus && _focusedIndex >= 0 && _focusedIndex < _itemKeys.length

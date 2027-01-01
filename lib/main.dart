@@ -45,6 +45,7 @@ import 'data/services/log_service.dart';
 import 'auth/store/authentication_preferences.dart';
 import 'data/services/plugin_sync_service.dart';
 import 'data/services/storage_path_service.dart';
+import 'ui/widgets/amber/tv_growth.dart';
 import 'ui/widgets/amber/amber_notice.dart';
 import 'util/focus/input_mode_tracker.dart';
 import 'util/macos_touch_input.dart';
@@ -1050,6 +1051,7 @@ void main() async {
   Trial.current.addListener(() => appRouter.go(Destinations.trial));
   await ArtworkChoices.instance.load();
   await HomeLayout.instance.load();
+  if (PlatformDetection.isTV) await TvGrowth.instance.load();
   if (AppScope.current.ownInterface) {
     AmberNotice.navigator = appRouter.routerDelegate.navigatorKey;
     await WorkTitles.instance.load();

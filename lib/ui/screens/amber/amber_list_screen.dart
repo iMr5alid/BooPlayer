@@ -73,7 +73,7 @@ class AmberListScreen<T> extends StatefulWidget {
     wide: true,
     caption: 0,
     card: (context, tile, _) => AmberTileCard(
-      name: tile.name,
+      name: tile.label(AppLocalizations.of(context).localeName),
       note: tile.count == null
           ? null
           : AppLocalizations.of(context).homeTitles(tile.count!),

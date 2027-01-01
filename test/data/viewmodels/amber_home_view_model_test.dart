@@ -4,6 +4,7 @@ import 'package:moonfin/booplayer/home_layout.dart';
 import 'package:moonfin/booplayer/personal_marks.dart';
 import 'package:moonfin/booplayer/trending_titles.dart';
 import 'package:moonfin/data/models/aggregated_item.dart';
+import 'package:moonfin/data/services/user_data_sync.dart';
 import 'package:moonfin/data/viewmodels/amber_home_view_model.dart';
 import 'package:server_core/server_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -215,12 +216,47 @@ void main() {
     final vm = home();
     await vm.load();
     final before = items.asked.length;
-    vm.refreshIfNewDay();
+    vm.refreshIfStale();
     expect(items.asked, hasLength(before));
     now = now.add(const Duration(days: 1));
-    vm.refreshIfNewDay();
+    vm.refreshIfStale();
     await pumpEventQueue();
     expect(items.asked.length, greaterThan(before));
+  });
+
+  test('an app left open for a while asks for what was added again', () async {
+    final vm = home();
+    await vm.load();
+    now = now.add(const Duration(minutes: 20));
+    final before = items.asked.length;
+    vm.refreshIfStale();
+    await pumpEventQueue();
+    expect(items.asked, hasLength(before));
+    now = now.add(const Duration(minutes: 20));
+    vm.refreshIfStale();
+    expect(vm.shelf(HomeSection.newMovies), isNotNull, reason: 'stays shown');
+    await pumpEventQueue();
+    expect(items.asked.length, greaterThan(before));
+    expect(items.asked.length, lessThan(before + 8), reason: 'only those');
+  });
+
+  test('the list of the viewer follows what is saved', () async {
+    await HomeLayout.instance.setShown(HomeSection.myList, true);
+    addTearDown(HomeLayout.instance.reset);
+    final vm = home();
+    await vm.load();
+    int reads() => items.asked
+        .where((one) => '${one[#filters]}'.contains('IsFavorite'))
+        .length;
+    final before = reads();
+    userDataSync.requestFavorite('m4', true);
+    userDataSync.confirmFavorite('m4', true);
+    userDataSync.publish('m4', {'Played': true});
+    await Future<void>.delayed(const Duration(milliseconds: 2100));
+    expect(reads(), before + 1);
+    userDataSync.publish('m5', {'Played': true});
+    await Future<void>.delayed(const Duration(milliseconds: 2100));
+    expect(reads(), before + 1, reason: 'watched, not saved');
   });
 
   test('picks say what they are like and leave out what was seen', () async {

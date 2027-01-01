@@ -49,7 +49,7 @@ String subtitleFontSample(SubtitleFont font) =>
 /// Holds the choice of a font: which one is on, which is being fetched and
 /// which couldn't be. The preference only changes once the font is on the
 /// device, so a failed download leaves the old one in place.
-class _FontChoice extends ChangeNotifier {
+class SubtitleFontChoice extends ChangeNotifier {
   final _prefs = GetIt.instance<UserPreferences>();
   final fonts = SubtitleFonts.instance;
   String? fetching;
@@ -142,7 +142,7 @@ class SubtitleFontStrip extends StatefulWidget {
 }
 
 class _SubtitleFontStripState extends State<SubtitleFontStrip> {
-  final _choice = _FontChoice();
+  final _choice = SubtitleFontChoice();
   final _selected = GlobalKey();
 
   @override
@@ -306,7 +306,7 @@ class SubtitleFontList extends StatefulWidget {
 }
 
 class _SubtitleFontListState extends State<SubtitleFontList> {
-  final _choice = _FontChoice();
+  final _choice = SubtitleFontChoice();
 
   @override
   void dispose() {

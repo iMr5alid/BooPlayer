@@ -1045,7 +1045,8 @@ class _SliderPreferenceTileState extends State<SliderPreferenceTile> {
     }
     if (key == LogicalKeyboardKey.arrowLeft ||
         key == LogicalKeyboardKey.arrowRight) {
-      final delta = key == LogicalKeyboardKey.arrowLeft ? -_step : _step;
+      // The slider fills from where the line starts.
+      final delta = key.isBackwardKey(context) ? -_step : _step;
       final current = _binding.value;
       final next = (current + delta).clamp(
         widget.min.round(),

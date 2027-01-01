@@ -28,6 +28,7 @@ import '../progress_snack_bar.dart';
 import '../track_selector_dialog.dart';
 import 'delay_footer.dart';
 import 'subtitle_appearance_footer.dart';
+import 'amber_subtitle_look.dart';
 import 'amber_subtitle_offset.dart';
 import 'subtitle_delay_panel.dart';
 import 'subtitle_font_strip.dart';
@@ -254,6 +255,23 @@ abstract final class TrackPicker {
         ),
       );
     }
+    // Everything about how they look, over the picture.
+    final lookRow =
+        amberLook &&
+            !audio &&
+            !secondary &&
+            showControls &&
+            streams.any(isTextSubtitleStream)
+        ? options.length
+        : null;
+    if (lookRow != null) {
+      options.add(
+        TrackOption(
+          label: l10n.subtitleLookRow,
+          icon: Icons.palette_outlined,
+        ),
+      );
+    }
     if (delayLimits != null) {
       options.add(
         TrackOption(
@@ -264,8 +282,10 @@ abstract final class TrackPicker {
       );
     }
     Widget? footer;
+    // On a television the size and the height are in the look above.
     if (!audio &&
         showControls &&
+        !(lookRow != null && amberTv) &&
         (secondary || streams.any(isTextSubtitleStream)) &&
         (!secondary ||
             supportsSecondarySize ||
@@ -362,10 +382,11 @@ abstract final class TrackPicker {
             : l10n.subtitleTrack,
         options: options,
         selectedIndex: showSlots ? null : choices.selectedIndex,
-        // The one that's reached for while watching, above a long list.
-        firstRow: amberLook && !audio && delayLimits != null
-            ? options.length - 1
-            : null,
+        // The ones that are reached for while watching, above a long list.
+        topRows: [
+          if (amberLook && !audio && delayLimits != null) options.length - 1,
+          ?lookRow,
+        ],
         dividerBefore:
             syncRow ??
             fontRow ??
@@ -397,6 +418,21 @@ abstract final class TrackPicker {
         },
         () =>
             showSubtitleFontStrip(context, useRootNavigator: useRootNavigator),
+      );
+      return;
+    }
+    if (lookRow != null && result == lookRow) {
+      await _whileOpen(
+        (open) {
+          onDialogOpenChanged?.call(open);
+          onSubtitleDelayOpenChanged?.call(open);
+        },
+        () => showAmberSubtitleLook(
+          context,
+          manager: manager,
+          prefs: prefs,
+          useRootNavigator: useRootNavigator,
+        ),
       );
       return;
     }

@@ -174,6 +174,7 @@ part 'panel/keyboard_shortcuts_screen.dart';
 part 'panel/playback_category_screen.dart';
 part 'panel/video_playback_screen.dart';
 part 'panel/quality_decoding_screen.dart';
+part 'panel/device_support_screen.dart';
 part 'panel/playback_time_layout_screen.dart';
 part 'panel/osd_buttons_screen.dart';
 part 'panel/detail_buttons_screen.dart';
@@ -191,6 +192,9 @@ part 'panel/settings_panel_tiles.dart';
 @visibleForTesting
 Widget navigationSettingsScreenForTesting() =>
     const _NavigationCategoryScreen();
+
+@visibleForTesting
+Widget deviceSupportScreenForTesting() => const _DeviceSupportScreen();
 
 @visibleForTesting
 Widget watchPartySettingsScreenForTesting() => const _SyncPlaySettingsScreen();
