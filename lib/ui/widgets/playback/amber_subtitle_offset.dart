@@ -157,44 +157,50 @@ class _AmberSubtitleOffsetState extends State<AmberSubtitleOffset> {
                   child: FractionallySizedBox(
                     heightFactor: 0.8,
                     child: Center(
-                      child: FittedBox(
-                        fit: BoxFit.scaleDown,
-                        child: Padding(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 20,
-                            vertical: 10,
-                          ),
-                          child: Column(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Text(
-                                l10n.subtitleOffsetTitle,
-                                style: TextStyle(
-                                  color: on,
-                                  fontSize: 19,
-                                  fontWeight: FontWeight.w700,
-                                ),
-                              ),
-                              const SizedBox(height: 4),
-                              ConstrainedBox(
-                                constraints: const BoxConstraints(
-                                  maxWidth: 340,
-                                ),
-                                child: Text(
-                                  remote
-                                      ? l10n.subtitleOffsetNoteRemote
-                                      : l10n.subtitleOffsetNote,
-                                  textAlign: TextAlign.center,
+                      // Larger on a television, which is read from far off.
+                      child: SizedBox(
+                        height: remote
+                            ? MediaQuery.sizeOf(context).height * 0.62
+                            : null,
+                        child: FittedBox(
+                          fit: remote ? BoxFit.contain : BoxFit.scaleDown,
+                          child: Padding(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 20,
+                              vertical: 10,
+                            ),
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Text(
+                                  l10n.subtitleOffsetTitle,
                                   style: TextStyle(
-                                    color: on.withValues(alpha: 0.7),
-                                    fontSize: 13,
-                                    height: 1.4,
+                                    color: on,
+                                    fontSize: 19,
+                                    fontWeight: FontWeight.w700,
                                   ),
                                 ),
-                              ),
-                              const SizedBox(height: 12),
-                              _pad(l10n),
-                            ],
+                                const SizedBox(height: 4),
+                                ConstrainedBox(
+                                  constraints: const BoxConstraints(
+                                    maxWidth: 340,
+                                  ),
+                                  child: Text(
+                                    remote
+                                        ? l10n.subtitleOffsetNoteRemote
+                                        : l10n.subtitleOffsetNote,
+                                    textAlign: TextAlign.center,
+                                    style: TextStyle(
+                                      color: on.withValues(alpha: 0.7),
+                                      fontSize: 13,
+                                      height: 1.4,
+                                    ),
+                                  ),
+                                ),
+                                const SizedBox(height: 12),
+                                _pad(l10n),
+                              ],
+                            ),
                           ),
                         ),
                       ),

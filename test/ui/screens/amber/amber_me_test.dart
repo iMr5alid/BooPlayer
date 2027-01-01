@@ -13,6 +13,7 @@ import 'package:moonfin/preference/preference_constants.dart';
 import 'package:moonfin/ui/screens/amber/amber_history.dart';
 import 'package:moonfin/ui/screens/amber/amber_me_screen.dart';
 import 'package:moonfin/ui/widgets/amber/amber_surface.dart';
+import 'package:moonfin/ui/widgets/bottom_nav/bottom_nav_tab.dart';
 import 'package:moonfin/util/platform_detection.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart';
@@ -183,12 +184,19 @@ void main() {
                 AppColorScheme.accent,
           );
 
+      Color? face() => tester
+          .widgetList<BottomNavAvatar>(find.byType(BottomNavAvatar))
+          .singleWhere((avatar) => avatar.size == 112)
+          .ring;
+
       expect(ringOn(l10n.calendar), isFalse);
+      expect(face(), AppColorScheme.accent);
       // From the avatar down to the round buttons, and across them.
       await tester.sendKeyEvent(LogicalKeyboardKey.arrowDown);
       await tester.pump(const Duration(milliseconds: 300));
       final places = [l10n.calendar, l10n.shufflePickSurprise, l10n.meAccounts];
       expect(places.where(ringOn), hasLength(1));
+      expect(face(), isNot(AppColorScheme.accent));
       final first = places.singleWhere(ringOn);
       await tester.sendKeyEvent(
         first == places.last

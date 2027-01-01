@@ -323,6 +323,21 @@ class _MoonfinAppState extends State<MoonfinApp> {
               theme: AppTheme.buildTheme(_themeController.activeSpec),
               routerConfig: appRouter,
               debugShowCheckedModeBanner: false,
+              // A browser scrolls with the arrows, where a television moves.
+              shortcuts: kIsWeb && PlatformDetection.isTV
+                  ? {
+                      for (final MapEntry(:key, :value)
+                          in WidgetsApp.defaultShortcuts.entries)
+                        if (value is! ScrollIntent) key: value,
+                      for (final MapEntry(:key, :value) in {
+                        LogicalKeyboardKey.arrowUp: TraversalDirection.up,
+                        LogicalKeyboardKey.arrowDown: TraversalDirection.down,
+                        LogicalKeyboardKey.arrowLeft: TraversalDirection.left,
+                        LogicalKeyboardKey.arrowRight: TraversalDirection.right,
+                      }.entries)
+                        SingleActivator(key): DirectionalFocusIntent(value),
+                    }
+                  : null,
               localizationsDelegates: AppLocalizations.localizationsDelegates,
               supportedLocales: AppLocalizations.supportedLocales,
               locale: _lastResolvedLocale,

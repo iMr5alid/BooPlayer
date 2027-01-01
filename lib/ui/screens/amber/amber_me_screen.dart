@@ -61,6 +61,9 @@ class _AmberMeScreenState extends State<AmberMeScreen> {
 
   _Tab _tab = _Tab.profile;
 
+  /// Whether a television's remote is on the viewer's face.
+  bool _onFace = false;
+
   static const double _side = 20;
 
   /// How much of the history is on the page itself.
@@ -358,42 +361,53 @@ class _AmberMeScreenState extends State<AmberMeScreen> {
                 ),
                 highlightColor: Colors.transparent,
                 splashColor: Colors.transparent,
+                // The ring around the face says it instead of a box.
+                focusColor: Colors.transparent,
+                onFocusChange: (on) {
+                  if (amberTv) setState(() => _onFace = on);
+                },
                 onTap: () => unawaited(editViewerProfile(context)),
                 child: Column(
                   children: [
-                    Stack(
-                      clipBehavior: Clip.none,
-                      children: [
-                        BottomNavAvatar(
-                          imageUrl: _nav.userImageUrl,
-                          name: _nav.userName,
-                          avatar: _nav.avatar,
-                          size: 112,
-                          ring: AppColorScheme.accent,
-                          fallbackColor: AppColorScheme.accent,
-                        ),
-                        PositionedDirectional(
-                          end: 0,
-                          bottom: 0,
-                          child: Container(
-                            width: 34,
-                            height: 34,
-                            decoration: BoxDecoration(
-                              color: AppColorScheme.accent,
-                              shape: BoxShape.circle,
-                              border: Border.all(
-                                color: AppColorScheme.background,
-                                width: 3,
+                    AnimatedScale(
+                      scale: _onFace ? 1.08 : 1,
+                      duration: const Duration(milliseconds: 160),
+                      child: Stack(
+                        clipBehavior: Clip.none,
+                        children: [
+                          BottomNavAvatar(
+                            imageUrl: _nav.userImageUrl,
+                            name: _nav.userName,
+                            avatar: _nav.avatar,
+                            size: 112,
+                            ring: amberTv && !_onFace
+                                ? on.withValues(alpha: 0.2)
+                                : AppColorScheme.accent,
+                            fallbackColor: AppColorScheme.accent,
+                          ),
+                          PositionedDirectional(
+                            end: 0,
+                            bottom: 0,
+                            child: Container(
+                              width: 34,
+                              height: 34,
+                              decoration: BoxDecoration(
+                                color: AppColorScheme.accent,
+                                shape: BoxShape.circle,
+                                border: Border.all(
+                                  color: AppColorScheme.background,
+                                  width: 3,
+                                ),
+                              ),
+                              child: Icon(
+                                Icons.edit_rounded,
+                                size: 16,
+                                color: AppColorScheme.onAccent,
                               ),
                             ),
-                            child: Icon(
-                              Icons.edit_rounded,
-                              size: 16,
-                              color: AppColorScheme.onAccent,
-                            ),
                           ),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
                     const SizedBox(height: 14),
                     BidiText(
