@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -80,13 +81,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get email => 'Barua pepe';
 
   @override
-  String get quickConnectInstruction => 'Ingiza msimbo huu kwenye dashibodi ya wavuti ya seva yako:';
+  String get quickConnectInstruction =>
+      'Ingiza msimbo huu kwenye dashibodi ya wavuti ya seva yako:';
 
   @override
-  String get quickConnectScanHint => 'Au changanua msimbo huu kwa simu iliyoingia kwenye seva yako';
+  String get quickConnectScanHint =>
+      'Au changanua msimbo huu kwa simu iliyoingia kwenye seva yako';
 
   @override
-  String get quickConnectTapOrScanHint => 'Gusa ili uidhinishe kwenye kivinjari chako, au changanua msimbo huu kwa kifaa kingine';
+  String get quickConnectTapOrScanHint =>
+      'Gusa ili uidhinishe kwenye kivinjari chako, au changanua msimbo huu kwa kifaa kingine';
 
   @override
   String get timesUpTitle => 'Muda umeisha';
@@ -138,7 +142,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get loginFailed => 'Kuingia kumeshindwa';
 
   @override
-  String get loginForbidden => 'Akaunti hii haiwezi kuingia sasa hivi. Huenda iko nje ya saa zake zinazoruhusiwa, imefungwa au imezimwa. Jaribu tena baadaye au muulize msimamizi.';
+  String get loginForbidden =>
+      'Akaunti hii haiwezi kuingia sasa hivi. Huenda iko nje ya saa zake zinazoruhusiwa, imefungwa au imezimwa. Jaribu tena baadaye au muulize msimamizi.';
 
   @override
   String quickConnectUnavailable(String detail) {
@@ -201,7 +206,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get avatarPickerTitle => 'Chagua Avata';
 
   @override
-  String get avatarPickerSubtitle => 'Hii itakuwa picha yako ya wasifu kwenye seva hii.';
+  String get avatarPickerSubtitle =>
+      'Hii itakuwa picha yako ya wasifu kwenye seva hii.';
 
   @override
   String get avatarPickerPeople => 'Watu';
@@ -289,7 +295,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get secureStorageUnavailable => 'Hifadhi Salama Haipatikani';
 
   @override
-  String get secureStorageUnavailableMessage => 'BooPlayer haikuweza kufikia ufunguo wa mfumo wako. Kuingia kunaweza kuendelea, lakini hifadhi salama ya tokeni huenda isipatikane hadi ufunguo ufunguliwe.';
+  String get secureStorageUnavailableMessage =>
+      'BooPlayer haikuweza kufikia ufunguo wa mfumo wako. Kuingia kunaweza kuendelea, lakini hifadhi salama ya tokeni huenda isipatikane hadi ufunguo ufunguliwe.';
 
   @override
   String get ok => 'Sawa';
@@ -301,7 +308,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get detailScreenStyle => 'Mtindo wa skrini ya maelezo';
 
   @override
-  String get detailScreenStyleSubtitle => 'Klasiki ni mpangilio asili wa BooPlayer ulio katikati. Kisasa ni mpangilio wa kisinema unaojirekebisha.';
+  String get detailScreenStyleSubtitle =>
+      'Klasiki ni mpangilio asili wa BooPlayer ulio katikati. Kisasa ni mpangilio wa kisinema unaojirekebisha.';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -321,7 +329,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get spotlightMoreActions => 'Vitendo Zaidi';
 
   @override
-  String get spotlightCastCrewStudios => 'Waigizaji, Timu ya Utayarishaji na Studio';
+  String get spotlightCastCrewStudios =>
+      'Waigizaji, Timu ya Utayarishaji na Studio';
 
   @override
   String get spotlightChaptersExtras => 'Sura na Maudhui ya Ziada';
@@ -557,25 +566,29 @@ class AppLocalizationsSw extends AppLocalizations {
   String get expandedTabs => 'Vichupo Vilivyopanuliwa';
 
   @override
-  String get expandedTabsSubtitle => 'Onyesha maudhui ya kichupo kiotomatiki unapovinjari vichupo. Zima ili kufungua na kufunga kila kichupo mwenyewe.';
+  String get expandedTabsSubtitle =>
+      'Onyesha maudhui ya kichupo kiotomatiki unapovinjari vichupo. Zima ili kufungua na kufunga kila kichupo mwenyewe.';
 
   @override
   String get showTechnicalDetails => 'Onyesha Maelezo ya Kiufundi?';
 
   @override
-  String get showTechnicalDetailsSubtitle => 'Onyesha maelezo ya kodeki, mwonekano, na mtiririko katika muhtasari wa bango';
+  String get showTechnicalDetailsSubtitle =>
+      'Onyesha maelezo ya kodeki, mwonekano, na mtiririko katika muhtasari wa bango';
 
   @override
   String get detailShowFullDate => 'Onyesha Tarehe Kamili';
 
   @override
-  String get detailShowFullDateSubtitle => 'Onyesha tarehe kamili ya kutolewa au kuonyeshwa hewani badala ya mwaka pekee kwenye kurasa za maelezo';
+  String get detailShowFullDateSubtitle =>
+      'Onyesha tarehe kamili ya kutolewa au kuonyeshwa hewani badala ya mwaka pekee kwenye kurasa za maelezo';
 
   @override
   String get recommendationSystem => 'Mfumo wa Mapendekezo';
 
   @override
-  String get recommendationSystemSubtitle => 'Tumia algoriti ya maktaba ya ndani ya BooPlayer Recommends au Vipimo vya Ufanano vya TMDb mtandaoni. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr.';
+  String get recommendationSystemSubtitle =>
+      'Tumia algoriti ya maktaba ya ndani ya BooPlayer Recommends au Vipimo vya Ufanano vya TMDb mtandaoni. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr.';
 
   @override
   String get recommendationSystemMoonfin => 'BooPlayer Recommends';
@@ -590,16 +603,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get recommendationSystemHybrid => 'Mseto';
 
   @override
-  String get recommendationsApplyParentalRatingCap => 'Tumia Kikomo cha Ukadiriaji wa Wazazi?';
+  String get recommendationsApplyParentalRatingCap =>
+      'Tumia Kikomo cha Ukadiriaji wa Wazazi?';
 
   @override
-  String get recommendationsApplyParentalRatingCapSubtitle => 'Punguza mapendekezo ya BooPlayer Recommends kulingana na ukadiriaji wa wazazi wa maudhui lengwa';
+  String get recommendationsApplyParentalRatingCapSubtitle =>
+      'Punguza mapendekezo ya BooPlayer Recommends kulingana na ukadiriaji wa wazazi wa maudhui lengwa';
 
   @override
   String get interfaceStyle => 'Mtindo wa Kiolesura';
 
   @override
-  String get interfaceStyleSubtitle => 'Kiotomatiki hulingana na kifaa chako. Chagua Apple au Material ili kulazimisha muonekano.';
+  String get interfaceStyleSubtitle =>
+      'Kiotomatiki hulingana na kifaa chako. Chagua Apple au Material ili kulazimisha muonekano.';
 
   @override
   String get appIcon => 'Aikoni ya Programu';
@@ -641,7 +657,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get appIconStarlight => 'Nuru ya Nyota';
 
   @override
-  String get appIconAndroidCloses => 'BooPlayer itafungwa ili kubadilisha aikoni yake. Ifungue tena kupitia aikoni mpya.';
+  String get appIconAndroidCloses =>
+      'BooPlayer itafungwa ili kubadilisha aikoni yake. Ifungue tena kupitia aikoni mpya.';
 
   @override
   String get interfaceStyleAutomatic => 'Kiotomatiki';
@@ -656,7 +673,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get interfaceLayout => 'Muundo wa Kiolesura';
 
   @override
-  String get interfaceLayoutSubtitle => 'Batilisha muundo uliotambuliwa iwapo kifaa hiki hakitambuliwi ipasavyo. Anzisha upya BooPlayer ili mabadiliko yaanze kutumika.';
+  String get interfaceLayoutSubtitle =>
+      'Batilisha muundo uliotambuliwa iwapo kifaa hiki hakitambuliwi ipasavyo. Anzisha upya BooPlayer ili mabadiliko yaanze kutumika.';
 
   @override
   String get interfaceLayoutAutomatic => 'Kiotomatiki';
@@ -677,7 +695,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get oledMode => 'Hali ya OLED';
 
   @override
-  String get oledModeSubtitle => 'Zidisha weusi na uboreshe picha. Bora zaidi kwenye skrini za OLED.';
+  String get oledModeSubtitle =>
+      'Zidisha weusi na uboreshe picha. Bora zaidi kwenye skrini za OLED.';
 
   @override
   String get oledModeSubtle => 'Nyepesi';
@@ -686,7 +705,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get oledModeVivid => 'Ng\'avu';
 
   @override
-  String get glassQualitySubtitle => 'Otomatiki huchagua athari bora ya glass kwa kifaa hiki. Kamili hulazimisha ukungu halisi; Iliyopunguzwa hutumia glass nyepesi inayookoa nguvu ya GPU.';
+  String get glassQualitySubtitle =>
+      'Otomatiki huchagua athari bora ya glass kwa kifaa hiki. Kamili hulazimisha ukungu halisi; Iliyopunguzwa hutumia glass nyepesi inayookoa nguvu ya GPU.';
 
   @override
   String get glassQualityAuto => 'Otomatiki';
@@ -701,7 +721,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get performanceMode => 'Utendaji';
 
   @override
-  String get performanceModeSubtitle => 'Otomatiki hupima uwezo wa kifaa hiki na kupunguza matumizi kwenye vifaa vyenye kumbukumbu ndogo, hivyo kuweka picha chache kwenye kumbukumbu na kuonyesha vionjo kama picha tuli. Huanza kutumika kikamilifu programu ikifunguliwa tena.';
+  String get performanceModeSubtitle =>
+      'Otomatiki hupima uwezo wa kifaa hiki na kupunguza matumizi kwenye vifaa vyenye kumbukumbu ndogo, hivyo kuweka picha chache kwenye kumbukumbu na kuonyesha vionjo kama picha tuli. Huanza kutumika kikamilifu programu ikifunguliwa tena.';
 
   @override
   String get performanceModeAuto => 'Otomatiki';
@@ -716,7 +737,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get rendererMode => 'Kichakata Picha';
 
   @override
-  String get rendererModeSubtitle => 'Otomatiki hutumia Impeller kwenye vifaa vyenye uwezo wa kuiendesha kwa ulaini na Skia kwingine kote. Chagua Skia iwapo uhuishaji au video vinaonekana vibaya. Huanza kutumika programu ikifunguliwa tena.';
+  String get rendererModeSubtitle =>
+      'Otomatiki hutumia Impeller kwenye vifaa vyenye uwezo wa kuiendesha kwa ulaini na Skia kwingine kote. Chagua Skia iwapo uhuishaji au video vinaonekana vibaya. Huanza kutumika programu ikifunguliwa tena.';
 
   @override
   String get rendererModeAuto => 'Otomatiki';
@@ -725,22 +747,26 @@ class AppLocalizationsSw extends AppLocalizations {
   String get rendererModeSkia => 'Skia';
 
   @override
-  String get trailerPreviewHeldBack => 'Imezimwa kwa sababu Utendaji umewekwa kwenye Iliyopunguzwa kwa kifaa hiki';
+  String get trailerPreviewHeldBack =>
+      'Imezimwa kwa sababu Utendaji umewekwa kwenye Iliyopunguzwa kwa kifaa hiki';
 
   @override
-  String get settingsAppearanceThemeSubtitle => 'Badili kati ya BooPlayer na Neon Pulse bila kuanzisha upya programu';
+  String get settingsAppearanceThemeSubtitle =>
+      'Badili kati ya BooPlayer na Neon Pulse bila kuanzisha upya programu';
 
   @override
   String get customThemeTitle => 'Mandhari Maalum';
 
   @override
-  String get customThemeSubtitle => 'Mandhari maalum hubadilisha vipengele vya kuonekana katika Moonfin nzima. Chagua mojawapo ya chaguo hizi ili kuendana na mtindo wako.';
+  String get customThemeSubtitle =>
+      'Mandhari maalum hubadilisha vipengele vya kuonekana katika Moonfin nzima. Chagua mojawapo ya chaguo hizi ili kuendana na mtindo wako.';
 
   @override
   String get keyboardStyle => 'Mtindo wa Kibodi';
 
   @override
-  String get keyboardStyleDescription => 'Asilia hutumia kibodi ya TV yako yenyewe. Ya Kawaida ni kibodi ya awali ya Moonfin. Kioo ni paneli yenye ukungu na vitufe vikubwa zaidi. Ya Chini hujaza sehemu ya chini ya skrini na huonyesha unachoandika juu ya vitufe.';
+  String get keyboardStyleDescription =>
+      'Asilia hutumia kibodi ya TV yako yenyewe. Ya Kawaida ni kibodi ya awali ya Moonfin. Kioo ni paneli yenye ukungu na vitufe vikubwa zaidi. Ya Chini hujaza sehemu ya chini ya skrini na huonyesha unachoandika juu ya vitufe.';
 
   @override
   String get keyboardStyleNative => 'Asilia';
@@ -770,34 +796,40 @@ class AppLocalizationsSw extends AppLocalizations {
   String get gamepadNavigation => 'Urambazaji kwa Kidhibiti';
 
   @override
-  String get gamepadNavigationDescription => 'Ruhusu kidhibiti cha michezo kilichounganishwa kusogeza uteuzi na kuchagua vipengee';
+  String get gamepadNavigationDescription =>
+      'Ruhusu kidhibiti cha michezo kilichounganishwa kusogeza uteuzi na kuchagua vipengee';
 
   @override
   String get themeMoonfin => 'Moonfin';
 
   @override
-  String get themeMoonfinSubtitle => 'Mwonekano wa sasa wa Moonfin nyote mmependa';
+  String get themeMoonfinSubtitle =>
+      'Mwonekano wa sasa wa Moonfin nyote mmependa';
 
   @override
   String get themeNeonPulse => 'Neon Pulse';
 
   @override
-  String get themeNeonPulseSubtitle => 'Mtindo wa Synthwave wenye mng\'ao wa magenta, maandishi ya samawati na utofautishaji thabiti wa chrome';
+  String get themeNeonPulseSubtitle =>
+      'Mtindo wa Synthwave wenye mng\'ao wa magenta, maandishi ya samawati na utofautishaji thabiti wa chrome';
 
   @override
   String get themeGlass => 'Glass';
 
   @override
-  String get themeGlassSubtitle => 'Mtindo wa glasi-tiririka wenye mandharinyuma ya rangi inayosogea, nyuso zenye ukungu, na rangi ya samawati ya Apple';
+  String get themeGlassSubtitle =>
+      'Mtindo wa glasi-tiririka wenye mandharinyuma ya rangi inayosogea, nyuso zenye ukungu, na rangi ya samawati ya Apple';
 
   @override
   String get theme8BitHero => '8-bit Hero';
 
   @override
-  String get theme8BitHeroSubtitle => 'Mtindo wa sanaa ya pikseli wa zamani wenye rangi nzito, mipaka ya vitalu, vivuli vikali, na fonti ya pikseli';
+  String get theme8BitHeroSubtitle =>
+      'Mtindo wa sanaa ya pikseli wa zamani wenye rangi nzito, mipaka ya vitalu, vivuli vikali, na fonti ya pikseli';
 
   @override
-  String get embyConnectSignInSubtitle => 'Ingia ukitumia akaunti yako ya Emby Connect';
+  String get embyConnectSignInSubtitle =>
+      'Ingia ukitumia akaunti yako ya Emby Connect';
 
   @override
   String get emailOrUsername => 'Barua pepe au Jina la mtumiaji';
@@ -809,25 +841,31 @@ class AppLocalizationsSw extends AppLocalizations {
   String get tryAgain => 'Jaribu Tena';
 
   @override
-  String get noLinkedServers => 'Hakuna seva zilizounganishwa kwenye akaunti hii ya Emby Connect';
+  String get noLinkedServers =>
+      'Hakuna seva zilizounganishwa kwenye akaunti hii ya Emby Connect';
 
   @override
-  String get invalidEmbyConnectCredentials => 'Kitambulisho batili cha Emby Connect';
+  String get invalidEmbyConnectCredentials =>
+      'Kitambulisho batili cha Emby Connect';
 
   @override
-  String get invalidEmbyConnectLogin => 'Emby batili Unganisha jina la mtumiaji au nenosiri';
+  String get invalidEmbyConnectLogin =>
+      'Emby batili Unganisha jina la mtumiaji au nenosiri';
 
   @override
-  String get embyConnectExchangeNotSupported => 'Seva haitumii ubadilishaji wa Emby Connect';
+  String get embyConnectExchangeNotSupported =>
+      'Seva haitumii ubadilishaji wa Emby Connect';
 
   @override
-  String get embyConnectNetworkError => 'Hitilafu ya mtandao wakati unawasiliana na Emby Connect au seva iliyochaguliwa';
+  String get embyConnectNetworkError =>
+      'Hitilafu ya mtandao wakati unawasiliana na Emby Connect au seva iliyochaguliwa';
 
   @override
   String get signInWithPlex => 'Ingia kwa Plex';
 
   @override
-  String get plexLinkInstructions => 'Fungua plex.tv/link kwenye kifaa chochote na uweke msimbo huu';
+  String get plexLinkInstructions =>
+      'Fungua plex.tv/link kwenye kifaa chochote na uweke msimbo huu';
 
   @override
   String get plexOpenLink => 'Fungua plex.tv/link';
@@ -842,7 +880,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get plexVerificationCode => 'Msimbo wa uthibitishaji';
 
   @override
-  String get plexNoServers => 'Hakuna seva za Plex zilizopatikana kwenye akaunti hii';
+  String get plexNoServers =>
+      'Hakuna seva za Plex zilizopatikana kwenye akaunti hii';
 
   @override
   String get loadingLinkedServers => 'Inapakia seva zilizounganishwa...';
@@ -851,10 +890,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get connectingToServerEllipsis => 'Inaunganisha kwenye seva...';
 
   @override
-  String get noReachableAddress => 'Hakuna anwani inayoweza kufikiwa iliyotolewa';
+  String get noReachableAddress =>
+      'Hakuna anwani inayoweza kufikiwa iliyotolewa';
 
   @override
-  String get invalidServerExchangeResponse => 'Jibu batili kutoka kwa sehemu ya mwisho ya ubadilishaji wa seva';
+  String get invalidServerExchangeResponse =>
+      'Jibu batili kutoka kwa sehemu ya mwisho ya ubadilishaji wa seva';
 
   @override
   String unableToConnectTo(String target) {
@@ -892,7 +933,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get gameOrientation => 'Mwelekeo wa mchezo';
 
   @override
-  String get gameOrientationSubtitle => 'Mwelekeo wa skrini wakati wa kucheza michezo';
+  String get gameOrientationSubtitle =>
+      'Mwelekeo wa skrini wakati wa kucheza michezo';
 
   @override
   String get landscape => 'Mlalo';
@@ -904,7 +946,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get gameEmulatorSettings => 'Mipangilio ya emulator';
 
   @override
-  String get gameNoCoreOptions => 'Kiini hiki hakina chaguo zinazoweza kurekebishwa.';
+  String get gameNoCoreOptions =>
+      'Kiini hiki hakina chaguo zinazoweza kurekebishwa.';
 
   @override
   String get gameHoldToOpenMenu => 'Shikilia ili kufungua menyu';
@@ -922,16 +965,20 @@ class AppLocalizationsSw extends AppLocalizations {
   String get gameSavingBeforeExit => 'Inahifadhi…';
 
   @override
-  String get gameSaveFailedStillPlaying => 'Imeshindwa kuhifadhi hali. Bado unacheza.';
+  String get gameSaveFailedStillPlaying =>
+      'Imeshindwa kuhifadhi hali. Bado unacheza.';
 
   @override
-  String get gamePlaybackUnsupported => 'Kucheza michezo hakutumiki kwenye kifaa hiki bado.';
+  String get gamePlaybackUnsupported =>
+      'Kucheza michezo hakutumiki kwenye kifaa hiki bado.';
 
   @override
-  String get noHomeRowsLoaded => 'Hakuna safu mlalo za mwanzo zilizoweza kupakiwa';
+  String get noHomeRowsLoaded =>
+      'Hakuna safu mlalo za mwanzo zilizoweza kupakiwa';
 
   @override
-  String get noHomeRowsHint => 'Jaribu kuonyesha upya au kupunguza sehemu za nyumbani zinazotumika.';
+  String get noHomeRowsHint =>
+      'Jaribu kuonyesha upya au kupunguza sehemu za nyumbani zinazotumika.';
 
   @override
   String get retryHomeRows => 'Jaribu tena Safu Mlalo za Nyumbani';
@@ -961,19 +1008,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String get genres => 'Aina';
 
   @override
-  String get collectionPlaceholder => 'Vipengee vya mkusanyiko vitaonekana hapa';
+  String get collectionPlaceholder =>
+      'Vipengee vya mkusanyiko vitaonekana hapa';
 
   @override
   String get browseByLetter => 'Vinjari kwa Barua';
 
   @override
-  String get alphabeticalBrowsePlaceholder => 'Kuvinjari kwa alfabeti kutaonekana hapa';
+  String get alphabeticalBrowsePlaceholder =>
+      'Kuvinjari kwa alfabeti kutaonekana hapa';
 
   @override
   String get suggestions => 'Mapendekezo';
 
   @override
-  String get suggestionsPlaceholder => 'Vipengee vilivyopendekezwa vitaonekana hapa';
+  String get suggestionsPlaceholder =>
+      'Vipengee vilivyopendekezwa vitaonekana hapa';
 
   @override
   String get failedToLoadLibraries => 'Imeshindwa kupakia maktaba';
@@ -1098,7 +1148,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get bookmarks => 'Alamisho';
 
   @override
-  String get noSavedBookmarks => 'Bado hakuna alamisho zilizohifadhiwa za kichwa hiki.';
+  String get noSavedBookmarks =>
+      'Bado hakuna alamisho zilizohifadhiwa za kichwa hiki.';
 
   @override
   String get openBook => 'Fungua Kitabu';
@@ -1191,25 +1242,32 @@ class AppLocalizationsSw extends AppLocalizations {
   String get pickUpAgain => 'Chukua Tena';
 
   @override
-  String get bookHighlightsDescription => 'Vitabu vyako vilivyo na vivutio, vipendwa au maendeleo ya usomaji.';
+  String get bookHighlightsDescription =>
+      'Vitabu vyako vilivyo na vivutio, vipendwa au maendeleo ya usomaji.';
 
   @override
-  String get handPickedFromLibrary => 'Imechaguliwa kwa mkono kutoka kwa maktaba yako.';
+  String get handPickedFromLibrary =>
+      'Imechaguliwa kwa mkono kutoka kwa maktaba yako.';
 
   @override
-  String get handPickedFromListeningQueue => 'Imechaguliwa kwa mkono kutoka kwenye foleni yako ya kusikiliza.';
+  String get handPickedFromListeningQueue =>
+      'Imechaguliwa kwa mkono kutoka kwenye foleni yako ya kusikiliza.';
 
   @override
-  String get booksWithHighlights => 'Vitabu vilivyo na vivutio, vipendwa au maendeleo ya usomaji.';
+  String get booksWithHighlights =>
+      'Vitabu vilivyo na vivutio, vipendwa au maendeleo ya usomaji.';
 
   @override
-  String get jumpBackNarration => 'Rudi kwenye simulizi bila kuwinda eneo lako.';
+  String get jumpBackNarration =>
+      'Rudi kwenye simulizi bila kuwinda eneo lako.';
 
   @override
-  String get unreadBooksReady => 'Vitabu ambavyo havijasomwa tayari kwa saa inayofuata ya utulivu.';
+  String get unreadBooksReady =>
+      'Vitabu ambavyo havijasomwa tayari kwa saa inayofuata ya utulivu.';
 
   @override
-  String get quickAccessFavorites => 'Ufikiaji wa haraka wa vitabu unavyoendelea kurejea.';
+  String get quickAccessFavorites =>
+      'Ufikiaji wa haraka wa vitabu unavyoendelea kurejea.';
 
   @override
   String get searchAudiobooks => 'Tafuta vitabu vya sauti';
@@ -1221,7 +1279,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get pickUpStory => 'Endelea hadithi pale ulipoishia';
 
   @override
-  String get savedPlacesChapters => 'Maeneo uliyohifadhi na sura ambazo hazijakamilika';
+  String get savedPlacesChapters =>
+      'Maeneo uliyohifadhi na sura ambazo hazijakamilika';
 
   @override
   String authorsCount(int count) {
@@ -1277,7 +1336,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get noBookmarkedItems => 'Bado hakuna vipengee vilivyoalamishwa';
 
   @override
-  String get nothingMatchesSection => 'Bado hakuna kinacholingana na sehemu hii. Jaribu kichupo kingine au urudi baada ya kusawazisha maktaba kukamilika.';
+  String get nothingMatchesSection =>
+      'Bado hakuna kinacholingana na sehemu hii. Jaribu kichupo kingine au urudi baada ya kusawazisha maktaba kukamilika.';
 
   @override
   String get audiobooks => 'Vitabu vya sauti';
@@ -1353,10 +1413,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get bookFormatComic => 'Komiki';
 
   @override
-  String get noBooksFound => 'Hakuna vitabu vilivyopatikana vya mwandishi huyu.';
+  String get noBooksFound =>
+      'Hakuna vitabu vilivyopatikana vya mwandishi huyu.';
 
   @override
-  String get noBooksFoundDescription => 'Maktaba hii bado haina vitabu, vitabu vya kusikiliza au katuni.';
+  String get noBooksFoundDescription =>
+      'Maktaba hii bado haina vitabu, vitabu vya kusikiliza au katuni.';
 
   @override
   String bookPercentRead(int percent) {
@@ -1387,7 +1449,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get overview => 'Muhtasari';
 
   @override
-  String get noLibrivoxDescription => 'Bado hakuna maelezo yaliyotolewa na LibriVox kwa jina hili.';
+  String get noLibrivoxDescription =>
+      'Bado hakuna maelezo yaliyotolewa na LibriVox kwa jina hili.';
 
   @override
   String get readers => 'Wasomaji';
@@ -1418,7 +1481,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get noOpenLibraryOverview => 'Bado hakuna muhtasari unaopatikana kutoka Open Library wa mada hii.';
+  String get noOpenLibraryOverview =>
+      'Bado hakuna muhtasari unaopatikana kutoka Open Library wa mada hii.';
 
   @override
   String get subjects => 'Masomo';
@@ -1528,10 +1592,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get noOverviewAvailable => 'Bado hakuna muhtasari wa mada hii.';
 
   @override
-  String get noBiographyAvailable => 'Hakuna wasifu unaopatikana kwa mwandishi huyu.';
+  String get noBiographyAvailable =>
+      'Hakuna wasifu unaopatikana kwa mwandishi huyu.';
 
   @override
-  String get unableToLoadAuthorDetails => 'Imeshindwa kupakia maelezo ya mwandishi kwa sasa.';
+  String get unableToLoadAuthorDetails =>
+      'Imeshindwa kupakia maelezo ya mwandishi kwa sasa.';
 
   @override
   String published(int year) {
@@ -1713,10 +1779,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get deletePlaylist => 'Futa Orodha ya Kucheza';
 
   @override
-  String get deletePlaylistMessage => 'Je, ungependa kufuta orodha hii ya kucheza kutoka kwa seva?';
+  String get deletePlaylistMessage =>
+      'Je, ungependa kufuta orodha hii ya kucheza kutoka kwa seva?';
 
   @override
-  String get deleteItemMessage => 'Ungependa kufuta kipengee hiki kutoka kwa seva?';
+  String get deleteItemMessage =>
+      'Ungependa kufuta kipengee hiki kutoka kwa seva?';
 
   @override
   String get failedToDeletePlaylist => 'Imeshindwa kufuta orodha ya kucheza';
@@ -1747,7 +1815,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get downloadedTracksDeleted => 'Nyimbo zilizopakuliwa zimefutwa';
 
   @override
-  String get downloadedTracksDeleteFailed => 'Baadhi ya nyimbo zilizopakuliwa hazikuweza kufutwa';
+  String get downloadedTracksDeleteFailed =>
+      'Baadhi ya nyimbo zilizopakuliwa hazikuweza kufutwa';
 
   @override
   String get noTracksLoaded => 'Hakuna nyimbo zilizopakiwa';
@@ -1771,7 +1840,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get itemDeleted => 'Kipengee kimefutwa';
 
   @override
-  String get noPlayableTrailerFound => 'Hakuna trela inayoweza kucheza iliyopatikana.';
+  String get noPlayableTrailerFound =>
+      'Hakuna trela inayoweza kucheza iliyopatikana.';
 
   @override
   String unsupportedBookFormat(String extension) {
@@ -1794,7 +1864,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get downloadSubtitlesLabel => 'Pakua manukuu...';
 
   @override
-  String get searchOpenSubtitlesPlugin => 'Tafuta kwa kutumia programu-jalizi ya OpenSubtitles';
+  String get searchOpenSubtitlesPlugin =>
+      'Tafuta kwa kutumia programu-jalizi ya OpenSubtitles';
 
   @override
   String get downloadSubtitles => 'Pakua Manukuu';
@@ -1817,7 +1888,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get subtitleDownloadedPending => 'Manukuu yamepakuliwa. Inaweza kuchukua muda kuonekana Jellyfin inapoonyesha upya kipengee.';
+  String get subtitleDownloadedPending =>
+      'Manukuu yamepakuliwa. Inaweza kuchukua muda kuonekana Jellyfin inapoonyesha upya kipengee.';
 
   @override
   String noRemoteSubtitlesFound(String language) {
@@ -1884,7 +1956,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get downloadScopeLoading => 'Inapakia vipengee...';
 
   @override
-  String get downloadScopeLoadFailed => 'Imeshindwa kupakia vipengee vya kupakua';
+  String get downloadScopeLoadFailed =>
+      'Imeshindwa kupakia vipengee vya kupakua';
 
   @override
   String downloadEstimateTotal(String size) {
@@ -2126,13 +2199,15 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get deleteSeasonFiles => 'vipindi vyote vilivyopakuliwa katika msimu huu';
+  String get deleteSeasonFiles =>
+      'vipindi vyote vilivyopakuliwa katika msimu huu';
 
   @override
   String get stillWatching => 'Bado Unatazama?';
 
   @override
-  String get unableToLoadTrailerStream => 'Imeshindwa kupakia mtiririko wa trela.';
+  String get unableToLoadTrailerStream =>
+      'Imeshindwa kupakia mtiririko wa trela.';
 
   @override
   String get trailerTimedOut => 'Muda wa trela umeisha wakati wa kupakia.';
@@ -2146,7 +2221,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get castingUnavailableOffline => 'Kutuma hakupatikani wakati wa kucheza nje ya mtandao.';
+  String get castingUnavailableOffline =>
+      'Kutuma hakupatikani wakati wa kucheza nje ya mtandao.';
 
   @override
   String castActionFailed(String label, String error) {
@@ -2184,7 +2260,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get playerQueue => 'Foleni ya kucheza';
 
   @override
-  String get playerPreviousQueueItem => 'Kipengee kilichotangulia kwenye foleni';
+  String get playerPreviousQueueItem =>
+      'Kipengee kilichotangulia kwenye foleni';
 
   @override
   String get playerNextQueueItem => 'Kipengee kinachofuata kwenye foleni';
@@ -2297,10 +2374,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get keyboardShortcutsTitle => 'Njia za mkato za kibodi';
 
   @override
-  String get keyboardShortcutsSubtitle => 'Vitufe vya programu, kicheza video na kisomaji';
+  String get keyboardShortcutsSubtitle =>
+      'Vitufe vya programu, kicheza video na kisomaji';
 
   @override
-  String get keyboardShortcutsPlayerHint => 'Bonyeza ? au F1 wakati video inacheza ili kuona orodha hii bila kuondoka kwenye kichezaji.';
+  String get keyboardShortcutsPlayerHint =>
+      'Bonyeza ? au F1 wakati video inacheza ili kuona orodha hii bila kuondoka kwenye kichezaji.';
 
   @override
   String get keyboardShortcutsSectionApp => 'Kila mahali';
@@ -2312,13 +2391,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get keyboardShortcutsSectionPlayer => 'Kicheza video';
 
   @override
-  String get keyboardShortcutsSectionPlayerScope => 'Wakati video imefunguliwa, inacheza au imesitishwa';
+  String get keyboardShortcutsSectionPlayerScope =>
+      'Wakati video imefunguliwa, inacheza au imesitishwa';
 
   @override
   String get keyboardShortcutsSectionReader => 'Kisomaji cha vitabu na katuni';
 
   @override
-  String get keyboardShortcutsSectionReaderScope => 'Wakati wa kusoma kitabu au katuni';
+  String get keyboardShortcutsSectionReaderScope =>
+      'Wakati wa kusoma kitabu au katuni';
 
   @override
   String get keyNameArrowKeys => 'Vitufe vya mishale';
@@ -2381,13 +2462,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get shortcutPlayPause => 'Cheza au sitisha';
 
   @override
-  String get shortcutShowControlsOrPlayPause => 'Onyesha vidhibiti, au cheza/sitisha kama vinaonekana';
+  String get shortcutShowControlsOrPlayPause =>
+      'Onyesha vidhibiti, au cheza/sitisha kama vinaonekana';
 
   @override
-  String get shortcutSeekBack => 'Peleka nyuma (shikilia kwa miruko mikubwa zaidi)';
+  String get shortcutSeekBack =>
+      'Peleka nyuma (shikilia kwa miruko mikubwa zaidi)';
 
   @override
-  String get shortcutSeekForward => 'Peleka mbele (shikilia kwa miruko mikubwa zaidi)';
+  String get shortcutSeekForward =>
+      'Peleka mbele (shikilia kwa miruko mikubwa zaidi)';
 
   @override
   String get shortcutVolumeUp => 'Ongeza sauti';
@@ -2417,7 +2501,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get shortcutRecropBlackBars => 'Kata upya kingo nyeusi';
 
   @override
-  String get shortcutLeaveFullscreenOrStop => 'Toka kwenye skrini nzima, au simamisha kama si skrini nzima';
+  String get shortcutLeaveFullscreenOrStop =>
+      'Toka kwenye skrini nzima, au simamisha kama si skrini nzima';
 
   @override
   String get shortcutHideControls => 'Ficha vidhibiti';
@@ -2432,7 +2517,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get shortcutPreviousItem => 'Kipengee kilichotangulia';
 
   @override
-  String get shortcutSkipSegment => 'Ruka utangulizi au majina ya mwisho chaguo linapotolewa';
+  String get shortcutSkipSegment =>
+      'Ruka utangulizi au majina ya mwisho chaguo linapotolewa';
 
   @override
   String get shortcutShowShortcuts => 'Onyesha orodha hii';
@@ -2498,7 +2584,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get videoRenderer => 'Kionyeshi cha Video';
 
   @override
-  String get videoRendererDescription => 'Dirisha asili hutoa mwendo laini zaidi na hutuma HDR kwenye skrini bila mabadiliko. Jaribu chaguo jingine ikiwa video haifanyi kazi vizuri.';
+  String get videoRendererDescription =>
+      'Dirisha asili hutoa mwendo laini zaidi na hutuma HDR kwenye skrini bila mabadiliko. Jaribu chaguo jingine ikiwa video haifanyi kazi vizuri.';
 
   @override
   String get videoRendererNativeWindow => 'Dirisha asili (linapendekezwa)';
@@ -2535,13 +2622,16 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get epubUnavailableOnPlatform => 'Utoaji wa EPUB ndani ya programu bado haupatikani kwenye mfumo huu.';
+  String get epubUnavailableOnPlatform =>
+      'Utoaji wa EPUB ndani ya programu bado haupatikani kwenye mfumo huu.';
 
   @override
-  String get bookReadingUnavailableTitle => 'Vitabu haviwezi kusomwa kwenye Apple TV';
+  String get bookReadingUnavailableTitle =>
+      'Vitabu haviwezi kusomwa kwenye Apple TV';
 
   @override
-  String get bookReadingUnavailableMessage => 'Kifungue kwenye BooPlayer katika simu, kompyuta kibao au kompyuta ili kukisoma. Vitabu vya sauti bado vinacheza hapa.';
+  String get bookReadingUnavailableMessage =>
+      'Kifungue kwenye BooPlayer katika simu, kompyuta kibao au kompyuta ili kukisoma. Vitabu vya sauti bado vinacheza hapa.';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -2549,10 +2639,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get embeddedRenderingUnavailable => 'Utoaji wa hati iliyopachikwa haupatikani kwenye jukwaa hili.';
+  String get embeddedRenderingUnavailable =>
+      'Utoaji wa hati iliyopachikwa haupatikani kwenye jukwaa hili.';
 
   @override
-  String get couldNotOpenExternalViewer => 'Haikuweza kufungua kitazamaji cha nje.';
+  String get couldNotOpenExternalViewer =>
+      'Haikuweza kufungua kitazamaji cha nje.';
 
   @override
   String failedToOpenInAppReader(String error) {
@@ -2570,10 +2662,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get noBookmarksYet => 'Bado hakuna alamisho.\nGusa aikoni ya alamisho unaposoma ili kuhifadhi nafasi yako.';
+  String get noBookmarksYet =>
+      'Bado hakuna alamisho.\nGusa aikoni ya alamisho unaposoma ili kuhifadhi nafasi yako.';
 
   @override
-  String get noTableOfContentsAvailable => 'Hakuna jedwali la yaliyomo linalopatikana';
+  String get noTableOfContentsAvailable =>
+      'Hakuna jedwali la yaliyomo linalopatikana';
 
   @override
   String pageLabel(int number) {
@@ -2661,7 +2755,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get invertColorsPdf => 'Geuza Rangi (PDF)';
 
   @override
-  String get preparingInAppReader => 'Inatayarisha kisomaji cha ndani ya programu...';
+  String get preparingInAppReader =>
+      'Inatayarisha kisomaji cha ndani ya programu...';
 
   @override
   String get pdfDataNotAvailable => 'Data ya PDF haipatikani.';
@@ -2675,7 +2770,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get reloadReaderPlatformHint => 'Tumia Kisomaji Upya baada ya kuhamia lengwa la jukwaa linalotumika (Android, iOS, macOS).';
+  String get reloadReaderPlatformHint =>
+      'Tumia Kisomaji Upya baada ya kuhamia lengwa la jukwaa linalotumika (Android, iOS, macOS).';
 
   @override
   String get openExternally => 'Fungua Nje';
@@ -2751,13 +2847,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get movie => 'Filamu';
 
   @override
-  String get removedFromFavoriteChannels => 'Imeondolewa kwenye vituo unavyopenda';
+  String get removedFromFavoriteChannels =>
+      'Imeondolewa kwenye vituo unavyopenda';
 
   @override
   String get addedToFavoriteChannels => 'Imeongezwa kwa vituo unavyopenda';
 
   @override
-  String get failedToUpdateFavoriteChannel => 'Imeshindwa kusasisha kituo unachokipenda';
+  String get failedToUpdateFavoriteChannel =>
+      'Imeshindwa kusasisha kituo unachokipenda';
 
   @override
   String get unfavoriteChannel => 'Chaneli Usiyoipenda';
@@ -2774,10 +2872,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get noUpcomingSeriesRecording => 'Rekodi ya mfululizo imepangwa, lakini mwongozo hauna vipindi vijavyo';
+  String get noUpcomingSeriesRecording =>
+      'Rekodi ya mfululizo imepangwa, lakini mwongozo hauna vipindi vijavyo';
 
   @override
-  String get seriesRecordingSkipsShowing => 'Rekodi ya mfululizo itaruka onyesho hili';
+  String get seriesRecordingSkipsShowing =>
+      'Rekodi ya mfululizo itaruka onyesho hili';
 
   @override
   String get seriesRecordingEpisodesQuestion => 'Ni vipindi vipi virekodiwe?';
@@ -2786,19 +2886,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get seriesRecordingAllEpisodes => 'Vipindi Vyote';
 
   @override
-  String get seriesRecordingAllEpisodesDescription => 'Kila onyesho, pamoja na marudio';
+  String get seriesRecordingAllEpisodesDescription =>
+      'Kila onyesho, pamoja na marudio';
 
   @override
-  String get seriesRecordingNotRecordedEpisodes => 'Vipindi Ambavyo Havijarekodiwa';
+  String get seriesRecordingNotRecordedEpisodes =>
+      'Vipindi Ambavyo Havijarekodiwa';
 
   @override
-  String get seriesRecordingNotRecordedEpisodesDescription => 'Huruka vipindi ambavyo tayari vimo kwenye maktaba yako na kurekodi kila kipindi mara moja';
+  String get seriesRecordingNotRecordedEpisodesDescription =>
+      'Huruka vipindi ambavyo tayari vimo kwenye maktaba yako na kurekodi kila kipindi mara moja';
 
   @override
   String get seriesRecordingNewEpisodesOnly => 'Vipindi Vipya Pekee';
 
   @override
-  String get seriesRecordingNewEpisodesOnlyDescription => 'Matangazo ya kwanza pekee, bila marudio';
+  String get seriesRecordingNewEpisodesOnlyDescription =>
+      'Matangazo ya kwanza pekee, bila marudio';
 
   @override
   String get seriesRecordingSettings => 'Mipangilio ya Mfululizo';
@@ -2807,7 +2911,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get seriesRecordingUpdated => 'Rekodi ya mfululizo imesasishwa';
 
   @override
-  String get failedToUpdateSeriesRecording => 'Imeshindwa kusasisha rekodi ya mfululizo';
+  String get failedToUpdateSeriesRecording =>
+      'Imeshindwa kusasisha rekodi ya mfululizo';
 
   @override
   String get recordCurrentEpisode => 'Rekodi Kipindi Hiki';
@@ -2840,7 +2945,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get seriesRecordingCancelled => 'Rekodi ya mfululizo imeghairiwa';
 
   @override
-  String get unableToCreateSeriesRecording => 'Imeshindwa kuunda rekodi ya mfululizo';
+  String get unableToCreateSeriesRecording =>
+      'Imeshindwa kuunda rekodi ya mfululizo';
 
   @override
   String get watch => 'Tazama';
@@ -2852,7 +2958,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get liveTvWatchFromStart => 'Tazama kuanzia mwanzo';
 
   @override
-  String get liveTvRecordingFromStartPrompt => 'Kipindi hiki kinarekodiwa, kwa hivyo unaweza kukitazama tangu mwanzo.';
+  String get liveTvRecordingFromStartPrompt =>
+      'Kipindi hiki kinarekodiwa, kwa hivyo unaweza kukitazama tangu mwanzo.';
 
   @override
   String get close => 'Funga';
@@ -2863,10 +2970,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get playbackStreamLost => 'Uchezaji umesimama na haukuweza kurejeshwa.';
+  String get playbackStreamLost =>
+      'Uchezaji umesimama na haukuweza kurejeshwa.';
 
   @override
-  String get playbackVideoUnsupported => 'Kifaa hiki hakiwezi kucheza umbizo la video hii. Jaribu kichezaji cha nje.';
+  String get playbackVideoUnsupported =>
+      'Kifaa hiki hakiwezi kucheza umbizo la video hii. Jaribu kichezaji cha nje.';
 
   @override
   String liveReconnecting(int attempt, int total) {
@@ -2923,7 +3032,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get failedToCancelRecording => 'Imeshindwa kughairi kurekodi';
 
   @override
-  String get failedToLoadSeriesRecordings => 'Imeshindwa kupakia rekodi za mfululizo';
+  String get failedToLoadSeriesRecordings =>
+      'Imeshindwa kupakia rekodi za mfululizo';
 
   @override
   String get noSeriesRecordings => 'Hakuna rekodi za mfululizo';
@@ -2932,7 +3042,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get cancelSeriesRecording => 'Ghairi Kurekodi Mfululizo';
 
   @override
-  String get cancelSeriesRecordingQuestion => 'Ungependa Kughairi Kurekodi Mfululizo?';
+  String get cancelSeriesRecordingQuestion =>
+      'Ungependa Kughairi Kurekodi Mfululizo?';
 
   @override
   String stopRecordingName(String name) {
@@ -2940,7 +3051,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get failedToCancelSeriesRecording => 'Imeshindwa kughairi kurekodi mfululizo';
+  String get failedToCancelSeriesRecording =>
+      'Imeshindwa kughairi kurekodi mfululizo';
 
   @override
   String get searchThisLibrary => 'Tafuta maktaba hii...';
@@ -3143,13 +3255,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get savedMediaNoDownloads => 'Hakuna kilichohifadhiwa bado';
 
   @override
-  String get savedMediaNoDownloadsDetail => 'Vipakuliwa utakavyoanza vitaonekana hapa na vitacheza bila mtandao.';
+  String get savedMediaNoDownloadsDetail =>
+      'Vipakuliwa utakavyoanza vitaonekana hapa na vitacheza bila mtandao.';
 
   @override
   String get savedMediaNoActiveDownloads => 'Hakuna kinachopakuliwa kwa sasa';
 
   @override
-  String get savedMediaNoResults => 'Hakuna vipakuliwa vinavyolingana na utafutaji huo';
+  String get savedMediaNoResults =>
+      'Hakuna vipakuliwa vinavyolingana na utafutaji huo';
 
   @override
   String get savedMediaPlayFromStart => 'Cheza kuanzia mwanzo';
@@ -3207,7 +3321,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get deleteAllDownloads => 'Futa Vipakuliwa Vyote';
 
   @override
-  String get deleteAllDownloadsWarning => 'Hii itaondoa faili zote za midia zilizopakuliwa na haiwezi kutenduliwa.';
+  String get deleteAllDownloadsWarning =>
+      'Hii itaondoa faili zote za midia zilizopakuliwa na haiwezi kutenduliwa.';
 
   @override
   String get deleteAll => 'Futa Zote';
@@ -3244,7 +3359,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get authentication => 'Uthibitishaji';
 
   @override
-  String get autoLoginServerManagement => 'Kuingia kiotomatiki, usimamizi wa seva';
+  String get autoLoginServerManagement =>
+      'Kuingia kiotomatiki, usimamizi wa seva';
 
   @override
   String get pinCode => 'Msimbo wa PIN';
@@ -3289,7 +3405,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get administration => 'Utawala';
 
   @override
-  String get serverSettingsUsersLibraries => 'Mipangilio ya seva, watumiaji, maktaba';
+  String get serverSettingsUsersLibraries =>
+      'Mipangilio ya seva, watumiaji, maktaba';
 
   @override
   String get customization => 'Kubinafsisha';
@@ -3304,7 +3421,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get pluginAndRequests => 'Programu-jalizi na maombi';
 
   @override
-  String get customizeAccountPlaybackInterface => 'Geuza kukufaa akaunti, uchezaji na tabia ya kiolesura';
+  String get customizeAccountPlaybackInterface =>
+      'Geuza kukufaa akaunti, uchezaji na tabia ya kiolesura';
 
   @override
   String optionsCount(int count) {
@@ -3327,7 +3445,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get showPosterLabels => 'Lebo za Mabango';
 
   @override
-  String get showPosterLabelsSubtitle => 'Onyesha lebo kwenye mabango, kama vile 4K au HDR.';
+  String get showPosterLabelsSubtitle =>
+      'Onyesha lebo kwenye mabango, kama vile 4K au HDR.';
 
   @override
   String get always => 'Daima';
@@ -3357,13 +3476,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get seriesThumbnails => 'Vijipicha vya mfululizo';
 
   @override
-  String get seriesThumbnailsDescription => 'Vipindi pekee: tumia mchoro wa mfululizo unaolingana na kila aina ya picha ya safu mlalo';
+  String get seriesThumbnailsDescription =>
+      'Vipindi pekee: tumia mchoro wa mfululizo unaolingana na kila aina ya picha ya safu mlalo';
 
   @override
   String get homeRowInfoOverlay => 'Uwekeleaji wa Taarifa za Safu ya Nyumbani';
 
   @override
-  String get showTitleMetadataOnHomeRows => 'Onyesha kichwa na metadata unapovinjari safu mlalo za mwanzo';
+  String get showTitleMetadataOnHomeRows =>
+      'Onyesha kichwa na metadata unapovinjari safu mlalo za mwanzo';
 
   @override
   String get clockDisplay => 'Onyesho la Saa';
@@ -3378,13 +3499,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get seasonalEffects => 'Athari za Msimu';
 
   @override
-  String get seasonalEffectsDescription => 'Athari za kuona na mapambo ya msimu';
+  String get seasonalEffectsDescription =>
+      'Athari za kuona na mapambo ya msimu';
 
   @override
   String get loadingAnimation => 'Uhuishaji wa Kupakia';
 
   @override
-  String get loadingAnimationDescription => 'Geuza kukufaa uhuishaji wa kupakia unaotumika kote katika BooPlayer';
+  String get loadingAnimationDescription =>
+      'Geuza kukufaa uhuishaji wa kupakia unaotumika kote katika BooPlayer';
 
   @override
   String get loadingAnimationConfiguration => 'Usanidi wa Uhuishaji wa Kupakia';
@@ -3519,16 +3642,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get seasonalFollower => 'Kifuata Chaguo';
 
   @override
-  String get seasonalFollowerDescription => 'Pambo la sikukuu, kama vile planchette ya Halloween, linafuata unachokichagua kwenye Mwanzo';
+  String get seasonalFollowerDescription =>
+      'Pambo la sikukuu, kama vile planchette ya Halloween, linafuata unachokichagua kwenye Mwanzo';
 
   @override
-  String get seasonalFollowerPointerDescription => 'Kipambo cha sikukuu, kama planchette ya Halloween, huchukua nafasi ya kielekezi cha kipanya kwenye Mwanzo';
+  String get seasonalFollowerPointerDescription =>
+      'Kipambo cha sikukuu, kama planchette ya Halloween, huchukua nafasi ya kielekezi cha kipanya kwenye Mwanzo';
 
   @override
   String get seasonalRow => 'Safu ya Msimu';
 
   @override
-  String get seasonalRowDescription => 'Onyesha safu ya filamu za sikukuu kutoka kwenye maktaba yako, pamoja na mapendekezo ya Seerr yanapopatikana.';
+  String get seasonalRowDescription =>
+      'Onyesha safu ya filamu za sikukuu kutoka kwenye maktaba yako, pamoja na mapendekezo ya Seerr yanapopatikana.';
 
   @override
   String get seasonalRowSubtitle => 'Ya Msimu';
@@ -3552,13 +3678,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get seasonalRowHolidays => 'Sikukuu';
 
   @override
-  String get seasonalRowHolidaysHint => 'Ondoa tiki kwenye sikukuu ili kuficha safu yake.';
+  String get seasonalRowHolidaysHint =>
+      'Ondoa tiki kwenye sikukuu ili kuficha safu yake.';
 
   @override
   String get seasonalRowAllYear => 'Onyesha Mwaka Mzima';
 
   @override
-  String get seasonalRowAllYearDescription => 'Onyesha pia safu ya sikukuu nje ya tarehe za sikukuu, sikukuu tofauti iliyotiwa tiki kila siku.';
+  String get seasonalRowAllYearDescription =>
+      'Onyesha pia safu ya sikukuu nje ya tarehe za sikukuu, sikukuu tofauti iliyotiwa tiki kila siku.';
 
   @override
   String get holidayNewYear => 'Mwaka Mpya';
@@ -3588,7 +3716,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get themeMusic => 'Muziki wa Mandhari';
 
   @override
-  String get playThemeMusicOnDetailPages => 'Cheza muziki wa mandhari kwenye kurasa za maelezo';
+  String get playThemeMusicOnDetailPages =>
+      'Cheza muziki wa mandhari kwenye kurasa za maelezo';
 
   @override
   String get themeMusicVolume => 'Sauti ya Muziki wa Mandhari';
@@ -3599,16 +3728,19 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get themeMusicOnHomeRows => 'Muziki wa Mandhari kwenye Safu Mlalo za Nyumbani';
+  String get themeMusicOnHomeRows =>
+      'Muziki wa Mandhari kwenye Safu Mlalo za Nyumbani';
 
   @override
-  String get playWhenBrowsingHomeScreen => 'Cheza unapovinjari skrini ya nyumbani';
+  String get playWhenBrowsingHomeScreen =>
+      'Cheza unapovinjari skrini ya nyumbani';
 
   @override
   String get loopThemeMusic => 'Rudia Muziki wa Mandhari';
 
   @override
-  String get loopThemeMusicSubtitle => 'Rudia wimbo badala ya kuucheza mara moja';
+  String get loopThemeMusicSubtitle =>
+      'Rudia wimbo badala ya kuucheza mara moja';
 
   @override
   String get detailsBackgroundBlur => 'Ukungu wa Mandharinyuma ya Maelezo';
@@ -3637,7 +3769,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsScrollWheelAction => 'Gurudumu la kusogeza la kipanya';
 
   @override
-  String get settingsScrollWheelActionDescription => 'Chagua kitendo cha kusogeza gurudumu la kipanya juu ya video wakati wa uchezaji.';
+  String get settingsScrollWheelActionDescription =>
+      'Chagua kitendo cha kusogeza gurudumu la kipanya juu ya video wakati wa uchezaji.';
 
   @override
   String get scrollWheelActionOff => 'Imezimwa';
@@ -3661,7 +3794,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get cropBlackBars => 'Kata Kingo Nyeusi';
 
   @override
-  String get settingsCropBlackBarsDescription => 'Tambua kingo nyeusi zilizowekwa kwenye video baada ya uchezaji kuanza, zikate, kisha jaza skrini. Kata upya kupitia kitufe cha kukuza kwenye kichezaji.';
+  String get settingsCropBlackBarsDescription =>
+      'Tambua kingo nyeusi zilizowekwa kwenye video baada ya uchezaji kuanza, zikate, kisha jaza skrini. Kata upya kupitia kitufe cha kukuza kwenye kichezaji.';
 
   @override
   String get cropBlackBarsRecropInterval => 'Muda wa Kukata Upya';
@@ -3673,7 +3807,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get cropBlackBarsEverySecond => 'Kila sekunde';
 
   @override
-  String get settingsCropBlackBarsIntervalDescription => 'Fuata mabadiliko ya uwiano wa picha wakati wa uchezaji.';
+  String get settingsCropBlackBarsIntervalDescription =>
+      'Fuata mabadiliko ya uwiano wa picha wakati wa uchezaji.';
 
   @override
   String get playerRecroppingBlackBars => 'Inakata upya kingo nyeusi';
@@ -3685,7 +3820,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get playerNoBlackBarsFound => 'Hakuna kingo nyeusi zilizopatikana';
 
   @override
-  String get playerBlackBarsNotDetected => 'Imeshindwa kutambua kingo nyeusi. Jaribu tena kwenye sehemu yenye mwanga zaidi';
+  String get playerBlackBarsNotDetected =>
+      'Imeshindwa kutambua kingo nyeusi. Jaribu tena kwenye sehemu yenye mwanga zaidi';
 
   @override
   String get stretch => 'Nyosha';
@@ -3712,7 +3848,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get trickPlay => 'Mchezo wa hila';
 
   @override
-  String get showPreviewThumbnailsWhenSeeking => 'Onyesha vijipicha vya kukagua unapotafuta';
+  String get showPreviewThumbnailsWhenSeeking =>
+      'Onyesha vijipicha vya kukagua unapotafuta';
 
   @override
   String get trickplayDisplayStyleSingle => 'Picha Ndogo Moja';
@@ -3724,7 +3861,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get trickplayModeFull => 'Skrini Nzima';
 
   @override
-  String get trickplaySettingsPreviewHint => 'Buruta kitelezi ili kuona onyesho la awali la kusogeza';
+  String get trickplaySettingsPreviewHint =>
+      'Buruta kitelezi ili kuona onyesho la awali la kusogeza';
 
   @override
   String get trickplayPreviewScale => 'Ukubwa wa Onyesho la Awali';
@@ -3736,49 +3874,57 @@ class AppLocalizationsSw extends AppLocalizations {
   String get trickplayFollowScrubPosition => 'Fuata Sehemu ya Kusogeza';
 
   @override
-  String get trickplayFollowScrubPositionSubtitle => 'Onyesho la awali linateleza kwenye upau wa muda unaposogeza, badala ya kubaki katikati';
+  String get trickplayFollowScrubPositionSubtitle =>
+      'Onyesho la awali linateleza kwenye upau wa muda unaposogeza, badala ya kubaki katikati';
 
   @override
   String get trickplayPauseWhileScrubbing => 'Sitisha Wakati wa Kusogeza';
 
   @override
-  String get trickplayPauseWhileScrubbingSubtitle => 'Uchezaji husitishwa unaposogeza na kuendelea unapobonyeza cheza. Zima chaguo hili ili uendelee kucheza na kuruka moja kwa moja hadi sehemu mpya';
+  String get trickplayPauseWhileScrubbingSubtitle =>
+      'Uchezaji husitishwa unaposogeza na kuendelea unapobonyeza cheza. Zima chaguo hili ili uendelee kucheza na kuruka moja kwa moja hadi sehemu mpya';
 
   @override
   String get showDescriptionOnPause => 'Onyesha Maelezo kuhusu Kusitisha';
 
   @override
-  String get dimVideoShowOverview => 'Fifisha video na uonyeshe maandishi ya muhtasari huku umesitishwa';
+  String get dimVideoShowOverview =>
+      'Fifisha video na uonyeshe maandishi ya muhtasari huku umesitishwa';
 
   @override
   String get showChapterMarkers => 'Alama za Sura';
 
   @override
-  String get showChapterMarkersDescription => 'Weka alama mahali kila sura inapoanza kwenye upau wa kusogeza';
+  String get showChapterMarkersDescription =>
+      'Weka alama mahali kila sura inapoanza kwenye upau wa kusogeza';
 
   @override
   String get osdLockButton => 'Kitufe cha Kufunga OSD';
 
   @override
-  String get osdLockButtonDescription => 'Onyesha kitufe cha kufunga kinachozuia ingizo la mguso hadi kibonyezwe kwa muda mrefu';
+  String get osdLockButtonDescription =>
+      'Onyesha kitufe cha kufunga kinachozuia ingizo la mguso hadi kibonyezwe kwa muda mrefu';
 
   @override
   String get playerSwipeGestures => 'Kutelezesha kwa Sauti na Mwangaza';
 
   @override
-  String get playerSwipeGesturesDescription => 'Telezesha juu au chini kwenye kichezaji ili kubadilisha mwangaza upande wa kushoto na sauti upande wa kulia';
+  String get playerSwipeGesturesDescription =>
+      'Telezesha juu au chini kwenye kichezaji ili kubadilisha mwangaza upande wa kushoto na sauti upande wa kulia';
 
   @override
   String get playerSwipeSeek => 'Telezesha ili Kusogeza';
 
   @override
-  String get playerSwipeSeekDescription => 'Telezesha kushoto au kulia kwenye kichezaji ili kurudi nyuma au kwenda mbele vidhibiti vikiwa vimefichwa';
+  String get playerSwipeSeekDescription =>
+      'Telezesha kushoto au kulia kwenye kichezaji ili kurudi nyuma au kwenda mbele vidhibiti vikiwa vimefichwa';
 
   @override
   String get invertGestureIndicators => 'Geuza Viashiria vya Ishara';
 
   @override
-  String get invertGestureIndicatorsDescription => 'Weka viashiria vya mwangaza na sauti upande uleule au upande wa pili wa skrini kutoka upande ulipotelezesha';
+  String get invertGestureIndicatorsDescription =>
+      'Weka viashiria vya mwangaza na sauti upande uleule au upande wa pili wa skrini kutoka upande ulipotelezesha';
 
   @override
   String get gestureIndicatorSame => 'Upande Uleule';
@@ -3790,31 +3936,38 @@ class AppLocalizationsSw extends AppLocalizations {
   String get osdButtons => 'Vitufe vya Kichezaji';
 
   @override
-  String get osdButtonsDescription => 'Chagua vitufe vinavyoonyeshwa kwenye kichezaji';
+  String get osdButtonsDescription =>
+      'Chagua vitufe vinavyoonyeshwa kwenye kichezaji';
 
   @override
-  String get osdButtonsSectionDescription => 'Vidhibiti vya uchezaji huonyeshwa kila wakati. Kila kitu kilicho hapa chini ni chaguo lako, na kila aina ya kifaa huhifadhi orodha yake.';
+  String get osdButtonsSectionDescription =>
+      'Vidhibiti vya uchezaji huonyeshwa kila wakati. Kila kitu kilicho hapa chini ni chaguo lako, na kila aina ya kifaa huhifadhi orodha yake.';
 
   @override
   String get detailButtons => 'Vitufe vya Vitendo';
 
   @override
-  String get detailButtonsDescription => 'Chagua vitufe vinavyoonyeshwa kwenye skrini ya maelezo';
+  String get detailButtonsDescription =>
+      'Chagua vitufe vinavyoonyeshwa kwenye skrini ya maelezo';
 
   @override
-  String get detailButtonsSectionDescription => 'Kitufe cha Cheza huwa cha kwanza kila wakati na vitufe vilivyofungwa huonyeshwa kila wakati. Kila kitu kingine ni chaguo lako, na kila aina ya kifaa huhifadhi orodha yake.';
+  String get detailButtonsSectionDescription =>
+      'Kitufe cha Cheza huwa cha kwanza kila wakati na vitufe vilivyofungwa huonyeshwa kila wakati. Kila kitu kingine ni chaguo lako, na kila aina ya kifaa huhifadhi orodha yake.';
 
   @override
   String get actionButtonsOnScreen => 'Vitufe vya Vitendo kwenye Skrini';
 
   @override
-  String get actionButtonsOnScreenDescription => 'Geuza kukufaa ni vitufe vingapi vya vitendo vinavyoonekana kabla ya kuwekwa kwenye menyu ya Vitendo Zaidi.';
+  String get actionButtonsOnScreenDescription =>
+      'Geuza kukufaa ni vitufe vingapi vya vitendo vinavyoonekana kabla ya kuwekwa kwenye menyu ya Vitendo Zaidi.';
 
   @override
-  String get actionButtonsOnScreenCappedDescription => 'Stage huonyesha vitufe visivyozidi 5, Quick Look 6, na Frost 5 au 6 kulingana na skrini. Vingine viko chini ya Zaidi.';
+  String get actionButtonsOnScreenCappedDescription =>
+      'Stage huonyesha vitufe visivyozidi 5, Quick Look 6, na Frost 5 au 6 kulingana na skrini. Vingine viko chini ya Zaidi.';
 
   @override
-  String get actionButtonsOnScreenAuto => 'Otomatiki (Chaguo-msingi la Mandhari)';
+  String get actionButtonsOnScreenAuto =>
+      'Otomatiki (Chaguo-msingi la Mandhari)';
 
   @override
   String get actionButtonsOnScreenPlayOnly => '1 (Cheza pekee)';
@@ -3826,10 +3979,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get detailMetadata => 'Safu ya Metadata';
 
   @override
-  String get detailMetadataDescription => 'Chagua na upange upya taarifa za maudhui zinazoonyeshwa kwenye skrini ya maelezo';
+  String get detailMetadataDescription =>
+      'Chagua na upange upya taarifa za maudhui zinazoonyeshwa kwenye skrini ya maelezo';
 
   @override
-  String get detailMetadataSectionDescription => 'Washa au zima vipengee vya metadata, na upange mpangilio wake kwenye skrini ya maelezo. Kila aina ya kifaa huhifadhi orodha yake.';
+  String get detailMetadataSectionDescription =>
+      'Washa au zima vipengee vya metadata, na upange mpangilio wake kwenye skrini ya maelezo. Kila aina ya kifaa huhifadhi orodha yake.';
 
   @override
   String get detailMetadataYear => 'Mwaka wa Kutolewa';
@@ -3844,7 +3999,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get detailMetadataStatus => 'Hali ya Mfululizo';
 
   @override
-  String get detailMetadataStatusSubtitle => 'Huonyesha kama mfululizo unaendelea, umemalizika, au unarejea';
+  String get detailMetadataStatusSubtitle =>
+      'Huonyesha kama mfululizo unaendelea, umemalizika, au unarejea';
 
   @override
   String get detailMetadataGenres => 'Aina';
@@ -3853,22 +4009,26 @@ class AppLocalizationsSw extends AppLocalizations {
   String get detailMetadataSeerrAvailability => 'Upatikanaji wa Seerr';
 
   @override
-  String get detailMetadataSeerrAvailabilitySubtitle => 'Huonyesha hali ya ombi na upatikanaji wa maudhui kutoka Seerr';
+  String get detailMetadataSeerrAvailabilitySubtitle =>
+      'Huonyesha hali ya ombi na upatikanaji wa maudhui kutoka Seerr';
 
   @override
   String get detailMetadataUpcomingEpisodeDate => 'Vipindi Vijavyo';
 
   @override
-  String get detailMetadataUpcomingEpisodeDateSubtitle => 'Hutumia Sonarr na TMDB kuonyesha tarehe za matoleo yajayo';
+  String get detailMetadataUpcomingEpisodeDateSubtitle =>
+      'Hutumia Sonarr na TMDB kuonyesha tarehe za matoleo yajayo';
 
   @override
   String get detailSections => 'Sehemu';
 
   @override
-  String get detailSectionsDescription => 'Chagua sehemu za skrini ya Maelezo za kuonyesha';
+  String get detailSectionsDescription =>
+      'Chagua sehemu za skrini ya Maelezo za kuonyesha';
 
   @override
-  String get detailSectionsScreenDescription => 'Sehemu zinazoweza kuonyeshwa na mtindo wa sasa wa skrini ya Maelezo pekee ndizo zilizoorodheshwa. Kuficha moja huificha katika kila mtindo ulio nayo.';
+  String get detailSectionsScreenDescription =>
+      'Sehemu zinazoweza kuonyeshwa na mtindo wa sasa wa skrini ya Maelezo pekee ndizo zilizoorodheshwa. Kuficha moja huificha katika kila mtindo ulio nayo.';
 
   @override
   String get detailSectionGroupHeader => 'Kichwa';
@@ -3889,7 +4049,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get detailSectionLogo => 'Nembo';
 
   @override
-  String get detailSectionLogoSubtitle => 'Huonyesha kichwa kama maandishi ikiwa imezimwa';
+  String get detailSectionLogoSubtitle =>
+      'Huonyesha kichwa kama maandishi ikiwa imezimwa';
 
   @override
   String get detailSectionTagline => 'Mstari wa tagi';
@@ -3931,7 +4092,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get detailSectionMoreLikeThis => 'Zaidi Kama Hii';
 
   @override
-  String get detailSectionMoreLikeThisSubtitle => 'Pia albamu na wasanii wanaofanana';
+  String get detailSectionMoreLikeThisSubtitle =>
+      'Pia albamu na wasanii wanaofanana';
 
   @override
   String get detailSectionMoreEpisodes => 'Vipindi zaidi';
@@ -3943,7 +4105,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get detailSectionMediaInfo => 'Taarifa za maudhui';
 
   @override
-  String get detailSectionMediaInfoSubtitle => 'Faili, mitiririko na ukaguzi wa Uchezaji wa Moja kwa Moja';
+  String get detailSectionMediaInfoSubtitle =>
+      'Faili, mitiririko na ukaguzi wa Uchezaji wa Moja kwa Moja';
 
   @override
   String get detailSectionSeerrGenresTags => 'Aina na lebo';
@@ -3985,10 +4148,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get detailSectionPersonLinks => 'Viungo';
 
   @override
-  String get detailSectionPersonLinksSubtitle => 'IMDb, TMDB na mitandao ya kijamii';
+  String get detailSectionPersonLinksSubtitle =>
+      'IMDb, TMDB na mitandao ya kijamii';
 
   @override
-  String get detailSectionMinimalistFallbackSubtitle => 'Huonyeshwa kwenye kurasa ambazo Minimalist huziachia Spotlight';
+  String get detailSectionMinimalistFallbackSubtitle =>
+      'Huonyeshwa kwenye kurasa ambazo Minimalist huziachia Spotlight';
 
   @override
   String get detailSectionGuestAppearances => 'Ushiriki kama mgeni';
@@ -4059,31 +4224,38 @@ class AppLocalizationsSw extends AppLocalizations {
   String get upcomingCalendars => 'Kalenda Zijazo';
 
   @override
-  String get upcomingCalendarsDescription => 'Chagua kinachoonyeshwa na safu za Radarr na Sonarr.';
+  String get upcomingCalendarsDescription =>
+      'Chagua kinachoonyeshwa na safu za Radarr na Sonarr.';
 
   @override
   String get radarrCalendarShowCinema => 'Onyesha Matoleo Yajayo ya Sinema';
 
   @override
-  String get radarrCalendarShowDigital => 'Onyesha Matoleo Yajayo ya Kidijitali';
+  String get radarrCalendarShowDigital =>
+      'Onyesha Matoleo Yajayo ya Kidijitali';
 
   @override
-  String get radarrCalendarShowPhysical => 'Onyesha Matoleo Yajayo ya Nakala Halisi';
+  String get radarrCalendarShowPhysical =>
+      'Onyesha Matoleo Yajayo ya Nakala Halisi';
 
   @override
-  String get calendarShowReleaseDate => 'Onyesha Tarehe ya Kutolewa kwenye Skrini ya Mwanzo';
+  String get calendarShowReleaseDate =>
+      'Onyesha Tarehe ya Kutolewa kwenye Skrini ya Mwanzo';
 
   @override
-  String get radarrCalendarHideDownloaded => 'Ficha Filamu Zilizopo Tayari kwenye Seva';
+  String get radarrCalendarHideDownloaded =>
+      'Ficha Filamu Zilizopo Tayari kwenye Seva';
 
   @override
   String get sonarrCalendarShowEpisodeInfo => 'Onyesha Maelezo ya Kipindi';
 
   @override
-  String get sonarrCalendarHideDownloaded => 'Ficha Vipindi Vilivyopo Tayari kwenye Seva';
+  String get sonarrCalendarHideDownloaded =>
+      'Ficha Vipindi Vilivyopo Tayari kwenye Seva';
 
   @override
-  String get mergeRadarrSonarrCalendars => 'Unganisha Kalenda za Sonarr na Radarr';
+  String get mergeRadarrSonarrCalendars =>
+      'Unganisha Kalenda za Sonarr na Radarr';
 
   @override
   String get moveUp => 'Sogeza Juu';
@@ -4092,10 +4264,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get moveDown => 'Sogeza Chini';
 
   @override
-  String get buttonOrderHint => 'Tumia mishale kubadilisha mpangilio. Kwenye rimoti, kushoto na kulia husogeza kitufe kilichoangaziwa. Kukizima hukishusha chini ya vingine.';
+  String get buttonOrderHint =>
+      'Tumia mishale kubadilisha mpangilio. Kwenye rimoti, kushoto na kulia husogeza kitufe kilichoangaziwa. Kukizima hukishusha chini ya vingine.';
 
   @override
-  String get buttonShownInSyncPlayGroup => 'Huonekana tu ukiwa kwenye kikundi cha kutazama pamoja';
+  String get buttonShownInSyncPlayGroup =>
+      'Huonekana tu ukiwa kwenye kikundi cha kutazama pamoja';
 
   @override
   String get orientationLock => 'Funga Mwelekeo';
@@ -4116,16 +4290,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get fallbackAudioLanguage => 'Lugha Mbadala ya Sauti';
 
   @override
-  String get preferDefaultAudioTrack => 'Pendelea Mkondo Chaguo-msingi wa Sauti';
+  String get preferDefaultAudioTrack =>
+      'Pendelea Mkondo Chaguo-msingi wa Sauti';
 
   @override
-  String get preferFileDefaultAudioTrackDescription => 'Chagua mkondo ambao faili limeuweka kama chaguo-msingi kabla ya kuoanisha lugha.';
+  String get preferFileDefaultAudioTrackDescription =>
+      'Chagua mkondo ambao faili limeuweka kama chaguo-msingi kabla ya kuoanisha lugha.';
 
   @override
   String get preferAudioDescription => 'Pendelea Mikondo ya Maelezo ya Sauti';
 
   @override
-  String get preferAudioDescriptionDescription => 'Pendelea mikondo ya maelezo ya sauti kuliko mikondo ya kawaida.';
+  String get preferAudioDescriptionDescription =>
+      'Pendelea mikondo ya maelezo ya sauti kuliko mikondo ya kawaida.';
 
   @override
   String get autoServerDefault => 'Otomatiki (Chaguomsingi ya Seva)';
@@ -4194,22 +4371,26 @@ class AppLocalizationsSw extends AppLocalizations {
   String get trueHdSupport => 'Msaada wa TrueHD';
 
   @override
-  String get enableDtsPassthrough => 'Sauti ya Bitstream DTS kwa AVR pekee; inahitaji usaidizi wa mpokeaji na wimbo wa chanzo wa DTS';
+  String get enableDtsPassthrough =>
+      'Sauti ya Bitstream DTS kwa AVR pekee; inahitaji usaidizi wa mpokeaji na wimbo wa chanzo wa DTS';
 
   @override
   String get settingsAudioFallbackCodec => 'Kodeki Mbadala ya Sauti';
 
   @override
-  String get settingsAudioFallbackCodecDescription => 'Chagua muundo lengwa wa kubadilisha msimbo wa sauti ya chaneli nyingi wakati mkondo asili hauwezi kuchezwa moja kwa moja au kupitishwa.';
+  String get settingsAudioFallbackCodecDescription =>
+      'Chagua muundo lengwa wa kubadilisha msimbo wa sauti ya chaneli nyingi wakati mkondo asili hauwezi kuchezwa moja kwa moja au kupitishwa.';
 
   @override
   String get transcodeAudioCodecs => 'Kodeki za Sauti za Kugeuza Umbizo';
 
   @override
-  String get transcodeAudioCodecsDescription => 'Seva inageuza sauti katika miundo hii badala ya kuituma jinsi ilivyo.';
+  String get transcodeAudioCodecsDescription =>
+      'Seva inageuza sauti katika miundo hii badala ya kuituma jinsi ilivyo.';
 
   @override
-  String get settingsAudioFallbackCodecAuto => 'Tambua Kiotomatiki\n(Inapendekezwa)';
+  String get settingsAudioFallbackCodecAuto =>
+      'Tambua Kiotomatiki\n(Inapendekezwa)';
 
   @override
   String get settingsAudioFallbackCodecAac => 'AAC\n(Chaguo-msingi)';
@@ -4233,10 +4414,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsMaxAudioChannels => 'Chaneli za Juu za Sauti';
 
   @override
-  String get settingsMaxAudioChannelsDescription => 'Sanidi idadi ya juu ya chaneli za mfumo wako wa sauti. Mikondo ya chaneli nyingi inayozidi kikomo hiki itapunguzwa au kubadilishwa msimbo.';
+  String get settingsMaxAudioChannelsDescription =>
+      'Sanidi idadi ya juu ya chaneli za mfumo wako wa sauti. Mikondo ya chaneli nyingi inayozidi kikomo hiki itapunguzwa au kubadilishwa msimbo.';
 
   @override
-  String get settingsMaxAudioChannelsAuto => 'Tambua Kiotomatiki\n(Chaguo-msingi la Maunzi)';
+  String get settingsMaxAudioChannelsAuto =>
+      'Tambua Kiotomatiki\n(Chaguo-msingi la Maunzi)';
 
   @override
   String get settingsMaxAudioChannelsMono => '1.0 Mono';
@@ -4269,7 +4452,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsAudioCodecPassthrough => 'Passthrough ya Kodeki';
 
   @override
-  String get settingsAudioCodecPassthroughDescription => 'Washa miundo ambayo AVR au kifaa chako cha HDMI kinaunga mkono pekee.';
+  String get settingsAudioCodecPassthroughDescription =>
+      'Washa miundo ambayo AVR au kifaa chako cha HDMI kinaunga mkono pekee.';
 
   @override
   String get settingsAudioEac3Passthrough => 'EAC3 Passthrough';
@@ -4284,88 +4468,113 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsAudioPassthroughMode => 'Passthrough';
 
   @override
-  String get settingsAudioPassthroughModeDescription => 'Jinsi sauti ya kuzingira iliyobanwa inavyofika kwenye TV au kipokea sauti chako.';
+  String get settingsAudioPassthroughModeDescription =>
+      'Jinsi sauti ya kuzingira iliyobanwa inavyofika kwenye TV au kipokea sauti chako.';
 
   @override
-  String get settingsAudioDelayDecoded => 'Ucheleweshaji wa Sauti (Iliyosimbuliwa)';
+  String get settingsAudioDelayDecoded =>
+      'Ucheleweshaji wa Sauti (Iliyosimbuliwa)';
 
   @override
-  String get settingsAudioDelayDecodedDescription => 'Hutumika kwa kila video kifaa hiki kinaposimbua sauti. Thamani hasi hucheza sauti mapema zaidi.';
+  String get settingsAudioDelayDecodedDescription =>
+      'Hutumika kwa kila video kifaa hiki kinaposimbua sauti. Thamani hasi hucheza sauti mapema zaidi.';
 
   @override
-  String get settingsAudioDelayPassthrough => 'Ucheleweshaji wa Sauti (Upitishaji wa Sauti)';
+  String get settingsAudioDelayPassthrough =>
+      'Ucheleweshaji wa Sauti (Upitishaji wa Sauti)';
 
   @override
-  String get settingsAudioDelayPassthroughDescription => 'Hutumika kwa kila video sauti inapopitishwa kwenye TV au kipokezi chako. Thamani hasi hucheza sauti mapema zaidi.';
+  String get settingsAudioDelayPassthroughDescription =>
+      'Hutumika kwa kila video sauti inapopitishwa kwenye TV au kipokezi chako. Thamani hasi hucheza sauti mapema zaidi.';
 
   @override
-  String get settingsAudioPassthroughModeDisabled => 'Imezimwa (simbua kila wakati kwenye kifaa hiki)';
+  String get settingsAudioPassthroughModeDisabled =>
+      'Imezimwa (simbua kila wakati kwenye kifaa hiki)';
 
   @override
-  String get settingsAudioPassthroughModeAuto => 'Otomatiki (lingana na uwezo wa kifaa uliotambuliwa)';
+  String get settingsAudioPassthroughModeAuto =>
+      'Otomatiki (lingana na uwezo wa kifaa uliotambuliwa)';
 
   @override
-  String get settingsAudioPassthroughModeManual => 'Kwa Mkono (chagua maumbizo hapa chini)';
+  String get settingsAudioPassthroughModeManual =>
+      'Kwa Mkono (chagua maumbizo hapa chini)';
 
   @override
-  String get settingsAudioPassthroughSystemNote => 'Kifaa chako cha Apple huamua chenyewe ni sauti ipi inafika kwenye kipokezi chako bila mabadiliko. DTS na TrueHD husimbuliwa kwanza kwenye kifaa kila wakati.';
+  String get settingsAudioPassthroughSystemNote =>
+      'Kifaa chako cha Apple huamua chenyewe ni sauti ipi inafika kwenye kipokezi chako bila mabadiliko. DTS na TrueHD husimbuliwa kwanza kwenye kifaa kila wakati.';
 
   @override
   String get settingsAudioPassthroughOutput => 'Toleo la Upitishaji wa Sauti';
 
   @override
-  String get settingsAudioPassthroughOutputDescription => 'Kinachofunga mikondo ya biti kwa muunganisho wa HDMI. Jaribu kifungaji cha programu ikiwa upitishaji wa sauti hauna sauti au unasuasua kwenye kifaa hiki.';
+  String get settingsAudioPassthroughOutputDescription =>
+      'Kinachofunga mikondo ya biti kwa muunganisho wa HDMI. Jaribu kifungaji cha programu ikiwa upitishaji wa sauti hauna sauti au unasuasua kwenye kifaa hiki.';
 
   @override
-  String get settingsAudioPassthroughOutputPlatform => 'Otomatiki, kifungaji cha mfumo (AudioTrack RAW)';
+  String get settingsAudioPassthroughOutputPlatform =>
+      'Otomatiki, kifungaji cha mfumo (AudioTrack RAW)';
 
   @override
-  String get settingsAudioPassthroughOutputIec => 'Kifungaji cha programu (AudioTrack IEC)';
+  String get settingsAudioPassthroughOutputIec =>
+      'Kifungaji cha programu (AudioTrack IEC)';
 
   @override
   String get settingsAudioPassthroughOutputIecLabel => 'Programu (IEC)';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHd => 'Kifungaji cha programu kwa TrueHD pekee';
+  String get settingsAudioPassthroughOutputIecTrueHd =>
+      'Kifungaji cha programu kwa TrueHD pekee';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdLabel => 'Programu (TrueHD pekee)';
+  String get settingsAudioPassthroughOutputIecTrueHdLabel =>
+      'Programu (TrueHD pekee)';
 
   @override
-  String get settingsAudioPassthroughOutputPlatformHint => 'Hufanya kazi na TV na vipokezi vingi. Anza hapa.';
+  String get settingsAudioPassthroughOutputPlatformHint =>
+      'Hufanya kazi na TV na vipokezi vingi. Anza hapa.';
 
   @override
-  String get settingsAudioPassthroughOutputIecHint => 'Jaribu chaguo hili ikiwa upitishaji wa sauti hauna sauti au unasuasua kwa Otomatiki.';
+  String get settingsAudioPassthroughOutputIecHint =>
+      'Jaribu chaguo hili ikiwa upitishaji wa sauti hauna sauti au unasuasua kwa Otomatiki.';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdHint => 'Jaribu chaguo hili ikiwa TrueHD inacheza bila Atmos kwa Otomatiki, lakini miundo mingine haianzi kwa kifungaji cha programu.';
+  String get settingsAudioPassthroughOutputIecTrueHdHint =>
+      'Jaribu chaguo hili ikiwa TrueHD inacheza bila Atmos kwa Otomatiki, lakini miundo mingine haianzi kwa kifungaji cha programu.';
 
   @override
-  String get settingsAudioPassthroughFallback => 'Simbua Upitishaji wa Sauti Kimya';
+  String get settingsAudioPassthroughFallback =>
+      'Simbua Upitishaji wa Sauti Kimya';
 
   @override
-  String get settingsAudioPassthroughFallbackDescription => 'Ikiwa toleo haliwezi kucheza mkondo wa upitishaji wa sauti na likabaki kimya, usimbue kwenye kifaa hiki badala yake.';
+  String get settingsAudioPassthroughFallbackDescription =>
+      'Ikiwa toleo haliwezi kucheza mkondo wa upitishaji wa sauti na likabaki kimya, usimbue kwenye kifaa hiki badala yake.';
 
   @override
-  String get settingsDownmixToStereoDescription => 'Changanya sauti yote iliyosimbuliwa iwe mikondo miwili.';
+  String get settingsDownmixToStereoDescription =>
+      'Changanya sauti yote iliyosimbuliwa iwe mikondo miwili.';
 
   @override
-  String get settingsAudioEac3IncludesAtmos => 'Pitisha sauti ya E-AC-3 moja kwa moja, ikijumuisha Dolby Atmos (JOC).';
+  String get settingsAudioEac3IncludesAtmos =>
+      'Pitisha sauti ya E-AC-3 moja kwa moja, ikijumuisha Dolby Atmos (JOC).';
 
   @override
-  String get settingsAudioDtsHdIncludesDtsX => 'Pitisha sauti ya DTS-HD moja kwa moja, ikijumuisha DTS:X.';
+  String get settingsAudioDtsHdIncludesDtsX =>
+      'Pitisha sauti ya DTS-HD moja kwa moja, ikijumuisha DTS:X.';
 
   @override
-  String get settingsAudioTrueHdIncludesAtmos => 'Pitisha sauti ya TrueHD moja kwa moja, ikijumuisha Dolby Atmos.';
+  String get settingsAudioTrueHdIncludesAtmos =>
+      'Pitisha sauti ya TrueHD moja kwa moja, ikijumuisha Dolby Atmos.';
 
   @override
   String get settingsAudioTrueHdPassthrough => 'TrueHD Passthrough';
 
   @override
-  String get settingsDetectedAudioCapabilities => 'Uwezo wa Sauti Uliotambuliwa';
+  String get settingsDetectedAudioCapabilities =>
+      'Uwezo wa Sauti Uliotambuliwa';
 
   @override
-  String get settingsDetectedAudioCapabilitiesUnavailable => 'Hakuna muhtasari wa uwezo wa wakati wa utekelezaji unaopatikana bado.';
+  String get settingsDetectedAudioCapabilitiesUnavailable =>
+      'Hakuna muhtasari wa uwezo wa wakati wa utekelezaji unaopatikana bado.';
 
   @override
   String get settingsAudioRouteLabel => 'Njia';
@@ -4415,19 +4624,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String get enableCustomMpvConf => 'Washa Custom mpv.conf';
 
   @override
-  String get applyMpvConfBeforePlayback => 'Tumia mpv.conf iliyoainishwa na mtumiaji kabla ya uchezaji kuanza';
+  String get applyMpvConfBeforePlayback =>
+      'Tumia mpv.conf iliyoainishwa na mtumiaji kabla ya uchezaji kuanza';
 
   @override
   String get unsafeAdvancedMpvOptions => 'Chaguo za Kina za mpv zisizo salama';
 
   @override
-  String get unsafeMpvOptionsDescription => 'Ruhusu seti pana ya chaguzi za mpv. Inaweza kuvunja tabia ya kucheza tena.';
+  String get unsafeMpvOptionsDescription =>
+      'Ruhusu seti pana ya chaguzi za mpv. Inaweza kuvunja tabia ya kucheza tena.';
 
   @override
   String get hardwareDecoding => 'Usimbuaji wa maunzi';
 
   @override
-  String get hardwareDecodingSubtitle => 'Inaweza kuboresha utendakazi lakini inaweza kusababisha matatizo ya kucheza kwenye baadhi ya vifaa.';
+  String get hardwareDecodingSubtitle =>
+      'Inaweza kuboresha utendakazi lakini inaweza kusababisha matatizo ya kucheza kwenye baadhi ya vifaa.';
 
   @override
   String get nextUpAndQueuing => 'Inayofuata na Kuweka Foleni';
@@ -4494,7 +4706,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get customMpvConfPath => 'Njia maalum ya mpv.conf';
 
   @override
-  String get notSetMpvConf => 'Haijawekwa. BooPlayer itajaribu mpv.conf chaguo-msingi katika folda za programu/data.';
+  String get notSetMpvConf =>
+      'Haijawekwa. BooPlayer itajaribu mpv.conf chaguo-msingi katika folda za programu/data.';
 
   @override
   String get selectMpvConf => 'Chagua mpv.conf';
@@ -4503,7 +4716,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get pathToMpvConf => '/path/to/mpv.conf';
 
   @override
-  String get subtitleStyleDescription => 'Mipangilio ya mtindo (ukubwa, rangi, mkato) inatumika kwa manukuu yanayotegemea maandishi (SRT, VTT, TTML). Manukuu ya ASS/SSA hutumia mtindo wao wenyewe uliopachikwa isipokuwa \"ASS/SSA Direct Play\" imezimwa. Manukuu ya Bitmap (PGS, DVB, VobSub) hayawezi kubadilishwa mtindo.';
+  String get subtitleStyleDescription =>
+      'Mipangilio ya mtindo (ukubwa, rangi, mkato) inatumika kwa manukuu yanayotegemea maandishi (SRT, VTT, TTML). Manukuu ya ASS/SSA hutumia mtindo wao wenyewe uliopachikwa isipokuwa \"ASS/SSA Direct Play\" imezimwa. Manukuu ya Bitmap (PGS, DVB, VobSub) hayawezi kubadilishwa mtindo.';
 
   @override
   String get defaultSubtitleLanguage => 'Lugha Chaguomsingi ya Manukuu';
@@ -4512,13 +4726,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get subtitleDownloadLanguages => 'Lugha za Kupakua Manukuu';
 
   @override
-  String get subtitleDownloadLanguagesDescription => 'Lugha za kutafuta unapopakua manukuu, hadi 5. Otomatiki hutafuta lugha moja iliyochaguliwa kutoka kwenye lugha yako chaguo-msingi ya manukuu au ya video.';
+  String get subtitleDownloadLanguagesDescription =>
+      'Lugha za kutafuta unapopakua manukuu, hadi 5. Otomatiki hutafuta lugha moja iliyochaguliwa kutoka kwenye lugha yako chaguo-msingi ya manukuu au ya video.';
 
   @override
-  String get preferredSecondarySubtitleLanguage => 'Lugha Inayopendelewa ya Manukuu ya Pili';
+  String get preferredSecondarySubtitleLanguage =>
+      'Lugha Inayopendelewa ya Manukuu ya Pili';
 
   @override
-  String get secondarySubtitlesEnabledSubtitle => 'Onyesha mkondo wa pili wa manukuu kwa wakati mmoja. Menyu ya manukuu kisha itakuuliza uchague mkondo mkuu au wa pili kwanza';
+  String get secondarySubtitlesEnabledSubtitle =>
+      'Onyesha mkondo wa pili wa manukuu kwa wakati mmoja. Menyu ya manukuu kisha itakuuliza uchague mkondo mkuu au wa pili kwanza';
 
   @override
   String get defaultToNoSubtitles => 'Chaguomsingi kwa Hakuna Manukuu';
@@ -4564,7 +4781,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get subtitleCustomization => 'Kubinafsisha Manukuu';
 
   @override
-  String get subtitleCustomizationDescription => 'Badilisha mwonekano wa manukuu kukufaa';
+  String get subtitleCustomizationDescription =>
+      'Badilisha mwonekano wa manukuu kukufaa';
 
   @override
   String get subtitleMode => 'Modi ya Manukuu';
@@ -4582,19 +4800,24 @@ class AppLocalizationsSw extends AppLocalizations {
   String get subtitleModeForced => 'Yaliyolazimishwa';
 
   @override
-  String get subtitleModeFlaggedDescription => 'Hucheza mikondo iliyoalamishwa katika metadata ya faili la maudhui kama \"default\" au \"forced\".';
+  String get subtitleModeFlaggedDescription =>
+      'Hucheza mikondo iliyoalamishwa katika metadata ya faili la maudhui kama \"default\" au \"forced\".';
 
   @override
-  String get subtitleModeAlwaysDescription => 'Hupakia na kuonyesha manukuu kiotomatiki kila video inapoanza.';
+  String get subtitleModeAlwaysDescription =>
+      'Hupakia na kuonyesha manukuu kiotomatiki kila video inapoanza.';
 
   @override
-  String get subtitleModeForeignDescription => 'Huwasha manukuu kiotomatiki ikiwa mkondo chaguo-msingi wa sauti uko katika lugha ya kigeni.';
+  String get subtitleModeForeignDescription =>
+      'Huwasha manukuu kiotomatiki ikiwa mkondo chaguo-msingi wa sauti uko katika lugha ya kigeni.';
 
   @override
-  String get subtitleModeForcedDescription => 'Hupakia manukuu yaliyowekwa alama ya \"forced\" pekee.';
+  String get subtitleModeForcedDescription =>
+      'Hupakia manukuu yaliyowekwa alama ya \"forced\" pekee.';
 
   @override
-  String get subtitleModeNoneDescription => 'Huzima kabisa upakiaji wa manukuu wa kiotomatiki.';
+  String get subtitleModeNoneDescription =>
+      'Huzima kabisa upakiaji wa manukuu wa kiotomatiki.';
 
   @override
   String get fallbackSubtitleLanguage => 'Lugha Mbadala ya Manukuu';
@@ -4603,7 +4826,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get subtitleStream => 'Mkondo wa Manukuu';
 
   @override
-  String get subtitlePreviewText => 'Mbweha wa kahawia haraka anaruka juu ya mbwa mvivu';
+  String get subtitlePreviewText =>
+      'Mbweha wa kahawia haraka anaruka juu ya mbwa mvivu';
 
   @override
   String get verticalOffset => 'Wima Offset';
@@ -4618,7 +4842,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get assSsaDirectPlay => 'Uchezaji wa moja kwa moja wa ASS/SSA';
 
   @override
-  String get directPlayAssSsaSubtitles => 'Cheza manukuu ya ASS/SSA moja kwa moja';
+  String get directPlayAssSsaSubtitles =>
+      'Cheza manukuu ya ASS/SSA moja kwa moja';
 
   @override
   String get white => 'Nyeupe';
@@ -4700,7 +4925,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get resetGlobalProfileDescription => 'Hatua hii itafuta kila wasifu uliohifadhiwa kwenye seva na kurejesha kila mpangilio uliosawazishwa kwenye kifaa hiki katika chaguo-msingi.';
+  String get resetGlobalProfileDescription =>
+      'Hatua hii itafuta kila wasifu uliohifadhiwa kwenye seva na kurejesha kila mpangilio uliosawazishwa kwenye kifaa hiki katika chaguo-msingi.';
 
   @override
   String profileReset(String profile) {
@@ -4711,7 +4937,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get resetRatingsTitle => 'Weka upya ukadiriaji?';
 
   @override
-  String get resetRatingsDescription => 'Hatua hii inarejesha kila mpangilio wa ukadiriaji kwenye chaguo-msingi, ikiwa ni pamoja na vyanzo vinavyoonyeshwa na utaratibu wa kuonekana kwake.';
+  String get resetRatingsDescription =>
+      'Hatua hii inarejesha kila mpangilio wa ukadiriaji kwenye chaguo-msingi, ikiwa ni pamoja na vyanzo vinavyoonyeshwa na utaratibu wa kuonekana kwake.';
 
   @override
   String get ratingsReset => 'Ukadiriaji umewekwa upya kwenye chaguo-msingi.';
@@ -4725,7 +4952,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get profileSyncHidden => 'Usawazishaji wa Wasifu Umefichwa';
 
   @override
-  String get enablePluginSyncDescription => 'Washa Usawazishaji wa Programu-jalizi ya Seva katika mipangilio ya Programu-jalizi ili kuonyesha vidhibiti vya wasifu hapa.';
+  String get enablePluginSyncDescription =>
+      'Washa Usawazishaji wa Programu-jalizi ya Seva katika mipangilio ya Programu-jalizi ili kuonyesha vidhibiti vya wasifu hapa.';
 
   @override
   String get quality => 'Ubora';
@@ -4743,13 +4971,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get tvOfflineDownloads => 'Washa Vipakuliwa vya Nje ya Mtandao';
 
   @override
-  String get tvOfflineDownloadsSubtitle => 'Onyesha vitendo vya kupakua kwenye kurasa za vipengee';
+  String get tvOfflineDownloadsSubtitle =>
+      'Onyesha vitendo vya kupakua kwenye kurasa za vipengee';
 
   @override
   String get reportDownloadsActivity => 'Onyesha vipakuliwa kwenye seva';
 
   @override
-  String get reportDownloadsActivitySubtitle => 'Ruhusu msimamizi wa seva aone vipakuliwa vyako vilivyobadilishwa msimbo kwenye dashibodi';
+  String get reportDownloadsActivitySubtitle =>
+      'Ruhusu msimamizi wa seva aone vipakuliwa vyako vilivyobadilishwa msimbo kwenye dashibodi';
 
   @override
   String get onlyDownloadOnWifi => 'Pakua tu wakati umeunganishwa kwenye WiFi';
@@ -4776,13 +5006,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get sdCard => 'Kadi ya SD';
 
   @override
-  String get downloadLocationLimitedByAndroid => 'Android inaruhusu BooPlayer kuandika kwenye folda zake pekee, na kifaa hiki hakina hifadhi inayoweza kuondolewa. Washa Hifadhi kwenye folda ya Vipakuliwa hapo juu ili kuhifadhi vipakuliwa mahali ambapo programu nyingine zinaweza kuvifikia.';
+  String get downloadLocationLimitedByAndroid =>
+      'Android inaruhusu BooPlayer kuandika kwenye folda zake pekee, na kifaa hiki hakina hifadhi inayoweza kuondolewa. Washa Hifadhi kwenye folda ya Vipakuliwa hapo juu ili kuhifadhi vipakuliwa mahali ambapo programu nyingine zinaweza kuvifikia.';
 
   @override
   String get saveToDownloadsFolder => 'Hifadhi kwenye folda ya Vipakuliwa';
 
   @override
-  String get downloadsVisibleToOtherApps => 'Vipakuliwa/Moonfin — inaonekana kwa programu zingine';
+  String get downloadsVisibleToOtherApps =>
+      'Vipakuliwa/Moonfin — inaonekana kwa programu zingine';
 
   @override
   String get dangerZone => 'Eneo la Hatari';
@@ -4797,28 +5029,34 @@ class AppLocalizationsSw extends AppLocalizations {
   String get changeDownloadLocation => 'Badilisha Mahali pa Kupakua';
 
   @override
-  String get changeDownloadLocationDescription => 'Vipakuliwa vipya vitahifadhiwa kwenye folda iliyochaguliwa. Vipakuliwa vilivyopo vitasalia katika eneo vilipo sasa na vinaweza kudhibitiwa kutoka kwa mipangilio ya Hifadhi.';
+  String get changeDownloadLocationDescription =>
+      'Vipakuliwa vipya vitahifadhiwa kwenye folda iliyochaguliwa. Vipakuliwa vilivyopo vitasalia katika eneo vilipo sasa na vinaweza kudhibitiwa kutoka kwa mipangilio ya Hifadhi.';
 
   @override
   String get confirm => 'Thibitisha';
 
   @override
-  String get cannotWriteToFolder => 'Haiwezi kuandika kwa folda iliyochaguliwa. Tafadhali chagua eneo tofauti au toa vibali vya kuhifadhi.';
+  String get cannotWriteToFolder =>
+      'Haiwezi kuandika kwa folda iliyochaguliwa. Tafadhali chagua eneo tofauti au toa vibali vya kuhifadhi.';
 
   @override
-  String get saveToDownloadsFolderQuestion => 'Ungependa kuhifadhi kwenye folda ya Vipakuliwa?';
+  String get saveToDownloadsFolderQuestion =>
+      'Ungependa kuhifadhi kwenye folda ya Vipakuliwa?';
 
   @override
-  String get saveToDownloadsFolderDescription => 'Midia iliyopakuliwa itahifadhiwa kwenye Vipakuliwa/Moonfin kwenye kifaa chako. Faili hizi zitaonekana kwa programu zingine kama vile ghala yako au kicheza muziki.\n\nVipakuliwa vilivyopo vitasalia katika eneo vilipo sasa.';
+  String get saveToDownloadsFolderDescription =>
+      'Midia iliyopakuliwa itahifadhiwa kwenye Vipakuliwa/Moonfin kwenye kifaa chako. Faili hizi zitaonekana kwa programu zingine kama vile ghala yako au kicheza muziki.\n\nVipakuliwa vilivyopo vitasalia katika eneo vilipo sasa.';
 
   @override
-  String get transcodingTimeRemainingUnavailable => 'Inageuza Umbizo: Muda Uliobaki Haupatikani';
+  String get transcodingTimeRemainingUnavailable =>
+      'Inageuza Umbizo: Muda Uliobaki Haupatikani';
 
   @override
   String get enable => 'Wezesha';
 
   @override
-  String get clearAllDownloadsWarning => 'Hii itafuta midia yote iliyopakuliwa na haiwezi kutenduliwa.';
+  String get clearAllDownloadsWarning =>
+      'Hii itafuta midia yote iliyopakuliwa na haiwezi kutenduliwa.';
 
   @override
   String get clearAll => 'Futa Zote';
@@ -4854,10 +5092,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get showLibrariesIndividually => 'Onyesha Maktaba Moja Moja';
 
   @override
-  String get showLibrariesIndividuallySubtitle => 'Onyesha kila maktaba kama kitufe chake kwenye upau wa uelekezaji badala ya katika menyu ya Maktaba';
+  String get showLibrariesIndividuallySubtitle =>
+      'Onyesha kila maktaba kama kitufe chake kwenye upau wa uelekezaji badala ya katika menyu ya Maktaba';
 
   @override
-  String get navbarAlwaysExpanded => 'Panua Lebo za Upau wa Urambazaji Kila Wakati';
+  String get navbarAlwaysExpanded =>
+      'Panua Lebo za Upau wa Urambazaji Kila Wakati';
 
   @override
   String get showSeerrButton => 'Onyesha Kitufe cha Seerr';
@@ -4920,22 +5160,27 @@ class AppLocalizationsSw extends AppLocalizations {
   String get bannerLabel => 'Bango';
 
   @override
-  String get overridePerLibrarySettings => 'Batilisha Mipangilio ya Kila Maktaba';
+  String get overridePerLibrarySettings =>
+      'Batilisha Mipangilio ya Kila Maktaba';
 
   @override
-  String get applyImageTypeToAllLibraries => 'Tumia aina ya picha kwenye maktaba zote';
+  String get applyImageTypeToAllLibraries =>
+      'Tumia aina ya picha kwenye maktaba zote';
 
   @override
   String get multiServerLibraries => 'Maktaba za Seva nyingi';
 
   @override
-  String get showLibrariesFromAllServers => 'Onyesha maktaba kutoka kwa seva zote zilizounganishwa';
+  String get showLibrariesFromAllServers =>
+      'Onyesha maktaba kutoka kwa seva zote zilizounganishwa';
 
   @override
-  String get mergeLibrariesByType => 'Unganisha Maktaba za Filamu na Vipindi vya TV';
+  String get mergeLibrariesByType =>
+      'Unganisha Maktaba za Filamu na Vipindi vya TV';
 
   @override
-  String get mergeLibrariesByTypeDescription => 'Maktaba za seva nyingi zinapowashwa, onyesha maktaba moja ya Filamu na maktaba moja ya Vipindi vya TV kwa seva zote. Maudhui yaliyo kwenye seva kadhaa huorodheshwa mara moja.';
+  String get mergeLibrariesByTypeDescription =>
+      'Maktaba za seva nyingi zinapowashwa, onyesha maktaba moja ya Filamu na maktaba moja ya Vipindi vya TV kwa seva zote. Maudhui yaliyo kwenye seva kadhaa huorodheshwa mara moja.';
 
   @override
   String mergedServerCount(int count) {
@@ -4953,19 +5198,23 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get recentlyAddedAndReleased => 'Zilizoongezwa na Kutolewa Hivi Karibuni';
+  String get recentlyAddedAndReleased =>
+      'Zilizoongezwa na Kutolewa Hivi Karibuni';
 
   @override
   String get hideWatchedInRecentRows => 'Ficha Vilivyotazamwa';
 
   @override
-  String get hideWatchedInRecentRowsDescription => 'Ficha maudhui yaliyotazamwa kwenye safu za Mwanzo za Vilivyoongezwa Hivi Karibuni na Vilivyotolewa Hivi Karibuni.';
+  String get hideWatchedInRecentRowsDescription =>
+      'Ficha maudhui yaliyotazamwa kwenye safu za Mwanzo za Vilivyoongezwa Hivi Karibuni na Vilivyotolewa Hivi Karibuni.';
 
   @override
-  String get mergeRecentRowsByType => 'Unganisha Safu za Hivi Karibuni kwa Aina';
+  String get mergeRecentRowsByType =>
+      'Unganisha Safu za Hivi Karibuni kwa Aina';
 
   @override
-  String get mergeRecentRowsByTypeDescription => 'Unganisha maktaba tofauti za aina moja kwa safu za Mwanzo za Zilizoongezwa Hivi Karibuni na Zilizotolewa Hivi Karibuni.';
+  String get mergeRecentRowsByTypeDescription =>
+      'Unganisha maktaba tofauti za aina moja kwa safu za Mwanzo za Zilizoongezwa Hivi Karibuni na Zilizotolewa Hivi Karibuni.';
 
   @override
   String get libraryView => 'Mwonekano wa Maktaba';
@@ -4974,10 +5223,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get libraryStyle => 'Mtindo wa Maktaba ya Video';
 
   @override
-  String get libraryStyleDescription => 'Ya Kawaida ni kichwa halisi chenye vitufe vya aikoni. Ya Kisasa inaweka utafutaji na vitufe vyenye lebo vya kupanga, kuweka makundi na kuchuja kwenye upau mmoja. Iliyopachikwa inahamisha vidhibiti na herufi kwenye paneli ya pembeni.';
+  String get libraryStyleDescription =>
+      'Ya Kawaida ni kichwa halisi chenye vitufe vya aikoni. Ya Kisasa inaweka utafutaji na vitufe vyenye lebo vya kupanga, kuweka makundi na kuchuja kwenye upau mmoja. Iliyopachikwa inahamisha vidhibiti na herufi kwenye paneli ya pembeni.';
 
   @override
-  String get libraryStyleDescriptionPhone => 'Ya Kawaida ni kichwa halisi chenye vitufe vya aikoni. Ya Kisasa inaongeza vitufe vidogo vyenye lebo vya kupanga, kuweka makundi na kuchuja chini ya utafutaji. Iliyopachikwa inaweka vidhibiti kwenye upau ulio chini ya skrini.';
+  String get libraryStyleDescriptionPhone =>
+      'Ya Kawaida ni kichwa halisi chenye vitufe vya aikoni. Ya Kisasa inaongeza vitufe vidogo vyenye lebo vya kupanga, kuweka makundi na kuchuja chini ya utafutaji. Iliyopachikwa inaweka vidhibiti kwenye upau ulio chini ya skrini.';
 
   @override
   String get libraryStyleClassic => 'Klasiki';
@@ -4992,7 +5243,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get bookLibraryStyle => 'Mtindo wa Maktaba ya Vitabu';
 
   @override
-  String get bookLibraryStyleDescription => 'Ya Kawaida ni rafu asilia chini ya kitabu kilichoangaziwa. Chumba cha Kusoma hutanguliza unachokisoma kwenye kadi kubwa. Duka la Vitabu huvinjari maktaba nzima katika gridi.';
+  String get bookLibraryStyleDescription =>
+      'Ya Kawaida ni rafu asilia chini ya kitabu kilichoangaziwa. Chumba cha Kusoma hutanguliza unachokisoma kwenye kadi kubwa. Duka la Vitabu huvinjari maktaba nzima katika gridi.';
 
   @override
   String get bookLibraryStyleClassic => 'Klasiki';
@@ -5007,7 +5259,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get musicLibraryStyle => 'Mtindo wa Maktaba ya Muziki';
 
   @override
-  String get musicLibraryStyleDescription => 'Ya Kawaida ni safu asilia chini ya kadi ya Rudi Tena. Ufikiaji wa Haraka huanza na gridi ya albamu na orodha zako za kucheza za hivi karibuni. Ya Kuzama hutanguliza albamu unayosikiliza.';
+  String get musicLibraryStyleDescription =>
+      'Ya Kawaida ni safu asilia chini ya kadi ya Rudi Tena. Ufikiaji wa Haraka huanza na gridi ya albamu na orodha zako za kucheza za hivi karibuni. Ya Kuzama hutanguliza albamu unayosikiliza.';
 
   @override
   String get musicLibraryStyleClassic => 'Klasiki';
@@ -5073,19 +5326,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String get groupItemsIntoCollections => 'Panga Vipengee katika Makusanyo';
 
   @override
-  String get hideCollectionAssociatedItems => 'Ficha vipengee vya maktaba vinavyohusiana na Mkusanyo unapovinjari maktaba';
+  String get hideCollectionAssociatedItems =>
+      'Ficha vipengee vya maktaba vinavyohusiana na Mkusanyo unapovinjari maktaba';
 
   @override
   String get groupItemsIntoCollectionsDialogTitle => 'Ilani ya Kupanga Maktaba';
 
   @override
-  String get groupItemsIntoCollectionsDialogMessage => 'Ili kutumia mpangilio huu, tafadhali hakikisha mipangilio ya maktaba ya \"Panga filamu katika makusanyo\" na/au \"Panga vipindi katika makusanyo\" imewashwa chini ya mipangilio ya Onyesho ya maktaba yako kwenye seva yako ya Jellyfin au Emby.';
+  String get groupItemsIntoCollectionsDialogMessage =>
+      'Ili kutumia mpangilio huu, tafadhali hakikisha mipangilio ya maktaba ya \"Panga filamu katika makusanyo\" na/au \"Panga vipindi katika makusanyo\" imewashwa chini ya mipangilio ya Onyesho ya maktaba yako kwenye seva yako ya Jellyfin au Emby.';
 
   @override
   String get libraryVisibility => 'Mwonekano wa Maktaba';
 
   @override
-  String get libraryVisibilityDescription => 'Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena BooPlayer ili mabadiliko yaanze kutumika.';
+  String get libraryVisibilityDescription =>
+      'Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena BooPlayer ili mabadiliko yaanze kutumika.';
 
   @override
   String get showInNavigation => 'Onyesha katika urambazaji';
@@ -5100,13 +5356,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get libraryOrderSubtitle => 'Chagua mpangilio wa maktaba zako';
 
   @override
-  String get libraryOrderDescription => 'Maktaba zako huonekana kwa mpangilio huu kwenye Maudhui Yangu, safu za Zilizoongezwa Hivi Karibuni na upau wa urambazaji. Mpangilio huu huhifadhiwa kwenye akaunti yako ya seva, kwa hivyo programu nyingine unazoingia pia huutumia.';
+  String get libraryOrderDescription =>
+      'Maktaba zako huonekana kwa mpangilio huu kwenye Maudhui Yangu, safu za Zilizoongezwa Hivi Karibuni na upau wa urambazaji. Mpangilio huu huhifadhiwa kwenye akaunti yako ya seva, kwa hivyo programu nyingine unazoingia pia huutumia.';
 
   @override
-  String get libraryOrderTvHint => 'Bonyeza kushoto au kulia ili kusogeza maktaba iliyoangaziwa.';
+  String get libraryOrderTvHint =>
+      'Bonyeza kushoto au kulia ili kusogeza maktaba iliyoangaziwa.';
 
   @override
-  String get libraryOrderSaveFailed => 'Imeshindwa kuhifadhi mpangilio wa maktaba';
+  String get libraryOrderSaveFailed =>
+      'Imeshindwa kuhifadhi mpangilio wa maktaba';
 
   @override
   String get sourceLibraries => 'Maktaba za Chanzo';
@@ -5141,13 +5400,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get mediaBarMode => 'Mtindo wa Baa ya Vyombo vya habari';
 
   @override
-  String get mediaBarModeDescription => 'Chagua kati ya mitindo mbalimbali ya upau wa midia, au zima upau wa midia';
+  String get mediaBarModeDescription =>
+      'Chagua kati ya mitindo mbalimbali ya upau wa midia, au zima upau wa midia';
 
   @override
   String get peekHomeRows => 'Chungulia Safu za Mwanzo';
 
   @override
-  String get peekHomeRowsDescription => 'Onyesha nusu ya juu ya safu ya kwanza chini ya upau wa maudhui';
+  String get peekHomeRowsDescription =>
+      'Onyesha nusu ya juu ya safu ya kwanza chini ya upau wa maudhui';
 
   @override
   String get mediaBarModeMoonfin => 'Moonfin';
@@ -5174,7 +5435,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get enableMediaBar => 'Washa Upau wa Midia';
 
   @override
-  String get showFeaturedContentSlideshow => 'Onyesha onyesho la slaidi la maudhui yaliyoangaziwa nyumbani';
+  String get showFeaturedContentSlideshow =>
+      'Onyesha onyesho la slaidi la maudhui yaliyoangaziwa nyumbani';
 
   @override
   String get contentType => 'Aina ya Maudhui';
@@ -5189,7 +5451,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get mediaBarSortOrder => 'Utaratibu wa Kupanga';
 
   @override
-  String get mediaBarSortOrderDescription => 'Mpangilio wa kuonyesha slaidi zilizochaguliwa kwenye upau wa midia';
+  String get mediaBarSortOrderDescription =>
+      'Mpangilio wa kuonyesha slaidi zilizochaguliwa kwenye upau wa midia';
 
   @override
   String get mediaBarSortDefault => 'Chaguo-msingi la Chanzo';
@@ -5201,19 +5464,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get mediaBarSortDateAddedNewest => 'Tarehe ya Kuongezwa (Mpya Kwanza)';
 
   @override
-  String get mediaBarSortDateAddedOldest => 'Tarehe ya Kuongezwa (Za Zamani Kwanza)';
+  String get mediaBarSortDateAddedOldest =>
+      'Tarehe ya Kuongezwa (Za Zamani Kwanza)';
 
   @override
-  String get mediaBarSortReleaseDateNewest => 'Tarehe ya Kutolewa (Mpya Zaidi Kwanza)';
+  String get mediaBarSortReleaseDateNewest =>
+      'Tarehe ya Kutolewa (Mpya Zaidi Kwanza)';
 
   @override
-  String get mediaBarSortReleaseDateOldest => 'Tarehe ya Kutolewa (Ya Zamani Zaidi Kwanza)';
+  String get mediaBarSortReleaseDateOldest =>
+      'Tarehe ya Kutolewa (Ya Zamani Zaidi Kwanza)';
 
   @override
   String get mediaBarNewReleaseBanner => 'Bango Pana la Toleo Jipya';
 
   @override
-  String get mediaBarNewReleaseDaysDescription => 'Muda ambao kipindi bado kitahesabiwa kuwa kipya baada ya kuonyeshwa.';
+  String get mediaBarNewReleaseDaysDescription =>
+      'Muda ambao kipindi bado kitahesabiwa kuwa kipya baada ya kuonyeshwa.';
 
   @override
   String get mediaBarNewSeries => 'Mfululizo Mpya';
@@ -5237,7 +5504,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get mediaBarSourceNewReleasesAll => 'Matoleo Mapya';
 
   @override
-  String get mediaBarNewReleaseBannerAllDescription => 'Weka alama kwenye mifululizo, misimu, vipindi na filamu mpya.';
+  String get mediaBarNewReleaseBannerAllDescription =>
+      'Weka alama kwenye mifululizo, misimu, vipindi na filamu mpya.';
 
   @override
   String get mediaBarNewReleaseKinds => 'Lebo';
@@ -5249,19 +5517,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String get mediaBarNewMovieDays => 'Muda wa Filamu Mpya';
 
   @override
-  String get mediaBarNewMovieDaysDescription => 'Muda ambao filamu inahesabika kuwa mpya baada ya kutolewa. Filamu za sinema mara nyingi hufika kwenye seva muda mrefu baada ya kutolewa, kwa hivyo ipe muda mrefu zaidi kuliko vipindi.';
+  String get mediaBarNewMovieDaysDescription =>
+      'Muda ambao filamu inahesabika kuwa mpya baada ya kutolewa. Filamu za sinema mara nyingi hufika kwenye seva muda mrefu baada ya kutolewa, kwa hivyo ipe muda mrefu zaidi kuliko vipindi.';
 
   @override
   String get mediaBarNewMovieDetail => 'Onyesha Kauli Mbiu';
 
   @override
-  String get mediaBarNewMovieDetailDescription => 'Chini ya Filamu Mpya, onyesha kauli mbiu ya filamu. Ikiwa haipo, lebo itabaki yenyewe.';
+  String get mediaBarNewMovieDetailDescription =>
+      'Chini ya Filamu Mpya, onyesha kauli mbiu ya filamu. Ikiwa haipo, lebo itabaki yenyewe.';
 
   @override
   String get mediaBarFollowedFirst => 'Mifululizo Unayoifuatilia Kwanza';
 
   @override
-  String get mediaBarFollowedFirstDescription => 'Mifululizo uliyoianza au kuiweka kama kipendwa huja kwanza.';
+  String get mediaBarFollowedFirstDescription =>
+      'Mifululizo uliyoianza au kuiweka kama kipendwa huja kwanza.';
 
   @override
   String get moviesAndTvShows => 'Filamu na Vipindi vya Televisheni';
@@ -5285,7 +5556,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get autoAdvance => 'Maendeleo ya Kiotomatiki';
 
   @override
-  String get autoAdvanceSlides => 'Sogeza kiotomatiki hadi kwenye slaidi inayofuata';
+  String get autoAdvanceSlides =>
+      'Sogeza kiotomatiki hadi kwenye slaidi inayofuata';
 
   @override
   String get autoAdvanceInterval => 'Muda wa Mapema Otomatiki';
@@ -5294,25 +5566,29 @@ class AppLocalizationsSw extends AppLocalizations {
   String get trailerPreview => 'Onyesho la Kuchungulia Trela';
 
   @override
-  String get autoPlayTrailers => 'Cheza trela kiotomatiki kwenye upau wa midia baada ya sekunde 3';
+  String get autoPlayTrailers =>
+      'Cheza trela kiotomatiki kwenye upau wa midia baada ya sekunde 3';
 
   @override
   String get trailerAudio => 'Sauti ya Trela';
 
   @override
-  String get enableTrailerAudio => 'Washa sauti ya trela kwenye upau wa maudhui';
+  String get enableTrailerAudio =>
+      'Washa sauti ya trela kwenye upau wa maudhui';
 
   @override
   String get trailerVolume => 'Kiwango cha Sauti ya Vionjo';
 
   @override
-  String get trailerVolumeDescription => 'Kiwango cha sauti cha vionjo vinavyochezwa kwenye upau wa maudhui';
+  String get trailerVolumeDescription =>
+      'Kiwango cha sauti cha vionjo vinavyochezwa kwenye upau wa maudhui';
 
   @override
   String get trailerCaptions => 'Manukuu ya Vionjo';
 
   @override
-  String get trailerCaptionsDescription => 'Onyesha manukuu kwenye vionjo vya YouTube';
+  String get trailerCaptionsDescription =>
+      'Onyesha manukuu kwenye vionjo vya YouTube';
 
   @override
   String get episodePreview => 'Muhtasari wa Kipindi';
@@ -5321,22 +5597,26 @@ class AppLocalizationsSw extends AppLocalizations {
   String get mediaPreview => 'Hakiki ya Vyombo vya Habari';
 
   @override
-  String get episodePreviewDescription => 'Cheza onyesho la kuchungulia la ndani la sekunde 30 kwenye kadi zilizolengwa, zinazoelea au zilizobonyezwa kwa muda mrefu';
+  String get episodePreviewDescription =>
+      'Cheza onyesho la kuchungulia la ndani la sekunde 30 kwenye kadi zilizolengwa, zinazoelea au zilizobonyezwa kwa muda mrefu';
 
   @override
-  String get mediaPreviewDescription => 'Cheza onyesho la kuchungulia la ndani la sekunde 30 kwenye kadi zilizolengwa, zinazoelea au zilizobonyezwa kwa muda mrefu';
+  String get mediaPreviewDescription =>
+      'Cheza onyesho la kuchungulia la ndani la sekunde 30 kwenye kadi zilizolengwa, zinazoelea au zilizobonyezwa kwa muda mrefu';
 
   @override
   String get previewAudio => 'Hakiki Sauti';
 
   @override
-  String get enablePreviewAudio => 'Washa sauti kwa maonyesho ya trela na vipindi';
+  String get enablePreviewAudio =>
+      'Washa sauti kwa maonyesho ya trela na vipindi';
 
   @override
   String get previewVolume => 'Sauti ya Onyesho la Awali';
 
   @override
-  String get previewVolumeDescription => 'Kiwango cha sauti ya maonyesho ya awali kwenye kadi';
+  String get previewVolumeDescription =>
+      'Kiwango cha sauti ya maonyesho ya awali kwenye kadi';
 
   @override
   String get latestMedia => 'Vyombo vya Habari vya Hivi Punde';
@@ -5345,10 +5625,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get recentlyReleased => 'Iliyotolewa Hivi Karibuni';
 
   @override
-  String get recentlyReleasedSeriesType => 'Upangaji wa Mifululizo Iliyotolewa Hivi Karibuni';
+  String get recentlyReleasedSeriesType =>
+      'Upangaji wa Mifululizo Iliyotolewa Hivi Karibuni';
 
   @override
-  String get recentlyReleasedSeriesTypeDescription => 'Panga safu za Mwanzo za mifululizo iliyotolewa hivi karibuni kwa tarehe ya kurushwa ya mfululizo, msimu wa hivi karibuni au kipindi cha hivi karibuni';
+  String get recentlyReleasedSeriesTypeDescription =>
+      'Panga safu za Mwanzo za mifululizo iliyotolewa hivi karibuni kwa tarehe ya kurushwa ya mfululizo, msimu wa hivi karibuni au kipindi cha hivi karibuni';
 
   @override
   String get myMedia => 'Vyombo vya Habari Vyangu';
@@ -5384,19 +5666,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get homeRowPosterSize => 'Ukubwa wa Bango la Safu ya Nyumbani';
 
   @override
-  String get configureImageTypeForEachRow => 'Sanidi aina ya picha kwa kila safu mlalo ya nyumbani iliyowezeshwa';
+  String get configureImageTypeForEachRow =>
+      'Sanidi aina ya picha kwa kila safu mlalo ya nyumbani iliyowezeshwa';
 
   @override
-  String get mergeContinueWatchingAndNextUp => 'Unganisha Endelea Kutazama na Inayofuata';
+  String get mergeContinueWatchingAndNextUp =>
+      'Unganisha Endelea Kutazama na Inayofuata';
 
   @override
-  String get combineBothRows => 'Changanya safu zote mbili kwenye sehemu moja ya nyumbani';
+  String get combineBothRows =>
+      'Changanya safu zote mbili kwenye sehemu moja ya nyumbani';
 
   @override
   String get continueWatchingDefaultAction => 'Kitendo cha Chaguo-msingi';
 
   @override
-  String get continueWatchingDefaultActionDescription => 'Kinachofanyika unapochagua kipengee cha Endelea Kutazama au Inayofuata';
+  String get continueWatchingDefaultActionDescription =>
+      'Kinachofanyika unapochagua kipengee cha Endelea Kutazama au Inayofuata';
 
   @override
   String get goToDetailsScreen => 'Nenda kwenye Maelezo';
@@ -5408,7 +5694,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get nextUpMaxDays => 'Upeo wa siku katika Inayofuata';
 
   @override
-  String get nextUpMaxDaysDescription => 'Muda ambao mfululizo hukaa katika Inayofuata baada ya kuutazama mara ya mwisho';
+  String get nextUpMaxDaysDescription =>
+      'Muda ambao mfululizo hukaa katika Inayofuata baada ya kuutazama mara ya mwisho';
 
   @override
   String daysValue(int days) {
@@ -5419,13 +5706,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get fullScreenRows => 'Safu za Nyumbani Zilizopanuliwa';
 
   @override
-  String get fullScreenRowsDescription => 'Punguza safu za nyumbani hadi safu 1 kwa kila skrini';
+  String get fullScreenRowsDescription =>
+      'Punguza safu za nyumbani hadi safu 1 kwa kila skrini';
 
   @override
   String get homeRowsPadding => 'Nafasi ya Safu';
 
   @override
-  String get homeRowsPaddingDescription => 'Geuza kukufaa nafasi kati ya safu za Mwanzo';
+  String get homeRowsPaddingDescription =>
+      'Geuza kukufaa nafasi kati ya safu za Mwanzo';
 
   @override
   String get homeRowsPaddingClassic => 'Nafasi ya Safu ya Kawaida';
@@ -5458,25 +5747,30 @@ class AppLocalizationsSw extends AppLocalizations {
   String get alwaysAuthenticate => 'Thibitisha kila wakati';
 
   @override
-  String get requirePasswordWithToken => 'Inahitaji nenosiri hata kwa tokeni iliyohifadhiwa';
+  String get requirePasswordWithToken =>
+      'Inahitaji nenosiri hata kwa tokeni iliyohifadhiwa';
 
   @override
   String get confirmExit => 'Thibitisha Toka';
 
   @override
-  String get showConfirmationBeforeExiting => 'Onyesha uthibitisho kabla ya kuondoka';
+  String get showConfirmationBeforeExiting =>
+      'Onyesha uthibitisho kabla ya kuondoka';
 
   @override
   String get blockContentWithRatings => 'Zuia maudhui kwa ukadiriaji ufuatao:';
 
   @override
-  String get noContentRatingsFound => 'Bado hakuna ukadiriaji wa maudhui uliopatikana kwenye seva hii.';
+  String get noContentRatingsFound =>
+      'Bado hakuna ukadiriaji wa maudhui uliopatikana kwenye seva hii.';
 
   @override
-  String get couldNotLoadServerRatings => 'Haikuweza kupakia ukadiriaji wa seva. Inaonyesha ukadiriaji uliohifadhiwa pekee.';
+  String get couldNotLoadServerRatings =>
+      'Haikuweza kupakia ukadiriaji wa seva. Inaonyesha ukadiriaji uliohifadhiwa pekee.';
 
   @override
-  String get couldNotRefreshRatings => 'Haikuweza kuonyesha upya ukadiriaji kutoka kwa seva. Inaonyesha ukadiriaji uliohifadhiwa.';
+  String get couldNotRefreshRatings =>
+      'Haikuweza kuonyesha upya ukadiriaji kutoka kwa seva. Inaonyesha ukadiriaji uliohifadhiwa.';
 
   @override
   String get enablePinCode => 'Washa Msimbo wa PIN';
@@ -5485,7 +5779,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get pinSynced => 'PIN imesawazishwa';
 
   @override
-  String get pinResetFailed => 'PIN iliyo kwenye seva haikuweza kufutwa. Ikiwa bado imewekwa, muombe msimamizi wa seva aiondoe.';
+  String get pinResetFailed =>
+      'PIN iliyo kwenye seva haikuweza kufutwa. Ikiwa bado imewekwa, muombe msimamizi wa seva aiondoe.';
 
   @override
   String get requirePinToAccess => 'Inahitaji PIN ili kufikia akaunti yako';
@@ -5509,7 +5804,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get inAppScreensaver => 'Kiokoa skrini cha Ndani ya Programu';
 
   @override
-  String get enableBuiltInScreensaver => 'Washa kihifadhi skrini kilichojengewa ndani';
+  String get enableBuiltInScreensaver =>
+      'Washa kihifadhi skrini kilichojengewa ndani';
 
   @override
   String get mode => 'Modi';
@@ -5535,19 +5831,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get dimmingLevel => 'Kiwango cha Kufifia';
 
   @override
-  String get screensaverDuringAudio => 'Onyesha Wakati wa Muziki na Vitabu vya Sauti';
+  String get screensaverDuringAudio =>
+      'Onyesha Wakati wa Muziki na Vitabu vya Sauti';
 
   @override
-  String get screensaverDuringAudioDescription => 'Ruhusu kihifadhi skrini kianze wakati sauti inachezwa, ili picha ya jalada isikae kwenye skrini kwa saa nyingi.';
+  String get screensaverDuringAudioDescription =>
+      'Ruhusu kihifadhi skrini kianze wakati sauti inachezwa, ili picha ya jalada isikae kwenye skrini kwa saa nyingi.';
 
   @override
   String get sleepAfterIdle => 'Ruhusu TV Ilale Baada ya';
 
   @override
-  String get sleepAfterIdleDescriptionAndroid => 'Funga Moonfin baada ya muda huu bila kubonyeza kitufe ili kihifadhi skrini na kipima muda cha kulala cha TV yako vichukue nafasi. Chochote kilichositishwa husimamishwa kwanza ili kihifadhi sehemu yake ya kuendelea.';
+  String get sleepAfterIdleDescriptionAndroid =>
+      'Funga Moonfin baada ya muda huu bila kubonyeza kitufe ili kihifadhi skrini na kipima muda cha kulala cha TV yako vichukue nafasi. Chochote kilichositishwa husimamishwa kwanza ili kihifadhi sehemu yake ya kuendelea.';
 
   @override
-  String get sleepAfterIdleDescriptionAppleTv => 'Baada ya muda huu bila kubonyeza kitufe, rejesha skrini kwenye kihifadhi skrini na mpangilio wa kulala wa Apple TV yako. Moonfin itabaki wazi, ili uendelee pale ulipoachia.';
+  String get sleepAfterIdleDescriptionAppleTv =>
+      'Baada ya muda huu bila kubonyeza kitufe, rejesha skrini kwenye kihifadhi skrini na mpangilio wa kulala wa Apple TV yako. Moonfin itabaki wazi, ili uendelee pale ulipoachia.';
 
   @override
   String get maxAgeRating => 'Ukadiriaji wa Umri wa Juu';
@@ -5676,36 +5976,45 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String watchingNowLiveSummaryToday(String users, String movies, String shows) {
+  String watchingNowLiveSummaryToday(
+    String users,
+    String movies,
+    String shows,
+  ) {
     return '$users wametazama leo · filamu $movies · mifululizo $shows';
   }
 
   @override
-  String get showMdbListAndTmdbRatings => 'Onyesha ukadiriaji wa MDBList na TMDB';
+  String get showMdbListAndTmdbRatings =>
+      'Onyesha ukadiriaji wa MDBList na TMDB';
 
   @override
   String get ratingLabels => 'Lebo za Ukadiriaji';
 
   @override
-  String get showLabelsNextToIcons => 'Onyesha lebo karibu na aikoni za ukadiriaji';
+  String get showLabelsNextToIcons =>
+      'Onyesha lebo karibu na aikoni za ukadiriaji';
 
   @override
   String get ratingBadges => 'Beji za Ukadiriaji';
 
   @override
-  String get showDecorativeBadges => 'Onyesha beji za mapambo nyuma ya ukadiriaji';
+  String get showDecorativeBadges =>
+      'Onyesha beji za mapambo nyuma ya ukadiriaji';
 
   @override
   String get episodeRatings => 'Ukadiriaji wa Vipindi';
 
   @override
-  String get showRatingsOnEpisodes => 'Onyesha ukadiriaji kwenye vipindi mahususi';
+  String get showRatingsOnEpisodes =>
+      'Onyesha ukadiriaji kwenye vipindi mahususi';
 
   @override
   String get ratingSources => 'Vyanzo vya Ukadiriaji';
 
   @override
-  String get ratingSourcesDescription => 'Washa na upange upya vyanzo vya ukadiriaji vinavyoonyeshwa kwenye programu nzima';
+  String get ratingSourcesDescription =>
+      'Washa na upange upya vyanzo vya ukadiriaji vinavyoonyeshwa kwenye programu nzima';
 
   @override
   String get pluginDetected => 'Programu-jalizi Imegunduliwa';
@@ -5714,7 +6023,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get pluginNotDetected => 'Programu-jalizi Haijagunduliwa';
 
   @override
-  String get pluginNotDetectedDescription => 'Programu-jalizi ya seva haijatambuliwa kwa sasa. Mipangilio ya ndani bado inatumia thamani zilizohifadhiwa au chaguomsingi zilizojumuishwa.';
+  String get pluginNotDetectedDescription =>
+      'Programu-jalizi ya seva haijatambuliwa kwa sasa. Mipangilio ya ndani bado inatumia thamani zilizohifadhiwa au chaguomsingi zilizojumuishwa.';
 
   @override
   String get moonbaseAddress => 'Anwani ya Moonbase';
@@ -5734,7 +6044,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get pluginSyncOff => 'Usawazishaji umezimwa';
 
   @override
-  String get syncProfileDescription => 'Kifaa hiki husawazishwa na wasifu unaouchagua hadi utakapochagua mwingine.';
+  String get syncProfileDescription =>
+      'Kifaa hiki husawazishwa na wasifu unaouchagua hadi utakapochagua mwingine.';
 
   @override
   String get profileAppliesEverywhere => 'Inatumika kila mahali';
@@ -5814,10 +6125,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get enableSeerr => 'Washa Seerr';
 
   @override
-  String get showSeerrInNavigation => 'Onyesha Seerr katika urambazaji (inahitaji programu-jalizi ya seva)';
+  String get showSeerrInNavigation =>
+      'Onyesha Seerr katika urambazaji (inahitaji programu-jalizi ya seva)';
 
   @override
-  String get seerrUnavailable => 'Haipatikani kwa sababu utumizi wa programu-jalizi ya seva ya Seerr umezimwa.';
+  String get seerrUnavailable =>
+      'Haipatikani kwa sababu utumizi wa programu-jalizi ya seva ya Seerr umezimwa.';
 
   @override
   String get nsfwFilter => 'Kichujio cha NSFW';
@@ -5826,22 +6139,27 @@ class AppLocalizationsSw extends AppLocalizations {
   String get hideAdultContent => 'Ficha maudhui ya watu wazima katika matokeo';
 
   @override
-  String get showMissingCollectionItems => 'Onyesha Vipengee vya Mkusanyiko Vinavyokosekana';
+  String get showMissingCollectionItems =>
+      'Onyesha Vipengee vya Mkusanyiko Vinavyokosekana';
 
   @override
-  String get showMissingCollectionItemsDesc => 'Jumuisha vipengee vinavyokosekana kwenye kurasa za Mkusanyiko';
+  String get showMissingCollectionItemsDesc =>
+      'Jumuisha vipengee vinavyokosekana kwenye kurasa za Mkusanyiko';
 
   @override
-  String get showSeerrAvailabilityBadges => 'Onyesha Beji za Upatikanaji wa Seerr';
+  String get showSeerrAvailabilityBadges =>
+      'Onyesha Beji za Upatikanaji wa Seerr';
 
   @override
-  String get showSeerrAvailabilityBadgesDescription => 'Onyesha hali ya Seerr kwenye mabango na misimu katika programu nzima';
+  String get showSeerrAvailabilityBadgesDescription =>
+      'Onyesha hali ya Seerr kwenye mabango na misimu katika programu nzima';
 
   @override
   String get seerrBadgeStyle => 'Mtindo wa Beji';
 
   @override
-  String get seerrBadgeStyleDescription => 'Beji huweka nukta ya Seerr kwenye pembe. Bango Pana huonyesha hali juu ya bango zima.';
+  String get seerrBadgeStyleDescription =>
+      'Beji huweka nukta ya Seerr kwenye pembe. Bango Pana huonyesha hali juu ya bango zima.';
 
   @override
   String get seerrBadgeStyleBadge => 'Beji';
@@ -5853,37 +6171,41 @@ class AppLocalizationsSw extends AppLocalizations {
   String get seerrNotifyNewRequestsTitle => 'Arifa za maombi mapya';
 
   @override
-  String get seerrNotifyNewRequestsSubtitle => 'Nijulishe mtu anapowasilisha ombi';
+  String get seerrNotifyNewRequestsSubtitle =>
+      'Nijulishe mtu anapowasilisha ombi';
 
   @override
   String get seerrNotifyLibraryAddedTitle => 'Masasisho ya maombi';
 
   @override
-  String get seerrNotifyLibraryAddedSubtitle => 'Yaliyoidhinishwa, yaliyokataliwa, na yaliyoongezwa kwenye maktaba yako';
+  String get seerrNotifyLibraryAddedSubtitle =>
+      'Yaliyoidhinishwa, yaliyokataliwa, na yaliyoongezwa kwenye maktaba yako';
 
   @override
   String get seerrNotifyIssuesTitle => 'Masasisho ya matatizo';
 
   @override
-  String get seerrNotifyIssuesSubtitle => 'Matatizo mapya, majibu, na masuluhisho';
+  String get seerrNotifyIssuesSubtitle =>
+      'Matatizo mapya, majibu, na masuluhisho';
 
   @override
   String get seerrNotifyNewMediaTitle => 'Maudhui Mapya Yameongezwa';
 
   @override
-  String get seerrNotifyNewMediaSubtitle => 'Chochote kipya kinachoongezwa kwenye maktaba ya seva';
+  String get seerrNotifyNewMediaSubtitle =>
+      'Chochote kipya kinachoongezwa kwenye maktaba ya seva';
 
   @override
   String get seerrTestNotification => 'Tuma Arifa ya Jaribio';
 
   @override
-  String get seerrTestNotificationDesc => 'Thibitisha uwasilishaji wa arifa za programu na za chinichini';
+  String get seerrTestNotificationDesc =>
+      'Thibitisha uwasilishaji wa arifa za programu na za chinichini';
 
   @override
   String seerrTestNotificationSentBody(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -5897,10 +6219,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get seerrTestNotificationPushDisabled => 'Arifa ya ndani ya programu imetumwa. Arifa zinazotumwa kutoka seva hazijawashwa.';
+  String get seerrTestNotificationPushDisabled =>
+      'Arifa ya ndani ya programu imetumwa. Arifa zinazotumwa kutoka seva hazijawashwa.';
 
   @override
-  String get seerrTestNotificationFailed => 'Imeshindwa kutuma arifa ya jaribio';
+  String get seerrTestNotificationFailed =>
+      'Imeshindwa kutuma arifa ya jaribio';
 
   @override
   String get seerrPushServerStatus => 'Arifa za Seva';
@@ -5918,10 +6242,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get notificationsTitle => 'Arifa';
 
   @override
-  String get notificationsSettingsSubtitle => 'Arifa kutoka kwenye seva yako, saa za utulivu na historia';
+  String get notificationsSettingsSubtitle =>
+      'Arifa kutoka kwenye seva yako, saa za utulivu na historia';
 
   @override
-  String get notificationsSeerrLink => 'Chagua arifa za maombi, matatizo na maktaba unazotaka kupokea';
+  String get notificationsSeerrLink =>
+      'Chagua arifa za maombi, matatizo na maktaba unazotaka kupokea';
 
   @override
   String get notificationsLibrarySection => 'Maktaba';
@@ -5930,19 +6256,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String get notificationsNewEpisodes => 'Vipindi Vipya';
 
   @override
-  String get notificationsNewEpisodesDescription => 'Filamu hutoa arifa kila wakati. Mifululizo unayotazama ni ile uliyoiweka kwenye vipendwa au uliyoianza.';
+  String get notificationsNewEpisodesDescription =>
+      'Filamu hutoa arifa kila wakati. Mifululizo unayotazama ni ile uliyoiweka kwenye vipendwa au uliyoianza.';
 
   @override
   String get notificationsNewEpisodesAll => 'Mifululizo yote';
 
   @override
-  String get notificationsNewEpisodesWatching => 'Mifululizo ninayotazama pekee';
+  String get notificationsNewEpisodesWatching =>
+      'Mifululizo ninayotazama pekee';
 
   @override
   String get notificationsRecordings => 'Rekodi';
 
   @override
-  String get notificationsRecordingsSubtitle => 'Wakati rekodi uliyoipangia ratiba inakamilika au inashindwa';
+  String get notificationsRecordingsSubtitle =>
+      'Wakati rekodi uliyoipangia ratiba inakamilika au inashindwa';
 
   @override
   String get notificationsOtherSection => 'Nyingine';
@@ -5951,7 +6280,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get quietHours => 'Saa za Utulivu';
 
   @override
-  String get quietHoursSubtitle => 'Shikilia arifa za simu na utume muhtasari mmoja saa hizo zinapoisha';
+  String get quietHoursSubtitle =>
+      'Shikilia arifa za simu na utume muhtasari mmoja saa hizo zinapoisha';
 
   @override
   String get quietHoursStart => 'Inaanza';
@@ -5966,7 +6296,6 @@ class AppLocalizationsSw extends AppLocalizations {
   String notificationHistoryUnread(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -5987,7 +6316,6 @@ class AppLocalizationsSw extends AppLocalizations {
   String testNotificationSent(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6004,7 +6332,6 @@ class AppLocalizationsSw extends AppLocalizations {
   String testNotificationRemoved(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6021,7 +6348,6 @@ class AppLocalizationsSw extends AppLocalizations {
   String testNotificationUnreachable(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6035,7 +6361,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get testNotificationNoDevices => 'Arifa ya ndani ya programu imetumwa. Hakuna vifaa vilivyosajiliwa kupokea arifa.';
+  String get testNotificationNoDevices =>
+      'Arifa ya ndani ya programu imetumwa. Hakuna vifaa vilivyosajiliwa kupokea arifa.';
 
   @override
   String get notificationChannelGeneral => 'Jumla';
@@ -6073,10 +6400,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get discoverRows => 'Ukurasa wa Ugunduzi wa Seerr';
 
   @override
-  String get discoverRowsDescriptionPlugin => 'Washa safu za kuonyesha kwenye ukurasa mkuu wa Seerr. Buruta ili kupanga upya. Mpangilio maalum husawazishwa na Moonbase.';
+  String get discoverRowsDescriptionPlugin =>
+      'Washa safu za kuonyesha kwenye ukurasa mkuu wa Seerr. Buruta ili kupanga upya. Mpangilio maalum husawazishwa na Moonbase.';
 
   @override
-  String get discoverRowsDescription => 'Washa safu za kuonyesha kwenye ukurasa mkuu wa Seerr. Buruta ili kupanga upya. Mpangilio maalum husawazishwa na Moonbase.';
+  String get discoverRowsDescription =>
+      'Washa safu za kuonyesha kwenye ukurasa mkuu wa Seerr. Buruta ili kupanga upya. Mpangilio maalum husawazishwa na Moonbase.';
 
   @override
   String get enabled => 'Imewashwa';
@@ -6105,28 +6434,34 @@ class AppLocalizationsSw extends AppLocalizations {
   String get checkForUpdatesNow => 'Angalia Sasisho Sasa';
 
   @override
-  String get checksLatestDesktopRelease => 'Huangalia toleo jipya zaidi la eneo-kazi la jukwaa hili';
+  String get checksLatestDesktopRelease =>
+      'Huangalia toleo jipya zaidi la eneo-kazi la jukwaa hili';
 
   @override
   String get youAreUpToDate => 'Umesasishwa.';
 
   @override
-  String get couldNotCheckForUpdates => 'Haikuweza kuangalia masasisho kwa sasa.';
+  String get couldNotCheckForUpdates =>
+      'Haikuweza kuangalia masasisho kwa sasa.';
 
   @override
-  String get noCompatibleUpdate => 'Hakuna kifurushi kinachooana cha sasisho kilichopatikana kwa mfumo huu.';
+  String get noCompatibleUpdate =>
+      'Hakuna kifurushi kinachooana cha sasisho kilichopatikana kwa mfumo huu.';
 
   @override
-  String get updateChecksNotSupported => 'Ukaguzi wa sasisho hautumiki kwenye mfumo huu.';
+  String get updateChecksNotSupported =>
+      'Ukaguzi wa sasisho hautumiki kwenye mfumo huu.';
 
   @override
   String get updateNotificationsDisabled => 'Arifa za sasisho zimezimwa.';
 
   @override
-  String get pleaseWaitBeforeChecking => 'Tafadhali subiri kabla ya kuangalia tena.';
+  String get pleaseWaitBeforeChecking =>
+      'Tafadhali subiri kabla ya kuangalia tena.';
 
   @override
-  String get latestUpdateAlreadyShown => 'Sasisho la hivi punde tayari limeonyeshwa.';
+  String get latestUpdateAlreadyShown =>
+      'Sasisho la hivi punde tayari limeonyeshwa.';
 
   @override
   String get updateAvailable => 'Sasisho linapatikana.';
@@ -6140,7 +6475,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get updateNotifications => 'Sasisha Arifa';
 
   @override
-  String get showWhenUpdatesAvailable => 'Onyesha wakati masasisho yanapatikana';
+  String get showWhenUpdatesAvailable =>
+      'Onyesha wakati masasisho yanapatikana';
 
   @override
   String updateAvailableTitle(String version) {
@@ -6154,7 +6490,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get downloadingUpdate => 'Inapakua sasisho...';
 
   @override
-  String get updateDownloadFailed => 'Imeshindwa kupakua. Tafadhali jaribu tena.';
+  String get updateDownloadFailed =>
+      'Imeshindwa kupakua. Tafadhali jaribu tena.';
 
   @override
   String get openReleasesPage => 'Fungua Ukurasa wa Matoleo';
@@ -6166,10 +6503,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get watchedIndicatorsBackdrops => 'Viashiria vilivyotazamwa, mandhari';
 
   @override
-  String get focusColorWatchedIndicatorsBackdrops => 'Rangi ya kuzingatia, viashiria vilivyotazamwa, mandhari';
+  String get focusColorWatchedIndicatorsBackdrops =>
+      'Rangi ya kuzingatia, viashiria vilivyotazamwa, mandhari';
 
   @override
-  String get navbarStyleToolbarAppearance => 'Mtindo wa Upau wa Uelekezaji, vifungo vya upau wa vidhibiti, mwonekano';
+  String get navbarStyleToolbarAppearance =>
+      'Mtindo wa Upau wa Uelekezaji, vifungo vya upau wa vidhibiti, mwonekano';
 
   @override
   String get featuredContentAppearance => 'Maudhui yaliyoangaziwa, mwonekano';
@@ -6369,7 +6708,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestRefused => 'Ombi halikuondolewa. Limejaribiwa tena, au sehemu yake imefika.';
+  String get removeFailedRequestRefused =>
+      'Ombi halikuondolewa. Limejaribiwa tena, au sehemu yake imefika.';
 
   @override
   String removeOthersFailedRequestForTitle(String title, String name) {
@@ -6377,10 +6717,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestError => 'Haikuwezekana kuondoa ombi. Jaribu tena.';
+  String get removeFailedRequestError =>
+      'Haikuwezekana kuondoa ombi. Jaribu tena.';
 
   @override
-  String get itemNotFoundInLibrary => 'Kipengee hakipatikani kwenye maktaba yako ya BooPlayer';
+  String get itemNotFoundInLibrary =>
+      'Kipengee hakipatikani kwenye maktaba yako ya BooPlayer';
 
   @override
   String get errorSearchingLibrary => 'Hitilafu katika kutafuta maktaba';
@@ -6417,22 +6759,27 @@ class AppLocalizationsSw extends AppLocalizations {
   String get allSeasons => 'Misimu Yote';
 
   @override
-  String get seerrSeriesContinuing => 'Mfululizo Unaendelea · Misimu Ijayo Inaweza Kuombwa';
+  String get seerrSeriesContinuing =>
+      'Mfululizo Unaendelea · Misimu Ijayo Inaweza Kuombwa';
 
   @override
-  String get seerrSeriesMatchDescription => 'Hatukuweza kulinganisha mfululizo huu kiotomatiki. Chagua unaofaa hapa chini.';
+  String get seerrSeriesMatchDescription =>
+      'Hatukuweza kulinganisha mfululizo huu kiotomatiki. Chagua unaofaa hapa chini.';
 
   @override
-  String get seerrSeriesNoMatch => 'Hatukuweza kupata mfululizo unaolingana, kwa hivyo hauwezi kuombwa.';
+  String get seerrSeriesNoMatch =>
+      'Hatukuweza kupata mfululizo unaolingana, kwa hivyo hauwezi kuombwa.';
 
   @override
-  String get seerrSeriesMatchFailed => 'Sonarr haikuweza kupata mfululizo unaolingana, au haikufikiwa. Jaribu tena, au angalia mfululizo huu kwenye Seerr.';
+  String get seerrSeriesMatchFailed =>
+      'Sonarr haikuweza kupata mfululizo unaolingana, au haikufikiwa. Jaribu tena, au angalia mfululizo huu kwenye Seerr.';
 
   @override
   String get advancedOptions => 'Chaguzi za Juu';
 
   @override
-  String get noServiceServersConfigured => 'Hakuna seva za huduma zilizosanidiwa';
+  String get noServiceServersConfigured =>
+      'Hakuna seva za huduma zilizosanidiwa';
 
   @override
   String get server => 'Seva';
@@ -6583,7 +6930,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get issueDetailsOptional => 'Maelezo (si lazima)';
 
   @override
-  String get issueDetailsRequiredHint => 'Eleza tatizo ili kuliripoti chini ya Nyingine.';
+  String get issueDetailsRequiredHint =>
+      'Eleza tatizo ili kuliripoti chini ya Nyingine.';
 
   @override
   String issueDetailsTooLong(int max) {
@@ -6591,10 +6939,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get issueReportPrivate => 'Ni wewe na wasimamizi pekee mnaoweza kuona ripoti yako.';
+  String get issueReportPrivate =>
+      'Ni wewe na wasimamizi pekee mnaoweza kuona ripoti yako.';
 
   @override
-  String get issueReportSharedWithTracker => 'Ni wewe na wasimamizi pekee mnaoweza kuona ripoti yako kwenye Silo. Pia hutumwa, pamoja na jina lako, kwenye mfumo wa kufuatilia matatizo unaotumiwa na wasimamizi.';
+  String get issueReportSharedWithTracker =>
+      'Ni wewe na wasimamizi pekee mnaoweza kuona ripoti yako kwenye Silo. Pia hutumwa, pamoja na jina lako, kwenye mfumo wa kufuatilia matatizo unaotumiwa na wasimamizi.';
 
   @override
   String get issueReported => 'Tatizo limeripotiwa';
@@ -6619,34 +6969,42 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get issueCommentSharedWithTracker => 'Maoni pia hutumwa kwenye mfumo wa kufuatilia matatizo unaotumiwa na wasimamizi wa seva yako.';
+  String get issueCommentSharedWithTracker =>
+      'Maoni pia hutumwa kwenye mfumo wa kufuatilia matatizo unaotumiwa na wasimamizi wa seva yako.';
 
   @override
   String get withdrawIssueAction => 'Ondoa ripoti ya tatizo';
 
   @override
-  String get withdrawIssueConfirm => 'Ondoa ripoti ya tatizo hili? Ripoti na maoni yako yatafutwa.';
+  String get withdrawIssueConfirm =>
+      'Ondoa ripoti ya tatizo hili? Ripoti na maoni yako yatafutwa.';
 
   @override
-  String get deleteSiloIssueConfirm => 'Futa tatizo hili? Ripoti zake na rekodi ya matukio zitafutwa. Nakala yoyote iliyo kwenye kifuatiliaji cha matatizo itabaki.';
+  String get deleteSiloIssueConfirm =>
+      'Futa tatizo hili? Ripoti zake na rekodi ya matukio zitafutwa. Nakala yoyote iliyo kwenye kifuatiliaji cha matatizo itabaki.';
 
   @override
-  String get issueReportDisabled => 'Kuripoti matatizo kumezimwa kwenye seva hii.';
+  String get issueReportDisabled =>
+      'Kuripoti matatizo kumezimwa kwenye seva hii.';
 
   @override
   String get issueReportUnavailable => 'Maudhui haya hayapatikani tena kwako.';
 
   @override
-  String get issueReportQuota => 'Una ripoti nyingi sana ambazo hazijashughulikiwa. Unaweza kuripoti zaidi baadhi zikishatatuliwa.';
+  String get issueReportQuota =>
+      'Una ripoti nyingi sana ambazo hazijashughulikiwa. Unaweza kuripoti zaidi baadhi zikishatatuliwa.';
 
   @override
-  String get issueReportLater => 'Huwezi kuripoti matatizo zaidi kwa sasa. Jaribu tena baadaye.';
+  String get issueReportLater =>
+      'Huwezi kuripoti matatizo zaidi kwa sasa. Jaribu tena baadaye.';
 
   @override
-  String get issueReportFailed => 'Imeshindwa kuripoti tatizo hili. Jaribu tena.';
+  String get issueReportFailed =>
+      'Imeshindwa kuripoti tatizo hili. Jaribu tena.';
 
   @override
-  String get issueActionFailed => 'Imeshindwa kusasisha tatizo hili. Jaribu tena.';
+  String get issueActionFailed =>
+      'Imeshindwa kusasisha tatizo hili. Jaribu tena.';
 
   @override
   String get whatsWrong => 'Kuna tatizo gani?';
@@ -6944,37 +7302,45 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminExitTooltip => 'Ondoka kwa Msimamizi';
 
   @override
-  String get adminPremiereNoteLiveTv => 'TV ya Moja kwa Moja inahitaji Emby Premiere. Bila hiyo, seva haileti vituo wala kurekodi chochote.';
+  String get adminPremiereNoteLiveTv =>
+      'TV ya Moja kwa Moja inahitaji Emby Premiere. Bila hiyo, seva haileti vituo wala kurekodi chochote.';
 
   @override
-  String get adminPremiereNoteBackups => 'Hifadhi Rudufu na Urejeshaji unahitaji Emby Premiere baada ya muda wa majaribio kuisha.';
+  String get adminPremiereNoteBackups =>
+      'Hifadhi Rudufu na Urejeshaji unahitaji Emby Premiere baada ya muda wa majaribio kuisha.';
 
   @override
   String get adminGeneralRunAtStartup => 'Endesha seva wakati wa kuwasha';
 
   @override
-  String get adminGeneralLaunchWebApp => 'Fungua programu ya wavuti kwenye kivinjari seva inapowashwa';
+  String get adminGeneralLaunchWebApp =>
+      'Fungua programu ya wavuti kwenye kivinjari seva inapowashwa';
 
   @override
-  String get adminGeneralBannerText => 'Maandishi ya bango pana kwenye skrini ya mwanzo';
+  String get adminGeneralBannerText =>
+      'Maandishi ya bango pana kwenye skrini ya mwanzo';
 
   @override
-  String get adminGeneralBannerTextHelp => 'Huonyeshwa kwa kila mtumiaji kwenye skrini yake ya mwanzo';
+  String get adminGeneralBannerTextHelp =>
+      'Huonyeshwa kwa kila mtumiaji kwenye skrini yake ya mwanzo';
 
   @override
   String get adminGeneralSectionMaintenance => 'Hali ya matengenezo';
 
   @override
-  String get adminGeneralMaintenanceMode => 'Weka seva kwenye hali ya matengenezo';
+  String get adminGeneralMaintenanceMode =>
+      'Weka seva kwenye hali ya matengenezo';
 
   @override
-  String get adminGeneralMaintenanceModeHelp => 'Watumiaji huona ujumbe wa matengenezo pekee.';
+  String get adminGeneralMaintenanceModeHelp =>
+      'Watumiaji huona ujumbe wa matengenezo pekee.';
 
   @override
   String get adminGeneralMaintenanceMessage => 'Ujumbe wa matengenezo';
 
   @override
-  String get adminGeneralMaintenanceMessageHelp => 'Acha wazi ili kuonyesha ujumbe wa jumla katika lugha ya kila mtumiaji.';
+  String get adminGeneralMaintenanceMessageHelp =>
+      'Acha wazi ili kuonyesha ujumbe wa jumla katika lugha ya kila mtumiaji.';
 
   @override
   String get adminGeneralSectionUpdates => 'Masasisho ya kiotomatiki';
@@ -6983,10 +7349,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminGeneralAutoUpdate => 'Sasisha seva kiotomatiki';
 
   @override
-  String get adminGeneralAutoRestart => 'Anzisha upya kiotomatiki ili kutumia masasisho';
+  String get adminGeneralAutoRestart =>
+      'Anzisha upya kiotomatiki ili kutumia masasisho';
 
   @override
-  String get adminGeneralAutoRestartHelp => 'Seva huanzishwa upya tu wakati hakuna watumiaji wanaotumika.';
+  String get adminGeneralAutoRestartHelp =>
+      'Seva huanzishwa upya tu wakati hakuna watumiaji wanaotumika.';
 
   @override
   String adminTaskTriggerSystemEvent(String event) {
@@ -6994,13 +7362,16 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminPluginNeedsPremiere => 'Inahitaji Emby Premiere baada ya majaribio ya bure ya siku 14';
+  String get adminPluginNeedsPremiere =>
+      'Inahitaji Emby Premiere baada ya majaribio ya bure ya siku 14';
 
   @override
-  String get adminEmbyBackupsHelp => 'Emby hutengeneza hifadhi rudufu kupitia programu-jalizi yake ya Hifadhi Rudufu na Urejeshaji.';
+  String get adminEmbyBackupsHelp =>
+      'Emby hutengeneza hifadhi rudufu kupitia programu-jalizi yake ya Hifadhi Rudufu na Urejeshaji.';
 
   @override
-  String get adminEmbyBackupsNoPlugin => 'Programu-jalizi ya Hifadhi Rudufu na Urejeshaji haijasakinishwa. Isakinishe kutoka kwenye orodha ya programu-jalizi ili kutengeneza hifadhi rudufu ya seva hii.';
+  String get adminEmbyBackupsNoPlugin =>
+      'Programu-jalizi ya Hifadhi Rudufu na Urejeshaji haijasakinishwa. Isakinishe kutoka kwenye orodha ya programu-jalizi ili kutengeneza hifadhi rudufu ya seva hii.';
 
   @override
   String get adminEmbyBackupNow => 'Hifadhi rudufu sasa';
@@ -7025,19 +7396,24 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminEmbyRestoreServerId => 'Rejesha kitambulisho cha seva';
 
   @override
-  String get adminEmbyRestoreServerIdHelp => 'Zima chaguo hili unaporejesha hifadhi rudufu ileile kwenye seva zaidi ya moja.';
+  String get adminEmbyRestoreServerIdHelp =>
+      'Zima chaguo hili unaporejesha hifadhi rudufu ileile kwenye seva zaidi ya moja.';
 
   @override
-  String get adminEmbyRestoreShuttingDown => 'Urejeshaji umekamilika na seva inazimwa. Iwashe tena ikiwa haitaanza upya yenyewe.';
+  String get adminEmbyRestoreShuttingDown =>
+      'Urejeshaji umekamilika na seva inazimwa. Iwashe tena ikiwa haitaanza upya yenyewe.';
 
   @override
-  String get adminHiddenRemotely => 'Ficha kwenye skrini za kuingia ukiwa umeunganishwa kutoka mbali';
+  String get adminHiddenRemotely =>
+      'Ficha kwenye skrini za kuingia ukiwa umeunganishwa kutoka mbali';
 
   @override
-  String get adminHiddenFromUnusedDevices => 'Ficha kwenye skrini za kuingia za vifaa ambavyo hajawahi kuingia';
+  String get adminHiddenFromUnusedDevices =>
+      'Ficha kwenye skrini za kuingia za vifaa ambavyo hajawahi kuingia';
 
   @override
-  String get adminSimultaneousStreamLimitHelp => 'Hudhibiti idadi ya video ambazo mtumiaji huyu anaweza kucheza kwa wakati mmoja.';
+  String get adminSimultaneousStreamLimitHelp =>
+      'Hudhibiti idadi ya video ambazo mtumiaji huyu anaweza kucheza kwa wakati mmoja.';
 
   @override
   String get adminUnlimited => 'Bila kikomo';
@@ -7046,7 +7422,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminAutoRemoteQuality => 'Ubora wa mbali wa kiotomatiki (Mbps)';
 
   @override
-  String get adminAutoRemoteQualityHelp => 'Hutumika ukiwa mbali kichezaji kinapowekwa kwenye ubora wa kiotomatiki. Acha wazi ili itambuliwe.';
+  String get adminAutoRemoteQualityHelp =>
+      'Hutumika ukiwa mbali kichezaji kinapowekwa kwenye ubora wa kiotomatiki. Acha wazi ili itambuliwe.';
 
   @override
   String get adminAllowCameraUpload => 'Ruhusu upakiaji wa kamera';
@@ -7058,13 +7435,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminAllowMediaConversion => 'Ruhusu ugeuzaji wa midia';
 
   @override
-  String get adminAllowSyncTranscoding => 'Ruhusu upakuaji unaohitaji ugeuzaji umbizo';
+  String get adminAllowSyncTranscoding =>
+      'Ruhusu upakuaji unaohitaji ugeuzaji umbizo';
 
   @override
-  String get adminAllowSharingPersonalItems => 'Ruhusu kushiriki orodha za kucheza na watumiaji wengine';
+  String get adminAllowSharingPersonalItems =>
+      'Ruhusu kushiriki orodha za kucheza na watumiaji wengine';
 
   @override
-  String get adminAllowPreferenceAccess => 'Ruhusu kubadilisha nenosiri lake na picha yake ya wasifu';
+  String get adminAllowPreferenceAccess =>
+      'Ruhusu kubadilisha nenosiri lake na picha yake ya wasifu';
 
   @override
   String get adminTagMode => 'Hali ya lebo';
@@ -7073,10 +7453,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminEmbyConnect => 'Emby Unganisha';
 
   @override
-  String get adminEmbyConnectUser => 'Jina la mtumiaji au barua pepe ya Emby Connect';
+  String get adminEmbyConnectUser =>
+      'Jina la mtumiaji au barua pepe ya Emby Connect';
 
   @override
-  String get adminEmbyConnectHelp => 'Humruhusu mtumiaji huyu kuingia kupitia programu yoyote ya Emby bila kujua anwani ya seva.';
+  String get adminEmbyConnectHelp =>
+      'Humruhusu mtumiaji huyu kuingia kupitia programu yoyote ya Emby bila kujua anwani ya seva.';
 
   @override
   String get adminEmbyConnectLink => 'Unganisha';
@@ -7088,25 +7470,30 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminEmbyConnectLinked => 'Imeunganishwa na Emby Connect';
 
   @override
-  String get adminEmbyConnectPending => 'Mwaliko umetumwa. Muunganisho utakamilika akishaukubali.';
+  String get adminEmbyConnectPending =>
+      'Mwaliko umetumwa. Muunganisho utakamilika akishaukubali.';
 
   @override
-  String get adminEmbyConnectUnlinked => 'Muunganisho wa Emby Connect umeondolewa';
+  String get adminEmbyConnectUnlinked =>
+      'Muunganisho wa Emby Connect umeondolewa';
 
   @override
-  String get adminEmbyConnectNotFound => 'Hakuna akaunti ya Emby Connect yenye jina hilo la mtumiaji au barua pepe hiyo.';
+  String get adminEmbyConnectNotFound =>
+      'Hakuna akaunti ya Emby Connect yenye jina hilo la mtumiaji au barua pepe hiyo.';
 
   @override
   String get adminLibImportPlaylists => 'Leta faili za orodha za kucheza';
 
   @override
-  String get adminLibExcludeFromSearch => 'Usijumuishe kwenye utafutaji wa jumla';
+  String get adminLibExcludeFromSearch =>
+      'Usijumuishe kwenye utafutaji wa jumla';
 
   @override
   String get adminLibForcedSubtitlesOnly => 'Pakua manukuu ya lazima pekee';
 
   @override
-  String get adminLibImportCollections => 'Leta mikusanyiko kutoka kwenye vipakuzi vya metadata';
+  String get adminLibImportCollections =>
+      'Leta mikusanyiko kutoka kwenye vipakuzi vya metadata';
 
   @override
   String get adminLibThumbnailInterval => 'Muda kati ya picha ndogo za hakiki';
@@ -7120,7 +7507,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibThumbnailAtChapters => 'Kwenye alama za sura';
 
   @override
-  String get adminLibSaveThumbnailsWithMedia => 'Hifadhi picha ndogo za hakiki kwenye folda za midia';
+  String get adminLibSaveThumbnailsWithMedia =>
+      'Hifadhi picha ndogo za hakiki kwenye folda za midia';
 
   @override
   String get adminLibrarySectionMarkers => 'Alama za utangulizi';
@@ -7129,13 +7517,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibIntroDetection => 'Tambua tangulizi';
 
   @override
-  String get adminLibIntroDetectionDuringScan => 'Tambua tangulizi wakati wa ukaguzi wa maktaba';
+  String get adminLibIntroDetectionDuringScan =>
+      'Tambua tangulizi wakati wa ukaguzi wa maktaba';
 
   @override
   String get adminProviderEmbyGuide => 'Data ya Mwongozo wa Emby';
 
   @override
-  String get adminLiveTvEmbyGuideSelectLineup => 'Chagua orodha ya vituo. Kama hakuna iliyoorodheshwa, kagua msimbo wa posta. Orodha za vituo zinahitaji Emby Premiere.';
+  String get adminLiveTvEmbyGuideSelectLineup =>
+      'Chagua orodha ya vituo. Kama hakuna iliyoorodheshwa, kagua msimbo wa posta. Orodha za vituo zinahitaji Emby Premiere.';
 
   @override
   String get adminLiveTvWakeServer => 'Amsha seva kwa ajili ya rekodi';
@@ -7144,94 +7534,117 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminDrawerLiveTvChannels => 'Vituo vya TV ya Moja kwa Moja';
 
   @override
-  String get adminPageDescLiveTvChannels => 'Washa na uzime vituo na upange mpangilio wake';
+  String get adminPageDescLiveTvChannels =>
+      'Washa na uzime vituo na upange mpangilio wake';
 
   @override
-  String get adminLiveTvChannelsEmpty => 'Hakuna vituo bado. Vitaonekana hapa kipokea mawimbi kikishawekwa na seva ikishaleta vituo vyake.';
+  String get adminLiveTvChannelsEmpty =>
+      'Hakuna vituo bado. Vitaonekana hapa kipokea mawimbi kikishawekwa na seva ikishaleta vituo vyake.';
 
   @override
   String get adminTranscodingHwaAdvanced => 'Ya Kina';
 
   @override
-  String get adminTranscodingHwaHelp => 'Mipangilio ya kina hukuruhusu kuchagua na kupanga kodeki za maunzi.';
+  String get adminTranscodingHwaHelp =>
+      'Mipangilio ya kina hukuruhusu kuchagua na kupanga kodeki za maunzi.';
 
   @override
-  String get adminTranscodingHwDecoders => 'Visimbuzi vya maunzi vinavyopendelewa';
+  String get adminTranscodingHwDecoders =>
+      'Visimbuzi vya maunzi vinavyopendelewa';
 
   @override
-  String get adminTranscodingHwEncoders => 'Visimbaji vya maunzi vinavyopendelewa';
+  String get adminTranscodingHwEncoders =>
+      'Visimbaji vya maunzi vinavyopendelewa';
 
   @override
-  String get adminTranscodingTempPathHelp => 'Mahali ambapo kigeuza umbizo huhifadhi faili zake za kazi. Acha wazi ili kutumia folda ya data ya seva.';
+  String get adminTranscodingTempPathHelp =>
+      'Mahali ambapo kigeuza umbizo huhifadhi faili zake za kazi. Acha wazi ili kutumia folda ya data ya seva.';
 
   @override
-  String get adminTranscodingThrottleHelp => 'Hupunguza kasi ya ugeuzaji umbizo bafa ikishajaa vya kutosha, ili kupunguza matumizi ya CPU.';
+  String get adminTranscodingThrottleHelp =>
+      'Hupunguza kasi ya ugeuzaji umbizo bafa ikishajaa vya kutosha, ili kupunguza matumizi ya CPU.';
 
   @override
-  String get adminTranscodingDownmixHelp => 'Huongeza kiwango cha sauti wakati mikondo ya sauti inapochanganywa kuwa michache. 1 huhifadhi kiwango cha awali.';
+  String get adminTranscodingDownmixHelp =>
+      'Huongeza kiwango cha sauti wakati mikondo ya sauti inapochanganywa kuwa michache. 1 huhifadhi kiwango cha awali.';
 
   @override
   String get adminTranscodingFontExtraction => 'Ruhusu kutoa fonti papo hapo';
 
   @override
-  String get adminTranscodingMaxResolution => 'Mwonekano wa juu zaidi wa ugeuzaji umbizo';
+  String get adminTranscodingMaxResolution =>
+      'Mwonekano wa juu zaidi wa ugeuzaji umbizo';
 
   @override
-  String get adminTranscodingMaxResolutionHelp => 'Kikomo kwa kila ugeuzaji umbizo, bila kujali ubora ambao programu inauomba.';
+  String get adminTranscodingMaxResolutionHelp =>
+      'Kikomo kwa kila ugeuzaji umbizo, bila kujali ubora ambao programu inauomba.';
 
   @override
-  String get adminTranscodingToneMapSoftware => 'Usawazishaji wa mwanga na rangi katika ugeuzaji umbizo wa programu';
+  String get adminTranscodingToneMapSoftware =>
+      'Usawazishaji wa mwanga na rangi katika ugeuzaji umbizo wa programu';
 
   @override
-  String get adminTranscodingToneMapHardware => 'Usawazishaji wa mwanga na rangi katika ugeuzaji umbizo wa maunzi';
+  String get adminTranscodingToneMapHardware =>
+      'Usawazishaji wa mwanga na rangi katika ugeuzaji umbizo wa maunzi';
 
   @override
-  String get adminTranscodingToneMapHelp => 'Huzuia video ya HDR kuonekana yenye giza na iliyofifia inapogeuzwa umbizo.';
+  String get adminTranscodingToneMapHelp =>
+      'Huzuia video ya HDR kuonekana yenye giza na iliyofifia inapogeuzwa umbizo.';
 
   @override
   String get adminNetworkingLocalAddress => 'Anwani ya IP ya ndani';
 
   @override
-  String get adminNetworkingLocalAddressHelp => 'Anwani ya ndani ambayo seva hutoa kwa programu. Acha wazi ili itambuliwe kiotomatiki.';
+  String get adminNetworkingLocalAddressHelp =>
+      'Anwani ya ndani ambayo seva hutoa kwa programu. Acha wazi ili itambuliwe kiotomatiki.';
 
   @override
-  String get adminNetworkingBehindProxy => 'HTTPS inasimamiwa na proksi ya kinyume';
+  String get adminNetworkingBehindProxy =>
+      'HTTPS inasimamiwa na proksi ya kinyume';
 
   @override
   String get adminNetworkingExternalDomain => 'Kikoa cha nje';
 
   @override
-  String get adminNetworkingExternalDomainHelp => 'Kikoa au jina la DNS inayobadilika kwa miunganisho ya mbali, bila itifaki au mlango. Cheti maalum kinakihitaji.';
+  String get adminNetworkingExternalDomainHelp =>
+      'Kikoa au jina la DNS inayobadilika kwa miunganisho ya mbali, bila itifaki au mlango. Cheti maalum kinakihitaji.';
 
   @override
   String get adminNetworkingUpnp => 'Washa upangaji wa milango wa kiotomatiki';
 
   @override
-  String get adminNetworkingUpnpHelp => 'Hujaribu kuunganisha mlango wa umma na mlango wa ndani kwa kutumia UPnP. Baadhi ya ruta haziungi mkono kipengele hiki.';
+  String get adminNetworkingUpnpHelp =>
+      'Hujaribu kuunganisha mlango wa umma na mlango wa ndani kwa kutumia UPnP. Baadhi ya ruta haziungi mkono kipengele hiki.';
 
   @override
-  String get adminNetworkingProxyHeaders => 'Soma vichwa vya proksi ili kupata anwani za wateja';
+  String get adminNetworkingProxyHeaders =>
+      'Soma vichwa vya proksi ili kupata anwani za wateja';
 
   @override
-  String get adminNetworkingProxyHeadersHelp => 'Hutumia vichwa kama X-Forwarded-For kupata anwani ya kila mteja. Washa chaguo hili tu nyuma ya proksi ya kinyume.';
+  String get adminNetworkingProxyHeadersHelp =>
+      'Hutumia vichwa kama X-Forwarded-For kupata anwani ya kila mteja. Washa chaguo hili tu nyuma ya proksi ya kinyume.';
 
   @override
-  String get adminNetworkingProxyHeadersRemote => 'Pale tu vinapokuwa na anwani za mbali';
+  String get adminNetworkingProxyHeadersRemote =>
+      'Pale tu vinapokuwa na anwani za mbali';
 
   @override
   String get adminNetworkingIpv4Only => 'Tumia IPv4 kwa maombi yanayotoka';
 
   @override
-  String get adminNetworkingIpv4OnlyHelp => 'Endapo watoa huduma za metadata na huduma nyingine haziwezi kufikiwa kupitia IPv6.';
+  String get adminNetworkingIpv4OnlyHelp =>
+      'Endapo watoa huduma za metadata na huduma nyingine haziwezi kufikiwa kupitia IPv6.';
 
   @override
   String get adminOnePerLine => 'Moja kwa kila mstari';
 
   @override
-  String get adminStreamingStreamLimit => 'Idadi ya juu zaidi ya mitiririko ya video kwa wakati mmoja';
+  String get adminStreamingStreamLimit =>
+      'Idadi ya juu zaidi ya mitiririko ya video kwa wakati mmoja';
 
   @override
-  String get adminStreamingStreamLimitHelp => 'Ni video ngapi zinaweza kuchezwa kwa wakati mmoja kwenye seva nzima. 0 inamaanisha hakuna kikomo.';
+  String get adminStreamingStreamLimitHelp =>
+      'Ni video ngapi zinaweza kuchezwa kwa wakati mmoja kwenye seva nzima. 0 inamaanisha hakuna kikomo.';
 
   @override
   String get adminSyncJobsConversions => 'Kazi za ugeuzaji';
@@ -7280,52 +7693,63 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPageDescDatabase => 'Ukubwa na matunzo ya hifadhi ya muda';
 
   @override
-  String get adminDatabaseWarning => 'Haya ni machaguo ya kina. Yaache kwenye mipangilio ya chaguo-msingi isipokuwa una sababu ya kuyabadilisha.';
+  String get adminDatabaseWarning =>
+      'Haya ni machaguo ya kina. Yaache kwenye mipangilio ya chaguo-msingi isipokuwa una sababu ya kuyabadilisha.';
 
   @override
-  String get adminDatabaseCacheSize => 'Ukubwa wa hifadhi ya muda ya hifadhidata (MB)';
+  String get adminDatabaseCacheSize =>
+      'Ukubwa wa hifadhi ya muda ya hifadhidata (MB)';
 
   @override
-  String get adminDatabaseCacheSizeHelp => 'Kiasi cha kila faili ya hifadhidata ambacho seva huhifadhi kwenye kumbukumbu. Kiasi kikubwa zaidi kinaweza kufanya seva iwe na kasi zaidi. Huanza kutumika baada ya kuwasha upya.';
+  String get adminDatabaseCacheSizeHelp =>
+      'Kiasi cha kila faili ya hifadhidata ambacho seva huhifadhi kwenye kumbukumbu. Kiasi kikubwa zaidi kinaweza kufanya seva iwe na kasi zaidi. Huanza kutumika baada ya kuwasha upya.';
 
   @override
   String get adminDatabaseOptimize => 'Boresha hifadhidata seva inapozimwa';
 
   @override
-  String get adminDatabaseOptimizeHelp => 'Kwa kawaida chaguo hili halifanyi chochote, lakini mara kwa mara huendesha uchambuzi unaosaidia hoja za seva. Kuzima seva kunaweza kuchukua muda mrefu zaidi.';
+  String get adminDatabaseOptimizeHelp =>
+      'Kwa kawaida chaguo hili halifanyi chochote, lakini mara kwa mara huendesha uchambuzi unaosaidia hoja za seva. Kuzima seva kunaweza kuchukua muda mrefu zaidi.';
 
   @override
   String get adminDatabaseAnalysisLimit => 'Kikomo cha safumlalo za uchambuzi';
 
   @override
-  String get adminDatabaseAnalysisLimitHelp => 'Takriban safumlalo ngapi za kila faharasa ambazo hatua ya uboreshaji husoma. Safumlalo nyingi zaidi hufanya kazi vizuri zaidi lakini zinaweza kuchelewesha kuzima seva.';
+  String get adminDatabaseAnalysisLimitHelp =>
+      'Takriban safumlalo ngapi za kila faharasa ambazo hatua ya uboreshaji husoma. Safumlalo nyingi zaidi hufanya kazi vizuri zaidi lakini zinaweza kuchelewesha kuzima seva.';
 
   @override
-  String get adminDatabaseVacuum => 'Safisha hifadhidata wakati wa uwashaji ujao';
+  String get adminDatabaseVacuum =>
+      'Safisha hifadhidata wakati wa uwashaji ujao';
 
   @override
-  String get adminDatabaseVacuumHelp => 'Hujenga upya faili ya hifadhidata ili itumie nafasi ndogo zaidi, jambo linaloweza kuboresha utendaji. Seva haiwezi kutumika wakati hatua hii inapofanya kazi na haionyeshi maendeleo, kwa hivyo usilazimishe kuifunga. Chaguo hili hujizima lenyewe baada ya uwashaji huo.';
+  String get adminDatabaseVacuumHelp =>
+      'Hujenga upya faili ya hifadhidata ili itumie nafasi ndogo zaidi, jambo linaloweza kuboresha utendaji. Seva haiwezi kutumika wakati hatua hii inapofanya kazi na haionyeshi maendeleo, kwa hivyo usilazimishe kuifunga. Chaguo hili hujizima lenyewe baada ya uwashaji huo.';
 
   @override
   String get adminDrawerCinemaIntros => 'Tangulizi za Sinema';
 
   @override
-  String get adminPageDescCinemaIntros => 'Vionjo na tangulizi kabla ya kucheza';
+  String get adminPageDescCinemaIntros =>
+      'Vionjo na tangulizi kabla ya kucheza';
 
   @override
   String get adminCinemaIntrosPlayBefore => 'Cheza tangulizi kabla ya';
 
   @override
-  String get adminCinemaIntrosUpcoming => 'Jumuisha vionjo vya filamu mpya na zijazo';
+  String get adminCinemaIntrosUpcoming =>
+      'Jumuisha vionjo vya filamu mpya na zijazo';
 
   @override
   String get adminCinemaIntrosOlder => 'Jumuisha vionjo vya filamu za zamani';
 
   @override
-  String get adminCinemaIntrosLibrary => 'Jumuisha vionjo vya filamu kwenye maktaba zangu';
+  String get adminCinemaIntrosLibrary =>
+      'Jumuisha vionjo vya filamu kwenye maktaba zangu';
 
   @override
-  String get adminCinemaIntrosLibraryHelp => 'Inahitaji vionjo vya ndani viwe vimewekwa.';
+  String get adminCinemaIntrosLibraryHelp =>
+      'Inahitaji vionjo vya ndani viwe vimewekwa.';
 
   @override
   String get adminCinemaIntrosCount => 'Idadi ya vionjo vya kucheza';
@@ -7334,16 +7758,20 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminCinemaIntrosParental => 'Udhibiti mahiri wa wazazi';
 
   @override
-  String get adminCinemaIntrosParentalHelp => 'Huchagua vionjo vyenye ukadiriaji sawa na au wa chini kuliko kile kinachotazamwa.';
+  String get adminCinemaIntrosParentalHelp =>
+      'Huchagua vionjo vyenye ukadiriaji sawa na au wa chini kuliko kile kinachotazamwa.';
 
   @override
-  String get adminCinemaIntrosUnwatchedOnly => 'Cheza tangulizi kabla ya maudhui ambayo hayajatazamwa pekee';
+  String get adminCinemaIntrosUnwatchedOnly =>
+      'Cheza tangulizi kabla ya maudhui ambayo hayajatazamwa pekee';
 
   @override
-  String get adminCinemaIntrosSimilarOnly => 'Cheza vionjo vinavyofanana na kile kinachotazamwa pekee';
+  String get adminCinemaIntrosSimilarOnly =>
+      'Cheza vionjo vinavyofanana na kile kinachotazamwa pekee';
 
   @override
-  String get adminCinemaIntrosSimilarOnlyHelp => 'Kulingana na aina, lebo, studio zinazofanana na kadhalika.';
+  String get adminCinemaIntrosSimilarOnlyHelp =>
+      'Kulingana na aina, lebo, studio zinazofanana na kadhalika.';
 
   @override
   String get adminCinemaIntrosCustom => 'Tangulizi maalum';
@@ -7352,13 +7780,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminCinemaIntrosCustomPath => 'Folda ya tangulizi maalum';
 
   @override
-  String get adminCinemaIntrosCustomPathHelp => 'Folda ya video. Moja huchaguliwa nasibu na kuchezwa baada ya vionjo.';
+  String get adminCinemaIntrosCustomPathHelp =>
+      'Folda ya video. Moja huchaguliwa nasibu na kuchezwa baada ya vionjo.';
 
   @override
   String get adminCinemaIntrosCodecPath => 'Folda ya tangulizi za kodeki';
 
   @override
-  String get adminCinemaIntrosCodecPathHelp => 'Folda ya video. Moja yenye jina la faili linalolingana na kodeki ya video, kodeki ya sauti, wasifu wa sauti au lebo huchezwa kabla ya filamu kuu.';
+  String get adminCinemaIntrosCodecPathHelp =>
+      'Folda ya video. Moja yenye jina la faili linalolingana na kodeki ya video, kodeki ya sauti, wasifu wa sauti au lebo huchezwa kabla ya filamu kuu.';
 
   @override
   String get adminDrawerDlna => 'DLNA';
@@ -7370,37 +7800,43 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminDlnaPlayTo => 'Washa DLNA Play To';
 
   @override
-  String get adminDlnaPlayToHelp => 'Emby inaweza kupata vifaa kwenye mtandao wako na kuvidhibiti ukiwa mbali.';
+  String get adminDlnaPlayToHelp =>
+      'Emby inaweza kupata vifaa kwenye mtandao wako na kuvidhibiti ukiwa mbali.';
 
   @override
   String get adminDlnaServer => 'Washa seva ya DLNA';
 
   @override
-  String get adminDlnaServerHelp => 'Huiruhusu seva kutiririsha midia kwenye vifaa vya DLNA.';
+  String get adminDlnaServerHelp =>
+      'Huiruhusu seva kutiririsha midia kwenye vifaa vya DLNA.';
 
   @override
   String get adminDlnaDefaultUser => 'Mtumiaji chaguo-msingi';
 
   @override
-  String get adminDlnaDefaultUserHelp => 'Maktaba za mtumiaji zinazoonekana na vifaa vilivyounganishwa. Wasifu wa kifaa unaweza kubatilisha chaguo hili.';
+  String get adminDlnaDefaultUserHelp =>
+      'Maktaba za mtumiaji zinazoonekana na vifaa vilivyounganishwa. Wasifu wa kifaa unaweza kubatilisha chaguo hili.';
 
   @override
   String get adminDlnaDebugLog => 'Washa kumbukumbu za utatuzi wa DLNA';
 
   @override
-  String get adminDlnaDebugLogHelp => 'Huunda faili kubwa za kumbukumbu. Washa chaguo hili tu wakati wa kutatua matatizo.';
+  String get adminDlnaDebugLogHelp =>
+      'Huunda faili kubwa za kumbukumbu. Washa chaguo hili tu wakati wa kutatua matatizo.';
 
   @override
   String get adminDrawerCameraUpload => 'Upakiaji wa Kamera';
 
   @override
-  String get adminPageDescCameraUpload => 'Mahali ambapo picha kutoka kwenye simu huhifadhiwa';
+  String get adminPageDescCameraUpload =>
+      'Mahali ambapo picha kutoka kwenye simu huhifadhiwa';
 
   @override
   String get adminCameraUploadPath => 'Folda ya upakiaji wa kamera';
 
   @override
-  String get adminCameraUploadPathHelp => 'Acha wazi ili kutumia folda chaguo-msingi. Folda maalum pia inapaswa kuongezwa kama maktaba.';
+  String get adminCameraUploadPathHelp =>
+      'Acha wazi ili kutumia folda chaguo-msingi. Folda maalum pia inapaswa kuongezwa kama maktaba.';
 
   @override
   String get adminCameraUploadSubfolders => 'Unda folda ndogo kwa kila kifaa';
@@ -7415,13 +7851,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminConversionsTempPath => 'Folda ya faili za muda';
 
   @override
-  String get adminConversionsTempPathHelp => 'Mahali ambapo midia huhifadhiwa inapokuwa inageuzwa.';
+  String get adminConversionsTempPathHelp =>
+      'Mahali ambapo midia huhifadhiwa inapokuwa inageuzwa.';
 
   @override
   String get adminConversionsFullSpeed => 'Geuza kwa kasi kamili';
 
   @override
-  String get adminConversionsFullSpeedHelp => 'Ugeuzaji huendeshwa polepole kwa chaguo-msingi ili kupunguza mzigo.';
+  String get adminConversionsFullSpeedHelp =>
+      'Ugeuzaji huendeshwa polepole kwa chaguo-msingi ili kupunguza mzigo.';
 
   @override
   String get adminDrawerPremiere => 'Emby Premiere';
@@ -7436,7 +7874,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPremiereInactive => 'Seva hii haina ufunguo wa Premiere.';
 
   @override
-  String get adminPremiereKeyInvalid => 'Ufunguo umewekwa lakini hautumiki. Huenda umeandikwa vibaya au muda wake umeisha.';
+  String get adminPremiereKeyInvalid =>
+      'Ufunguo umewekwa lakini hautumiki. Huenda umeandikwa vibaya au muda wake umeisha.';
 
   @override
   String get adminPremiereCurrentKey => 'Ufunguo wa sasa';
@@ -7445,7 +7884,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPremiereNewKey => 'Ufunguo mpya';
 
   @override
-  String get adminPremiereNewKeyHint => 'Bandika ufunguo kutoka kwenye barua pepe yako ya Emby Premiere.';
+  String get adminPremiereNewKeyHint =>
+      'Bandika ufunguo kutoka kwenye barua pepe yako ya Emby Premiere.';
 
   @override
   String get adminPremiereSaveKey => 'Hifadhi Ufunguo';
@@ -7454,7 +7894,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPremiereRemoveKey => 'Ondoa Ufunguo';
 
   @override
-  String get adminPremiereKeyRejected => 'Emby ilihifadhi ufunguo lakini haikuukubali.';
+  String get adminPremiereKeyRejected =>
+      'Emby ilihifadhi ufunguo lakini haikuukubali.';
 
   @override
   String get adminPremiereLoadFailed => 'Imeshindwa kupakia hali ya Premiere';
@@ -7463,10 +7904,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get embyPremiereRequiredTitle => 'Emby Premiere inahitajika';
 
   @override
-  String get embyPremiereRequiredBody => 'Hii inahitaji usajili wa Emby Premiere unaotumika kwenye seva.';
+  String get embyPremiereRequiredBody =>
+      'Hii inahitaji usajili wa Emby Premiere unaotumika kwenye seva.';
 
   @override
-  String get embyPremiereRequiredSaveBody => 'Hii inahitaji usajili wa Emby Premiere unaotumika. Emby inahifadhi mpangilio huu lakini haitautumia hadi Premiere itakapokuwa inatumika.';
+  String get embyPremiereRequiredSaveBody =>
+      'Hii inahitaji usajili wa Emby Premiere unaotumika. Emby inahifadhi mpangilio huu lakini haitautumia hadi Premiere itakapokuwa inatumika.';
 
   @override
   String get embyPremiereLearnMore => 'Jifunze Zaidi';
@@ -7478,7 +7921,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get embyPremiereEnterKey => 'Ingiza Ufunguo';
 
   @override
-  String get adminPremiereNote => 'Inahitaji Emby Premiere. Seva inahifadhi mpangilio huu lakini haitautumia hadi Premiere itakapokuwa inatumika.';
+  String get adminPremiereNote =>
+      'Inahitaji Emby Premiere. Seva inahifadhi mpangilio huu lakini haitautumia hadi Premiere itakapokuwa inatumika.';
 
   @override
   String adminExternalIdLabel(String name) {
@@ -7504,10 +7948,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminExternalIdTypeBook => 'Kitabu';
 
   @override
-  String get adminPlaybackHwAccelWarning => 'Uongezaji kasi wa maunzi unaweza kutokuwa thabiti kwenye baadhi ya mifumo. Hakikisha mfumo wa uendeshaji na viendeshi vya video vimesasishwa, na urejeshe mpangilio huu kwenye Hakuna ikiwa video itaacha kucheza.';
+  String get adminPlaybackHwAccelWarning =>
+      'Uongezaji kasi wa maunzi unaweza kutokuwa thabiti kwenye baadhi ya mifumo. Hakikisha mfumo wa uendeshaji na viendeshi vya video vimesasishwa, na urejeshe mpangilio huu kwenye Hakuna ikiwa video itaacha kucheza.';
 
   @override
-  String get adminLibMetadataChangeHelp => 'Mabadiliko kwenye mipangilio ya metadata yanatumika kwa maudhui mapya. Ili kusasisha maudhui yaliyopo, yaonyeshe upya kutoka kwenye ukurasa wake wa maelezo au onyesha upya maktaba.';
+  String get adminLibMetadataChangeHelp =>
+      'Mabadiliko kwenye mipangilio ya metadata yanatumika kwa maudhui mapya. Ili kusasisha maudhui yaliyopo, yaonyeshe upya kutoka kwenye ukurasa wake wa maelezo au onyesha upya maktaba.';
 
   @override
   String get adminLibFetcherSettings => 'Mipangilio ya vipakuaji';
@@ -7521,10 +7967,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibFetchImages => 'Pakua Picha';
 
   @override
-  String get adminLibMaxBackdrops => 'Idadi ya juu ya mandharinyuma kwa kila kipengee';
+  String get adminLibMaxBackdrops =>
+      'Idadi ya juu ya mandharinyuma kwa kila kipengee';
 
   @override
-  String get adminLibMinBackdropWidth => 'Upana wa chini wa kupakua mandharinyuma';
+  String get adminLibMinBackdropWidth =>
+      'Upana wa chini wa kupakua mandharinyuma';
 
   @override
   String get adminImageTypeArt => 'Clearart';
@@ -7545,7 +7993,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminActivityMediaDetails => 'Maelezo ya media';
 
   @override
-  String get adminNetworkingOtherPublishedUriHint => 'k.m. 192.168.1.0/24=http://192.168.1.5:8096';
+  String get adminNetworkingOtherPublishedUriHint =>
+      'k.m. 192.168.1.0/24=http://192.168.1.5:8096';
 
   @override
   String get adminMetadataFieldOriginalLanguage => 'Lugha ya asili';
@@ -7605,19 +8054,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminMetadataFieldAirsAfterSeason => 'Kinarushwa baada ya msimu';
 
   @override
-  String get adminMetadataFieldAirsBeforeEpisode => 'Kinarushwa kabla ya kipindi';
+  String get adminMetadataFieldAirsBeforeEpisode =>
+      'Kinarushwa kabla ya kipindi';
 
   @override
-  String get adminMetadataNamesHelp => 'Tenganisha majina kadhaa kwa nuktamkato (;).';
+  String get adminMetadataNamesHelp =>
+      'Tenganisha majina kadhaa kwa nuktamkato (;).';
 
   @override
   String get adminMetadataSectionRatings => 'Ukadiriaji';
 
   @override
-  String get adminMetadataItemLocked => 'Metadata ya kipengee hiki imefungwa. Kifungue kabla ya kukitambua.';
+  String get adminMetadataItemLocked =>
+      'Metadata ya kipengee hiki imefungwa. Kifungue kabla ya kukitambua.';
 
   @override
-  String get adminMetadataNameOrIdRequired => 'Ingiza jina au kitambulisho cha nje.';
+  String get adminMetadataNameOrIdRequired =>
+      'Ingiza jina au kitambulisho cha nje.';
 
   @override
   String get adminLibMetadataReaders => 'Visomaji vya metadata';
@@ -7634,34 +8087,42 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibEnableLibrary => 'Washa Maktaba';
 
   @override
-  String get adminLibEnableLibraryHelp => 'Kuzima maktaba kunaificha kwenye mionekano yote ya watumiaji.';
+  String get adminLibEnableLibraryHelp =>
+      'Kuzima maktaba kunaificha kwenye mionekano yote ya watumiaji.';
 
   @override
-  String get adminLibSaveLyricsWithMedia => 'Hifadhi maneno ya nyimbo kwenye folda za media';
+  String get adminLibSaveLyricsWithMedia =>
+      'Hifadhi maneno ya nyimbo kwenye folda za media';
 
   @override
-  String get adminLibUseCustomTagDelimiters => 'Tumia kitenganishi maalum cha lebo';
+  String get adminLibUseCustomTagDelimiters =>
+      'Tumia kitenganishi maalum cha lebo';
 
   @override
   String get adminLibCustomTagDelimiters => 'Kitenganishi maalum cha lebo';
 
   @override
-  String get adminLibCustomTagDelimitersHelp => 'Herufi zitakazochukuliwa kama vitenganishi vinavyotenganisha lebo.';
+  String get adminLibCustomTagDelimitersHelp =>
+      'Herufi zitakazochukuliwa kama vitenganishi vinavyotenganisha lebo.';
 
   @override
-  String get adminLibDelimiterWhitelist => 'Orodha ya vitenganishi vinavyoruhusiwa';
+  String get adminLibDelimiterWhitelist =>
+      'Orodha ya vitenganishi vinavyoruhusiwa';
 
   @override
-  String get adminLibDelimiterWhitelistHelp => 'Vipengee vya kuacha nje ya mgawanyo wa lebo, kimoja kwa kila mstari.';
+  String get adminLibDelimiterWhitelistHelp =>
+      'Vipengee vya kuacha nje ya mgawanyo wa lebo, kimoja kwa kila mstari.';
 
   @override
   String get adminLibDownloadLanguages => 'Lugha za kupakua';
 
   @override
-  String get adminLibraryFolderRequired => 'Ongeza angalau folda moja kwenye maktaba hii.';
+  String get adminLibraryFolderRequired =>
+      'Ongeza angalau folda moja kwenye maktaba hii.';
 
   @override
-  String get adminRenameLibraryWarning => 'Kubadilisha jina la maktaba kunapoteza metadata yake yote. Endelea kwa tahadhari.';
+  String get adminRenameLibraryWarning =>
+      'Kubadilisha jina la maktaba kunapoteza metadata yake yote. Endelea kwa tahadhari.';
 
   @override
   String adminDeleteLibraryConfirm(String name) {
@@ -7669,7 +8130,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminDeleteLibraryLocations => 'Maeneo haya ya media yataondolewa kwenye maktaba:';
+  String get adminDeleteLibraryLocations =>
+      'Maeneo haya ya media yataondolewa kwenye maktaba:';
 
   @override
   String get adminRefreshMode => 'Hali ya kuonyesha upya';
@@ -7681,10 +8143,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminRefreshModeMissing => 'Tafuta metadata inayokosekana';
 
   @override
-  String get adminReplaceTrickplayImages => 'Badilisha picha zilizopo za trickplay';
+  String get adminReplaceTrickplayImages =>
+      'Badilisha picha zilizopo za trickplay';
 
   @override
-  String get adminRefreshDialogHelp => 'Metadata inaonyeshwa upya kulingana na mipangilio na huduma za intaneti zilizowashwa kwenye dashibodi.';
+  String get adminRefreshDialogHelp =>
+      'Metadata inaonyeshwa upya kulingana na mipangilio na huduma za intaneti zilizowashwa kwenye dashibodi.';
 
   @override
   String adminActivityCount(String shown, String total) {
@@ -7722,13 +8186,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLiveTvDeleteTuner => 'Futa Kifaa cha Kitafuta Mawimbi';
 
   @override
-  String get adminLiveTvDeleteTunerConfirm => 'Una uhakika unataka kufuta kifaa hiki cha kitafuta mawimbi?';
+  String get adminLiveTvDeleteTunerConfirm =>
+      'Una uhakika unataka kufuta kifaa hiki cha kitafuta mawimbi?';
 
   @override
   String get adminLiveTvDeleteProvider => 'Futa Mtoa Huduma wa Mwongozo';
 
   @override
-  String get adminLiveTvDeleteProviderConfirm => 'Una uhakika unataka kufuta mtoa huduma huyu wa mwongozo?';
+  String get adminLiveTvDeleteProviderConfirm =>
+      'Una uhakika unataka kufuta mtoa huduma huyu wa mwongozo?';
 
   @override
   String get adminLiveTvProviderSaved => 'Mtoa huduma wa mwongozo amehifadhiwa';
@@ -7743,10 +8209,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLiveTvMapChannels => 'Oanisha Vituo';
 
   @override
-  String get adminLiveTvNoTunerChannels => 'Hakuna vituo vya kitafuta mawimbi vilivyopatikana';
+  String get adminLiveTvNoTunerChannels =>
+      'Hakuna vituo vya kitafuta mawimbi vilivyopatikana';
 
   @override
-  String get adminLiveTvXmltvPathHelp => 'Njia au URL ya faili ya XMLTV. Seva inaisoma na kuikagua kuona kama kuna masasisho. Unawajibika kuunda na kusasisha faili hiyo.';
+  String get adminLiveTvXmltvPathHelp =>
+      'Njia au URL ya faili ya XMLTV. Seva inaisoma na kuikagua kuona kama kuna masasisho. Unawajibika kuunda na kusasisha faili hiyo.';
 
   @override
   String adminLiveTvSdCreateAccount(String url) {
@@ -7760,19 +8228,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLiveTvSdLineup => 'Mpangilio wa vituo';
 
   @override
-  String get adminLiveTvSdSelectLineup => 'Chagua mpangilio wa vituo. Ikiwa hakuna mipangilio iliyoorodheshwa, kagua jina lako la mtumiaji, nenosiri na msimbo wa posta.';
+  String get adminLiveTvSdSelectLineup =>
+      'Chagua mpangilio wa vituo. Ikiwa hakuna mipangilio iliyoorodheshwa, kagua jina lako la mtumiaji, nenosiri na msimbo wa posta.';
 
   @override
-  String get adminLiveTvGuideDays => 'Idadi ya siku za kupakua data ya mwongozo';
+  String get adminLiveTvGuideDays =>
+      'Idadi ya siku za kupakua data ya mwongozo';
 
   @override
-  String get adminLiveTvGuideDaysHelp => 'Siku nyingi zaidi hukuruhusu kupanga ratiba mbeleni zaidi na kuona orodha zaidi za vipindi, lakini upakuaji huchukua muda mrefu zaidi. Otomatiki huchagua thamani kulingana na idadi ya vituo.';
+  String get adminLiveTvGuideDaysHelp =>
+      'Siku nyingi zaidi hukuruhusu kupanga ratiba mbeleni zaidi na kuona orodha zaidi za vipindi, lakini upakuaji huchukua muda mrefu zaidi. Otomatiki huchagua thamani kulingana na idadi ya vituo.';
 
   @override
   String get adminLiveTvRecordingPath => 'Njia chaguo-msingi ya rekodi';
 
   @override
-  String get adminLiveTvRecordingPathHelp => 'Mahali ambapo rekodi zinahifadhiwa. Ikiwa ni tupu, folda ya data ya programu ya seva inatumika.';
+  String get adminLiveTvRecordingPathHelp =>
+      'Mahali ambapo rekodi zinahifadhiwa. Ikiwa ni tupu, folda ya data ya programu ya seva inatumika.';
 
   @override
   String get adminLiveTvStartWhenPossible => 'Anza inapowezekana';
@@ -7790,7 +8262,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLiveTvSectionGuide => 'Data ya mwongozo';
 
   @override
-  String get adminLiveTvSectionDefaultRecording => 'Mipangilio chaguo-msingi ya rekodi';
+  String get adminLiveTvSectionDefaultRecording =>
+      'Mipangilio chaguo-msingi ya rekodi';
 
   @override
   String get adminLiveTvSectionMetadata => 'Metadata ya rekodi';
@@ -7813,13 +8286,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminDeleteFromAllLibraries => 'Maktaba zote';
 
   @override
-  String get adminUserDisabledBanner => 'Mtumiaji huyu amezimwa. Zima Imezimwa chini ya Ruhusa ili kumruhusu aingie tena.';
+  String get adminUserDisabledBanner =>
+      'Mtumiaji huyu amezimwa. Zima Imezimwa chini ya Ruhusa ili kumruhusu aingie tena.';
 
   @override
   String get adminNewPasswordEmpty => 'Nenosiri jipya haliwezi kuwa tupu';
 
   @override
-  String get adminScheduleStartBeforeEnd => 'Muda wa kuanza lazima uwe kabla ya muda wa kumaliza';
+  String get adminScheduleStartBeforeEnd =>
+      'Muda wa kuanza lazima uwe kabla ya muda wa kumaliza';
 
   @override
   String get adminDashboardAlerts => 'Tahadhari';
@@ -7883,7 +8358,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminDeleteTaskTrigger => 'Futa kichochezi cha kazi';
 
   @override
-  String get adminDeleteTaskTriggerConfirm => 'Una uhakika unataka kufuta kichochezi hiki cha kazi?';
+  String get adminDeleteTaskTriggerConfirm =>
+      'Una uhakika unataka kufuta kichochezi hiki cha kazi?';
 
   @override
   String adminTaskTriggerEveryMinutes(String minutes) {
@@ -7912,7 +8388,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminTranscodingDecodingFor => 'Washa usimbuaji wa maunzi kwa';
 
   @override
-  String get adminTranscodingThreadCountHelp => 'Idadi kubwa zaidi ya nyuzi ambazo ugeuzaji umbizo unaweza kutumia. Nyuzi chache hupunguza matumizi ya CPU lakini zinaweza kuwa polepole sana kwa uchezaji laini.';
+  String get adminTranscodingThreadCountHelp =>
+      'Idadi kubwa zaidi ya nyuzi ambazo ugeuzaji umbizo unaweza kutumia. Nyuzi chache hupunguza matumizi ya CPU lakini zinaweza kuwa polepole sana kwa uchezaji laini.';
 
   @override
   String get adminTranscodingThreadMax => 'Upeo';
@@ -7921,13 +8398,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminTranscodingFfmpegPath => 'Njia ya FFmpeg';
 
   @override
-  String get adminTranscodingFfmpegPathHelp => 'FFmpeg inayoendeshwa na seva. Huwekwa kwenye seva, si hapa.';
+  String get adminTranscodingFfmpegPathHelp =>
+      'FFmpeg inayoendeshwa na seva. Huwekwa kwenye seva, si hapa.';
 
   @override
   String get adminTranscodingAudioSeek => 'Mbinu ya kusogeza muda wa sauti';
 
   @override
-  String get adminTranscodingAudioSeekHelp => 'Jinsi seva inavyoshughulikia sauti unaposogeza muda katika mtiririko wa HLS.';
+  String get adminTranscodingAudioSeekHelp =>
+      'Jinsi seva inavyoshughulikia sauti unaposogeza muda katika mtiririko wa HLS.';
 
   @override
   String get adminTranscodingTrimCopiedAudio => 'Punguza sauti iliyonakiliwa';
@@ -7936,16 +8415,20 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminTranscodingTranscodeAudio => 'Geuza umbizo la sauti';
 
   @override
-  String get adminResumeMinAudiobookMinutes => 'Muda wa chini wa kuendelea na kitabu cha sauti (dakika)';
+  String get adminResumeMinAudiobookMinutes =>
+      'Muda wa chini wa kuendelea na kitabu cha sauti (dakika)';
 
   @override
-  String get adminResumeMinAudiobookHelp => 'Vitabu vya sauti vilivyosimamishwa kabla ya muda huu huhesabiwa kama havijachezwa.';
+  String get adminResumeMinAudiobookHelp =>
+      'Vitabu vya sauti vilivyosimamishwa kabla ya muda huu huhesabiwa kama havijachezwa.';
 
   @override
-  String get adminResumeAudiobookRemaining => 'Dakika zilizosalia kuendelea na kitabu cha sauti';
+  String get adminResumeAudiobookRemaining =>
+      'Dakika zilizosalia kuendelea na kitabu cha sauti';
 
   @override
-  String get adminResumeAudiobookRemainingHelp => 'Vitabu vya sauti vilivyosimamishwa vikiwa na chini ya dakika hizi zilizosalia huhesabiwa kama vimechezwa.';
+  String get adminResumeAudiobookRemainingHelp =>
+      'Vitabu vya sauti vilivyosimamishwa vikiwa na chini ya dakika hizi zilizosalia huhesabiwa kama vimechezwa.';
 
   @override
   String get adminBrandingSplashSection => 'Skrini ya mwanzo';
@@ -7954,16 +8437,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminBrandingSectionWebClient => 'Programu ya wavuti';
 
   @override
-  String get adminBrandingSplashSizeHint => 'Picha maalum zinapaswa kuwa na uwiano wa 16x9 na ukubwa wa chini wa 1920x1080.';
+  String get adminBrandingSplashSizeHint =>
+      'Picha maalum zinapaswa kuwa na uwiano wa 16x9 na ukubwa wa chini wa 1920x1080.';
 
   @override
-  String get adminNetworkingSectionServerAddress => 'Mipangilio ya anwani ya seva';
+  String get adminNetworkingSectionServerAddress =>
+      'Mipangilio ya anwani ya seva';
 
   @override
   String get adminNetworkingSectionHttps => 'Mipangilio ya HTTPS';
 
   @override
-  String get adminNetworkingSectionRemoteAccess => 'Mipangilio ya ufikiaji wa mbali';
+  String get adminNetworkingSectionRemoteAccess =>
+      'Mipangilio ya ufikiaji wa mbali';
 
   @override
   String get adminNetworkingSectionIpProtocols => 'Itifaki za IP';
@@ -7975,109 +8461,138 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminNetworkingSectionFirewall => 'Mipangilio ya ngome na proksi';
 
   @override
-  String get adminNetworkingLocalHttpPort => 'Nambari ya mlango wa ndani wa HTTP';
+  String get adminNetworkingLocalHttpPort =>
+      'Nambari ya mlango wa ndani wa HTTP';
 
   @override
-  String get adminNetworkingLocalHttpPortHelp => 'Nambari ya mlango wa TCP kwa seva ya HTTP.';
+  String get adminNetworkingLocalHttpPortHelp =>
+      'Nambari ya mlango wa TCP kwa seva ya HTTP.';
 
   @override
-  String get adminNetworkingEnableHttpsHelp => 'Sikiliza kwenye mlango wa HTTPS. Cheti halali lazima pia kiwekwe ili hili lifanye kazi.';
+  String get adminNetworkingEnableHttpsHelp =>
+      'Sikiliza kwenye mlango wa HTTPS. Cheti halali lazima pia kiwekwe ili hili lifanye kazi.';
 
   @override
-  String get adminNetworkingLocalHttpsPort => 'Nambari ya mlango wa ndani wa HTTPS';
+  String get adminNetworkingLocalHttpsPort =>
+      'Nambari ya mlango wa ndani wa HTTPS';
 
   @override
-  String get adminNetworkingLocalHttpsPortHelp => 'Nambari ya mlango wa TCP kwa seva ya HTTPS.';
+  String get adminNetworkingLocalHttpsPortHelp =>
+      'Nambari ya mlango wa TCP kwa seva ya HTTPS.';
 
   @override
-  String get adminNetworkingBaseUrlHelp => 'Huongeza saraka ndogo kwenye URL ya seva, kwa mfano https://example.com/jellyfin.';
+  String get adminNetworkingBaseUrlHelp =>
+      'Huongeza saraka ndogo kwenye URL ya seva, kwa mfano https://example.com/jellyfin.';
 
   @override
-  String get adminNetworkingBindAddress => 'Unganisha na anwani ya mtandao wa ndani';
+  String get adminNetworkingBindAddress =>
+      'Unganisha na anwani ya mtandao wa ndani';
 
   @override
-  String get adminNetworkingBindAddressHelp => 'Huchukua nafasi ya anwani ya IP ya ndani ya seva ya HTTP. Acha wazi ili kuunganisha na anwani zote. Mabadiliko yanahitaji kuanzisha upya.';
+  String get adminNetworkingBindAddressHelp =>
+      'Huchukua nafasi ya anwani ya IP ya ndani ya seva ya HTTP. Acha wazi ili kuunganisha na anwani zote. Mabadiliko yanahitaji kuanzisha upya.';
 
   @override
-  String get adminNetworkingLanNetworksHelp => 'Anwani za IP au maingizo ya IP/netmask ya mitandao inayohesabiwa kuwa ya ndani kwa vikomo vya kipimo data na ufikiaji wa mbali. Acha wazi ili anwani zote za RFC1918 zihesabiwe kuwa za ndani.';
+  String get adminNetworkingLanNetworksHelp =>
+      'Anwani za IP au maingizo ya IP/netmask ya mitandao inayohesabiwa kuwa ya ndani kwa vikomo vya kipimo data na ufikiaji wa mbali. Acha wazi ili anwani zote za RFC1918 zihesabiwe kuwa za ndani.';
 
   @override
-  String get adminNetworkingKnownProxiesHelp => 'Anwani za IP au majina ya pangishi ya proksi zilizo mbele ya seva hii. Zinahitajika ili kusoma vichwa vya X-Forwarded-For. Mabadiliko yanahitaji kuanzisha upya.';
+  String get adminNetworkingKnownProxiesHelp =>
+      'Anwani za IP au majina ya pangishi ya proksi zilizo mbele ya seva hii. Zinahitajika ili kusoma vichwa vya X-Forwarded-For. Mabadiliko yanahitaji kuanzisha upya.';
 
   @override
   String get adminNetworkingCustomCertPath => 'Njia ya cheti maalum cha SSL';
 
   @override
-  String get adminNetworkingCertPathHelp => 'Njia ya faili ya PKCS #12 yenye cheti na ufunguo wa faragha, kwa TLS kwenye kikoa maalum.';
+  String get adminNetworkingCertPathHelp =>
+      'Njia ya faili ya PKCS #12 yenye cheti na ufunguo wa faragha, kwa TLS kwenye kikoa maalum.';
 
   @override
-  String get adminNetworkingCertPasswordHelp => 'Ingiza nenosiri ikiwa cheti chako kinahitaji.';
+  String get adminNetworkingCertPasswordHelp =>
+      'Ingiza nenosiri ikiwa cheti chako kinahitaji.';
 
   @override
-  String get adminNetworkingAllowRemote => 'Ruhusu miunganisho ya mbali kwenye seva hii';
+  String get adminNetworkingAllowRemote =>
+      'Ruhusu miunganisho ya mbali kwenye seva hii';
 
   @override
-  String get adminNetworkingAllowRemoteHelp => 'Ikizimwa, miunganisho yote ya mbali huzuiwa.';
+  String get adminNetworkingAllowRemoteHelp =>
+      'Ikizimwa, miunganisho yote ya mbali huzuiwa.';
 
   @override
-  String get adminNetworkingRemoteIpFilterHelp => 'Anwani za IP au maingizo ya IP/netmask ya mitandao ya mbali. Acha wazi ili kuruhusu kila anwani ya mbali.';
+  String get adminNetworkingRemoteIpFilterHelp =>
+      'Anwani za IP au maingizo ya IP/netmask ya mitandao ya mbali. Acha wazi ili kuruhusu kila anwani ya mbali.';
 
   @override
-  String get adminNetworkingRemoteIpFilterMode => 'Hali ya kichujio cha anwani za IP za mbali';
+  String get adminNetworkingRemoteIpFilterMode =>
+      'Hali ya kichujio cha anwani za IP za mbali';
 
   @override
-  String get adminNetworkingPublicHttpPortHelp => 'Mlango wa umma uliounganishwa na mlango wa ndani wa HTTP.';
+  String get adminNetworkingPublicHttpPortHelp =>
+      'Mlango wa umma uliounganishwa na mlango wa ndani wa HTTP.';
 
   @override
-  String get adminNetworkingPublicHttpsPortHelp => 'Mlango wa umma uliounganishwa na mlango wa ndani wa HTTPS.';
+  String get adminNetworkingPublicHttpsPortHelp =>
+      'Mlango wa umma uliounganishwa na mlango wa ndani wa HTTPS.';
 
   @override
   String get adminNetworkingAutoDiscoveryLabel => 'Washa utambuzi otomatiki';
 
   @override
-  String get adminNetworkingAutoDiscoveryHelp => 'Huruhusu programu kupata seva hii kwenye mlango wa UDP 7359.';
+  String get adminNetworkingAutoDiscoveryHelp =>
+      'Huruhusu programu kupata seva hii kwenye mlango wa UDP 7359.';
 
   @override
-  String get adminNetworkingSamePublishedUri => 'Tumia URI ileile ya seva iliyochapishwa kwa ufikiaji wa ndani na wa nje';
+  String get adminNetworkingSamePublishedUri =>
+      'Tumia URI ileile ya seva iliyochapishwa kwa ufikiaji wa ndani na wa nje';
 
   @override
   String get adminNetworkingPublishedUri => 'URI ya seva iliyochapishwa';
 
   @override
-  String get adminNetworkingPublishedUriHelp => 'Huchukua nafasi ya URI inayotolewa na seva, kulingana na kiolesura au anwani ya IP ya mteja.';
+  String get adminNetworkingPublishedUriHelp =>
+      'Huchukua nafasi ya URI inayotolewa na seva, kulingana na kiolesura au anwani ya IP ya mteja.';
 
   @override
   String get adminNetworkingInternalUri => 'URI ya ndani';
 
   @override
-  String get adminNetworkingInternalUriHelp => 'URI ya seva iliyochapishwa kwa ufikiaji wa ndani.';
+  String get adminNetworkingInternalUriHelp =>
+      'URI ya seva iliyochapishwa kwa ufikiaji wa ndani.';
 
   @override
   String get adminNetworkingExternalUri => 'URI ya nje';
 
   @override
-  String get adminNetworkingExternalUriHelp => 'URI ya seva iliyochapishwa kwa ufikiaji wa nje.';
+  String get adminNetworkingExternalUriHelp =>
+      'URI ya seva iliyochapishwa kwa ufikiaji wa nje.';
 
   @override
-  String get adminNetworkingOtherPublishedUris => 'URI nyingine zilizochapishwa';
+  String get adminNetworkingOtherPublishedUris =>
+      'URI nyingine zilizochapishwa';
 
   @override
-  String get adminNetworkingOtherPublishedUrisHelp => 'URI za mtandao mdogo au kiolesura kimoja, zikiandikwa kama subnet=URI.';
+  String get adminNetworkingOtherPublishedUrisHelp =>
+      'URI za mtandao mdogo au kiolesura kimoja, zikiandikwa kama subnet=URI.';
 
   @override
-  String get adminBackupsHelp => 'Unda na urejeshe nakala za hali za seva yako. Zinaweza kujumuisha hifadhidata, metadata, manukuu na picha za trickplay.';
+  String get adminBackupsHelp =>
+      'Unda na urejeshe nakala za hali za seva yako. Zinaweza kujumuisha hifadhidata, metadata, manukuu na picha za trickplay.';
 
   @override
-  String get adminBackupDisclaimer => 'Kulingana na ukubwa wa maktaba yako, uundaji wa nakala rudufu unaweza kuchukua muda.';
+  String get adminBackupDisclaimer =>
+      'Kulingana na ukubwa wa maktaba yako, uundaji wa nakala rudufu unaweza kuchukua muda.';
 
   @override
   String get adminBackupTasksWarningTitle => 'Kazi zilizoratibiwa zinaendelea';
 
   @override
-  String get adminBackupTasksWarning => 'Simamisha kazi hizi au subiri zimalizike kabla ya kuunda nakala rudufu.';
+  String get adminBackupTasksWarning =>
+      'Simamisha kazi hizi au subiri zimalizike kabla ya kuunda nakala rudufu.';
 
   @override
-  String get adminBackupArchiveNotFound => 'Seva haikuweza kupata kumbukumbu hii ya nakala rudufu.';
+  String get adminBackupArchiveNotFound =>
+      'Seva haikuweza kupata kumbukumbu hii ya nakala rudufu.';
 
   @override
   String get adminRestoreInProgress => 'Urejeshaji unaendelea';
@@ -8095,10 +8610,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLogStopWatching => 'Acha kutazama';
 
   @override
-  String get adminPluginInstallConfirmTitle => 'Thibitisha usakinishaji wa programu-jalizi';
+  String get adminPluginInstallConfirmTitle =>
+      'Thibitisha usakinishaji wa programu-jalizi';
 
   @override
-  String get adminPluginInstallDisclaimer => 'Kusakinisha programu-jalizi ya wahusika wengine kuna hatari. Inaweza kuwa na msimbo usio thabiti au hasidi, na inaweza kubadilika wakati wowote. Sakinisha tu programu-jalizi kutoka kwa waandishi unaowaamini, na ujue zinachoweza kufanya, kama vile kuhoji huduma za nje, kupunguza kasi ya uchanganuzi wa maktaba au kuongeza kazi za chinichini.';
+  String get adminPluginInstallDisclaimer =>
+      'Kusakinisha programu-jalizi ya wahusika wengine kuna hatari. Inaweza kuwa na msimbo usio thabiti au hasidi, na inaweza kubadilika wakati wowote. Sakinisha tu programu-jalizi kutoka kwa waandishi unaowaamini, na ujue zinachoweza kufanya, kama vile kuhoji huduma za nje, kupunguza kasi ya uchanganuzi wa maktaba au kuongeza kazi za chinichini.';
 
   @override
   String get adminGroupOverview => 'Muhtasari';
@@ -8122,7 +8639,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPagesLabel => 'Kurasa';
 
   @override
-  String get adminPageDescDashboard => 'Hali ya seva, vipindi na shughuli za hivi karibuni';
+  String get adminPageDescDashboard =>
+      'Hali ya seva, vipindi na shughuli za hivi karibuni';
 
   @override
   String get adminPageDescAnalytics => 'Ukubwa wa maktaba, kodeki na maumbizo';
@@ -8131,13 +8649,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPageDescActivity => 'Kila kilichotokea kwenye seva';
 
   @override
-  String get adminPageDescTasks => 'Uchanganuzi, usafishaji na vichochezi vyake';
+  String get adminPageDescTasks =>
+      'Uchanganuzi, usafishaji na vichochezi vyake';
 
   @override
-  String get adminPageDescLibraries => 'Folda, vichanganuzi na vikusanyaji vya metadata';
+  String get adminPageDescLibraries =>
+      'Folda, vichanganuzi na vikusanyaji vya metadata';
 
   @override
-  String get adminPageDescDisplay => 'Jinsi maktaba zinavyoonekana kwa watumiaji';
+  String get adminPageDescDisplay =>
+      'Jinsi maktaba zinavyoonekana kwa watumiaji';
 
   @override
   String get adminPageDescMetadata => 'Lugha chaguo-msingi, nchi na picha';
@@ -8146,16 +8667,20 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPageDescNfo => 'Usomaji na uhifadhi wa Kodi NFO';
 
   @override
-  String get adminPageDescLiveTv => 'Vinasa mawimbi, data ya mwongozo na rekodi';
+  String get adminPageDescLiveTv =>
+      'Vinasa mawimbi, data ya mwongozo na rekodi';
 
   @override
-  String get adminPageDescTranscoding => 'Uongezaji kasi wa maunzi, visimbaji, upatanishi wa rangi';
+  String get adminPageDescTranscoding =>
+      'Uongezaji kasi wa maunzi, visimbaji, upatanishi wa rangi';
 
   @override
-  String get adminPageDescResume => 'Wakati vipengee vinapohesabiwa kama vimeanza au vimechezwa';
+  String get adminPageDescResume =>
+      'Wakati vipengee vinapohesabiwa kama vimeanza au vimechezwa';
 
   @override
-  String get adminPageDescStreaming => 'Kikomo cha kasi ya biti kwa ufikiaji wa mbali';
+  String get adminPageDescStreaming =>
+      'Kikomo cha kasi ya biti kwa ufikiaji wa mbali';
 
   @override
   String get adminPageDescTrickplay => 'Picha ndogo za hakikisho unaposogeza';
@@ -8173,13 +8698,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPageDescSettings => 'Jina la seva, lugha, njia, utendaji';
 
   @override
-  String get adminPageDescBranding => 'Ujumbe wa kuingia, CSS maalum, skrini ya mwanzo';
+  String get adminPageDescBranding =>
+      'Ujumbe wa kuingia, CSS maalum, skrini ya mwanzo';
 
   @override
-  String get adminPageDescNetworking => 'Milango, HTTPS, LAN na ufikiaji wa mbali';
+  String get adminPageDescNetworking =>
+      'Milango, HTTPS, LAN na ufikiaji wa mbali';
 
   @override
-  String get adminPageDescPlugins => 'Programu-jalizi zilizosakinishwa na katalogi';
+  String get adminPageDescPlugins =>
+      'Programu-jalizi zilizosakinishwa na katalogi';
 
   @override
   String get adminPageDescRepositories => 'Mahali programu-jalizi zinapotoka';
@@ -8211,7 +8739,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLeaveTitle => 'Tupa mabadiliko ambayo hayajahifadhiwa?';
 
   @override
-  String get adminLeaveMessage => 'Mabadiliko kwenye ukurasa huu bado hayajahifadhiwa.';
+  String get adminLeaveMessage =>
+      'Mabadiliko kwenye ukurasa huu bado hayajahifadhiwa.';
 
   @override
   String get adminKeepEditing => 'Endelea kuhariri';
@@ -8223,10 +8752,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminMediaOverview => 'Muhtasari wa Vyombo vya Habari';
 
   @override
-  String get adminMediaTotalsError => 'Haikuweza kupakia jumla ya midia ya seva.';
+  String get adminMediaTotalsError =>
+      'Haikuweza kupakia jumla ya midia ya seva.';
 
   @override
-  String get adminMediaOverviewSubtitle => 'Usomaji wa haraka wa ni kiasi gani cha maudhui kwenye seva hii.';
+  String get adminMediaOverviewSubtitle =>
+      'Usomaji wa haraka wa ni kiasi gani cha maudhui kwenye seva hii.';
 
   @override
   String adminPluginUpdatesAvailable(int count) {
@@ -8303,7 +8834,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminServerRebootInProgress => 'Kuwasha upya seva kunaendelea';
 
   @override
-  String get adminServerRebootMessage => 'Kuwasha upya seva kunaendelea, tafadhali anzisha upya BooPlayer';
+  String get adminServerRebootMessage =>
+      'Kuwasha upya seva kunaendelea, tafadhali anzisha upya BooPlayer';
 
   @override
   String get adminActiveSessions => 'Vipindi Amilifu';
@@ -8528,7 +9060,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminBrowseFilesystem => 'Vinjari mfumo wa faili wa seva:';
 
   @override
-  String get adminPreferredMetadataLanguage => 'Lugha ya metadata inayopendekezwa';
+  String get adminPreferredMetadataLanguage =>
+      'Lugha ya metadata inayopendekezwa';
 
   @override
   String get adminMetadataLanguageHint => 'k.m. sw, de, fr';
@@ -8568,7 +9101,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminLibNoDownloaders => 'Seva hii haitoi vipakuzi vyovyote kwa aina hii ya maktaba.';
+  String get adminLibNoDownloaders =>
+      'Seva hii haitoi vipakuzi vyovyote kwa aina hii ya maktaba.';
 
   @override
   String get adminLibrarySectionGeneral => 'Jumla';
@@ -8598,13 +9132,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibRealtimeMonitor => 'Washa ufuatiliaji wa wakati halisi';
 
   @override
-  String get adminLibRealtimeMonitorHint => 'Tambua mabadiliko ya faili na uyachakate kiotomatiki.';
+  String get adminLibRealtimeMonitorHint =>
+      'Tambua mabadiliko ya faili na uyachakate kiotomatiki.';
 
   @override
   String get adminLibEnablePhotos => 'Onyesha picha';
 
   @override
-  String get adminLibSaveLocalMetadata => 'Hifadhi sanaa katika folda za maudhui';
+  String get adminLibSaveLocalMetadata =>
+      'Hifadhi sanaa katika folda za maudhui';
 
   @override
   String get adminLibRefreshInterval => 'Kuonyesha upya metadata kiotomatiki';
@@ -8622,10 +9158,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibDisplaySection => 'Onyesho la maktaba';
 
   @override
-  String get adminLibFolderView => 'Onyesha mwonekano wa folda ili kuonyesha folda za maudhui za kawaida';
+  String get adminLibFolderView =>
+      'Onyesha mwonekano wa folda ili kuonyesha folda za maudhui za kawaida';
 
   @override
-  String get adminLibSpecialsInSeasons => 'Onyesha vipindi maalum ndani ya misimu vilivyorushwa';
+  String get adminLibSpecialsInSeasons =>
+      'Onyesha vipindi maalum ndani ya misimu vilivyorushwa';
 
   @override
   String get adminLibGroupMovies => 'Panga filamu katika makusanyo';
@@ -8634,7 +9172,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibGroupShows => 'Panga vipindi katika makusanyo';
 
   @override
-  String get adminLibExternalSuggestions => 'Onyesha maudhui ya nje katika mapendekezo';
+  String get adminLibExternalSuggestions =>
+      'Onyesha maudhui ya nje katika mapendekezo';
 
   @override
   String get adminLibDateAddedSection => 'Tabia ya tarehe ya kuongezwa';
@@ -8643,7 +9182,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibDateAddedLabel => 'Tumia tarehe ya kuongezwa kutoka';
 
   @override
-  String get adminLibDateAddedImport => 'Tarehe iliyochanganuliwa kwenye maktaba';
+  String get adminLibDateAddedImport =>
+      'Tarehe iliyochanganuliwa kwenye maktaba';
 
   @override
   String get adminLibDateAddedFile => 'Tarehe faili lilipoundwa';
@@ -8661,7 +9201,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibDummyChapterDuration => 'Muda wa sura bandia (sekunde)';
 
   @override
-  String get adminLibDummyChapterDurationHint => 'Urefu wa sura zinazotengenezwa kwa maudhui yasiyo na sura. Weka 0 ili kuzima.';
+  String get adminLibDummyChapterDurationHint =>
+      'Urefu wa sura zinazotengenezwa kwa maudhui yasiyo na sura. Weka 0 ili kuzima.';
 
   @override
   String get adminLibChapterImageResolution => 'Mwonekano wa picha za sura';
@@ -8670,19 +9211,24 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibNfoTitle => 'Mipangilio ya NFO';
 
   @override
-  String get adminLibNfoHelp => 'Metadata ya NFO inaoana na Kodi na programu-mteja zinazofanana. Mipangilio hutumika kwa maktaba zote zinazohifadhi metadata ya NFO.';
+  String get adminLibNfoHelp =>
+      'Metadata ya NFO inaoana na Kodi na programu-mteja zinazofanana. Mipangilio hutumika kwa maktaba zote zinazohifadhi metadata ya NFO.';
 
   @override
-  String get adminLibKodiUser => 'Mtumiaji wa kuhifadhia data ya utazamaji katika faili za NFO';
+  String get adminLibKodiUser =>
+      'Mtumiaji wa kuhifadhia data ya utazamaji katika faili za NFO';
 
   @override
-  String get adminLibSaveImagePaths => 'Hifadhi njia za picha ndani ya faili za NFO';
+  String get adminLibSaveImagePaths =>
+      'Hifadhi njia za picha ndani ya faili za NFO';
 
   @override
-  String get adminLibPathSubstitution => 'Washa ubadilishaji wa njia kwa njia za picha za NFO';
+  String get adminLibPathSubstitution =>
+      'Washa ubadilishaji wa njia kwa njia za picha za NFO';
 
   @override
-  String get adminLibExtraThumbs => 'Nakili picha za extrafanart kwenye folda ya extrathumbs';
+  String get adminLibExtraThumbs =>
+      'Nakili picha za extrafanart kwenye folda ya extrathumbs';
 
   @override
   String get adminLibNone => 'Hakuna';
@@ -8696,10 +9242,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibEmbeddedTitles => 'Tumia vichwa vilivyopachikwa';
 
   @override
-  String get adminLibEmbeddedExtrasTitles => 'Tumia vichwa vilivyopachikwa kwa nyongeza';
+  String get adminLibEmbeddedExtrasTitles =>
+      'Tumia vichwa vilivyopachikwa kwa nyongeza';
 
   @override
-  String get adminLibEmbeddedEpisodeInfos => 'Tumia maelezo ya kipindi yaliyopachikwa';
+  String get adminLibEmbeddedEpisodeInfos =>
+      'Tumia maelezo ya kipindi yaliyopachikwa';
 
   @override
   String get adminLibAllowEmbeddedSubtitles => 'Ruhusu manukuu yaliyopachikwa';
@@ -8717,46 +9265,58 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibEmbeddedAllowNone => 'Hakuna';
 
   @override
-  String get adminLibSkipIfEmbeddedSubs => 'Ruka upakuaji ikiwa manukuu yaliyopachikwa yapo';
+  String get adminLibSkipIfEmbeddedSubs =>
+      'Ruka upakuaji ikiwa manukuu yaliyopachikwa yapo';
 
   @override
-  String get adminLibSkipIfAudioMatches => 'Ruka upakuaji ikiwa mkondo wa sauti unalingana na lugha ya upakuaji';
+  String get adminLibSkipIfAudioMatches =>
+      'Ruka upakuaji ikiwa mkondo wa sauti unalingana na lugha ya upakuaji';
 
   @override
-  String get adminLibRequirePerfectMatch => 'Hitaji ulinganifu kamili wa manukuu';
+  String get adminLibRequirePerfectMatch =>
+      'Hitaji ulinganifu kamili wa manukuu';
 
   @override
-  String get adminLibSaveSubtitlesWithMedia => 'Hifadhi manukuu katika folda za maudhui';
+  String get adminLibSaveSubtitlesWithMedia =>
+      'Hifadhi manukuu katika folda za maudhui';
 
   @override
   String get adminLibChapterImageExtraction => 'Toa picha za sura';
 
   @override
-  String get adminLibChapterImagesDuringScan => 'Toa picha za sura wakati wa kuchanganua maktaba';
+  String get adminLibChapterImagesDuringScan =>
+      'Toa picha za sura wakati wa kuchanganua maktaba';
 
   @override
-  String get adminLibTrickplayExtraction => 'Washa utoaji wa picha za Trickplay';
+  String get adminLibTrickplayExtraction =>
+      'Washa utoaji wa picha za Trickplay';
 
   @override
-  String get adminLibTrickplayDuringScan => 'Toa picha za Trickplay wakati wa kuchanganua maktaba';
+  String get adminLibTrickplayDuringScan =>
+      'Toa picha za Trickplay wakati wa kuchanganua maktaba';
 
   @override
-  String get adminLibSaveTrickplayWithMedia => 'Hifadhi picha za Trickplay katika folda za maudhui';
+  String get adminLibSaveTrickplayWithMedia =>
+      'Hifadhi picha za Trickplay katika folda za maudhui';
 
   @override
-  String get adminLibAutomaticSeriesGrouping => 'Unganisha kiotomatiki mifululizo iliyosambaa katika folda nyingi';
+  String get adminLibAutomaticSeriesGrouping =>
+      'Unganisha kiotomatiki mifululizo iliyosambaa katika folda nyingi';
 
   @override
   String get adminLibSeasonZeroName => 'Jina la kuonyesha la msimu sifuri';
 
   @override
-  String get adminLibLufsScan => 'Washa uchanganuzi wa LUFS kwa usawazishaji wa sauti';
+  String get adminLibLufsScan =>
+      'Washa uchanganuzi wa LUFS kwa usawazishaji wa sauti';
 
   @override
-  String get adminLibPreferNonstandardArtist => 'Pendelea lebo isiyo ya kawaida ya wasanii';
+  String get adminLibPreferNonstandardArtist =>
+      'Pendelea lebo isiyo ya kawaida ya wasanii';
 
   @override
-  String get adminLibAutoAddToCollection => 'Ongeza filamu kwenye makusanyo kiotomatiki';
+  String get adminLibAutoAddToCollection =>
+      'Ongeza filamu kwenye makusanyo kiotomatiki';
 
   @override
   String get adminLibraryNameRequired => 'Jina la maktaba linahitajika';
@@ -8858,7 +9418,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get admin => 'Msimamizi';
 
   @override
-  String get adminFullAccessWarning => 'Wasimamizi wana ufikiaji kamili kwa seva. Toa kwa tahadhari.';
+  String get adminFullAccessWarning =>
+      'Wasimamizi wana ufikiaji kamili kwa seva. Toa kwa tahadhari.';
 
   @override
   String get administrator => 'Msimamizi';
@@ -8879,7 +9440,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminAllowRemuxing => 'Ruhusu remuxing';
 
   @override
-  String get adminForceRemoteTranscoding => 'Lazimisha upitishaji wa chanzo cha mbali';
+  String get adminForceRemoteTranscoding =>
+      'Lazimisha upitishaji wa chanzo cha mbali';
 
   @override
   String get adminAllowContentDownloading => 'Ruhusu upakuaji wa maudhui';
@@ -8888,10 +9450,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminAllowPublicSharing => 'Ruhusu kushiriki kwa umma';
 
   @override
-  String get adminAllowRemoteControl => 'Ruhusu udhibiti wa mbali wa watumiaji wengine';
+  String get adminAllowRemoteControl =>
+      'Ruhusu udhibiti wa mbali wa watumiaji wengine';
 
   @override
-  String get adminAllowSharedDeviceControl => 'Ruhusu udhibiti wa kifaa kilichoshirikiwa';
+  String get adminAllowSharedDeviceControl =>
+      'Ruhusu udhibiti wa kifaa kilichoshirikiwa';
 
   @override
   String get adminAllowRemoteAccess => 'Ruhusu ufikiaji wa mbali';
@@ -8906,7 +9470,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminAllowLiveTvAccess => 'Ruhusu ufikiaji wa TV ya Moja kwa Moja';
 
   @override
-  String get adminAllowLiveTvManagement => 'Ruhusu udhibiti wa TV ya Moja kwa Moja';
+  String get adminAllowLiveTvManagement =>
+      'Ruhusu udhibiti wa TV ya Moja kwa Moja';
 
   @override
   String get adminAllowCollectionManagement => 'Ruhusu usimamizi wa mkusanyiko';
@@ -8957,16 +9522,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminParentalControl => 'Udhibiti wa Wazazi';
 
   @override
-  String get adminMaxParentalRating => 'Ukadiriaji wa juu wa wazazi unaoruhusiwa';
+  String get adminMaxParentalRating =>
+      'Ukadiriaji wa juu wa wazazi unaoruhusiwa';
 
   @override
-  String get adminMaxParentalRatingHint => 'Maudhui yenye ukadiriaji wa juu zaidi yatafichwa kwa mtumiaji huyu.';
+  String get adminMaxParentalRatingHint =>
+      'Maudhui yenye ukadiriaji wa juu zaidi yatafichwa kwa mtumiaji huyu.';
 
   @override
   String get adminParentalRatingNone => 'Hakuna';
 
   @override
-  String get adminBlockUnratedItems => 'Zuia vipengee visivyo na maelezo ya ukadiriaji au visivyotambulika';
+  String get adminBlockUnratedItems =>
+      'Zuia vipengee visivyo na maelezo ya ukadiriaji au visivyotambulika';
 
   @override
   String get adminUnratedBook => 'Vitabu';
@@ -8993,7 +9561,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminAccessSchedules => 'Ratiba za Ufikiaji';
 
   @override
-  String get adminAccessSchedulesHint => 'Ruhusu ufikiaji wakati wa nyakati zilizoratibiwa hapa chini pekee. Ufikiaji unaruhusiwa siku nzima wakati hakuna ratiba iliyowekwa.';
+  String get adminAccessSchedulesHint =>
+      'Ruhusu ufikiaji wakati wa nyakati zilizoratibiwa hapa chini pekee. Ufikiaji unaruhusiwa siku nzima wakati hakuna ratiba iliyowekwa.';
 
   @override
   String get adminAddSchedule => 'Ongeza Ratiba';
@@ -9041,13 +9610,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminAllowedTags => 'Lebo zinazoruhusiwa';
 
   @override
-  String get adminAllowedTagsHint => 'Maudhui yenye lebo hizi pekee ndiyo yanaonyeshwa. Acha wazi ili kuruhusu yote.';
+  String get adminAllowedTagsHint =>
+      'Maudhui yenye lebo hizi pekee ndiyo yanaonyeshwa. Acha wazi ili kuruhusu yote.';
 
   @override
   String get adminBlockedTags => 'Lebo zilizozuiwa';
 
   @override
-  String get adminBlockedTagsHint => 'Maudhui yenye lebo hizi yamefichwa kwa mtumiaji huyu.';
+  String get adminBlockedTagsHint =>
+      'Maudhui yenye lebo hizi yamefichwa kwa mtumiaji huyu.';
 
   @override
   String get adminAddTag => 'Ongeza lebo';
@@ -9056,19 +9627,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminAuthProvider => 'Mtoa huduma wa uthibitishaji';
 
   @override
-  String get adminPasswordResetProvider => 'Mtoa huduma wa kuweka upya nenosiri';
+  String get adminPasswordResetProvider =>
+      'Mtoa huduma wa kuweka upya nenosiri';
 
   @override
-  String get adminLoginAttemptsBeforeLockout => 'Idadi ya juu ya majaribio ya kuingia yaliyoshindwa kabla ya kufungiwa';
+  String get adminLoginAttemptsBeforeLockout =>
+      'Idadi ya juu ya majaribio ya kuingia yaliyoshindwa kabla ya kufungiwa';
 
   @override
-  String get adminLoginAttemptsHint => 'Weka 0 kwa chaguo-msingi, au -1 ili kuzima kufungiwa.';
+  String get adminLoginAttemptsHint =>
+      'Weka 0 kwa chaguo-msingi, au -1 ili kuzima kufungiwa.';
 
   @override
   String get adminSyncPlayAccess => 'Ufikiaji wa SyncPlay';
 
   @override
-  String get adminSyncPlayCreateAndJoin => 'Ruhusu kuunda na kujiunga na vikundi';
+  String get adminSyncPlayCreateAndJoin =>
+      'Ruhusu kuunda na kujiunga na vikundi';
 
   @override
   String get adminSyncPlayJoin => 'Ruhusu kujiunga na vikundi';
@@ -9080,7 +9655,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminContentDeletionFolders => 'Ruhusu kufuta maudhui kutoka';
 
   @override
-  String get adminResetPasswordWarning => 'Hii itaondoa nenosiri. Mtumiaji ataweza kuingia bila nenosiri.';
+  String get adminResetPasswordWarning =>
+      'Hii itaondoa nenosiri. Mtumiaji ataweza kuingia bila nenosiri.';
 
   @override
   String adminServerReturnedHttp(int status) {
@@ -9112,7 +9688,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminApiKeyCreated => 'Ufunguo wa API Umeundwa';
 
   @override
-  String get adminApiKeyCreatedNoToken => 'Ufunguo umeundwa. Seva haikurudisha tokeni. Angalia funguo za API za seva.';
+  String get adminApiKeyCreatedNoToken =>
+      'Ufunguo umeundwa. Seva haikurudisha tokeni. Angalia funguo za API za seva.';
 
   @override
   String get adminKeyCopied => 'Ufunguo umenakiliwa kwenye ubao wa kunakili';
@@ -9191,7 +9768,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminBackupPathMissing => 'Njia mbadala haipo katika majibu ya seva';
+  String get adminBackupPathMissing =>
+      'Njia mbadala haipo katika majibu ya seva';
 
   @override
   String adminBackupManifest(String name) {
@@ -9271,7 +9849,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminNoScheduledTasks => 'Hakuna kazi zilizoratibiwa kupatikana';
 
   @override
-  String get adminNoTasksMatchFilter => 'Hakuna kazi zinazolingana na kichujio cha sasa';
+  String get adminNoTasksMatchFilter =>
+      'Hakuna kazi zinazolingana na kichujio cha sasa';
 
   @override
   String adminTaskStartFailed(String error) {
@@ -9364,10 +9943,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminNoPluginsMatchSearch => 'Hakuna programu-jalizi zinazolingana na utafutaji wako';
+  String get adminNoPluginsMatchSearch =>
+      'Hakuna programu-jalizi zinazolingana na utafutaji wako';
 
   @override
-  String get adminNoPluginsInstalled => 'Hakuna programu-jalizi zilizosakinishwa';
+  String get adminNoPluginsInstalled =>
+      'Hakuna programu-jalizi zilizosakinishwa';
 
   @override
   String adminInstallUpdate(String version) {
@@ -9380,7 +9961,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminNoPackagesMatchSearch => 'Hakuna vifurushi vinavyolingana na utafutaji wako';
+  String get adminNoPackagesMatchSearch =>
+      'Hakuna vifurushi vinavyolingana na utafutaji wako';
 
   @override
   String get adminNoPackagesAvailable => 'Hakuna vifurushi vinavyopatikana';
@@ -9389,7 +9971,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminExperimentalIntegration => 'Ujumuishaji wa Majaribio';
 
   @override
-  String get adminExperimentalWarning => 'Muunganisho wa mipangilio ya programu-jalizi bado ni wa majaribio. Baadhi ya kurasa za mipangilio haziwezi kutoa ipasavyo.';
+  String get adminExperimentalWarning =>
+      'Muunganisho wa mipangilio ya programu-jalizi bado ni wa majaribio. Baadhi ya kurasa za mipangilio haziwezi kutoa ipasavyo.';
 
   @override
   String get continueAction => 'Endelea';
@@ -9426,7 +10009,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminEnablePlugin => 'Washa Programu-jalizi';
 
   @override
-  String get adminPluginSettingsPage => 'Ukurasa wa mipangilio ya programu-jalizi';
+  String get adminPluginSettingsPage =>
+      'Ukurasa wa mipangilio ya programu-jalizi';
 
   @override
   String get adminRevisionHistory => 'Historia ya Marekebisho';
@@ -9499,43 +10083,51 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminLibraryScanConcurrency => 'Uchanganuzi wa sarafu ya maktaba';
 
   @override
-  String get adminParallelImageEncodingLimit => 'Kikomo cha usimbaji wa picha sambamba';
+  String get adminParallelImageEncodingLimit =>
+      'Kikomo cha usimbaji wa picha sambamba';
 
   @override
   String get adminSlowResponseThreshold => 'Kiwango cha chini cha majibu (ms)';
 
   @override
-  String get adminBrandingLoadFailed => 'Imeshindwa kupakia mipangilio ya chapa';
+  String get adminBrandingLoadFailed =>
+      'Imeshindwa kupakia mipangilio ya chapa';
 
   @override
   String get adminLoginDisclaimer => 'Kanusho la kuingia';
 
   @override
-  String get adminLoginDisclaimerHint => 'HTML iliyoonyeshwa chini ya fomu ya kuingia';
+  String get adminLoginDisclaimerHint =>
+      'HTML iliyoonyeshwa chini ya fomu ya kuingia';
 
   @override
   String get adminCustomCss => 'CSS maalum';
 
   @override
-  String get adminCustomCssHint => 'CSS maalum inatumika kwenye kiolesura cha wavuti';
+  String get adminCustomCssHint =>
+      'CSS maalum inatumika kwenye kiolesura cha wavuti';
 
   @override
   String get adminEnableSplashScreen => 'Washa skrini ya Splash';
 
   @override
-  String get adminStreamingLoadFailed => 'Imeshindwa kupakia mipangilio ya utiririshaji';
+  String get adminStreamingLoadFailed =>
+      'Imeshindwa kupakia mipangilio ya utiririshaji';
 
   @override
-  String get adminStreamingDescription => 'Weka vikomo vya kasi biti ya utiririshaji ulimwenguni kwa miunganisho ya mbali.';
+  String get adminStreamingDescription =>
+      'Weka vikomo vya kasi biti ya utiririshaji ulimwenguni kwa miunganisho ya mbali.';
 
   @override
-  String get adminRemoteBitrateLimitMbps => 'Kikomo cha kasi ya biti ya mteja wa mbali (Mbps)';
+  String get adminRemoteBitrateLimitMbps =>
+      'Kikomo cha kasi ya biti ya mteja wa mbali (Mbps)';
 
   @override
   String get adminLeaveEmptyForUnlimited => 'Acha tupu au 0 kwa ukomo';
 
   @override
-  String get adminPlaybackLoadFailed => 'Imeshindwa kupakia mipangilio ya kucheza tena';
+  String get adminPlaybackLoadFailed =>
+      'Imeshindwa kupakia mipangilio ya kucheza tena';
 
   @override
   String get adminHardwareAcceleration => 'Kuongeza kasi ya vifaa';
@@ -9574,13 +10166,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminThrottleBuffering => 'Kuakibisha kaba';
 
   @override
-  String get adminTrickplayLoadFailed => 'Imeshindwa kupakia mipangilio ya Trickplay';
+  String get adminTrickplayLoadFailed =>
+      'Imeshindwa kupakia mipangilio ya Trickplay';
 
   @override
   String get adminEnableHardwareAcceleration => 'Washa kuongeza kasi ya maunzi';
 
   @override
-  String get adminEnableKeyFrameExtraction => 'Washa uchimbaji wa fremu muhimu pekee';
+  String get adminEnableKeyFrameExtraction =>
+      'Washa uchimbaji wa fremu muhimu pekee';
 
   @override
   String get adminKeyFrameSubtitle => 'Usahihi wa haraka lakini wa chini';
@@ -9610,46 +10204,56 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminTileHeight => 'Urefu wa tile';
 
   @override
-  String get adminQualitySubtitle => 'Thamani za chini = ubora bora, faili kubwa';
+  String get adminQualitySubtitle =>
+      'Thamani za chini = ubora bora, faili kubwa';
 
   @override
   String get adminProcessThreads => 'Mchakato wa nyuzi';
 
   @override
-  String get adminResumeLoadFailed => 'Imeshindwa kupakia mipangilio ya kuendelea';
+  String get adminResumeLoadFailed =>
+      'Imeshindwa kupakia mipangilio ya kuendelea';
 
   @override
-  String get adminResumeDescription => 'Sanidi wakati maudhui yanapaswa kutiwa alama kuwa yamechezwa kwa kiasi au kuchezwa kikamilifu.';
+  String get adminResumeDescription =>
+      'Sanidi wakati maudhui yanapaswa kutiwa alama kuwa yamechezwa kwa kiasi au kuchezwa kikamilifu.';
 
   @override
   String get adminMinResumePercentage => 'Asilimia ya chini ya wasifu';
 
   @override
-  String get adminMinResumeSubtitle => 'Ni lazima maudhui yachezwe kupita asilimia hii ili kuokoa maendeleo';
+  String get adminMinResumeSubtitle =>
+      'Ni lazima maudhui yachezwe kupita asilimia hii ili kuokoa maendeleo';
 
   @override
   String get adminMaxResumePercentage => 'Asilimia ya juu zaidi ya wasifu';
 
   @override
-  String get adminMaxResumeSubtitle => 'Maudhui yanazingatiwa kuchezwa kikamilifu baada ya asilimia hii';
+  String get adminMaxResumeSubtitle =>
+      'Maudhui yanazingatiwa kuchezwa kikamilifu baada ya asilimia hii';
 
   @override
   String get adminMinResumeDuration => 'Muda wa chini wa kuendelea (sekunde)';
 
   @override
-  String get adminMinResumeDurationSubtitle => 'Vipengee vifupi kuliko hivi havitumiki tena';
+  String get adminMinResumeDurationSubtitle =>
+      'Vipengee vifupi kuliko hivi havitumiki tena';
 
   @override
-  String get adminMinAudiobookResume => 'Asilimia ya chini ya urejeshaji wa kitabu cha kusikiliza';
+  String get adminMinAudiobookResume =>
+      'Asilimia ya chini ya urejeshaji wa kitabu cha kusikiliza';
 
   @override
-  String get adminMaxAudiobookResume => 'Upeo wa asilimia ya urejeshaji wa kitabu cha kusikiliza';
+  String get adminMaxAudiobookResume =>
+      'Upeo wa asilimia ya urejeshaji wa kitabu cha kusikiliza';
 
   @override
-  String get adminNetworkingLoadFailed => 'Imeshindwa kupakia mipangilio ya mtandao';
+  String get adminNetworkingLoadFailed =>
+      'Imeshindwa kupakia mipangilio ya mtandao';
 
   @override
-  String get adminNetworkingWarning => 'Mabadiliko ya mipangilio ya mtandao yanaweza kuhitaji kuanzishwa upya kwa seva.';
+  String get adminNetworkingWarning =>
+      'Mabadiliko ya mipangilio ya mtandao yanaweza kuhitaji kuanzishwa upya kwa seva.';
 
   @override
   String get adminEnableRemoteAccess => 'Washa ufikiaji wa mbali';
@@ -9728,7 +10332,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminNoRemoteMatches => 'Hakuna zinazolingana za mbali zilizopatikana';
+  String get adminNoRemoteMatches =>
+      'Hakuna zinazolingana za mbali zilizopatikana';
 
   @override
   String get adminRemoteResults => 'Matokeo ya Mbali';
@@ -9756,13 +10361,15 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataEditorLoadFailed => 'Imeshindwa kupakia kihariri cha metadata';
+  String get adminMetadataEditorLoadFailed =>
+      'Imeshindwa kupakia kihariri cha metadata';
 
   @override
   String get adminNoPeopleEntries => 'Hakuna maingizo ya watu';
 
   @override
-  String get adminNoExternalIds => 'Hakuna vitambulisho vya nje vinavyopatikana';
+  String get adminNoExternalIds =>
+      'Hakuna vitambulisho vya nje vinavyopatikana';
 
   @override
   String adminImageUpdated(String imageType) {
@@ -9838,19 +10445,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminTunerCount => 'Kikomo cha miunganisho ya wakati mmoja';
 
   @override
-  String get adminTunerCountHelp => 'Idadi ya juu ya mitiririko ambayo Tuner huruhusu kwa wakati mmoja. Weka 0 kwa isiyo na kikomo.';
+  String get adminTunerCountHelp =>
+      'Idadi ya juu ya mitiririko ambayo Tuner huruhusu kwa wakati mmoja. Weka 0 kwa isiyo na kikomo.';
 
   @override
-  String get adminTunerFallbackBitrate => 'Kasi ya juu mbadala ya biti ya utiririshaji';
+  String get adminTunerFallbackBitrate =>
+      'Kasi ya juu mbadala ya biti ya utiririshaji';
 
   @override
   String get adminTunerImportFavoritesOnly => 'Ingiza chaneli vipendwa pekee';
 
   @override
-  String get adminTunerAllowHwTranscoding => 'Ruhusu kubadilisha msimbo kwa maunzi';
+  String get adminTunerAllowHwTranscoding =>
+      'Ruhusu kubadilisha msimbo kwa maunzi';
 
   @override
-  String get adminTunerAllowFmp4 => 'Ruhusu kontena la kubadilisha msimbo la fMP4';
+  String get adminTunerAllowFmp4 =>
+      'Ruhusu kontena la kubadilisha msimbo la fMP4';
 
   @override
   String get adminTunerAllowStreamSharing => 'Ruhusu kushiriki mtiririko';
@@ -9862,7 +10473,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminTunerIgnoreDts => 'Puuza DTS';
 
   @override
-  String get adminTunerReadAtNativeFramerate => 'Soma ingizo kwa kasi asili ya fremu';
+  String get adminTunerReadAtNativeFramerate =>
+      'Soma ingizo kwa kasi asili ya fremu';
 
   @override
   String get adminProviderXmltv => 'XMLTV';
@@ -9880,7 +10492,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminXmltvMovieCategories => 'Kategoria za filamu';
 
   @override
-  String get adminXmltvCategoriesHelp => 'Tenganisha kategoria nyingi kwa mstari wima.';
+  String get adminXmltvCategoriesHelp =>
+      'Tenganisha kategoria nyingi kwa mstari wima.';
 
   @override
   String get adminXmltvKidsCategories => 'Kategoria za watoto';
@@ -9929,7 +10542,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminGuideDaysAuto => 'Kiotomatiki';
 
   @override
-  String get adminRecordingPostProcessor => 'Njia ya programu ya uchakataji-baadaye';
+  String get adminRecordingPostProcessor =>
+      'Njia ya programu ya uchakataji-baadaye';
 
   @override
   String get adminRecordingPostProcessorArgs => 'Hoja za kichakataji-baadaye';
@@ -9952,37 +10566,45 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminLiveTvLoadFailed => 'Imeshindwa kupakia usimamizi wa TV ya Moja kwa Moja';
+  String get adminLiveTvLoadFailed =>
+      'Imeshindwa kupakia usimamizi wa TV ya Moja kwa Moja';
 
   @override
   String get adminTunerDevices => 'Vifaa vya Kitafuta sauti';
 
   @override
-  String get adminNoTunerHosts => 'Hakuna seva pangishi za kitafuta njia zilizosanidiwa';
+  String get adminNoTunerHosts =>
+      'Hakuna seva pangishi za kitafuta njia zilizosanidiwa';
 
   @override
   String get adminGuideProviders => 'Watoa Mwongozo';
 
   @override
-  String get adminGuideRefreshStarted => 'Kuonyesha upya data ya mwongozo kumeanza';
+  String get adminGuideRefreshStarted =>
+      'Kuonyesha upya data ya mwongozo kumeanza';
 
   @override
-  String get adminGuideRefreshUnavailable => 'Kazi ya kuonyesha upya mwongozo haipatikani kwenye seva hii.';
+  String get adminGuideRefreshUnavailable =>
+      'Kazi ya kuonyesha upya mwongozo haipatikani kwenye seva hii.';
 
   @override
-  String get adminNoListingProviders => 'Hakuna watoa huduma za uorodheshaji waliosanidiwa';
+  String get adminNoListingProviders =>
+      'Hakuna watoa huduma za uorodheshaji waliosanidiwa';
 
   @override
   String get adminSettingsSaved => 'Mipangilio imehifadhiwa';
 
   @override
-  String get adminBackupsNotAvailable => 'Hifadhi rudufu hazipatikani kwenye muundo huu wa seva.';
+  String get adminBackupsNotAvailable =>
+      'Hifadhi rudufu hazipatikani kwenye muundo huu wa seva.';
 
   @override
-  String get adminRestoreWarning1 => 'Kurejesha kutabadilisha data YOTE ya sasa ya seva na data mbadala.';
+  String get adminRestoreWarning1 =>
+      'Kurejesha kutabadilisha data YOTE ya sasa ya seva na data mbadala.';
 
   @override
-  String get adminRestoreWarning2 => 'Mipangilio ya sasa ya seva, watumiaji, na data ya maktaba itafutwa.';
+  String get adminRestoreWarning2 =>
+      'Mipangilio ya sasa ya seva, watumiaji, na data ya maktaba itafutwa.';
 
   @override
   String get adminRestoreWarning3 => 'Seva itaanza upya baada ya kurejeshwa.';
@@ -10072,7 +10694,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminMetadataFieldOriginalTitle => 'Kichwa asili';
 
   @override
-  String get adminMetadataFieldPremiereDate => 'Tarehe ya onyesho la kwanza (YYYY-MM-DD)';
+  String get adminMetadataFieldPremiereDate =>
+      'Tarehe ya onyesho la kwanza (YYYY-MM-DD)';
 
   @override
   String get adminMetadataFieldEndDate => 'Tarehe ya mwisho (YYYY-MM-DD)';
@@ -10105,7 +10728,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminMetadataDisplayOrderAired => 'Ilivyorushwa';
 
   @override
-  String get adminMetadataDisplayOrderOriginalAirDate => 'Tarehe ya awali ya kurushwa';
+  String get adminMetadataDisplayOrderOriginalAirDate =>
+      'Tarehe ya awali ya kurushwa';
 
   @override
   String get adminMetadataDisplayOrderAbsolute => 'Halisi';
@@ -10147,13 +10771,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminMetadataSettings => 'Mipangilio ya Metadata';
 
   @override
-  String get adminMetadataDownloadLanguage => 'Lugha inayopendelewa kwa upakuaji';
+  String get adminMetadataDownloadLanguage =>
+      'Lugha inayopendelewa kwa upakuaji';
 
   @override
   String get adminMetadataCountryRegion => 'Nchi/Eneo';
 
   @override
-  String get adminMetadataInheritHelp => 'Acha chaguo hili kwenye Chaguo-msingi ili kurithi mpangilio kutoka kwa kipengee kikuu, au kutoka kwenye chaguo-msingi la seva.';
+  String get adminMetadataInheritHelp =>
+      'Acha chaguo hili kwenye Chaguo-msingi ili kurithi mpangilio kutoka kwa kipengee kikuu, au kutoka kwenye chaguo-msingi la seva.';
 
   @override
   String get adminMetadataField3DFormat => 'Umbizo la 3D';
@@ -10237,13 +10863,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminMetadataAirDays => 'Siku za kuonyeshwa';
 
   @override
-  String get adminMetadataLockItem => 'Funga kipengee hiki ili kuzuia mabadiliko ya baadaye ya metadata';
+  String get adminMetadataLockItem =>
+      'Funga kipengee hiki ili kuzuia mabadiliko ya baadaye ya metadata';
 
   @override
   String get adminMetadataEnabledFields => 'Sehemu Zilizowashwa';
 
   @override
-  String get adminMetadataEnabledFieldsHelp => 'Ondoa tiki kwenye sehemu ili kuifunga na kuzuia data yake isibadilishwe.';
+  String get adminMetadataEnabledFieldsHelp =>
+      'Ondoa tiki kwenye sehemu ili kuifunga na kuzuia data yake isibadilishwe.';
 
   @override
   String get adminMetadataLockFieldName => 'Jina';
@@ -10261,7 +10889,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminMetadataLockFieldCast => 'Watu';
 
   @override
-  String get adminMetadataLockFieldProductionLocations => 'Maeneo ya utayarishaji';
+  String get adminMetadataLockFieldProductionLocations =>
+      'Maeneo ya utayarishaji';
 
   @override
   String get adminMetadataLockFieldBirthLocation => 'Mahali pa kuzaliwa';
@@ -10344,7 +10973,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataImageReadFailed => 'Imeshindwa kusoma picha iliyochaguliwa';
+  String get adminMetadataImageReadFailed =>
+      'Imeshindwa kusoma picha iliyochaguliwa';
 
   @override
   String adminMetadataImageUploadFailed(String error) {
@@ -10357,7 +10987,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataDeleteImageContent => 'Hii huondoa picha ya sasa kutoka kwa kipengee.';
+  String get adminMetadataDeleteImageContent =>
+      'Hii huondoa picha ya sasa kutoka kwa kipengee.';
 
   @override
   String adminMetadataImageDeleteFailed(String error) {
@@ -10394,16 +11025,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPluginsRestartRequired => 'Kuanzisha upya kunahitajika';
 
   @override
-  String get adminPluginsNoSearchResults => 'Hakuna programu-jalizi zinazolingana na utafutaji wako';
+  String get adminPluginsNoSearchResults =>
+      'Hakuna programu-jalizi zinazolingana na utafutaji wako';
 
   @override
-  String get adminPluginsNoneInstalled => 'Hakuna programu-jalizi zilizosakinishwa';
+  String get adminPluginsNoneInstalled =>
+      'Hakuna programu-jalizi zilizosakinishwa';
 
   @override
   String get adminPluginsNoneActive => 'Hakuna programu-jalizi zinazotumika';
 
   @override
-  String get adminPluginsNoneRequireRestart => 'Hakuna programu-jalizi zinazohitaji kuwasha upya seva';
+  String get adminPluginsNoneRequireRestart =>
+      'Hakuna programu-jalizi zinazohitaji kuwasha upya seva';
 
   @override
   String adminPluginsUpdateAvailable(String version) {
@@ -10414,10 +11048,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPluginsUpdateAvailableGeneric => 'Sasisho linapatikana';
 
   @override
-  String get adminPluginsPendingRemoval => 'Inasubiri kuondolewa baada ya kuanza upya';
+  String get adminPluginsPendingRemoval =>
+      'Inasubiri kuondolewa baada ya kuanza upya';
 
   @override
-  String get adminPluginsChangesPending => 'Mabadiliko yanasubiri kuanzishwa upya';
+  String get adminPluginsChangesPending =>
+      'Mabadiliko yanasubiri kuanzishwa upya';
 
   @override
   String get adminPluginsEnable => 'Wezesha';
@@ -10434,7 +11070,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminPluginsCatalogNoSearchResults => 'Hakuna vifurushi vinavyolingana na utafutaji wako';
+  String get adminPluginsCatalogNoSearchResults =>
+      'Hakuna vifurushi vinavyolingana na utafutaji wako';
 
   @override
   String get adminPluginsCatalogEmpty => 'Hakuna vifurushi vinavyopatikana';
@@ -10448,13 +11085,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPluginDetailExperimental => 'Ujumuishaji wa Majaribio';
 
   @override
-  String get adminPluginDetailExperimentalContent => 'Muunganisho wa mipangilio ya programu-jalizi bado ni wa majaribio. Baadhi ya sehemu au miundo huenda isitoe ipasavyo bado.';
+  String get adminPluginDetailExperimentalContent =>
+      'Muunganisho wa mipangilio ya programu-jalizi bado ni wa majaribio. Baadhi ya sehemu au miundo huenda isitoe ipasavyo bado.';
 
   @override
-  String get adminPluginDetailToggle404 => 'Imeshindwa kugeuza programu-jalizi. Seva haikuweza kupata toleo hili la programu-jalizi. Jaribu kuonyesha upya programu-jalizi, kisha ujaribu tena.';
+  String get adminPluginDetailToggle404 =>
+      'Imeshindwa kugeuza programu-jalizi. Seva haikuweza kupata toleo hili la programu-jalizi. Jaribu kuonyesha upya programu-jalizi, kisha ujaribu tena.';
 
   @override
-  String get adminPluginDetailToggleDioError => 'Imeshindwa kugeuza programu-jalizi. Tafadhali angalia kumbukumbu za seva kwa maelezo.';
+  String get adminPluginDetailToggleDioError =>
+      'Imeshindwa kugeuza programu-jalizi. Tafadhali angalia kumbukumbu za seva kwa maelezo.';
 
   @override
   String adminPluginDetailSettingsTitle(String name) {
@@ -10477,19 +11117,24 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPluginDetailEnablePlugin => 'Washa Programu-jalizi';
 
   @override
-  String get adminPluginDetailRestartRequired => 'Kuanzisha upya seva kunahitajika ili mabadiliko yaanze kutumika.';
+  String get adminPluginDetailRestartRequired =>
+      'Kuanzisha upya seva kunahitajika ili mabadiliko yaanze kutumika.';
 
   @override
-  String get adminPluginDetailRemovalPending => 'Programu-jalizi hii itaondolewa baada ya seva kuwasha upya.';
+  String get adminPluginDetailRemovalPending =>
+      'Programu-jalizi hii itaondolewa baada ya seva kuwasha upya.';
 
   @override
-  String get adminPluginDetailMalfunctioned => 'Programu-jalizi hii imeharibika na huenda isifanye kazi ipasavyo.';
+  String get adminPluginDetailMalfunctioned =>
+      'Programu-jalizi hii imeharibika na huenda isifanye kazi ipasavyo.';
 
   @override
-  String get adminPluginDetailNotSupported => 'Programu-jalizi hii haitumiki na toleo la sasa la seva.';
+  String get adminPluginDetailNotSupported =>
+      'Programu-jalizi hii haitumiki na toleo la sasa la seva.';
 
   @override
-  String get adminPluginDetailSuperseded => 'Programu-jalizi hii imebadilishwa na toleo jipya zaidi.';
+  String get adminPluginDetailSuperseded =>
+      'Programu-jalizi hii imebadilishwa na toleo jipya zaidi.';
 
   @override
   String adminReposLoadFailed(String error) {
@@ -10516,7 +11161,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminReposEmpty => 'Hakuna hazina zilizosanidiwa';
 
   @override
-  String get adminReposEmptySubtitle => 'Ongeza hazina ili kuvinjari programu-jalizi zinazopatikana';
+  String get adminReposEmptySubtitle =>
+      'Ongeza hazina ili kuvinjari programu-jalizi zinazopatikana';
 
   @override
   String get adminReposUnnamed => '(bila jina)';
@@ -10540,7 +11186,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminGeneralSettingsTitle => 'Mipangilio ya Jumla';
 
   @override
-  String get adminGeneralMetadataLanguage => 'Lugha ya metadata inayopendekezwa';
+  String get adminGeneralMetadataLanguage =>
+      'Lugha ya metadata inayopendekezwa';
 
   @override
   String get adminGeneralMetadataLanguageHint => 'k.m. sw, de, fr';
@@ -10552,10 +11199,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminGeneralMetadataCountryHint => 'k.m. Marekani, DE, FR';
 
   @override
-  String get adminGeneralLibraryScanConcurrency => 'Uchanganuzi wa sarafu ya maktaba';
+  String get adminGeneralLibraryScanConcurrency =>
+      'Uchanganuzi wa sarafu ya maktaba';
 
   @override
-  String get adminGeneralImageEncodingLimit => 'Kikomo cha usimbaji wa picha sambamba';
+  String get adminGeneralImageEncodingLimit =>
+      'Kikomo cha usimbaji wa picha sambamba';
 
   @override
   String get adminUnknownError => 'Hitilafu isiyojulikana';
@@ -10570,7 +11219,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminNetworkingTitle => 'Mtandao';
 
   @override
-  String get adminNetworkingRestartWarning => 'Mabadiliko ya mipangilio ya mtandao yanaweza kuhitaji kuanzisha upya seva.';
+  String get adminNetworkingRestartWarning =>
+      'Mabadiliko ya mipangilio ya mtandao yanaweza kuhitaji kuanzisha upya seva.';
 
   @override
   String get adminNetworkingEnableHttps => 'Washa HTTPS';
@@ -10600,13 +11250,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminBrandingLoginDisclaimer => 'Kanusho la kuingia';
 
   @override
-  String get adminBrandingLoginDisclaimerHint => 'HTML iliyoonyeshwa chini ya fomu ya kuingia';
+  String get adminBrandingLoginDisclaimerHint =>
+      'HTML iliyoonyeshwa chini ya fomu ya kuingia';
 
   @override
   String get adminBrandingCustomCss => 'CSS maalum';
 
   @override
-  String get adminBrandingCustomCssHint => 'CSS maalum inatumika kwenye kiolesura cha wavuti';
+  String get adminBrandingCustomCssHint =>
+      'CSS maalum inatumika kwenye kiolesura cha wavuti';
 
   @override
   String get adminBrandingEnableSplash => 'Washa skrini ya Splash';
@@ -10618,7 +11270,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminBrandingSplashUploaded => 'Skrini ya utangulizi imesasishwa';
 
   @override
-  String get adminBrandingSplashUploadFailed => 'Imeshindwa kupakia skrini ya utangulizi';
+  String get adminBrandingSplashUploadFailed =>
+      'Imeshindwa kupakia skrini ya utangulizi';
 
   @override
   String get adminBrandingSplashDeleted => 'Skrini ya utangulizi imeondolewa';
@@ -10639,10 +11292,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPlaybackQsvDevice => 'Kifaa cha QSV';
 
   @override
-  String get adminPlaybackEnhancedNvdec => 'Washa kisimbuzi cha NVDEC kilichoboreshwa';
+  String get adminPlaybackEnhancedNvdec =>
+      'Washa kisimbuzi cha NVDEC kilichoboreshwa';
 
   @override
-  String get adminPlaybackPreferNativeDecoder => 'Pendelea kisimbuzi asili cha maunzi cha mfumo';
+  String get adminPlaybackPreferNativeDecoder =>
+      'Pendelea kisimbuzi asili cha maunzi cha mfumo';
 
   @override
   String get adminPlaybackColorDepth10Hevc => 'Usimbuaji wa HEVC wa biti 10';
@@ -10651,10 +11306,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPlaybackColorDepth10Vp9 => 'Usimbuaji wa VP9 wa biti 10';
 
   @override
-  String get adminPlaybackColorDepth10HevcRext => 'Usimbuaji wa HEVC RExt wa biti 8/10';
+  String get adminPlaybackColorDepth10HevcRext =>
+      'Usimbuaji wa HEVC RExt wa biti 8/10';
 
   @override
-  String get adminPlaybackColorDepth12HevcRext => 'Usimbuaji wa HEVC RExt wa biti 12';
+  String get adminPlaybackColorDepth12HevcRext =>
+      'Usimbuaji wa HEVC RExt wa biti 12';
 
   @override
   String get adminPlaybackHwEncodingSection => 'Usimbaji wa maunzi';
@@ -10666,10 +11323,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPlaybackAllowAv1Encoding => 'Ruhusu usimbaji wa AV1';
 
   @override
-  String get adminPlaybackIntelLowPowerH264 => 'Washa kisimbaji cha Intel cha nguvu ndogo cha H.264';
+  String get adminPlaybackIntelLowPowerH264 =>
+      'Washa kisimbaji cha Intel cha nguvu ndogo cha H.264';
 
   @override
-  String get adminPlaybackIntelLowPowerHevc => 'Washa kisimbaji cha Intel cha nguvu ndogo cha HEVC';
+  String get adminPlaybackIntelLowPowerHevc =>
+      'Washa kisimbaji cha Intel cha nguvu ndogo cha HEVC';
 
   @override
   String get adminPlaybackToneMapping => 'Uchoraji wa Toni';
@@ -10678,13 +11337,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPlaybackEnableTonemapping => 'Washa uchoraji wa toni';
 
   @override
-  String get adminPlaybackEnableVppTonemapping => 'Washa uchoraji wa toni wa VPP';
+  String get adminPlaybackEnableVppTonemapping =>
+      'Washa uchoraji wa toni wa VPP';
 
   @override
-  String get adminPlaybackEnableVtTonemapping => 'Washa uchoraji wa toni wa VideoToolbox';
+  String get adminPlaybackEnableVtTonemapping =>
+      'Washa uchoraji wa toni wa VideoToolbox';
 
   @override
-  String get adminPlaybackTonemappingAlgorithm => 'Algoriti ya uchoraji wa toni';
+  String get adminPlaybackTonemappingAlgorithm =>
+      'Algoriti ya uchoraji wa toni';
 
   @override
   String get adminPlaybackTonemappingMode => 'Modi ya uchoraji wa toni';
@@ -10693,7 +11355,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPlaybackTonemappingRange => 'Masafa ya uchoraji wa toni';
 
   @override
-  String get adminPlaybackTonemappingDesat => 'Upunguzaji wa ukolezi wa uchoraji wa toni';
+  String get adminPlaybackTonemappingDesat =>
+      'Upunguzaji wa ukolezi wa uchoraji wa toni';
 
   @override
   String get adminPlaybackTonemappingPeak => 'Kilele cha uchoraji wa toni';
@@ -10702,10 +11365,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPlaybackTonemappingParam => 'Kigezo cha uchoraji wa toni';
 
   @override
-  String get adminPlaybackVppTonemappingBrightness => 'Mwangaza wa uchoraji wa toni wa VPP';
+  String get adminPlaybackVppTonemappingBrightness =>
+      'Mwangaza wa uchoraji wa toni wa VPP';
 
   @override
-  String get adminPlaybackVppTonemappingContrast => 'Utofautishaji wa uchoraji wa toni wa VPP';
+  String get adminPlaybackVppTonemappingContrast =>
+      'Utofautishaji wa uchoraji wa toni wa VPP';
 
   @override
   String get adminPlaybackEncoderPreset => 'Mpangilio wa awali wa kisimbaji';
@@ -10720,7 +11385,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPlaybackDeinterlaceMethod => 'Mbinu ya kuondoa mwingiliano';
 
   @override
-  String get adminPlaybackDeinterlaceDoubleRate => 'Maradufu kasi ya fremu wakati wa kuondoa mwingiliano';
+  String get adminPlaybackDeinterlaceDoubleRate =>
+      'Maradufu kasi ya fremu wakati wa kuondoa mwingiliano';
 
   @override
   String get adminPlaybackAudioSection => 'Sauti';
@@ -10729,10 +11395,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPlaybackEnableAudioVbr => 'Washa usimbaji wa VBR wa sauti';
 
   @override
-  String get adminPlaybackDownmixBoost => 'Nyongeza ya upunguzaji wa chaneli za sauti';
+  String get adminPlaybackDownmixBoost =>
+      'Nyongeza ya upunguzaji wa chaneli za sauti';
 
   @override
-  String get adminPlaybackDownmixAlgorithm => 'Algoriti ya upunguzaji hadi stereo';
+  String get adminPlaybackDownmixAlgorithm =>
+      'Algoriti ya upunguzaji hadi stereo';
 
   @override
   String get adminPlaybackMaxMuxingQueue => 'Ukubwa wa juu wa foleni ya muxing';
@@ -10762,7 +11430,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminResumeAudiobooks => 'Vitabu vya sauti';
 
   @override
-  String get adminStreamingBitrateLimit => 'Kikomo cha kasi ya biti ya mteja wa mbali (Mbps)';
+  String get adminStreamingBitrateLimit =>
+      'Kikomo cha kasi ya biti ya mteja wa mbali (Mbps)';
 
   @override
   String get adminStreamingBitrateLimitHint => 'Acha tupu au 0 kwa ukomo';
@@ -10774,10 +11443,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminTrickplayHwEncoding => 'Washa usimbaji maunzi';
 
   @override
-  String get adminTrickplayKeyFrameOnly => 'Washa uchimbaji wa fremu muhimu pekee';
+  String get adminTrickplayKeyFrameOnly =>
+      'Washa uchimbaji wa fremu muhimu pekee';
 
   @override
-  String get adminTrickplayKeyFrameOnlySubtitle => 'Usahihi wa haraka lakini wa chini';
+  String get adminTrickplayKeyFrameOnlySubtitle =>
+      'Usahihi wa haraka lakini wa chini';
 
   @override
   String get adminTrickplayNonBlocking => 'Isiyo ya Kuzuia';
@@ -10810,7 +11481,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminTrickplayIntervalSubtitle => 'Ni mara ngapi kunasa fremu';
 
   @override
-  String get adminTrickplayWidthResolutionsHint => 'Upana wa pikseli uliotenganishwa kwa koma (k.m. 320)';
+  String get adminTrickplayWidthResolutionsHint =>
+      'Upana wa pikseli uliotenganishwa kwa koma (k.m. 320)';
 
   @override
   String get adminTrickplayQuality => 'Ubora';
@@ -10819,7 +11491,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminTrickplayQScale => 'Kiwango cha ubora';
 
   @override
-  String get adminTrickplayQScaleSubtitle => 'Thamani za chini = ubora bora, faili kubwa';
+  String get adminTrickplayQScaleSubtitle =>
+      'Thamani za chini = ubora bora, faili kubwa';
 
   @override
   String get adminTrickplayJpegQuality => 'Ubora wa JPEG';
@@ -10831,7 +11504,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminTasksEmpty => 'Hakuna kazi zilizoratibiwa kupatikana';
 
   @override
-  String get adminTasksNoFilterMatch => 'Hakuna kazi zinazolingana na kichujio cha sasa';
+  String get adminTasksNoFilterMatch =>
+      'Hakuna kazi zinazolingana na kichujio cha sasa';
 
   @override
   String get adminTaskCancelling => 'Inaghairi...';
@@ -10962,7 +11636,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminTrickplayDescription => 'Sanidi utengenezaji wa picha za Trickplay kwa vijipicha vya onyesho la kutafuta.';
+  String get adminTrickplayDescription =>
+      'Sanidi utengenezaji wa picha za Trickplay kwa vijipicha vya onyesho la kutafuta.';
 
   @override
   String get adminNetworkingPublicHttpsPort => 'Mlango wa HTTPS wa umma';
@@ -10980,7 +11655,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminNetworkingRequireHttps => 'Hitaji HTTPS';
 
   @override
-  String get adminNetworkingRequireHttpsHint => 'Elekeza maombi yote ya mbali kwa HTTPS. Haina athari ikiwa seva haina cheti halali.';
+  String get adminNetworkingRequireHttpsHint =>
+      'Elekeza maombi yote ya mbali kwa HTTPS. Haina athari ikiwa seva haina cheti halali.';
 
   @override
   String get adminNetworkingCertPassword => 'Nenosiri la cheti';
@@ -11004,7 +11680,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPlaybackAutomatic => '0 = moja kwa moja';
 
   @override
-  String get adminPlaybackTranscodeTempPath => 'Njia ya joto ya kubadilisha msimbo';
+  String get adminPlaybackTranscodeTempPath =>
+      'Njia ya joto ya kubadilisha msimbo';
 
   @override
   String get adminPlaybackSegmentDeletion => 'Ruhusu kufutwa kwa sehemu';
@@ -11016,28 +11693,33 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminPlaybackThrottleBuffering => 'Kuakibisha kaba';
 
   @override
-  String get adminPlaybackThrottleDelay => 'Ucheleweshaji wa kupunguza kasi (sekunde)';
+  String get adminPlaybackThrottleDelay =>
+      'Ucheleweshaji wa kupunguza kasi (sekunde)';
 
   @override
-  String get adminPlaybackEnableSubtitleExtraction => 'Ruhusu utoaji wa manukuu papo hapo';
+  String get adminPlaybackEnableSubtitleExtraction =>
+      'Ruhusu utoaji wa manukuu papo hapo';
 
   @override
   String get adminResumeMinPct => 'Asilimia ya chini ya wasifu';
 
   @override
-  String get adminResumeMinPctSubtitle => 'Ni lazima maudhui yachezwe kupita asilimia hii ili kuokoa maendeleo';
+  String get adminResumeMinPctSubtitle =>
+      'Ni lazima maudhui yachezwe kupita asilimia hii ili kuokoa maendeleo';
 
   @override
   String get adminResumeMaxPct => 'Asilimia ya juu zaidi ya wasifu';
 
   @override
-  String get adminResumeMaxPctSubtitle => 'Maudhui yanazingatiwa kuchezwa kikamilifu baada ya asilimia hii';
+  String get adminResumeMaxPctSubtitle =>
+      'Maudhui yanazingatiwa kuchezwa kikamilifu baada ya asilimia hii';
 
   @override
   String get adminResumeMinDuration => 'Muda wa chini wa kuendelea (sekunde)';
 
   @override
-  String get adminResumeMinDurationSubtitle => 'Vipengee vifupi kuliko hivi havitumiki tena';
+  String get adminResumeMinDurationSubtitle =>
+      'Vipengee vifupi kuliko hivi havitumiki tena';
 
   @override
   String get adminTrickplayScanBehavior => 'Skena tabia';
@@ -11069,10 +11751,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminGeneralSlowResponseThreshold => 'Kiwango cha chini cha majibu (ms)';
+  String get adminGeneralSlowResponseThreshold =>
+      'Kiwango cha chini cha majibu (ms)';
 
   @override
-  String get adminGeneralEnableSlowResponse => 'Washa maonyo ya majibu ya polepole';
+  String get adminGeneralEnableSlowResponse =>
+      'Washa maonyo ya majibu ya polepole';
 
   @override
   String get adminGeneralQuickConnect => 'Washa Quick Connect';
@@ -11127,13 +11811,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get syncPlayDisabledTitle => 'SyncPlay imezimwa';
 
   @override
-  String get syncPlayDisabledMessage => 'Washa SyncPlay katika Mipangilio ili kutumia uchezaji uliosawazishwa.';
+  String get syncPlayDisabledMessage =>
+      'Washa SyncPlay katika Mipangilio ili kutumia uchezaji uliosawazishwa.';
 
   @override
   String get syncPlayServerUnsupportedTitle => 'Seva haitumiki';
 
   @override
-  String get syncPlayServerUnsupportedMessage => 'SyncPlay inahitaji seva ya Jellyfin. Seva ya sasa haiauni.';
+  String get syncPlayServerUnsupportedMessage =>
+      'SyncPlay inahitaji seva ya Jellyfin. Seva ya sasa haiauni.';
 
   @override
   String get syncPlayGroupFallbackName => 'SyncPlay Kikundi';
@@ -11156,10 +11842,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get syncPlayIgnoreWait => 'Puuza kusubiri';
 
   @override
-  String get syncPlayIgnoreWaitSubtitle => 'Usisimamishe kikundi wakati kifaa hiki kinaakibishwa';
+  String get syncPlayIgnoreWaitSubtitle =>
+      'Usisimamishe kikundi wakati kifaa hiki kinaakibishwa';
 
   @override
-  String get syncPlayContinueLocallyNoWait => 'Endelea ndani ya nchi bila kusubiri wanachama wa polepole';
+  String get syncPlayContinueLocallyNoWait =>
+      'Endelea ndani ya nchi bila kusubiri wanachama wa polepole';
 
   @override
   String get syncPlayRepeat => 'Rudia';
@@ -11171,7 +11859,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get syncPlayRepeatOne => 'Moja';
 
   @override
-  String get syncPlayShuffleSubtitle => 'Cheza foleni kwa mpangilio au bila mpangilio';
+  String get syncPlayShuffleSubtitle =>
+      'Cheza foleni kwa mpangilio au bila mpangilio';
 
   @override
   String get syncPlayShuffleModeShuffled => 'Imechanganyikiwa';
@@ -11191,13 +11880,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get syncPlayNothingQueued => 'hakuna kilicho kwenye foleni bado';
 
   @override
-  String get syncPlayOthersCanJoinHint => 'Wengine wanaweza kujiunga kutoka skrini yao ya SyncPlay wakati kikundi hiki bado kipo.';
+  String get syncPlayOthersCanJoinHint =>
+      'Wengine wanaweza kujiunga kutoka skrini yao ya SyncPlay wakati kikundi hiki bado kipo.';
 
   @override
   String get syncPlaySyncCurrentQueue => 'Sawazisha foleni ya kucheza ya sasa';
 
   @override
-  String get syncPlaySyncCurrentQueueSubtitle => 'Badilisha foleni ya kikundi na kile kinachocheza ndani ya nchi';
+  String get syncPlaySyncCurrentQueueSubtitle =>
+      'Badilisha foleni ya kikundi na kile kinachocheza ndani ya nchi';
 
   @override
   String get syncPlayLeaveGroup => 'Ondoka kwenye kikundi';
@@ -11217,7 +11908,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get syncPlayCreateNewGroup => 'Unda kikundi kipya';
 
   @override
-  String get syncPlayCreateGroupSubtitle => 'Tazama pamoja na kila mtu anayejiunga';
+  String get syncPlayCreateGroupSubtitle =>
+      'Tazama pamoja na kila mtu anayejiunga';
 
   @override
   String get syncPlayGroupName => 'Jina la kikundi';
@@ -11240,16 +11932,20 @@ class AppLocalizationsSw extends AppLocalizations {
   String get syncPlayNoGroupsAvailable => 'Hakuna vikundi vinavyopatikana';
 
   @override
-  String get syncPlayNoGroupsAvailableHint => 'Vikundi vinavyoundwa na watu wengine kwenye seva hii vitaonekana hapa.';
+  String get syncPlayNoGroupsAvailableHint =>
+      'Vikundi vinavyoundwa na watu wengine kwenye seva hii vitaonekana hapa.';
 
   @override
-  String get syncPlayJoinGroupQuestion => 'Je, ungependa kujiunga na kikundi cha SyncPlay?';
+  String get syncPlayJoinGroupQuestion =>
+      'Je, ungependa kujiunga na kikundi cha SyncPlay?';
 
   @override
-  String get syncPlayJoinGroupWarning => 'Kujiunga na kikundi cha SyncPlay kunaweza kuchukua nafasi ya foleni yako ya uchezaji ya sasa. Ungependa kuendelea?';
+  String get syncPlayJoinGroupWarning =>
+      'Kujiunga na kikundi cha SyncPlay kunaweza kuchukua nafasi ya foleni yako ya uchezaji ya sasa. Ungependa kuendelea?';
 
   @override
-  String get syncPlayJoinReplacesQueueNote => 'Kujiunga na kikundi kunaweza kubadilisha foleni yako ya kucheza ya sasa.';
+  String get syncPlayJoinReplacesQueueNote =>
+      'Kujiunga na kikundi kunaweza kubadilisha foleni yako ya kucheza ya sasa.';
 
   @override
   String get syncPlayJoin => 'Jiunge';
@@ -11280,7 +11976,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get syncPlayAccessDeniedTitle => 'Ufikiaji wa SyncPlay umekataliwa';
 
   @override
-  String get syncPlayAccessDeniedMessage => 'Huna ufikiaji wa kipengee kimoja au zaidi katika kikundi hiki cha SyncPlay. Uliza mmiliki wa kikundi athibitishe ruhusa za maktaba au achague foleni tofauti.';
+  String get syncPlayAccessDeniedMessage =>
+      'Huna ufikiaji wa kipengee kimoja au zaidi katika kikundi hiki cha SyncPlay. Uliza mmiliki wa kikundi athibitishe ruhusa za maktaba au achague foleni tofauti.';
 
   @override
   String syncPlaySyncingPlaybackToGroup(String groupName) {
@@ -11291,10 +11988,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get voiceSearchUnavailable => 'Utafutaji wa sauti haupatikani.';
 
   @override
-  String get dolbyVisionDirectPlayFailedTitle => 'Kucheza kwa Moja kwa Moja kwa Dolby Vision Imeshindwa';
+  String get dolbyVisionDirectPlayFailedTitle =>
+      'Kucheza kwa Moja kwa Moja kwa Dolby Vision Imeshindwa';
 
   @override
-  String get dolbyVisionDirectPlayFailedMessage => 'Uchezaji wa moja kwa moja umeshindwa kuanza kwa mtiririko huu wa Dolby Vision. Ungependa kujaribu tena kutumia msimbo wa kusambaza seva?';
+  String get dolbyVisionDirectPlayFailedMessage =>
+      'Uchezaji wa moja kwa moja umeshindwa kuanza kwa mtiririko huu wa Dolby Vision. Ungependa kujaribu tena kutumia msimbo wa kusambaza seva?';
 
   @override
   String get retryWithTranscode => 'Jaribu tena kwa kutumia msimbo';
@@ -11303,7 +12002,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get dolbyVisionNotSupportedTitle => 'Dolby Vision Haitumiki';
 
   @override
-  String get dolbyVisionNotSupportedMessage => 'Kifaa hiki hakiwezi kusimbua maudhui ya Dolby Vision moja kwa moja. Tumia njia mbadala ya HDR10 au uombe upitishaji wa msimbo wa seva.';
+  String get dolbyVisionNotSupportedMessage =>
+      'Kifaa hiki hakiwezi kusimbua maudhui ya Dolby Vision moja kwa moja. Tumia njia mbadala ya HDR10 au uombe upitishaji wa msimbo wa seva.';
 
   @override
   String get rememberMyChoice => 'Kumbuka chaguo langu';
@@ -11344,10 +12044,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get mediaBarError => 'Upau wa midia imeshindwa kupakia';
 
   @override
-  String get offlineServerUnavailable => 'Imeunganishwa kwenye mtandao, lakini seva ya sasa haipatikani.';
+  String get offlineServerUnavailable =>
+      'Imeunganishwa kwenye mtandao, lakini seva ya sasa haipatikani.';
 
   @override
-  String get offlineNoInternet => 'Hauko mtandaoni. Maudhui yaliyopakuliwa pekee yanapatikana.';
+  String get offlineNoInternet =>
+      'Hauko mtandaoni. Maudhui yaliyopakuliwa pekee yanapatikana.';
 
   @override
   String get offlineFileNotAvailable => 'Faili haipatikani';
@@ -11368,7 +12070,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get serverUnreachableBannerTitle => 'Haiwezi kufikia seva yako';
 
   @override
-  String get serverUnreachableBannerSubtitle => 'Inacheza kutoka kwa vipakuliwa hadi itakaporejea';
+  String get serverUnreachableBannerSubtitle =>
+      'Inacheza kutoka kwa vipakuliwa hadi itakaporejea';
 
   @override
   String get castGoogleCast => 'Google Cast';
@@ -11435,16 +12138,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get kidsMode => 'Hali ya Watoto';
 
   @override
-  String get kidsModeSubtitle => 'Rahisisha programu na ufunge njia ya kutoka kwa PIN';
+  String get kidsModeSubtitle =>
+      'Rahisisha programu na ufunge njia ya kutoka kwa PIN';
 
   @override
   String get kidsModeExit => 'Toka kwenye Hali ya Watoto';
 
   @override
-  String get kidsModeExitSubtitle => 'Weka PIN yako ili kurejesha programu kamili';
+  String get kidsModeExitSubtitle =>
+      'Weka PIN yako ili kurejesha programu kamili';
 
   @override
-  String get kidsModeNoPin => 'Hakuna PIN ya Hali ya Watoto kwenye kifaa hiki, kwa hiyo Hali ya Watoto inabaki imewashwa. Kufuta data ya programu kutaizima.';
+  String get kidsModeNoPin =>
+      'Hakuna PIN ya Hali ya Watoto kwenye kifaa hiki, kwa hiyo Hali ya Watoto inabaki imewashwa. Kufuta data ya programu kutaizima.';
 
   @override
   String get kidsShowsTitle => 'Mifululizo Yangu';
@@ -11467,7 +12173,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get kidsSpellTryAnother => 'Jaribu herufi nyingine, au chagua kimoja kati ya hivi';
+  String get kidsSpellTryAnother =>
+      'Jaribu herufi nyingine, au chagua kimoja kati ya hivi';
 
   @override
   String get kidsMoviesTitle => 'Filamu Zangu';
@@ -11515,7 +12222,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get kidsModeAskEnded => 'Hakuna aliyejibu. Unaweza kuomba tena baadaye.';
+  String get kidsModeAskEnded =>
+      'Hakuna aliyejibu. Unaweza kuomba tena baadaye.';
 
   @override
   String get kidsModeAskFailed => 'Ujumbe haukufika. Jaribu tena.';
@@ -11549,7 +12257,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get kidsAskGone => 'Ombi hili limeisha';
 
   @override
-  String get kidsAskInKidsMode => 'Kifaa hiki kipo kwenye Hali ya Watoto, kwa hivyo mtu mzima anapaswa kujibu kwenye kifaa chake.';
+  String get kidsAskInKidsMode =>
+      'Kifaa hiki kipo kwenye Hali ya Watoto, kwa hivyo mtu mzima anapaswa kujibu kwenye kifaa chake.';
 
   @override
   String kidsModePinToSwitchUser(String name) {
@@ -11586,22 +12295,27 @@ class AppLocalizationsSw extends AppLocalizations {
   String get quickConnectAuthorized => 'Ombi la Quick Connect limeidhinishwa.';
 
   @override
-  String get quickConnectInvalidOrExpired => 'Msimbo wa Quick Connect ni batili au muda wake umeisha.';
+  String get quickConnectInvalidOrExpired =>
+      'Msimbo wa Quick Connect ni batili au muda wake umeisha.';
 
   @override
-  String get quickConnectNotSupported => 'Quick Connect haitumiki kwenye seva hii.';
+  String get quickConnectNotSupported =>
+      'Quick Connect haitumiki kwenye seva hii.';
 
   @override
-  String get quickConnectAuthorizeFailed => 'Imeshindwa kuidhinisha msimbo wa Quick Connect.';
+  String get quickConnectAuthorizeFailed =>
+      'Imeshindwa kuidhinisha msimbo wa Quick Connect.';
 
   @override
   String get quickConnectDisabled => 'Quick Connect imezimwa kwenye seva hii.';
 
   @override
-  String get quickConnectForbidden => 'Akaunti yako haiwezi kuidhinisha ombi hili la Quick Connect.';
+  String get quickConnectForbidden =>
+      'Akaunti yako haiwezi kuidhinisha ombi hili la Quick Connect.';
 
   @override
-  String get quickConnectNotFound => 'Msimbo wa Quick Connect haukupatikana. Jaribu nambari mpya ya kuthibitisha.';
+  String get quickConnectNotFound =>
+      'Msimbo wa Quick Connect haukupatikana. Jaribu nambari mpya ya kuthibitisha.';
 
   @override
   String quickConnectFailedWithMessage(String message) {
@@ -11649,10 +12363,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get noRemoteDevices => 'Hakuna vifaa vya kucheza kwa mbali vinavyopatikana.';
+  String get noRemoteDevices =>
+      'Hakuna vifaa vya kucheza kwa mbali vinavyopatikana.';
 
   @override
-  String get noRemoteDevicesIos => 'Hakuna vifaa vya kucheza kwa mbali vinavyopatikana.\n\nKwenye iOS, malengo ya AirPlay yanaweza yasipatikane kwenye kiigaji.';
+  String get noRemoteDevicesIos =>
+      'Hakuna vifaa vya kucheza kwa mbali vinavyopatikana.\n\nKwenye iOS, malengo ya AirPlay yanaweza yasipatikane kwenye kiigaji.';
 
   @override
   String get trackActionPlayNext => 'Cheza Inayofuata';
@@ -11699,7 +12415,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get trackActionDeletedFile => 'Faili iliyopakuliwa imefutwa';
 
   @override
-  String get trackActionDeleteFileFailed => 'Haikuweza kufuta faili iliyopakuliwa';
+  String get trackActionDeleteFileFailed =>
+      'Haikuweza kufuta faili iliyopakuliwa';
 
   @override
   String get shuffleBy => 'Changanya Kwa';
@@ -11726,7 +12443,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get imageTypeBanner => 'Bango';
 
   @override
-  String get playlistAddFailed => 'Imeshindwa kuongeza kwenye orodha ya kucheza';
+  String get playlistAddFailed =>
+      'Imeshindwa kuongeza kwenye orodha ya kucheza';
 
   @override
   String get playlistCreateFailed => 'Imeshindwa kuunda orodha ya kucheza';
@@ -11755,7 +12473,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get removeFromPlaylistFailed => 'Imeshindwa kuondoa kwenye orodha ya kucheza';
+  String get removeFromPlaylistFailed =>
+      'Imeshindwa kuondoa kwenye orodha ya kucheza';
 
   @override
   String get lyricsNotAvailable => 'Hakuna maneno yanayopatikana';
@@ -11767,7 +12486,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get playNext => 'Cheza Inayofuata';
 
   @override
-  String get stillWatchingContent => 'Uchezaji umesitishwa. Je, bado unatazama?';
+  String get stillWatchingContent =>
+      'Uchezaji umesitishwa. Je, bado unatazama?';
 
   @override
   String get stillWatchingStop => 'Simamisha';
@@ -11827,10 +12547,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get playerTooltipPictureInPicture => 'Picha ndani ya picha';
 
   @override
-  String get playerTooltipExitPictureInPicture => 'Toka kwenye picha ndani ya picha';
+  String get playerTooltipExitPictureInPicture =>
+      'Toka kwenye picha ndani ya picha';
 
   @override
-  String get playerPlayingInPictureInPicture => 'Inacheza kwenye picha ndani ya picha';
+  String get playerPlayingInPictureInPicture =>
+      'Inacheza kwenye picha ndani ya picha';
 
   @override
   String get playerTooltipLockLandscape => 'Funga mandhari';
@@ -11872,7 +12594,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get contextMenuGoToSeries => 'Nenda kwenye Series';
 
   @override
-  String get contextMenuHideFromContinueWatching => 'Ficha kutoka Endelea Kutazama';
+  String get contextMenuHideFromContinueWatching =>
+      'Ficha kutoka Endelea Kutazama';
 
   @override
   String get contextMenuHideFromNextUp => 'Ficha kutoka Inayofuata';
@@ -11889,19 +12612,23 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get removeFromCollectionFailed => 'Imeshindwa kuondoa kwenye mkusanyiko';
+  String get removeFromCollectionFailed =>
+      'Imeshindwa kuondoa kwenye mkusanyiko';
 
   @override
-  String get settingsAdministrationSubtitle => 'Fikia paneli ya usimamizi wa seva';
+  String get settingsAdministrationSubtitle =>
+      'Fikia paneli ya usimamizi wa seva';
 
   @override
   String get settingsDynamicContent => 'Maudhui Yanayobadilika';
 
   @override
-  String get settingsDynamicContentSubtitle => 'Upau wa Midia na viwekeleo vya kuona';
+  String get settingsDynamicContentSubtitle =>
+      'Upau wa Midia na viwekeleo vya kuona';
 
   @override
-  String get settingsAboutSubtitle => 'Toleo la programu, maelezo ya kisheria na mikopo';
+  String get settingsAboutSubtitle =>
+      'Toleo la programu, maelezo ya kisheria na mikopo';
 
   @override
   String get settingsSortServersBy => 'Panga Seva Kwa';
@@ -11916,10 +12643,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsAllowSelfSignedCerts => 'Ruhusu vyeti vilivyojitia saini';
 
   @override
-  String get settingsAllowSelfSignedCertsSubtitle => 'Amini seva zinazotumia vyeti vya TLS vilivyojitia saini au vya CA binafsi. Washa kwa seva unazodhibiti pekee. Hii huzima uthibitishaji wa vyeti kwa miunganisho yote.';
+  String get settingsAllowSelfSignedCertsSubtitle =>
+      'Amini seva zinazotumia vyeti vya TLS vilivyojitia saini au vya CA binafsi. Washa kwa seva unazodhibiti pekee. Hii huzima uthibitishaji wa vyeti kwa miunganisho yote.';
 
   @override
-  String get untrustedServerCertificate => 'Cheti cha seva hii hakiaminiki. Ikiwa ni seva yako mwenyewe na inatumia cheti kilichosainiwa chenyewe au cha faragha, unaweza kukiruhusu hapa.';
+  String get untrustedServerCertificate =>
+      'Cheti cha seva hii hakiaminiki. Ikiwa ni seva yako mwenyewe na inatumia cheti kilichosainiwa chenyewe au cha faragha, unaweza kukiruhusu hapa.';
 
   @override
   String get clientCertTitle => 'Cheti cha Mteja';
@@ -11939,7 +12668,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get clientCertStartUpload => 'Tuma kutoka simuni';
 
   @override
-  String get clientCertUploadHint => 'Changanua msimbo huu kwa simu yako, au fungua anwani kwenye kivinjari chake, kisha chagua faili na uweke nenosiri lake.';
+  String get clientCertUploadHint =>
+      'Changanua msimbo huu kwa simu yako, au fungua anwani kwenye kivinjari chake, kisha chagua faili na uweke nenosiri lake.';
 
   @override
   String get clientCertStopUpload => 'Acha kusubiri';
@@ -11951,19 +12681,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get clientCertPickFailed => 'Imeshindwa kufungua kichagua faili.';
 
   @override
-  String get clientCertUploadFailed => 'Imeshindwa kuanzisha ukurasa wa kupakia. Jaribu tena.';
+  String get clientCertUploadFailed =>
+      'Imeshindwa kuanzisha ukurasa wa kupakia. Jaribu tena.';
 
   @override
-  String get clientCertNoSecureStorage => 'Kifaa hiki hakina hifadhi salama, kwa hivyo cheti hakiwezi kuhifadhiwa. Kwenye Linux, sakinisha libsecret kisha ujaribu tena.';
+  String get clientCertNoSecureStorage =>
+      'Kifaa hiki hakina hifadhi salama, kwa hivyo cheti hakiwezi kuhifadhiwa. Kwenye Linux, sakinisha libsecret kisha ujaribu tena.';
 
   @override
-  String get clientCertDecodeFailed => 'Imeshindwa kusoma faili hilo kama cheti. Hakikisha ni .p12 au .pfx.';
+  String get clientCertDecodeFailed =>
+      'Imeshindwa kusoma faili hilo kama cheti. Hakikisha ni .p12 au .pfx.';
 
   @override
   String get clientCertWrongPassword => 'Nenosiri hilo halifungui cheti hiki.';
 
   @override
-  String get clientCertRequired => 'Seva hii inahitaji cheti cha mteja (mTLS). Ongeza kimoja kwa anwani hii ili kuendelea.';
+  String get clientCertRequired =>
+      'Seva hii inahitaji cheti cha mteja (mTLS). Ongeza kimoja kwa anwani hii ili kuendelea.';
 
   @override
   String clientCertExpired(String date) {
@@ -11977,7 +12711,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsClientCertificates => 'Vyeti vya Mteja';
 
   @override
-  String get settingsClientCertificatesSubtitle => 'Vyeti ambavyo programu hii huwasilisha kwa seva zinazovihitaji (mTLS)';
+  String get settingsClientCertificatesSubtitle =>
+      'Vyeti ambavyo programu hii huwasilisha kwa seva zinazovihitaji (mTLS)';
 
   @override
   String get clientCertSubject => 'Mmiliki';
@@ -11994,13 +12729,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get clientCertAdd => 'Ongeza Cheti';
 
   @override
-  String get clientCertAddHostPrompt => 'Ni anwani ipi ya seva inayohitaji cheti?';
+  String get clientCertAddHostPrompt =>
+      'Ni anwani ipi ya seva inayohitaji cheti?';
 
   @override
   String get itemBlockedByParentalControls => 'Hii haipatikani';
 
   @override
-  String get blockedRatingsCeilingHint => 'Kuzuia ukadiriaji pia kunazuia ukadiriaji wote mkali zaidi ya huo.';
+  String get blockedRatingsCeilingHint =>
+      'Kuzuia ukadiriaji pia kunazuia ukadiriaji wote mkali zaidi ya huo.';
 
   @override
   String get blockedRatingsUnrankedSection => 'Huzuia ukadiriaji huo pekee';
@@ -12012,13 +12749,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsTwentyFourHourClock => 'Saa ya Saa 24';
 
   @override
-  String get settingsTwentyFourHourClockSubtitle => 'Tumia uumbizaji wa muda wa saa 24 popote saa inapoonyeshwa';
+  String get settingsTwentyFourHourClockSubtitle =>
+      'Tumia uumbizaji wa muda wa saa 24 popote saa inapoonyeshwa';
 
   @override
   String get settingsDateFormat => 'Muundo wa Tarehe';
 
   @override
-  String get settingsDateFormatDescription => 'Chagua kati ya mwezi-siku, siku-mwezi, au chaguo-msingi la eneo kwa kalenda na tarehe za kutolewa';
+  String get settingsDateFormatDescription =>
+      'Chagua kati ya mwezi-siku, siku-mwezi, au chaguo-msingi la eneo kwa kalenda na tarehe za kutolewa';
 
   @override
   String get dateFormatSystem => 'Chaguo-msingi la Eneo';
@@ -12030,31 +12769,40 @@ class AppLocalizationsSw extends AppLocalizations {
   String get dateFormatDayMonth => 'Siku / Mwezi (10 Nov)';
 
   @override
-  String get settingsShowShuffleButtonInNavigation => 'Onyesha kitufe cha kuchanganya kwenye upau wa kusogeza';
+  String get settingsShowShuffleButtonInNavigation =>
+      'Onyesha kitufe cha kuchanganya kwenye upau wa kusogeza';
 
   @override
-  String get settingsShowGenresButtonInNavigation => 'Onyesha kitufe cha aina kwenye upau wa kusogeza';
+  String get settingsShowGenresButtonInNavigation =>
+      'Onyesha kitufe cha aina kwenye upau wa kusogeza';
 
   @override
-  String get settingsShowFavoritesButtonInNavigation => 'Onyesha kitufe cha vipendwa kwenye upau wa kusogeza';
+  String get settingsShowFavoritesButtonInNavigation =>
+      'Onyesha kitufe cha vipendwa kwenye upau wa kusogeza';
 
   @override
-  String get settingsShowLiveTvButtonInNavigation => 'Onyesha kitufe cha TV ya Moja kwa Moja kwenye upau wa uelekezaji wakati seva ina maktaba ya TV ya Moja kwa Moja';
+  String get settingsShowLiveTvButtonInNavigation =>
+      'Onyesha kitufe cha TV ya Moja kwa Moja kwenye upau wa uelekezaji wakati seva ina maktaba ya TV ya Moja kwa Moja';
 
   @override
-  String get settingsShowLibrariesButtonInNavigation => 'Onyesha kitufe cha maktaba kwenye upau wa kusogeza';
+  String get settingsShowLibrariesButtonInNavigation =>
+      'Onyesha kitufe cha maktaba kwenye upau wa kusogeza';
 
   @override
-  String get settingsShowSeerrButtonInNavigation => 'Onyesha kitufe cha Seerr kwenye upau wa urambazaji';
+  String get settingsShowSeerrButtonInNavigation =>
+      'Onyesha kitufe cha Seerr kwenye upau wa urambazaji';
 
   @override
-  String get settingsAlwaysExpandNavbarLabels => 'Onyesha lebo za maandishi kwenye upau wa juu wa urambazaji kila wakati';
+  String get settingsAlwaysExpandNavbarLabels =>
+      'Onyesha lebo za maandishi kwenye upau wa juu wa urambazaji kila wakati';
 
   @override
-  String get settingsLibraryVisibilitySubtitle => 'Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena BooPlayer ili mabadiliko yaanze kutumika.';
+  String get settingsLibraryVisibilitySubtitle =>
+      'Geuza mwonekano wa ukurasa wa nyumbani kwa kila maktaba. Anzisha tena BooPlayer ili mabadiliko yaanze kutumika.';
 
   @override
-  String get settingsMediaBarAndLocalPreviews => 'Upau wa Midia na Uhakiki wa Karibu Nawe';
+  String get settingsMediaBarAndLocalPreviews =>
+      'Upau wa Midia na Uhakiki wa Karibu Nawe';
 
   @override
   String get settingsVisualOverlays => 'Viwekeleo vya Kuonekana';
@@ -12066,16 +12814,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get useNativeEmulator => 'Uigaji wa Asili';
 
   @override
-  String get useNativeEmulatorSubtitle => 'Cheza michezo kwa viini asili badala ya kichezaji cha wavuti cha EmulatorJS';
+  String get useNativeEmulatorSubtitle =>
+      'Cheza michezo kwa viini asili badala ya kichezaji cha wavuti cha EmulatorJS';
 
   @override
   String get emulatorCores => 'Viini vya Kiigaji';
 
   @override
-  String get emulatorCoresSubtitle => 'Pakua mifumo ili ucheze michezo moja kwa moja kwenye kifaa';
+  String get emulatorCoresSubtitle =>
+      'Pakua mifumo ili ucheze michezo moja kwa moja kwenye kifaa';
 
   @override
-  String get emulatorCoresDescription => 'Chagua mifumo ya kusakinisha. Viini vinatolewa na mradi wa libretro na hufanya michezo ichezwe moja kwa moja kwenye kifaa badala ya ndani ya kivinjari.';
+  String get emulatorCoresDescription =>
+      'Chagua mifumo ya kusakinisha. Viini vinatolewa na mradi wa libretro na hufanya michezo ichezwe moja kwa moja kwenye kifaa badala ya ndani ya kivinjari.';
 
   @override
   String get emulatorCoreDownloading => 'Inapakua';
@@ -12084,7 +12835,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get emulatorCoreUnavailable => 'Haipatikani kwa kifaa hiki';
 
   @override
-  String get emulatorCoreDownloadFailed => 'Imeshindwa kupakua kiini. Angalia muunganisho wako kisha ujaribu tena.';
+  String get emulatorCoreDownloadFailed =>
+      'Imeshindwa kupakua kiini. Angalia muunganisho wako kisha ujaribu tena.';
 
   @override
   String emulatorCoreResetSettings(String system) {
@@ -12092,22 +12844,27 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get emulatorCoreSettingsReset => 'Mipangilio imewekwa upya kwenye chaguo-msingi.';
+  String get emulatorCoreSettingsReset =>
+      'Mipangilio imewekwa upya kwenye chaguo-msingi.';
 
   @override
-  String get emulatorCoreResetSettingsFailed => 'Imeshindwa kuweka upya mipangilio. Angalia muunganisho wako kisha ujaribu tena.';
+  String get emulatorCoreResetSettingsFailed =>
+      'Imeshindwa kuweka upya mipangilio. Angalia muunganisho wako kisha ujaribu tena.';
 
   @override
   String get downloadedGames => 'Michezo Iliyopakuliwa';
 
   @override
-  String get downloadedGamesSubtitle => 'Toa nafasi inayotumiwa na faili za michezo';
+  String get downloadedGamesSubtitle =>
+      'Toa nafasi inayotumiwa na faili za michezo';
 
   @override
-  String get downloadedGamesDescription => 'Michezo hunakiliwa kwenye kifaa hiki kabla ya kuchezwa. Ondoa uliyomaliza ili kutoa nafasi. Hifadhi za michezo zinatunzwa kwenye seva na hazifutwi.';
+  String get downloadedGamesDescription =>
+      'Michezo hunakiliwa kwenye kifaa hiki kabla ya kuchezwa. Ondoa uliyomaliza ili kutoa nafasi. Hifadhi za michezo zinatunzwa kwenye seva na hazifutwi.';
 
   @override
-  String get downloadedGamesEmpty => 'Hakuna michezo iliyopakuliwa kwenye kifaa hiki bado.';
+  String get downloadedGamesEmpty =>
+      'Hakuna michezo iliyopakuliwa kwenye kifaa hiki bado.';
 
   @override
   String downloadedGamesTotal(int count, String size) {
@@ -12123,7 +12880,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get removeAllDownloadedGamesConfirm => 'Ondoa michezo yote iliyopakuliwa kwenye kifaa hiki? Itapakuliwa tena mara ijayo utakapoicheza.';
+  String get removeAllDownloadedGamesConfirm =>
+      'Ondoa michezo yote iliyopakuliwa kwenye kifaa hiki? Itapakuliwa tena mara ijayo utakapoicheza.';
 
   @override
   String get settingsHigh => 'Juu';
@@ -12135,13 +12893,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsCustomPath => 'Njia Maalum';
 
   @override
-  String get settingsEnterDownloadFolderPath => 'Ingiza njia ya folda ya kupakua';
+  String get settingsEnterDownloadFolderPath =>
+      'Ingiza njia ya folda ya kupakua';
 
   @override
   String get settingsConcurrentDownloads => 'Vipakuliwa kwa Pamoja';
 
   @override
-  String get settingsConcurrentDownloadsDescription => 'Idadi ya juu zaidi ya vipengee vya kupakua mara moja.';
+  String get settingsConcurrentDownloadsDescription =>
+      'Idadi ya juu zaidi ya vipengee vya kupakua mara moja.';
 
   @override
   String get settingsAppInfo => 'MAELEZO YA APP';
@@ -12150,7 +12910,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsReportAnIssue => 'Ripoti Tatizo';
 
   @override
-  String get settingsReportAnIssueSubtitle => 'Fungua tracker ya suala kwenye GitHub';
+  String get settingsReportAnIssueSubtitle =>
+      'Fungua tracker ya suala kwenye GitHub';
 
   @override
   String get settingsJoinDiscord => 'Jiunge na Discord';
@@ -12174,37 +12935,45 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsLicenses => 'Leseni';
 
   @override
-  String get settingsOpenSourceLicenseNotices => 'Notisi za leseni ya chanzo huria';
+  String get settingsOpenSourceLicenseNotices =>
+      'Notisi za leseni ya chanzo huria';
 
   @override
   String get settingsPrivacyPolicy => 'Sera ya Faragha';
 
   @override
-  String get settingsPrivacyPolicySubtitle => 'Jinsi BooPlayer hushughulikia data yako';
+  String get settingsPrivacyPolicySubtitle =>
+      'Jinsi BooPlayer hushughulikia data yako';
 
   @override
   String get settingsCheckForUpdates => 'Angalia Usasisho';
 
   @override
-  String get settingsCheckForUpdatesSubtitle => 'Angalia toleo jipya zaidi la BooPlayer';
+  String get settingsCheckForUpdatesSubtitle =>
+      'Angalia toleo jipya zaidi la BooPlayer';
 
   @override
   String get settingsBoth => 'Zote mbili';
 
   @override
-  String get settingsShuffleContentTypeFilter => 'Changanya Kichujio cha Aina ya Maudhui';
+  String get settingsShuffleContentTypeFilter =>
+      'Changanya Kichujio cha Aina ya Maudhui';
 
   @override
-  String get settingsAudioPreferencesSubtitle => 'Nyimbo za sauti, kuchakata na chaguzi za upitishaji';
+  String get settingsAudioPreferencesSubtitle =>
+      'Nyimbo za sauti, kuchakata na chaguzi za upitishaji';
 
   @override
-  String get settingsAutomationAndQueueSubtitle => 'Uchezaji na mpangilio wa kiotomatiki';
+  String get settingsAutomationAndQueueSubtitle =>
+      'Uchezaji na mpangilio wa kiotomatiki';
 
   @override
-  String get settingsSyncplaySubtitle => 'Mantiki ya ulandanishi kwa vikao vya kikundi';
+  String get settingsSyncplaySubtitle =>
+      'Mantiki ya ulandanishi kwa vikao vya kikundi';
 
   @override
-  String get settingsSkipIntrosAndOutros => 'Ungependa Kuruka Utambulisho na Outros?';
+  String get settingsSkipIntrosAndOutros =>
+      'Ungependa Kuruka Utambulisho na Outros?';
 
   @override
   String settingsMediaSegmentTypeAction(String segment) {
@@ -12212,7 +12981,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get settingsMediaSegmentCountdown => 'Hesabu ya Kurudi Nyuma ya Sehemu ya Maudhui';
+  String get settingsMediaSegmentCountdown =>
+      'Hesabu ya Kurudi Nyuma ya Sehemu ya Maudhui';
 
   @override
   String get settingsProgressBar => 'Upau wa Maendeleo';
@@ -12224,10 +12994,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsNone => 'Hakuna';
 
   @override
-  String get settingsSkipButtonAutoHide => 'Ficha Kitufe cha Kuruka Kiotomatiki';
+  String get settingsSkipButtonAutoHide =>
+      'Ficha Kitufe cha Kuruka Kiotomatiki';
 
   @override
-  String get settingsSkipButtonAutoHideDescription => 'Ondoa kiotomatiki kitufe cha ruka utangulizi na mwisho baada ya sekunde chache.';
+  String get settingsSkipButtonAutoHideDescription =>
+      'Ondoa kiotomatiki kitufe cha ruka utangulizi na mwisho baada ya sekunde chache.';
 
   @override
   String get settingsPromptUser => 'Mtumiaji wa haraka';
@@ -12239,22 +13011,28 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsDoNothing => 'Usifanye Chochote';
 
   @override
-  String get settingsMaxBitrateDescription => 'Zuia kasi ya utiririshaji. Maudhui yaliyo juu ya kiwango hiki yatabadilishwa ili yatoshee.';
+  String get settingsMaxBitrateDescription =>
+      'Zuia kasi ya utiririshaji. Maudhui yaliyo juu ya kiwango hiki yatabadilishwa ili yatoshee.';
 
   @override
-  String get settingsMaxResolutionDescription => 'Weka kiwango cha juu cha azimio ambacho mchezaji ataomba. Maudhui ya ubora wa juu yatapitishwa chini.';
+  String get settingsMaxResolutionDescription =>
+      'Weka kiwango cha juu cha azimio ambacho mchezaji ataomba. Maudhui ya ubora wa juu yatapitishwa chini.';
 
   @override
-  String get settingsPlayerZoomDescription => 'Jinsi video inapaswa kuongezwa ili kutoshea skrini.';
+  String get settingsPlayerZoomDescription =>
+      'Jinsi video inapaswa kuongezwa ili kutoshea skrini.';
 
   @override
-  String get settingsPlaybackEngineAndroidTv => 'Injini ya Uchezaji (Android TV)';
+  String get settingsPlaybackEngineAndroidTv =>
+      'Injini ya Uchezaji (Android TV)';
 
   @override
-  String get settingsPlaybackEngineAndroidTvDescription => 'Chagua injini chaguo-msingi ya kucheza kwenye vifaa vya Android TV. Mabadiliko yatatumika kwa kipindi kijacho cha kucheza tena.';
+  String get settingsPlaybackEngineAndroidTvDescription =>
+      'Chagua injini chaguo-msingi ya kucheza kwenye vifaa vya Android TV. Mabadiliko yatatumika kwa kipindi kijacho cha kucheza tena.';
 
   @override
-  String get settingsPlaybackEngineMedia3Recommended => 'Media3 (inapendekezwa)';
+  String get settingsPlaybackEngineMedia3Recommended =>
+      'Media3 (inapendekezwa)';
 
   @override
   String get settingsPlaybackEngineMpvLegacy => 'mpv (urithi)';
@@ -12263,13 +13041,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsRedetectDisplay => 'Tambua upya skrini';
 
   @override
-  String get settingsRedetectDisplayDescription => 'Iulize TV tena ni maumbizo gani ya HDR inayoauni. Tumia chaguo hili ikiwa maudhui ya Dolby Vision au HDR10 yanageuzwa umbizo baada ya TV au kipokezi kuwashwa kwa kuchelewa.';
+  String get settingsRedetectDisplayDescription =>
+      'Iulize TV tena ni maumbizo gani ya HDR inayoauni. Tumia chaguo hili ikiwa maudhui ya Dolby Vision au HDR10 yanageuzwa umbizo baada ya TV au kipokezi kuwashwa kwa kuchelewa.';
 
   @override
   String get settingsDisplayIsSdr => 'TV yangu haina HDR';
 
   @override
-  String get settingsDisplayIsSdrDescription => 'Acha kutangaza usaidizi wa HDR kwa skrini hii. Tumia chaguo hili tu ikiwa utambuzi unaendelea kuripoti HDR ambayo TV yako haiwezi kuionyesha.';
+  String get settingsDisplayIsSdrDescription =>
+      'Acha kutangaza usaidizi wa HDR kwa skrini hii. Tumia chaguo hili tu ikiwa utambuzi unaendelea kuripoti HDR ambayo TV yako haiwezi kuionyesha.';
 
   @override
   String settingsDisplayRedetected(String formats) {
@@ -12277,7 +13057,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get settingsDisplayNoHdrDetected => 'Hakuna maumbizo ya HDR yaliyotambuliwa';
+  String get settingsDisplayNoHdrDetected =>
+      'Hakuna maumbizo ya HDR yaliyotambuliwa';
 
   @override
   String get settingsDisplayMarkedSdr => 'Skrini imehifadhiwa kama SDR';
@@ -12286,7 +13067,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsDolbyVisionFallback => 'Dolby Vision Njia mbadala';
 
   @override
-  String get settingsDolbyVisionFallbackDescription => 'Tabia ya mada za Dolby Vision kwenye vifaa visivyo na usimbaji wa Dolby Vision.';
+  String get settingsDolbyVisionFallbackDescription =>
+      'Tabia ya mada za Dolby Vision kwenye vifaa visivyo na usimbaji wa Dolby Vision.';
 
   @override
   String get settingsAskEachTime => 'Uliza kila wakati';
@@ -12295,13 +13077,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsPreferHdr10Fallback => 'Pendelea njia mbadala ya HDR10';
 
   @override
-  String get settingsPreferServerTranscode => 'Pendelea msimbo wa kupitisha seva';
+  String get settingsPreferServerTranscode =>
+      'Pendelea msimbo wa kupitisha seva';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlay => 'Dolby Vision Wasifu 7 Uchezaji wa Moja kwa Moja';
+  String get settingsDolbyVisionProfile7DirectPlay =>
+      'Dolby Vision Wasifu 7 Uchezaji wa Moja kwa Moja';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlayDescription => 'Hudhibiti ikiwa mitiririko ya safu 7 ya uboreshaji wa wasifu wa Dolby Vision inapaswa kuelekeza kucheza.';
+  String get settingsDolbyVisionProfile7DirectPlayDescription =>
+      'Hudhibiti ikiwa mitiririko ya safu 7 ya uboreshaji wa wasifu wa Dolby Vision inapaswa kuelekeza kucheza.';
 
   @override
   String get settingsAutoAftkrtEnabled => 'Otomatiki';
@@ -12313,13 +13098,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsDisabledPreferTranscode => 'Imezimwa';
 
   @override
-  String get settingsResumeRewindDescription => 'Unaporejesha uchezaji (kutoka Endelea Kutazama au ukurasa wa kipengee cha maudhui), ni sekunde ngapi zinapaswa kurejeshwa?';
+  String get settingsResumeRewindDescription =>
+      'Unaporejesha uchezaji (kutoka Endelea Kutazama au ukurasa wa kipengee cha maudhui), ni sekunde ngapi zinapaswa kurejeshwa?';
 
   @override
-  String get settingsUnpauseRewindDescription => 'Unapoanza kucheza tena baada ya kubofya kitufe cha kusitisha, ni sekunde ngapi zinapaswa kurejeshwa?';
+  String get settingsUnpauseRewindDescription =>
+      'Unapoanza kucheza tena baada ya kubofya kitufe cha kusitisha, ni sekunde ngapi zinapaswa kurejeshwa?';
 
   @override
-  String get settingsSkipBackLengthDescription => 'Sekunde ngapi za kuruka nyuma baada ya kubonyeza kitufe cha kurejesha nyuma.';
+  String get settingsSkipBackLengthDescription =>
+      'Sekunde ngapi za kuruka nyuma baada ya kubonyeza kitufe cha kurejesha nyuma.';
 
   @override
   String get settingsOneSecond => 'Sekunde 1';
@@ -12334,37 +13122,44 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsSixtySeconds => 'Sekunde 60';
 
   @override
-  String get settingsSkipForwardLengthDescription => 'Sekunde ngapi za kuruka mbele baada ya kubonyeza kitufe cha kusonga mbele kwa haraka.';
+  String get settingsSkipForwardLengthDescription =>
+      'Sekunde ngapi za kuruka mbele baada ya kubonyeza kitufe cha kusonga mbele kwa haraka.';
 
   @override
   String get settingsHideControlsAfter => 'Ficha Vidhibiti Baada ya';
 
   @override
-  String get settingsHideControlsAfterDescription => 'Muda ambao vidhibiti vya kichezaji hubaki kwenye skrini baada ya kubonyeza kitufe, kugusa au kusogeza kipanya mara ya mwisho.';
+  String get settingsHideControlsAfterDescription =>
+      'Muda ambao vidhibiti vya kichezaji hubaki kwenye skrini baada ya kubonyeza kitufe, kugusa au kusogeza kipanya mara ya mwisho.';
 
   @override
   String get settingsHdrControlsDimming => 'Fifisha Vidhibiti katika HDR';
 
   @override
-  String get settingsHdrControlsDimmingDescription => 'Rangi nyeupe huonekana angavu zaidi karibu na video ya HDR, kwa hivyo vidhibiti vya kichezaji hufifia kwa kiasi hiki video inapochezwa.';
+  String get settingsHdrControlsDimmingDescription =>
+      'Rangi nyeupe huonekana angavu zaidi karibu na video ya HDR, kwa hivyo vidhibiti vya kichezaji hufifia kwa kiasi hiki video inapochezwa.';
 
   @override
-  String get settingsBitstreamAc3ToExternalDecoder => 'Bitstream AC3 hadi avkodare ya nje';
+  String get settingsBitstreamAc3ToExternalDecoder =>
+      'Bitstream AC3 hadi avkodare ya nje';
 
   @override
   String get settingsCinemaMode => 'Njia ya Sinema';
 
   @override
-  String get settingsCinemaModeSubtitle => 'Cheza vionjo/vionjo kabla ya kipengele kikuu';
+  String get settingsCinemaModeSubtitle =>
+      'Cheza vionjo/vionjo kabla ya kipengele kikuu';
 
   @override
   String get settingsCinemaModeEpisodes => 'Hali ya Sinema kwa vipindi';
 
   @override
-  String get settingsCinemaModeEpisodesSubtitle => 'Cheza pia video za utangulizi kabla ya vipindi vya TV';
+  String get settingsCinemaModeEpisodesSubtitle =>
+      'Cheza pia video za utangulizi kabla ya vipindi vya TV';
 
   @override
-  String get settingsNextUpDisplayDescription => 'Iliyopanuliwa inaonyesha kadi kamili iliyo na mchoro wa kipindi na maelezo. Ndogo inaonyesha kuwekelea kwa kuhesabu kurudi nyuma. Imezimwa huficha kidokezo kabisa.';
+  String get settingsNextUpDisplayDescription =>
+      'Iliyopanuliwa inaonyesha kadi kamili iliyo na mchoro wa kipindi na maelezo. Ndogo inaonyesha kuwekelea kwa kuhesabu kurudi nyuma. Imezimwa huficha kidokezo kabisa.';
 
   @override
   String get settingsShort => 'Mfupi';
@@ -12387,43 +13182,51 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsLiveTvDirect => 'TV ya moja kwa moja';
 
   @override
-  String get settingsLiveTvDirectSubtitle => 'Washa uchezaji wa moja kwa moja kwa Live TV';
+  String get settingsLiveTvDirectSubtitle =>
+      'Washa uchezaji wa moja kwa moja kwa Live TV';
 
   @override
   String get settingsOpenGroups => 'Fungua Vikundi';
 
   @override
-  String get settingsOpenGroupsSubtitle => 'Unda, jiunge au udhibiti vikundi vya SyncPlay';
+  String get settingsOpenGroupsSubtitle =>
+      'Unda, jiunge au udhibiti vikundi vya SyncPlay';
 
   @override
   String get settingsSyncplayEnabled => 'SyncPlay Imewashwa';
 
   @override
-  String get settingsSyncplayEnabledSubtitle => 'Washa vipengele vya kutazama kikundi';
+  String get settingsSyncplayEnabledSubtitle =>
+      'Washa vipengele vya kutazama kikundi';
 
   @override
   String get settingsSyncplayButton => 'Kitufe cha SyncPlay';
 
   @override
-  String get settingsSyncplayButtonSubtitle => 'Onyesha kitufe cha SyncPlay kwenye upau wa kusogeza';
+  String get settingsSyncplayButtonSubtitle =>
+      'Onyesha kitufe cha SyncPlay kwenye upau wa kusogeza';
 
   @override
-  String get settingsSyncplayAdvancedCorrection => 'Urekebishaji wa hali ya juu';
+  String get settingsSyncplayAdvancedCorrection =>
+      'Urekebishaji wa hali ya juu';
 
   @override
-  String get settingsSyncplayAdvancedCorrectionSubtitle => 'Washa mantiki ya usawazishaji iliyoboreshwa';
+  String get settingsSyncplayAdvancedCorrectionSubtitle =>
+      'Washa mantiki ya usawazishaji iliyoboreshwa';
 
   @override
   String get settingsSyncplaySyncCorrection => 'Usahihishaji wa Usawazishaji';
 
   @override
-  String get settingsSyncplaySyncCorrectionSubtitle => 'Rekebisha uchezaji kiotomatiki ili uendelee kusawazisha';
+  String get settingsSyncplaySyncCorrectionSubtitle =>
+      'Rekebisha uchezaji kiotomatiki ili uendelee kusawazisha';
 
   @override
   String get settingsSyncplaySpeedToSync => 'Kasi ya Kusawazisha';
 
   @override
-  String get settingsSyncplaySpeedToSyncSubtitle => 'Tumia marekebisho ya kasi ya uchezaji kusawazisha';
+  String get settingsSyncplaySpeedToSyncSubtitle =>
+      'Tumia marekebisho ya kasi ya uchezaji kusawazisha';
 
   @override
   String get settingsSyncplaySkipToSync => 'Ruka hadi Usawazishaji';
@@ -12432,16 +13235,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsSyncplaySkipToSyncSubtitle => 'Tumia kutafuta kusawazisha';
 
   @override
-  String get settingsSyncplayMinimumSpeedDelay => 'Kiwango cha Chini cha Kuchelewa kwa Kasi';
+  String get settingsSyncplayMinimumSpeedDelay =>
+      'Kiwango cha Chini cha Kuchelewa kwa Kasi';
 
   @override
-  String get settingsSyncplayMaximumSpeedDelay => 'Ucheleweshaji wa Kasi ya Juu';
+  String get settingsSyncplayMaximumSpeedDelay =>
+      'Ucheleweshaji wa Kasi ya Juu';
 
   @override
   String get settingsSyncplaySpeedDuration => 'Muda wa Kasi';
 
   @override
-  String get settingsSyncplayMinimumSkipDelay => 'Kiwango cha Chini cha Kuchelewa Kuruka';
+  String get settingsSyncplayMinimumSkipDelay =>
+      'Kiwango cha Chini cha Kuchelewa Kuruka';
 
   @override
   String get settingsSyncplayExtraOffset => 'SyncPlay Upungufu wa Ziada';
@@ -12474,73 +13280,88 @@ class AppLocalizationsSw extends AppLocalizations {
   String get autoplayNextEpisode => 'Cheza Kipindi Kinachofuata Kiotomatiki';
 
   @override
-  String get autoplayNextEpisodeSubtitle => 'Cheza kipindi kinachofuata kiotomatiki kinapopatikana.';
+  String get autoplayNextEpisodeSubtitle =>
+      'Cheza kipindi kinachofuata kiotomatiki kinapopatikana.';
 
   @override
   String get skipSilenceTitle => 'Ruka ukimya';
 
   @override
-  String get skipSilenceSubtitle => 'Ruka kiotomatiki sehemu za sauti zenye ukimya inapotumika na mtiririko.';
+  String get skipSilenceSubtitle =>
+      'Ruka kiotomatiki sehemu za sauti zenye ukimya inapotumika na mtiririko.';
 
   @override
   String get allowExternalAudioEffectsTitle => 'Ruhusu athari za sauti za nje';
 
   @override
-  String get allowExternalAudioEffectsSubtitle => 'Ruhusu programu za kisawazishi na athari (k.m. Wavelet) zijiunganishe na vipindi vya uchezaji vya Media3.';
+  String get allowExternalAudioEffectsSubtitle =>
+      'Ruhusu programu za kisawazishi na athari (k.m. Wavelet) zijiunganishe na vipindi vya uchezaji vya Media3.';
 
   @override
   String get disableTunnelingTitle => 'Zima tunneling';
 
   @override
-  String get disableTunnelingSubtitle => 'Lazimisha uchezaji usio wa tunneling. Ni muhimu kwenye vifaa vyenye mikatizo ya sauti/video ya tunneling.';
+  String get disableTunnelingSubtitle =>
+      'Lazimisha uchezaji usio wa tunneling. Ni muhimu kwenye vifaa vyenye mikatizo ya sauti/video ya tunneling.';
 
   @override
   String get enableTunnelingTitle => 'Washa tunneling';
 
   @override
-  String get enableTunnelingSubtitle => 'Ya kina. Huelekeza sauti na video kupitia njia ya maunzi iliyounganishwa. Imezimwa kwa chaguo-msingi kwa sababu husababisha mikatizo ya sauti/video kwenye baadhi ya vifaa.';
+  String get enableTunnelingSubtitle =>
+      'Ya kina. Huelekeza sauti na video kupitia njia ya maunzi iliyounganishwa. Imezimwa kwa chaguo-msingi kwa sababu husababisha mikatizo ya sauti/video kwenye baadhi ya vifaa.';
 
   @override
   String get mapDolbyVisionP7Title => 'Unganisha Dolby Vision wasifu 7 na HEVC';
 
   @override
-  String get mapDolbyVisionP7Subtitle => 'Cheza mitiririko ya Dolby Vision wasifu 7 kama HEVC inayooana na HDR10 kwenye vifaa visivyo vya DV.';
+  String get mapDolbyVisionP7Subtitle =>
+      'Cheza mitiririko ya Dolby Vision wasifu 7 kama HEVC inayooana na HDR10 kwenye vifaa visivyo vya DV.';
 
   @override
-  String get stripDolbyVisionHdr10PlusTitle => 'Cheza Dolby Vision yenye HDR10+ kama HDR10+';
+  String get stripDolbyVisionHdr10PlusTitle =>
+      'Cheza Dolby Vision yenye HDR10+ kama HDR10+';
 
   @override
-  String get stripDolbyVisionHdr10PlusSubtitle => 'Ondoa safu ya Dolby Vision kwenye video ambazo pia zina HDR10+. Washa chaguo hili ikiwa video hizo zinacheza zikiwa na sauti lakini skrini ni nyeusi.';
+  String get stripDolbyVisionHdr10PlusSubtitle =>
+      'Ondoa safu ya Dolby Vision kwenye video ambazo pia zina HDR10+. Washa chaguo hili ikiwa video hizo zinacheza zikiwa na sauti lakini skrini ni nyeusi.';
 
   @override
-  String get subtitlesUseEmbeddedStyles => 'Tumia mitindo ya manukuu iliyopachikwa';
+  String get subtitlesUseEmbeddedStyles =>
+      'Tumia mitindo ya manukuu iliyopachikwa';
 
   @override
-  String get subtitlesUseEmbeddedStylesSubtitle => 'Tumia rangi, fonti, na uwekaji vilivyopachikwa katika mkondo wa manukuu. Zima ili kutumia mapendeleo yako ya mtindo wa manukuu badala yake.';
+  String get subtitlesUseEmbeddedStylesSubtitle =>
+      'Tumia rangi, fonti, na uwekaji vilivyopachikwa katika mkondo wa manukuu. Zima ili kutumia mapendeleo yako ya mtindo wa manukuu badala yake.';
 
   @override
-  String get subtitlesUseEmbeddedFontSizes => 'Tumia saizi za fonti za manukuu zilizopachikwa';
+  String get subtitlesUseEmbeddedFontSizes =>
+      'Tumia saizi za fonti za manukuu zilizopachikwa';
 
   @override
-  String get subtitlesUseEmbeddedFontSizesSubtitle => 'Tumia vidokezo vya saizi ya fonti vilivyopachikwa katika mkondo wa manukuu. Zima ili kutumia saizi ya manukuu kutoka kwa mapendeleo yako ya mtindo.';
+  String get subtitlesUseEmbeddedFontSizesSubtitle =>
+      'Tumia vidokezo vya saizi ya fonti vilivyopachikwa katika mkondo wa manukuu. Zima ili kutumia saizi ya manukuu kutoka kwa mapendeleo yako ya mtindo.';
 
   @override
   String get showMediaDetailsOnLibraryPage => 'Onyesha Maelezo ya Maudhui';
 
   @override
-  String get showMediaDetailsOnLibraryPageDescription => 'Onyesha maelezo ya kipengee kilichochaguliwa juu ya kurasa za Maktaba.';
+  String get showMediaDetailsOnLibraryPageDescription =>
+      'Onyesha maelezo ya kipengee kilichochaguliwa juu ya kurasa za Maktaba.';
 
   @override
   String get libraryCardTitles => 'Vichwa Chini ya Mabango';
 
   @override
-  String get libraryCardTitlesDescription => 'Onyesha kichwa na maelezo ya kila kipengee chini ya picha yake kwenye gridi za maktaba.';
+  String get libraryCardTitlesDescription =>
+      'Onyesha kichwa na maelezo ya kila kipengee chini ya picha yake kwenye gridi za maktaba.';
 
   @override
   String get useDetailedSubHeadings => 'Tumia Vichwa Vidogo vya Kina';
 
   @override
-  String get useDetailedSubHeadingsDescription => 'Onyesha safu ndogo ya kina au ya kawaida kwenye kurasa za Maktaba.';
+  String get useDetailedSubHeadingsDescription =>
+      'Onyesha safu ndogo ya kina au ya kawaida kwenye kurasa za Maktaba.';
 
   @override
   String get savedThemesDeleteDialogTitle => 'Futa mandhari iliyohifadhiwa?';
@@ -12557,13 +13378,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get themeStoreSubtitle => 'Vinjari na uhifadhi mandhari za jamii';
 
   @override
-  String get themeStoreDescription => 'Hifadhi mandhari ili kuitumia kama mandhari zako nyingine zilizohifadhiwa.';
+  String get themeStoreDescription =>
+      'Hifadhi mandhari ili kuitumia kama mandhari zako nyingine zilizohifadhiwa.';
 
   @override
   String get themeStoreEmpty => 'Hakuna mandhari zinazopatikana kwa sasa.';
 
   @override
-  String get themeStoreLoadFailed => 'Imeshindwa kupakia Duka la Mandhari. Angalia muunganisho wako na ujaribu tena.';
+  String get themeStoreLoadFailed =>
+      'Imeshindwa kupakia Duka la Mandhari. Angalia muunganisho wako na ujaribu tena.';
 
   @override
   String get themeStoreSave => 'Hifadhi';
@@ -12578,7 +13401,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get themeStoreInvalidMessage => 'Mandhari hii haikuweza kupakiwa.';
 
   @override
-  String get themeStoreNetworkErrorMessage => 'Imeshindwa kupakua mandhari hii. Kagua muunganisho wako na ujaribu tena.';
+  String get themeStoreNetworkErrorMessage =>
+      'Imeshindwa kupakua mandhari hii. Kagua muunganisho wako na ujaribu tena.';
 
   @override
   String themeStoreSavedMessage(String themeName) {
@@ -12599,10 +13423,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get savedThemesTitle => 'Mandhari zilizohifadhiwa';
 
   @override
-  String get savedThemesEmpty => 'Hakuna mandhari zilizohifadhiwa zilizopatikana kwa seva hii.';
+  String get savedThemesEmpty =>
+      'Hakuna mandhari zilizohifadhiwa zilizopatikana kwa seva hii.';
 
   @override
-  String get savedThemesListDescription => 'Mandhari kutoka kwenye seva yako na zile ulizohifadhi kutoka Duka la Mandhari. Ni mandhari za Duka la Mandhari pekee zinazoweza kufutwa hapa.';
+  String get savedThemesListDescription =>
+      'Mandhari kutoka kwenye seva yako na zile ulizohifadhi kutoka Duka la Mandhari. Ni mandhari za Duka la Mandhari pekee zinazoweza kufutwa hapa.';
 
   @override
   String savedThemesCurrentThemeId(String themeId) {
@@ -12613,7 +13439,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get savedThemesDeleteTooltip => 'Futa mandhari iliyohifadhiwa';
 
   @override
-  String get savedThemesManageSubtitle => 'Dhibiti mandhari za programu-jalizi zilizopakuliwa kwenye kifaa hiki';
+  String get savedThemesManageSubtitle =>
+      'Dhibiti mandhari za programu-jalizi zilizopakuliwa kwenye kifaa hiki';
 
   @override
   String get themePreview => 'Onyesho la Awali';
@@ -12666,7 +13493,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get themeEditor => 'Kihariri cha Mandhari';
 
   @override
-  String get themeEditorSubtitle => 'Fungua Kihariri cha Mandhari cha Moonfin kwenye kivinjari chako';
+  String get themeEditorSubtitle =>
+      'Fungua Kihariri cha Mandhari cha Moonfin kwenye kivinjari chako';
 
   @override
   String get homeScreen => 'Skrini ya Nyumbani';
@@ -12690,34 +13518,43 @@ class AppLocalizationsSw extends AppLocalizations {
   String get rowsType => 'Rows Type';
 
   @override
-  String get rowsTypeDescription => 'Klasiki huhifadhi aina ya picha ya kila safu na kifuniko cha maelezo. Kisasa hutumia safu za wima hadi mandharinyuma.';
+  String get rowsTypeDescription =>
+      'Klasiki huhifadhi aina ya picha ya kila safu na kifuniko cha maelezo. Kisasa hutumia safu za wima hadi mandharinyuma.';
 
   @override
-  String get modernCardsOnMyMediaRow => 'Kadi za kisasa kwenye safu ya Maudhui Yangu';
+  String get modernCardsOnMyMediaRow =>
+      'Kadi za kisasa kwenye safu ya Maudhui Yangu';
 
   @override
-  String get modernCardsOnMyMediaRowDescription => 'Onyesha mabango yanayoweza kubinafsishwa ambayo hupanuka yanapoangaziwa. Zima ili kuonyesha picha ndogo ya mlalo kila wakati.';
+  String get modernCardsOnMyMediaRowDescription =>
+      'Onyesha mabango yanayoweza kubinafsishwa ambayo hupanuka yanapoangaziwa. Zima ili kuonyesha picha ndogo ya mlalo kila wakati.';
 
   @override
   String get homeRowsAllRows => 'Safu zote';
 
   @override
-  String get homeRowsAllRowsTypeDescription => 'Safu zilizowekwa kuwa Fuata safu zote hutumia mpangilio huu';
+  String get homeRowsAllRowsTypeDescription =>
+      'Safu zilizowekwa kuwa Fuata safu zote hutumia mpangilio huu';
 
   @override
-  String get homeRowsAllRowsImageTypeDescription => 'Picha ya kadi kwa safu zilizowekwa kuwa Fuata safu zote';
+  String get homeRowsAllRowsImageTypeDescription =>
+      'Picha ya kadi kwa safu zilizowekwa kuwa Fuata safu zote';
 
   @override
-  String get homeRowTypeCarouselDescription => 'Paneli ya maelezo chini ya safu';
+  String get homeRowTypeCarouselDescription =>
+      'Paneli ya maelezo chini ya safu';
 
   @override
-  String get homeRowTypeModernDescription => 'Mstari mfupi wa maelezo chini ya kadi';
+  String get homeRowTypeModernDescription =>
+      'Mstari mfupi wa maelezo chini ya kadi';
 
   @override
-  String get homeRowTypeClassicDescription => 'Chagua aina ya picha, maelezo juu ya Mwanzo';
+  String get homeRowTypeClassicDescription =>
+      'Chagua aina ya picha, maelezo juu ya Mwanzo';
 
   @override
-  String get homeRowTypeClassicPlainDescription => 'Kadi hubaki na umbo lao, bila maelezo';
+  String get homeRowTypeClassicPlainDescription =>
+      'Kadi hubaki na umbo lao, bila maelezo';
 
   @override
   String get homeRowFollowAllRows => 'Fuata safu zote';
@@ -12739,13 +13576,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get homeRowDetailsOff => 'Maelezo yamezimwa';
 
   @override
-  String get homeRowDetailsCarouselDescription => 'Onyesha maelezo ya kipengee kilicholengwa kwenye paneli chini ya safu';
+  String get homeRowDetailsCarouselDescription =>
+      'Onyesha maelezo ya kipengee kilicholengwa kwenye paneli chini ya safu';
 
   @override
-  String get homeRowDetailsModernDescription => 'Onyesha ukadiriaji na muhtasari wa kipengee kilicholengwa chini ya kadi yake';
+  String get homeRowDetailsModernDescription =>
+      'Onyesha ukadiriaji na muhtasari wa kipengee kilicholengwa chini ya kadi yake';
 
   @override
-  String get homeRowDetailsClassicDescription => 'Onyesha maelezo ya kipengee kilicholengwa juu ya Mwanzo';
+  String get homeRowDetailsClassicDescription =>
+      'Onyesha maelezo ya kipengee kilicholengwa juu ya Mwanzo';
 
   @override
   String get homeRowImageTypeDescription => 'Picha ya kadi kwa safu hii';
@@ -12757,13 +13597,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get homeRowShowOnHome => 'Onyesha kwenye Mwanzo';
 
   @override
-  String get homeRowMusicNote => 'Safu za muziki zinabaki na majalada ya mraba na hazionyeshi maelezo kamwe, kwa hivyo Carousel, Aina ya Picha na Maelezo havitolewi hapa.';
+  String get homeRowMusicNote =>
+      'Safu za muziki zinabaki na majalada ya mraba na hazionyeshi maelezo kamwe, kwa hivyo Carousel, Aina ya Picha na Maelezo havitolewi hapa.';
 
   @override
-  String get homeRowMyMediaNote => 'Midia Yangu inabaki na vigae vyake vya maktaba na haionyeshi maelezo kamwe, kwa hivyo Carousel, Aina ya Picha na Maelezo havitolewi hapa.';
+  String get homeRowMyMediaNote =>
+      'Midia Yangu inabaki na vigae vyake vya maktaba na haionyeshi maelezo kamwe, kwa hivyo Carousel, Aina ya Picha na Maelezo havitolewi hapa.';
 
   @override
-  String get homeRowMergedNextUpNote => 'Imeunganishwa na Endelea Kutazama, ambayo huamua mwonekano wa safu hii.';
+  String get homeRowMergedNextUpNote =>
+      'Imeunganishwa na Endelea Kutazama, ambayo huamua mwonekano wa safu hii.';
 
   @override
   String get sortOrder => 'Utaratibu wa Kupanga';
@@ -12778,64 +13621,76 @@ class AppLocalizationsSw extends AppLocalizations {
   String get displayFavoritesRows => 'Onyesha Safu za Vipendwa';
 
   @override
-  String get displayFavoritesRowsSubtitle => 'Onyesha Filamu Vipendwa, Mifululizo, na safu nyingine za vipendwa katika Sehemu za Nyumbani.';
+  String get displayFavoritesRowsSubtitle =>
+      'Onyesha Filamu Vipendwa, Mifululizo, na safu nyingine za vipendwa katika Sehemu za Nyumbani.';
 
   @override
   String get favoritesRowSorting => 'Upangaji wa Safu za Vipendwa';
 
   @override
-  String get favoritesRowSortingDescription => 'Panga safu za Vipendwa kwa tarehe ya kuongezwa, tarehe ya kutolewa, kialfabeti, na zaidi.';
+  String get favoritesRowSortingDescription =>
+      'Panga safu za Vipendwa kwa tarehe ya kuongezwa, tarehe ya kutolewa, kialfabeti, na zaidi.';
 
   @override
-  String get favoritesRowSortOrderDescription => 'Panga safu za Vipendwa kwa mpangilio wa kupanda au kushuka.';
+  String get favoritesRowSortOrderDescription =>
+      'Panga safu za Vipendwa kwa mpangilio wa kupanda au kushuka.';
 
   @override
   String get displayCollectionsRows => 'Onyesha Safu za Makusanyo';
 
   @override
-  String get displayCollectionsRowsSubtitle => 'Onyesha safu za Makusanyo katika Sehemu za Nyumbani.';
+  String get displayCollectionsRowsSubtitle =>
+      'Onyesha safu za Makusanyo katika Sehemu za Nyumbani.';
 
   @override
   String get collectionsRowSorting => 'Upangaji wa Safu za Makusanyo';
 
   @override
-  String get collectionsRowSortingDescription => 'Panga safu za Makusanyo kwa tarehe ya kuongezwa, tarehe ya kutolewa, kialfabeti, na zaidi.';
+  String get collectionsRowSortingDescription =>
+      'Panga safu za Makusanyo kwa tarehe ya kuongezwa, tarehe ya kutolewa, kialfabeti, na zaidi.';
 
   @override
-  String get collectionsRowSortOrderDescription => 'Panga safu za Mikusanyiko kwa mpangilio wa kupanda au kushuka.';
+  String get collectionsRowSortOrderDescription =>
+      'Panga safu za Mikusanyiko kwa mpangilio wa kupanda au kushuka.';
 
   @override
   String get collectionsRowShowEpisodes => 'Onyesha Vipindi Kimoja Kimoja';
 
   @override
-  String get collectionsRowShowEpisodesSubtitle => 'Panua mifululizo ya TV ili kuonyesha kila kipindi kando.';
+  String get collectionsRowShowEpisodesSubtitle =>
+      'Panua mifululizo ya TV ili kuonyesha kila kipindi kando.';
 
   @override
   String get displayGenresRows => 'Onyesha Safu za Aina';
 
   @override
-  String get displayGenresRowsSubtitle => 'Onyesha safu za Aina katika Sehemu za Nyumbani.';
+  String get displayGenresRowsSubtitle =>
+      'Onyesha safu za Aina katika Sehemu za Nyumbani.';
 
   @override
   String get genresRowSorting => 'Upangaji wa Safu za Aina';
 
   @override
-  String get genresRowSortingDescription => 'Panga safu za Aina kwa tarehe ya kuongezwa, tarehe ya kutolewa, kialfabeti, na zaidi.';
+  String get genresRowSortingDescription =>
+      'Panga safu za Aina kwa tarehe ya kuongezwa, tarehe ya kutolewa, kialfabeti, na zaidi.';
 
   @override
-  String get genresRowSortOrderDescription => 'Panga safu za Aina kwa mpangilio wa kupanda au kushuka.';
+  String get genresRowSortOrderDescription =>
+      'Panga safu za Aina kwa mpangilio wa kupanda au kushuka.';
 
   @override
   String get genresRowItems => 'Vipengee vya Safu za Aina';
 
   @override
-  String get genresRowItemsDescription => 'Onyesha Filamu, Mifululizo, au vyote viwili katika safu za Aina.';
+  String get genresRowItemsDescription =>
+      'Onyesha Filamu, Mifululizo, au vyote viwili katika safu za Aina.';
 
   @override
   String get displayStudiosRows => 'Onyesha Safu ya Studio';
 
   @override
-  String get displayStudiosRowsSubtitle => 'Onyesha safu ya Studio katika Sehemu za Mwanzo.';
+  String get displayStudiosRowsSubtitle =>
+      'Onyesha safu ya Studio katika Sehemu za Mwanzo.';
 
   @override
   String get sinceYouWatched => 'Kwa Kuwa Ulitazama';
@@ -12857,13 +13712,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get displaySinceYouWatchedRows => 'Onyesha Safu za Kwa Kuwa Ulitazama';
 
   @override
-  String get displaySinceYouWatchedRowsSubtitle => 'Onyesha na ubinafsishe safu za Kwa Kuwa Ulitazama katika Sehemu za Mwanzo.';
+  String get displaySinceYouWatchedRowsSubtitle =>
+      'Onyesha na ubinafsishe safu za Kwa Kuwa Ulitazama katika Sehemu za Mwanzo.';
 
   @override
   String get sinceYouWatchedSource => 'Chanzo cha Mapendekezo';
 
   @override
-  String get sinceYouWatchedSourceDescription => 'Chagua chanzo cha mapendekezo (BooPlayer Inapendekeza yenye algoriti maalum ya ndani, Seva Inapendekeza kutoka kwenye seva yako ya maudhui, au vipimo vya mfanano vya TMDb. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr).';
+  String get sinceYouWatchedSourceDescription =>
+      'Chagua chanzo cha mapendekezo (BooPlayer Inapendekeza yenye algoriti maalum ya ndani, Seva Inapendekeza kutoka kwenye seva yako ya maudhui, au vipimo vya mfanano vya TMDb. Kumbuka: Mapendekezo ya mtandaoni yanahitaji muunganisho wa Seerr).';
 
   @override
   String get sinceYouWatchedSourceLocal => 'BooPlayer Recommends';
@@ -12878,13 +13735,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get sinceYouWatchedSourceType => 'Aina ya Chanzo';
 
   @override
-  String get sinceYouWatchedSourceTypeDescription => 'Chagua aina ya vipengee vya kupendekeza';
+  String get sinceYouWatchedSourceTypeDescription =>
+      'Chagua aina ya vipengee vya kupendekeza';
 
   @override
   String get sinceYouWatchedSourceItem => 'Kipengee cha Chanzo';
 
   @override
-  String get sinceYouWatchedSourceItemDescription => 'Chagua kipengee cha msingi ambacho mapendekezo yatategemea';
+  String get sinceYouWatchedSourceItemDescription =>
+      'Chagua kipengee cha msingi ambacho mapendekezo yatategemea';
 
   @override
   String get sinceYouWatchedRecentlyWatched => 'Iliyotazamwa Hivi Karibuni';
@@ -12893,28 +13752,33 @@ class AppLocalizationsSw extends AppLocalizations {
   String get sinceYouWatchedNumRows => 'Idadi ya Safu za Kuongeza';
 
   @override
-  String get sinceYouWatchedNumRowsDescription => 'Chagua idadi ya safu za Kwa Kuwa Ulitazama za kuonyesha (1-5)';
+  String get sinceYouWatchedNumRowsDescription =>
+      'Chagua idadi ya safu za Kwa Kuwa Ulitazama za kuonyesha (1-5)';
 
   @override
   String get sinceYouWatchedIncludeWatched => 'Jumuisha Zilizotazamwa Awali';
 
   @override
-  String get sinceYouWatchedIncludeWatchedSubtitle => 'Jumuisha vipengee vilivyotazamwa katika mapendekezo';
+  String get sinceYouWatchedIncludeWatchedSubtitle =>
+      'Jumuisha vipengee vilivyotazamwa katika mapendekezo';
 
   @override
   String get studiosRowSorting => 'Upangaji wa Safu ya Studio';
 
   @override
-  String get studiosRowSortingDescription => 'Safu ya studio kwa jina, zilizoongezwa hivi karibuni, na zaidi.';
+  String get studiosRowSortingDescription =>
+      'Safu ya studio kwa jina, zilizoongezwa hivi karibuni, na zaidi.';
 
   @override
-  String get studiosRowSortOrderDescription => 'Chagua mpangilio wa Kupanda au Kushuka.';
+  String get studiosRowSortOrderDescription =>
+      'Chagua mpangilio wa Kupanda au Kushuka.';
 
   @override
   String get selectStudiosToInclude => 'Chagua Studio za Kujumuisha';
 
   @override
-  String get selectStudiosToIncludeDescription => 'Chagua studio zinazopaswa kujumuishwa kwenye safu ya Mwanzo.';
+  String get selectStudiosToIncludeDescription =>
+      'Chagua studio zinazopaswa kujumuishwa kwenye safu ya Mwanzo.';
 
   @override
   String get selectAllStudios => 'Chagua Zote';
@@ -12944,37 +13808,44 @@ class AppLocalizationsSw extends AppLocalizations {
   String get displayPlaylistsRows => 'Onyesha Safu za Orodha za Kucheza';
 
   @override
-  String get displayPlaylistsRowsSubtitle => 'Onyesha safu za Orodha za Kucheza katika Sehemu za Nyumbani.';
+  String get displayPlaylistsRowsSubtitle =>
+      'Onyesha safu za Orodha za Kucheza katika Sehemu za Nyumbani.';
 
   @override
   String get playlistsRowSorting => 'Upangaji wa Safu za Orodha za Kucheza';
 
   @override
-  String get playlistsRowSortingDescription => 'Panga safu za Orodha za Kucheza kwa tarehe ya kuongezwa, tarehe ya kutolewa, kialfabeti, na zaidi.';
+  String get playlistsRowSortingDescription =>
+      'Panga safu za Orodha za Kucheza kwa tarehe ya kuongezwa, tarehe ya kutolewa, kialfabeti, na zaidi.';
 
   @override
-  String get playlistsRowSortOrderDescription => 'Panga safu za Orodha ya Kucheza kwa mpangilio wa kupanda au kushuka.';
+  String get playlistsRowSortOrderDescription =>
+      'Panga safu za Orodha ya Kucheza kwa mpangilio wa kupanda au kushuka.';
 
   @override
   String get playlistsRowShowEpisodes => 'Onyesha Vipindi Kimoja Kimoja';
 
   @override
-  String get playlistsRowShowEpisodesSubtitle => 'Panua mifululizo ya TV ili kuonyesha kila kipindi kando.';
+  String get playlistsRowShowEpisodesSubtitle =>
+      'Panua mifululizo ya TV ili kuonyesha kila kipindi kando.';
 
   @override
   String get displayAudioRows => 'Onyesha Safu za Sauti';
 
   @override
-  String get displayAudioRowsSubtitle => 'Onyesha safu za Sauti katika Sehemu za Nyumbani.';
+  String get displayAudioRowsSubtitle =>
+      'Onyesha safu za Sauti katika Sehemu za Nyumbani.';
 
   @override
   String get audioRowsSorting => 'Upangaji wa Safu za Sauti';
 
   @override
-  String get audioRowsSortingDescription => 'Panga safu za Sauti kwa tarehe ya kuongezwa, tarehe ya kutolewa, kialfabeti, na zaidi.';
+  String get audioRowsSortingDescription =>
+      'Panga safu za Sauti kwa tarehe ya kuongezwa, tarehe ya kutolewa, kialfabeti, na zaidi.';
 
   @override
-  String get audioRowsSortOrderDescription => 'Panga safu za Sauti kwa mpangilio wa kupanda au kushuka.';
+  String get audioRowsSortOrderDescription =>
+      'Panga safu za Sauti kwa mpangilio wa kupanda au kushuka.';
 
   @override
   String get sorting => 'Upangaji';
@@ -12983,28 +13854,34 @@ class AppLocalizationsSw extends AppLocalizations {
   String get imdbRowsSorting => 'Upangaji wa Safu za IMDb';
 
   @override
-  String get imdbRowsSortingDescription => 'Panga safu za IMDb kwa jina, tarehe ya kutolewa, ukadiriaji na zaidi.';
+  String get imdbRowsSortingDescription =>
+      'Panga safu za IMDb kwa jina, tarehe ya kutolewa, ukadiriaji na zaidi.';
 
   @override
-  String get imdbRowsSortOrderDescription => 'Panga safu za IMDb kwa mpangilio wa kupanda au kushuka.';
+  String get imdbRowsSortOrderDescription =>
+      'Panga safu za IMDb kwa mpangilio wa kupanda au kushuka.';
 
   @override
   String get tmdbRowsSorting => 'Upangaji wa Safu za TMDB';
 
   @override
-  String get tmdbRowsSortingDescription => 'Panga safu za TMDB kwa jina, tarehe ya kutolewa, ukadiriaji na zaidi.';
+  String get tmdbRowsSortingDescription =>
+      'Panga safu za TMDB kwa jina, tarehe ya kutolewa, ukadiriaji na zaidi.';
 
   @override
-  String get tmdbRowsSortOrderDescription => 'Panga safu za TMDB kwa mpangilio wa kupanda au kushuka.';
+  String get tmdbRowsSortOrderDescription =>
+      'Panga safu za TMDB kwa mpangilio wa kupanda au kushuka.';
 
   @override
   String get seerrRowsSorting => 'Upangaji wa Safu za Seerr';
 
   @override
-  String get seerrRowsSortingDescription => 'Panga safu za Seerr kwa jina, tarehe ya kutolewa, ukadiriaji na zaidi.';
+  String get seerrRowsSortingDescription =>
+      'Panga safu za Seerr kwa jina, tarehe ya kutolewa, ukadiriaji na zaidi.';
 
   @override
-  String get seerrRowsSortOrderDescription => 'Panga safu za Seerr kwa mpangilio wa kupanda au kushuka.';
+  String get seerrRowsSortOrderDescription =>
+      'Panga safu za Seerr kwa mpangilio wa kupanda au kushuka.';
 
   @override
   String get externalRowSortDefault => 'Chaguo-msingi (Mpangilio wa Orodha)';
@@ -13055,10 +13932,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get externalPlayerApp => 'Programu ya kicheza cha nje';
 
   @override
-  String get externalPlayerAppDescription => 'Weka kicheza cha nje ili kuwezesha chaguo la kucheza kwa kubonyeza kwa muda mrefu';
+  String get externalPlayerAppDescription =>
+      'Weka kicheza cha nje ili kuwezesha chaguo la kucheza kwa kubonyeza kwa muda mrefu';
 
   @override
-  String get externalPlayerAskEachTimeSubtitle => 'Onyesha kichagua programu uchezaji unapoanza.';
+  String get externalPlayerAskEachTimeSubtitle =>
+      'Onyesha kichagua programu uchezaji unapoanza.';
 
   @override
   String get loadingInstalledPlayers => 'Inapakia vicheza vilivyosakinishwa...';
@@ -13091,10 +13970,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get alwaysOn => 'Imewashwa kila wakati.';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplay => 'Badilisha Ruka Hitimisho na Onyesho la Inayofuata';
+  String get replaceSkipOutroWithNextUpDisplay =>
+      'Badilisha Ruka Hitimisho na Onyesho la Inayofuata';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplaySubtitle => 'Onyesha kifuniko cha Inayofuata badala ya kitufe cha Ruka Hitimisho.';
+  String get replaceSkipOutroWithNextUpDisplaySubtitle =>
+      'Onyesha kifuniko cha Inayofuata badala ya kitufe cha Ruka Hitimisho.';
 
   @override
   String get playerRouting => 'Uelekezaji wa Kicheza';
@@ -13103,67 +13984,83 @@ class AppLocalizationsSw extends AppLocalizations {
   String get preferSoftwareDecoders => 'Pendelea visimbuzi vya programu';
 
   @override
-  String get preferSoftwareDecodersSubtitle => 'Tumia FFmpeg (sauti) na libgav1 (AV1) kabla ya visimbuzi vya maunzi. Zima ikiwa passthrough ya sauti ya HDMI inaharibika.';
+  String get preferSoftwareDecodersSubtitle =>
+      'Tumia FFmpeg (sauti) na libgav1 (AV1) kabla ya visimbuzi vya maunzi. Zima ikiwa passthrough ya sauti ya HDMI inaharibika.';
 
   @override
-  String get hevcSoftwareDirectPlay => 'Uchezaji wa Moja kwa Moja wa HEVC (Usimbuaji wa Programu)';
+  String get hevcSoftwareDirectPlay =>
+      'Uchezaji wa Moja kwa Moja wa HEVC (Usimbuaji wa Programu)';
 
   @override
-  String get hevcSoftwareDirectPlaySubtitle => 'Cheza HEVC hadi 1080p kutoka kwenye faili halisi badala ya kuiomba seva igeuze umbizo lake. Apple TV hii inaisimbua kwa kutumia programu, hivyo faili nzito za 10-bit au zenye kasi ya juu ya biti zinaweza kukwama.';
+  String get hevcSoftwareDirectPlaySubtitle =>
+      'Cheza HEVC hadi 1080p kutoka kwenye faili halisi badala ya kuiomba seva igeuze umbizo lake. Apple TV hii inaisimbua kwa kutumia programu, hivyo faili nzito za 10-bit au zenye kasi ya juu ya biti zinaweza kukwama.';
 
   @override
-  String get av1SoftwareUhdDirectPlay => 'Uchezaji wa Moja kwa Moja wa 4K AV1 (Usimbuaji wa Programu)';
+  String get av1SoftwareUhdDirectPlay =>
+      'Uchezaji wa Moja kwa Moja wa 4K AV1 (Usimbuaji wa Programu)';
 
   @override
-  String get av1SoftwareUhdDirectPlaySubtitle => 'Cheza AV1 ya zaidi ya 1080p, ikiwemo HDR10, kutoka kwenye faili halisi badala ya kuiomba seva igeuze umbizo lake. Kifaa hiki kinaisimbua AV1 kwa kutumia programu, hivyo faili nzito za 4K au zenye kasi ya juu ya biti zinaweza kukwama.';
+  String get av1SoftwareUhdDirectPlaySubtitle =>
+      'Cheza AV1 ya zaidi ya 1080p, ikiwemo HDR10, kutoka kwenye faili halisi badala ya kuiomba seva igeuze umbizo lake. Kifaa hiki kinaisimbua AV1 kwa kutumia programu, hivyo faili nzito za 4K au zenye kasi ya juu ya biti zinaweza kukwama.';
 
   @override
   String get cadenceSlowdown => 'Uchezaji Laini wa 24 fps kwenye TV ya 60 Hz';
 
   @override
-  String get cadenceSlowdownSubtitle => 'Linganisha Kasi ya Fremu inapozimwa, cheza video ya 24 fps polepole zaidi kwa 0.1% ili iendane na TV bila kupoteza fremu. Haitumiki wakati sauti inapitishwa kwenye kipokeaji sauti.';
+  String get cadenceSlowdownSubtitle =>
+      'Linganisha Kasi ya Fremu inapozimwa, cheza video ya 24 fps polepole zaidi kwa 0.1% ili iendane na TV bila kupoteza fremu. Haitumiki wakati sauti inapitishwa kwenye kipokeaji sauti.';
 
   @override
-  String get upscaleLowResolutionVideo => 'Ongeza ubora wa video chini ya 1080p';
+  String get upscaleLowResolutionVideo =>
+      'Ongeza ubora wa video chini ya 1080p';
 
   @override
-  String get upscaleLowResolutionVideoSubtitle => 'Huongeza uwazi wa video za SD na 720p ili zilingane na skrini yako. Inahitaji iOS, tvOS au macOS 26 na hutumia nishati zaidi. HDR na Dolby Vision huchezwa kama kawaida.';
+  String get upscaleLowResolutionVideoSubtitle =>
+      'Huongeza uwazi wa video za SD na 720p ili zilingane na skrini yako. Inahitaji iOS, tvOS au macOS 26 na hutumia nishati zaidi. HDR na Dolby Vision huchezwa kama kawaida.';
 
   @override
   String get upscaleFullHdVideo => 'Ongeza ubora wa video ya 1080p';
 
   @override
-  String get upscaleFullHdVideoSubtitle => 'Huongeza uwazi wa video ya 1080p kwenye skrini za zaidi ya 1080p, kama TV ya 4K. Inahitaji iOS, tvOS au macOS 26 na hutumia nishati zaidi. Kwenye Apple TV, Dolby Atmos katika Dolby Digital Plus huchezwa kama sauti ya kawaida ya kuzingira.';
+  String get upscaleFullHdVideoSubtitle =>
+      'Huongeza uwazi wa video ya 1080p kwenye skrini za zaidi ya 1080p, kama TV ya 4K. Inahitaji iOS, tvOS au macOS 26 na hutumia nishati zaidi. Kwenye Apple TV, Dolby Atmos katika Dolby Digital Plus huchezwa kama sauti ya kawaida ya kuzingira.';
 
   @override
-  String get upscaleAnimationLineArt => 'Ongeza ubora wa anime kwa michoro ya mistari';
+  String get upscaleAnimationLineArt =>
+      'Ongeza ubora wa anime kwa michoro ya mistari';
 
   @override
-  String get upscaleAnimationLineArtSubtitle => 'Hutumia kikuza picha kilichoundwa kwa ajili ya uhuishaji wa kuchorwa kwenye vipindi vya uhuishaji na maudhui yoyote ya aina ya Anime, hadi 1080p. Inahitaji iOS, tvOS au macOS 26 na hutumia nishati zaidi.';
+  String get upscaleAnimationLineArtSubtitle =>
+      'Hutumia kikuza picha kilichoundwa kwa ajili ya uhuishaji wa kuchorwa kwenye vipindi vya uhuishaji na maudhui yoyote ya aina ya Anime, hadi 1080p. Inahitaji iOS, tvOS au macOS 26 na hutumia nishati zaidi.';
 
   @override
   String get hdrToneMapping => 'Upangaji wa toni za HDR';
 
   @override
-  String get hdrToneMappingDescription => 'Weka kulingana na mwangaza wa juu zaidi wa skrini yako, na maudhui ya HDR10 yaliyotayarishwa kwa mwangaza mkali zaidi yatapangiwa toni kufikia kiwango hicho kwenye BooPlayer badala ya skrini. Inahitaji tvOS au macOS 26. Dolby Vision na HDR10+ huchezwa kama kawaida. Kwenye Apple TV, Dolby Atmos katika Dolby Digital Plus huchezwa kama sauti ya kawaida ya kuzingira.';
+  String get hdrToneMappingDescription =>
+      'Weka kulingana na mwangaza wa juu zaidi wa skrini yako, na maudhui ya HDR10 yaliyotayarishwa kwa mwangaza mkali zaidi yatapangiwa toni kufikia kiwango hicho kwenye BooPlayer badala ya skrini. Inahitaji tvOS au macOS 26. Dolby Vision na HDR10+ huchezwa kama kawaida. Kwenye Apple TV, Dolby Atmos katika Dolby Digital Plus huchezwa kama sauti ya kawaida ya kuzingira.';
 
   @override
-  String get binauralHeadphones => 'Sauti ya binaural kwa vipokea sauti vya masikioni';
+  String get binauralHeadphones =>
+      'Sauti ya binaural kwa vipokea sauti vya masikioni';
 
   @override
-  String get binauralHeadphonesSubtitle => 'Hucheza sauti za 5.1 na 7.1 kama stereo ya 3D, ili sauti ya kuzingira isikike kutoka pande zote zinazokuzunguka. Hutumika tu vipokea sauti vya masikioni vikiwa vimeunganishwa.';
+  String get binauralHeadphonesSubtitle =>
+      'Hucheza sauti za 5.1 na 7.1 kama stereo ya 3D, ili sauti ya kuzingira isikike kutoka pande zote zinazokuzunguka. Hutumika tu vipokea sauti vya masikioni vikiwa vimeunganishwa.';
 
   @override
   String get atmosSpeakerLayout => 'Mpangilio wa spika za Atmos';
 
   @override
-  String get atmosSpeakerLayoutDescription => 'Hudumisha Dolby Atmos kwenye video ambazo Apple TV inazisimbua yenyewe, kama AV1. Chagua mpangilio wa spika wa kipokeaji chako cha sauti au pau ya sauti, au uache umezimwa ikiwa kifaa hakina Atmos.';
+  String get atmosSpeakerLayoutDescription =>
+      'Hudumisha Dolby Atmos kwenye video ambazo Apple TV inazisimbua yenyewe, kama AV1. Chagua mpangilio wa spika wa kipokeaji chako cha sauti au pau ya sauti, au uache umezimwa ikiwa kifaa hakina Atmos.';
 
   @override
   String get loudnessTarget => 'Kiwango lengwa cha sauti';
 
   @override
-  String get loudnessTargetDescription => 'Huongeza sauti ya filamu na vipindi vyenye sauti ya chini hadi kiwango sawa. Hakipunguzi sauti yoyote. Kikiwa kimewashwa, Atmos huchezwa kama sauti ya kawaida ya kuzingira na upitishaji wa sauti huzimwa.';
+  String get loudnessTargetDescription =>
+      'Huongeza sauti ya filamu na vipindi vyenye sauti ya chini hadi kiwango sawa. Hakipunguzi sauti yoyote. Kikiwa kimewashwa, Atmos huchezwa kama sauti ya kawaida ya kuzingira na upitishaji wa sauti huzimwa.';
 
   @override
   String get loudnessTargetStandard => 'Kawaida (-24 LUFS)';
@@ -13175,7 +14072,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get bufferAhead => 'Pakia Mbele';
 
   @override
-  String get bufferAheadDescription => 'Kiasi cha video kinachopakiwa mbele wakati inachezwa. Kiasi kikubwa husaidia kwenye mtandao dhaifu lakini hutumia nafasi zaidi ya kuhifadhi. TV ya Moja kwa Moja na video zilizogeuzwa umbizo haziathiriwi.';
+  String get bufferAheadDescription =>
+      'Kiasi cha video kinachopakiwa mbele wakati inachezwa. Kiasi kikubwa husaidia kwenye mtandao dhaifu lakini hutumia nafasi zaidi ya kuhifadhi. TV ya Moja kwa Moja na video zilizogeuzwa umbizo haziathiriwi.';
 
   @override
   String get bufferAheadWholeVideo => 'Video nzima';
@@ -13184,22 +14082,26 @@ class AppLocalizationsSw extends AppLocalizations {
   String get cadenceTipTitle => 'Washa Linganisha Kasi ya Fremu';
 
   @override
-  String get cadenceTipMessage => 'Video hii haiwezi kucheza kwa ulaini kwenye kiwango cha sasa cha kuonyesha upya cha TV yako. Kwenye Apple TV yako, fungua Mipangilio > Video na Sauti > Linganisha Maudhui kisha uwashe Linganisha Kasi ya Fremu.';
+  String get cadenceTipMessage =>
+      'Video hii haiwezi kucheza kwa ulaini kwenye kiwango cha sasa cha kuonyesha upya cha TV yako. Kwenye Apple TV yako, fungua Mipangilio > Video na Sauti > Linganisha Maudhui kisha uwashe Linganisha Kasi ya Fremu.';
 
   @override
-  String get cadenceTipSlowdownHint => 'Au washa Uchezaji Laini wa 24 fps kwenye TV ya 60 Hz ndani ya BooPlayer chini ya Uchezaji > Ubora na Usimbuaji.';
+  String get cadenceTipSlowdownHint =>
+      'Au washa Uchezaji Laini wa 24 fps kwenye TV ya 60 Hz ndani ya BooPlayer chini ya Uchezaji > Ubora na Usimbuaji.';
 
   @override
   String get useExternalPlayer => 'Use external player';
 
   @override
-  String get useExternalPlayerSubtitle => 'Fungua uchezaji wa video katika programu ya nje uliyochagua kwenye Android TV.';
+  String get useExternalPlayerSubtitle =>
+      'Fungua uchezaji wa video katika programu ya nje uliyochagua kwenye Android TV.';
 
   @override
   String get externalPlayerLiveTvOnly => 'TV ya Moja kwa Moja Pekee';
 
   @override
-  String get externalPlayerLiveTvOnlySubtitle => 'Tumia kichezaji cha nje kwa TV ya Moja kwa Moja na uache vingine vyote kwenye kichezaji cha ndani.';
+  String get externalPlayerLiveTvOnlySubtitle =>
+      'Tumia kichezaji cha nje kwa TV ya Moja kwa Moja na uache vingine vyote kwenye kichezaji cha ndani.';
 
   @override
   String get automaticQueuing => 'Upangaji Foleni wa Kiotomatiki';
@@ -13208,43 +14110,51 @@ class AppLocalizationsSw extends AppLocalizations {
   String get preferSdhSubtitles => 'Pendelea manukuu ya SDH';
 
   @override
-  String get preferSdhSubtitlesSubtitle => 'Tanguliza mikondo ya manukuu ya SDH/CC wakati wa kuchagua kiotomatiki.';
+  String get preferSdhSubtitlesSubtitle =>
+      'Tanguliza mikondo ya manukuu ya SDH/CC wakati wa kuchagua kiotomatiki.';
 
   @override
   String get preferTextSubtitles => 'Pendelea Manukuu ya Maandishi';
 
   @override
-  String get preferTextSubtitlesSubtitle => 'Yape kipaumbele manukuu ya maandishi (SRT, VTT) badala ya yale ya picha (PGS, VobSub).';
+  String get preferTextSubtitlesSubtitle =>
+      'Yape kipaumbele manukuu ya maandishi (SRT, VTT) badala ya yale ya picha (PGS, VobSub).';
 
   @override
   String get preferExternalSubtitles => 'Pendelea Manukuu ya Nje';
 
   @override
-  String get preferExternalSubtitlesSubtitle => 'Zipe kipaumbele faili za manukuu ya nje badala ya mikondo iliyopachikwa.';
+  String get preferExternalSubtitlesSubtitle =>
+      'Zipe kipaumbele faili za manukuu ya nje badala ya mikondo iliyopachikwa.';
 
   @override
   String get rewindSubtitles => 'Manukuu Unaporudisha Nyuma Kidogo';
 
   @override
-  String get rewindSubtitlesDescription => 'Manukuu yakiwa yamezimwa, kurudisha nyuma sekunde 30 au chini ya hapo kutayaonyesha hadi uchezaji ufike ulipokuwa.';
+  String get rewindSubtitlesDescription =>
+      'Manukuu yakiwa yamezimwa, kurudisha nyuma sekunde 30 au chini ya hapo kutayaonyesha hadi uchezaji ufike ulipokuwa.';
 
   @override
   String get quickSubtitleToggle => 'Kuwasha/Kuzima Manukuu Haraka';
 
   @override
-  String get quickSubtitleToggleDescriptionTv => 'Bonyeza Juu wakati vidhibiti vimefichwa au bonyeza kwa muda mfupi kitufe cha CC kwenye rimoti ili kuwasha au kuzima manukuu. Bonyeza na ushikilie CC ili kuchagua mkondo.';
+  String get quickSubtitleToggleDescriptionTv =>
+      'Bonyeza Juu wakati vidhibiti vimefichwa au bonyeza kwa muda mfupi kitufe cha CC kwenye rimoti ili kuwasha au kuzima manukuu. Bonyeza na ushikilie CC ili kuchagua mkondo.';
 
   @override
-  String get quickSubtitleToggleDescriptionMobile => 'Gusa kitufe cha manukuu ili kuwasha au kuzima manukuu. Kiguse na ushikilie ili kuchagua mkondo.';
+  String get quickSubtitleToggleDescriptionMobile =>
+      'Gusa kitufe cha manukuu ili kuwasha au kuzima manukuu. Kiguse na ushikilie ili kuchagua mkondo.';
 
   @override
-  String get quickSubtitleToggleDescriptionDesktop => 'Bonyeza C au bofya kitufe cha manukuu ili kuwasha au kuzima manukuu. Bonyeza na ushikilie kitufe hicho ili kuchagua mkondo.';
+  String get quickSubtitleToggleDescriptionDesktop =>
+      'Bonyeza C au bofya kitufe cha manukuu ili kuwasha au kuzima manukuu. Bonyeza na ushikilie kitufe hicho ili kuchagua mkondo.';
 
   @override
   String get quickSubtitleToggleToast => 'Arifa ya Kuwasha/Kuzima Manukuu';
 
   @override
-  String get quickSubtitleToggleToastDescription => 'Onyesha arifa fupi unapowasha au kuzima manukuu haraka.';
+  String get quickSubtitleToggleToastDescription =>
+      'Onyesha arifa fupi unapowasha au kuzima manukuu haraka.';
 
   @override
   String get playerSubtitlesOff => 'Manukuu: Yamezimwa';
@@ -13264,19 +14174,24 @@ class AppLocalizationsSw extends AppLocalizations {
   String get webDiagnosticsTitle => 'Uchunguzi wa Wavuti wa BooPlayer';
 
   @override
-  String get webDiagnosticsIntro => 'Tumia ukurasa huu kuchunguza matatizo ya muunganisho wa kivinjari (CORS, maudhui mchanganyiko, na mipangilio ya ugunduzi).';
+  String get webDiagnosticsIntro =>
+      'Tumia ukurasa huu kuchunguza matatizo ya muunganisho wa kivinjari (CORS, maudhui mchanganyiko, na mipangilio ya ugunduzi).';
 
   @override
-  String get webDiagnosticsDetectedMixedContentFailure => 'Hitilafu ya Maudhui Mchanganyiko Imetambuliwa';
+  String get webDiagnosticsDetectedMixedContentFailure =>
+      'Hitilafu ya Maudhui Mchanganyiko Imetambuliwa';
 
   @override
-  String get webDiagnosticsDetectedCorsPreflightFailure => 'Hitilafu ya CORS/Preflight Imetambuliwa';
+  String get webDiagnosticsDetectedCorsPreflightFailure =>
+      'Hitilafu ya CORS/Preflight Imetambuliwa';
 
   @override
-  String get webDiagnosticsMixedContentFailureBody => 'BooPlayer imetambua ukurasa wa HTTPS unaojaribu kupiga simu kwa URL ya seva ya HTTP. Vivinjari huzuia ombi hili kabla halijafika kwenye seva yako.';
+  String get webDiagnosticsMixedContentFailureBody =>
+      'BooPlayer imetambua ukurasa wa HTTPS unaojaribu kupiga simu kwa URL ya seva ya HTTP. Vivinjari huzuia ombi hili kabla halijafika kwenye seva yako.';
 
   @override
-  String get webDiagnosticsCorsFailureBody => 'BooPlayer imetambua hitilafu ya ombi katika kiwango cha kivinjari ambayo mara nyingi husababishwa na vichwa vya CORS au preflight vinavyokosekana kwenye seva ya maudhui.';
+  String get webDiagnosticsCorsFailureBody =>
+      'BooPlayer imetambua hitilafu ya ombi katika kiwango cha kivinjari ambayo mara nyingi husababishwa na vichwa vya CORS au preflight vinavyokosekana kwenye seva ya maudhui.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -13289,7 +14204,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get webDiagnosticsCurrentRuntimeContext => 'Muktadha wa Sasa wa Utekelezaji';
+  String get webDiagnosticsCurrentRuntimeContext =>
+      'Muktadha wa Sasa wa Utekelezaji';
 
   @override
   String get webDiagnosticsOrigin => 'Asili';
@@ -13319,37 +14235,46 @@ class AppLocalizationsSw extends AppLocalizations {
   String get webDiagnosticsMixedContent => 'Maudhui Mchanganyiko';
 
   @override
-  String get webDiagnosticsMixedContentDetected => 'Ukurasa huu umepakiwa kupitia HTTPS, lakini URL moja au zaidi zilizosanidiwa ni za HTTP. Vivinjari huzuia kurasa za HTTPS kupiga simu kwa API za HTTP.';
+  String get webDiagnosticsMixedContentDetected =>
+      'Ukurasa huu umepakiwa kupitia HTTPS, lakini URL moja au zaidi zilizosanidiwa ni za HTTP. Vivinjari huzuia kurasa za HTTPS kupiga simu kwa API za HTTP.';
 
   @override
-  String get webDiagnosticsMixedContentFix => 'Suluhisho: toa seva yako ya maudhui au ncha ya proksi kupitia HTTPS, au pakia BooPlayer kupitia HTTP kwenye mitandao ya ndani inayoaminika pekee.';
+  String get webDiagnosticsMixedContentFix =>
+      'Suluhisho: toa seva yako ya maudhui au ncha ya proksi kupitia HTTPS, au pakia BooPlayer kupitia HTTP kwenye mitandao ya ndani inayoaminika pekee.';
 
   @override
-  String get webDiagnosticsNoMixedContentDetected => 'Hakuna usanidi dhahiri wa maudhui mchanganyiko uliotambuliwa kutoka kwa mipangilio ya sasa ya utekelezaji.';
+  String get webDiagnosticsNoMixedContentDetected =>
+      'Hakuna usanidi dhahiri wa maudhui mchanganyiko uliotambuliwa kutoka kwa mipangilio ya sasa ya utekelezaji.';
 
   @override
   String get webDiagnosticsCorsChecklist => 'Orodha ya Kukagua ya CORS';
 
   @override
-  String get webDiagnosticsCorsChecklistItem1 => '• Ruhusu asili ya kivinjari katika Access-Control-Allow-Origin.';
+  String get webDiagnosticsCorsChecklistItem1 =>
+      '• Ruhusu asili ya kivinjari katika Access-Control-Allow-Origin.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem2 => '• Jumuisha Authorization, X-Emby-Authorization, na X-Emby-Token katika Access-Control-Allow-Headers.';
+  String get webDiagnosticsCorsChecklistItem2 =>
+      '• Jumuisha Authorization, X-Emby-Authorization, na X-Emby-Token katika Access-Control-Allow-Headers.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem3 => '• Fichua Content-Range na Accept-Ranges kwa utiririshaji na tabia ya kutafuta.';
+  String get webDiagnosticsCorsChecklistItem3 =>
+      '• Fichua Content-Range na Accept-Ranges kwa utiririshaji na tabia ya kutafuta.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem4 => '• Rudisha 204 kwa maombi ya preflight ya OPTIONS.';
+  String get webDiagnosticsCorsChecklistItem4 =>
+      '• Rudisha 204 kwa maombi ya preflight ya OPTIONS.';
 
   @override
-  String get webDiagnosticsHeaderSnippetTitle => 'Mfano wa Kijisehemu cha Kichwa (mtindo wa nginx)';
+  String get webDiagnosticsHeaderSnippetTitle =>
+      'Mfano wa Kijisehemu cha Kichwa (mtindo wa nginx)';
 
   @override
   String get note => 'Kumbuka';
 
   @override
-  String get webDiagnosticsNonWebNote => 'Njia hii ya uchunguzi imekusudiwa kwa ujenzi wa wavuti. Ikiwa unaiona kwenye jukwaa lingine, ukaguzi huu huenda usitumike.';
+  String get webDiagnosticsNonWebNote =>
+      'Njia hii ya uchunguzi imekusudiwa kwa ujenzi wa wavuti. Ikiwa unaiona kwenye jukwaa lingine, ukaguzi huu huenda usitumike.';
 
   @override
   String get backToServerSelect => 'Rudi kwa Uteuzi wa Seva';
@@ -13358,10 +14283,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get signOutAllUsers => 'Toa Watumiaji Wote';
 
   @override
-  String get voiceSearchPermissionPermanentlyDenied => 'Ruhusa ya maikrofoni imekataliwa kabisa. Iwashe katika mipangilio ya mfumo.';
+  String get voiceSearchPermissionPermanentlyDenied =>
+      'Ruhusa ya maikrofoni imekataliwa kabisa. Iwashe katika mipangilio ya mfumo.';
 
   @override
-  String get voiceSearchPermissionRequired => 'Ruhusa ya maikrofoni inahitajika kwa utafutaji wa sauti.';
+  String get voiceSearchPermissionRequired =>
+      'Ruhusa ya maikrofoni inahitajika kwa utafutaji wa sauti.';
 
   @override
   String get voiceSearchNoMatch => 'Sikuelewa. Jaribu tena.';
@@ -13373,25 +14300,30 @@ class AppLocalizationsSw extends AppLocalizations {
   String get voiceSearchMicrophoneError => 'Hitilafu ya maikrofoni.';
 
   @override
-  String get voiceSearchNeedsInternet => 'Utafutaji wa sauti unahitaji intaneti.';
+  String get voiceSearchNeedsInternet =>
+      'Utafutaji wa sauti unahitaji intaneti.';
 
   @override
-  String get voiceSearchServiceBusy => 'Huduma ya sauti ina shughuli nyingi. Jaribu tena.';
+  String get voiceSearchServiceBusy =>
+      'Huduma ya sauti ina shughuli nyingi. Jaribu tena.';
 
   @override
-  String get microphonePermissionPermanentlyDenied => 'Ruhusa ya maikrofoni imekataliwa kabisa.';
+  String get microphonePermissionPermanentlyDenied =>
+      'Ruhusa ya maikrofoni imekataliwa kabisa.';
 
   @override
   String get microphonePermissionDenied => 'Ruhusa ya maikrofoni imekataliwa.';
 
   @override
-  String get speechRecognitionUnavailable => 'Utambuzi wa usemi haupatikani kwenye kifaa hiki.';
+  String get speechRecognitionUnavailable =>
+      'Utambuzi wa usemi haupatikani kwenye kifaa hiki.';
 
   @override
   String get openIosRoutePicker => 'Fungua kichagua njia cha iOS';
 
   @override
-  String get airPlayRoutePickerUnavailable => 'Kichagua njia cha AirPlay hakipatikani kwenye kifaa hiki.';
+  String get airPlayRoutePickerUnavailable =>
+      'Kichagua njia cha AirPlay hakipatikani kwenye kifaa hiki.';
 
   @override
   String get videos => 'Video';
@@ -13460,10 +14392,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get watchPartyLetEveryoneVote => 'Ruhusu kila mtu kupigia kura filamu';
 
   @override
-  String get watchPartyVoteHelp => 'Ongeza filamu ili kila mtu azipigie kura, kisha cheza unayoitaka. Vipindi vya TV bado ni chaguo lako.';
+  String get watchPartyVoteHelp =>
+      'Ongeza filamu ili kila mtu azipigie kura, kisha cheza unayoitaka. Vipindi vya TV bado ni chaguo lako.';
 
   @override
-  String get watchPartyGuestVoteHelp => 'Piga kura kwa unachotaka kutazama. Mwenyeji atacheza moja.';
+  String get watchPartyGuestVoteHelp =>
+      'Piga kura kwa unachotaka kutazama. Mwenyeji atacheza moja.';
 
   @override
   String get watchPartySearchMovies => 'Tafuta filamu';
@@ -13489,7 +14423,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get watchParty => 'Tazama Pamoja';
 
   @override
-  String get watchPartyUnavailable => 'Seva hii haitoi kipengele cha Tazama Pamoja.';
+  String get watchPartyUnavailable =>
+      'Seva hii haitoi kipengele cha Tazama Pamoja.';
 
   @override
   String get watchPartyRoomCode => 'Msimbo wa chumba';
@@ -13498,13 +14433,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get watchPartyStart => 'Anzisha kikao cha kutazama pamoja';
 
   @override
-  String get watchPartyPickTitle => 'Fungua filamu au mfululizo kisha chagua Tazama na kundi ili kuchagua kile kila mtu atakachotazama.';
+  String get watchPartyPickTitle =>
+      'Fungua filamu au mfululizo kisha chagua Tazama na kundi ili kuchagua kile kila mtu atakachotazama.';
 
   @override
-  String get watchPartyWaitingForHost => 'Inasubiri mwenyeji achague cha kutazama.';
+  String get watchPartyWaitingForHost =>
+      'Inasubiri mwenyeji achague cha kutazama.';
 
   @override
-  String get watchPartyShareCode => 'Wengine hujiunga kwa msimbo huu kutoka kwenye skrini yao ya Tazama Pamoja.';
+  String get watchPartyShareCode =>
+      'Wengine hujiunga kwa msimbo huu kutoka kwenye skrini yao ya Tazama Pamoja.';
 
   @override
   String get watchPartyReconnecting => 'Inaunganisha tena...';
@@ -13529,10 +14467,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get watchPartyResumeEarliest => 'Sehemu ya mwanzo kabisa ambayo yeyote hapa ameifikia.';
+  String get watchPartyResumeEarliest =>
+      'Sehemu ya mwanzo kabisa ambayo yeyote hapa ameifikia.';
 
   @override
-  String get watchPartyResumeYours => 'Mahali ulipoishia. Kila mtu anaanza hapo.';
+  String get watchPartyResumeYours =>
+      'Mahali ulipoishia. Kila mtu anaanza hapo.';
 
   @override
   String watchPartyResumeNotStarted(int count) {
@@ -13572,13 +14512,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get watchPartyStartWith => 'Anzisha vikao kwa kutumia';
 
   @override
-  String get watchPartyServiceMoonbaseHint => 'Gumzo, miitikio na upigaji kura. Inafanya kazi kwenye Moonbase.';
+  String get watchPartyServiceMoonbaseHint =>
+      'Gumzo, miitikio na upigaji kura. Inafanya kazi kwenye Moonbase.';
 
   @override
-  String get watchPartyServiceSyncPlayHint => 'Ya Jellyfin yenyewe. Marafiki kwenye programu nyingine za Jellyfin wanaweza kujiunga.';
+  String get watchPartyServiceSyncPlayHint =>
+      'Ya Jellyfin yenyewe. Marafiki kwenye programu nyingine za Jellyfin wanaweza kujiunga.';
 
   @override
-  String get watchPartyServiceNote => 'Unaweza kujiunga na vyumba vya aina zote mbili. Hii inachagua tu unachokianzisha.';
+  String get watchPartyServiceNote =>
+      'Unaweza kujiunga na vyumba vya aina zote mbili. Hii inachagua tu unachokianzisha.';
 
   @override
   String get watchPartyDuringParty => 'Wakati wa kikao';
@@ -13587,13 +14530,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get watchPartyChatOverlay => 'Onyesha gumzo juu ya video';
 
   @override
-  String get watchPartyChatOverlaySubtitle => 'Ujumbe mpya huonekana kwa sekunde chache';
+  String get watchPartyChatOverlaySubtitle =>
+      'Ujumbe mpya huonekana kwa sekunde chache';
 
   @override
   String get watchPartyAlerts => 'Arifa za vikao';
 
   @override
-  String get watchPartyAlertsSubtitle => 'Nijulishe mtu kwenye seva hii akianzisha kikao';
+  String get watchPartyAlertsSubtitle =>
+      'Nijulishe mtu kwenye seva hii akianzisha kikao';
 
   @override
   String get watchPartyJoinWithCode => 'Jiunge kwa msimbo';
@@ -13607,13 +14552,16 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get watchPartyRoomsHint => 'Unahitaji idhini ya kufikia kipengee ili kujiunga. Chumba hufungwa mtu wa mwisho anapoondoka.';
+  String get watchPartyRoomsHint =>
+      'Unahitaji idhini ya kufikia kipengee ili kujiunga. Chumba hufungwa mtu wa mwisho anapoondoka.';
 
   @override
-  String get watchPartyRoomsEmpty => 'Vikao unavyoweza kutazama huonekana hapa. Una msimbo kutoka kwa mtu? Chagua Jiunge kwa msimbo.';
+  String get watchPartyRoomsEmpty =>
+      'Vikao unavyoweza kutazama huonekana hapa. Una msimbo kutoka kwa mtu? Chagua Jiunge kwa msimbo.';
 
   @override
-  String get watchPartyPasteHint => 'Kubandika kiungo cha mwaliko hapa kunafanya kazi pia. Kwenye simu, kiungo hufungua BooPlayer moja kwa moja kwenye kikao.';
+  String get watchPartyPasteHint =>
+      'Kubandika kiungo cha mwaliko hapa kunafanya kazi pia. Kwenye simu, kiungo hufungua BooPlayer moja kwa moja kwenye kikao.';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -13638,16 +14586,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get watchPartyVotingNow => 'Wanapiga kura kuchagua cha kutazama';
 
   @override
-  String get watchPartyNeedsMoonbase => 'Vikundi vya Kutazama Pamoja vinahitaji Moonbase kwenye seva hii';
+  String get watchPartyNeedsMoonbase =>
+      'Vikundi vya Kutazama Pamoja vinahitaji Moonbase kwenye seva hii';
 
   @override
-  String get watchPartyNeedsMoonbaseHint => 'Mwombe anayesimamia seva asakinishe programu-jalizi ya Moonbase. Kwenye Jellyfin, SyncPlay bado inafanya kazi bila hiyo.';
+  String get watchPartyNeedsMoonbaseHint =>
+      'Mwombe anayesimamia seva asakinishe programu-jalizi ya Moonbase. Kwenye Jellyfin, SyncPlay bado inafanya kazi bila hiyo.';
 
   @override
   String get watchPartyWrongPin => 'PIN hiyo haikufanya kazi. Jaribu tena.';
 
   @override
-  String get watchPartyTooManyTries => 'Majaribio mengi mno. Subiri dakika moja.';
+  String get watchPartyTooManyTries =>
+      'Majaribio mengi mno. Subiri dakika moja.';
 
   @override
   String get watchPartyFull => 'Kikao hiki kimejaa.';
@@ -13665,16 +14616,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get watchPartyYours => 'Kikundi chako cha kutazama pamoja';
 
   @override
-  String get watchPartyInviteHint => 'Kibandike kwenye gumzo lolote. Kinafungua ukurasa kwenye seva hii wenye kitufe cha Fungua katika BooPlayer.';
+  String get watchPartyInviteHint =>
+      'Kibandike kwenye gumzo lolote. Kinafungua ukurasa kwenye seva hii wenye kitufe cha Fungua katika BooPlayer.';
 
   @override
   String get watchPartySendInvite => 'Tuma mwaliko';
 
   @override
-  String get watchPartyScanInvite => 'Changanua kwa simu yako ili kupata kiungo cha mwaliko, kisha utume kutokea hapo. Au shiriki msimbo tu.';
+  String get watchPartyScanInvite =>
+      'Changanua kwa simu yako ili kupata kiungo cha mwaliko, kisha utume kutokea hapo. Au shiriki msimbo tu.';
 
   @override
-  String get watchPartyStartsTogether => 'Cheza husubiri kichezaji cha kila mtu, kwa muda usiozidi sekunde 10, kisha huhesabu kinyume 3, 2, 1.';
+  String get watchPartyStartsTogether =>
+      'Cheza husubiri kichezaji cha kila mtu, kwa muda usiozidi sekunde 10, kisha huhesabu kinyume 3, 2, 1.';
 
   @override
   String get watchPartyStatusInSync => 'Yuko sambamba';
@@ -13760,16 +14714,20 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get watchPartyToastEveryoneControls => 'Sasa kila mtu anaweza kudhibiti uchezaji';
+  String get watchPartyToastEveryoneControls =>
+      'Sasa kila mtu anaweza kudhibiti uchezaji';
 
   @override
-  String get watchPartyToastHostControls => 'Mwenyeji pekee ndiye anayedhibiti uchezaji sasa';
+  String get watchPartyToastHostControls =>
+      'Mwenyeji pekee ndiye anayedhibiti uchezaji sasa';
 
   @override
-  String get watchPartyOnlyHostControls => 'Mwenyeji pekee ndiye anayeweza kudhibiti uchezaji.';
+  String get watchPartyOnlyHostControls =>
+      'Mwenyeji pekee ndiye anayeweza kudhibiti uchezaji.';
 
   @override
-  String get watchPartyToastReconnecting => 'Inaunganisha tena kwenye chumba cha kutazama...';
+  String get watchPartyToastReconnecting =>
+      'Inaunganisha tena kwenye chumba cha kutazama...';
 
   @override
   String get watchPartyToastReconnected => 'Umerudi kwenye chumba';
@@ -13828,10 +14786,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get watchPartyMakeHost => 'Fanya kuwa mwenyeji';
 
   @override
-  String get watchPartyEveryoneControls => 'Kila mtu anaweza kudhibiti uchezaji';
+  String get watchPartyEveryoneControls =>
+      'Kila mtu anaweza kudhibiti uchezaji';
 
   @override
-  String get watchPartyEveryoneControlsHint => 'Yeyote anaweza kucheza, kusitisha na kuruka';
+  String get watchPartyEveryoneControlsHint =>
+      'Yeyote anaweza kucheza, kusitisha na kuruka';
 
   @override
   String get watchPartyRoomPin => 'PIN ya Chumba';
@@ -13867,7 +14827,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get watchPartyFirstOnHome => 'Ni ya kwanza katika Vikundi vya Kutazama kwenye Mwanzo';
+  String get watchPartyFirstOnHome =>
+      'Ni ya kwanza katika Vikundi vya Kutazama kwenye Mwanzo';
 
   @override
   String watchPartyAddServerQuestion(String address) {
@@ -13884,7 +14845,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get achievementBadges => 'Beji za Mafanikio';
 
   @override
-  String get achievementBadgesSubtitle => 'Beji, nafasi na majukumu unayopata kutokana na unachotazama';
+  String get achievementBadgesSubtitle =>
+      'Beji, nafasi na majukumu unayopata kutokana na unachotazama';
 
   @override
   String get achievementsBadges => 'Beji';
@@ -13898,7 +14860,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get achievementsUnlockToasts => 'Arifa za Kufungua Beji';
 
   @override
-  String get achievementsUnlockToastsSubtitle => 'Onyesha arifa unapofungua beji';
+  String get achievementsUnlockToastsSubtitle =>
+      'Onyesha arifa unapofungua beji';
 
   @override
   String get achievementsUnlockedNotification => 'Mafanikio yamefunguliwa';
@@ -13931,7 +14894,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get achievementsLeaderboard => 'Ubao wa Wanaoongoza';
 
   @override
-  String get achievementsLeaderboardSubtitle => 'Jinsi unavyolinganishwa na watumiaji wengine kwenye seva hii';
+  String get achievementsLeaderboardSubtitle =>
+      'Jinsi unavyolinganishwa na watumiaji wengine kwenye seva hii';
 
   @override
   String get achievementsRecap => 'Muhtasari';
@@ -14019,19 +14983,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get achievementsRerollOffer => 'Badilisha seti hii upate nyingine';
 
   @override
-  String get achievementsRerollSpentDaily => 'Imetumika leo, itarudi saa sita usiku UTC';
+  String get achievementsRerollSpentDaily =>
+      'Imetumika leo, itarudi saa sita usiku UTC';
 
   @override
-  String get achievementsRerollSpentWeekly => 'Imetumika wiki hii, itarudi Jumatatu UTC';
+  String get achievementsRerollSpentWeekly =>
+      'Imetumika wiki hii, itarudi Jumatatu UTC';
 
   @override
   String get achievementsRerollConfirm => 'Badilisha majukumu haya?';
 
   @override
-  String get achievementsRerollConfirmBody => 'Unapata nafasi moja ya kubadilisha kwa siku na moja kwa wiki, na hii itaitumia.';
+  String get achievementsRerollConfirmBody =>
+      'Unapata nafasi moja ya kubadilisha kwa siku na moja kwa wiki, na hii itaitumia.';
 
   @override
-  String get achievementsRerollFailed => 'Imeshindwa kubadilisha majukumu hayo.';
+  String get achievementsRerollFailed =>
+      'Imeshindwa kubadilisha majukumu hayo.';
 
   @override
   String get achievementsSuggested => 'Mapendekezo ya kutazama';
@@ -14046,13 +15014,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get achievementsLoadout => 'Zana';
 
   @override
-  String get achievementsLoadoutSubtitle => 'Alama za kutumia na viboreshaji ulivyonavyo';
+  String get achievementsLoadoutSubtitle =>
+      'Alama za kutumia na viboreshaji ulivyonavyo';
 
   @override
   String get achievementsAppearance => 'Mwonekano';
 
   @override
-  String get achievementsAppearanceSubtitle => 'Picha na cheo kwenye wasifu wako';
+  String get achievementsAppearanceSubtitle =>
+      'Picha na cheo kwenye wasifu wako';
 
   @override
   String get achievementsAvatars => 'Avata';
@@ -14072,10 +15042,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get achievementsAppearanceEmpty => 'Seva hii haina picha za wasifu au vyeo vya kutumia.';
+  String get achievementsAppearanceEmpty =>
+      'Seva hii haina picha za wasifu au vyeo vya kutumia.';
 
   @override
-  String get achievementsAppearanceFailed => 'Imeshindwa kubadilisha mwonekano wa wasifu.';
+  String get achievementsAppearanceFailed =>
+      'Imeshindwa kubadilisha mwonekano wa wasifu.';
 
   @override
   String get achievementsPowerUps => 'Viongeza Nguvu';
@@ -14183,7 +15155,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get achievementsActivity => 'Shughuli';
 
   @override
-  String get achievementsActivitySubtitle => 'Vilivyofunguliwa na seva hivi karibuni';
+  String get achievementsActivitySubtitle =>
+      'Vilivyofunguliwa na seva hivi karibuni';
 
   @override
   String achievementsActivityUnlocked(String user, String badge) {
@@ -14194,7 +15167,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get achievementsShop => 'Duka';
 
   @override
-  String get achievementsShopSubtitle => 'Tumia alama kununua viboreshaji zaidi';
+  String get achievementsShopSubtitle =>
+      'Tumia alama kununua viboreshaji zaidi';
 
   @override
   String achievementsShopPack(String name, int count) {
@@ -14208,7 +15182,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get achievementsBuyConfirm => 'Ununue hii?';
 
   @override
-  String get achievementsBuyConfirmBody => 'Inatolewa moja kwa moja kutoka kwenye akiba yako ya alama.';
+  String get achievementsBuyConfirmBody =>
+      'Inatolewa moja kwa moja kutoka kwenye akiba yako ya alama.';
 
   @override
   String get achievementsBuyFailed => 'Imeshindwa kununua hilo.';
@@ -14220,19 +15195,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String get achievementsBoost => 'Nyongeza ya XP';
 
   @override
-  String get achievementsBoostBody => 'Huongeza alama mara mbili kwa saa moja. Kuitumia tena huanzisha saa hiyo upya.';
+  String get achievementsBoostBody =>
+      'Huongeza alama mara mbili kwa saa moja. Kuitumia tena huanzisha saa hiyo upya.';
 
   @override
   String get achievementsDoubleCredit => 'Hesabu Mara Mbili';
 
   @override
-  String get achievementsDoubleCreditBody => 'Kipengee kijacho utakachomaliza kitahesabiwa mara mbili kwa ajili ya beji.';
+  String get achievementsDoubleCreditBody =>
+      'Kipengee kijacho utakachomaliza kitahesabiwa mara mbili kwa ajili ya beji.';
 
   @override
   String get achievementsStreakFreeze => 'Kinga ya Mfuatano';
 
   @override
-  String get achievementsStreakFreezeBody => 'Hufidia siku moja uliyoikosa. Unaweza kuhifadhi moja tu.';
+  String get achievementsStreakFreezeBody =>
+      'Hufidia siku moja uliyoikosa. Unaweza kuhifadhi moja tu.';
 
   @override
   String achievementsPowerUpHeld(int count) {
@@ -14256,7 +15234,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get achievementsUsePowerUpBody => 'Inatumika mara tu unapothibitisha.';
 
   @override
-  String get achievementsPowerUpFailed => 'Imeshindwa kutumia nyongeza hiyo ya nguvu.';
+  String get achievementsPowerUpFailed =>
+      'Imeshindwa kutumia nyongeza hiyo ya nguvu.';
 
   @override
   String get achievementsHours => 'Saa';
@@ -14296,13 +15275,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get friends => 'Marafiki';
 
   @override
-  String get friendsSubtitle => 'Ona nani yuko mtandaoni na zungumza na watu kwenye seva hii';
+  String get friendsSubtitle =>
+      'Ona nani yuko mtandaoni na zungumza na watu kwenye seva hii';
 
   @override
   String get friendsShowButton => 'Onyesha Kitufe cha Marafiki';
 
   @override
-  String get friendsShowButtonSubtitle => 'Marafiki na gumzo kutoka kwenye programu-jalizi ya Beji za Mafanikio';
+  String get friendsShowButtonSubtitle =>
+      'Marafiki na gumzo kutoka kwenye programu-jalizi ya Beji za Mafanikio';
 
   @override
   String get friendsMessages => 'Ujumbe';
@@ -14353,7 +15334,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get friendsOffline => 'Nje ya Mtandao';
 
   @override
-  String get friendsNone => 'Bado huna marafiki. Ongeza watu kutoka seva hii ili kuwaona hapa.';
+  String get friendsNone =>
+      'Bado huna marafiki. Ongeza watu kutoka seva hii ili kuwaona hapa.';
 
   @override
   String friendsWatching(String title) {
@@ -14371,10 +15353,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get friendsLoadFailed => 'Imeshindwa kupakia hii. Angalia muunganisho wako na ujaribu tena.';
+  String get friendsLoadFailed =>
+      'Imeshindwa kupakia hii. Angalia muunganisho wako na ujaribu tena.';
 
   @override
-  String get friendsActionFailed => 'Hilo halikufanikiwa. Jaribu tena baada ya muda mfupi.';
+  String get friendsActionFailed =>
+      'Hilo halikufanikiwa. Jaribu tena baada ya muda mfupi.';
 
   @override
   String get friendsIncoming => 'Wanakusubiri';
@@ -14462,31 +15446,36 @@ class AppLocalizationsSw extends AppLocalizations {
   String get friendsAppearOffline => 'Onekana Nje ya Mtandao';
 
   @override
-  String get friendsAppearOfflineSubtitle => 'Marafiki watakuona hauko mtandaoni wakati wote';
+  String get friendsAppearOfflineSubtitle =>
+      'Marafiki watakuona hauko mtandaoni wakati wote';
 
   @override
   String get friendsHideNowPlaying => 'Ficha Ninachokitazama';
 
   @override
-  String get friendsHideNowPlayingSubtitle => 'Marafiki bado watakuona mtandaoni, lakini hawataona kinachochezwa';
+  String get friendsHideNowPlayingSubtitle =>
+      'Marafiki bado watakuona mtandaoni, lakini hawataona kinachochezwa';
 
   @override
   String get friendsHideLastWatched => 'Ficha Nilichokitazama Mwisho';
 
   @override
-  String get friendsHideLastWatchedSubtitle => 'Marafiki hawataona ulichotazama mwisho ukiwa hauko mtandaoni';
+  String get friendsHideLastWatchedSubtitle =>
+      'Marafiki hawataona ulichotazama mwisho ukiwa hauko mtandaoni';
 
   @override
   String get friendsMessageNotifications => 'Arifa za Ujumbe';
 
   @override
-  String get friendsMessageNotificationsSubtitle => 'Onyesha bango rafiki anapokutumia ujumbe';
+  String get friendsMessageNotificationsSubtitle =>
+      'Onyesha bango rafiki anapokutumia ujumbe';
 
   @override
   String get friendsMuteDuringPlayback => 'Nyamazisha Wakati wa Uchezaji';
 
   @override
-  String get friendsMuteDuringPlaybackSubtitle => 'Hakuna arifa za ujumbe wakati video au mchezo unacheza';
+  String get friendsMuteDuringPlaybackSubtitle =>
+      'Hakuna arifa za ujumbe wakati video au mchezo unacheza';
 
   @override
   String get friendsSaveFailed => 'Imeshindwa kuhifadhi mipangilio yako.';
@@ -14501,7 +15490,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get chatNewGroup => 'Kikundi kipya';
 
   @override
-  String get chatNewGroupSubtitle => 'Zungumza na marafiki kadhaa kwa wakati mmoja';
+  String get chatNewGroupSubtitle =>
+      'Zungumza na marafiki kadhaa kwa wakati mmoja';
 
   @override
   String get chatNone => 'Hakuna ujumbe bado.';
@@ -14557,7 +15547,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get chatClear => 'Futa mazungumzo';
 
   @override
-  String get chatClearBody => 'Futa kila ujumbe kwenye mazungumzo haya kwa kila mtu aliyemo?';
+  String get chatClearBody =>
+      'Futa kila ujumbe kwenye mazungumzo haya kwa kila mtu aliyemo?';
 
   @override
   String get chatGroupInfo => 'Maelezo ya kikundi';
@@ -14601,7 +15592,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get chatLeave => 'Ondoka kwenye kikundi';
 
   @override
-  String get chatLeaveBody => 'Ondoka kwenye kikundi hiki? Mtu mwingine atalazimika kukuongeza tena ili urudi.';
+  String get chatLeaveBody =>
+      'Ondoka kwenye kikundi hiki? Mtu mwingine atalazimika kukuongeza tena ili urudi.';
 
   @override
   String get chatCreate => 'Unda kikundi';
@@ -14618,16 +15610,20 @@ class AppLocalizationsSw extends AppLocalizations {
   String get chatImageTooLarge => 'Picha hiyo inazidi MB 8.';
 
   @override
-  String get chatImageUnsupported => 'Ni picha za PNG, JPEG, GIF na WebP pekee zinazoweza kutumwa.';
+  String get chatImageUnsupported =>
+      'Ni picha za PNG, JPEG, GIF na WebP pekee zinazoweza kutumwa.';
 
   @override
-  String get embeddedBrowserNotAvailable => 'Kivinjari kilichopachikwa hakipatikani kwenye jukwaa hili.';
+  String get embeddedBrowserNotAvailable =>
+      'Kivinjari kilichopachikwa hakipatikani kwenye jukwaa hili.';
 
   @override
-  String get adminRestartServerConfirmation => 'Una uhakika unataka kuanzisha upya seva?';
+  String get adminRestartServerConfirmation =>
+      'Una uhakika unataka kuanzisha upya seva?';
 
   @override
-  String get adminShutdownServerConfirmation => 'Una uhakika unataka kuzima seva? Utahitaji kuianzisha upya mwenyewe.';
+  String get adminShutdownServerConfirmation =>
+      'Una uhakika unataka kuzima seva? Utahitaji kuianzisha upya mwenyewe.';
 
   @override
   String get internal => 'Ya ndani';
@@ -14642,13 +15638,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminNoUsersFound => 'Hakuna watumiaji waliopatikana';
 
   @override
-  String get adminNoUsersMatchSearch => 'Hakuna watumiaji wanaolingana na utafutaji wako';
+  String get adminNoUsersMatchSearch =>
+      'Hakuna watumiaji wanaolingana na utafutaji wako';
 
   @override
   String get adminNoDevicesFound => 'Hakuna vifaa vilivyopatikana';
 
   @override
-  String get adminNoDevicesMatchCurrentFilters => 'Hakuna vifaa vinavyolingana na vichujio vya sasa';
+  String get adminNoDevicesMatchCurrentFilters =>
+      'Hakuna vifaa vinavyolingana na vichujio vya sasa';
 
   @override
   String get remoteAccess => 'Ufikiaji wa Mbali';
@@ -14657,10 +15655,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get localOnly => 'Ya Ndani Pekee';
 
   @override
-  String get adminMediaAnalyticsLoadFailed => 'Imeshindwa kupakia takwimu za maudhui';
+  String get adminMediaAnalyticsLoadFailed =>
+      'Imeshindwa kupakia takwimu za maudhui';
 
   @override
-  String get analyticsCombinedAcrossLibraries => 'Takwimu zilizounganishwa katika maktaba zote za maudhui.';
+  String get analyticsCombinedAcrossLibraries =>
+      'Takwimu zilizounganishwa katika maktaba zote za maudhui.';
 
   @override
   String get analyticsTopArtists => 'Wasanii Bora';
@@ -14683,7 +15683,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get analyticsNoIndexedMediaTotals => 'Hakuna jumla za maudhui yaliyoorodheshwa zinazopatikana kwa uteuzi huu bado.';
+  String get analyticsNoIndexedMediaTotals =>
+      'Hakuna jumla za maudhui yaliyoorodheshwa zinazopatikana kwa uteuzi huu bado.';
 
   @override
   String get analyticsLibraryDetails => 'Maelezo ya Maktaba';
@@ -14733,7 +15734,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminServerPathWeb => 'Web';
 
   @override
-  String get adminNoServerPathsReturned => 'Hakuna njia za seva zilizorudishwa na seva hii.';
+  String get adminNoServerPathsReturned =>
+      'Hakuna njia za seva zilizorudishwa na seva hii.';
 
   @override
   String adminPercentUsed(int percent) {
@@ -14793,7 +15795,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get noReadableBookEndpointAvailable => 'Hakuna ncha ya kitabu inayoweza kusomwa inayopatikana';
+  String get noReadableBookEndpointAvailable =>
+      'Hakuna ncha ya kitabu inayoweza kusomwa inayopatikana';
 
   @override
   String unsupportedComicArchiveFormat(String extension) {
@@ -14801,22 +15804,27 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get cbrExtractionPluginUnavailable => 'Programu-jalizi ya kutoa CBR haipatikani kwenye jukwaa hili.';
+  String get cbrExtractionPluginUnavailable =>
+      'Programu-jalizi ya kutoa CBR haipatikani kwenye jukwaa hili.';
 
   @override
-  String get failedToExtractCbrArchive => 'Imeshindwa kutoa kumbukumbu ya .cbr.';
+  String get failedToExtractCbrArchive =>
+      'Imeshindwa kutoa kumbukumbu ya .cbr.';
 
   @override
-  String get cb7ExtractionUnavailable => 'Utoaji wa CB7 haupatikani kwenye jukwaa hili.';
+  String get cb7ExtractionUnavailable =>
+      'Utoaji wa CB7 haupatikani kwenye jukwaa hili.';
 
   @override
-  String get cb7ExtractionPluginUnavailable => 'Programu-jalizi ya kutoa CB7 haipatikani kwenye jukwaa hili.';
+  String get cb7ExtractionPluginUnavailable =>
+      'Programu-jalizi ya kutoa CB7 haipatikani kwenye jukwaa hili.';
 
   @override
   String get autoHdrSwitching => 'Kubadilisha HDR Kiotomatiki';
 
   @override
-  String get autoHdrSwitchingDescription => 'Washa HDR kiotomatiki kwa uchezaji wa video ya HDR na urejeshe modi ya onyesho unapotoka.';
+  String get autoHdrSwitchingDescription =>
+      'Washa HDR kiotomatiki kwa uchezaji wa video ya HDR na urejeshe modi ya onyesho unapotoka.';
 
   @override
   String get whenFullscreen => 'Wakati wa skrini nzima';
@@ -14831,7 +15839,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get clearAllArtworkButton => 'Futa sanaa yote?';
 
   @override
-  String get clearAllArtworkWarning => 'Una uhakika unataka kufuta sanaa yote iliyopakuliwa?';
+  String get clearAllArtworkWarning =>
+      'Una uhakika unataka kufuta sanaa yote iliyopakuliwa?';
 
   @override
   String get confirmClear => 'Thibitisha Kufuta';
@@ -14848,7 +15857,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get resolutionLabel => 'Mwonekano: ';
 
   @override
-  String get onlyShowInterfaceLanguage => 'Onyesha sanaa katika lugha ya kiolesura pekee';
+  String get onlyShowInterfaceLanguage =>
+      'Onyesha sanaa katika lugha ya kiolesura pekee';
 
   @override
   String get confirmClearAll => 'Thibitisha Kufuta Yote';
@@ -15108,7 +16118,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get audiobookDelete => 'Futa';
 
   @override
-  String get subtitlePreferencesDescription => 'Badilisha modi za manukuu, lugha chaguo-msingi, muonekano, na chaguo za uonyeshaji.';
+  String get subtitlePreferencesDescription =>
+      'Badilisha modi za manukuu, lugha chaguo-msingi, muonekano, na chaguo za uonyeshaji.';
 
   @override
   String get subtitleRendering => 'Uonyeshaji wa Manukuu';
@@ -15129,24 +16140,30 @@ class AppLocalizationsSw extends AppLocalizations {
   String get groupMultipleRoles => 'Panga majukumu mengi pamoja';
 
   @override
-  String get libraryWriteAccessWarningTitle => 'Onyo la Ufikiaji wa Kuandika kwenye Maktaba';
+  String get libraryWriteAccessWarningTitle =>
+      'Onyo la Ufikiaji wa Kuandika kwenye Maktaba';
 
   @override
   String get libraryWriteAccessHowToFix => 'Jinsi ya kurekebisha hili:';
 
   @override
-  String get libraryWriteAccessFixSteps => '1. Mpe mtumiaji wa huduma ya Jellyfin (k.m. jellyfin au PUID/PGID ya Docker) ruhusa za kuandika kwenye folda za maktaba yako ya maudhui kwenye seva.\n\n2. Au, nenda kwenye Dashibodi yako ya Jellyfin -> Maktaba, hariri maktaba hii, na uzime \'Hifadhi sanaa katika folda za maudhui\' ili kuhifadhi sanaa katika hifadhidata ya ndani ya Jellyfin.';
+  String get libraryWriteAccessFixSteps =>
+      '1. Mpe mtumiaji wa huduma ya Jellyfin (k.m. jellyfin au PUID/PGID ya Docker) ruhusa za kuandika kwenye folda za maktaba yako ya maudhui kwenye seva.\n\n2. Au, nenda kwenye Dashibodi yako ya Jellyfin -> Maktaba, hariri maktaba hii, na uzime \'Hifadhi sanaa katika folda za maudhui\' ili kuhifadhi sanaa katika hifadhidata ya ndani ya Jellyfin.';
 
   @override
   String get dismiss => 'Ondoa';
 
   @override
-  String libraryWriteAccessProactiveBody(String libraryName, String failedPath) {
+  String libraryWriteAccessProactiveBody(
+    String libraryName,
+    String failedPath,
+  ) {
     return 'Maktaba yako ya \"$libraryName\" imesanidiwa kuhifadhi sanaa moja kwa moja katika folda za maudhui (\'Hifadhi sanaa katika folda za maudhui\' imewashwa). Hata hivyo, Jellyfin imejaribu ufikiaji wa kuandika na haina ruhusa ya kuandika faili katika saraka hii:\n\n$failedPath';
   }
 
   @override
-  String get libraryWriteAccessReactiveBody => 'Inaonekana Jellyfin imeshindwa kusasisha sanaa. Maktaba yako imesanidiwa kuhifadhi sanaa moja kwa moja katika folda za maudhui (\'Hifadhi sanaa katika folda za maudhui\' imewashwa). Hitilafu hii hutokea mara nyingi wakati mchakato wa seva ya Jellyfin hauna ruhusa ya kuandika faili katika saraka zako za maudhui.';
+  String get libraryWriteAccessReactiveBody =>
+      'Inaonekana Jellyfin imeshindwa kusasisha sanaa. Maktaba yako imesanidiwa kuhifadhi sanaa moja kwa moja katika folda za maudhui (\'Hifadhi sanaa katika folda za maudhui\' imewashwa). Hitilafu hii hutokea mara nyingi wakati mchakato wa seva ya Jellyfin hauna ruhusa ya kuandika faili katika saraka zako za maudhui.';
 
   @override
   String get replay => 'Cheza Tena';
@@ -15175,16 +16192,19 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get checkingDirectPlay => 'Inakagua uwezo wa Uchezaji wa Moja kwa Moja...';
+  String get checkingDirectPlay =>
+      'Inakagua uwezo wa Uchezaji wa Moja kwa Moja...';
 
   @override
-  String get directPlayCapabilityLabel => 'Uwezo wa Uchezaji wa Moja kwa Moja: ';
+  String get directPlayCapabilityLabel =>
+      'Uwezo wa Uchezaji wa Moja kwa Moja: ';
 
   @override
   String get forced => 'Yaliyolazimishwa';
 
   @override
-  String get transcodeContainerNotSupported => 'Muundo wa kontena hauhimiliwi na kicheza.';
+  String get transcodeContainerNotSupported =>
+      'Muundo wa kontena hauhimiliwi na kicheza.';
 
   @override
   String get transcodeVideoCodecNotSupported => 'Kodeki ya video haihimiliwi.';
@@ -15193,37 +16213,48 @@ class AppLocalizationsSw extends AppLocalizations {
   String get transcodeAudioCodecNotSupported => 'Kodeki ya sauti haihimiliwi.';
 
   @override
-  String get transcodeSubtitleCodecNotSupported => 'Muundo wa manukuu hauhimiliwi (unahitaji kuchomwa).';
+  String get transcodeSubtitleCodecNotSupported =>
+      'Muundo wa manukuu hauhimiliwi (unahitaji kuchomwa).';
 
   @override
-  String get transcodeAudioProfileNotSupported => 'Wasifu wa sauti hauhimiliwi.';
+  String get transcodeAudioProfileNotSupported =>
+      'Wasifu wa sauti hauhimiliwi.';
 
   @override
-  String get transcodeVideoProfileNotSupported => 'Wasifu wa video hauhimiliwi.';
+  String get transcodeVideoProfileNotSupported =>
+      'Wasifu wa video hauhimiliwi.';
 
   @override
-  String get transcodeVideoLevelNotSupported => 'Kiwango cha video hakihimiliwi.';
+  String get transcodeVideoLevelNotSupported =>
+      'Kiwango cha video hakihimiliwi.';
 
   @override
-  String get transcodeVideoResolutionNotSupported => 'Mwonekano wa video hauhimiliwi na kifaa hiki.';
+  String get transcodeVideoResolutionNotSupported =>
+      'Mwonekano wa video hauhimiliwi na kifaa hiki.';
 
   @override
-  String get transcodeVideoBitDepthNotSupported => 'Kina cha biti cha video hakihimiliwi.';
+  String get transcodeVideoBitDepthNotSupported =>
+      'Kina cha biti cha video hakihimiliwi.';
 
   @override
-  String get transcodeVideoFramerateNotSupported => 'Kasi ya fremu ya video haihimiliwi.';
+  String get transcodeVideoFramerateNotSupported =>
+      'Kasi ya fremu ya video haihimiliwi.';
 
   @override
-  String get transcodeContainerBitrateExceedsLimit => 'Kasi ya biti ya faili inazidi kikomo cha utiririshaji cha kicheza.';
+  String get transcodeContainerBitrateExceedsLimit =>
+      'Kasi ya biti ya faili inazidi kikomo cha utiririshaji cha kicheza.';
 
   @override
-  String get transcodeVideoBitrateExceedsLimit => 'Kasi ya biti ya video inazidi kikomo cha utiririshaji.';
+  String get transcodeVideoBitrateExceedsLimit =>
+      'Kasi ya biti ya video inazidi kikomo cha utiririshaji.';
 
   @override
-  String get transcodeAudioBitrateExceedsLimit => 'Kasi ya biti ya sauti inazidi kikomo cha utiririshaji.';
+  String get transcodeAudioBitrateExceedsLimit =>
+      'Kasi ya biti ya sauti inazidi kikomo cha utiririshaji.';
 
   @override
-  String get transcodeAudioChannelsNotSupported => 'Idadi ya chaneli za sauti haihimiliwi.';
+  String get transcodeAudioChannelsNotSupported =>
+      'Idadi ya chaneli za sauti haihimiliwi.';
 
   @override
   String transcodeAudioCodecWithCodec(String codec) {
@@ -15241,19 +16272,24 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get transcodeAudioChannelsHint => 'Dokezo: Rekebisha \'Kiwango cha Juu cha Mikondo ya Sauti\' au upunguzaji wa mikondo mingi ya sauti kwenye mipangilio ya Sauti.';
+  String get transcodeAudioChannelsHint =>
+      'Dokezo: Rekebisha \'Kiwango cha Juu cha Mikondo ya Sauti\' au upunguzaji wa mikondo mingi ya sauti kwenye mipangilio ya Sauti.';
 
   @override
-  String get transcodeSubtitleBurnInAssDisabled => 'Manukuu ya ASS/SSA yanahitaji ugeuzaji umbizo kwa sababu uchezaji wa moja kwa moja umezimwa.';
+  String get transcodeSubtitleBurnInAssDisabled =>
+      'Manukuu ya ASS/SSA yanahitaji ugeuzaji umbizo kwa sababu uchezaji wa moja kwa moja umezimwa.';
 
   @override
-  String get transcodeSubtitleBurnInAssHint => 'Dokezo: Washa \'Uchezaji wa Moja kwa Moja wa ASS/SSA\' kwenye mipangilio ya Uchezaji ili kucheza moja kwa moja bila ugeuzaji umbizo.';
+  String get transcodeSubtitleBurnInAssHint =>
+      'Dokezo: Washa \'Uchezaji wa Moja kwa Moja wa ASS/SSA\' kwenye mipangilio ya Uchezaji ili kucheza moja kwa moja bila ugeuzaji umbizo.';
 
   @override
-  String get transcodeSubtitleBurnInPgsDisabled => 'Manukuu ya PGS yanahitaji ugeuzaji umbizo kwa sababu uchezaji wa moja kwa moja umezimwa.';
+  String get transcodeSubtitleBurnInPgsDisabled =>
+      'Manukuu ya PGS yanahitaji ugeuzaji umbizo kwa sababu uchezaji wa moja kwa moja umezimwa.';
 
   @override
-  String get transcodeSubtitleBurnInPgsHint => 'Dokezo: Washa \'Uchezaji wa Moja kwa Moja wa PGS\' kwenye mipangilio ya Uchezaji ili kucheza moja kwa moja bila ugeuzaji umbizo.';
+  String get transcodeSubtitleBurnInPgsHint =>
+      'Dokezo: Washa \'Uchezaji wa Moja kwa Moja wa PGS\' kwenye mipangilio ya Uchezaji ili kucheza moja kwa moja bila ugeuzaji umbizo.';
 
   @override
   String transcodeSubtitleNotSupportedWithCodec(String codec) {
@@ -15261,62 +16297,84 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String transcodeBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
+  String transcodeBitrateExceededWithValues(
+    String fileBitrate,
+    String maxBitrate,
+  ) {
     return 'Kasi ya biti ya faili ($fileBitrate) inazidi kikomo cha utiririshaji kilichowekwa ($maxBitrate).';
   }
 
   @override
-  String transcodeServerBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
+  String transcodeServerBitrateExceededWithValues(
+    String fileBitrate,
+    String maxBitrate,
+  ) {
     return 'Kasi ya biti ya faili ($fileBitrate) inazidi kikomo cha utiririshaji kilichowekwa kwenye seva ($maxBitrate).';
   }
 
   @override
-  String get transcodeBitrateHint => 'Dokezo: Ongeza \'Kasi ya Juu ya Biti ya Utiririshaji\' kwenye mipangilio ya Uchezaji ili kuruhusu utiririshaji wa moja kwa moja.';
+  String get transcodeBitrateHint =>
+      'Dokezo: Ongeza \'Kasi ya Juu ya Biti ya Utiririshaji\' kwenye mipangilio ya Uchezaji ili kuruhusu utiririshaji wa moja kwa moja.';
 
   @override
-  String get transcodeResolutionHint => 'Dokezo: Ongeza \'Azimio la Juu Zaidi\' kwenye mipangilio ya Uchezaji ili kuruhusu utiririshaji wa moja kwa moja.';
+  String get transcodeResolutionHint =>
+      'Dokezo: Ongeza \'Azimio la Juu Zaidi\' kwenye mipangilio ya Uchezaji ili kuruhusu utiririshaji wa moja kwa moja.';
 
   @override
-  String get transcodeVideoRangeNotSupported => 'Masafa yanayobadilika ya video (k.m. Dolby Vision / HDR) hayatumiki kwenye skrini hii.';
+  String get transcodeVideoRangeNotSupported =>
+      'Masafa yanayobadilika ya video (k.m. Dolby Vision / HDR) hayatumiki kwenye skrini hii.';
 
   @override
-  String get transcodeDolbyVisionProfile7ElDisabled => 'Uchezaji wa moja kwa moja wa tabaka la uboreshaji la Dolby Vision Profile 7 umezimwa.';
+  String get transcodeDolbyVisionProfile7ElDisabled =>
+      'Uchezaji wa moja kwa moja wa tabaka la uboreshaji la Dolby Vision Profile 7 umezimwa.';
 
   @override
-  String get transcodeDolbyVisionProfile7ElHint => 'Dokezo: Washa \'Uchezaji wa Moja kwa Moja wa Dolby Vision Profile 7\' kwenye mipangilio ya Uchezaji ikiwa skrini yako inaauni kipengele hiki.';
+  String get transcodeDolbyVisionProfile7ElHint =>
+      'Dokezo: Washa \'Uchezaji wa Moja kwa Moja wa Dolby Vision Profile 7\' kwenye mipangilio ya Uchezaji ikiwa skrini yako inaauni kipengele hiki.';
 
   @override
-  String get transcodeDolbyVisionFallbackPreferenceTranscode => 'Ugeuzaji umbizo unapendelewa kama mbadala wa Dolby Vision kulingana na mipangilio ya mtumiaji.';
+  String get transcodeDolbyVisionFallbackPreferenceTranscode =>
+      'Ugeuzaji umbizo unapendelewa kama mbadala wa Dolby Vision kulingana na mipangilio ya mtumiaji.';
 
   @override
-  String get transcodeDolbyVisionFallbackHint => 'Dokezo: Weka \'Mbadala wa Dolby Vision\' kuwa \'Cheza kama HDR10\' kwenye mipangilio ya Uchezaji ili kuepuka ugeuzaji umbizo.';
+  String get transcodeDolbyVisionFallbackHint =>
+      'Dokezo: Weka \'Mbadala wa Dolby Vision\' kuwa \'Cheza kama HDR10\' kwenye mipangilio ya Uchezaji ili kuepuka ugeuzaji umbizo.';
 
   @override
-  String get transcodeDisplayReportsNoHdr => 'Skrini iliyounganishwa hairipoti kuwa inaauni HDR au Dolby Vision.';
+  String get transcodeDisplayReportsNoHdr =>
+      'Skrini iliyounganishwa hairipoti kuwa inaauni HDR au Dolby Vision.';
 
   @override
-  String get transcodeDisplayLacksHdr10ForFallback => 'Skrini iliyounganishwa haina uwezo wa HDR10 unaohitajika kwa mbadala wa Dolby Vision.';
+  String get transcodeDisplayLacksHdr10ForFallback =>
+      'Skrini iliyounganishwa haina uwezo wa HDR10 unaohitajika kwa mbadala wa Dolby Vision.';
 
   @override
-  String get transcodeAudioSampleRateNotSupported => 'Kiwango cha sampuli ya sauti hakiauniwi.';
+  String get transcodeAudioSampleRateNotSupported =>
+      'Kiwango cha sampuli ya sauti hakiauniwi.';
 
   @override
-  String get transcodeAudioBitDepthNotSupported => 'Kina cha biti za sauti hakiauniwi.';
+  String get transcodeAudioBitDepthNotSupported =>
+      'Kina cha biti za sauti hakiauniwi.';
 
   @override
-  String get transcodeRefFramesNotSupported => 'Fremu za rejea za video zimezidi vikomo vya kichezaji.';
+  String get transcodeRefFramesNotSupported =>
+      'Fremu za rejea za video zimezidi vikomo vya kichezaji.';
 
   @override
-  String get transcodeAnamorphicVideoNotSupported => 'Video ya anamorphic haiauniwi.';
+  String get transcodeAnamorphicVideoNotSupported =>
+      'Video ya anamorphic haiauniwi.';
 
   @override
-  String get transcodeInterlacedVideoNotSupported => 'Video iliyoingiliana haiauniwi.';
+  String get transcodeInterlacedVideoNotSupported =>
+      'Video iliyoingiliana haiauniwi.';
 
   @override
-  String get transcodeSecondaryAudioNotSupported => 'Mkondo wa pili wa sauti unahitaji ugeuzaji umbizo.';
+  String get transcodeSecondaryAudioNotSupported =>
+      'Mkondo wa pili wa sauti unahitaji ugeuzaji umbizo.';
 
   @override
-  String get transcodeDirectPlayError => 'Uchezaji wa moja kwa moja hautumiki kwa umbizo hili la maudhui.';
+  String get transcodeDirectPlayError =>
+      'Uchezaji wa moja kwa moja hautumiki kwa umbizo hili la maudhui.';
 
   @override
   String get sortServerOrder => 'Mpangilio wa Seva';
@@ -15372,7 +16430,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get impellerRendering => 'Injini ya uonyeshaji (Impeller)';
 
   @override
-  String get impellerRenderingSubtitle => 'Impeller ni kionyeshi cha kisasa cha GPU cha Flutter kwa uhuishaji laini na mkwaruzo mdogo. Kwenye baadhi ya visanduku vya TV na GPU za zamani inaweza kusababisha hitilafu au video nyeusi; izime ikiwa unaona hayo. Kiotomatiki huchagua chaguo-msingi bora kwa kifaa chako. Anzisha upya BooPlayer ili kutumia.';
+  String get impellerRenderingSubtitle =>
+      'Impeller ni kionyeshi cha kisasa cha GPU cha Flutter kwa uhuishaji laini na mkwaruzo mdogo. Kwenye baadhi ya visanduku vya TV na GPU za zamani inaweza kusababisha hitilafu au video nyeusi; izime ikiwa unaona hayo. Kiotomatiki huchagua chaguo-msingi bora kwa kifaa chako. Anzisha upya BooPlayer ili kutumia.';
 
   @override
   String get impellerAuto => 'Kiotomatiki';
@@ -15387,7 +16446,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get impellerRestartTitle => 'Kuanzisha upya kunahitajika';
 
   @override
-  String get impellerRestartMessage => 'BooPlayer inahitaji kuanzishwa upya ili kubadilisha injini ya uonyeshaji. Funga programu sasa, kisha uifungue tena ili kutumia.';
+  String get impellerRestartMessage =>
+      'BooPlayer inahitaji kuanzishwa upya ili kubadilisha injini ya uonyeshaji. Funga programu sasa, kisha uifungue tena ili kutumia.';
 
   @override
   String get impellerCloseNow => 'Funga programu sasa';
@@ -15399,7 +16459,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get adminRefreshAllLibraries => 'Onyesha Upya Maktaba Zote';
 
   @override
-  String get adminRepoSortDateOldest => 'Tarehe ya Kuongezwa (Za Zamani Kwanza)';
+  String get adminRepoSortDateOldest =>
+      'Tarehe ya Kuongezwa (Za Zamani Kwanza)';
 
   @override
   String get adminRepoSortDateNewest => 'Tarehe ya Kuongezwa (Mpya Kwanza)';
@@ -15416,7 +16477,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get adminLibChapterImageResolutionMatchSource => 'Linganisha na chanzo';
+  String get adminLibChapterImageResolutionMatchSource =>
+      'Linganisha na chanzo';
 
   @override
   String get imdbTop250Movies => 'Filamu 250 Bora za IMDb';
@@ -15431,7 +16493,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get imdbMostPopularTvShows => 'Vipindi Maarufu Zaidi vya TV vya IMDb';
 
   @override
-  String get imdbLowestRatedMovies => 'Filamu Zenye Ukadiriaji wa Chini Zaidi za IMDb';
+  String get imdbLowestRatedMovies =>
+      'Filamu Zenye Ukadiriaji wa Chini Zaidi za IMDb';
 
   @override
   String get imdbTopEnglishMovies => 'Filamu Bora za Kiingereza za IMDb';
@@ -15500,7 +16563,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get audioPlaylistsSection => 'Orodha za Kucheza za Sauti';
 
   @override
-  String get audiobookPlaylistsSection => 'Orodha za Kucheza za Vitabu vya Sauti';
+  String get audiobookPlaylistsSection =>
+      'Orodha za Kucheza za Vitabu vya Sauti';
 
   @override
   String get bookPlaylistsSection => 'Orodha za Kucheza za Vitabu';
@@ -15518,7 +16582,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get playbackTimeDisplay => 'Muda wa Upau wa Maendeleo';
 
   @override
-  String get settingsPlaybackTimeDisplayDescription => 'Chagua alama za muda zinazoonekana kuzunguka upau wa maendeleo ya uchezaji.';
+  String get settingsPlaybackTimeDisplayDescription =>
+      'Chagua alama za muda zinazoonekana kuzunguka upau wa maendeleo ya uchezaji.';
 
   @override
   String get playbackTimeTotal => 'Jumla ya muda';
@@ -15539,7 +16604,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get playbackTimeMusicSection => 'Kicheza Muziki';
 
   @override
-  String get playbackTimeSlotDescription => 'Chagua kinachoonyeshwa hapa, au ukifiche.';
+  String get playbackTimeSlotDescription =>
+      'Chagua kinachoonyeshwa hapa, au ukifiche.';
 
   @override
   String get playbackTimeAboveBarLeft => 'Juu ya upau, kushoto';
@@ -15560,7 +16626,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get playbackTimeBelowBarRight => 'Chini ya upau, kulia';
 
   @override
-  String get settingsMusicPlaybackTimeDescription => 'Chagua kinachoonyeshwa upande wa kulia wa upau wa maendeleo ya muziki.';
+  String get settingsMusicPlaybackTimeDescription =>
+      'Chagua kinachoonyeshwa upande wa kulia wa upau wa maendeleo ya muziki.';
 
   @override
   String get groupByTitle => 'Panga Makundi kwa';
@@ -15741,7 +16808,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get subtitleHdrSeparate => 'Mtindo Tofauti wa HDR';
 
   @override
-  String get subtitleHdrSeparateSubtitle => 'Rangi nyeupe hung\'aa zaidi katika HDR kuliko katika SDR, kwa hivyo mtindo hafifu zaidi hapa huepuka mwangaza mkali';
+  String get subtitleHdrSeparateSubtitle =>
+      'Rangi nyeupe hung\'aa zaidi katika HDR kuliko katika SDR, kwa hivyo mtindo hafifu zaidi hapa huepuka mwangaza mkali';
 
   @override
   String get subtitleBold => 'Maandishi Mazito';
@@ -15753,7 +16821,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get subtitleFont => 'Fonti';
 
   @override
-  String get subtitleFontDescription => 'Fonti hupakuliwa kutoka Google Fonts mara ya kwanza unapozichagua';
+  String get subtitleFontDescription =>
+      'Fonti hupakuliwa kutoka Google Fonts mara ya kwanza unapozichagua';
 
   @override
   String subtitleFontDownloadFailed(String font) {
@@ -15776,94 +16845,112 @@ class AppLocalizationsSw extends AppLocalizations {
   String get scrollSensitivity => 'Unyeti wa Kusogeza';
 
   @override
-  String get scrollSensitivitySubtitle => 'Umbali unaosogezwa kwa hatua moja ya gurudumu la kipanya';
+  String get scrollSensitivitySubtitle =>
+      'Umbali unaosogezwa kwa hatua moja ya gurudumu la kipanya';
 
   @override
-  String get mediaDetailsAndSpoilers => 'Maelezo ya Media na Ufichuzi wa Hadithi';
+  String get mediaDetailsAndSpoilers =>
+      'Maelezo ya Media na Ufichuzi wa Hadithi';
 
   @override
   String get openTrailersExternally => 'Fungua Vionjo katika Programu ya Nje';
 
   @override
-  String get openTrailersExternallySubtitle => 'Vionjo hufunguka katika programu ya YouTube au kivinjari badala ya kichezaji cha ndani';
+  String get openTrailersExternallySubtitle =>
+      'Vionjo hufunguka katika programu ya YouTube au kivinjari badala ya kichezaji cha ndani';
 
   @override
   String get hideDetailsMediaDescription => 'Ficha Maelezo ya Maudhui';
 
   @override
-  String get hideDetailsMediaDescriptionSubtitle => 'Ficha maelezo ya filamu au kipindi.';
+  String get hideDetailsMediaDescriptionSubtitle =>
+      'Ficha maelezo ya filamu au kipindi.';
 
   @override
-  String get toggleMediaDescriptionVisibility => 'Badili Mwonekano wa Maelezo ya Maudhui';
+  String get toggleMediaDescriptionVisibility =>
+      'Badili Mwonekano wa Maelezo ya Maudhui';
 
   @override
-  String get toggleMediaDescriptionVisibilityDescription => 'Ficha maelezo ya maudhui kwenye kurasa mbalimbali za maelezo.';
+  String get toggleMediaDescriptionVisibilityDescription =>
+      'Ficha maelezo ya maudhui kwenye kurasa mbalimbali za maelezo.';
 
   @override
-  String get mediaDescriptionVisibilityTitle => 'Mwonekano wa Maelezo ya Maudhui';
+  String get mediaDescriptionVisibilityTitle =>
+      'Mwonekano wa Maelezo ya Maudhui';
 
   @override
   String get hideMediaDescriptionMovie => 'Kurasa za Filamu';
 
   @override
-  String get hideMediaDescriptionMovieSubtitle => 'Ficha maelezo kwenye kurasa za kina za filamu';
+  String get hideMediaDescriptionMovieSubtitle =>
+      'Ficha maelezo kwenye kurasa za kina za filamu';
 
   @override
   String get hideMediaDescriptionShow => 'Kurasa za Mifululizo';
 
   @override
-  String get hideMediaDescriptionShowSubtitle => 'Ficha maelezo kwenye kurasa za kina za mifululizo ya TV';
+  String get hideMediaDescriptionShowSubtitle =>
+      'Ficha maelezo kwenye kurasa za kina za mifululizo ya TV';
 
   @override
   String get hideMediaDescriptionSeason => 'Kurasa za Misimu';
 
   @override
-  String get hideMediaDescriptionSeasonSubtitle => 'Ficha maelezo kwenye kurasa za kina za misimu';
+  String get hideMediaDescriptionSeasonSubtitle =>
+      'Ficha maelezo kwenye kurasa za kina za misimu';
 
   @override
   String get hideMediaDescriptionEpisode => 'Kurasa za Vipindi';
 
   @override
-  String get hideMediaDescriptionEpisodeSubtitle => 'Ficha maelezo kwenye kurasa za kina za vipindi, orodha za vipindi vya msimu na droo ya kichezaji';
+  String get hideMediaDescriptionEpisodeSubtitle =>
+      'Ficha maelezo kwenye kurasa za kina za vipindi, orodha za vipindi vya msimu na droo ya kichezaji';
 
   @override
   String get hideMediaDescriptionBoxSet => 'Kurasa za Mikusanyiko';
 
   @override
-  String get hideMediaDescriptionBoxSetSubtitle => 'Ficha maelezo kwenye kurasa za mikusanyiko na seti kamili';
+  String get hideMediaDescriptionBoxSetSubtitle =>
+      'Ficha maelezo kwenye kurasa za mikusanyiko na seti kamili';
 
   @override
   String get detailUseSeriesThumbnails => 'Tumia Picha Ndogo za Mfululizo';
 
   @override
-  String get detailUseSeriesThumbnailsSubtitle => 'Badilisha picha ndogo zote kwenye ukurasa wa maelezo wa Classic kwa picha ndogo ya mfululizo';
+  String get detailUseSeriesThumbnailsSubtitle =>
+      'Badilisha picha ndogo zote kwenye ukurasa wa maelezo wa Classic kwa picha ndogo ya mfululizo';
 
   @override
   String get minimalistEpisodeDetails => 'Maelezo ya Vipindi vya Mtindo Sahili';
 
   @override
-  String get minimalistEpisodeDetailsSubtitle => 'Onyesha maelezo, muda na maendeleo ya kila kipindi kwenye kadi za vipindi za mtindo Sahili.';
+  String get minimalistEpisodeDetailsSubtitle =>
+      'Onyesha maelezo, muda na maendeleo ya kila kipindi kwenye kadi za vipindi za mtindo Sahili.';
 
   @override
   String get hideHomeMediaDescription => 'Ficha Maelezo ya Maudhui';
 
   @override
-  String get hideHomeMediaDescriptionSubtitle => 'Ficha maelezo ya filamu au kipindi.';
+  String get hideHomeMediaDescriptionSubtitle =>
+      'Ficha maelezo ya filamu au kipindi.';
 
   @override
   String get hideHomeWatchProgress => 'Ficha Maendeleo ya Kutazama';
 
   @override
-  String get hideHomeWatchProgressSubtitle => 'Ficha upau wa maendeleo kwenye mabango ambayo umeanza kuyatazama.';
+  String get hideHomeWatchProgressSubtitle =>
+      'Ficha upau wa maendeleo kwenye mabango ambayo umeanza kuyatazama.';
 
   @override
   String get hideHomeUnwatchedCount => 'Ficha Idadi ya Visivyotazamwa';
 
   @override
-  String get hideHomeUnwatchedCountSubtitle => 'Ficha beji inayoonyesha idadi ya vipindi vilivyosalia kutazamwa.';
+  String get hideHomeUnwatchedCountSubtitle =>
+      'Ficha beji inayoonyesha idadi ya vipindi vilivyosalia kutazamwa.';
 
   @override
-  String get continueWatchingAndNextUpHeader => 'Endelea Kutazama na Inayofuata';
+  String get continueWatchingAndNextUpHeader =>
+      'Endelea Kutazama na Inayofuata';
 
   @override
   String get setupSkip => 'Ruka usanidi';
@@ -15872,13 +16959,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get setupNavbarQuestion => 'Urambazaji uwe wapi?';
 
   @override
-  String get setupMediaBarQuestion => 'Sehemu ya juu ya skrini yako ya Mwanzo inapaswa kuonekanaje?';
+  String get setupMediaBarQuestion =>
+      'Sehemu ya juu ya skrini yako ya Mwanzo inapaswa kuonekanaje?';
 
   @override
   String get setupHomeRowsQuestion => 'Safu zako zinapaswa kuonekanaje?';
 
   @override
-  String get setupDetailQuestion => 'Filamu au mfululizo unapaswa kuonekanaje unapoufungua?';
+  String get setupDetailQuestion =>
+      'Filamu au mfululizo unapaswa kuonekanaje unapoufungua?';
 
   @override
   String get setupTourQuestion => 'Uko tayari. Hapa kuna vingine vilivyomo.';
@@ -15896,67 +16985,79 @@ class AppLocalizationsSw extends AppLocalizations {
   String get setupStyleModern => 'Kisasa';
 
   @override
-  String get setupRowsClassicHint => 'Finyu. Safu zaidi kwenye skrini kwa wakati mmoja.';
+  String get setupRowsClassicHint =>
+      'Finyu. Safu zaidi kwenye skrini kwa wakati mmoja.';
 
   @override
   String get setupRowsModernHint => 'Kadi kubwa zaidi zenye majina chini yake.';
 
   @override
-  String get setupRowsCarouselHint => 'Mabango yenye paneli kubwa ya maelezo chini yake.';
+  String get setupRowsCarouselHint =>
+      'Mabango yenye paneli kubwa ya maelezo chini yake.';
 
   @override
-  String get setupDetailClassicHint => 'Kila kitu kimepangwa katikati katika safu moja.';
+  String get setupDetailClassicHint =>
+      'Kila kitu kimepangwa katikati katika safu moja.';
 
   @override
-  String get setupDetailModernHint => 'Ya kisinema, yenye vichupo vya waigizaji na maudhui ya ziada.';
+  String get setupDetailModernHint =>
+      'Ya kisinema, yenye vichupo vya waigizaji na maudhui ya ziada.';
 
   @override
   String get setupStyleSpotlight => 'Mwangaza';
 
   @override
-  String get setupDetailSpotlightHint => 'Picha kuu mbele, na kadi ibukizi za waigizaji na maudhui ya ziada.';
+  String get setupDetailSpotlightHint =>
+      'Picha kuu mbele, na kadi ibukizi za waigizaji na maudhui ya ziada.';
 
   @override
   String get setupStyleNouveau => 'Nouveau';
 
   @override
-  String get setupDetailNouveauHint => 'Skrini nzima, sehemu zikiwa zimepangwa moja chini ya nyingine badala ya vichupo.';
+  String get setupDetailNouveauHint =>
+      'Skrini nzima, sehemu zikiwa zimepangwa moja chini ya nyingine badala ya vichupo.';
 
   @override
   String get setupStyleMinimalist => 'Sahili';
 
   @override
-  String get setupDetailMinimalistHint => 'Picha, kitufe kimoja cha kucheza na vipindi.';
+  String get setupDetailMinimalistHint =>
+      'Picha, kitufe kimoja cha kucheza na vipindi.';
 
   @override
   String get setupStyleStage => 'Jukwaa';
 
   @override
-  String get setupDetailStageHint => 'Bango mbele, kitufe cha kucheza chini yake na maelezo pembeni yake.';
+  String get setupDetailStageHint =>
+      'Bango mbele, kitufe cha kucheza chini yake na maelezo pembeni yake.';
 
   @override
   String get setupStylePremiere => 'Onyesho la kwanza';
 
   @override
-  String get setupDetailPremiereHint => 'Kichwa katikati juu ya mandharinyuma ya skrini nzima, na vingine vyote chini ya ukurasa.';
+  String get setupDetailPremiereHint =>
+      'Kichwa katikati juu ya mandharinyuma ya skrini nzima, na vingine vyote chini ya ukurasa.';
 
   @override
   String get setupStyleQuickLook => 'Mwonekano wa Haraka';
 
   @override
-  String get setupDetailQuickLookHint => 'Paneli inayofunguka juu ya skrini uliyokuwapo, ikiwa na kitufe cha kucheza na maelezo ya msingi, na ukurasa kamili unapatikana kwa bonyezo moja tu.';
+  String get setupDetailQuickLookHint =>
+      'Paneli inayofunguka juu ya skrini uliyokuwapo, ikiwa na kitufe cha kucheza na maelezo ya msingi, na ukurasa kamili unapatikana kwa bonyezo moja tu.';
 
   @override
   String get setupStyleFrost => 'Barafu';
 
   @override
-  String get setupDetailFrostHint => 'Kichwa ndani ya dirisha la kioo juu ya picha yake iliyofifishwa, na vichupo chini ya vitufe.';
+  String get setupDetailFrostHint =>
+      'Kichwa ndani ya dirisha la kioo juu ya picha yake iliyofifishwa, na vichupo chini ya vitufe.';
 
   @override
   String get setupStyleMarquee => 'Marquee';
 
   @override
-  String get setupDetailMarqueeHint => 'Vichupo vyenye taa juu ya jina, tiketi ya kucheza, na kila sehemu ya ukurasa ndani ya kichupo chake.';
+  String get setupDetailMarqueeHint =>
+      'Vichupo vyenye taa juu ya jina, tiketi ya kucheza, na kila sehemu ya ukurasa ndani ya kichupo chake.';
 
   @override
   String get marqueeNowShowing => 'Inaonyeshwa sasa';
@@ -15978,7 +17079,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get marqueeDirectPlayYes => 'Uchezaji wa Moja kwa Moja kwenye kifaa hiki';
+  String get marqueeDirectPlayYes =>
+      'Uchezaji wa Moja kwa Moja kwenye kifaa hiki';
 
   @override
   String get marqueeEpisodeDetails => 'Maelezo ya kipindi';
@@ -16069,22 +17171,27 @@ class AppLocalizationsSw extends AppLocalizations {
   String get setupTopNavbarStyleQuestion => 'Upau wa juu unapaswa kuonekanaje?';
 
   @override
-  String get setupSidebarStyleQuestion => 'Upau wa pembeni unapaswa kuonekanaje?';
+  String get setupSidebarStyleQuestion =>
+      'Upau wa pembeni unapaswa kuonekanaje?';
 
   @override
-  String get setupNavbarStyleDockHint => 'Upau wa mviringo unaoelea wenye lebo chini ya kila kichupo.';
+  String get setupNavbarStyleDockHint =>
+      'Upau wa mviringo unaoelea wenye lebo chini ya kila kichupo.';
 
   @override
-  String get setupNavbarStyleSplitHint => 'Tafuta inapata kitufe chake, na upau hupungua unaposogeza.';
+  String get setupNavbarStyleSplitHint =>
+      'Tafuta inapata kitufe chake, na upau hupungua unaposogeza.';
 
   @override
-  String get setupNavbarStyleStripHint => 'Upau wenye upana kamili kando ya ukingo wa chini.';
+  String get setupNavbarStyleStripHint =>
+      'Upau wenye upana kamili kando ya ukingo wa chini.';
 
   @override
   String get setupPickALook => 'Chagua mwonekano';
 
   @override
-  String get setupTourMoreHeader => 'Mengi zaidi yanakusubiri kwenye Mipangilio';
+  String get setupTourMoreHeader =>
+      'Mengi zaidi yanakusubiri kwenye Mipangilio';
 
   @override
   String get setupTourBulletRequests => 'Maombi ya Seerr';
@@ -16110,46 +17217,57 @@ class AppLocalizationsSw extends AppLocalizations {
   String get setupMoonbaseTitle => 'Ongeza Moonbase kwenye seva yako';
 
   @override
-  String get setupMoonbaseHint => 'Programu-jalizi ya bure ya seva inayofungua vipengele zaidi vya BooPlayer';
+  String get setupMoonbaseHint =>
+      'Programu-jalizi ya bure ya seva inayofungua vipengele zaidi vya BooPlayer';
 
   @override
-  String get setupMoonbaseIntro => 'Moonbase ni bure na inafanya kazi kwenye seva yako. Kupitia hiyo, BooPlayer inapata:';
+  String get setupMoonbaseIntro =>
+      'Moonbase ni bure na inafanya kazi kwenye seva yako. Kupitia hiyo, BooPlayer inapata:';
 
   @override
-  String get setupMoonbaseAskAdmin => 'Msimamizi wa seva pekee ndiye anayeweza kuisakinisha. Mtumie kiungo hiki.';
+  String get setupMoonbaseAskAdmin =>
+      'Msimamizi wa seva pekee ndiye anayeweza kuisakinisha. Mtumie kiungo hiki.';
 
   @override
-  String get setupMoonbaseManualSteps => 'Inahitaji hatua chache kwenye seva yako ili kusakinisha. Zote ziko kwenye kiungo hiki.';
+  String get setupMoonbaseManualSteps =>
+      'Inahitaji hatua chache kwenye seva yako ili kusakinisha. Zote ziko kwenye kiungo hiki.';
 
   @override
   String get setupMoonbaseInstalling => 'Inasakinisha Moonbase...';
 
   @override
-  String get setupMoonbaseInstalled => 'Moonbase imesakinishwa. Itawashwa seva itakapoanzishwa upya, hatua itakayosimamisha chochote kinachocheza sasa.';
+  String get setupMoonbaseInstalled =>
+      'Moonbase imesakinishwa. Itawashwa seva itakapoanzishwa upya, hatua itakayosimamisha chochote kinachocheza sasa.';
 
   @override
-  String get setupMoonbaseRestarting => 'Seva inawashwa upya. Moonbase itawashwa ikirudi.';
+  String get setupMoonbaseRestarting =>
+      'Seva inawashwa upya. Moonbase itawashwa ikirudi.';
 
   @override
-  String get moonbaseFeatureSync => 'Mipangilio iliyosawazishwa kwenye vifaa vyako';
+  String get moonbaseFeatureSync =>
+      'Mipangilio iliyosawazishwa kwenye vifaa vyako';
 
   @override
   String get moonbaseFeatureRatings => 'Ukadiriaji wa ziada na maoni ya TMDB';
 
   @override
-  String get moonbaseFeatureRows => 'Safu maalum kutoka kwenye orodha zako unazozipenda';
+  String get moonbaseFeatureRows =>
+      'Safu maalum kutoka kwenye orodha zako unazozipenda';
 
   @override
-  String get moonbaseFeatureGames => 'Michezo ya zamani yenye hifadhi zilizosawazishwa';
+  String get moonbaseFeatureGames =>
+      'Michezo ya zamani yenye hifadhi zilizosawazishwa';
 
   @override
   String get moonbaseFeatureCalendar => 'Kalenda ya yanayokuja';
 
   @override
-  String get moonbaseFeatureCollections => 'Mpangilio wako mwenyewe kwa kila mkusanyiko';
+  String get moonbaseFeatureCollections =>
+      'Mpangilio wako mwenyewe kwa kila mkusanyiko';
 
   @override
-  String get moonbaseFeatureMessages => 'Ujumbe kutoka kwa msimamizi wa seva yako';
+  String get moonbaseFeatureMessages =>
+      'Ujumbe kutoka kwa msimamizi wa seva yako';
 
   @override
   String setupMoonbaseInstallFailed(String error) {
@@ -16157,37 +17275,47 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get setupTvHint => 'Juu na chini kutazama awali · OK kuchagua · Rudi mara mbili kuruka';
+  String get setupTvHint =>
+      'Juu na chini kutazama awali · OK kuchagua · Rudi mara mbili kuruka';
 
   @override
   String get setupNavbarTopHint => 'Vichupo juu ya skrini.';
 
   @override
-  String get setupNavbarLeftHint => 'Ukanda mwembamba wa aikoni upande wa kushoto.';
+  String get setupNavbarLeftHint =>
+      'Ukanda mwembamba wa aikoni upande wa kushoto.';
 
   @override
-  String get setupNavbarBottomHint => 'Vichupo kando ya ukingo wa chini, vinavyofikiwa kwa urahisi na kidole gumba chako.';
+  String get setupNavbarBottomHint =>
+      'Vichupo kando ya ukingo wa chini, vinavyofikiwa kwa urahisi na kidole gumba chako.';
 
   @override
-  String get setupMediaBarMoonfinHint => 'Picha kubwa yenye jina, maelezo na muhtasari juu yake.';
+  String get setupMediaBarMoonfinHint =>
+      'Picha kubwa yenye jina, maelezo na muhtasari juu yake.';
 
   @override
-  String get setupMediaBarMakdHint => 'Picha kubwa ikiongozwa na nembo kubwa ya jina.';
+  String get setupMediaBarMakdHint =>
+      'Picha kubwa ikiongozwa na nembo kubwa ya jina.';
 
   @override
-  String get setupMediaBarBookshelfHint => 'Maudhui yakiwa yamepangwa kama migongo ya vitabu, na yaliyoangaziwa yakitazama mbele.';
+  String get setupMediaBarBookshelfHint =>
+      'Maudhui yakiwa yamepangwa kama migongo ya vitabu, na yaliyoangaziwa yakitazama mbele.';
 
   @override
-  String get setupMediaBarGalleryHint => 'Maudhui yaliyoangaziwa yamefunguliwa, na machache yanayofuata yakiwa yamepangwa pembeni yake.';
+  String get setupMediaBarGalleryHint =>
+      'Maudhui yaliyoangaziwa yamefunguliwa, na machache yanayofuata yakiwa yamepangwa pembeni yake.';
 
   @override
-  String get setupMediaBarBannerHint => 'Bango pana fupi zaidi juu ya safu zako, ili safu zaidi zitoshee kwenye skrini.';
+  String get setupMediaBarBannerHint =>
+      'Bango pana fupi zaidi juu ya safu zako, ili safu zaidi zitoshee kwenye skrini.';
 
   @override
-  String get setupMediaBarAyaHint => 'Picha kwanza katika paneli yenye fremu, huku safu zako zikiwa chini yake moja kwa moja.';
+  String get setupMediaBarAyaHint =>
+      'Picha kwanza katika paneli yenye fremu, huku safu zako zikiwa chini yake moja kwa moja.';
 
   @override
-  String get setupMediaBarOffHint => 'Hakuna sehemu iliyoangaziwa. Mwanzo hufunguka moja kwa moja kwenye safu zako.';
+  String get setupMediaBarOffHint =>
+      'Hakuna sehemu iliyoangaziwa. Mwanzo hufunguka moja kwa moja kwenye safu zako.';
 
   @override
   String get runSetupAgain => 'Endesha usanidi tena';
@@ -16196,7 +17324,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get serverMessages => 'Ujumbe';
 
   @override
-  String get serverMessagesEmpty => 'Bado hakuna ujumbe kutoka kwenye seva yako';
+  String get serverMessagesEmpty =>
+      'Bado hakuna ujumbe kutoka kwenye seva yako';
 
   @override
   String get serverMessagesMarkAllRead => 'Weka ujumbe wote kama umesomwa';
@@ -16205,19 +17334,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String get serverMessagesShowButton => 'Onyesha Kitufe cha Ujumbe';
 
   @override
-  String get serverMessagesShowButtonSubtitle => 'Huongeza kitufe kwenye menyu kwa ajili ya ujumbe uliotumwa na msimamizi wa seva yako';
+  String get serverMessagesShowButtonSubtitle =>
+      'Huongeza kitufe kwenye menyu kwa ajili ya ujumbe uliotumwa na msimamizi wa seva yako';
 
   @override
   String get showBookDiscoverTab => 'Onyesha Ugunduzi wa Maktaba ya Vitabu';
 
   @override
-  String get showBookDiscoverTabDescription => 'Vinjari maudhui kutoka Open Library na LibriVox katika maktaba zako za vitabu na vitabu vya kusikiliza';
+  String get showBookDiscoverTabDescription =>
+      'Vinjari maudhui kutoka Open Library na LibriVox katika maktaba zako za vitabu na vitabu vya kusikiliza';
 
   @override
   String get bookFoldersAsSeries => 'Chukulia folda za vitabu kama mifululizo';
 
   @override
-  String get bookFoldersAsSeriesDescription => 'Chukulia folda zenye vitabu kama mifululizo badala ya kutegemea metadata ya kila kitabu';
+  String get bookFoldersAsSeriesDescription =>
+      'Chukulia folda zenye vitabu kama mifululizo badala ya kutegemea metadata ya kila kitabu';
 
   @override
   String get autoDownloadNewEpisodes => 'Pakua vipindi vipya kiotomatiki';
@@ -16230,7 +17362,8 @@ class AppLocalizationsSw extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Hupakua vipindi vipya, hadi $count ambavyo havijatazamwa kwa wakati mmoja',
+      other:
+          'Hupakua vipindi vipya, hadi $count ambavyo havijatazamwa kwa wakati mmoja',
       one: 'Hupakua vipindi vipya, hadi 1 ambacho hakijatazamwa kwa wakati mmoja',
       zero: 'Hupakua kila kipindi kipya',
     );
@@ -16243,13 +17376,16 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadTranscodedForegroundNote => 'Viwango vya ubora vilivyogeuzwa umbizo hupakuliwa tu wakati BooPlayer imefunguliwa. Ubora halisi hupakuliwa pia chinichini.';
+  String get autoDownloadTranscodedForegroundNote =>
+      'Viwango vya ubora vilivyogeuzwa umbizo hupakuliwa tu wakati BooPlayer imefunguliwa. Ubora halisi hupakuliwa pia chinichini.';
 
   @override
-  String get autoDownloadTranscodedRunningNote => 'Vipakuliwa vilivyogeuzwa umbizo haviwezi kuendelea baada ya kukatizwa na huanza upya tangu mwanzo. Ubora halisi unaweza kuendelea.';
+  String get autoDownloadTranscodedRunningNote =>
+      'Vipakuliwa vilivyogeuzwa umbizo haviwezi kuendelea baada ya kukatizwa na huanza upya tangu mwanzo. Ubora halisi unaweza kuendelea.';
 
   @override
-  String get autoDownloadForegroundOnly => 'Hupakuliwa tu wakati BooPlayer imefunguliwa';
+  String get autoDownloadForegroundOnly =>
+      'Hupakuliwa tu wakati BooPlayer imefunguliwa';
 
   @override
   String get autoDownloadQualityTitle => 'Ubora wa upakuaji wa kiotomatiki';
@@ -16271,7 +17407,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get smartDownloadsEnable => 'Pakua Vipindi Vinavyofuata';
 
   @override
-  String get smartDownloadsEnableDescription => 'Ukimaliza kipindi kwenye kifaa chochote, BooPlayer hupakua vipindi vinavyofuata. Vipindi inavyopakua hufutwa vikishatazamwa.';
+  String get smartDownloadsEnableDescription =>
+      'Ukimaliza kipindi kwenye kifaa chochote, BooPlayer hupakua vipindi vinavyofuata. Vipindi inavyopakua hufutwa vikishatazamwa.';
 
   @override
   String get smartDownloadsKeepReady => 'Vipindi vya Kubaki Vimepakuliwa';
@@ -16288,7 +17425,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get smartDownloadsKeepReadyLowered => 'Vipindi ambavyo tayari vimepakuliwa vinabaki kwenye kifaa chako. Idadi mpya itatumika kwa upakuaji ujao.';
+  String get smartDownloadsKeepReadyLowered =>
+      'Vipindi ambavyo tayari vimepakuliwa vinabaki kwenye kifaa chako. Idadi mpya itatumika kwa upakuaji ujao.';
 
   @override
   String get autoDownloadSection => 'Upakuaji wa kiotomatiki';
@@ -16297,10 +17435,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get autoDownloadEnable => 'Washa Upakuaji wa Kiotomatiki';
 
   @override
-  String get autoDownloadEnableSubtitle => 'Hupakua vipindi vipya vya mifululizo unayoifuatilia. Bado unaweza kupakua vipindi vilivyopo mwenyewe.';
+  String get autoDownloadEnableSubtitle =>
+      'Hupakua vipindi vipya vya mifululizo unayoifuatilia. Bado unaweza kupakua vipindi vilivyopo mwenyewe.';
 
   @override
-  String get autoDownloadKeepUnwatched => 'Hifadhi Vipindi Ambavyo Havijatazamwa';
+  String get autoDownloadKeepUnwatched =>
+      'Hifadhi Vipindi Ambavyo Havijatazamwa';
 
   @override
   String get autoDownloadKeepAll => 'Wote';
@@ -16309,13 +17449,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get autoDownloadDelete => 'Futa Vipindi Vilivyopakuliwa';
 
   @override
-  String get autoDownloadDeleteFollowedSubtitle => 'Wakati wa kuondoa vipindi vilivyopakuliwa vya mifululizo unayoifuatilia, baada ya kuvitazama';
+  String get autoDownloadDeleteFollowedSubtitle =>
+      'Wakati wa kuondoa vipindi vilivyopakuliwa vya mifululizo unayoifuatilia, baada ya kuvitazama';
 
   @override
   String get removeWatchedDownloads => 'Ondoa Vipakuliwa Vilivyotazamwa';
 
   @override
-  String get removeWatchedDownloadsSubtitle => 'Wakati wa kuondoa vipindi na filamu ulivyopakua mwenyewe. Ni vile tu utakavyotazama baada ya kuwasha kipengele hiki ndivyo vitakavyoondolewa';
+  String get removeWatchedDownloadsSubtitle =>
+      'Wakati wa kuondoa vipindi na filamu ulivyopakua mwenyewe. Ni vile tu utakavyotazama baada ya kuwasha kipengele hiki ndivyo vitakavyoondolewa';
 
   @override
   String get removeWatchedAsk => 'Niulize';
@@ -16353,13 +17495,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get autoDownloadBackgroundRefresh => 'Kagua Chinichini';
 
   @override
-  String get autoDownloadBackgroundRefreshSubtitle => 'Ruhusu mfumo ukague vipindi vipya mara kwa mara wakati BooPlayer imefungwa';
+  String get autoDownloadBackgroundRefreshSubtitle =>
+      'Ruhusu mfumo ukague vipindi vipya mara kwa mara wakati BooPlayer imefungwa';
 
   @override
-  String get autoDownloadBackgroundRefreshDenied => 'Kipengele cha Onyesha Upya Programu Chinichini kimezimwa kwa BooPlayer. Kiwashe katika Mipangilio ya iOS.';
+  String get autoDownloadBackgroundRefreshDenied =>
+      'Kipengele cha Onyesha Upya Programu Chinichini kimezimwa kwa BooPlayer. Kiwashe katika Mipangilio ya iOS.';
 
   @override
-  String get autoDownloadBackgroundRestrictedAndroid => 'Matumizi ya chinichini yamewekewa vikwazo kwa BooPlayer katika Mipangilio ya Android.';
+  String get autoDownloadBackgroundRestrictedAndroid =>
+      'Matumizi ya chinichini yamewekewa vikwazo kwa BooPlayer katika Mipangilio ya Android.';
 
   @override
   String get autoDownloadCheckNow => 'Kagua Sasa';
@@ -16391,7 +17536,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get autoDownloadFollowedSeries => 'Mifululizo inayofuatiliwa';
 
   @override
-  String get autoDownloadNoSubscriptions => 'Fungua mfululizo kisha chagua \"Pakua vipindi vipya kiotomatiki\" kutoka kwenye menyu yake ya upakuaji';
+  String get autoDownloadNoSubscriptions =>
+      'Fungua mfululizo kisha chagua \"Pakua vipindi vipya kiotomatiki\" kutoka kwenye menyu yake ya upakuaji';
 
   @override
   String get autoDownloadRemove => 'Acha kufuatilia';
@@ -16416,7 +17562,11 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String downloadNotificationTransfer(String name, String progress, String timeRemaining) {
+  String downloadNotificationTransfer(
+    String name,
+    String progress,
+    String timeRemaining,
+  ) {
     return '$name — $progress · $timeRemaining';
   }
 
@@ -16478,7 +17628,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get serverMessagesNotificationReceived => 'Ujumbe umepokewa';
 
   @override
-  String get downloadStorageLimitReached => 'Kikomo cha hifadhi kimefikiwa. Achilia nafasi au ongeza kikomo.';
+  String get downloadStorageLimitReached =>
+      'Kikomo cha hifadhi kimefikiwa. Achilia nafasi au ongeza kikomo.';
 
   @override
   String downloadNotEnoughStorage(String needed, String free) {
@@ -16486,7 +17637,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadStorageFullTitle => 'Hifadhi haitoshi kwa vipindi vipya';
+  String get autoDownloadStorageFullTitle =>
+      'Hifadhi haitoshi kwa vipindi vipya';
 
   @override
   String autoDownloadStorageFullBody(int count, String name, String size) {
@@ -16503,19 +17655,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String get pageTransitions => 'Mipito ya Kurasa';
 
   @override
-  String get pageTransitionsSubtitle => 'Hurekebisha muda wa kufifia wakati wa kuhama kati ya kurasa';
+  String get pageTransitionsSubtitle =>
+      'Hurekebisha muda wa kufifia wakati wa kuhama kati ya kurasa';
 
   @override
   String get navigationSpeed => 'Kasi ya Urambazaji';
 
   @override
-  String get navigationSpeedSubtitle => 'Hurekebisha kasi ya kiashiria cha uteuzi kuhama kati ya vipengee na safu mlalo';
+  String get navigationSpeedSubtitle =>
+      'Hurekebisha kasi ya kiashiria cha uteuzi kuhama kati ya vipengee na safu mlalo';
 
   @override
   String get modernCardsTransitionSpeed => 'Kasi ya Mpito ya Kadi za Kisasa';
 
   @override
-  String get modernCardsTransitionSpeedSubtitle => 'Hurekebisha kasi ya uhuishaji wakati wa kupanua kadi za kisasa zilizoangaziwa';
+  String get modernCardsTransitionSpeedSubtitle =>
+      'Hurekebisha kasi ya uhuishaji wakati wa kupanua kadi za kisasa zilizoangaziwa';
 
   @override
   String get animationSpeedExtraSlow => 'Polepole Zaidi';
@@ -16545,10 +17700,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get pageTransitionFadeLong => 'Kufifia Kurefu';
 
   @override
-  String get siriRemoteSwipeSensitivity => 'Unyeti wa Kutelezesha Padi ya Kugusa';
+  String get siriRemoteSwipeSensitivity =>
+      'Unyeti wa Kutelezesha Padi ya Kugusa';
 
   @override
-  String get siriRemoteSwipeSensitivityDescription => 'Umbali ambao kiashiria cha uteuzi husogea kwa kila mtelezo kwenye padi ya kugusa ya Siri Remote';
+  String get siriRemoteSwipeSensitivityDescription =>
+      'Umbali ambao kiashiria cha uteuzi husogea kwa kila mtelezo kwenye padi ya kugusa ya Siri Remote';
 
   @override
   String get appleTvHomeScreen => 'Skrini ya mwanzo ya Apple TV';
@@ -16557,7 +17714,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get topShelf => 'Top Shelf';
 
   @override
-  String get topShelfDescription => 'Kinachoonyeshwa na skrini ya mwanzo ya Apple TV juu ya aikoni ya BooPlayer inapochaguliwa. Mpangilio huu hubaki kwenye kifaa hiki.';
+  String get topShelfDescription =>
+      'Kinachoonyeshwa na skrini ya mwanzo ya Apple TV juu ya aikoni ya BooPlayer inapochaguliwa. Mpangilio huu hubaki kwenye kifaa hiki.';
 
   @override
   String get topShelfLatestMedia => 'Maudhui ya hivi karibuni';
@@ -16566,10 +17724,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get topShelfAppBanner => 'Bango pana la BooPlayer';
 
   @override
-  String get keepVideoClearOfDynamicIsland => 'Weka Video Mbali na Dynamic Island';
+  String get keepVideoClearOfDynamicIsland =>
+      'Weka Video Mbali na Dynamic Island';
 
   @override
-  String get keepVideoClearOfDynamicIslandDescription => 'Kwenye mkao wa mlalo, eneo la kamera hufunika ukingo mmoja wa skrini. Mpangilio huu huisogeza picha mbali nalo, na huleta mabadiliko tu kwa video pana zinazofika hadi hapo.';
+  String get keepVideoClearOfDynamicIslandDescription =>
+      'Kwenye mkao wa mlalo, eneo la kamera hufunika ukingo mmoja wa skrini. Mpangilio huu huisogeza picha mbali nalo, na huleta mabadiliko tu kwa video pana zinazofika hadi hapo.';
 
   @override
   String get bottomNavbarStyle => 'Mtindo wa Upau wa Chini';
@@ -16587,7 +17747,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get bottomNavbarTabs => 'Vichupo vya Upau wa Chini';
 
   @override
-  String get bottomNavbarTabsDescription => 'Bandika hadi vichupo 3 kati ya Mwanzo na Wewe. Vingine vyote viko kwenye kitovu cha upau wa chini.';
+  String get bottomNavbarTabsDescription =>
+      'Bandika hadi vichupo 3 kati ya Mwanzo na Wewe. Vingine vyote viko kwenye kitovu cha upau wa chini.';
 
   @override
   String get bottomNavbarTabsAutomatic => 'Kiotomatiki';
@@ -16602,16 +17763,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get bottomNavbarTabsReset => 'Rejesha kwenye Kiotomatiki';
 
   @override
-  String get bottomNavbarTabsLimit => 'Unaweza kubandika hadi vichupo 3. Ondoa kimoja ili ubandike kingine.';
+  String get bottomNavbarTabsLimit =>
+      'Unaweza kubandika hadi vichupo 3. Ondoa kimoja ili ubandike kingine.';
 
   @override
   String get bottomNavbarTabTurnedOff => 'Kimezimwa chini ya Vitufe';
 
   @override
-  String get bottomNavbarSplitSearchNote => 'Katika mtindo wa Mgawanyo, Tafuta huwa na kitufe chake kila wakati.';
+  String get bottomNavbarSplitSearchNote =>
+      'Katika mtindo wa Mgawanyo, Tafuta huwa na kitufe chake kila wakati.';
 
   @override
-  String get bottomNavbarButtonsNote => 'Hivi huamua kitakachoonyeshwa kwenye kitovu cha upau wa chini na vichupo unavyoweza kubandika kwenye upau wa chini. Vichupo ambavyo tayari viko kwenye upau havijaorodheshwa hapa.';
+  String get bottomNavbarButtonsNote =>
+      'Hivi huamua kitakachoonyeshwa kwenye kitovu cha upau wa chini na vichupo unavyoweza kubandika kwenye upau wa chini. Vichupo ambavyo tayari viko kwenye upau havijaorodheshwa hapa.';
 
   @override
   String get navYou => 'Wewe';
@@ -16620,7 +17784,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get cinemaSkipPrerolls => 'Kitufe cha Kuruka cha Hali ya Sinema';
 
   @override
-  String get cinemaSkipPrerollsDescription => 'Onyesha kitufe cha Ruka wakati wa vionjo vya Hali ya Sinema, matangazo na video nyingine za awali.';
+  String get cinemaSkipPrerollsDescription =>
+      'Onyesha kitufe cha Ruka wakati wa vionjo vya Hali ya Sinema, matangazo na video nyingine za awali.';
 
   @override
   String get detailsPage => 'Ukurasa wa Maelezo';
@@ -16635,7 +17800,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsSync => 'Usawazishaji wa Mipangilio';
 
   @override
-  String get settingsSyncSubtitle => 'Usawazishaji wa programu-jalizi ya Moonbase na wasifu wa ubinafsishaji';
+  String get settingsSyncSubtitle =>
+      'Usawazishaji wa programu-jalizi ya Moonbase na wasifu wa ubinafsishaji';
 
   @override
   String get navigationBar => 'Upau wa Urambazaji';
@@ -16647,10 +17813,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get arrangeRows => 'Panga Safu Mlalo';
 
   @override
-  String get arrangeRowsSubtitle => 'Washa na uzime safu mlalo na uzisogeze kwa Kushoto na Kulia';
+  String get arrangeRowsSubtitle =>
+      'Washa na uzime safu mlalo na uzisogeze kwa Kushoto na Kulia';
 
   @override
-  String get homeRowsSubtitle => 'Washa au zima safu mlalo na ubadilishe mpangilio wake';
+  String get homeRowsSubtitle =>
+      'Washa au zima safu mlalo na ubadilishe mpangilio wake';
 
   @override
   String get rowOptions => 'Machaguo ya Safu';
@@ -16668,7 +17836,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get qualityAndDecoding => 'Ubora na Usimbuaji';
 
   @override
-  String get qualityAndDecodingSubtitle => 'Kasi ya biti, ubora wa picha, usimbuaji, HDR, na Dolby Vision';
+  String get qualityAndDecodingSubtitle =>
+      'Kasi ya biti, ubora wa picha, usimbuaji, HDR, na Dolby Vision';
 
   @override
   String get skippingAndAutoplay => 'Kuruka na Uchezaji Kiotomatiki';
@@ -16677,43 +17846,55 @@ class AppLocalizationsSw extends AppLocalizations {
   String get advancedPlayback => 'Uchezaji wa Kina';
 
   @override
-  String get advancedPlaybackSubtitle => 'Uelekezaji wa kichezaji, vichezaji vya nje, na mpv';
+  String get advancedPlaybackSubtitle =>
+      'Uelekezaji wa kichezaji, vichezaji vya nje, na mpv';
 
   @override
-  String get advancedPlaybackOpenInExternalPlayer => 'Fungua katika Kichezaji cha Nje';
+  String get advancedPlaybackOpenInExternalPlayer =>
+      'Fungua katika Kichezaji cha Nje';
 
   @override
-  String get advancedPlaybackTranscodeHigh => 'Geuza Umbizo la Mtiririko: Ubora wa Juu (1080p)';
+  String get advancedPlaybackTranscodeHigh =>
+      'Geuza Umbizo la Mtiririko: Ubora wa Juu (1080p)';
 
   @override
-  String get advancedPlaybackTranscodeMedium => 'Geuza Umbizo la Mtiririko: Ubora wa Wastani (720p)';
+  String get advancedPlaybackTranscodeMedium =>
+      'Geuza Umbizo la Mtiririko: Ubora wa Wastani (720p)';
 
   @override
-  String get advancedPlaybackTranscodeLow => 'Geuza Umbizo la Mtiririko: Ubora wa Chini (480p)';
+  String get advancedPlaybackTranscodeLow =>
+      'Geuza Umbizo la Mtiririko: Ubora wa Chini (480p)';
 
   @override
-  String get settingsAccountSubtitle => 'Kuingia, msimbo wa PIN, Hali ya Watoto, udhibiti wa wazazi, na usawazishaji wa mipangilio';
+  String get settingsAccountSubtitle =>
+      'Kuingia, msimbo wa PIN, Hali ya Watoto, udhibiti wa wazazi, na usawazishaji wa mipangilio';
 
   @override
   String get settingsGeneralSubtitle => 'Lugha, saa, uingizaji na utendaji';
 
   @override
-  String get settingsAppearanceSubtitle => 'Urambazaji, skrini ya Mwanzo, maktaba, ukurasa wa maelezo na mandhari';
+  String get settingsAppearanceSubtitle =>
+      'Urambazaji, skrini ya Mwanzo, maktaba, ukurasa wa maelezo na mandhari';
 
   @override
-  String get settingsHomeScreenSubtitle => 'Safu, upau wa maudhui, mionekano na vyanzo vya nje';
+  String get settingsHomeScreenSubtitle =>
+      'Safu, upau wa maudhui, mionekano na vyanzo vya nje';
 
   @override
-  String get settingsLibrariesEntrySubtitle => 'Uonekano wa maktaba, utaratibu na kurasa za maktaba';
+  String get settingsLibrariesEntrySubtitle =>
+      'Uonekano wa maktaba, utaratibu na kurasa za maktaba';
 
   @override
-  String get settingsDetailsPageSubtitle => 'Mpangilio, vitufe, sehemu, ukadiriaji na muziki wa mandhari';
+  String get settingsDetailsPageSubtitle =>
+      'Mpangilio, vitufe, sehemu, ukadiriaji na muziki wa mandhari';
 
   @override
-  String get settingsPlaybackSubtitle => 'Kichezaji, ubora, sauti, manukuu, kuruka, na utazamaji wa pamoja';
+  String get settingsPlaybackSubtitle =>
+      'Kichezaji, ubora, sauti, manukuu, kuruka, na utazamaji wa pamoja';
 
   @override
-  String get settingsStorageSubtitle => 'Vipakuliwa, mahali pa kuhifadhi, na hifadhi ya muda ya picha';
+  String get settingsStorageSubtitle =>
+      'Vipakuliwa, mahali pa kuhifadhi, na hifadhi ya muda ya picha';
 
   @override
   String get settingsServicesSubtitle => 'Seerr na Beji za Mafanikio';
@@ -16764,13 +17945,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settingsAudioOutputSection => 'Pato la Sauti';
 
   @override
-  String get settingsPassthroughSettingsSection => 'Mipangilio ya Upitishaji wa Sauti';
+  String get settingsPassthroughSettingsSection =>
+      'Mipangilio ya Upitishaji wa Sauti';
 
   @override
-  String get settingsSeerrHomePageRowsSection => 'Safu Mlalo za Ukurasa wa Mwanzo wa Seerr';
+  String get settingsSeerrHomePageRowsSection =>
+      'Safu Mlalo za Ukurasa wa Mwanzo wa Seerr';
 
   @override
-  String get settingsSavedCustomHomeRowsSection => 'Safu Maalum za Mwanzo Zilizohifadhiwa';
+  String get settingsSavedCustomHomeRowsSection =>
+      'Safu Maalum za Mwanzo Zilizohifadhiwa';
 
   @override
   String get settingsRewatchSection => 'Tazama Tena';
@@ -16779,13 +17963,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get favoritesSwitchViewSection => 'Badili Mwonekano';
 
   @override
-  String get playerSettingsSubtitle => 'Vidhibiti, kusogeza muda, vitufe vya kichezaji na hakikisho la kusogeza';
+  String get playerSettingsSubtitle =>
+      'Vidhibiti, kusogeza muda, vitufe vya kichezaji na hakikisho la kusogeza';
 
   @override
   String get siloPasswordChangeTitle => 'Chagua Nenosiri Jipya';
 
   @override
-  String get siloPasswordChangeMessage => 'Akaunti hii ina nenosiri la muda. Chagua jipya ili kukamilisha kuingia.';
+  String get siloPasswordChangeMessage =>
+      'Akaunti hii ina nenosiri la muda. Chagua jipya ili kukamilisha kuingia.';
 
   @override
   String get siloPasswordChangeNew => 'Nenosiri jipya';
@@ -16814,16 +18000,20 @@ class AppLocalizationsSw extends AppLocalizations {
   String get siloPasswordChangeMismatch => 'Manenosiri hayalingani';
 
   @override
-  String get siloPasswordChangeSameAsTemporary => 'Chagua nenosiri tofauti na lile la muda';
+  String get siloPasswordChangeSameAsTemporary =>
+      'Chagua nenosiri tofauti na lile la muda';
 
   @override
-  String get siloPasswordChangeFailed => 'Imeshindikana kubadilisha nenosiri. Jaribu tena.';
+  String get siloPasswordChangeFailed =>
+      'Imeshindikana kubadilisha nenosiri. Jaribu tena.';
 
   @override
-  String get siloPasswordChangeUnavailable => 'Akaunti hii ina nenosiri la muda, na seva hii hairuhusu kulibadilisha hapa. Libadilishe kwenye programu ya wavuti ya Silo, kisha uingie tena.';
+  String get siloPasswordChangeUnavailable =>
+      'Akaunti hii ina nenosiri la muda, na seva hii hairuhusu kulibadilisha hapa. Libadilishe kwenye programu ya wavuti ya Silo, kisha uingie tena.';
 
   @override
-  String get siloPasswordChangedSignInAgain => 'Nenosiri lako limebadilishwa. Ingia kwa nenosiri jipya.';
+  String get siloPasswordChangedSignInAgain =>
+      'Nenosiri lako limebadilishwa. Ingia kwa nenosiri jipya.';
 
   @override
   String get siloServerRowSubtitle => 'Kutoka kwenye seva yako';
@@ -16858,7 +18048,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get playlistNoMatchingTracks => 'Hakuna nyimbo zinazolingana na vichujio vinavyotumika';
+  String get playlistNoMatchingTracks =>
+      'Hakuna nyimbo zinazolingana na vichujio vinavyotumika';
 
   @override
   String get librarySortPlaylistOrder => 'Mpangilio wa Orodha ya Kucheza';
@@ -16915,7 +18106,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get shuffleBackdrops => 'Changanya Mandharinyuma';
 
   @override
-  String get shuffleBackdropsDescription => 'Onyesha mandharinyuma kwa mpangilio wa seva au kwa nasibu';
+  String get shuffleBackdropsDescription =>
+      'Onyesha mandharinyuma kwa mpangilio wa seva au kwa nasibu';
 
   @override
   String get backdropDuration => 'Muda wa Mandharinyuma';
@@ -16942,7 +18134,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get playbackInfoWhy => 'Sababu';
 
   @override
-  String get playbackInfoServerCompatibilityCheck => 'Ukaguzi wa uoanifu wa seva';
+  String get playbackInfoServerCompatibilityCheck =>
+      'Ukaguzi wa uoanifu wa seva';
 
   @override
   String get playbackInfoBitrateUnavailable => 'Kasi ya biti haipatikani';
@@ -16993,7 +18186,11 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String playbackInfoResolutionConverted(String name, String size, String source) {
+  String playbackInfoResolutionConverted(
+    String name,
+    String size,
+    String source,
+  ) {
     return '$name ($size, imegeuzwa kutoka $source)';
   }
 
@@ -17001,10 +18198,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get playbackInfoNoteDirectPlay => 'Inacheza faili asili kama lilivyo.';
 
   @override
-  String get playbackInfoNoteDirectStream => 'Seva inafungasha upya faili bila kugeuza umbizo lake.';
+  String get playbackInfoNoteDirectStream =>
+      'Seva inafungasha upya faili bila kugeuza umbizo lake.';
 
   @override
-  String get playbackInfoNoteLiveRelay => 'Seva inasambaza kituo bila kugeuza umbizo lake.';
+  String get playbackInfoNoteLiveRelay =>
+      'Seva inasambaza kituo bila kugeuza umbizo lake.';
 
   @override
   String playbackInfoFrameRateFrom(String rate, String source) {
@@ -17060,52 +18259,67 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoNoteTranscodeVideo => 'Seva inageuza umbizo la video ili kifaa hiki kiweze kuicheza.';
+  String get playbackInfoNoteTranscodeVideo =>
+      'Seva inageuza umbizo la video ili kifaa hiki kiweze kuicheza.';
 
   @override
-  String get playbackInfoNoteTranscodeAudio => 'Seva inageuza umbizo la sauti ili kifaa hiki kiweze kuicheza.';
+  String get playbackInfoNoteTranscodeAudio =>
+      'Seva inageuza umbizo la sauti ili kifaa hiki kiweze kuicheza.';
 
   @override
-  String get playbackInfoNoteTranscodeBoth => 'Seva inageuza umbizo la video na sauti ili kifaa hiki kiweze kuvicheza.';
+  String get playbackInfoNoteTranscodeBoth =>
+      'Seva inageuza umbizo la video na sauti ili kifaa hiki kiweze kuvicheza.';
 
   @override
-  String get playbackInfoNoteTranscodeUnknown => 'Seva inageuza umbizo la faili hili ili kifaa hiki kiweze kulicheza.';
+  String get playbackInfoNoteTranscodeUnknown =>
+      'Seva inageuza umbizo la faili hili ili kifaa hiki kiweze kulicheza.';
 
   @override
-  String get playbackInfoNoteTranscodeVideoBitrate => 'Seva inageuza umbizo la video ili kubaki chini ya kikomo cha utiririshaji.';
+  String get playbackInfoNoteTranscodeVideoBitrate =>
+      'Seva inageuza umbizo la video ili kubaki chini ya kikomo cha utiririshaji.';
 
   @override
-  String get playbackInfoNoteTranscodeAudioBitrate => 'Seva inageuza umbizo la sauti ili kubaki chini ya kikomo cha utiririshaji.';
+  String get playbackInfoNoteTranscodeAudioBitrate =>
+      'Seva inageuza umbizo la sauti ili kubaki chini ya kikomo cha utiririshaji.';
 
   @override
-  String get playbackInfoNoteTranscodeBothBitrate => 'Seva inageuza umbizo la video na sauti ili kubaki chini ya kikomo cha utiririshaji.';
+  String get playbackInfoNoteTranscodeBothBitrate =>
+      'Seva inageuza umbizo la video na sauti ili kubaki chini ya kikomo cha utiririshaji.';
 
   @override
-  String get playbackInfoNoteTranscodeUnknownBitrate => 'Seva inageuza umbizo la faili hili ili kubaki chini ya kikomo cha utiririshaji.';
+  String get playbackInfoNoteTranscodeUnknownBitrate =>
+      'Seva inageuza umbizo la faili hili ili kubaki chini ya kikomo cha utiririshaji.';
 
   @override
   String get playbackInfoNoteOffline => 'Inacheza nakala iliyopakuliwa.';
 
   @override
-  String get playbackInfoWhyForced => 'Ugeuzaji umbizo umelazimishwa kwenye mipangilio';
+  String get playbackInfoWhyForced =>
+      'Ugeuzaji umbizo umelazimishwa kwenye mipangilio';
 
   @override
-  String get playbackInfoWhyBitrate => 'Kasi ya biti inazidi kikomo cha utiririshaji';
+  String get playbackInfoWhyBitrate =>
+      'Kasi ya biti inazidi kikomo cha utiririshaji';
 
   @override
-  String get playbackInfoWhyContainer => 'Kifaa hiki hakiwezi kucheza aina hii ya faili';
+  String get playbackInfoWhyContainer =>
+      'Kifaa hiki hakiwezi kucheza aina hii ya faili';
 
   @override
-  String get playbackInfoWhyVideo => 'Kifaa hiki hakiwezi kucheza umbizo hili la video';
+  String get playbackInfoWhyVideo =>
+      'Kifaa hiki hakiwezi kucheza umbizo hili la video';
 
   @override
-  String get playbackInfoWhyHdr => 'Kifaa hiki hakiwezi kuonyesha umbizo hili la HDR';
+  String get playbackInfoWhyHdr =>
+      'Kifaa hiki hakiwezi kuonyesha umbizo hili la HDR';
 
   @override
-  String get playbackInfoWhyAudio => 'Kifaa hiki hakiwezi kucheza umbizo hili la sauti';
+  String get playbackInfoWhyAudio =>
+      'Kifaa hiki hakiwezi kucheza umbizo hili la sauti';
 
   @override
-  String get playbackInfoWhySubtitles => 'Manukuu yanapachikwa moja kwa moja kwenye video';
+  String get playbackInfoWhySubtitles =>
+      'Manukuu yanapachikwa moja kwa moja kwenye video';
 
   @override
   String get playbackInfoWhyOther => 'Faili halikuweza kuchezwa moja kwa moja';
@@ -17156,10 +18370,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoWhyInterlaced => 'Kifaa hiki hakiwezi kucheza video ya interlaced';
+  String get playbackInfoWhyInterlaced =>
+      'Kifaa hiki hakiwezi kucheza video ya interlaced';
 
   @override
-  String get playbackInfoWhyAnamorphic => 'Kifaa hiki hakiwezi kucheza video ya anamorphic';
+  String get playbackInfoWhyAnamorphic =>
+      'Kifaa hiki hakiwezi kucheza video ya anamorphic';
 
   @override
   String playbackInfoWhyHdrName(String range) {
@@ -17192,10 +18408,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoWhyAudioExternal => 'Mkondo wa sauti uko kwenye faili tofauti';
+  String get playbackInfoWhyAudioExternal =>
+      'Mkondo wa sauti uko kwenye faili tofauti';
 
   @override
-  String get playbackInfoWhySecondaryAudio => 'Kifaa hiki kinaweza kucheza mkondo wa kwanza wa sauti pekee';
+  String get playbackInfoWhySecondaryAudio =>
+      'Kifaa hiki kinaweza kucheza mkondo wa kwanza wa sauti pekee';
 
   @override
   String playbackInfoWhySubtitleFormat(String format) {
@@ -17221,7 +18439,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get playerTransportPosition => 'Vitufe vya kucheza';
 
   @override
-  String get playerTransportPositionDescription => 'Onyesha vitufe vya kucheza, kuruka na kusogeza katikati ya video au kwenye upau wa chini';
+  String get playerTransportPositionDescription =>
+      'Onyesha vitufe vya kucheza, kuruka na kusogeza katikati ya video au kwenye upau wa chini';
 
   @override
   String get playerTransportOnScreen => 'Kwenye skrini';
@@ -17269,17 +18488,20 @@ class AppLocalizationsSw extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       minutes,
       locale: localeName,
-      other: 'Kipindi hiki kilianza dakika $minutes zilizopita, hivyo rekodi itakosa mwanzo.',
+      other:
+          'Kipindi hiki kilianza dakika $minutes zilizopita, hivyo rekodi itakosa mwanzo.',
       one: 'Kipindi hiki kilianza dakika 1 iliyopita, hivyo rekodi itakosa mwanzo.',
     );
     return '$_temp0';
   }
 
   @override
-  String get recordPromptAlsoRecordLater => 'Rekodi pia onyesho lijalo ili kupata rekodi kamili?';
+  String get recordPromptAlsoRecordLater =>
+      'Rekodi pia onyesho lijalo ili kupata rekodi kamili?';
 
   @override
-  String get recordPromptSearchLater => 'Urekodi pia onyesho lijalo kiotomatiki pindi litakapopatikana, ili upate rekodi kamili?';
+  String get recordPromptSearchLater =>
+      'Urekodi pia onyesho lijalo kiotomatiki pindi litakapopatikana, ili upate rekodi kamili?';
 
   @override
   String get recordPromptNow => 'Sasa';
@@ -17299,10 +18521,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get recordPromptUncertainMatch => 'Imelinganishwa kwa jina na maelezo pekee. Hakikisha ni kipindi kilekile.';
+  String get recordPromptUncertainMatch =>
+      'Imelinganishwa kwa jina na maelezo pekee. Hakikisha ni kipindi kilekile.';
 
   @override
-  String get recordPromptDescriptionsDiffer => 'Maelezo yanatofautiana, kwa hivyo huenda hiki ni kipindi tofauti.';
+  String get recordPromptDescriptionsDiffer =>
+      'Maelezo yanatofautiana, kwa hivyo huenda hiki ni kipindi tofauti.';
 
   @override
   String recordPromptSameEpisode(int season, int episode) {
@@ -17338,13 +18562,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get laterShowingOnlyRequested => 'Onyesho lijalo litarekodiwa.';
 
   @override
-  String get unableToRequestLaterShowingOnly => 'Imeshindwa kuomba onyesho lijalo, kwa hivyo hakuna kitakachorekodiwa.';
+  String get unableToRequestLaterShowingOnly =>
+      'Imeshindwa kuomba onyesho lijalo, kwa hivyo hakuna kitakachorekodiwa.';
 
   @override
-  String get laterShowingRequested => 'Kurekodi kumeanza. Onyesho lijalo litarekodiwa pia.';
+  String get laterShowingRequested =>
+      'Kurekodi kumeanza. Onyesho lijalo litarekodiwa pia.';
 
   @override
-  String get unableToRequestLaterShowing => 'Kurekodi kumeanza, lakini haikuwezekana kuomba onyesho lijalo.';
+  String get unableToRequestLaterShowing =>
+      'Kurekodi kumeanza, lakini haikuwezekana kuomba onyesho lijalo.';
 
   @override
   String get siloCodeSignIn => 'Ingia kwa Msimbo';
@@ -17355,10 +18582,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get siloCodeSignInInstructionNoLink => 'Weka msimbo huu katika Silo kwenye kifaa ulichoingia:';
+  String get siloCodeSignInInstructionNoLink =>
+      'Weka msimbo huu katika Silo kwenye kifaa ulichoingia:';
 
   @override
-  String get siloCodeSignInOpened => 'Msimbo umepatikana. Idhinisha kuingia kwenye kifaa chako kingine.';
+  String get siloCodeSignInOpened =>
+      'Msimbo umepatikana. Idhinisha kuingia kwenye kifaa chako kingine.';
 
   @override
   String get siloCodeSignInDenied => 'Ombi hili la kuingia limekataliwa.';
@@ -17367,16 +18596,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get siloCodeSignInNewCode => 'Pata Msimbo Mpya';
 
   @override
-  String get siloCodeSignInOff => 'Kuingia kwa msimbo kumezimwa kwenye seva hii.';
+  String get siloCodeSignInOff =>
+      'Kuingia kwa msimbo kumezimwa kwenye seva hii.';
 
   @override
-  String get siloCodeSignInPasswordChangeRequired => 'Akaunti hii ina nenosiri la muda. Ingia kwa nenosiri mara moja ili kulibadilisha.';
+  String get siloCodeSignInPasswordChangeRequired =>
+      'Akaunti hii ina nenosiri la muda. Ingia kwa nenosiri mara moja ili kulibadilisha.';
 
   @override
   String get siloApproveSignIn => 'Idhinisha Kuingia';
 
   @override
-  String get siloApproveSignInHint => 'Msimbo unaoonyeshwa kwenye kifaa kingine';
+  String get siloApproveSignInHint =>
+      'Msimbo unaoonyeshwa kwenye kifaa kingine';
 
   @override
   String get siloApproveSignInApprove => 'Idhinisha';
@@ -17385,7 +18617,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get siloApproveSignInDone => 'Imeidhinishwa. Kifaa kingine kinaingia.';
 
   @override
-  String get siloApproveSignInNoRequest => 'Hakuna ombi la kuingia linalosubiri kwa msimbo huo. Ukague, au pata msimbo mpya kwenye kifaa kingine.';
+  String get siloApproveSignInNoRequest =>
+      'Hakuna ombi la kuingia linalosubiri kwa msimbo huo. Ukague, au pata msimbo mpya kwenye kifaa kingine.';
 
   @override
   String get siloNativeOfferTitle => 'Unganisha na Silo moja kwa moja?';
@@ -17402,10 +18635,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get siloNativeOfferKeep => 'Baki na Jellyfin';
 
   @override
-  String get siloAppUpdateRequired => 'Seva hii ya Silo inahitaji toleo jipya zaidi la Moonfin. Sasisha Moonfin ili uitumie.';
+  String get siloAppUpdateRequired =>
+      'Seva hii ya Silo inahitaji toleo jipya zaidi la Moonfin. Sasisha Moonfin ili uitumie.';
 
   @override
-  String get siloServerUpdateRequired => 'Seva hii ya Silo ni ya zamani sana kwa toleo hili la Moonfin. Sasisha Silo ili uitumie.';
+  String get siloServerUpdateRequired =>
+      'Seva hii ya Silo ni ya zamani sana kwa toleo hili la Moonfin. Sasisha Silo ili uitumie.';
 
   @override
   String get siloTooManyAttempts => 'Majaribio mengi mno. Jaribu tena baadaye.';
@@ -17416,7 +18651,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get siloServerBusy => 'Seva ina shughuli nyingi au bado inaanza. Jaribu tena baadaye.';
+  String get siloServerBusy =>
+      'Seva ina shughuli nyingi au bado inaanza. Jaribu tena baadaye.';
 
   @override
   String siloServerBusyWait(String wait) {
@@ -17446,16 +18682,20 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get siloPlaybackUnavailable => 'Uchezaji haupatikani kwenye seva hii ya Silo.';
+  String get siloPlaybackUnavailable =>
+      'Uchezaji haupatikani kwenye seva hii ya Silo.';
 
   @override
-  String get siloPlaybackUpdateRequired => 'Seva hii ya Silo inahitaji toleo jipya zaidi la Moonfin ili kucheza.';
+  String get siloPlaybackUpdateRequired =>
+      'Seva hii ya Silo inahitaji toleo jipya zaidi la Moonfin ili kucheza.';
 
   @override
-  String get siloPlaybackEndedOnServer => 'Uchezaji ulimalizwa kwenye seva ya Silo.';
+  String get siloPlaybackEndedOnServer =>
+      'Uchezaji ulimalizwa kwenye seva ya Silo.';
 
   @override
-  String get siloPlaybackStoppedOnServer => 'Uchezaji ulisimamishwa kwenye seva ya Silo.';
+  String get siloPlaybackStoppedOnServer =>
+      'Uchezaji ulisimamishwa kwenye seva ya Silo.';
 
   @override
   String siloPinTitle(String name) {
@@ -17475,7 +18715,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get siloPinWrong => 'PIN hiyo si sahihi.';
 
   @override
-  String get siloPinLocked => 'Umeweka PIN isiyo sahihi mara nyingi mno. Jaribu tena baadaye.';
+  String get siloPinLocked =>
+      'Umeweka PIN isiyo sahihi mara nyingi mno. Jaribu tena baadaye.';
 
   @override
   String siloPinLockedWait(String wait) {
@@ -17508,13 +18749,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get rommAccount => 'Akaunti ya RomM';
 
   @override
-  String get rommAccountIntro => 'Unganisha akaunti yako ya RomM ili ucheze kutoka kwenye maktaba yako ya RomM na uhifadhi maendeleo yako kwenye RomM.';
+  String get rommAccountIntro =>
+      'Unganisha akaunti yako ya RomM ili ucheze kutoka kwenye maktaba yako ya RomM na uhifadhi maendeleo yako kwenye RomM.';
 
   @override
   String get rommLinkAccount => 'Unganisha Akaunti ya RomM';
 
   @override
-  String get rommLinkInstructions => 'Ingia kwenye RomM na uweke msimbo huu ili kuunganisha akaunti yako.';
+  String get rommLinkInstructions =>
+      'Ingia kwenye RomM na uweke msimbo huu ili kuunganisha akaunti yako.';
 
   @override
   String rommLinkScanOrVisit(String url) {
@@ -17525,7 +18768,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get rommOpen => 'Fungua RomM';
 
   @override
-  String get rommWaitingForApproval => 'Inasubiri uidhinishe msimbo kwenye RomM...';
+  String get rommWaitingForApproval =>
+      'Inasubiri uidhinishe msimbo kwenye RomM...';
 
   @override
   String rommLinkedAs(String username) {
@@ -17536,25 +18780,29 @@ class AppLocalizationsSw extends AppLocalizations {
   String get rommLinked => 'Akaunti yako ya RomM imeunganishwa.';
 
   @override
-  String get rommUnlinkNote => 'Kutenganisha kunazuia BooPlayer kutumia ufunguo wako wa RomM. Ufunguo huo utabaki kwenye RomM hadi utakapouondoa kwenye tokeni zako za API huko.';
+  String get rommUnlinkNote =>
+      'Kutenganisha kunazuia BooPlayer kutumia ufunguo wako wa RomM. Ufunguo huo utabaki kwenye RomM hadi utakapouondoa kwenye tokeni zako za API huko.';
 
   @override
   String get rommUnlink => 'Tenganisha';
 
   @override
-  String get rommLinkExpired => 'Msimbo uliisha muda wake kabla haujaidhinishwa. Unganisha tena ili kupata mpya.';
+  String get rommLinkExpired =>
+      'Msimbo uliisha muda wake kabla haujaidhinishwa. Unganisha tena ili kupata mpya.';
 
   @override
   String get rommLinkDenied => 'Muunganisho ulikataliwa kwenye RomM.';
 
   @override
-  String get rommUnreachable => 'BooPlayer haikuweza kuifikia RomM. Jaribu tena baada ya muda mfupi.';
+  String get rommUnreachable =>
+      'BooPlayer haikuweza kuifikia RomM. Jaribu tena baada ya muda mfupi.';
 
   @override
   String get rommNotAvailable => 'Seva hii haina maktaba ya RomM.';
 
   @override
-  String get rommAccountLoadFailed => 'Imeshindikana kupakia akaunti yako ya RomM.';
+  String get rommAccountLoadFailed =>
+      'Imeshindikana kupakia akaunti yako ya RomM.';
 
   @override
   String get reviews => 'Tathmini';
@@ -17577,10 +18825,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get readOnTmdb => 'Soma kwenye TMDB';
 
   @override
-  String get embyOnlyAddServerSubtitle => 'With your Emby Connect account, or by address';
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
 
   @override
-  String get embyOnlyAddressChoice => 'An Emby server on your network or online';
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
 
   @override
   String get embyOnlyDetectNote => 'Works with Emby servers.';
@@ -17591,22 +18841,27 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get addServerButtonSubtitle => 'Kwa anwani, au kwa akaunti ya Plex au Emby Connect';
+  String get addServerButtonSubtitle =>
+      'Kwa anwani, au kwa akaunti ya Plex au Emby Connect';
 
   @override
   String get addServerChooseHow => 'Chagua jinsi ungependa kuunganisha.';
 
   @override
-  String get addServerAddressChoice => 'Jellyfin, Emby au Silo kwenye mtandao wako au mtandaoni';
+  String get addServerAddressChoice =>
+      'Jellyfin, Emby au Silo kwenye mtandao wako au mtandaoni';
 
   @override
-  String get addServerPlexChoice => 'Tumia akaunti yako ya Plex kupata seva zake';
+  String get addServerPlexChoice =>
+      'Tumia akaunti yako ya Plex kupata seva zake';
 
   @override
-  String get addServerAddressHelp => 'Anwani ileile unayofungua kwenye kivinjari, ikijumuisha mlango.';
+  String get addServerAddressHelp =>
+      'Anwani ileile unayofungua kwenye kivinjari, ikijumuisha mlango.';
 
   @override
-  String get addServerDetectNote => 'Inafanya kazi na Jellyfin, Emby na Silo. Anwani ya Plex hufungua ukurasa wa kuingia wa Plex.';
+  String get addServerDetectNote =>
+      'Inafanya kazi na Jellyfin, Emby na Silo. Anwani ya Plex hufungua ukurasa wa kuingia wa Plex.';
 
   @override
   String addServerChecking(String address) {
@@ -17614,7 +18869,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get addServerUnreachableDetail => 'Kagua anwani na mlango (port), na uhakikishe kuwa seva inafanya kazi.';
+  String get addServerUnreachableDetail =>
+      'Kagua anwani na mlango (port), na uhakikishe kuwa seva inafanya kazi.';
 
   @override
   String get addServerFound => 'Seva imepatikana';
@@ -17718,7 +18974,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get musicMixRediscover => 'Gundua Tena';
 
   @override
-  String get musicMixRediscoverSubtitle => 'Vipendwa ambavyo hujavicheza hivi karibuni';
+  String get musicMixRediscoverSubtitle =>
+      'Vipendwa ambavyo hujavicheza hivi karibuni';
 
   @override
   String get musicSortMostAlbums => 'Albamu Nyingi Zaidi';
@@ -17795,22 +19052,34 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
+  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(
+    String setting,
+    String group,
+    String disabled,
+  ) {
     return 'Ili kuona Albamu, Wasanii au Orodha za Kucheza za Sauti kwenye Mwanzo, washa kwanza $setting. Kisha nenda kwenye Safu, fungua $group chini ya $disabled, na uwashe moja.';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRows(String group, String disabled) {
+  String settingsPreviewCollectionsOffInHomeRows(
+    String group,
+    String disabled,
+  ) {
     return 'Safu ya Mikusanyiko imezimwa. Ili kuionyesha, nenda kwenye Safu, fungua $group chini ya $disabled, kisha uiwashe.';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
+  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(
+    String setting,
+    String group,
+    String disabled,
+  ) {
     return 'Ili kuona safu ya Mikusanyiko kwenye Mwanzo, washa $setting kwanza. Kisha nenda kwenye Safu, fungua $group chini ya $disabled, na uiwashe.';
   }
 
   @override
-  String get settingsPreviewRowsOffInKidsMode => 'Hali ya Watoto huficha safu hizi kwenye Mwanzo, hivyo mipangilio hii haibadilishi Mwanzo.';
+  String get settingsPreviewRowsOffInKidsMode =>
+      'Hali ya Watoto huficha safu hizi kwenye Mwanzo, hivyo mipangilio hii haibadilishi Mwanzo.';
 
   @override
   String settingsPreviewNeedsRowInRows(String disabled) {
@@ -17823,19 +19092,24 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get settingsPreviewKeptOffByKidsMode => 'Hali ya Watoto huficha hii kwenye Mwanzo';
+  String get settingsPreviewKeptOffByKidsMode =>
+      'Hali ya Watoto huficha hii kwenye Mwanzo';
 
   @override
-  String get settingsPreviewAudioRowsEmpty => 'Hakuna muziki wa kuonyesha, kwa hivyo Mwanzo haizionyeshi safu hizi.';
+  String get settingsPreviewAudioRowsEmpty =>
+      'Hakuna muziki wa kuonyesha, kwa hivyo Mwanzo haizionyeshi safu hizi.';
 
   @override
-  String get settingsPreviewRowsEmpty => 'Hakuna chochote cha kuonyesha kwenye safu hizi, kwa hivyo Mwanzo huziacha nje.';
+  String get settingsPreviewRowsEmpty =>
+      'Hakuna chochote cha kuonyesha kwenye safu hizi, kwa hivyo Mwanzo huziacha nje.';
 
   @override
-  String get settingsPreviewCollectionsEmpty => 'Hakuna mikusanyiko ya kuonyesha, kwa hivyo Mwanzo haiionyeshi safu hii.';
+  String get settingsPreviewCollectionsEmpty =>
+      'Hakuna mikusanyiko ya kuonyesha, kwa hivyo Mwanzo haiionyeshi safu hii.';
 
   @override
-  String get settingsPreviewShowEpisodesNote => 'Hili hubadilisha tu safu za mkusanyiko mmoja ulioongezwa kwenye Safu. Safu ya Mikusanyiko hubaki vilevile.';
+  String get settingsPreviewShowEpisodesNote =>
+      'Hili hubadilisha tu safu za mkusanyiko mmoja ulioongezwa kwenye Safu. Safu ya Mikusanyiko hubaki vilevile.';
 
   @override
   String get settingsPreviewSaved => 'Imehifadhiwa';
@@ -17855,7 +19129,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get showCalendarButton => 'Onyesha Kitufe cha Kalenda';
 
   @override
-  String get showCalendarButtonSubtitle => 'Onyesha kalenda ya vipindi na filamu zijazo kwenye upau wa uelekezaji';
+  String get showCalendarButtonSubtitle =>
+      'Onyesha kalenda ya vipindi na filamu zijazo kwenye upau wa uelekezaji';
 
   @override
   String get calendarFullCalendar => 'Kalenda kamili';
@@ -17938,19 +19213,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get calendarMovieDetails => 'Maelezo ya filamu';
 
   @override
-  String get calendarProblemAdminsOnly => 'Kalenda imetengwa kwa wasimamizi pekee kwenye seva hii.';
+  String get calendarProblemAdminsOnly =>
+      'Kalenda imetengwa kwa wasimamizi pekee kwenye seva hii.';
 
   @override
-  String get calendarProblemNeedsSeerr => 'Msimamizi anahitaji kuingia kwenye Seerr ndani ya BooPlayer kabla kalenda haijapakia.';
+  String get calendarProblemNeedsSeerr =>
+      'Msimamizi anahitaji kuingia kwenye Seerr ndani ya BooPlayer kabla kalenda haijapakia.';
 
   @override
-  String get calendarProblemNotConfigured => 'Hakuna seva ya Sonarr au Radarr iliyounganishwa bado.';
+  String get calendarProblemNotConfigured =>
+      'Hakuna seva ya Sonarr au Radarr iliyounganishwa bado.';
 
   @override
   String get calendarProblemFailed => 'Imeshindwa kupakia kalenda.';
 
   @override
-  String get calendarSettingsSubtitle => 'Mtindo, vichujio na vitendo vya kalenda';
+  String get calendarSettingsSubtitle =>
+      'Mtindo, vichujio na vitendo vya kalenda';
 
   @override
   String get calendarSettingsView => 'Tazama';
@@ -17959,7 +19238,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get calendarSettingsStyle => 'Mtindo wa kalenda';
 
   @override
-  String get calendarSettingsStyleDescription => 'Kinachofunguliwa na kitufe cha Kalenda. Mwezi mzima unapatikana kwa kitufe kimoja katika mitindo yote miwili.';
+  String get calendarSettingsStyleDescription =>
+      'Kinachofunguliwa na kitufe cha Kalenda. Mwezi mzima unapatikana kwa kitufe kimoja katika mitindo yote miwili.';
 
   @override
   String get calendarSettingsStyleAgenda => 'Ajenda';
@@ -17977,7 +19257,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get calendarSettingsScope => 'Onyesha';
 
   @override
-  String get calendarSettingsScopeDescription => 'Mifululizo yangu hubakisha mifululizo uliyoiweka kwenye vipendwa au uliyoanza kuitazama';
+  String get calendarSettingsScopeDescription =>
+      'Mifululizo yangu hubakisha mifululizo uliyoiweka kwenye vipendwa au uliyoanza kuitazama';
 
   @override
   String get calendarSettingsScopeEverything => 'Kila Kitu';
@@ -17989,25 +19270,29 @@ class AppLocalizationsSw extends AppLocalizations {
   String get calendarSettingsUnmonitored => 'Jumuisha zisizofuatiliwa';
 
   @override
-  String get calendarSettingsUnmonitoredSubtitle => 'Orodhesha pia vipindi na filamu ambazo Sonarr na Radarr hazijapangwa kupakua';
+  String get calendarSettingsUnmonitoredSubtitle =>
+      'Orodhesha pia vipindi na filamu ambazo Sonarr na Radarr hazijapangwa kupakua';
 
   @override
   String get calendarSettingsSpecials => 'Maalum';
 
   @override
-  String get calendarSettingsSpecialsSubtitle => 'Vipindi vya Msimu wa 0, kama vile maudhui ya ziada na vipindi maalum vya sikukuu';
+  String get calendarSettingsSpecialsSubtitle =>
+      'Vipindi vya Msimu wa 0, kama vile maudhui ya ziada na vipindi maalum vya sikukuu';
 
   @override
   String get calendarSettingsBadges => 'Lebo za maonyesho ya kwanza na tamati';
 
   @override
-  String get calendarSettingsBadgesSubtitle => 'Weka alama kwa maonyesho ya kwanza, tamati na misimu mipya';
+  String get calendarSettingsBadgesSubtitle =>
+      'Weka alama kwa maonyesho ya kwanza, tamati na misimu mipya';
 
   @override
   String get calendarSettingsColorBy => 'Rangi kulingana na';
 
   @override
-  String get calendarSettingsColorByDescription => 'Aina hutofautisha vipindi na filamu. Hali huonyesha kilichopo kwenye maktaba yako, kinachokuja au kinachokosekana.';
+  String get calendarSettingsColorByDescription =>
+      'Aina hutofautisha vipindi na filamu. Hali huonyesha kilichopo kwenye maktaba yako, kinachokuja au kinachokosekana.';
 
   @override
   String get calendarSettingsColorByType => 'Aina';
@@ -18016,13 +19301,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get calendarSettingsImageType => 'Picha ya kadi';
 
   @override
-  String get calendarSettingsImageTypeDescription => 'Picha zinazoonekana kwenye safu za Siku Zilizosalia';
+  String get calendarSettingsImageTypeDescription =>
+      'Picha zinazoonekana kwenye safu za Siku Zilizosalia';
 
   @override
   String get calendarSettingsSpoilerSafe => 'Bila ufichuzi wa hadithi';
 
   @override
-  String get calendarSettingsSpoilerSafeSubtitle => 'Ficha majina na picha za vipindi vya mifululizo ambayo bado hujaifikia';
+  String get calendarSettingsSpoilerSafeSubtitle =>
+      'Ficha majina na picha za vipindi vya mifululizo ambayo bado hujaifikia';
 
   @override
   String get calendarSettingsActions => 'Vitendo';
@@ -18031,7 +19318,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get calendarSettingsSelectAction => 'Kuchagua kipengee';
 
   @override
-  String get calendarSettingsSelectActionDescription => 'Kinachofanyika ukibonyeza OK au kugusa kitu kilichopo tayari kwenye maktaba yako';
+  String get calendarSettingsSelectActionDescription =>
+      'Kinachofanyika ukibonyeza OK au kugusa kitu kilichopo tayari kwenye maktaba yako';
 
   @override
   String get calendarSettingsSelectDetails => 'Fungua maelezo';
@@ -18043,25 +19331,29 @@ class AppLocalizationsSw extends AppLocalizations {
   String get calendarSettingsRequestButton => 'Kitufe cha kuomba';
 
   @override
-  String get calendarSettingsRequestButtonSubtitle => 'Onyesha kitufe cha ombi la Seerr kwenye filamu na misimu inayokosekana';
+  String get calendarSettingsRequestButtonSubtitle =>
+      'Onyesha kitufe cha ombi la Seerr kwenye filamu na misimu inayokosekana';
 
   @override
   String get calendarSettingsReminders => 'Vikumbusho';
 
   @override
-  String get calendarSettingsRemindersSubtitle => 'Onyesha kitufe cha Nikumbushe, kinachotuma arifa filamu au kipindi kinapowasili kwenye maktaba yako';
+  String get calendarSettingsRemindersSubtitle =>
+      'Onyesha kitufe cha Nikumbushe, kinachotuma arifa filamu au kipindi kinapowasili kwenye maktaba yako';
 
   @override
   String get calendarRowSeeAll => 'Kadi ya Ona Yote';
 
   @override
-  String get calendarRowSeeAllSubtitle => 'Maliza safu zinazokuja kwa kadi inayofungua kalenda';
+  String get calendarRowSeeAllSubtitle =>
+      'Maliza safu zinazokuja kwa kadi inayofungua kalenda';
 
   @override
   String get showNextAirDate => 'Tarehe ya kurushwa kipindi kijacho mwishoni';
 
   @override
-  String get showNextAirDateSubtitle => 'Kipindi kinachofuata kinapokuwa hakipo bado kwenye maktaba yako, kadi ya mwisho wa kipindi huonyesha ni lini kitarushwa';
+  String get showNextAirDateSubtitle =>
+      'Kipindi kinachofuata kinapokuwa hakipo bado kwenye maktaba yako, kadi ya mwisho wa kipindi huonyesha ni lini kitarushwa';
 
   @override
   String get afterHoursTitle => 'After Hours';
@@ -18147,16 +19439,20 @@ class AppLocalizationsSw extends AppLocalizations {
   String get afterHoursBufferRun => 'Mbio za Kupakia';
 
   @override
-  String get afterHoursBufferRunGenre => 'Mchezo wa mbio usio na mwisho wenye kugeuza uvutano';
+  String get afterHoursBufferRunGenre =>
+      'Mchezo wa mbio usio na mwisho wenye kugeuza uvutano';
 
   @override
-  String get afterHoursBufferRunPitch => 'Mkimbiaji wa skrini ya kupakia hatimaye anapata pa kwenda. Ruka mara mbili na mvutano wa ardhi unamgeuza hadi kwenye dari.';
+  String get afterHoursBufferRunPitch =>
+      'Mkimbiaji wa skrini ya kupakia hatimaye anapata pa kwenda. Ruka mara mbili na mvutano wa ardhi unamgeuza hadi kwenye dari.';
 
   @override
-  String get afterHoursBufferRunRemote => 'OK huruka, tena hewani hugeuza upande. Chini huteleza. Darini Juu na Chini hubadilishana.';
+  String get afterHoursBufferRunRemote =>
+      'OK huruka, tena hewani hugeuza upande. Chini huteleza. Darini Juu na Chini hubadilishana.';
 
   @override
-  String get afterHoursBufferRunTouch => 'Gusa kuruka, gusa tena hewani kugeuka. Telezesha upande unaokimbia ili kuserereka.';
+  String get afterHoursBufferRunTouch =>
+      'Gusa kuruka, gusa tena hewani kugeuka. Telezesha upande unaokimbia ili kuserereka.';
 
   @override
   String get afterHoursFastForward => 'Mbele Haraka';
@@ -18165,13 +19461,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get afterHoursFastForwardGenre => 'Mchezo wa mbio wa njia tatu';
 
   @override
-  String get afterHoursFastForwardPitch => 'Mbio za kasi kwenye njia tatu za ukumbi wa sinema. Ruka vitu vya chini, na ukumbuke mikokoteni ya bisi haimpishi yeyote.';
+  String get afterHoursFastForwardPitch =>
+      'Mbio za kasi kwenye njia tatu za ukumbi wa sinema. Ruka vitu vya chini, na ukumbuke mikokoteni ya bisi haimpishi yeyote.';
 
   @override
-  String get afterHoursFastForwardRemote => 'Juu na Chini hubadilisha njia. OK huruka.';
+  String get afterHoursFastForwardRemote =>
+      'Juu na Chini hubadilisha njia. OK huruka.';
 
   @override
-  String get afterHoursFastForwardTouch => 'Telezesha juu au chini kubadili njia. Gusa kuruka.';
+  String get afterHoursFastForwardTouch =>
+      'Telezesha juu au chini kubadili njia. Gusa kuruka.';
 
   @override
   String get afterHoursCableCrawl => 'Mtambao wa Kebo';
@@ -18180,10 +19479,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get afterHoursCableCrawlGenre => 'Mchezo wa kutambaa kwenye gridi';
 
   @override
-  String get afterHoursCableCrawlPitch => 'Ongoza kebo ya HDMI nyuma ya kabati la TV na uiunganishe kwenye mawimbi. Kila mstari wa mawimbi unairefusha.';
+  String get afterHoursCableCrawlPitch =>
+      'Ongoza kebo ya HDMI nyuma ya kabati la TV na uiunganishe kwenye mawimbi. Kila mstari wa mawimbi unairefusha.';
 
   @override
-  String get afterHoursCableCrawlRemote => 'Vishale hugeuza. Kebo haisimami kamwe.';
+  String get afterHoursCableCrawlRemote =>
+      'Vishale hugeuza. Kebo haisimami kamwe.';
 
   @override
   String get afterHoursCableCrawlTouch => 'Telezesha kugeuka.';
@@ -18195,7 +19496,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get afterHoursCaseStackGenre => 'Mchezo wa kurundika wa kitufe kimoja';
 
   @override
-  String get afterHoursCaseStackPitch => 'Jenga mnara mrefu kama rafu wa makasha ya Blu-ray, kila moja likiwa ni filamu au kipindi kutoka maktaba yako mwenyewe. Kinachozidi ukingoni hukatwa, kwa hivyo yaweke sawa kabisa.';
+  String get afterHoursCaseStackPitch =>
+      'Jenga mnara mrefu kama rafu wa makasha ya Blu-ray, kila moja likiwa ni filamu au kipindi kutoka maktaba yako mwenyewe. Kinachozidi ukingoni hukatwa, kwa hivyo yaweke sawa kabisa.';
 
   @override
   String get afterHoursCaseStackRemote => 'OK hudondosha kasha.';
@@ -18207,13 +19509,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get afterHoursPixelPurge => 'Futa Pikseli';
 
   @override
-  String get afterHoursPixelPurgeGenre => 'Mchezo wa kuvunja matofali kwa kibao';
+  String get afterHoursPixelPurgeGenre =>
+      'Mchezo wa kuvunja matofali kwa kibao';
 
   @override
-  String get afterHoursPixelPurgePitch => 'Usimbaji mbovu umeacha picha imejaa vipande vya miraba vinavyoshuka kidogo kila sekunde. Dundisha kitufe cha kucheza kwenye upau wa kusogeza ili kuvifuta kabla havijaufikia.';
+  String get afterHoursPixelPurgePitch =>
+      'Usimbaji mbovu umeacha picha imejaa vipande vya miraba vinavyoshuka kidogo kila sekunde. Dundisha kitufe cha kucheza kwenye upau wa kusogeza ili kuvifuta kabla havijaufikia.';
 
   @override
-  String get afterHoursPixelPurgeRemote => 'Kushoto na Kulia husogeza upau wa kusogeza. Mpira huruka wenyewe.';
+  String get afterHoursPixelPurgeRemote =>
+      'Kushoto na Kulia husogeza upau wa kusogeza. Mpira huruka wenyewe.';
 
   @override
   String get afterHoursPixelPurgeTouch => 'Buruta kusogeza upau.';
@@ -18246,31 +19551,36 @@ class AppLocalizationsSw extends AppLocalizations {
   String get afterHoursCastLagBat => 'Popo wa Kuchelewa';
 
   @override
-  String get afterHoursCastLagBatLine => 'Hushuka usawa wa kichwa. Teleza chini yake.';
+  String get afterHoursCastLagBatLine =>
+      'Hushuka usawa wa kichwa. Teleza chini yake.';
 
   @override
   String get afterHoursCastGremlin => 'Zimwi la Cheche';
 
   @override
-  String get afterHoursCastGremlinLine => 'Huruka sakafuni au darini kukujia. Liruke.';
+  String get afterHoursCastGremlinLine =>
+      'Huruka sakafuni au darini kukujia. Liruke.';
 
   @override
   String get afterHoursCastCable => 'Mviringo wa Kebo';
 
   @override
-  String get afterHoursCastCableLine => 'Uko chini sakafuni au darini. Ruka juu yake.';
+  String get afterHoursCastCableLine =>
+      'Uko chini sakafuni au darini. Ruka juu yake.';
 
   @override
   String get afterHoursCastBanner => 'Bango la Kupakia';
 
   @override
-  String get afterHoursCastBannerLine => 'Teleza chini ya kibao. Nguzo yake ni ukuta upande mwingine.';
+  String get afterHoursCastBannerLine =>
+      'Teleza chini ya kibao. Nguzo yake ni ukuta upande mwingine.';
 
   @override
   String get afterHoursCastSkipIntro => 'Ruka Utangulizi';
 
   @override
-  String get afterHoursCastSkipIntroLine => 'Sekunde tatu za mbio kali zinazovunja chochote.';
+  String get afterHoursCastSkipIntroLine =>
+      'Sekunde tatu za mbio kali zinazovunja chochote.';
 
   @override
   String get afterHoursCastPopcorn => 'Bisi';
@@ -18279,25 +19589,29 @@ class AppLocalizationsSw extends AppLocalizations {
   String get afterHoursCastRollingReel => 'Rili Huria';
 
   @override
-  String get afterHoursCastRollingReelLine => 'Inaviringika haraka kuliko unavyokimbia. Iruke.';
+  String get afterHoursCastRollingReelLine =>
+      'Inaviringika haraka kuliko unavyokimbia. Iruke.';
 
   @override
   String get afterHoursCastUsher => 'Mhudumu';
 
   @override
-  String get afterHoursCastUsherLine => 'Anakuelekea na kubadili njia mara moja.';
+  String get afterHoursCastUsherLine =>
+      'Anakuelekea na kubadili njia mara moja.';
 
   @override
   String get afterHoursCastVelvetRope => 'Kamba ya Mahameli';
 
   @override
-  String get afterHoursCastVelvetRopeLine => 'Ni ya chini. Iruke au badili njia.';
+  String get afterHoursCastVelvetRopeLine =>
+      'Ni ya chini. Iruke au badili njia.';
 
   @override
   String get afterHoursCastPopcornCart => 'Mkokoteni wa Bisi';
 
   @override
-  String get afterHoursCastPopcornCartLine => 'Ni mrefu sana kuuruka. Badili njia.';
+  String get afterHoursCastPopcornCartLine =>
+      'Ni mrefu sana kuuruka. Badili njia.';
 
   @override
   String get afterHoursCastFrontRowPass => 'Pasi ya Safu ya Mbele';
@@ -18306,7 +19620,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get afterHoursCastMagnet => 'Sumaku';
 
   @override
-  String get afterHoursCastMagnetLine => 'Inavuta tiketi kutoka kila njia kwa sekunde 8.';
+  String get afterHoursCastMagnetLine =>
+      'Inavuta tiketi kutoka kila njia kwa sekunde 8.';
 
   @override
   String get afterHoursCastTicket => 'Tiketi';
@@ -18327,19 +19642,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String get afterHoursCastStatic => 'Tuli';
 
   @override
-  String get afterHoursCastStaticLine => 'Seli mfu. Moja hutokea kila ishara ya tatu.';
+  String get afterHoursCastStaticLine =>
+      'Seli mfu. Moja hutokea kila ishara ya tatu.';
 
   @override
   String get afterHoursCastBrick => 'Tofali la Umeme';
 
   @override
-  String get afterHoursCastBrickLine => 'Kizuizi cha 2 kwa 2 kila ishara ya tano.';
+  String get afterHoursCastBrickLine =>
+      'Kizuizi cha 2 kwa 2 kila ishara ya tano.';
 
   @override
   String get afterHoursCastGhost => 'Mzimu';
 
   @override
-  String get afterHoursCastGhostLine => 'Sekunde 5 za kupita kila kitu isipokuwa ukingo.';
+  String get afterHoursCastGhostLine =>
+      'Sekunde 5 za kupita kila kitu isipokuwa ukingo.';
 
   @override
   String get afterHoursCastSnip => 'Mkato';
@@ -18357,37 +19675,43 @@ class AppLocalizationsSw extends AppLocalizations {
   String get afterHoursCastShelfCat => 'Paka wa Rafu';
 
   @override
-  String get afterHoursCastShelfCatLine => 'Hupiga kasha linapoingia, likateleza kwa kasi zaidi.';
+  String get afterHoursCastShelfCatLine =>
+      'Hupiga kasha linapoingia, likateleza kwa kasi zaidi.';
 
   @override
   String get afterHoursCastBluCase => 'Kasha la Blu-ray';
 
   @override
-  String get afterHoursCastBluCaseLine => 'Kichwa kutoka maktaba yako. Sehemu iliyozidi hukatwa.';
+  String get afterHoursCastBluCaseLine =>
+      'Kichwa kutoka maktaba yako. Sehemu iliyozidi hukatwa.';
 
   @override
   String get afterHoursCastSteelbook => 'Kasha la Chuma';
 
   @override
-  String get afterHoursCastSteelbookLine => 'Kila kasha la kumi. Linateleza kwa kasi zaidi.';
+  String get afterHoursCastSteelbookLine =>
+      'Kila kasha la kumi. Linateleza kwa kasi zaidi.';
 
   @override
   String get afterHoursCastPerfect => 'Udondoshaji Kamili';
 
   @override
-  String get afterHoursCastPerfectLine => 'Liweke sawasawa na rundo litapanuka kidogo.';
+  String get afterHoursCastPerfectLine =>
+      'Liweke sawasawa na rundo litapanuka kidogo.';
 
   @override
   String get afterHoursCastBoxSet => 'Seti ya Makasha';
 
   @override
-  String get afterHoursCastBoxSetLine => 'Udondoshaji kamili mara 3 mfululizo hulipanua sana.';
+  String get afterHoursCastBoxSetLine =>
+      'Udondoshaji kamili mara 3 mfululizo hulipanua sana.';
 
   @override
   String get afterHoursCastDeadPixel => 'Pikseli Mfu';
 
   @override
-  String get afterHoursCastDeadPixelLine => 'Hushuka kutoka bloki zilizofutwa. Kuinasa hufupisha upau.';
+  String get afterHoursCastDeadPixelLine =>
+      'Hushuka kutoka bloki zilizofutwa. Kuinasa hufupisha upau.';
 
   @override
   String get afterHoursCastMacroblock => 'Bloki Kubwa';
@@ -18399,28 +19723,34 @@ class AppLocalizationsSw extends AppLocalizations {
   String get afterHoursCastKeyframe => 'Fremu Kuu';
 
   @override
-  String get afterHoursCastKeyframeLine => 'Inahitaji mapigo matatu na kuachia kiongeza nguvu.';
+  String get afterHoursCastKeyframeLine =>
+      'Inahitaji mapigo matatu na kuachia kiongeza nguvu.';
 
   @override
-  String get afterHoursCastHdrLine => 'Upau wa kusogeza mpana mara mbili kwa sekunde 8.';
+  String get afterHoursCastHdrLine =>
+      'Upau wa kusogeza mpana mara mbili kwa sekunde 8.';
 
   @override
   String get afterHoursCastBufferNet => 'Bafa';
 
   @override
-  String get afterHoursCastBufferNetLine => 'Wavu chini ya upau wa kusogeza unaookoa kosa moja.';
+  String get afterHoursCastBufferNetLine =>
+      'Wavu chini ya upau wa kusogeza unaookoa kosa moja.';
 
   @override
-  String get afterHoursBufferRunCardTouch => 'Gusa kuruka, tena hewani kugeuza upande. Telezesha upande wako ili kuserereka.';
+  String get afterHoursBufferRunCardTouch =>
+      'Gusa kuruka, tena hewani kugeuza upande. Telezesha upande wako ili kuserereka.';
 
   @override
-  String get afterHoursPixelPurgeCardRemote => 'Kushoto na Kulia hutelezesha upau wa kusogeza.';
+  String get afterHoursPixelPurgeCardRemote =>
+      'Kushoto na Kulia hutelezesha upau wa kusogeza.';
 
   @override
   String get remoteMediaNotificationTitle => 'Arifa ya uchezaji wa mbali';
 
   @override
-  String get remoteMediaNotificationSubtitle => 'Onyesha vidhibiti vya midia vya mfumo unapotazama kwenye kifaa kingine';
+  String get remoteMediaNotificationSubtitle =>
+      'Onyesha vidhibiti vya midia vya mfumo unapotazama kwenye kifaa kingine';
 
   @override
   String get remoteActivityWatching => 'Unatazama kwenye BooPlayer';
@@ -18432,7 +19762,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get clickpadSeeking => 'Ruhusu Kusogeza kwa Clickpad';
 
   @override
-  String get clickpadSeekingDescription => 'Wakati Kushoto, Kulia na kutelezesha kwenye eneo la mguso vinaweza kusogeza. Vinginevyo, kitendo cha kwanza huonyesha vidhibiti.';
+  String get clickpadSeekingDescription =>
+      'Wakati Kushoto, Kulia na kutelezesha kwenye eneo la mguso vinaweza kusogeza. Vinginevyo, kitendo cha kwanza huonyesha vidhibiti.';
 
   @override
   String get clickpadSeekingControlsVisible => 'Vidhibiti vinapoonekana';
@@ -18456,10 +19787,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get topNavbarStyleClassicHint => 'Upau wa kawaida';
 
   @override
-  String get topNavbarStyleTablineHint => 'Vichupo vya maandishi vyenye mstari wa chini, bila kisanduku';
+  String get topNavbarStyleTablineHint =>
+      'Vichupo vya maandishi vyenye mstari wa chini, bila kisanduku';
 
   @override
-  String get topNavbarStyleAtlasHint => 'Vichupo hufungua paneli yenye njia za mkato na picha za maudhui';
+  String get topNavbarStyleAtlasHint =>
+      'Vichupo hufungua paneli yenye njia za mkato na picha za maudhui';
 
   @override
   String get sidebarStyle => 'Mtindo wa Upau wa Pembeni';
@@ -18477,7 +19810,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get sidebarStyleClassicHint => 'Upau wa pembeni wa kawaida';
 
   @override
-  String get sidebarStyleReelHint => 'Gurudumu linalozunguka kati ya sehemu mbalimbali';
+  String get sidebarStyleReelHint =>
+      'Gurudumu linalozunguka kati ya sehemu mbalimbali';
 
   @override
   String get sidebarStyleMosaicHint => 'Paneli ya vigae yenye picha za maktaba';
@@ -18518,28 +19852,33 @@ class AppLocalizationsSw extends AppLocalizations {
   String get siloSectionHiddenGems => 'Lulu Zilizofichika';
 
   @override
-  String get siloSectionHighlyRatedInLibrary => 'Zilizokadiriwa Juu katika Maktaba Yako';
+  String get siloSectionHighlyRatedInLibrary =>
+      'Zilizokadiriwa Juu katika Maktaba Yako';
 
   @override
   String get siloSectionNextInYourSeries => 'Inayofuata kwenye Mifululizo Yako';
 
   @override
-  String get siloSectionPickedFromYourHistory => 'Zilizochaguliwa kutoka historia yako';
+  String get siloSectionPickedFromYourHistory =>
+      'Zilizochaguliwa kutoka historia yako';
 
   @override
   String get siloSectionPopularOnServer => 'Maarufu kwenye Seva Hii';
 
   @override
-  String get siloSectionProfilesLikeYouEnjoyed => 'Wenye Wasifu kama Wako Walifurahia';
+  String get siloSectionProfilesLikeYouEnjoyed =>
+      'Wenye Wasifu kama Wako Walifurahia';
 
   @override
   String get siloSectionRandomPicks => 'Machaguo ya Nasibu';
 
   @override
-  String get siloSectionRecentlyAddedAudiobooks => 'Vitabu vya Sauti Vilivyoongezwa Hivi Karibuni';
+  String get siloSectionRecentlyAddedAudiobooks =>
+      'Vitabu vya Sauti Vilivyoongezwa Hivi Karibuni';
 
   @override
-  String get siloSectionRecentlyAddedEbooks => 'Vitabu Pepe Vilivyoongezwa Hivi Karibuni';
+  String get siloSectionRecentlyAddedEbooks =>
+      'Vitabu Pepe Vilivyoongezwa Hivi Karibuni';
 
   @override
   String siloSectionRecentlyAddedIn(String library) {
@@ -18547,19 +19886,24 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get siloSectionRecentlyAddedManga => 'Manga Zilizoongezwa Hivi Karibuni';
+  String get siloSectionRecentlyAddedManga =>
+      'Manga Zilizoongezwa Hivi Karibuni';
 
   @override
-  String get siloSectionRecentlyAddedMovies => 'Filamu Zilizoongezwa Hivi Karibuni';
+  String get siloSectionRecentlyAddedMovies =>
+      'Filamu Zilizoongezwa Hivi Karibuni';
 
   @override
-  String get siloSectionRecentlyAddedTv => 'Vipindi vya TV Vilivyoongezwa Hivi Karibuni';
+  String get siloSectionRecentlyAddedTv =>
+      'Vipindi vya TV Vilivyoongezwa Hivi Karibuni';
 
   @override
-  String get siloSectionRecentlyReleasedAudiobooks => 'Vitabu vya Sauti Vilivyotolewa Hivi Karibuni';
+  String get siloSectionRecentlyReleasedAudiobooks =>
+      'Vitabu vya Sauti Vilivyotolewa Hivi Karibuni';
 
   @override
-  String get siloSectionRecentlyReleasedEbooks => 'Vitabu Pepe Vilivyotolewa Hivi Karibuni';
+  String get siloSectionRecentlyReleasedEbooks =>
+      'Vitabu Pepe Vilivyotolewa Hivi Karibuni';
 
   @override
   String siloSectionRecentlyReleasedEpisodesIn(String library) {
@@ -18572,10 +19916,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get siloSectionRecentlyReleasedManga => 'Manga Zilizotolewa Hivi Karibuni';
+  String get siloSectionRecentlyReleasedManga =>
+      'Manga Zilizotolewa Hivi Karibuni';
 
   @override
-  String get siloSectionRecentlyReleasedMovies => 'Filamu Zilizotolewa Hivi Karibuni';
+  String get siloSectionRecentlyReleasedMovies =>
+      'Filamu Zilizotolewa Hivi Karibuni';
 
   @override
   String get siloSectionRecommendedForYou => 'Mapendekezo kwa Ajili Yako';
@@ -18599,13 +19945,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get siloSectionSeasonalChristmasHallmark => 'Krismasi ya Hallmark';
 
   @override
-  String get siloSectionSeasonalChristmasRomcoms => 'Vichekesho vya Mapenzi vya Krismasi';
+  String get siloSectionSeasonalChristmasRomcoms =>
+      'Vichekesho vya Mapenzi vya Krismasi';
 
   @override
-  String get siloSectionSeasonalFamilyMovieNightFavorites => 'Vipendwa vya Familia';
+  String get siloSectionSeasonalFamilyMovieNightFavorites =>
+      'Vipendwa vya Familia';
 
   @override
-  String get siloSectionSeasonalFamilyMovieNight => 'Usiku wa Filamu za Familia';
+  String get siloSectionSeasonalFamilyMovieNight =>
+      'Usiku wa Filamu za Familia';
 
   @override
   String get siloSectionSeasonalHalloweenAnimated => 'Halloween ya Katuni';
@@ -18626,13 +19975,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get siloSectionSeasonalNewYearFavorites => 'Filamu za Mwaka Mpya';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningCartoons => 'Katuni za Jumamosi Asubuhi';
+  String get siloSectionSeasonalSaturdayMorningCartoons =>
+      'Katuni za Jumamosi Asubuhi';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningModern => 'Vipendwa vya Jumamosi Asubuhi';
+  String get siloSectionSeasonalSaturdayMorningModern =>
+      'Vipendwa vya Jumamosi Asubuhi';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningNineties => 'Jumamosi Asubuhi za Miaka ya 90';
+  String get siloSectionSeasonalSaturdayMorningNineties =>
+      'Jumamosi Asubuhi za Miaka ya 90';
 
   @override
   String get siloSectionSeasonalStPatricksIrishFilm => 'Filamu za Ireland';
@@ -18641,31 +19993,40 @@ class AppLocalizationsSw extends AppLocalizations {
   String get siloSectionSeasonalStPatricksIrishTv => 'TV ya Ireland';
 
   @override
-  String get siloSectionSeasonalSummerBlockbusters => 'Filamu Kubwa za Majira ya Joto';
+  String get siloSectionSeasonalSummerBlockbusters =>
+      'Filamu Kubwa za Majira ya Joto';
 
   @override
-  String get siloSectionSeasonalSummerClassicSummer => 'Filamu za Kale za Kiangazi';
+  String get siloSectionSeasonalSummerClassicSummer =>
+      'Filamu za Kale za Kiangazi';
 
   @override
-  String get siloSectionSeasonalSummerNostalgia => 'Kumbukumbu za Majira ya Joto';
+  String get siloSectionSeasonalSummerNostalgia =>
+      'Kumbukumbu za Majira ya Joto';
 
   @override
-  String get siloSectionSeasonalThanksgivingFavorites => 'Filamu za Sikukuu ya Shukrani';
+  String get siloSectionSeasonalThanksgivingFavorites =>
+      'Filamu za Sikukuu ya Shukrani';
 
   @override
-  String get siloSectionSeasonalThanksgivingFeelGood => 'Vipendwa vya Kufurahisha';
+  String get siloSectionSeasonalThanksgivingFeelGood =>
+      'Vipendwa vya Kufurahisha';
 
   @override
-  String get siloSectionSeasonalValentinesFavorites => 'Vipendwa vya Siku ya Wapendanao';
+  String get siloSectionSeasonalValentinesFavorites =>
+      'Vipendwa vya Siku ya Wapendanao';
 
   @override
-  String get siloSectionSeasonalValentinesLoveStories => 'Hadithi za Kale za Mapenzi';
+  String get siloSectionSeasonalValentinesLoveStories =>
+      'Hadithi za Kale za Mapenzi';
 
   @override
-  String get siloSectionSeasonalValentinesRomanticDramas => 'Tamthilia za Kimapenzi';
+  String get siloSectionSeasonalValentinesRomanticDramas =>
+      'Tamthilia za Kimapenzi';
 
   @override
-  String get siloSectionSeasonalValentinesRomcoms => 'Vichekesho vya Mapenzi vya Siku ya Wapendanao';
+  String get siloSectionSeasonalValentinesRomcoms =>
+      'Vichekesho vya Mapenzi vya Siku ya Wapendanao';
 
   @override
   String get siloSectionSeasonalPicks => 'Machaguo ya Msimu';
@@ -18769,7 +20130,8 @@ class AppLocalizationsSw extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Watumiaji wengine $count pia wana rekodi hii kwenye Rekodi Zangu. Kughairi kutaisimamisha kwa kila mtu.',
+      other:
+          'Watumiaji wengine $count pia wana rekodi hii kwenye Rekodi Zangu. Kughairi kutaisimamisha kwa kila mtu.',
     );
     return '$_temp0';
   }
@@ -18789,7 +20151,8 @@ class AppLocalizationsSw extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Watumiaji wengine $count pia wana rekodi hii kwenye Rekodi Zangu. Kufuta kutaiondoa kwa kila mtu.',
+      other:
+          'Watumiaji wengine $count pia wana rekodi hii kwenye Rekodi Zangu. Kufuta kutaiondoa kwa kila mtu.',
     );
     return '$_temp0';
   }
@@ -18804,7 +20167,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get sharedDeleteForEveryone => 'Futa kwa Wote';
 
   @override
-  String get sharedSeriesChange => 'Watumiaji wengine pia wanarekodi mfululizo huu. Mabadiliko yanatumika kwa wote.';
+  String get sharedSeriesChange =>
+      'Watumiaji wengine pia wanarekodi mfululizo huu. Mabadiliko yanatumika kwa wote.';
 
   @override
   String get sharedKeepAsIs => 'Acha Ilivyo';
@@ -18816,10 +20180,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get showOriginalTitle => 'Onyesha Jina Asili';
 
   @override
-  String get showOriginalTitleDetailsDescription => 'Onyesha jina asili kwenye kurasa za maelezo linapotofautiana na jina lililotafsiriwa';
+  String get showOriginalTitleDetailsDescription =>
+      'Onyesha jina asili kwenye kurasa za maelezo linapotofautiana na jina lililotafsiriwa';
 
   @override
-  String get showOriginalTitleLibraryDescription => 'Onyesha jina asili kwenye vipengele vya maktaba linapotofautiana na jina lililotafsiriwa';
+  String get showOriginalTitleLibraryDescription =>
+      'Onyesha jina asili kwenye vipengele vya maktaba linapotofautiana na jina lililotafsiriwa';
 
   @override
   String get originalTitleModeOff => 'Imezimwa';
@@ -18991,7 +20357,8 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String shufflePickMovieCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19005,7 +20372,8 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String shufflePickShowCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19019,7 +20387,8 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String shufflePickTitleCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19035,13 +20404,16 @@ class AppLocalizationsSw extends AppLocalizations {
   String get shufflePickLibraryTitle => 'Maktaba ipi?';
 
   @override
-  String get shufflePickLibrarySubMovies => 'Maktaba zenye filamu pekee ndizo zilizoorodheshwa.';
+  String get shufflePickLibrarySubMovies =>
+      'Maktaba zenye filamu pekee ndizo zilizoorodheshwa.';
 
   @override
-  String get shufflePickLibrarySubShows => 'Maktaba zenye mifululizo pekee ndizo zilizoorodheshwa.';
+  String get shufflePickLibrarySubShows =>
+      'Maktaba zenye mifululizo pekee ndizo zilizoorodheshwa.';
 
   @override
-  String get shufflePickLibrarySubBoth => 'Maktaba zenye filamu au mifululizo pekee ndizo zilizoorodheshwa.';
+  String get shufflePickLibrarySubBoth =>
+      'Maktaba zenye filamu au mifululizo pekee ndizo zilizoorodheshwa.';
 
   @override
   String get shufflePickAllLibraries => 'Maktaba zote';
@@ -19059,7 +20431,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get shufflePickTimeTitle => 'Una muda kiasi gani?';
 
   @override
-  String get shufflePickTimeSub => 'Tutachagua filamu zinazoendana na muda wako tu.';
+  String get shufflePickTimeSub =>
+      'Tutachagua filamu zinazoendana na muda wako tu.';
 
   @override
   String get shufflePickTimeShort => 'Chini ya dakika 90';
@@ -19089,7 +20462,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get shufflePickSeenTitle => 'Umewahi kuitazama?';
 
   @override
-  String get shufflePickSeenSub => 'Chagua vipya, au rudi kwenye kipendwa cha zamani.';
+  String get shufflePickSeenSub =>
+      'Chagua vipya, au rudi kwenye kipendwa cha zamani.';
 
   @override
   String get shufflePickSomethingNew => 'Kitu kipya';
@@ -19110,7 +20484,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get shufflePickProgressTitle => 'Kitu kipya au endelea kutazama?';
 
   @override
-  String get shufflePickProgressSub => 'Anza mfululizo mpya au endelea na ulioanza.';
+  String get shufflePickProgressSub =>
+      'Anza mfululizo mpya au endelea na ulioanza.';
 
   @override
   String get shufflePickStartNew => 'Anza kitu kipya';
@@ -19141,8 +20516,10 @@ class AppLocalizationsSw extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Hakuna kilicholingana na kila jibu, hivyo chaguo hili halizingatii majibu yako ya $answers.',
-      one: 'Hakuna kilicholingana na kila jibu, hivyo chaguo hili halizingatii jibu lako la $answers.',
+      other:
+          'Hakuna kilicholingana na kila jibu, hivyo chaguo hili halizingatii majibu yako ya $answers.',
+      one:
+          'Hakuna kilicholingana na kila jibu, hivyo chaguo hili halizingatii jibu lako la $answers.',
     );
     return '$_temp0';
   }
@@ -19181,7 +20558,8 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String shufflePickCount(int current, int total) {
-    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19203,7 +20581,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get shufflePickNothing => 'Hakuna cha kuchagua';
 
   @override
-  String get shufflePickLoadFailed => 'Imeshindikana kupakia kutoka kwenye seva.';
+  String get shufflePickLoadFailed =>
+      'Imeshindikana kupakia kutoka kwenye seva.';
 
   @override
   String get subtitleSyncTitle => 'Sawazisha na sauti';
@@ -19218,7 +20597,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get subtitleSyncOriginalTiming => 'Muda wa awali';
 
   @override
-  String get subtitleSyncHint => 'Seva husikiliza sauti na kusogeza manukuu ili yalingane. Kwenye video ndefu hili linaweza kuchukua dakika chache.';
+  String get subtitleSyncHint =>
+      'Seva husikiliza sauti na kusogeza manukuu ili yalingane. Kwenye video ndefu hili linaweza kuchukua dakika chache.';
 
   @override
   String get subtitleSyncQueued => 'Inasubiri seva';
@@ -19230,19 +20610,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get subtitleSyncMatching => 'Inalinganisha manukuu';
 
   @override
-  String get subtitleSyncAlreadySynced => 'Manukuu tayari yanalingana na sauti.';
+  String get subtitleSyncAlreadySynced =>
+      'Manukuu tayari yanalingana na sauti.';
 
   @override
-  String get subtitleSyncNoMatch => 'Manukuu haya hayalingani na sauti. Huenda ni ya toleo lingine.';
+  String get subtitleSyncNoMatch =>
+      'Manukuu haya hayalingani na sauti. Huenda ni ya toleo lingine.';
 
   @override
   String get subtitleSyncNoAudio => 'Seva haiwezi kusoma sauti ya video hii.';
 
   @override
-  String get subtitleSyncUnavailable => 'Seva haiwezi kusawazisha manukuu kwa sasa. Jaribu tena baadaye.';
+  String get subtitleSyncUnavailable =>
+      'Seva haiwezi kusawazisha manukuu kwa sasa. Jaribu tena baadaye.';
 
   @override
-  String get subtitleSyncChanged => 'Manukuu yalibadilika wakati yakisawazishwa. Jaribu tena.';
+  String get subtitleSyncChanged =>
+      'Manukuu yalibadilika wakati yakisawazishwa. Jaribu tena.';
 
   @override
   String get subtitleSyncFailed => 'Manukuu hayakuweza kusawazishwa.';
@@ -19251,10 +20635,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get subtitleSyncResetDone => 'Muda wa awali umerejeshwa.';
 
   @override
-  String get subtitleSyncError => 'Imeshindwa kufikia usawazishaji wa manukuu wa seva.';
+  String get subtitleSyncError =>
+      'Imeshindwa kufikia usawazishaji wa manukuu wa seva.';
 
   @override
-  String get subtitleSyncForbidden => 'Akaunti hii haiwezi kusawazisha manukuu.';
+  String get subtitleSyncForbidden =>
+      'Akaunti hii haiwezi kusawazisha manukuu.';
 
   @override
   String subtitleSyncSynced(String offset) {
@@ -19262,7 +20648,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get subtitleSyncStillRunning => 'Seva bado inasawazisha. Muda mpya utaonekana wakati ujao manukuu yatakapopakiwa.';
+  String get subtitleSyncStillRunning =>
+      'Seva bado inasawazisha. Muda mpya utaonekana wakati ujao manukuu yatakapopakiwa.';
 
   @override
   String get favoriteMoviesRow => 'Filamu Pendwa';
@@ -19301,7 +20688,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get tmdbListsSubtitle => 'Panga safu za chati za TMDB.';
 
   @override
-  String get tmdbListsNeedsKey => 'Ufunguo wa API wa TMDB lazima usanidiwe kwenye mipangilio ya Moonbase ili kutumia kipengele hiki.';
+  String get tmdbListsNeedsKey =>
+      'Ufunguo wa API wa TMDB lazima usanidiwe kwenye mipangilio ya Moonbase ili kutumia kipengele hiki.';
 
   @override
   String get seerrRowsTitle => 'Safu za Seerr';
@@ -19313,25 +20701,29 @@ class AppLocalizationsSw extends AppLocalizations {
   String get customRowsTitle => 'Safu Maalum';
 
   @override
-  String get customRowsSubtitle => 'YA KINA: Sanidi safu maalum za Mwanzo kutoka vyanzo mbalimbali.';
+  String get customRowsSubtitle =>
+      'YA KINA: Sanidi safu maalum za Mwanzo kutoka vyanzo mbalimbali.';
 
   @override
   String get mediaTypeBadgesTitle => 'Beji za aina ya maudhui';
 
   @override
-  String get mediaTypeBadgesSubtitle => 'Onyesha lebo za FILAMU / MFULULIZO kwenye kadi za nje za safu ya Mwanzo';
+  String get mediaTypeBadgesSubtitle =>
+      'Onyesha lebo za FILAMU / MFULULIZO kwenye kadi za nje za safu ya Mwanzo';
 
   @override
   String get refreshCustomRowsTitle => 'Onyesha Upya Safu Maalum';
 
   @override
-  String get refreshCustomRowsSubtitle => 'Lazimisha usasishaji kamili wa hifadhi za muda za safu maalum.';
+  String get refreshCustomRowsSubtitle =>
+      'Lazimisha usasishaji kamili wa hifadhi za muda za safu maalum.';
 
   @override
   String get refreshCustomRowsProgressTitle => 'Inaonyesha Upya Safu Maalum';
 
   @override
-  String get refreshCustomRowsProgressBody => 'Inaonyesha upya safu zako maalum na kusasisha hifadhi zake za muda...';
+  String get refreshCustomRowsProgressBody =>
+      'Inaonyesha upya safu zako maalum na kusasisha hifadhi zake za muda...';
 
   @override
   String get refreshCustomRowsDone => 'Safu zako maalum zimeonyeshwa upya.';
@@ -19348,10 +20740,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get displayRewatchRow => 'Onyesha Safu ya Tazama Tena';
 
   @override
-  String get displayRewatchRowSubtitle => 'Onyesha safu ya Tazama Tena katika Sehemu za Mwanzo.';
+  String get displayRewatchRowSubtitle =>
+      'Onyesha safu ya Tazama Tena katika Sehemu za Mwanzo.';
 
   @override
-  String get rewatchSortDescription => 'Chagua njia ya kupanga vipengee vilivyokamilika';
+  String get rewatchSortDescription =>
+      'Chagua njia ya kupanga vipengee vilivyokamilika';
 
   @override
   String get rewatchSortRecentlyWatched => 'Iliyotazamwa Hivi Karibuni';
@@ -19363,19 +20757,22 @@ class AppLocalizationsSw extends AppLocalizations {
   String get rewatchIncludeMovies => 'Jumuisha Filamu';
 
   @override
-  String get rewatchIncludeMoviesSubtitle => 'Onyesha filamu zilizotazamwa katika safu ya kutazama tena';
+  String get rewatchIncludeMoviesSubtitle =>
+      'Onyesha filamu zilizotazamwa katika safu ya kutazama tena';
 
   @override
   String get rewatchIncludeShows => 'Jumuisha Mifululizo';
 
   @override
-  String get rewatchIncludeShowsSubtitle => 'Onyesha vipindi vya TV vilivyotazamwa katika safu ya kutazama tena';
+  String get rewatchIncludeShowsSubtitle =>
+      'Onyesha vipindi vya TV vilivyotazamwa katika safu ya kutazama tena';
 
   @override
   String get rewatchIncludeCollections => 'Jumuisha Mikusanyiko';
 
   @override
-  String get rewatchIncludeCollectionsSubtitle => 'Onyesha mikusanyiko iliyotazamwa katika safu ya kutazama tena';
+  String get rewatchIncludeCollectionsSubtitle =>
+      'Onyesha mikusanyiko iliyotazamwa katika safu ya kutazama tena';
 
   @override
   String get homeRowKindCollections => 'Safu ya mikusanyiko';
@@ -19395,19 +20792,23 @@ class AppLocalizationsSw extends AppLocalizations {
   String get homeRowKindAudio => 'Safu ya sauti';
 
   @override
-  String get stillWatchingPromptDescription => 'Onyesha kidokezo cha Endelea Kutazama baada ya vipindi X mfululizo.';
+  String get stillWatchingPromptDescription =>
+      'Onyesha kidokezo cha Endelea Kutazama baada ya vipindi X mfululizo.';
 
   @override
-  String get audioRedetectTitle => 'Tambua upya na utumie mipangilio inayopendekezwa';
+  String get audioRedetectTitle =>
+      'Tambua upya na utumie mipangilio inayopendekezwa';
 
   @override
-  String get audioRedetectSubtitle => 'Endesha tena utambuzi wa sauti na urejeshe mipangilio inayopendekezwa.';
+  String get audioRedetectSubtitle =>
+      'Endesha tena utambuzi wa sauti na urejeshe mipangilio inayopendekezwa.';
 
   @override
   String get detailScreenStyleAmber => 'Amber';
 
   @override
-  String get setupDetailAmberHint => 'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
 
   @override
   String get themeAmber => 'Amber';
@@ -19451,7 +20852,8 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get exploreSearchEverything => 'Search everything, with people and episodes';
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 
   @override
   String get playerCaptionSleep => 'Sleep';
@@ -19497,10 +20899,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get playerTroubleGeneric => 'The player couldn\'t open this file.';
 
   @override
-  String get playerTroubleNothingCame => 'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
+  String get playerTroubleNothingCame =>
+      'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
 
   @override
-  String get playerTroubleServerRefused => 'The server wouldn\'t send this file.';
+  String get playerTroubleServerRefused =>
+      'The server wouldn\'t send this file.';
 
   @override
   String playerTroubleLower(String rate) {
@@ -19561,7 +20965,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get artworkForEveryone => 'Use for everyone';
 
   @override
-  String get artworkForEveryoneNote => 'This replaces the picture on the server for everyone who uses it.';
+  String get artworkForEveryoneNote =>
+      'This replaces the picture on the server for everyone who uses it.';
 
   @override
   String get artworkShared => 'The picture is on the server now';
@@ -19661,7 +21066,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get calendarCaughtUp => 'You haven\'t missed a thing';
 
   @override
-  String get calendarFollowNothing => 'Shows you watch or add to your list turn up here with the dates of their next episodes';
+  String get calendarFollowNothing =>
+      'Shows you watch or add to your list turn up here with the dates of their next episodes';
 
   @override
   String get calendarFindShow => 'Find a title';
@@ -19756,7 +21162,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get arabicTitles => 'Arabic titles, posters and logos';
 
   @override
-  String get arabicTitlesNote => 'Shows the Arabic ones a movie or show has. Library names stay as they are.';
+  String get arabicTitlesNote =>
+      'Shows the Arabic ones a movie or show has. Library names stay as they are.';
 
   @override
   String get orbitTitle => 'Orbit';
@@ -19819,7 +21226,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get showDownloadProgress => 'Show download progress';
 
   @override
-  String get showDownloadProgressSubtitle => 'A small pill above the tabs while something downloads';
+  String get showDownloadProgressSubtitle =>
+      'A small pill above the tabs while something downloads';
 
   @override
   String get hideDownloadProgress => 'Hide until the next download';
@@ -19834,13 +21242,15 @@ class AppLocalizationsSw extends AppLocalizations {
   String get downloadKeepOpenTitle => 'Download in progress';
 
   @override
-  String get downloadKeepOpenBody => 'Stay in the app for a faster download. Closing it stops the download.';
+  String get downloadKeepOpenBody =>
+      'Stay in the app for a faster download. Closing it stops the download.';
 
   @override
   String get downloadStoppedTitle => 'Download stopped';
 
   @override
-  String get downloadStoppedBody => 'The download stopped because the app was closed';
+  String get downloadStoppedBody =>
+      'The download stopped because the app was closed';
 
   @override
   String get waitGamesPlay => 'Play while it downloads';
@@ -19896,10 +21306,12 @@ class AppLocalizationsSw extends AppLocalizations {
   String get searchRecent => 'Recent searches';
 
   @override
-  String get artworkNoSources => 'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
+  String get artworkNoSources =>
+      'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
 
   @override
-  String get artworkNoOthers => 'The sources have no other pictures for this title';
+  String get artworkNoOthers =>
+      'The sources have no other pictures for this title';
 
   @override
   String get viewerNameTitle => 'What should we call you?';
@@ -20010,7 +21422,8 @@ class AppLocalizationsSw extends AppLocalizations {
   String get arabicArtCheck => 'Check Arabic posters';
 
   @override
-  String get arabicArtCheckNote => 'Asks your server about a few titles and shows what it answered.';
+  String get arabicArtCheckNote =>
+      'Asks your server about a few titles and shows what it answered.';
 
   @override
   String get arabicArtCheckStart => 'Start';
@@ -20030,10 +21443,12 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get arabicArtCheckContents => 'The copied result has the names of the titles below. It has no server address and no account name.';
+  String get arabicArtCheckContents =>
+      'The copied result has the names of the titles below. It has no server address and no account name.';
 
   @override
-  String get arabicArtCheckOff => 'Arabic titles and posters are turned off in Appearance.';
+  String get arabicArtCheckOff =>
+      'Arabic titles and posters are turned off in Appearance.';
 
   @override
   String arabicArtCheckWorking(int count, int total) {
@@ -20041,16 +21456,20 @@ class AppLocalizationsSw extends AppLocalizations {
   }
 
   @override
-  String get arabicArtCheckBlocked => 'Your server has Arabic posters, but this device couldn\'t load the picture. The network may be blocking its source.';
+  String get arabicArtCheckBlocked =>
+      'Your server has Arabic posters, but this device couldn\'t load the picture. The network may be blocking its source.';
 
   @override
-  String get arabicArtCheckNone => 'The picture sources answered, but had no Arabic poster for these titles.';
+  String get arabicArtCheckNone =>
+      'The picture sources answered, but had no Arabic poster for these titles.';
 
   @override
-  String get arabicArtCheckNoPictures => 'Your server found no pictures at all. It may not be able to reach its picture sources, or they\'re turned off for the library.';
+  String get arabicArtCheckNoPictures =>
+      'Your server found no pictures at all. It may not be able to reach its picture sources, or they\'re turned off for the library.';
 
   @override
-  String get arabicArtCheckRefused => 'Your server doesn\'t let this account look for pictures.';
+  String get arabicArtCheckRefused =>
+      'Your server doesn\'t let this account look for pictures.';
 
   @override
   String get arabicArtCheckUnreachable => 'Your server didn\'t answer.';

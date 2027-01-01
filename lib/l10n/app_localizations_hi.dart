@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -80,13 +81,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get email => 'ईमेल';
 
   @override
-  String get quickConnectInstruction => 'इस कोड को अपने सर्वर के वेब डैशबोर्ड पर दर्ज करें:';
+  String get quickConnectInstruction =>
+      'इस कोड को अपने सर्वर के वेब डैशबोर्ड पर दर्ज करें:';
 
   @override
-  String get quickConnectScanHint => 'या इसे उस फ़ोन से स्कैन करें जो आपके सर्वर में साइन इन है';
+  String get quickConnectScanHint =>
+      'या इसे उस फ़ोन से स्कैन करें जो आपके सर्वर में साइन इन है';
 
   @override
-  String get quickConnectTapOrScanHint => 'अपने ब्राउज़र में मंज़ूरी देने के लिए टैप करें, या इसे किसी दूसरे डिवाइस से स्कैन करें';
+  String get quickConnectTapOrScanHint =>
+      'अपने ब्राउज़र में मंज़ूरी देने के लिए टैप करें, या इसे किसी दूसरे डिवाइस से स्कैन करें';
 
   @override
   String get timesUpTitle => 'समय समाप्त';
@@ -138,7 +142,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get loginFailed => 'लॉगिन विफल';
 
   @override
-  String get loginForbidden => 'यह खाता अभी साइन इन नहीं कर सकता। हो सकता है यह अनुमत समय से बाहर हो, लॉक हो या अक्षम हो। बाद में फिर से कोशिश करें या एडमिनिस्ट्रेटर से संपर्क करें।';
+  String get loginForbidden =>
+      'यह खाता अभी साइन इन नहीं कर सकता। हो सकता है यह अनुमत समय से बाहर हो, लॉक हो या अक्षम हो। बाद में फिर से कोशिश करें या एडमिनिस्ट्रेटर से संपर्क करें।';
 
   @override
   String quickConnectUnavailable(String detail) {
@@ -201,7 +206,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get avatarPickerTitle => 'अवतार चुनें';
 
   @override
-  String get avatarPickerSubtitle => 'यह इस सर्वर पर आपकी प्रोफ़ाइल फ़ोटो बन जाएगी।';
+  String get avatarPickerSubtitle =>
+      'यह इस सर्वर पर आपकी प्रोफ़ाइल फ़ोटो बन जाएगी।';
 
   @override
   String get avatarPickerPeople => 'लोग';
@@ -289,7 +295,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get secureStorageUnavailable => 'सुरक्षित भंडारण अनुपलब्ध';
 
   @override
-  String get secureStorageUnavailableMessage => 'BooPlayer आपके सिस्टम कीरिंग तक नहीं पहुंच सका। लॉगिन जारी रह सकता है, लेकिन कीरिंग अनलॉक होने तक सुरक्षित टोकन संग्रहण अनुपलब्ध हो सकता है।';
+  String get secureStorageUnavailableMessage =>
+      'BooPlayer आपके सिस्टम कीरिंग तक नहीं पहुंच सका। लॉगिन जारी रह सकता है, लेकिन कीरिंग अनलॉक होने तक सुरक्षित टोकन संग्रहण अनुपलब्ध हो सकता है।';
 
   @override
   String get ok => 'ठीक है';
@@ -301,7 +308,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get detailScreenStyle => 'विवरण स्क्रीन शैली';
 
   @override
-  String get detailScreenStyleSubtitle => 'क्लासिक मूल, केंद्र में सजा moonfin लेआउट है। मॉडर्न एक रिस्पॉन्सिव सिनेमैटिक लेआउट है।';
+  String get detailScreenStyleSubtitle =>
+      'क्लासिक मूल, केंद्र में सजा moonfin लेआउट है। मॉडर्न एक रिस्पॉन्सिव सिनेमैटिक लेआउट है।';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -557,25 +565,29 @@ class AppLocalizationsHi extends AppLocalizations {
   String get expandedTabs => 'विस्तृत टैब';
 
   @override
-  String get expandedTabsSubtitle => 'टैब ब्राउज़ करते समय टैब की सामग्री अपने आप दिखाएँ। हर टैब को खुद खोलने और बंद करने के लिए इसे बंद करें।';
+  String get expandedTabsSubtitle =>
+      'टैब ब्राउज़ करते समय टैब की सामग्री अपने आप दिखाएँ। हर टैब को खुद खोलने और बंद करने के लिए इसे बंद करें।';
 
   @override
   String get showTechnicalDetails => 'तकनीकी विवरण दिखाएँ?';
 
   @override
-  String get showTechnicalDetailsSubtitle => 'बैनर सारांश में कोडेक, रिज़ॉल्यूशन और स्ट्रीम जानकारी दिखाएँ';
+  String get showTechnicalDetailsSubtitle =>
+      'बैनर सारांश में कोडेक, रिज़ॉल्यूशन और स्ट्रीम जानकारी दिखाएँ';
 
   @override
   String get detailShowFullDate => 'पूरी तारीख़ दिखाएँ';
 
   @override
-  String get detailShowFullDateSubtitle => 'विवरण पेज पर केवल साल के बजाय रिलीज़ या प्रसारण की पूरी तारीख़ दिखाएँ';
+  String get detailShowFullDateSubtitle =>
+      'विवरण पेज पर केवल साल के बजाय रिलीज़ या प्रसारण की पूरी तारीख़ दिखाएँ';
 
   @override
   String get recommendationSystem => 'अनुशंसा सिस्टम';
 
   @override
-  String get recommendationSystemSubtitle => 'BooPlayer Recommends का लोकल-लाइब्रेरी एल्गोरिदम या ऑनलाइन TMDb की समानता मेट्रिक्स इस्तेमाल करें। ध्यान दें: ऑनलाइन अनुशंसाओं के लिए Seerr इंटीग्रेशन ज़रूरी है।';
+  String get recommendationSystemSubtitle =>
+      'BooPlayer Recommends का लोकल-लाइब्रेरी एल्गोरिदम या ऑनलाइन TMDb की समानता मेट्रिक्स इस्तेमाल करें। ध्यान दें: ऑनलाइन अनुशंसाओं के लिए Seerr इंटीग्रेशन ज़रूरी है।';
 
   @override
   String get recommendationSystemMoonfin => 'BooPlayer Recommends';
@@ -590,16 +602,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get recommendationSystemHybrid => 'हाइब्रिड';
 
   @override
-  String get recommendationsApplyParentalRatingCap => 'पैरेंटल रेटिंग सीमा लागू करें?';
+  String get recommendationsApplyParentalRatingCap =>
+      'पैरेंटल रेटिंग सीमा लागू करें?';
 
   @override
-  String get recommendationsApplyParentalRatingCapSubtitle => 'BooPlayer Recommends के सुझावों को लक्षित मीडिया की पैरेंटल रेटिंग के अनुसार सीमित करें';
+  String get recommendationsApplyParentalRatingCapSubtitle =>
+      'BooPlayer Recommends के सुझावों को लक्षित मीडिया की पैरेंटल रेटिंग के अनुसार सीमित करें';
 
   @override
   String get interfaceStyle => 'इंटरफ़ेस शैली';
 
   @override
-  String get interfaceStyleSubtitle => 'स्वचालित आपके डिवाइस के अनुसार चलता है। कोई खास लुक चाहिए तो Apple या Material चुनें।';
+  String get interfaceStyleSubtitle =>
+      'स्वचालित आपके डिवाइस के अनुसार चलता है। कोई खास लुक चाहिए तो Apple या Material चुनें।';
 
   @override
   String get appIcon => 'ऐप आइकन';
@@ -641,7 +656,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get appIconStarlight => 'स्टारलाइट';
 
   @override
-  String get appIconAndroidCloses => 'आइकन बदलने के लिए BooPlayer बंद होगा। नए आइकन से इसे दोबारा खोलें।';
+  String get appIconAndroidCloses =>
+      'आइकन बदलने के लिए BooPlayer बंद होगा। नए आइकन से इसे दोबारा खोलें।';
 
   @override
   String get interfaceStyleAutomatic => 'स्वचालित';
@@ -656,7 +672,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get interfaceLayout => 'इंटरफ़ेस लेआउट';
 
   @override
-  String get interfaceLayoutSubtitle => 'अगर इस डिवाइस की पहचान ग़लत हो, तो डिटेक्ट किए गए लेआउट की जगह अपनी पसंद का लेआउट चुनें। बदलाव लागू करने के लिए BooPlayer रीस्टार्ट करें।';
+  String get interfaceLayoutSubtitle =>
+      'अगर इस डिवाइस की पहचान ग़लत हो, तो डिटेक्ट किए गए लेआउट की जगह अपनी पसंद का लेआउट चुनें। बदलाव लागू करने के लिए BooPlayer रीस्टार्ट करें।';
 
   @override
   String get interfaceLayoutAutomatic => 'स्वचालित';
@@ -677,7 +694,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get oledMode => 'OLED मोड';
 
   @override
-  String get oledModeSubtitle => 'गहरे काले रंग और अधिक जीवंत आर्टवर्क. OLED डिस्प्ले पर सर्वश्रेष्ठ।';
+  String get oledModeSubtitle =>
+      'गहरे काले रंग और अधिक जीवंत आर्टवर्क. OLED डिस्प्ले पर सर्वश्रेष्ठ।';
 
   @override
   String get oledModeSubtle => 'हल्का';
@@ -686,7 +704,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get oledModeVivid => 'विविड';
 
   @override
-  String get glassQualitySubtitle => 'ऑटो इस डिवाइस के लिए सबसे अच्छा Glass इफ़ेक्ट चुनता है। फ़ुल असली ब्लर लागू करता है; रिड्यूस्ड हल्का Glass इस्तेमाल करता है जो GPU पावर बचाता है।';
+  String get glassQualitySubtitle =>
+      'ऑटो इस डिवाइस के लिए सबसे अच्छा Glass इफ़ेक्ट चुनता है। फ़ुल असली ब्लर लागू करता है; रिड्यूस्ड हल्का Glass इस्तेमाल करता है जो GPU पावर बचाता है।';
 
   @override
   String get glassQualityAuto => 'ऑटो';
@@ -701,7 +720,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get performanceMode => 'प्रदर्शन';
 
   @override
-  String get performanceModeSubtitle => 'ऑटो इस डिवाइस की क्षमता मापता है और कम मेमोरी वाले डिवाइस पर सीमित संसाधन उपयोग करता है, जिससे मेमोरी में कम इमेज रहती हैं और ट्रेलर स्थिर इमेज के रूप में दिखते हैं। यह बदलाव अगली बार ऐप खोलने पर पूरी तरह लागू होगा।';
+  String get performanceModeSubtitle =>
+      'ऑटो इस डिवाइस की क्षमता मापता है और कम मेमोरी वाले डिवाइस पर सीमित संसाधन उपयोग करता है, जिससे मेमोरी में कम इमेज रहती हैं और ट्रेलर स्थिर इमेज के रूप में दिखते हैं। यह बदलाव अगली बार ऐप खोलने पर पूरी तरह लागू होगा।';
 
   @override
   String get performanceModeAuto => 'ऑटो';
@@ -716,7 +736,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get rendererMode => 'रेंडरर';
 
   @override
-  String get rendererModeSubtitle => 'ऑटो उन डिवाइस पर Impeller का उपयोग करता है जिनके ग्राफ़िक्स इसे आसानी से चला सकते हैं, और बाक़ी सभी जगह Skia का। अगर एनीमेशन या वीडियो ठीक न दिखें, तो Skia चुनें। यह बदलाव अगली बार ऐप खोलने पर लागू होगा।';
+  String get rendererModeSubtitle =>
+      'ऑटो उन डिवाइस पर Impeller का उपयोग करता है जिनके ग्राफ़िक्स इसे आसानी से चला सकते हैं, और बाक़ी सभी जगह Skia का। अगर एनीमेशन या वीडियो ठीक न दिखें, तो Skia चुनें। यह बदलाव अगली बार ऐप खोलने पर लागू होगा।';
 
   @override
   String get rendererModeAuto => 'ऑटो';
@@ -725,22 +746,26 @@ class AppLocalizationsHi extends AppLocalizations {
   String get rendererModeSkia => 'Skia';
 
   @override
-  String get trailerPreviewHeldBack => 'बंद है क्योंकि इस डिवाइस के लिए परफ़ॉर्मेंस \'कम\' पर सेट है';
+  String get trailerPreviewHeldBack =>
+      'बंद है क्योंकि इस डिवाइस के लिए परफ़ॉर्मेंस \'कम\' पर सेट है';
 
   @override
-  String get settingsAppearanceThemeSubtitle => 'ऐप को पुनरारंभ किए बिना BooPlayer और Neon Pulse के बीच स्विच करें';
+  String get settingsAppearanceThemeSubtitle =>
+      'ऐप को पुनरारंभ किए बिना BooPlayer और Neon Pulse के बीच स्विच करें';
 
   @override
   String get customThemeTitle => 'कस्टम थीम';
 
   @override
-  String get customThemeSubtitle => 'कस्टम थीम पूरे Moonfin में विज़ुअल एलिमेंट बदल देती हैं। अपनी पसंद के अनुसार इनमें से कोई विकल्प चुनें।';
+  String get customThemeSubtitle =>
+      'कस्टम थीम पूरे Moonfin में विज़ुअल एलिमेंट बदल देती हैं। अपनी पसंद के अनुसार इनमें से कोई विकल्प चुनें।';
 
   @override
   String get keyboardStyle => 'कीबोर्ड स्टाइल';
 
   @override
-  String get keyboardStyleDescription => 'नेटिव आपके टीवी का अपना कीबोर्ड इस्तेमाल करता है. क्लासिक ओरिजिनल Moonfin कीबोर्ड है. ग्लास बड़े बटन वाला फ़्रॉस्टेड पैनल है. डॉक्ड स्क्रीन के निचले हिस्से में रहता है और आप जो टाइप करते हैं, वह बटन के ऊपर दिखाता है।';
+  String get keyboardStyleDescription =>
+      'नेटिव आपके टीवी का अपना कीबोर्ड इस्तेमाल करता है. क्लासिक ओरिजिनल Moonfin कीबोर्ड है. ग्लास बड़े बटन वाला फ़्रॉस्टेड पैनल है. डॉक्ड स्क्रीन के निचले हिस्से में रहता है और आप जो टाइप करते हैं, वह बटन के ऊपर दिखाता है।';
 
   @override
   String get keyboardStyleNative => 'नेटिव';
@@ -770,34 +795,40 @@ class AppLocalizationsHi extends AppLocalizations {
   String get gamepadNavigation => 'गेमपैड नेविगेशन';
 
   @override
-  String get gamepadNavigationDescription => 'कनेक्ट किए गए गेम कंट्रोलर से फ़ोकस बदलने और आइटम चुनने दें';
+  String get gamepadNavigationDescription =>
+      'कनेक्ट किए गए गेम कंट्रोलर से फ़ोकस बदलने और आइटम चुनने दें';
 
   @override
   String get themeMoonfin => 'Moonfin';
 
   @override
-  String get themeMoonfinSubtitle => 'वर्तमान Moonfin देखो आप सभी को पसंद आ गया है';
+  String get themeMoonfinSubtitle =>
+      'वर्तमान Moonfin देखो आप सभी को पसंद आ गया है';
 
   @override
   String get themeNeonPulse => 'नियॉन पल्स';
 
   @override
-  String get themeNeonPulseSubtitle => 'मैजेंटा चमक, सियान टेक्स्ट और मजबूत क्रोम कंट्रास्ट के साथ सिंथवेव स्टाइल';
+  String get themeNeonPulseSubtitle =>
+      'मैजेंटा चमक, सियान टेक्स्ट और मजबूत क्रोम कंट्रास्ट के साथ सिंथवेव स्टाइल';
 
   @override
   String get themeGlass => 'Glass';
 
   @override
-  String get themeGlassSubtitle => 'लिक्विड-ग्लास स्टाइलिंग, बहते ग्रेडिएंट बैकड्रॉप, फ़्रॉस्टेड सतहों और Apple-ब्लू एक्सेंट के साथ';
+  String get themeGlassSubtitle =>
+      'लिक्विड-ग्लास स्टाइलिंग, बहते ग्रेडिएंट बैकड्रॉप, फ़्रॉस्टेड सतहों और Apple-ब्लू एक्सेंट के साथ';
 
   @override
   String get theme8BitHero => '8-bit Hero';
 
   @override
-  String get theme8BitHeroSubtitle => 'रेट्रो पिक्सेल-आर्ट स्टाइलिंग, चंकी पैलेट, ब्लॉकी बॉर्डर, गहरे ड्रॉप-शैडो और पिक्सेल फ़ॉन्ट के साथ';
+  String get theme8BitHeroSubtitle =>
+      'रेट्रो पिक्सेल-आर्ट स्टाइलिंग, चंकी पैलेट, ब्लॉकी बॉर्डर, गहरे ड्रॉप-शैडो और पिक्सेल फ़ॉन्ट के साथ';
 
   @override
-  String get embyConnectSignInSubtitle => 'Emby कनेक्ट या चयनित सर्वर से संपर्क करते समय नेटवर्क त्रुटि';
+  String get embyConnectSignInSubtitle =>
+      'Emby कनेक्ट या चयनित सर्वर से संपर्क करते समय नेटवर्क त्रुटि';
 
   @override
   String get emailOrUsername => 'ईमेल या उपयोगकर्ता का नाम';
@@ -812,28 +843,34 @@ class AppLocalizationsHi extends AppLocalizations {
   String get noLinkedServers => 'इस Emby कनेक्ट खाते से कोई सर्वर लिंक नहीं है';
 
   @override
-  String get invalidEmbyConnectCredentials => 'अमान्य Emby क्रेडेंशियल कनेक्ट करें';
+  String get invalidEmbyConnectCredentials =>
+      'अमान्य Emby क्रेडेंशियल कनेक्ट करें';
 
   @override
-  String get invalidEmbyConnectLogin => 'अमान्य Emby उपयोगकर्ता नाम या पासवर्ड कनेक्ट करें';
+  String get invalidEmbyConnectLogin =>
+      'अमान्य Emby उपयोगकर्ता नाम या पासवर्ड कनेक्ट करें';
 
   @override
-  String get embyConnectExchangeNotSupported => 'सर्वर Emby कनेक्ट एक्सचेंज का समर्थन नहीं करता है';
+  String get embyConnectExchangeNotSupported =>
+      'सर्वर Emby कनेक्ट एक्सचेंज का समर्थन नहीं करता है';
 
   @override
-  String get embyConnectNetworkError => 'Emby कनेक्ट या चयनित सर्वर से संपर्क करते समय नेटवर्क त्रुटि';
+  String get embyConnectNetworkError =>
+      'Emby कनेक्ट या चयनित सर्वर से संपर्क करते समय नेटवर्क त्रुटि';
 
   @override
   String get signInWithPlex => 'Plex से साइन इन करें';
 
   @override
-  String get plexLinkInstructions => 'किसी भी डिवाइस पर plex.tv/link पर जाएँ और यह कोड दर्ज करें';
+  String get plexLinkInstructions =>
+      'किसी भी डिवाइस पर plex.tv/link पर जाएँ और यह कोड दर्ज करें';
 
   @override
   String get plexOpenLink => 'plex.tv/link खोलें';
 
   @override
-  String get plexWaitingForApproval => 'कोड को आपकी मंज़ूरी मिलने की प्रतीक्षा हो रही है..।';
+  String get plexWaitingForApproval =>
+      'कोड को आपकी मंज़ूरी मिलने की प्रतीक्षा हो रही है..।';
 
   @override
   String get plexSignInWithPassword => 'पासवर्ड से साइन इन करें';
@@ -854,7 +891,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get noReachableAddress => 'कोई पहुंच योग्य पता नहीं दिया गया';
 
   @override
-  String get invalidServerExchangeResponse => 'सर्वर एक्सचेंज एंडपॉइंट से अमान्य प्रतिक्रिया';
+  String get invalidServerExchangeResponse =>
+      'सर्वर एक्सचेंज एंडपॉइंट से अमान्य प्रतिक्रिया';
 
   @override
   String unableToConnectTo(String target) {
@@ -865,7 +903,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get exitApp => 'BooPlayer से बाहर निकलें?';
 
   @override
-  String get exitAppConfirmation => 'क्या आप निश्चित हैं आपकी बाहर निकलने की इच्छा है?';
+  String get exitAppConfirmation =>
+      'क्या आप निश्चित हैं आपकी बाहर निकलने की इच्छा है?';
 
   @override
   String get exit => 'बाहर निकलना';
@@ -904,7 +943,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get gameEmulatorSettings => 'एमुलेटर सेटिंग्स';
 
   @override
-  String get gameNoCoreOptions => 'इस कोर में कोई एडजस्ट करने लायक विकल्प नहीं है।';
+  String get gameNoCoreOptions =>
+      'इस कोर में कोई एडजस्ट करने लायक विकल्प नहीं है।';
 
   @override
   String get gameHoldToOpenMenu => 'मेन्यू खोलने के लिए दबाए रखें';
@@ -922,16 +962,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get gameSavingBeforeExit => 'सहेजा जा रहा है…';
 
   @override
-  String get gameSaveFailedStillPlaying => 'स्थिति सहेजी नहीं जा सकी। खेलना जारी है।';
+  String get gameSaveFailedStillPlaying =>
+      'स्थिति सहेजी नहीं जा सकी। खेलना जारी है।';
 
   @override
-  String get gamePlaybackUnsupported => 'इस डिवाइस पर अभी गेम खेलना समर्थित नहीं है।';
+  String get gamePlaybackUnsupported =>
+      'इस डिवाइस पर अभी गेम खेलना समर्थित नहीं है।';
 
   @override
   String get noHomeRowsLoaded => 'कोई होम रो लोड नहीं किया जा सका';
 
   @override
-  String get noHomeRowsHint => 'सक्रिय होम अनुभागों को ताज़ा करने या कम करने का प्रयास करें।';
+  String get noHomeRowsHint =>
+      'सक्रिय होम अनुभागों को ताज़ा करने या कम करने का प्रयास करें।';
 
   @override
   String get retryHomeRows => 'होम पंक्तियाँ पुनः प्रयास करें';
@@ -967,7 +1010,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get browseByLetter => 'पत्र द्वारा ब्राउज़ करें';
 
   @override
-  String get alphabeticalBrowsePlaceholder => 'यहां वर्णमाला क्रम में ब्राउज़ दिखाई देगा';
+  String get alphabeticalBrowsePlaceholder =>
+      'यहां वर्णमाला क्रम में ब्राउज़ दिखाई देगा';
 
   @override
   String get suggestions => 'सुझाव';
@@ -1098,7 +1142,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get bookmarks => 'बुकमार्क';
 
   @override
-  String get noSavedBookmarks => 'इस शीर्षक के लिए अभी तक कोई सहेजा गया बुकमार्क नहीं है.';
+  String get noSavedBookmarks =>
+      'इस शीर्षक के लिए अभी तक कोई सहेजा गया बुकमार्क नहीं है.';
 
   @override
   String get openBook => 'किताब खोलें';
@@ -1191,25 +1236,30 @@ class AppLocalizationsHi extends AppLocalizations {
   String get pickUpAgain => 'फिर से उठाओ';
 
   @override
-  String get bookHighlightsDescription => 'हाइलाइट्स, पसंदीदा या पढ़ने की प्रगति वाली आपकी किताबें।';
+  String get bookHighlightsDescription =>
+      'हाइलाइट्स, पसंदीदा या पढ़ने की प्रगति वाली आपकी किताबें।';
 
   @override
   String get handPickedFromLibrary => 'आपकी लाइब्रेरी से हाथ से चुना गया।';
 
   @override
-  String get handPickedFromListeningQueue => 'आपकी सुनने वाली कतार से हाथ से चुना गया।';
+  String get handPickedFromListeningQueue =>
+      'आपकी सुनने वाली कतार से हाथ से चुना गया।';
 
   @override
-  String get booksWithHighlights => 'हाइलाइट्स, पसंदीदा या पढ़ने की प्रगति वाली किताबें।';
+  String get booksWithHighlights =>
+      'हाइलाइट्स, पसंदीदा या पढ़ने की प्रगति वाली किताबें।';
 
   @override
   String get jumpBackNarration => 'अपनी जगह की तलाश किए बिना कथन में वापस आएँ।';
 
   @override
-  String get unreadBooksReady => 'अपठित पुस्तकें अगले शांत घंटे के लिए तैयार हैं।';
+  String get unreadBooksReady =>
+      'अपठित पुस्तकें अगले शांत घंटे के लिए तैयार हैं।';
 
   @override
-  String get quickAccessFavorites => 'जिन पुस्तकों पर आप बार-बार आते हैं उन तक त्वरित पहुंच।';
+  String get quickAccessFavorites =>
+      'जिन पुस्तकों पर आप बार-बार आते हैं उन तक त्वरित पहुंच।';
 
   @override
   String get searchAudiobooks => 'ऑडियोबुक खोजें';
@@ -1277,7 +1327,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get noBookmarkedItems => 'अभी तक कोई बुकमार्क किया गया आइटम नहीं';
 
   @override
-  String get nothingMatchesSection => 'अभी तक इस अनुभाग से कुछ भी मेल नहीं खाता है. कोई अन्य टैब आज़माएँ या लाइब्रेरी सिंक समाप्त होने के बाद वापस आएँ।';
+  String get nothingMatchesSection =>
+      'अभी तक इस अनुभाग से कुछ भी मेल नहीं खाता है. कोई अन्य टैब आज़माएँ या लाइब्रेरी सिंक समाप्त होने के बाद वापस आएँ।';
 
   @override
   String get audiobooks => 'ऑडियो पुस्तकें';
@@ -1356,7 +1407,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get noBooksFound => 'इस लेखक के लिए कोई पुस्तक नहीं मिली.';
 
   @override
-  String get noBooksFoundDescription => 'इस लाइब्रेरी में अभी कोई किताब, ऑडियोबुक या कॉमिक्स नहीं है।';
+  String get noBooksFoundDescription =>
+      'इस लाइब्रेरी में अभी कोई किताब, ऑडियोबुक या कॉमिक्स नहीं है।';
 
   @override
   String bookPercentRead(int percent) {
@@ -1387,7 +1439,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get overview => 'सिंहावलोकन';
 
   @override
-  String get noLibrivoxDescription => 'इस शीर्षक के लिए LibriVox द्वारा अभी तक कोई विवरण उपलब्ध नहीं कराया गया है।';
+  String get noLibrivoxDescription =>
+      'इस शीर्षक के लिए LibriVox द्वारा अभी तक कोई विवरण उपलब्ध नहीं कराया गया है।';
 
   @override
   String get readers => 'पाठकों';
@@ -1418,7 +1471,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get noOpenLibraryOverview => 'इस शीर्षक के लिए Open Library से अभी तक कोई अवलोकन उपलब्ध नहीं है।';
+  String get noOpenLibraryOverview =>
+      'इस शीर्षक के लिए Open Library से अभी तक कोई अवलोकन उपलब्ध नहीं है।';
 
   @override
   String get subjects => 'विषयों';
@@ -1525,7 +1579,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get authorDetails => 'लेखक विवरण';
 
   @override
-  String get noOverviewAvailable => 'इस शीर्षक के लिए अभी तक कोई अवलोकन उपलब्ध नहीं है.';
+  String get noOverviewAvailable =>
+      'इस शीर्षक के लिए अभी तक कोई अवलोकन उपलब्ध नहीं है.';
 
   @override
   String get noBiographyAvailable => 'इस लेखक की कोई जीवनी उपलब्ध नहीं है.';
@@ -1747,7 +1802,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get downloadedTracksDeleted => 'डाउनलोड किए गए ट्रैक हटा दिए गए';
 
   @override
-  String get downloadedTracksDeleteFailed => 'कुछ डाउनलोड किए गए ट्रैक हटाए नहीं जा सके';
+  String get downloadedTracksDeleteFailed =>
+      'कुछ डाउनलोड किए गए ट्रैक हटाए नहीं जा सके';
 
   @override
   String get noTracksLoaded => 'कोई ट्रैक लोड नहीं किया गया';
@@ -1794,7 +1850,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get downloadSubtitlesLabel => 'उपशीर्षक डाउनलोड करें...';
 
   @override
-  String get searchOpenSubtitlesPlugin => 'OpenSubtitles प्लगइन का उपयोग करके खोजें';
+  String get searchOpenSubtitlesPlugin =>
+      'OpenSubtitles प्लगइन का उपयोग करके खोजें';
 
   @override
   String get downloadSubtitles => 'उपशीर्षक डाउनलोड करें';
@@ -1817,7 +1874,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get subtitleDownloadedPending => 'उपशीर्षक डाउनलोड किया गया. Jellyfin आइटम को रीफ्रेश करते समय इसे प्रदर्शित होने में कुछ समय लग सकता है।';
+  String get subtitleDownloadedPending =>
+      'उपशीर्षक डाउनलोड किया गया. Jellyfin आइटम को रीफ्रेश करते समय इसे प्रदर्शित होने में कुछ समय लग सकता है।';
 
   @override
   String noRemoteSubtitlesFound(String language) {
@@ -1854,7 +1912,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get originalFileNoReencoding => 'मूल फ़ाइल, कोई पुनः एन्कोडिंग नहीं';
 
   @override
-  String get originalFilesNoReencoding => 'मूल फ़ाइलें, कोई पुनः एन्कोडिंग नहीं';
+  String get originalFilesNoReencoding =>
+      'मूल फ़ाइलें, कोई पुनः एन्कोडिंग नहीं';
 
   @override
   String get noEpisodesLoaded => 'कोई एपिसोड लोड नहीं किया गया';
@@ -2146,7 +2205,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get castingUnavailableOffline => 'ऑफ़लाइन प्लेबैक के दौरान कास्टिंग अनुपलब्ध है.';
+  String get castingUnavailableOffline =>
+      'ऑफ़लाइन प्लेबैक के दौरान कास्टिंग अनुपलब्ध है.';
 
   @override
   String castActionFailed(String label, String error) {
@@ -2297,10 +2357,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get keyboardShortcutsTitle => 'कीबोर्ड शॉर्टकट';
 
   @override
-  String get keyboardShortcutsSubtitle => 'ऐप, वीडियो प्लेयर और रीडर के लिए कुंजियाँ';
+  String get keyboardShortcutsSubtitle =>
+      'ऐप, वीडियो प्लेयर और रीडर के लिए कुंजियाँ';
 
   @override
-  String get keyboardShortcutsPlayerHint => 'प्लेयर छोड़े बिना यह सूची देखने के लिए वीडियो चलते समय ? या F1 दबाएँ।';
+  String get keyboardShortcutsPlayerHint =>
+      'प्लेयर छोड़े बिना यह सूची देखने के लिए वीडियो चलते समय ? या F1 दबाएँ।';
 
   @override
   String get keyboardShortcutsSectionApp => 'हर जगह';
@@ -2312,7 +2374,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get keyboardShortcutsSectionPlayer => 'वीडियो प्लेयर';
 
   @override
-  String get keyboardShortcutsSectionPlayerScope => 'वीडियो खुला हो, चल रहा हो या रुका हो';
+  String get keyboardShortcutsSectionPlayerScope =>
+      'वीडियो खुला हो, चल रहा हो या रुका हो';
 
   @override
   String get keyboardShortcutsSectionReader => 'किताब और कॉमिक रीडर';
@@ -2381,13 +2444,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get shortcutPlayPause => 'चलाएँ या रोकें';
 
   @override
-  String get shortcutShowControlsOrPlayPause => 'कंट्रोल दिखाएँ, या दिख रहे हों तो चलाएँ/रोकें';
+  String get shortcutShowControlsOrPlayPause =>
+      'कंट्रोल दिखाएँ, या दिख रहे हों तो चलाएँ/रोकें';
 
   @override
-  String get shortcutSeekBack => 'पीछे स्किप करें (ज़्यादा पीछे जाने के लिए दबाए रखें)';
+  String get shortcutSeekBack =>
+      'पीछे स्किप करें (ज़्यादा पीछे जाने के लिए दबाए रखें)';
 
   @override
-  String get shortcutSeekForward => 'आगे स्किप करें (ज़्यादा आगे जाने के लिए दबाए रखें)';
+  String get shortcutSeekForward =>
+      'आगे स्किप करें (ज़्यादा आगे जाने के लिए दबाए रखें)';
 
   @override
   String get shortcutVolumeUp => 'आवाज़ बढ़ाएँ';
@@ -2417,7 +2483,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get shortcutRecropBlackBars => 'काली पट्टियाँ फिर से क्रॉप करें';
 
   @override
-  String get shortcutLeaveFullscreenOrStop => 'फ़ुलस्क्रीन से बाहर आएँ, या फ़ुलस्क्रीन न होने पर बंद करें';
+  String get shortcutLeaveFullscreenOrStop =>
+      'फ़ुलस्क्रीन से बाहर आएँ, या फ़ुलस्क्रीन न होने पर बंद करें';
 
   @override
   String get shortcutHideControls => 'कंट्रोल छिपाएँ';
@@ -2498,7 +2565,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get videoRenderer => 'वीडियो रेंडरर';
 
   @override
-  String get videoRendererDescription => 'नेटिव विंडो सबसे स्मूद मोशन देती है और HDR को बिना बदले डिस्प्ले पर भेजती है. अगर वीडियो सही से न चले, तो कोई दूसरा विकल्प आज़माएँ।';
+  String get videoRendererDescription =>
+      'नेटिव विंडो सबसे स्मूद मोशन देती है और HDR को बिना बदले डिस्प्ले पर भेजती है. अगर वीडियो सही से न चले, तो कोई दूसरा विकल्प आज़माएँ।';
 
   @override
   String get videoRendererNativeWindow => 'नेटिव विंडो (सुझाया गया)';
@@ -2535,13 +2603,16 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get epubUnavailableOnPlatform => 'EPUB रेंडरिंग इन-ऐप अभी इस प्लेटफ़ॉर्म पर उपलब्ध नहीं है।';
+  String get epubUnavailableOnPlatform =>
+      'EPUB रेंडरिंग इन-ऐप अभी इस प्लेटफ़ॉर्म पर उपलब्ध नहीं है।';
 
   @override
-  String get bookReadingUnavailableTitle => 'Apple TV पर किताबें नहीं पढ़ी जा सकतीं';
+  String get bookReadingUnavailableTitle =>
+      'Apple TV पर किताबें नहीं पढ़ी जा सकतीं';
 
   @override
-  String get bookReadingUnavailableMessage => 'इसे पढ़ने के लिए किसी फ़ोन, टैबलेट या कंप्यूटर पर BooPlayer में खोलें. ऑडियोबुक यहाँ अभी भी चलती हैं।';
+  String get bookReadingUnavailableMessage =>
+      'इसे पढ़ने के लिए किसी फ़ोन, टैबलेट या कंप्यूटर पर BooPlayer में खोलें. ऑडियोबुक यहाँ अभी भी चलती हैं।';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -2549,7 +2620,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get embeddedRenderingUnavailable => 'इस प्लेटफ़ॉर्म पर एंबेडेड दस्तावेज़ रेंडरिंग उपलब्ध नहीं है।';
+  String get embeddedRenderingUnavailable =>
+      'इस प्लेटफ़ॉर्म पर एंबेडेड दस्तावेज़ रेंडरिंग उपलब्ध नहीं है।';
 
   @override
   String get couldNotOpenExternalViewer => 'बाहरी व्यूअर नहीं खुल सका.';
@@ -2570,10 +2642,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get noBookmarksYet => 'अभी तक कोई बुकमार्क नहीं.\nअपनी स्थिति बचाने के लिए पढ़ते समय बुकमार्क आइकन पर टैप करें।';
+  String get noBookmarksYet =>
+      'अभी तक कोई बुकमार्क नहीं.\nअपनी स्थिति बचाने के लिए पढ़ते समय बुकमार्क आइकन पर टैप करें।';
 
   @override
-  String get noTableOfContentsAvailable => 'सामग्री की कोई तालिका उपलब्ध नहीं है';
+  String get noTableOfContentsAvailable =>
+      'सामग्री की कोई तालिका उपलब्ध नहीं है';
 
   @override
   String pageLabel(int number) {
@@ -2675,7 +2749,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get reloadReaderPlatformHint => 'समर्थित प्लेटफ़ॉर्म लक्ष्य (एंड्रॉइड, आईओएस, मैकओएस) पर स्विच करने के बाद रीलोड रीडर का उपयोग करें।';
+  String get reloadReaderPlatformHint =>
+      'समर्थित प्लेटफ़ॉर्म लक्ष्य (एंड्रॉइड, आईओएस, मैकओएस) पर स्विच करने के बाद रीलोड रीडर का उपयोग करें।';
 
   @override
   String get openExternally => 'बाह्य रूप से खोलें';
@@ -2757,7 +2832,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get addedToFavoriteChannels => 'पसंदीदा चैनलों में जोड़ा गया';
 
   @override
-  String get failedToUpdateFavoriteChannel => 'पसंदीदा चैनल अपडेट करने में विफल';
+  String get failedToUpdateFavoriteChannel =>
+      'पसंदीदा चैनल अपडेट करने में विफल';
 
   @override
   String get unfavoriteChannel => 'पसंदीदा चैनल';
@@ -2774,31 +2850,38 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get noUpcomingSeriesRecording => 'सीरीज़ रिकॉर्डिंग शेड्यूल की गई है, लेकिन गाइड में कोई आगामी एपिसोड नहीं है';
+  String get noUpcomingSeriesRecording =>
+      'सीरीज़ रिकॉर्डिंग शेड्यूल की गई है, लेकिन गाइड में कोई आगामी एपिसोड नहीं है';
 
   @override
-  String get seriesRecordingSkipsShowing => 'सीरीज़ रिकॉर्डिंग इस प्रसारण को छोड़ देगी';
+  String get seriesRecordingSkipsShowing =>
+      'सीरीज़ रिकॉर्डिंग इस प्रसारण को छोड़ देगी';
 
   @override
-  String get seriesRecordingEpisodesQuestion => 'कौन से एपिसोड रिकॉर्ड किए जाएँ?';
+  String get seriesRecordingEpisodesQuestion =>
+      'कौन से एपिसोड रिकॉर्ड किए जाएँ?';
 
   @override
   String get seriesRecordingAllEpisodes => 'सभी एपिसोड';
 
   @override
-  String get seriesRecordingAllEpisodesDescription => 'हर प्रसारण, दोहराए गए प्रसारण सहित';
+  String get seriesRecordingAllEpisodesDescription =>
+      'हर प्रसारण, दोहराए गए प्रसारण सहित';
 
   @override
-  String get seriesRecordingNotRecordedEpisodes => 'अभी तक रिकॉर्ड न हुए एपिसोड';
+  String get seriesRecordingNotRecordedEpisodes =>
+      'अभी तक रिकॉर्ड न हुए एपिसोड';
 
   @override
-  String get seriesRecordingNotRecordedEpisodesDescription => 'आपकी लाइब्रेरी में पहले से मौजूद एपिसोड छोड़ देता है और हर एपिसोड एक बार रिकॉर्ड करता है';
+  String get seriesRecordingNotRecordedEpisodesDescription =>
+      'आपकी लाइब्रेरी में पहले से मौजूद एपिसोड छोड़ देता है और हर एपिसोड एक बार रिकॉर्ड करता है';
 
   @override
   String get seriesRecordingNewEpisodesOnly => 'केवल नए एपिसोड';
 
   @override
-  String get seriesRecordingNewEpisodesOnlyDescription => 'सिर्फ़ पहला प्रसारण, कोई दोहराव नहीं';
+  String get seriesRecordingNewEpisodesOnlyDescription =>
+      'सिर्फ़ पहला प्रसारण, कोई दोहराव नहीं';
 
   @override
   String get seriesRecordingSettings => 'सीरीज़ सेटिंग्स';
@@ -2807,7 +2890,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get seriesRecordingUpdated => 'सीरीज़ रिकॉर्डिंग अपडेट हो गई';
 
   @override
-  String get failedToUpdateSeriesRecording => 'सीरीज़ रिकॉर्डिंग अपडेट नहीं की जा सकी';
+  String get failedToUpdateSeriesRecording =>
+      'सीरीज़ रिकॉर्डिंग अपडेट नहीं की जा सकी';
 
   @override
   String get recordCurrentEpisode => 'यह एपिसोड रिकॉर्ड करें';
@@ -2840,7 +2924,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get seriesRecordingCancelled => 'सीरीज़ रिकॉर्डिंग रद्द हो गई';
 
   @override
-  String get unableToCreateSeriesRecording => 'सीरीज़ रिकॉर्डिंग नहीं बनाई जा सकी';
+  String get unableToCreateSeriesRecording =>
+      'सीरीज़ रिकॉर्डिंग नहीं बनाई जा सकी';
 
   @override
   String get watch => 'देखें';
@@ -2852,7 +2937,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get liveTvWatchFromStart => 'शुरू से देखें';
 
   @override
-  String get liveTvRecordingFromStartPrompt => 'यह कार्यक्रम रिकॉर्ड हो रहा है, इसलिए आप इसे शुरुआत से देख सकते हैं।';
+  String get liveTvRecordingFromStartPrompt =>
+      'यह कार्यक्रम रिकॉर्ड हो रहा है, इसलिए आप इसे शुरुआत से देख सकते हैं।';
 
   @override
   String get close => 'बंद करें';
@@ -2863,10 +2949,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get playbackStreamLost => 'प्लेबैक बंद हो गया और इसे फिर से शुरू नहीं किया जा सका।';
+  String get playbackStreamLost =>
+      'प्लेबैक बंद हो गया और इसे फिर से शुरू नहीं किया जा सका।';
 
   @override
-  String get playbackVideoUnsupported => 'यह डिवाइस इस वीडियो के फ़ॉर्मैट को नहीं चला सकता. कोई बाहरी प्लेयर आज़माएँ।';
+  String get playbackVideoUnsupported =>
+      'यह डिवाइस इस वीडियो के फ़ॉर्मैट को नहीं चला सकता. कोई बाहरी प्लेयर आज़माएँ।';
 
   @override
   String liveReconnecting(int attempt, int total) {
@@ -2923,7 +3011,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get failedToCancelRecording => 'रिकॉर्डिंग रद्द करने में विफल';
 
   @override
-  String get failedToLoadSeriesRecordings => 'श्रृंखला रिकॉर्डिंग लोड करने में विफल';
+  String get failedToLoadSeriesRecordings =>
+      'श्रृंखला रिकॉर्डिंग लोड करने में विफल';
 
   @override
   String get noSeriesRecordings => 'कोई श्रृंखला रिकॉर्डिंग नहीं';
@@ -2940,7 +3029,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get failedToCancelSeriesRecording => 'श्रृंखला रिकॉर्डिंग रद्द करने में विफल';
+  String get failedToCancelSeriesRecording =>
+      'श्रृंखला रिकॉर्डिंग रद्द करने में विफल';
 
   @override
   String get searchThisLibrary => 'यह लाइब्रेरी खोजें...';
@@ -3143,7 +3233,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get savedMediaNoDownloads => 'अभी कुछ भी सहेजा नहीं गया';
 
   @override
-  String get savedMediaNoDownloadsDetail => 'आपके शुरू किए गए डाउनलोड यहाँ दिखेंगे और बिना कनेक्शन के चलेंगे।';
+  String get savedMediaNoDownloadsDetail =>
+      'आपके शुरू किए गए डाउनलोड यहाँ दिखेंगे और बिना कनेक्शन के चलेंगे।';
 
   @override
   String get savedMediaNoActiveDownloads => 'अभी कुछ डाउनलोड नहीं हो रहा है';
@@ -3207,7 +3298,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get deleteAllDownloads => 'सभी डाउनलोड हटाएँ';
 
   @override
-  String get deleteAllDownloadsWarning => 'यह सभी डाउनलोड की गई मीडिया फ़ाइलों को हटा देगा और इसे पूर्ववत नहीं किया जा सकेगा।';
+  String get deleteAllDownloadsWarning =>
+      'यह सभी डाउनलोड की गई मीडिया फ़ाइलों को हटा देगा और इसे पूर्ववत नहीं किया जा सकेगा।';
 
   @override
   String get deleteAll => 'सभी हटा दो';
@@ -3289,7 +3381,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get administration => 'प्रशासन';
 
   @override
-  String get serverSettingsUsersLibraries => 'सर्वर सेटिंग्स, उपयोगकर्ता, लाइब्रेरीज़';
+  String get serverSettingsUsersLibraries =>
+      'सर्वर सेटिंग्स, उपयोगकर्ता, लाइब्रेरीज़';
 
   @override
   String get customization => 'अनुकूलन';
@@ -3304,7 +3397,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get pluginAndRequests => 'प्लगइन और अनुरोध';
 
   @override
-  String get customizeAccountPlaybackInterface => 'खाता, प्लेबैक और इंटरफ़ेस व्यवहार अनुकूलित करें';
+  String get customizeAccountPlaybackInterface =>
+      'खाता, प्लेबैक और इंटरफ़ेस व्यवहार अनुकूलित करें';
 
   @override
   String optionsCount(int count) {
@@ -3327,7 +3421,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get showPosterLabels => 'पोस्टर लेबल';
 
   @override
-  String get showPosterLabelsSubtitle => 'पोस्टर पर 4K या HDR जैसे लेबल दिखाएँ।';
+  String get showPosterLabelsSubtitle =>
+      'पोस्टर पर 4K या HDR जैसे लेबल दिखाएँ।';
 
   @override
   String get always => 'हमेशा';
@@ -3357,13 +3452,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get seriesThumbnails => 'श्रृंखला थंबनेल';
 
   @override
-  String get seriesThumbnailsDescription => 'केवल एपिसोड: श्रृंखला कलाकृति का उपयोग करें जो प्रत्येक पंक्ति छवि प्रकार से मेल खाती हो';
+  String get seriesThumbnailsDescription =>
+      'केवल एपिसोड: श्रृंखला कलाकृति का उपयोग करें जो प्रत्येक पंक्ति छवि प्रकार से मेल खाती हो';
 
   @override
   String get homeRowInfoOverlay => 'होम पंक्ति जानकारी ओवरले';
 
   @override
-  String get showTitleMetadataOnHomeRows => 'होम पंक्तियाँ ब्राउज़ करते समय शीर्षक और मेटाडेटा दिखाएँ';
+  String get showTitleMetadataOnHomeRows =>
+      'होम पंक्तियाँ ब्राउज़ करते समय शीर्षक और मेटाडेटा दिखाएँ';
 
   @override
   String get clockDisplay => 'घड़ी का प्रदर्शन';
@@ -3384,7 +3481,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get loadingAnimation => 'लोडिंग एनिमेशन';
 
   @override
-  String get loadingAnimationDescription => 'पूरे BooPlayer में इस्तेमाल होने वाले लोडिंग एनिमेशन कस्टमाइज़ करें';
+  String get loadingAnimationDescription =>
+      'पूरे BooPlayer में इस्तेमाल होने वाले लोडिंग एनिमेशन कस्टमाइज़ करें';
 
   @override
   String get loadingAnimationConfiguration => 'लोडिंग एनिमेशन कॉन्फ़िगरेशन';
@@ -3519,16 +3617,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get seasonalFollower => 'फ़ोकस फ़ॉलोअर';
 
   @override
-  String get seasonalFollowerDescription => 'हैलोवीन के प्लैंचेट जैसा एक त्योहारी आइकन होम पर आपके चुने हुए आइटम के साथ चलता है';
+  String get seasonalFollowerDescription =>
+      'हैलोवीन के प्लैंचेट जैसा एक त्योहारी आइकन होम पर आपके चुने हुए आइटम के साथ चलता है';
 
   @override
-  String get seasonalFollowerPointerDescription => 'होम पर माउस पॉइंटर की जगह कोई त्योहार आइकन, जैसे हैलोवीन का प्लैंचेट, दिखेगा';
+  String get seasonalFollowerPointerDescription =>
+      'होम पर माउस पॉइंटर की जगह कोई त्योहार आइकन, जैसे हैलोवीन का प्लैंचेट, दिखेगा';
 
   @override
   String get seasonalRow => 'सीज़नल पंक्ति';
 
   @override
-  String get seasonalRowDescription => 'उपलब्ध होने पर Seerr के सुझावों के साथ, अपनी लाइब्रेरी की हॉलिडे फ़िल्मों की एक पंक्ति दिखाएँ।';
+  String get seasonalRowDescription =>
+      'उपलब्ध होने पर Seerr के सुझावों के साथ, अपनी लाइब्रेरी की हॉलिडे फ़िल्मों की एक पंक्ति दिखाएँ।';
 
   @override
   String get seasonalRowSubtitle => 'सीज़नल';
@@ -3552,13 +3653,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get seasonalRowHolidays => 'छुट्टियाँ';
 
   @override
-  String get seasonalRowHolidaysHint => 'किसी छुट्टी की पंक्ति छिपाने के लिए उसका टिक हटाएँ।';
+  String get seasonalRowHolidaysHint =>
+      'किसी छुट्टी की पंक्ति छिपाने के लिए उसका टिक हटाएँ।';
 
   @override
   String get seasonalRowAllYear => 'साल भर दिखाएँ';
 
   @override
-  String get seasonalRowAllYearDescription => 'छुट्टी की तारीख़ों के बाहर भी छुट्टी वाली पंक्ति दिखाएँ, हर दिन टिक की गई एक अलग छुट्टी।';
+  String get seasonalRowAllYearDescription =>
+      'छुट्टी की तारीख़ों के बाहर भी छुट्टी वाली पंक्ति दिखाएँ, हर दिन टिक की गई एक अलग छुट्टी।';
 
   @override
   String get holidayNewYear => 'नया साल';
@@ -3637,7 +3740,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsScrollWheelAction => 'माउस स्क्रॉल व्हील';
 
   @override
-  String get settingsScrollWheelActionDescription => 'चुनें कि प्लेबैक के दौरान वीडियो पर माउस व्हील स्क्रॉल करने से क्या हो।';
+  String get settingsScrollWheelActionDescription =>
+      'चुनें कि प्लेबैक के दौरान वीडियो पर माउस व्हील स्क्रॉल करने से क्या हो।';
 
   @override
   String get scrollWheelActionOff => 'बंद';
@@ -3661,7 +3765,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get cropBlackBars => 'काली पट्टियाँ क्रॉप करें';
 
   @override
-  String get settingsCropBlackBarsDescription => 'प्लेबैक शुरू होने के बाद वीडियो में शामिल काली पट्टियों (लेटरबॉक्स) का पता लगाकर उन्हें क्रॉप करें और स्क्रीन भरें. प्लेयर के ज़ूम बटन से इन्हें फिर से क्रॉप किया जा सकता है।';
+  String get settingsCropBlackBarsDescription =>
+      'प्लेबैक शुरू होने के बाद वीडियो में शामिल काली पट्टियों (लेटरबॉक्स) का पता लगाकर उन्हें क्रॉप करें और स्क्रीन भरें. प्लेयर के ज़ूम बटन से इन्हें फिर से क्रॉप किया जा सकता है।';
 
   @override
   String get cropBlackBarsRecropInterval => 'फिर से क्रॉप करने का अंतराल';
@@ -3673,10 +3778,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get cropBlackBarsEverySecond => 'हर सेकंड';
 
   @override
-  String get settingsCropBlackBarsIntervalDescription => 'प्लेबैक के दौरान आस्पेक्ट रेशियो में होने वाले बदलावों को ट्रैक करें।';
+  String get settingsCropBlackBarsIntervalDescription =>
+      'प्लेबैक के दौरान आस्पेक्ट रेशियो में होने वाले बदलावों को ट्रैक करें।';
 
   @override
-  String get playerRecroppingBlackBars => 'काली पट्टियाँ फिर से क्रॉप की जा रही हैं';
+  String get playerRecroppingBlackBars =>
+      'काली पट्टियाँ फिर से क्रॉप की जा रही हैं';
 
   @override
   String get playerBlackBarsCropped => 'काली पट्टियाँ क्रॉप हो गईं';
@@ -3685,7 +3792,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get playerNoBlackBarsFound => 'कोई काली पट्टी नहीं मिली';
 
   @override
-  String get playerBlackBarsNotDetected => 'काली पट्टियों का पता नहीं चल सका. किसी ज़्यादा रोशन सीन में फिर से कोशिश करें';
+  String get playerBlackBarsNotDetected =>
+      'काली पट्टियों का पता नहीं चल सका. किसी ज़्यादा रोशन सीन में फिर से कोशिश करें';
 
   @override
   String get stretch => 'खींचना';
@@ -3712,7 +3820,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get trickPlay => 'ट्रिक प्ले';
 
   @override
-  String get showPreviewThumbnailsWhenSeeking => 'मांगते समय पूर्वावलोकन थंबनेल दिखाएं';
+  String get showPreviewThumbnailsWhenSeeking =>
+      'मांगते समय पूर्वावलोकन थंबनेल दिखाएं';
 
   @override
   String get trickplayDisplayStyleSingle => 'एक थंबनेल';
@@ -3724,7 +3833,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get trickplayModeFull => 'फ़ुल स्क्रीन';
 
   @override
-  String get trickplaySettingsPreviewHint => 'स्क्रबिंग का प्रीव्यू देखने के लिए स्लाइडर खींचें';
+  String get trickplaySettingsPreviewHint =>
+      'स्क्रबिंग का प्रीव्यू देखने के लिए स्लाइडर खींचें';
 
   @override
   String get trickplayPreviewScale => 'प्रीव्यू आकार';
@@ -3736,49 +3846,57 @@ class AppLocalizationsHi extends AppLocalizations {
   String get trickplayFollowScrubPosition => 'स्क्रब पोज़ीशन के साथ प्रीव्यू';
 
   @override
-  String get trickplayFollowScrubPositionSubtitle => 'बीच में टिके रहने के बजाय, स्क्रब करने पर प्रीव्यू सीकबार के साथ खिसकता है';
+  String get trickplayFollowScrubPositionSubtitle =>
+      'बीच में टिके रहने के बजाय, स्क्रब करने पर प्रीव्यू सीकबार के साथ खिसकता है';
 
   @override
   String get trickplayPauseWhileScrubbing => 'स्क्रब करते समय रोकें';
 
   @override
-  String get trickplayPauseWhileScrubbingSubtitle => 'आगे-पीछे करते समय प्लेबैक रुक जाता है और चलाएँ बटन दबाने पर फिर से शुरू होता है. प्लेबैक जारी रखने और सीधे नई जगह पर जाने के लिए इसे बंद करें';
+  String get trickplayPauseWhileScrubbingSubtitle =>
+      'आगे-पीछे करते समय प्लेबैक रुक जाता है और चलाएँ बटन दबाने पर फिर से शुरू होता है. प्लेबैक जारी रखने और सीधे नई जगह पर जाने के लिए इसे बंद करें';
 
   @override
   String get showDescriptionOnPause => 'विराम पर विवरण दिखाएँ';
 
   @override
-  String get dimVideoShowOverview => 'वीडियो को मंद करें और रुके रहने पर अवलोकन टेक्स्ट दिखाएं';
+  String get dimVideoShowOverview =>
+      'वीडियो को मंद करें और रुके रहने पर अवलोकन टेक्स्ट दिखाएं';
 
   @override
   String get showChapterMarkers => 'अध्याय चिह्न';
 
   @override
-  String get showChapterMarkersDescription => 'सीक बार पर हर अध्याय की शुरुआत को चिह्नित करें';
+  String get showChapterMarkersDescription =>
+      'सीक बार पर हर अध्याय की शुरुआत को चिह्नित करें';
 
   @override
   String get osdLockButton => 'ओएसडी लॉक बटन';
 
   @override
-  String get osdLockButtonDescription => 'एक लॉक बटन दिखाएं जो लंबे समय तक दबाए जाने तक टच इनपुट को ब्लॉक कर देता है';
+  String get osdLockButtonDescription =>
+      'एक लॉक बटन दिखाएं जो लंबे समय तक दबाए जाने तक टच इनपुट को ब्लॉक कर देता है';
 
   @override
   String get playerSwipeGestures => 'आवाज़ और ब्राइटनेस स्वाइप';
 
   @override
-  String get playerSwipeGesturesDescription => 'बाईं ओर ब्राइटनेस और दाईं ओर आवाज़ बदलने के लिए प्लेयर पर ऊपर या नीचे स्वाइप करें';
+  String get playerSwipeGesturesDescription =>
+      'बाईं ओर ब्राइटनेस और दाईं ओर आवाज़ बदलने के लिए प्लेयर पर ऊपर या नीचे स्वाइप करें';
 
   @override
   String get playerSwipeSeek => 'स्वाइप करके आगे-पीछे करें';
 
   @override
-  String get playerSwipeSeekDescription => 'कंट्रोल छिपे होने पर पीछे या आगे जाने के लिए प्लेयर पर बाईं या दाईं ओर स्वाइप करें';
+  String get playerSwipeSeekDescription =>
+      'कंट्रोल छिपे होने पर पीछे या आगे जाने के लिए प्लेयर पर बाईं या दाईं ओर स्वाइप करें';
 
   @override
   String get invertGestureIndicators => 'जेस्चर इंडिकेटर उलटें';
 
   @override
-  String get invertGestureIndicatorsDescription => 'ब्राइटनेस और आवाज़ के इंडिकेटर स्वाइप वाली तरफ़ या विपरीत तरफ़ दिखाएँ';
+  String get invertGestureIndicatorsDescription =>
+      'ब्राइटनेस और आवाज़ के इंडिकेटर स्वाइप वाली तरफ़ या विपरीत तरफ़ दिखाएँ';
 
   @override
   String get gestureIndicatorSame => 'उसी तरफ़';
@@ -3793,25 +3911,30 @@ class AppLocalizationsHi extends AppLocalizations {
   String get osdButtonsDescription => 'चुनें कि प्लेयर में कौन-से बटन दिखें';
 
   @override
-  String get osdButtonsSectionDescription => 'प्लेबैक कंट्रोल हमेशा दिखते हैं. नीचे की बाकी सभी चीज़ें आपकी पसंद पर हैं और हर तरह के डिवाइस की अपनी अलग सूची होती है।';
+  String get osdButtonsSectionDescription =>
+      'प्लेबैक कंट्रोल हमेशा दिखते हैं. नीचे की बाकी सभी चीज़ें आपकी पसंद पर हैं और हर तरह के डिवाइस की अपनी अलग सूची होती है।';
 
   @override
   String get detailButtons => 'एक्शन बटन';
 
   @override
-  String get detailButtonsDescription => 'चुनें कि विवरण स्क्रीन पर कौन-से बटन दिखें';
+  String get detailButtonsDescription =>
+      'चुनें कि विवरण स्क्रीन पर कौन-से बटन दिखें';
 
   @override
-  String get detailButtonsSectionDescription => 'चलाएँ बटन हमेशा सबसे पहले रहता है और लॉक किए गए बटन हमेशा दिखते हैं. बाकी सब आपकी पसंद पर है और हर तरह के डिवाइस की अपनी अलग सूची होती है।';
+  String get detailButtonsSectionDescription =>
+      'चलाएँ बटन हमेशा सबसे पहले रहता है और लॉक किए गए बटन हमेशा दिखते हैं. बाकी सब आपकी पसंद पर है और हर तरह के डिवाइस की अपनी अलग सूची होती है।';
 
   @override
   String get actionButtonsOnScreen => 'स्क्रीन पर एक्शन बटन';
 
   @override
-  String get actionButtonsOnScreenDescription => 'यह कस्टमाइज़ करें कि \'अधिक कार्रवाइयाँ\' मेनू में समेटे जाने से पहले कितने एक्शन बटन दिखाई दें।';
+  String get actionButtonsOnScreenDescription =>
+      'यह कस्टमाइज़ करें कि \'अधिक कार्रवाइयाँ\' मेनू में समेटे जाने से पहले कितने एक्शन बटन दिखाई दें।';
 
   @override
-  String get actionButtonsOnScreenCappedDescription => 'Stage अधिकतम 5 बटन दिखाता है, Quick Look 6, और स्क्रीन के आधार पर Frost 5 या 6. बाकी बटन \'अधिक\' में होते हैं।';
+  String get actionButtonsOnScreenCappedDescription =>
+      'Stage अधिकतम 5 बटन दिखाता है, Quick Look 6, और स्क्रीन के आधार पर Frost 5 या 6. बाकी बटन \'अधिक\' में होते हैं।';
 
   @override
   String get actionButtonsOnScreenAuto => 'ऑटो (थीम डिफ़ॉल्ट)';
@@ -3826,10 +3949,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get detailMetadata => 'मेटाडेटा पंक्ति';
 
   @override
-  String get detailMetadataDescription => 'चुनें कि विवरण स्क्रीन पर कौन-सा मेटाडेटा दिखे और उसका क्रम बदलें';
+  String get detailMetadataDescription =>
+      'चुनें कि विवरण स्क्रीन पर कौन-सा मेटाडेटा दिखे और उसका क्रम बदलें';
 
   @override
-  String get detailMetadataSectionDescription => 'मेटाडेटा आइटम चालू या बंद करें और विवरण स्क्रीन पर उनके दिखने का क्रम तय करें. हर तरह के डिवाइस की अपनी अलग सूची होती है।';
+  String get detailMetadataSectionDescription =>
+      'मेटाडेटा आइटम चालू या बंद करें और विवरण स्क्रीन पर उनके दिखने का क्रम तय करें. हर तरह के डिवाइस की अपनी अलग सूची होती है।';
 
   @override
   String get detailMetadataYear => 'रिलीज़ वर्ष';
@@ -3844,7 +3969,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get detailMetadataStatus => 'शृंखला स्थिति';
 
   @override
-  String get detailMetadataStatusSubtitle => 'दिखाता है कि सीरीज़ जारी है, समाप्त हो चुकी है या फिर से लौट रही है';
+  String get detailMetadataStatusSubtitle =>
+      'दिखाता है कि सीरीज़ जारी है, समाप्त हो चुकी है या फिर से लौट रही है';
 
   @override
   String get detailMetadataGenres => 'शैलियां';
@@ -3853,22 +3979,26 @@ class AppLocalizationsHi extends AppLocalizations {
   String get detailMetadataSeerrAvailability => 'Seerr उपलब्धता';
 
   @override
-  String get detailMetadataSeerrAvailabilitySubtitle => 'Seerr से अनुरोध और मीडिया की उपलब्धता की स्थिति दिखाता है';
+  String get detailMetadataSeerrAvailabilitySubtitle =>
+      'Seerr से अनुरोध और मीडिया की उपलब्धता की स्थिति दिखाता है';
 
   @override
   String get detailMetadataUpcomingEpisodeDate => 'आगामी एपिसोड';
 
   @override
-  String get detailMetadataUpcomingEpisodeDateSubtitle => 'आगामी रिलीज़ तारीख़ें दिखाने के लिए Sonarr और TMDB का उपयोग करता है';
+  String get detailMetadataUpcomingEpisodeDateSubtitle =>
+      'आगामी रिलीज़ तारीख़ें दिखाने के लिए Sonarr और TMDB का उपयोग करता है';
 
   @override
   String get detailSections => 'सेक्शन';
 
   @override
-  String get detailSectionsDescription => 'चुनें कि विवरण स्क्रीन के कौन-से हिस्से दिखाए जाएँ';
+  String get detailSectionsDescription =>
+      'चुनें कि विवरण स्क्रीन के कौन-से हिस्से दिखाए जाएँ';
 
   @override
-  String get detailSectionsScreenDescription => 'यहाँ केवल वे सेक्शन दिए गए हैं जिन्हें मौजूदा विवरण स्क्रीन स्टाइल दिखा सकता है. किसी एक को छिपाने पर वह हर उस स्टाइल में छिप जाएगा जिसमें वह मौजूद है।';
+  String get detailSectionsScreenDescription =>
+      'यहाँ केवल वे सेक्शन दिए गए हैं जिन्हें मौजूदा विवरण स्क्रीन स्टाइल दिखा सकता है. किसी एक को छिपाने पर वह हर उस स्टाइल में छिप जाएगा जिसमें वह मौजूद है।';
 
   @override
   String get detailSectionGroupHeader => 'हेडर';
@@ -3889,7 +4019,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get detailSectionLogo => 'प्रतीक चिन्ह';
 
   @override
-  String get detailSectionLogoSubtitle => 'बंद होने पर शीर्षक को टेक्स्ट के रूप में दिखाता है';
+  String get detailSectionLogoSubtitle =>
+      'बंद होने पर शीर्षक को टेक्स्ट के रूप में दिखाता है';
 
   @override
   String get detailSectionTagline => 'TAGLINE';
@@ -3931,7 +4062,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get detailSectionMoreLikeThis => 'इसे और भी पसंद करें';
 
   @override
-  String get detailSectionMoreLikeThisSubtitle => 'मिलते-जुलते एल्बम और कलाकार भी';
+  String get detailSectionMoreLikeThisSubtitle =>
+      'मिलते-जुलते एल्बम और कलाकार भी';
 
   @override
   String get detailSectionMoreEpisodes => 'और एपिसोड';
@@ -3943,7 +4075,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get detailSectionMediaInfo => 'मीडिया जानकारी';
 
   @override
-  String get detailSectionMediaInfoSubtitle => 'फ़ाइल, स्ट्रीम और डायरेक्ट प्ले जाँच';
+  String get detailSectionMediaInfoSubtitle =>
+      'फ़ाइल, स्ट्रीम और डायरेक्ट प्ले जाँच';
 
   @override
   String get detailSectionSeerrGenresTags => 'शैलियाँ और टैग';
@@ -3988,7 +4121,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get detailSectionPersonLinksSubtitle => 'IMDb, TMDB और सोशल मीडिया';
 
   @override
-  String get detailSectionMinimalistFallbackSubtitle => 'उन पेजों पर दिखता है जिन्हें Minimalist, Spotlight को सौंपता है';
+  String get detailSectionMinimalistFallbackSubtitle =>
+      'उन पेजों पर दिखता है जिन्हें Minimalist, Spotlight को सौंपता है';
 
   @override
   String get detailSectionGuestAppearances => 'अतिथि भूमिकाएँ';
@@ -4059,7 +4193,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get upcomingCalendars => 'आगामी कैलेंडर';
 
   @override
-  String get upcomingCalendarsDescription => 'चुनें कि Radarr और Sonarr पंक्तियों में क्या दिखे।';
+  String get upcomingCalendarsDescription =>
+      'चुनें कि Radarr और Sonarr पंक्तियों में क्या दिखे।';
 
   @override
   String get radarrCalendarShowCinema => 'आने वाली सिनेमा रिलीज़ दिखाएँ';
@@ -4074,16 +4209,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get calendarShowReleaseDate => 'होम स्क्रीन पर रिलीज़ तारीख़ दिखाएँ';
 
   @override
-  String get radarrCalendarHideDownloaded => 'सर्वर पर पहले से मौजूद फ़िल्में छिपाएँ';
+  String get radarrCalendarHideDownloaded =>
+      'सर्वर पर पहले से मौजूद फ़िल्में छिपाएँ';
 
   @override
   String get sonarrCalendarShowEpisodeInfo => 'एपिसोड की जानकारी दिखाएँ';
 
   @override
-  String get sonarrCalendarHideDownloaded => 'सर्वर पर पहले से मौजूद एपिसोड छिपाएँ';
+  String get sonarrCalendarHideDownloaded =>
+      'सर्वर पर पहले से मौजूद एपिसोड छिपाएँ';
 
   @override
-  String get mergeRadarrSonarrCalendars => 'Sonarr और Radarr कैलेंडर एक साथ दिखाएँ';
+  String get mergeRadarrSonarrCalendars =>
+      'Sonarr और Radarr कैलेंडर एक साथ दिखाएँ';
 
   @override
   String get moveUp => 'बढ़ाना';
@@ -4092,10 +4230,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get moveDown => 'नीचे की ओर';
 
   @override
-  String get buttonOrderHint => 'क्रम बदलने के लिए एरो का उपयोग करें. रिमोट पर, बाएँ और दाएँ दबाकर हाइलाइट किए गए बटन को खिसकाएँ. किसी बटन को बंद करने पर वह बाकी के नीचे चला जाता है।';
+  String get buttonOrderHint =>
+      'क्रम बदलने के लिए एरो का उपयोग करें. रिमोट पर, बाएँ और दाएँ दबाकर हाइलाइट किए गए बटन को खिसकाएँ. किसी बटन को बंद करने पर वह बाकी के नीचे चला जाता है।';
 
   @override
-  String get buttonShownInSyncPlayGroup => 'केवल वॉच पार्टी में शामिल होने पर दिखता है';
+  String get buttonShownInSyncPlayGroup =>
+      'केवल वॉच पार्टी में शामिल होने पर दिखता है';
 
   @override
   String get orientationLock => 'ओरिएंटेशन लॉक';
@@ -4116,16 +4256,20 @@ class AppLocalizationsHi extends AppLocalizations {
   String get fallbackAudioLanguage => 'फ़ॉलबैक ऑडियो भाषा';
 
   @override
-  String get preferDefaultAudioTrack => 'डिफ़ॉल्ट ऑडियो ट्रैक को प्राथमिकता दें';
+  String get preferDefaultAudioTrack =>
+      'डिफ़ॉल्ट ऑडियो ट्रैक को प्राथमिकता दें';
 
   @override
-  String get preferFileDefaultAudioTrackDescription => 'भाषा मैच करने से पहले, फ़ाइल में डिफ़ॉल्ट के रूप में चिह्नित ट्रैक चुनें।';
+  String get preferFileDefaultAudioTrackDescription =>
+      'भाषा मैच करने से पहले, फ़ाइल में डिफ़ॉल्ट के रूप में चिह्नित ट्रैक चुनें।';
 
   @override
-  String get preferAudioDescription => 'ऑडियो डिस्क्रिप्शन ट्रैक को प्राथमिकता दें';
+  String get preferAudioDescription =>
+      'ऑडियो डिस्क्रिप्शन ट्रैक को प्राथमिकता दें';
 
   @override
-  String get preferAudioDescriptionDescription => 'सामान्य ट्रैक के बजाय ऑडियो डिस्क्रिप्शन ट्रैक को प्राथमिकता दें।';
+  String get preferAudioDescriptionDescription =>
+      'सामान्य ट्रैक के बजाय ऑडियो डिस्क्रिप्शन ट्रैक को प्राथमिकता दें।';
 
   @override
   String get autoServerDefault => 'ऑटो (सर्वर डिफ़ॉल्ट)';
@@ -4194,19 +4338,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get trueHdSupport => 'TrueHD समर्थन';
 
   @override
-  String get enableDtsPassthrough => 'बिटस्ट्रीम डीटीएस ऑडियो केवल एवीआर के लिए; रिसीवर समर्थन और डीटीएस स्रोत ट्रैक की आवश्यकता है';
+  String get enableDtsPassthrough =>
+      'बिटस्ट्रीम डीटीएस ऑडियो केवल एवीआर के लिए; रिसीवर समर्थन और डीटीएस स्रोत ट्रैक की आवश्यकता है';
 
   @override
   String get settingsAudioFallbackCodec => 'ऑडियो फ़ॉलबैक कोडेक';
 
   @override
-  String get settingsAudioFallbackCodecDescription => 'जब सोर्स स्ट्रीम डायरेक्ट-प्ले या पासथ्रू न हो सके, तो मल्टी-चैनल ऑडियो को ट्रांसकोड करने का लक्ष्य फ़ॉर्मैट चुनें।';
+  String get settingsAudioFallbackCodecDescription =>
+      'जब सोर्स स्ट्रीम डायरेक्ट-प्ले या पासथ्रू न हो सके, तो मल्टी-चैनल ऑडियो को ट्रांसकोड करने का लक्ष्य फ़ॉर्मैट चुनें।';
 
   @override
   String get transcodeAudioCodecs => 'ट्रांसकोड ऑडियो कोडेक';
 
   @override
-  String get transcodeAudioCodecsDescription => 'सर्वर इन फ़ॉर्मेट के ऑडियो को ज्यों का त्यों भेजने के बजाय बदल देता है।';
+  String get transcodeAudioCodecsDescription =>
+      'सर्वर इन फ़ॉर्मेट के ऑडियो को ज्यों का त्यों भेजने के बजाय बदल देता है।';
 
   @override
   String get settingsAudioFallbackCodecAuto => 'ऑटो डिटेक्ट\n(अनुशंसित)';
@@ -4233,10 +4380,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsMaxAudioChannels => 'अधिकतम ऑडियो चैनल';
 
   @override
-  String get settingsMaxAudioChannelsDescription => 'अपने ऑडियो सेटअप के अधिकतम चैनल कॉन्फ़िगर करें। इस सीमा से ज़्यादा चैनल वाली स्ट्रीम डाउनमिक्स या ट्रांसकोड होंगी।';
+  String get settingsMaxAudioChannelsDescription =>
+      'अपने ऑडियो सेटअप के अधिकतम चैनल कॉन्फ़िगर करें। इस सीमा से ज़्यादा चैनल वाली स्ट्रीम डाउनमिक्स या ट्रांसकोड होंगी।';
 
   @override
-  String get settingsMaxAudioChannelsAuto => 'ऑटो डिटेक्ट\n(हार्डवेयर डिफ़ॉल्ट)';
+  String get settingsMaxAudioChannelsAuto =>
+      'ऑटो डिटेक्ट\n(हार्डवेयर डिफ़ॉल्ट)';
 
   @override
   String get settingsMaxAudioChannelsMono => '1.0 मोनो';
@@ -4269,7 +4418,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsAudioCodecPassthrough => 'कोडेक पासथ्रू';
 
   @override
-  String get settingsAudioCodecPassthroughDescription => 'केवल वही फ़ॉर्मैट चालू करें जो आपका AVR या HDMI सिंक सपोर्ट करता है।';
+  String get settingsAudioCodecPassthroughDescription =>
+      'केवल वही फ़ॉर्मैट चालू करें जो आपका AVR या HDMI सिंक सपोर्ट करता है।';
 
   @override
   String get settingsAudioEac3Passthrough => 'EAC3 पासथ्रू';
@@ -4284,40 +4434,49 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsAudioPassthroughMode => 'पासथ्रू';
 
   @override
-  String get settingsAudioPassthroughModeDescription => 'कंप्रेस्ड सराउंड साउंड आपके टीवी या रिसीवर तक कैसे पहुँचता है।';
+  String get settingsAudioPassthroughModeDescription =>
+      'कंप्रेस्ड सराउंड साउंड आपके टीवी या रिसीवर तक कैसे पहुँचता है।';
 
   @override
   String get settingsAudioDelayDecoded => 'ऑडियो डिले (डिकोडेड)';
 
   @override
-  String get settingsAudioDelayDecodedDescription => 'जब यह डिवाइस ऑडियो डिकोड करता है, तब यह हर वीडियो पर लागू होता है. नेगेटिव मान से आवाज़ पहले सुनाई देती है।';
+  String get settingsAudioDelayDecodedDescription =>
+      'जब यह डिवाइस ऑडियो डिकोड करता है, तब यह हर वीडियो पर लागू होता है. नेगेटिव मान से आवाज़ पहले सुनाई देती है।';
 
   @override
   String get settingsAudioDelayPassthrough => 'ऑडियो डिले (पासथ्रू)';
 
   @override
-  String get settingsAudioDelayPassthroughDescription => 'जब ऑडियो आपके टीवी या रिसीवर पर पासथ्रू किया जाता है, तब यह हर वीडियो पर लागू होता है. नेगेटिव मान से आवाज़ पहले सुनाई देती है।';
+  String get settingsAudioDelayPassthroughDescription =>
+      'जब ऑडियो आपके टीवी या रिसीवर पर पासथ्रू किया जाता है, तब यह हर वीडियो पर लागू होता है. नेगेटिव मान से आवाज़ पहले सुनाई देती है।';
 
   @override
-  String get settingsAudioPassthroughModeDisabled => 'अक्षम (हमेशा इस डिवाइस पर डिकोड करें)';
+  String get settingsAudioPassthroughModeDisabled =>
+      'अक्षम (हमेशा इस डिवाइस पर डिकोड करें)';
 
   @override
-  String get settingsAudioPassthroughModeAuto => 'ऑटो (डिवाइस सपोर्ट के अनुसार)';
+  String get settingsAudioPassthroughModeAuto =>
+      'ऑटो (डिवाइस सपोर्ट के अनुसार)';
 
   @override
-  String get settingsAudioPassthroughModeManual => 'मैनुअल (नीचे फ़ॉर्मेट चुनें)';
+  String get settingsAudioPassthroughModeManual =>
+      'मैनुअल (नीचे फ़ॉर्मेट चुनें)';
 
   @override
-  String get settingsAudioPassthroughSystemNote => 'आपका Apple डिवाइस अपने आप तय करता है कि कौन-सा ऑडियो बिना बदले आपके रिसीवर तक पहुँचेगा. DTS और TrueHD हमेशा पहले डिवाइस पर ही डिकोड किए जाते हैं।';
+  String get settingsAudioPassthroughSystemNote =>
+      'आपका Apple डिवाइस अपने आप तय करता है कि कौन-सा ऑडियो बिना बदले आपके रिसीवर तक पहुँचेगा. DTS और TrueHD हमेशा पहले डिवाइस पर ही डिकोड किए जाते हैं।';
 
   @override
   String get settingsAudioPassthroughOutput => 'पासथ्रू आउटपुट';
 
   @override
-  String get settingsAudioPassthroughOutputDescription => 'HDMI लिंक के लिए बिटस्ट्रीम कौन पैक करेगा. अगर इस डिवाइस पर पासथ्रू में आवाज़ न आए या अटकने लगे, तो ऐप पैकर आज़माएँ।';
+  String get settingsAudioPassthroughOutputDescription =>
+      'HDMI लिंक के लिए बिटस्ट्रीम कौन पैक करेगा. अगर इस डिवाइस पर पासथ्रू में आवाज़ न आए या अटकने लगे, तो ऐप पैकर आज़माएँ।';
 
   @override
-  String get settingsAudioPassthroughOutputPlatform => 'ऑटोमैटिक, सिस्टम पैकर (AudioTrack RAW)';
+  String get settingsAudioPassthroughOutputPlatform =>
+      'ऑटोमैटिक, सिस्टम पैकर (AudioTrack RAW)';
 
   @override
   String get settingsAudioPassthroughOutputIec => 'ऐप पैकर (AudioTrack IEC)';
@@ -4326,37 +4485,46 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsAudioPassthroughOutputIecLabel => 'ऐप (IEC)';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHd => 'केवल TrueHD के लिए ऐप पैकर';
+  String get settingsAudioPassthroughOutputIecTrueHd =>
+      'केवल TrueHD के लिए ऐप पैकर';
 
   @override
   String get settingsAudioPassthroughOutputIecTrueHdLabel => 'ऐप (केवल TrueHD)';
 
   @override
-  String get settingsAudioPassthroughOutputPlatformHint => 'ज़्यादातर टीवी और रिसीवर के साथ काम करता है. यहाँ से शुरू करें।';
+  String get settingsAudioPassthroughOutputPlatformHint =>
+      'ज़्यादातर टीवी और रिसीवर के साथ काम करता है. यहाँ से शुरू करें।';
 
   @override
-  String get settingsAudioPassthroughOutputIecHint => 'अगर ऑटोमैटिक के साथ पासथ्रू में आवाज़ न आए या गड़बड़ी हो, तो इसे आज़माएँ।';
+  String get settingsAudioPassthroughOutputIecHint =>
+      'अगर ऑटोमैटिक के साथ पासथ्रू में आवाज़ न आए या गड़बड़ी हो, तो इसे आज़माएँ।';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdHint => 'अगर ऑटोमैटिक पर TrueHD बिना Atmos के चलता है, लेकिन ऐप पैकर से अन्य फ़ॉर्मेट शुरू नहीं होते, तो इसे आज़माएँ।';
+  String get settingsAudioPassthroughOutputIecTrueHdHint =>
+      'अगर ऑटोमैटिक पर TrueHD बिना Atmos के चलता है, लेकिन ऐप पैकर से अन्य फ़ॉर्मेट शुरू नहीं होते, तो इसे आज़माएँ।';
 
   @override
   String get settingsAudioPassthroughFallback => 'साइलेंट पासथ्रू डिकोड करें';
 
   @override
-  String get settingsAudioPassthroughFallbackDescription => 'अगर आउटपुट कोई पासथ्रू ट्रैक नहीं चला पाता और आवाज़ नहीं आती, तो उसे इसी डिवाइस पर डिकोड करें।';
+  String get settingsAudioPassthroughFallbackDescription =>
+      'अगर आउटपुट कोई पासथ्रू ट्रैक नहीं चला पाता और आवाज़ नहीं आती, तो उसे इसी डिवाइस पर डिकोड करें।';
 
   @override
-  String get settingsDownmixToStereoDescription => 'सभी डिकोड किए गए ऑडियो को दो चैनल में मिक्स करें।';
+  String get settingsDownmixToStereoDescription =>
+      'सभी डिकोड किए गए ऑडियो को दो चैनल में मिक्स करें।';
 
   @override
-  String get settingsAudioEac3IncludesAtmos => 'Dolby Atmos (JOC) सहित E-AC-3 बिटस्ट्रीम करें।';
+  String get settingsAudioEac3IncludesAtmos =>
+      'Dolby Atmos (JOC) सहित E-AC-3 बिटस्ट्रीम करें।';
 
   @override
-  String get settingsAudioDtsHdIncludesDtsX => 'DTS:X सहित DTS-HD बिटस्ट्रीम करें।';
+  String get settingsAudioDtsHdIncludesDtsX =>
+      'DTS:X सहित DTS-HD बिटस्ट्रीम करें।';
 
   @override
-  String get settingsAudioTrueHdIncludesAtmos => 'Dolby Atmos सहित TrueHD बिटस्ट्रीम करें।';
+  String get settingsAudioTrueHdIncludesAtmos =>
+      'Dolby Atmos सहित TrueHD बिटस्ट्रीम करें।';
 
   @override
   String get settingsAudioTrueHdPassthrough => 'TrueHD पासथ्रू';
@@ -4365,7 +4533,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsDetectedAudioCapabilities => 'पहचानी गई ऑडियो क्षमताएँ';
 
   @override
-  String get settingsDetectedAudioCapabilitiesUnavailable => 'अभी तक कोई रनटाइम क्षमता स्नैपशॉट उपलब्ध नहीं है।';
+  String get settingsDetectedAudioCapabilitiesUnavailable =>
+      'अभी तक कोई रनटाइम क्षमता स्नैपशॉट उपलब्ध नहीं है।';
 
   @override
   String get settingsAudioRouteLabel => 'रूट';
@@ -4415,19 +4584,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get enableCustomMpvConf => 'कस्टम mpv.conf सक्षम करें';
 
   @override
-  String get applyMpvConfBeforePlayback => 'प्लेबैक शुरू होने से पहले उपयोगकर्ता द्वारा निर्दिष्ट mpv.conf लागू करें';
+  String get applyMpvConfBeforePlayback =>
+      'प्लेबैक शुरू होने से पहले उपयोगकर्ता द्वारा निर्दिष्ट mpv.conf लागू करें';
 
   @override
   String get unsafeAdvancedMpvOptions => 'असुरक्षित उन्नत mpv विकल्प';
 
   @override
-  String get unsafeMpvOptionsDescription => 'mpv विकल्पों के व्यापक सेट की अनुमति दें। प्लेबैक व्यवहार ख़राब हो सकता है.';
+  String get unsafeMpvOptionsDescription =>
+      'mpv विकल्पों के व्यापक सेट की अनुमति दें। प्लेबैक व्यवहार ख़राब हो सकता है.';
 
   @override
   String get hardwareDecoding => 'हार्डवेयर डिकोडिंग';
 
   @override
-  String get hardwareDecodingSubtitle => 'प्रदर्शन में सुधार हो सकता है लेकिन कुछ उपकरणों पर प्लेबैक समस्याएँ पैदा हो सकती हैं।';
+  String get hardwareDecodingSubtitle =>
+      'प्रदर्शन में सुधार हो सकता है लेकिन कुछ उपकरणों पर प्लेबैक समस्याएँ पैदा हो सकती हैं।';
 
   @override
   String get nextUpAndQueuing => 'अगला ऊपर और कतारबद्ध';
@@ -4494,7 +4666,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get customMpvConfPath => 'कस्टम mpv.conf पथ';
 
   @override
-  String get notSetMpvConf => 'सेट नहीं। BooPlayer ऐप/डेटा फ़ोल्डर में एक डिफ़ॉल्ट mpv.conf आज़माएगा।';
+  String get notSetMpvConf =>
+      'सेट नहीं। BooPlayer ऐप/डेटा फ़ोल्डर में एक डिफ़ॉल्ट mpv.conf आज़माएगा।';
 
   @override
   String get selectMpvConf => 'mpv.conf चुनें';
@@ -4503,7 +4676,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get pathToMpvConf => '/path/to/mpv.conf';
 
   @override
-  String get subtitleStyleDescription => 'शैली सेटिंग्स (आकार, रंग, ऑफसेट) पाठ-आधारित उपशीर्षक (एसआरटी, वीटीटी, टीटीएमएल) पर लागू होती हैं। जब तक \"एएसएस/एसएसए डायरेक्ट प्ले\" बंद न हो, एएसएस/एसएसए उपशीर्षक अपनी स्वयं की एम्बेडेड स्टाइल का उपयोग करते हैं। बिटमैप उपशीर्षक (PGS, DVB, VobSub) को पुनः स्टाइल नहीं किया जा सकता।';
+  String get subtitleStyleDescription =>
+      'शैली सेटिंग्स (आकार, रंग, ऑफसेट) पाठ-आधारित उपशीर्षक (एसआरटी, वीटीटी, टीटीएमएल) पर लागू होती हैं। जब तक \"एएसएस/एसएसए डायरेक्ट प्ले\" बंद न हो, एएसएस/एसएसए उपशीर्षक अपनी स्वयं की एम्बेडेड स्टाइल का उपयोग करते हैं। बिटमैप उपशीर्षक (PGS, DVB, VobSub) को पुनः स्टाइल नहीं किया जा सकता।';
 
   @override
   String get defaultSubtitleLanguage => 'डिफ़ॉल्ट उपशीर्षक भाषा';
@@ -4512,19 +4686,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get subtitleDownloadLanguages => 'सबटाइटल डाउनलोड भाषाएँ';
 
   @override
-  String get subtitleDownloadLanguagesDescription => 'सबटाइटल डाउनलोड करते समय खोजी जाने वाली भाषाएँ, अधिकतम 5. \'ऑटो\' आपकी डिफ़ॉल्ट सबटाइटल भाषा या वीडियो के आधार पर एक भाषा खोजता है।';
+  String get subtitleDownloadLanguagesDescription =>
+      'सबटाइटल डाउनलोड करते समय खोजी जाने वाली भाषाएँ, अधिकतम 5. \'ऑटो\' आपकी डिफ़ॉल्ट सबटाइटल भाषा या वीडियो के आधार पर एक भाषा खोजता है।';
 
   @override
   String get preferredSecondarySubtitleLanguage => 'पसंदीदा दूसरी सबटाइटल भाषा';
 
   @override
-  String get secondarySubtitlesEnabledSubtitle => 'एक ही समय में दूसरा सबटाइटल ट्रैक दिखाएँ. इसके बाद सबटाइटल मेनू पहले प्राइमरी या सेकेंडरी ट्रैक चुनने के लिए कहेगा';
+  String get secondarySubtitlesEnabledSubtitle =>
+      'एक ही समय में दूसरा सबटाइटल ट्रैक दिखाएँ. इसके बाद सबटाइटल मेनू पहले प्राइमरी या सेकेंडरी ट्रैक चुनने के लिए कहेगा';
 
   @override
   String get defaultToNoSubtitles => 'कोई उपशीर्षक नहीं के लिए डिफ़ॉल्ट';
 
   @override
-  String get turnOffSubtitlesByDefault => 'उपशीर्षक को डिफ़ॉल्ट रूप से बंद करें';
+  String get turnOffSubtitlesByDefault =>
+      'उपशीर्षक को डिफ़ॉल्ट रूप से बंद करें';
 
   @override
   String get subtitleSize => 'उपशीर्षक आकार';
@@ -4564,7 +4741,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get subtitleCustomization => 'उपशीर्षक अनुकूलन';
 
   @override
-  String get subtitleCustomizationDescription => 'उपशीर्षक उपस्थिति को अनुकूलित करें';
+  String get subtitleCustomizationDescription =>
+      'उपशीर्षक उपस्थिति को अनुकूलित करें';
 
   @override
   String get subtitleMode => 'सबटाइटल मोड';
@@ -4582,19 +4760,24 @@ class AppLocalizationsHi extends AppLocalizations {
   String get subtitleModeForced => 'फ़ोर्स्ड';
 
   @override
-  String get subtitleModeFlaggedDescription => 'मीडिया फ़ाइल के मेटाडेटा में \"default\" या \"forced\" के रूप में फ़्लैग किए गए ट्रैक चलाता है।';
+  String get subtitleModeFlaggedDescription =>
+      'मीडिया फ़ाइल के मेटाडेटा में \"default\" या \"forced\" के रूप में फ़्लैग किए गए ट्रैक चलाता है।';
 
   @override
-  String get subtitleModeAlwaysDescription => 'हर बार वीडियो शुरू होने पर सबटाइटल अपने आप लोड करके दिखाता है।';
+  String get subtitleModeAlwaysDescription =>
+      'हर बार वीडियो शुरू होने पर सबटाइटल अपने आप लोड करके दिखाता है।';
 
   @override
-  String get subtitleModeForeignDescription => 'अगर डिफ़ॉल्ट ऑडियो ट्रैक किसी विदेशी भाषा में है, तो सबटाइटल अपने आप चालू कर देता है।';
+  String get subtitleModeForeignDescription =>
+      'अगर डिफ़ॉल्ट ऑडियो ट्रैक किसी विदेशी भाषा में है, तो सबटाइटल अपने आप चालू कर देता है।';
 
   @override
-  String get subtitleModeForcedDescription => 'सिर्फ़ वही सबटाइटल लोड करता है जिन पर स्पष्ट रूप से forced मेटाडेटा फ़्लैग लगा हो।';
+  String get subtitleModeForcedDescription =>
+      'सिर्फ़ वही सबटाइटल लोड करता है जिन पर स्पष्ट रूप से forced मेटाडेटा फ़्लैग लगा हो।';
 
   @override
-  String get subtitleModeNoneDescription => 'सबटाइटल की स्वचालित लोडिंग पूरी तरह बंद कर देता है।';
+  String get subtitleModeNoneDescription =>
+      'सबटाइटल की स्वचालित लोडिंग पूरी तरह बंद कर देता है।';
 
   @override
   String get fallbackSubtitleLanguage => 'फ़ॉलबैक सबटाइटल भाषा';
@@ -4700,7 +4883,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get resetGlobalProfileDescription => 'इससे सर्वर से सभी सहेजी गई प्रोफ़ाइल डिलीट हो जाएँगी और इस डिवाइस की सभी सिंक की गई सेटिंग्स डिफ़ॉल्ट पर वापस आ जाएँगी।';
+  String get resetGlobalProfileDescription =>
+      'इससे सर्वर से सभी सहेजी गई प्रोफ़ाइल डिलीट हो जाएँगी और इस डिवाइस की सभी सिंक की गई सेटिंग्स डिफ़ॉल्ट पर वापस आ जाएँगी।';
 
   @override
   String profileReset(String profile) {
@@ -4711,7 +4895,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get resetRatingsTitle => 'रेटिंग रीसेट करें?';
 
   @override
-  String get resetRatingsDescription => 'इससे सभी रेटिंग सेटिंग्स डिफ़ॉल्ट पर वापस आ जाएँगी, जिनमें दिखने वाले स्रोत और उनका क्रम भी शामिल है।';
+  String get resetRatingsDescription =>
+      'इससे सभी रेटिंग सेटिंग्स डिफ़ॉल्ट पर वापस आ जाएँगी, जिनमें दिखने वाले स्रोत और उनका क्रम भी शामिल है।';
 
   @override
   String get ratingsReset => 'रेटिंग को डिफ़ॉल्ट पर रीसेट कर दिया गया।';
@@ -4725,7 +4910,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get profileSyncHidden => 'प्रोफ़ाइल सिंक छिपा हुआ';
 
   @override
-  String get enablePluginSyncDescription => 'यहां प्रोफ़ाइल नियंत्रण दिखाने के लिए प्लगइन सेटिंग्स में सर्वर प्लगइन सिंक सक्षम करें।';
+  String get enablePluginSyncDescription =>
+      'यहां प्रोफ़ाइल नियंत्रण दिखाने के लिए प्लगइन सेटिंग्स में सर्वर प्लगइन सिंक सक्षम करें।';
 
   @override
   String get quality => 'गुणवत्ता';
@@ -4743,13 +4929,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get tvOfflineDownloads => 'ऑफ़लाइन डाउनलोड चालू करें';
 
   @override
-  String get tvOfflineDownloadsSubtitle => 'आइटम पेजों पर डाउनलोड विकल्प दिखाएँ';
+  String get tvOfflineDownloadsSubtitle =>
+      'आइटम पेजों पर डाउनलोड विकल्प दिखाएँ';
 
   @override
   String get reportDownloadsActivity => 'सर्वर पर डाउनलोड दिखाएँ';
 
   @override
-  String get reportDownloadsActivitySubtitle => 'सर्वर एडमिन को डैशबोर्ड में आपके ट्रांसकोड किए गए डाउनलोड देखने दें';
+  String get reportDownloadsActivitySubtitle =>
+      'सर्वर एडमिन को डैशबोर्ड में आपके ट्रांसकोड किए गए डाउनलोड देखने दें';
 
   @override
   String get onlyDownloadOnWifi => 'वाईफाई से कनेक्ट होने पर ही डाउनलोड करें';
@@ -4776,13 +4964,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get sdCard => 'SD कार्ड';
 
   @override
-  String get downloadLocationLimitedByAndroid => 'Android, BooPlayer को केवल उसके अपने फ़ोल्डरों में डेटा सहेजने की अनुमति देता है, और इस डिवाइस में कोई रिमूवेबल स्टोरेज नहीं है. डाउनलोड ऐसी जगह रखने के लिए जहाँ अन्य ऐप्स पहुँच सकें, ऊपर \'डाउनलोड फ़ोल्डर में सहेजें\' चालू करें।';
+  String get downloadLocationLimitedByAndroid =>
+      'Android, BooPlayer को केवल उसके अपने फ़ोल्डरों में डेटा सहेजने की अनुमति देता है, और इस डिवाइस में कोई रिमूवेबल स्टोरेज नहीं है. डाउनलोड ऐसी जगह रखने के लिए जहाँ अन्य ऐप्स पहुँच सकें, ऊपर \'डाउनलोड फ़ोल्डर में सहेजें\' चालू करें।';
 
   @override
   String get saveToDownloadsFolder => 'डाउनलोड फ़ोल्डर में सहेजें';
 
   @override
-  String get downloadsVisibleToOtherApps => 'डाउनलोड/Moonfin — अन्य ऐप्स के लिए दृश्यमान';
+  String get downloadsVisibleToOtherApps =>
+      'डाउनलोड/Moonfin — अन्य ऐप्स के लिए दृश्यमान';
 
   @override
   String get dangerZone => 'खतरा क्षेत्र';
@@ -4797,28 +4987,33 @@ class AppLocalizationsHi extends AppLocalizations {
   String get changeDownloadLocation => 'डाउनलोड स्थान बदलें';
 
   @override
-  String get changeDownloadLocationDescription => 'नए डाउनलोड चयनित फ़ोल्डर में सहेजे जाएंगे. मौजूदा डाउनलोड अपने वर्तमान स्थान पर बने रहेंगे और स्टोरेज सेटिंग्स से प्रबंधित किए जा सकते हैं।';
+  String get changeDownloadLocationDescription =>
+      'नए डाउनलोड चयनित फ़ोल्डर में सहेजे जाएंगे. मौजूदा डाउनलोड अपने वर्तमान स्थान पर बने रहेंगे और स्टोरेज सेटिंग्स से प्रबंधित किए जा सकते हैं।';
 
   @override
   String get confirm => 'पुष्टि करना';
 
   @override
-  String get cannotWriteToFolder => 'चयनित फ़ोल्डर में नहीं लिखा जा सकता. कृपया कोई भिन्न स्थान चुनें या भंडारण की अनुमति प्रदान करें।';
+  String get cannotWriteToFolder =>
+      'चयनित फ़ोल्डर में नहीं लिखा जा सकता. कृपया कोई भिन्न स्थान चुनें या भंडारण की अनुमति प्रदान करें।';
 
   @override
   String get saveToDownloadsFolderQuestion => 'डाउनलोड फ़ोल्डर में सहेजें?';
 
   @override
-  String get saveToDownloadsFolderDescription => 'डाउनलोड किया गया मीडिया आपके डिवाइस पर डाउनलोड/Moonfin में सहेजा जाएगा। ये फ़ाइलें आपकी गैलरी या म्यूज़िक प्लेयर जैसे अन्य ऐप्स पर दिखाई देंगी।\n\nमौजूदा डाउनलोड अपने वर्तमान स्थान पर बने रहेंगे.';
+  String get saveToDownloadsFolderDescription =>
+      'डाउनलोड किया गया मीडिया आपके डिवाइस पर डाउनलोड/Moonfin में सहेजा जाएगा। ये फ़ाइलें आपकी गैलरी या म्यूज़िक प्लेयर जैसे अन्य ऐप्स पर दिखाई देंगी।\n\nमौजूदा डाउनलोड अपने वर्तमान स्थान पर बने रहेंगे.';
 
   @override
-  String get transcodingTimeRemainingUnavailable => 'ट्रांसकोडिंग: बचा हुआ समय अनुपलब्ध';
+  String get transcodingTimeRemainingUnavailable =>
+      'ट्रांसकोडिंग: बचा हुआ समय अनुपलब्ध';
 
   @override
   String get enable => 'सक्षम';
 
   @override
-  String get clearAllDownloadsWarning => 'यह सभी डाउनलोड किए गए मीडिया को हटा देगा और इसे पूर्ववत नहीं किया जा सकेगा।';
+  String get clearAllDownloadsWarning =>
+      'यह सभी डाउनलोड किए गए मीडिया को हटा देगा और इसे पूर्ववत नहीं किया जा सकेगा।';
 
   @override
   String get clearAll => 'सभी साफ करें';
@@ -4854,7 +5049,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get showLibrariesIndividually => 'लाइब्रेरी अलग-अलग दिखाएँ';
 
   @override
-  String get showLibrariesIndividuallySubtitle => 'लाइब्रेरी मेनू में रखने के बजाय हर लाइब्रेरी को नेविगेशन बार में अलग बटन के रूप में दिखाएँ';
+  String get showLibrariesIndividuallySubtitle =>
+      'लाइब्रेरी मेनू में रखने के बजाय हर लाइब्रेरी को नेविगेशन बार में अलग बटन के रूप में दिखाएँ';
 
   @override
   String get navbarAlwaysExpanded => 'नेवबार लेबल हमेशा दिखाएँ';
@@ -4920,22 +5116,26 @@ class AppLocalizationsHi extends AppLocalizations {
   String get bannerLabel => 'बैनर';
 
   @override
-  String get overridePerLibrarySettings => 'प्रति-लाइब्रेरी सेटिंग्स को ओवरराइड करें';
+  String get overridePerLibrarySettings =>
+      'प्रति-लाइब्रेरी सेटिंग्स को ओवरराइड करें';
 
   @override
-  String get applyImageTypeToAllLibraries => 'सभी पुस्तकालयों में छवि प्रकार लागू करें';
+  String get applyImageTypeToAllLibraries =>
+      'सभी पुस्तकालयों में छवि प्रकार लागू करें';
 
   @override
   String get multiServerLibraries => 'मल्टी-सर्वर लाइब्रेरीज़';
 
   @override
-  String get showLibrariesFromAllServers => 'सभी कनेक्टेड सर्वर से लाइब्रेरी दिखाएं';
+  String get showLibrariesFromAllServers =>
+      'सभी कनेक्टेड सर्वर से लाइब्रेरी दिखाएं';
 
   @override
   String get mergeLibrariesByType => 'फ़िल्म और टीवी शो लाइब्रेरी मर्ज करें';
 
   @override
-  String get mergeLibrariesByTypeDescription => 'मल्टी-सर्वर लाइब्रेरी चालू होने पर सभी सर्वरों के लिए एक \'फ़िल्में\' लाइब्रेरी और एक \'टीवी शो\' लाइब्रेरी दिखाएँ. कई सर्वरों पर मौजूद टाइटल केवल एक बार दिखेगा।';
+  String get mergeLibrariesByTypeDescription =>
+      'मल्टी-सर्वर लाइब्रेरी चालू होने पर सभी सर्वरों के लिए एक \'फ़िल्में\' लाइब्रेरी और एक \'टीवी शो\' लाइब्रेरी दिखाएँ. कई सर्वरों पर मौजूद टाइटल केवल एक बार दिखेगा।';
 
   @override
   String mergedServerCount(int count) {
@@ -4959,13 +5159,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get hideWatchedInRecentRows => 'देखे गए छिपाएँ';
 
   @override
-  String get hideWatchedInRecentRowsDescription => 'होम की \'हाल ही में जोड़े गए\' और \'हाल ही में रिलीज़ हुए\' पंक्तियों से देखा गया कंटेंट छिपाएँ।';
+  String get hideWatchedInRecentRowsDescription =>
+      'होम की \'हाल ही में जोड़े गए\' और \'हाल ही में रिलीज़ हुए\' पंक्तियों से देखा गया कंटेंट छिपाएँ।';
 
   @override
-  String get mergeRecentRowsByType => 'प्रकार के अनुसार हाल की पंक्तियाँ मिलाएँ';
+  String get mergeRecentRowsByType =>
+      'प्रकार के अनुसार हाल की पंक्तियाँ मिलाएँ';
 
   @override
-  String get mergeRecentRowsByTypeDescription => '\'हाल ही में जोड़े गए\' और \'हाल ही में रिलीज़ हुए\' होम पंक्तियों के लिए एक ही प्रकार की अलग-अलग लाइब्रेरी को मिलाएँ।';
+  String get mergeRecentRowsByTypeDescription =>
+      '\'हाल ही में जोड़े गए\' और \'हाल ही में रिलीज़ हुए\' होम पंक्तियों के लिए एक ही प्रकार की अलग-अलग लाइब्रेरी को मिलाएँ।';
 
   @override
   String get libraryView => 'लाइब्रेरी व्यू';
@@ -4974,10 +5177,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get libraryStyle => 'वीडियो लाइब्रेरी स्टाइल';
 
   @override
-  String get libraryStyleDescription => 'क्लासिक, आइकन बटन वाला मूल हेडर है. मॉडर्न में खोज के साथ लेबल वाले क्रम, समूह और फ़िल्टर बटन एक ही बार में होते हैं. डॉक्ड कंट्रोल और अक्षरों को साइड पैनल में ले जाता है।';
+  String get libraryStyleDescription =>
+      'क्लासिक, आइकन बटन वाला मूल हेडर है. मॉडर्न में खोज के साथ लेबल वाले क्रम, समूह और फ़िल्टर बटन एक ही बार में होते हैं. डॉक्ड कंट्रोल और अक्षरों को साइड पैनल में ले जाता है।';
 
   @override
-  String get libraryStyleDescriptionPhone => 'क्लासिक, आइकन बटन वाला मूल हेडर है. मॉडर्न में खोज के नीचे लेबल वाले क्रम, समूह और फ़िल्टर चिप्स जुड़ते हैं. डॉक्ड कंट्रोल को स्क्रीन के निचले बार में रखता है।';
+  String get libraryStyleDescriptionPhone =>
+      'क्लासिक, आइकन बटन वाला मूल हेडर है. मॉडर्न में खोज के नीचे लेबल वाले क्रम, समूह और फ़िल्टर चिप्स जुड़ते हैं. डॉक्ड कंट्रोल को स्क्रीन के निचले बार में रखता है।';
 
   @override
   String get libraryStyleClassic => 'क्लासिक';
@@ -4992,7 +5197,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get bookLibraryStyle => 'बुक लाइब्रेरी स्टाइल';
 
   @override
-  String get bookLibraryStyleDescription => 'क्लासिक में एक प्रमुख टाइटल के नीचे मूल शेल्फ़ होते हैं. रीडिंग रूम उन किताबों को बड़े कार्ड पर सबसे ऊपर दिखाता है जिन्हें आप पढ़ रहे हैं. बुकस्टोर पूरी लाइब्रेरी को एक ग्रिड में दिखाता है।';
+  String get bookLibraryStyleDescription =>
+      'क्लासिक में एक प्रमुख टाइटल के नीचे मूल शेल्फ़ होते हैं. रीडिंग रूम उन किताबों को बड़े कार्ड पर सबसे ऊपर दिखाता है जिन्हें आप पढ़ रहे हैं. बुकस्टोर पूरी लाइब्रेरी को एक ग्रिड में दिखाता है।';
 
   @override
   String get bookLibraryStyleClassic => 'क्लासिक';
@@ -5007,7 +5213,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get musicLibraryStyle => 'म्यूज़िक लाइब्रेरी स्टाइल';
 
   @override
-  String get musicLibraryStyleDescription => 'क्लासिक में \'फिर से शुरू करें\' कार्ड के नीचे मूल पंक्तियाँ होती हैं. क्विक एक्सेस आपके हालिया एल्बम और प्लेलिस्ट के ग्रिड से शुरू होता है. इमर्सिव सबसे ऊपर उस एल्बम को दिखाता है जिसे आप सुन रहे हैं।';
+  String get musicLibraryStyleDescription =>
+      'क्लासिक में \'फिर से शुरू करें\' कार्ड के नीचे मूल पंक्तियाँ होती हैं. क्विक एक्सेस आपके हालिया एल्बम और प्लेलिस्ट के ग्रिड से शुरू होता है. इमर्सिव सबसे ऊपर उस एल्बम को दिखाता है जिसे आप सुन रहे हैं।';
 
   @override
   String get musicLibraryStyleClassic => 'क्लासिक';
@@ -5073,19 +5280,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get groupItemsIntoCollections => 'आइटम को कलेक्शन में समूहित करें';
 
   @override
-  String get hideCollectionAssociatedItems => 'लाइब्रेरी ब्राउज़ करते समय कलेक्शन से जुड़े लाइब्रेरी आइटम छिपाएँ';
+  String get hideCollectionAssociatedItems =>
+      'लाइब्रेरी ब्राउज़ करते समय कलेक्शन से जुड़े लाइब्रेरी आइटम छिपाएँ';
 
   @override
   String get groupItemsIntoCollectionsDialogTitle => 'लाइब्रेरी ग्रुपिंग सूचना';
 
   @override
-  String get groupItemsIntoCollectionsDialogMessage => 'इस सेटिंग का उपयोग करने के लिए, कृपया सुनिश्चित करें कि आपके Jellyfin या Emby सर्वर पर आपकी लाइब्रेरी की Display सेटिंग्स में \"Group movies into collections\" और/या \"Group shows into collections\" लाइब्रेरी सेटिंग्स चालू हैं।';
+  String get groupItemsIntoCollectionsDialogMessage =>
+      'इस सेटिंग का उपयोग करने के लिए, कृपया सुनिश्चित करें कि आपके Jellyfin या Emby सर्वर पर आपकी लाइब्रेरी की Display सेटिंग्स में \"Group movies into collections\" और/या \"Group shows into collections\" लाइब्रेरी सेटिंग्स चालू हैं।';
 
   @override
   String get libraryVisibility => 'पुस्तकालय दृश्यता';
 
   @override
-  String get libraryVisibilityDescription => 'प्रति लाइब्रेरी होम पेज दृश्यता टॉगल करें। परिवर्तनों को प्रभावी करने के लिए BooPlayer को पुनः आरंभ करें।';
+  String get libraryVisibilityDescription =>
+      'प्रति लाइब्रेरी होम पेज दृश्यता टॉगल करें। परिवर्तनों को प्रभावी करने के लिए BooPlayer को पुनः आरंभ करें।';
 
   @override
   String get showInNavigation => 'नेविगेशन में दिखाएँ';
@@ -5100,10 +5310,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get libraryOrderSubtitle => 'अपनी लाइब्रेरी का क्रम चुनें';
 
   @override
-  String get libraryOrderDescription => 'आपकी लाइब्रेरी \'मेरा मीडिया\', हाल ही में जोड़ी गई पंक्तियों और नेविगेशन बार में इसी क्रम में दिखती हैं. यह क्रम आपके सर्वर अकाउंट में सहेजा जाता है, इसलिए जिन अन्य ऐप्स में आप साइन इन करते हैं, उनमें भी यही क्रम लागू होता है।';
+  String get libraryOrderDescription =>
+      'आपकी लाइब्रेरी \'मेरा मीडिया\', हाल ही में जोड़ी गई पंक्तियों और नेविगेशन बार में इसी क्रम में दिखती हैं. यह क्रम आपके सर्वर अकाउंट में सहेजा जाता है, इसलिए जिन अन्य ऐप्स में आप साइन इन करते हैं, उनमें भी यही क्रम लागू होता है।';
 
   @override
-  String get libraryOrderTvHint => 'हाइलाइट की गई लाइब्रेरी की जगह बदलने के लिए बाएँ या दाएँ दबाएँ।';
+  String get libraryOrderTvHint =>
+      'हाइलाइट की गई लाइब्रेरी की जगह बदलने के लिए बाएँ या दाएँ दबाएँ।';
 
   @override
   String get libraryOrderSaveFailed => 'लाइब्रेरी का क्रम सहेजा नहीं जा सका';
@@ -5141,13 +5353,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get mediaBarMode => 'मीडिया बार शैली';
 
   @override
-  String get mediaBarModeDescription => 'अलग-अलग मीडिया बार स्टाइल में से चुनें, या मीडिया बार को बंद कर दें।';
+  String get mediaBarModeDescription =>
+      'अलग-अलग मीडिया बार स्टाइल में से चुनें, या मीडिया बार को बंद कर दें।';
 
   @override
   String get peekHomeRows => 'होम पंक्तियों की झलक';
 
   @override
-  String get peekHomeRowsDescription => 'मीडिया बार के नीचे पहली पंक्ति का ऊपरी आधा हिस्सा दिखाएँ';
+  String get peekHomeRowsDescription =>
+      'मीडिया बार के नीचे पहली पंक्ति का ऊपरी आधा हिस्सा दिखाएँ';
 
   @override
   String get mediaBarModeMoonfin => 'Moonfin';
@@ -5174,7 +5388,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get enableMediaBar => 'मीडिया बार सक्षम करें';
 
   @override
-  String get showFeaturedContentSlideshow => 'होम पर विशेष सामग्री स्लाइड शो दिखाएं';
+  String get showFeaturedContentSlideshow =>
+      'होम पर विशेष सामग्री स्लाइड शो दिखाएं';
 
   @override
   String get contentType => 'सामग्री प्रकार';
@@ -5189,7 +5404,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get mediaBarSortOrder => 'क्रम';
 
   @override
-  String get mediaBarSortOrderDescription => 'चुनी गई मीडिया बार स्लाइड किस क्रम में दिखेंगी';
+  String get mediaBarSortOrderDescription =>
+      'चुनी गई मीडिया बार स्लाइड किस क्रम में दिखेंगी';
 
   @override
   String get mediaBarSortDefault => 'स्रोत डिफ़ॉल्ट';
@@ -5213,7 +5429,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get mediaBarNewReleaseBanner => 'नया रिलीज़ बैनर';
 
   @override
-  String get mediaBarNewReleaseDaysDescription => 'एपिसोड रिलीज़ होने के कितने समय बाद तक उसे नया माना जाए।';
+  String get mediaBarNewReleaseDaysDescription =>
+      'एपिसोड रिलीज़ होने के कितने समय बाद तक उसे नया माना जाए।';
 
   @override
   String get mediaBarNewSeries => 'नई सीरीज़';
@@ -5237,7 +5454,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get mediaBarSourceNewReleasesAll => 'नई रिलीज़';
 
   @override
-  String get mediaBarNewReleaseBannerAllDescription => 'नई सीरीज़, सीज़न, एपिसोड और फ़िल्मों को चिह्नित करें।';
+  String get mediaBarNewReleaseBannerAllDescription =>
+      'नई सीरीज़, सीज़न, एपिसोड और फ़िल्मों को चिह्नित करें।';
 
   @override
   String get mediaBarNewReleaseKinds => 'लेबल';
@@ -5249,19 +5467,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get mediaBarNewMovieDays => 'नई फ़िल्म की अवधि';
 
   @override
-  String get mediaBarNewMovieDaysDescription => 'रिलीज़ के बाद कोई फ़िल्म कितने समय तक नई मानी जाए. सिनेमाघरों की फ़िल्में अक्सर रिलीज़ के कुछ समय बाद सर्वर पर आती हैं, इसलिए इसकी अवधि एपिसोड से ज़्यादा रखें।';
+  String get mediaBarNewMovieDaysDescription =>
+      'रिलीज़ के बाद कोई फ़िल्म कितने समय तक नई मानी जाए. सिनेमाघरों की फ़िल्में अक्सर रिलीज़ के कुछ समय बाद सर्वर पर आती हैं, इसलिए इसकी अवधि एपिसोड से ज़्यादा रखें।';
 
   @override
   String get mediaBarNewMovieDetail => 'टैगलाइन दिखाएँ';
 
   @override
-  String get mediaBarNewMovieDetailDescription => '\'नई फ़िल्म\' के नीचे फ़िल्म की टैगलाइन दिखाएँ. टैगलाइन न होने पर केवल लेबल दिखेगा।';
+  String get mediaBarNewMovieDetailDescription =>
+      '\'नई फ़िल्म\' के नीचे फ़िल्म की टैगलाइन दिखाएँ. टैगलाइन न होने पर केवल लेबल दिखेगा।';
 
   @override
   String get mediaBarFollowedFirst => 'फ़ॉलो की गई सीरीज़ पहले';
 
   @override
-  String get mediaBarFollowedFirstDescription => 'जो सीरीज़ आपने शुरू की हैं या पसंदीदा में जोड़ी हैं, वे पहले दिखाई जाती हैं।';
+  String get mediaBarFollowedFirstDescription =>
+      'जो सीरीज़ आपने शुरू की हैं या पसंदीदा में जोड़ी हैं, वे पहले दिखाई जाती हैं।';
 
   @override
   String get moviesAndTvShows => 'फ़िल्में और टीवी शो';
@@ -5294,19 +5515,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get trailerPreview => 'ट्रेलर पूर्वावलोकन';
 
   @override
-  String get autoPlayTrailers => '3 सेकंड के बाद मीडिया बार में ट्रेलरों को ऑटो-प्ले करें';
+  String get autoPlayTrailers =>
+      '3 सेकंड के बाद मीडिया बार में ट्रेलरों को ऑटो-प्ले करें';
 
   @override
   String get trailerAudio => 'ट्रेलर ऑडियो';
 
   @override
-  String get enableTrailerAudio => 'मीडिया बार में ट्रेलर के लिए ऑडियो चालू करें';
+  String get enableTrailerAudio =>
+      'मीडिया बार में ट्रेलर के लिए ऑडियो चालू करें';
 
   @override
   String get trailerVolume => 'ट्रेलर वॉल्यूम';
 
   @override
-  String get trailerVolumeDescription => 'मीडिया बार के ट्रेलर कितनी आवाज़ में चलें';
+  String get trailerVolumeDescription =>
+      'मीडिया बार के ट्रेलर कितनी आवाज़ में चलें';
 
   @override
   String get trailerCaptions => 'ट्रेलर कैप्शन';
@@ -5321,22 +5545,26 @@ class AppLocalizationsHi extends AppLocalizations {
   String get mediaPreview => 'मीडिया पूर्वावलोकन';
 
   @override
-  String get episodePreviewDescription => 'फ़ोकस किए गए, होवर किए गए या लंबे समय से दबाए गए कार्डों पर 30 सेकंड का इनलाइन पूर्वावलोकन चलाएं';
+  String get episodePreviewDescription =>
+      'फ़ोकस किए गए, होवर किए गए या लंबे समय से दबाए गए कार्डों पर 30 सेकंड का इनलाइन पूर्वावलोकन चलाएं';
 
   @override
-  String get mediaPreviewDescription => 'फ़ोकस किए गए, होवर किए गए या लंबे समय से दबाए गए कार्डों पर 30 सेकंड का इनलाइन पूर्वावलोकन चलाएं';
+  String get mediaPreviewDescription =>
+      'फ़ोकस किए गए, होवर किए गए या लंबे समय से दबाए गए कार्डों पर 30 सेकंड का इनलाइन पूर्वावलोकन चलाएं';
 
   @override
   String get previewAudio => 'ऑडियो का पूर्वावलोकन करें';
 
   @override
-  String get enablePreviewAudio => 'ट्रेलर और एपिसोड पूर्वावलोकन के लिए ऑडियो सक्षम करें';
+  String get enablePreviewAudio =>
+      'ट्रेलर और एपिसोड पूर्वावलोकन के लिए ऑडियो सक्षम करें';
 
   @override
   String get previewVolume => 'प्रीव्यू वॉल्यूम';
 
   @override
-  String get previewVolumeDescription => 'कार्ड पर मीडिया प्रीव्यू की आवाज़ कितनी तेज़ हो';
+  String get previewVolumeDescription =>
+      'कार्ड पर मीडिया प्रीव्यू की आवाज़ कितनी तेज़ हो';
 
   @override
   String get latestMedia => 'नवीनतम मीडिया';
@@ -5345,10 +5573,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get recentlyReleased => 'हाल ही में जारी किया गया';
 
   @override
-  String get recentlyReleasedSeriesType => 'हाल ही में रिलीज़ हुई सीरीज़ का क्रम';
+  String get recentlyReleasedSeriesType =>
+      'हाल ही में रिलीज़ हुई सीरीज़ का क्रम';
 
   @override
-  String get recentlyReleasedSeriesTypeDescription => '\'हाल ही में रिलीज़ हुई सीरीज़\' होम पंक्तियों को सीरीज़, नवीनतम सीज़न या नवीनतम एपिसोड के प्रसारण की तारीख के अनुसार क्रमबद्ध करें';
+  String get recentlyReleasedSeriesTypeDescription =>
+      '\'हाल ही में रिलीज़ हुई सीरीज़\' होम पंक्तियों को सीरीज़, नवीनतम सीज़न या नवीनतम एपिसोड के प्रसारण की तारीख के अनुसार क्रमबद्ध करें';
 
   @override
   String get myMedia => 'मेरा मीडिया';
@@ -5384,19 +5614,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get homeRowPosterSize => 'होम रो पोस्टर का आकार';
 
   @override
-  String get configureImageTypeForEachRow => 'प्रत्येक सक्षम होम पंक्ति के लिए छवि प्रकार कॉन्फ़िगर करें';
+  String get configureImageTypeForEachRow =>
+      'प्रत्येक सक्षम होम पंक्ति के लिए छवि प्रकार कॉन्फ़िगर करें';
 
   @override
-  String get mergeContinueWatchingAndNextUp => 'मर्ज करें, देखना जारी रखें और आगे बढ़ें';
+  String get mergeContinueWatchingAndNextUp =>
+      'मर्ज करें, देखना जारी रखें और आगे बढ़ें';
 
   @override
-  String get combineBothRows => 'दोनों पंक्तियों को एक ही होम सेक्शन में संयोजित करें';
+  String get combineBothRows =>
+      'दोनों पंक्तियों को एक ही होम सेक्शन में संयोजित करें';
 
   @override
   String get continueWatchingDefaultAction => 'डिफ़ॉल्ट क्रिया';
 
   @override
-  String get continueWatchingDefaultActionDescription => '\'देखना जारी रखें\' या \'अगला देखें\' के किसी आइटम को चुनने पर क्या होता है';
+  String get continueWatchingDefaultActionDescription =>
+      '\'देखना जारी रखें\' या \'अगला देखें\' के किसी आइटम को चुनने पर क्या होता है';
 
   @override
   String get goToDetailsScreen => 'विवरण पर जाएँ';
@@ -5408,7 +5642,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get nextUpMaxDays => 'अगला देखें में अधिकतम दिन';
 
   @override
-  String get nextUpMaxDaysDescription => 'पिछली बार देखने के बाद कोई सीरीज़ \'अगला देखें\' में कितने समय तक रहे';
+  String get nextUpMaxDaysDescription =>
+      'पिछली बार देखने के बाद कोई सीरीज़ \'अगला देखें\' में कितने समय तक रहे';
 
   @override
   String daysValue(int days) {
@@ -5419,13 +5654,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get fullScreenRows => 'विस्तृत होम पंक्तियाँ';
 
   @override
-  String get fullScreenRowsDescription => 'प्रति स्क्रीन होम पंक्तियाँ 1 तक सीमित करें';
+  String get fullScreenRowsDescription =>
+      'प्रति स्क्रीन होम पंक्तियाँ 1 तक सीमित करें';
 
   @override
   String get homeRowsPadding => 'पंक्ति पैडिंग';
 
   @override
-  String get homeRowsPaddingDescription => 'होम पंक्तियों के बीच की जगह कस्टमाइज़ करें';
+  String get homeRowsPaddingDescription =>
+      'होम पंक्तियों के बीच की जगह कस्टमाइज़ करें';
 
   @override
   String get homeRowsPaddingClassic => 'क्लासिक पंक्ति पैडिंग';
@@ -5458,25 +5695,31 @@ class AppLocalizationsHi extends AppLocalizations {
   String get alwaysAuthenticate => 'हमेशा प्रमाणित करें';
 
   @override
-  String get requirePasswordWithToken => 'संग्रहीत टोकन के साथ भी पासवर्ड की आवश्यकता होती है';
+  String get requirePasswordWithToken =>
+      'संग्रहीत टोकन के साथ भी पासवर्ड की आवश्यकता होती है';
 
   @override
   String get confirmExit => 'बाहर निकलने की पुष्टि करें';
 
   @override
-  String get showConfirmationBeforeExiting => 'बाहर निकलने से पहले पुष्टि दिखाएँ';
+  String get showConfirmationBeforeExiting =>
+      'बाहर निकलने से पहले पुष्टि दिखाएँ';
 
   @override
-  String get blockContentWithRatings => 'निम्नलिखित रेटिंग वाली सामग्री को ब्लॉक करें:';
+  String get blockContentWithRatings =>
+      'निम्नलिखित रेटिंग वाली सामग्री को ब्लॉक करें:';
 
   @override
-  String get noContentRatingsFound => 'इस सर्वर पर अभी तक कोई सामग्री रेटिंग नहीं मिली।';
+  String get noContentRatingsFound =>
+      'इस सर्वर पर अभी तक कोई सामग्री रेटिंग नहीं मिली।';
 
   @override
-  String get couldNotLoadServerRatings => 'सर्वर रेटिंग लोड नहीं हो सकी. केवल सहेजी गई रेटिंग दिखा रहा है।';
+  String get couldNotLoadServerRatings =>
+      'सर्वर रेटिंग लोड नहीं हो सकी. केवल सहेजी गई रेटिंग दिखा रहा है।';
 
   @override
-  String get couldNotRefreshRatings => 'सर्वर से रेटिंग ताज़ा नहीं की जा सकी. सहेजी गई रेटिंग दिखाई जा रही हैं.';
+  String get couldNotRefreshRatings =>
+      'सर्वर से रेटिंग ताज़ा नहीं की जा सकी. सहेजी गई रेटिंग दिखाई जा रही हैं.';
 
   @override
   String get enablePinCode => 'पिन कोड सक्षम करें';
@@ -5485,10 +5728,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get pinSynced => 'PIN सिंक हो गया';
 
   @override
-  String get pinResetFailed => 'सर्वर पर मौजूद PIN हटाया नहीं जा सका. अगर यह अभी भी सेट है, तो सर्वर एडमिनिस्ट्रेटर से इसे हटाने के लिए कहें।';
+  String get pinResetFailed =>
+      'सर्वर पर मौजूद PIN हटाया नहीं जा सका. अगर यह अभी भी सेट है, तो सर्वर एडमिनिस्ट्रेटर से इसे हटाने के लिए कहें।';
 
   @override
-  String get requirePinToAccess => 'अपने खाते तक पहुंचने के लिए एक पिन की आवश्यकता है';
+  String get requirePinToAccess =>
+      'अपने खाते तक पहुंचने के लिए एक पिन की आवश्यकता है';
 
   @override
   String get changePin => 'पिन बदलें';
@@ -5538,16 +5783,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get screensaverDuringAudio => 'संगीत और ऑडियोबुक के दौरान दिखाएँ';
 
   @override
-  String get screensaverDuringAudioDescription => 'ऑडियो चलते समय स्क्रीनसेवर शुरू होने दें, ताकि कवर आर्ट घंटों स्क्रीन पर न टिका रहे।';
+  String get screensaverDuringAudioDescription =>
+      'ऑडियो चलते समय स्क्रीनसेवर शुरू होने दें, ताकि कवर आर्ट घंटों स्क्रीन पर न टिका रहे।';
 
   @override
   String get sleepAfterIdle => 'टीवी स्लीप में जाने का समय';
 
   @override
-  String get sleepAfterIdleDescriptionAndroid => 'कोई बटन न दबाने पर इतने समय बाद Moonfin बंद हो जाएगा, ताकि आपके टीवी का अपना स्क्रीनसेवर और स्लीप टाइमर काम कर सके. जो कुछ भी रोका गया हो, वह पहले बंद कर दिया जाता है, ताकि उसका रेज़्यूमे पॉइंट बना रहे।';
+  String get sleepAfterIdleDescriptionAndroid =>
+      'कोई बटन न दबाने पर इतने समय बाद Moonfin बंद हो जाएगा, ताकि आपके टीवी का अपना स्क्रीनसेवर और स्लीप टाइमर काम कर सके. जो कुछ भी रोका गया हो, वह पहले बंद कर दिया जाता है, ताकि उसका रेज़्यूमे पॉइंट बना रहे।';
 
   @override
-  String get sleepAfterIdleDescriptionAppleTv => 'इतनी देर तक कोई बटन न दबाने पर स्क्रीन वापस आपके Apple TV के अपने स्क्रीनसेवर और स्लीप सेटिंग पर चली जाएगी. Moonfin खुला रहेगा, इसलिए आप ठीक वहीं से जारी रख सकते हैं जहाँ आपने छोड़ा था।';
+  String get sleepAfterIdleDescriptionAppleTv =>
+      'इतनी देर तक कोई बटन न दबाने पर स्क्रीन वापस आपके Apple TV के अपने स्क्रीनसेवर और स्लीप सेटिंग पर चली जाएगी. Moonfin खुला रहेगा, इसलिए आप ठीक वहीं से जारी रख सकते हैं जहाँ आपने छोड़ा था।';
 
   @override
   String get maxAgeRating => 'अधिकतम आयु रेटिंग';
@@ -5567,7 +5815,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get onlyShowRatedContent => 'केवल रेटेड सामग्री दिखाएं';
 
   @override
-  String get displayClockDuringScreensaver => 'स्क्रीनसेवर के दौरान घड़ी प्रदर्शित करें';
+  String get displayClockDuringScreensaver =>
+      'स्क्रीनसेवर के दौरान घड़ी प्रदर्शित करें';
 
   @override
   String get clockModeStatic => 'स्थिर';
@@ -5676,7 +5925,11 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String watchingNowLiveSummaryToday(String users, String movies, String shows) {
+  String watchingNowLiveSummaryToday(
+    String users,
+    String movies,
+    String shows,
+  ) {
     return '$users ने आज देखा · $movies फ़िल्में · $shows शो';
   }
 
@@ -5705,7 +5958,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get ratingSources => 'रेटिंग स्रोत';
 
   @override
-  String get ratingSourcesDescription => 'पूरे ऐप में दिखाए गए रेटिंग स्रोतों को सक्षम और पुन: व्यवस्थित करें';
+  String get ratingSourcesDescription =>
+      'पूरे ऐप में दिखाए गए रेटिंग स्रोतों को सक्षम और पुन: व्यवस्थित करें';
 
   @override
   String get pluginDetected => 'प्लगइन का पता चला';
@@ -5714,7 +5968,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get pluginNotDetected => 'प्लगइन का पता नहीं चला';
 
   @override
-  String get pluginNotDetectedDescription => 'सर्वर प्लगइन फिलहाल पता नहीं चला है. स्थानीय सेटिंग्स अभी भी अपने सहेजे गए मानों या अंतर्निहित डिफ़ॉल्ट का उपयोग करती हैं।';
+  String get pluginNotDetectedDescription =>
+      'सर्वर प्लगइन फिलहाल पता नहीं चला है. स्थानीय सेटिंग्स अभी भी अपने सहेजे गए मानों या अंतर्निहित डिफ़ॉल्ट का उपयोग करती हैं।';
 
   @override
   String get moonbaseAddress => 'Moonbase पता';
@@ -5734,7 +5989,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get pluginSyncOff => 'सिंक बंद';
 
   @override
-  String get syncProfileDescription => 'जब तक आप कोई और प्रोफ़ाइल न चुनें, यह डिवाइस चुनी हुई प्रोफ़ाइल के साथ सिंक रहेगा।';
+  String get syncProfileDescription =>
+      'जब तक आप कोई और प्रोफ़ाइल न चुनें, यह डिवाइस चुनी हुई प्रोफ़ाइल के साथ सिंक रहेगा।';
 
   @override
   String get profileAppliesEverywhere => 'हर जगह लागू';
@@ -5814,10 +6070,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get enableSeerr => 'Seerr चालू करें';
 
   @override
-  String get showSeerrInNavigation => 'नेविगेशन में Seerr दिखाएँ (सर्वर प्लगइन ज़रूरी है)';
+  String get showSeerrInNavigation =>
+      'नेविगेशन में Seerr दिखाएँ (सर्वर प्लगइन ज़रूरी है)';
 
   @override
-  String get seerrUnavailable => 'उपलब्ध नहीं, क्योंकि सर्वर प्लगइन में Seerr सपोर्ट बंद है।';
+  String get seerrUnavailable =>
+      'उपलब्ध नहीं, क्योंकि सर्वर प्लगइन में Seerr सपोर्ट बंद है।';
 
   @override
   String get nsfwFilter => 'एनएसएफडब्ल्यू फ़िल्टर';
@@ -5829,19 +6087,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get showMissingCollectionItems => 'कलेक्शन के अनुपलब्ध आइटम दिखाएँ';
 
   @override
-  String get showMissingCollectionItemsDesc => 'कलेक्शन पेज पर अनुपलब्ध आइटम शामिल करें';
+  String get showMissingCollectionItemsDesc =>
+      'कलेक्शन पेज पर अनुपलब्ध आइटम शामिल करें';
 
   @override
   String get showSeerrAvailabilityBadges => 'Seerr उपलब्धता बैज दिखाएँ';
 
   @override
-  String get showSeerrAvailabilityBadgesDescription => 'पूरे ऐप में पोस्टर और सीज़न पर Seerr स्थिति दिखाएँ';
+  String get showSeerrAvailabilityBadgesDescription =>
+      'पूरे ऐप में पोस्टर और सीज़न पर Seerr स्थिति दिखाएँ';
 
   @override
   String get seerrBadgeStyle => 'बैज स्टाइल';
 
   @override
-  String get seerrBadgeStyleDescription => 'बैज में Seerr का डॉट एक कोने में दिखता है. बैनर में स्थिति पोस्टर के ऊपर पूरी चौड़ाई में दिखती है।';
+  String get seerrBadgeStyleDescription =>
+      'बैज में Seerr का डॉट एक कोने में दिखता है. बैनर में स्थिति पोस्टर के ऊपर पूरी चौड़ाई में दिखती है।';
 
   @override
   String get seerrBadgeStyleBadge => 'बैज';
@@ -5853,13 +6114,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get seerrNotifyNewRequestsTitle => 'नई अनुरोध सूचनाएँ';
 
   @override
-  String get seerrNotifyNewRequestsSubtitle => 'जब कोई अनुरोध भेजे तो मुझे बताएँ';
+  String get seerrNotifyNewRequestsSubtitle =>
+      'जब कोई अनुरोध भेजे तो मुझे बताएँ';
 
   @override
   String get seerrNotifyLibraryAddedTitle => 'अनुरोध अपडेट';
 
   @override
-  String get seerrNotifyLibraryAddedSubtitle => 'स्वीकृत, अस्वीकृत, और आपकी लाइब्रेरी में जोड़े गए';
+  String get seerrNotifyLibraryAddedSubtitle =>
+      'स्वीकृत, अस्वीकृत, और आपकी लाइब्रेरी में जोड़े गए';
 
   @override
   String get seerrNotifyIssuesTitle => 'समस्या अपडेट';
@@ -5871,19 +6134,20 @@ class AppLocalizationsHi extends AppLocalizations {
   String get seerrNotifyNewMediaTitle => 'नया मीडिया जोड़ा गया';
 
   @override
-  String get seerrNotifyNewMediaSubtitle => 'सर्वर लाइब्रेरी में जो कुछ भी नया जोड़ा जाए';
+  String get seerrNotifyNewMediaSubtitle =>
+      'सर्वर लाइब्रेरी में जो कुछ भी नया जोड़ा जाए';
 
   @override
   String get seerrTestNotification => 'टेस्ट नोटिफ़िकेशन भेजें';
 
   @override
-  String get seerrTestNotificationDesc => 'ऐप के अंदर और बैकग्राउंड पुश डिलीवरी जाँचें';
+  String get seerrTestNotificationDesc =>
+      'ऐप के अंदर और बैकग्राउंड पुश डिलीवरी जाँचें';
 
   @override
   String seerrTestNotificationSentBody(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -5897,10 +6161,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get seerrTestNotificationPushDisabled => 'इन-ऐप नोटिफ़िकेशन भेजा गया. सर्वर पुश चालू नहीं है।';
+  String get seerrTestNotificationPushDisabled =>
+      'इन-ऐप नोटिफ़िकेशन भेजा गया. सर्वर पुश चालू नहीं है।';
 
   @override
-  String get seerrTestNotificationFailed => 'टेस्ट नोटिफ़िकेशन नहीं भेजा जा सका';
+  String get seerrTestNotificationFailed =>
+      'टेस्ट नोटिफ़िकेशन नहीं भेजा जा सका';
 
   @override
   String get seerrPushServerStatus => 'सर्वर पुश';
@@ -5918,10 +6184,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get notificationsTitle => 'सूचनाएँ';
 
   @override
-  String get notificationsSettingsSubtitle => 'आपके सर्वर के अलर्ट, शांत समय और इतिहास';
+  String get notificationsSettingsSubtitle =>
+      'आपके सर्वर के अलर्ट, शांत समय और इतिहास';
 
   @override
-  String get notificationsSeerrLink => 'चुनें कि आपको कौन-से अनुरोध, समस्या और लाइब्रेरी अलर्ट मिलें';
+  String get notificationsSeerrLink =>
+      'चुनें कि आपको कौन-से अनुरोध, समस्या और लाइब्रेरी अलर्ट मिलें';
 
   @override
   String get notificationsLibrarySection => 'लाइब्रेरी';
@@ -5930,7 +6198,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get notificationsNewEpisodes => 'नए एपिसोड';
 
   @override
-  String get notificationsNewEpisodesDescription => 'फ़िल्मों के लिए नोटिफ़िकेशन हमेशा आते हैं. आप जो शो देखते हैं, वे आपके पसंदीदा या शुरू किए हुए शो हैं।';
+  String get notificationsNewEpisodesDescription =>
+      'फ़िल्मों के लिए नोटिफ़िकेशन हमेशा आते हैं. आप जो शो देखते हैं, वे आपके पसंदीदा या शुरू किए हुए शो हैं।';
 
   @override
   String get notificationsNewEpisodesAll => 'सभी शो';
@@ -5942,7 +6211,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get notificationsRecordings => 'रिकॉर्डिंग';
 
   @override
-  String get notificationsRecordingsSubtitle => 'जब आपकी शेड्यूल की गई रिकॉर्डिंग पूरी हो जाए या विफल हो जाए';
+  String get notificationsRecordingsSubtitle =>
+      'जब आपकी शेड्यूल की गई रिकॉर्डिंग पूरी हो जाए या विफल हो जाए';
 
   @override
   String get notificationsOtherSection => 'अन्य';
@@ -5951,7 +6221,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get quietHours => 'शांत समय';
 
   @override
-  String get quietHoursSubtitle => 'फ़ोन की सूचनाएँ रोकें और शांत समय समाप्त होने पर एक सारांश भेजें';
+  String get quietHoursSubtitle =>
+      'फ़ोन की सूचनाएँ रोकें और शांत समय समाप्त होने पर एक सारांश भेजें';
 
   @override
   String get quietHoursStart => 'शुरू';
@@ -5966,7 +6237,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String notificationHistoryUnread(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -5987,7 +6257,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String testNotificationSent(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6004,7 +6273,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String testNotificationRemoved(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6021,7 +6289,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String testNotificationUnreachable(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
-      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6035,7 +6302,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get testNotificationNoDevices => 'इन-ऐप नोटिफ़िकेशन भेजा गया. पुश के लिए कोई डिवाइस रजिस्टर्ड नहीं है।';
+  String get testNotificationNoDevices =>
+      'इन-ऐप नोटिफ़िकेशन भेजा गया. पुश के लिए कोई डिवाइस रजिस्टर्ड नहीं है।';
 
   @override
   String get notificationChannelGeneral => 'सामान्य';
@@ -6073,10 +6341,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get discoverRows => 'Seerr डिस्कवरी पेज';
 
   @override
-  String get discoverRowsDescriptionPlugin => 'Seerr मुख्य पेज पर दिखाने के लिए पंक्तियाँ चालू करें। क्रम बदलने के लिए खींचें। कस्टम क्रम Moonbase के साथ सिंक होता है।';
+  String get discoverRowsDescriptionPlugin =>
+      'Seerr मुख्य पेज पर दिखाने के लिए पंक्तियाँ चालू करें। क्रम बदलने के लिए खींचें। कस्टम क्रम Moonbase के साथ सिंक होता है।';
 
   @override
-  String get discoverRowsDescription => 'Seerr मुख्य पेज पर दिखाने के लिए पंक्तियाँ चालू करें। क्रम बदलने के लिए खींचें। कस्टम क्रम Moonbase के साथ सिंक होता है।';
+  String get discoverRowsDescription =>
+      'Seerr मुख्य पेज पर दिखाने के लिए पंक्तियाँ चालू करें। क्रम बदलने के लिए खींचें। कस्टम क्रम Moonbase के साथ सिंक होता है।';
 
   @override
   String get enabled => 'सक्षम';
@@ -6105,7 +6375,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get checkForUpdatesNow => 'अभी अपडेट की जाँच करें';
 
   @override
-  String get checksLatestDesktopRelease => 'इस प्लेटफ़ॉर्म के लिए नवीनतम डेस्कटॉप रिलीज़ की जाँच करता है';
+  String get checksLatestDesktopRelease =>
+      'इस प्लेटफ़ॉर्म के लिए नवीनतम डेस्कटॉप रिलीज़ की जाँच करता है';
 
   @override
   String get youAreUpToDate => 'आप अद्यतन हैं।';
@@ -6114,19 +6385,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get couldNotCheckForUpdates => 'अभी अपडेट की जांच नहीं की जा सकी.';
 
   @override
-  String get noCompatibleUpdate => 'इस प्लेटफ़ॉर्म के लिए कोई संगत अद्यतन पैकेज़ नहीं मिला।';
+  String get noCompatibleUpdate =>
+      'इस प्लेटफ़ॉर्म के लिए कोई संगत अद्यतन पैकेज़ नहीं मिला।';
 
   @override
-  String get updateChecksNotSupported => 'इस प्लेटफ़ॉर्म पर अद्यतन जाँच समर्थित नहीं हैं।';
+  String get updateChecksNotSupported =>
+      'इस प्लेटफ़ॉर्म पर अद्यतन जाँच समर्थित नहीं हैं।';
 
   @override
   String get updateNotificationsDisabled => 'अद्यतन सूचनाएं अक्षम हैं.';
 
   @override
-  String get pleaseWaitBeforeChecking => 'कृपया दोबारा जाँच करने से पहले प्रतीक्षा करें।';
+  String get pleaseWaitBeforeChecking =>
+      'कृपया दोबारा जाँच करने से पहले प्रतीक्षा करें।';
 
   @override
-  String get latestUpdateAlreadyShown => 'नवीनतम अपडेट पहले ही दिखाया जा चुका था.';
+  String get latestUpdateAlreadyShown =>
+      'नवीनतम अपडेट पहले ही दिखाया जा चुका था.';
 
   @override
   String get updateAvailable => 'उपलब्ध अद्यतन।';
@@ -6154,7 +6429,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get downloadingUpdate => 'अद्यतन स्थिति डाउनलोड हो रही है...';
 
   @override
-  String get updateDownloadFailed => 'अद्यतन डाउनलोड विफल रहा. कृपया पुन: प्रयास करें।';
+  String get updateDownloadFailed =>
+      'अद्यतन डाउनलोड विफल रहा. कृपया पुन: प्रयास करें।';
 
   @override
   String get openReleasesPage => 'रिलीज़ पेज खोलें';
@@ -6166,13 +6442,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get watchedIndicatorsBackdrops => 'संकेतक, पृष्ठभूमियाँ देखीं';
 
   @override
-  String get focusColorWatchedIndicatorsBackdrops => 'फोकस रंग, देखे गए संकेतक, पृष्ठभूमि';
+  String get focusColorWatchedIndicatorsBackdrops =>
+      'फोकस रंग, देखे गए संकेतक, पृष्ठभूमि';
 
   @override
-  String get navbarStyleToolbarAppearance => 'नेवबार शैली, टूलबार बटन, उपस्थिति';
+  String get navbarStyleToolbarAppearance =>
+      'नेवबार शैली, टूलबार बटन, उपस्थिति';
 
   @override
-  String get featuredContentAppearance => 'विशेष रुप से प्रदर्शित सामग्री, उपस्थिति';
+  String get featuredContentAppearance =>
+      'विशेष रुप से प्रदर्शित सामग्री, उपस्थिति';
 
   @override
   String gbValue(String value) {
@@ -6369,7 +6648,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestRefused => 'अनुरोध हटाया नहीं जा सका. इसे फिर से आज़माया गया या इसका कुछ हिस्सा आ गया है।';
+  String get removeFailedRequestRefused =>
+      'अनुरोध हटाया नहीं जा सका. इसे फिर से आज़माया गया या इसका कुछ हिस्सा आ गया है।';
 
   @override
   String removeOthersFailedRequestForTitle(String title, String name) {
@@ -6377,10 +6657,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestError => 'अनुरोध हटाया नहीं जा सका. फिर से कोशिश करें।';
+  String get removeFailedRequestError =>
+      'अनुरोध हटाया नहीं जा सका. फिर से कोशिश करें।';
 
   @override
-  String get itemNotFoundInLibrary => 'आपकी BooPlayer लाइब्रेरी में आइटम नहीं मिला';
+  String get itemNotFoundInLibrary =>
+      'आपकी BooPlayer लाइब्रेरी में आइटम नहीं मिला';
 
   @override
   String get errorSearchingLibrary => 'लाइब्रेरी खोजने में त्रुटि';
@@ -6417,22 +6699,27 @@ class AppLocalizationsHi extends AppLocalizations {
   String get allSeasons => 'सभी मौसम';
 
   @override
-  String get seerrSeriesContinuing => 'सीरीज़ जारी है · आगामी सीज़न का अनुरोध किया जा सकता है';
+  String get seerrSeriesContinuing =>
+      'सीरीज़ जारी है · आगामी सीज़न का अनुरोध किया जा सकता है';
 
   @override
-  String get seerrSeriesMatchDescription => 'हम इस सीरीज़ का अपने आप मिलान नहीं कर सके. नीचे सही सीरीज़ चुनें।';
+  String get seerrSeriesMatchDescription =>
+      'हम इस सीरीज़ का अपने आप मिलान नहीं कर सके. नीचे सही सीरीज़ चुनें।';
 
   @override
-  String get seerrSeriesNoMatch => 'हमें इस सीरीज़ का कोई मैच नहीं मिला, इसलिए इसका अनुरोध नहीं किया जा सकता।';
+  String get seerrSeriesNoMatch =>
+      'हमें इस सीरीज़ का कोई मैच नहीं मिला, इसलिए इसका अनुरोध नहीं किया जा सकता।';
 
   @override
-  String get seerrSeriesMatchFailed => 'Sonarr को इस सीरीज़ का कोई मैच नहीं मिला, या उससे संपर्क नहीं हो सका. फिर से कोशिश करें, या Seerr पर इस सीरीज़ को जाँचें।';
+  String get seerrSeriesMatchFailed =>
+      'Sonarr को इस सीरीज़ का कोई मैच नहीं मिला, या उससे संपर्क नहीं हो सका. फिर से कोशिश करें, या Seerr पर इस सीरीज़ को जाँचें।';
 
   @override
   String get advancedOptions => 'उन्नत विकल्प';
 
   @override
-  String get noServiceServersConfigured => 'कोई सेवा सर्वर कॉन्फ़िगर नहीं किया गया';
+  String get noServiceServersConfigured =>
+      'कोई सेवा सर्वर कॉन्फ़िगर नहीं किया गया';
 
   @override
   String get server => 'सर्वर';
@@ -6494,7 +6781,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get completedStatus => 'पूरा हुआ';
 
   @override
-  String get requestErrorDuplicate => 'इस टाइटल का अनुरोध पहले ही किया जा चुका है';
+  String get requestErrorDuplicate =>
+      'इस टाइटल का अनुरोध पहले ही किया जा चुका है';
 
   @override
   String get requestErrorQuota => 'अनुरोध की सीमा पूरी हो गई';
@@ -6503,10 +6791,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get requestErrorBlocklisted => 'यह टाइटल ब्लॉकलिस्ट में है';
 
   @override
-  String get requestErrorNoSeasons => 'अनुरोध करने के लिए कोई सीज़न बाकी नहीं है';
+  String get requestErrorNoSeasons =>
+      'अनुरोध करने के लिए कोई सीज़न बाकी नहीं है';
 
   @override
-  String get requestErrorPermission => 'आपके पास यह अनुरोध करने की अनुमति नहीं है';
+  String get requestErrorPermission =>
+      'आपके पास यह अनुरोध करने की अनुमति नहीं है';
 
   @override
   String get seerrRequestsTitle => 'अनुरोध';
@@ -6583,7 +6873,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get issueDetailsOptional => 'विवरण (वैकल्पिक)';
 
   @override
-  String get issueDetailsRequiredHint => 'अन्य के तहत रिपोर्ट करने के लिए समस्या के बारे में लिखें।';
+  String get issueDetailsRequiredHint =>
+      'अन्य के तहत रिपोर्ट करने के लिए समस्या के बारे में लिखें।';
 
   @override
   String issueDetailsTooLong(int max) {
@@ -6591,10 +6882,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get issueReportPrivate => 'आपकी रिपोर्ट केवल आप और एडमिन देख सकते हैं।';
+  String get issueReportPrivate =>
+      'आपकी रिपोर्ट केवल आप और एडमिन देख सकते हैं।';
 
   @override
-  String get issueReportSharedWithTracker => 'Silo में आपकी रिपोर्ट केवल आप और एडमिन देख सकते हैं. इसे आपके नाम के साथ उस समस्या ट्रैकर पर भी भेजा जाता है जिसका एडमिन उपयोग करते हैं।';
+  String get issueReportSharedWithTracker =>
+      'Silo में आपकी रिपोर्ट केवल आप और एडमिन देख सकते हैं. इसे आपके नाम के साथ उस समस्या ट्रैकर पर भी भेजा जाता है जिसका एडमिन उपयोग करते हैं।';
 
   @override
   String get issueReported => 'समस्या की रिपोर्ट कर दी गई';
@@ -6619,16 +6912,19 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get issueCommentSharedWithTracker => 'टिप्पणियाँ उस समस्या ट्रैकर पर भी जाती हैं जिसका आपके सर्वर के एडमिन उपयोग करते हैं।';
+  String get issueCommentSharedWithTracker =>
+      'टिप्पणियाँ उस समस्या ट्रैकर पर भी जाती हैं जिसका आपके सर्वर के एडमिन उपयोग करते हैं।';
 
   @override
   String get withdrawIssueAction => 'समस्या वापस लें';
 
   @override
-  String get withdrawIssueConfirm => 'यह समस्या वापस लें? आपकी रिपोर्ट और टिप्पणियाँ डिलीट हो जाएँगी।';
+  String get withdrawIssueConfirm =>
+      'यह समस्या वापस लें? आपकी रिपोर्ट और टिप्पणियाँ डिलीट हो जाएँगी।';
 
   @override
-  String get deleteSiloIssueConfirm => 'यह समस्या डिलीट करें? इसकी रिपोर्ट और टाइमलाइन डिलीट हो जाएँगी. इश्यू ट्रैकर में मौजूद कोई भी कॉपी बनी रहेगी।';
+  String get deleteSiloIssueConfirm =>
+      'यह समस्या डिलीट करें? इसकी रिपोर्ट और टाइमलाइन डिलीट हो जाएँगी. इश्यू ट्रैकर में मौजूद कोई भी कॉपी बनी रहेगी।';
 
   @override
   String get issueReportDisabled => 'इस सर्वर पर समस्या रिपोर्टिंग बंद है।';
@@ -6637,16 +6933,20 @@ class AppLocalizationsHi extends AppLocalizations {
   String get issueReportUnavailable => 'यह टाइटल अब आपके लिए उपलब्ध नहीं है।';
 
   @override
-  String get issueReportQuota => 'आपकी बहुत सी समस्याएँ अभी खुली हैं. कुछ समस्याओं के हल होने के बाद आप और रिपोर्ट कर सकते हैं।';
+  String get issueReportQuota =>
+      'आपकी बहुत सी समस्याएँ अभी खुली हैं. कुछ समस्याओं के हल होने के बाद आप और रिपोर्ट कर सकते हैं।';
 
   @override
-  String get issueReportLater => 'आप अभी और समस्याओं की रिपोर्ट नहीं कर सकते. बाद में दोबारा कोशिश करें।';
+  String get issueReportLater =>
+      'आप अभी और समस्याओं की रिपोर्ट नहीं कर सकते. बाद में दोबारा कोशिश करें।';
 
   @override
-  String get issueReportFailed => 'इस समस्या की रिपोर्ट नहीं हो सकी. दोबारा कोशिश करें।';
+  String get issueReportFailed =>
+      'इस समस्या की रिपोर्ट नहीं हो सकी. दोबारा कोशिश करें।';
 
   @override
-  String get issueActionFailed => 'यह समस्या अपडेट नहीं हो सकी. दोबारा कोशिश करें।';
+  String get issueActionFailed =>
+      'यह समस्या अपडेट नहीं हो सकी. दोबारा कोशिश करें।';
 
   @override
   String get whatsWrong => 'क्या समस्या है?';
@@ -6944,22 +7244,26 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminExitTooltip => 'व्यवस्थापक से बाहर निकलें';
 
   @override
-  String get adminPremiereNoteLiveTv => 'लाइव टीवी के लिए Emby Premiere ज़रूरी है. इसके बिना सर्वर चैनल इंपोर्ट नहीं करता और न ही कुछ रिकॉर्ड करता है।';
+  String get adminPremiereNoteLiveTv =>
+      'लाइव टीवी के लिए Emby Premiere ज़रूरी है. इसके बिना सर्वर चैनल इंपोर्ट नहीं करता और न ही कुछ रिकॉर्ड करता है।';
 
   @override
-  String get adminPremiereNoteBackups => 'ट्रायल समाप्त होने के बाद Backup & Restore के लिए Emby Premiere ज़रूरी है।';
+  String get adminPremiereNoteBackups =>
+      'ट्रायल समाप्त होने के बाद Backup & Restore के लिए Emby Premiere ज़रूरी है।';
 
   @override
   String get adminGeneralRunAtStartup => 'स्टार्टअप पर सर्वर चलाएँ';
 
   @override
-  String get adminGeneralLaunchWebApp => 'सर्वर शुरू होने पर ब्राउज़र में वेब ऐप खोलें';
+  String get adminGeneralLaunchWebApp =>
+      'सर्वर शुरू होने पर ब्राउज़र में वेब ऐप खोलें';
 
   @override
   String get adminGeneralBannerText => 'होम स्क्रीन बैनर टेक्स्ट';
 
   @override
-  String get adminGeneralBannerTextHelp => 'हर उपयोगकर्ता को उनकी होम स्क्रीन पर दिखाया जाता है';
+  String get adminGeneralBannerTextHelp =>
+      'हर उपयोगकर्ता को उनकी होम स्क्रीन पर दिखाया जाता है';
 
   @override
   String get adminGeneralSectionMaintenance => 'मेंटेनेंस मोड';
@@ -6968,13 +7272,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminGeneralMaintenanceMode => 'सर्वर को मेंटेनेंस मोड में डालें';
 
   @override
-  String get adminGeneralMaintenanceModeHelp => 'उपयोगकर्ताओं को केवल मेंटेनेंस संदेश दिखता है।';
+  String get adminGeneralMaintenanceModeHelp =>
+      'उपयोगकर्ताओं को केवल मेंटेनेंस संदेश दिखता है।';
 
   @override
   String get adminGeneralMaintenanceMessage => 'मेंटेनेंस संदेश';
 
   @override
-  String get adminGeneralMaintenanceMessageHelp => 'हर उपयोगकर्ता की भाषा में सामान्य संदेश दिखाने के लिए इसे खाली छोड़ दें।';
+  String get adminGeneralMaintenanceMessageHelp =>
+      'हर उपयोगकर्ता की भाषा में सामान्य संदेश दिखाने के लिए इसे खाली छोड़ दें।';
 
   @override
   String get adminGeneralSectionUpdates => 'ऑटोमैटिक अपडेट';
@@ -6983,10 +7289,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminGeneralAutoUpdate => 'सर्वर को अपने आप अपडेट करें';
 
   @override
-  String get adminGeneralAutoRestart => 'अपडेट लागू करने के लिए अपने आप रीस्टार्ट करें';
+  String get adminGeneralAutoRestart =>
+      'अपडेट लागू करने के लिए अपने आप रीस्टार्ट करें';
 
   @override
-  String get adminGeneralAutoRestartHelp => 'सर्वर केवल तभी रीस्टार्ट होता है जब कोई उपयोगकर्ता सक्रिय न हो।';
+  String get adminGeneralAutoRestartHelp =>
+      'सर्वर केवल तभी रीस्टार्ट होता है जब कोई उपयोगकर्ता सक्रिय न हो।';
 
   @override
   String adminTaskTriggerSystemEvent(String event) {
@@ -6994,13 +7302,16 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get adminPluginNeedsPremiere => '14 दिन के मुफ़्त ट्रायल के बाद Emby Premiere ज़रूरी है';
+  String get adminPluginNeedsPremiere =>
+      '14 दिन के मुफ़्त ट्रायल के बाद Emby Premiere ज़रूरी है';
 
   @override
-  String get adminEmbyBackupsHelp => 'Emby अपने Backup & Restore प्लगइन के ज़रिए बैकअप लेता है।';
+  String get adminEmbyBackupsHelp =>
+      'Emby अपने Backup & Restore प्लगइन के ज़रिए बैकअप लेता है।';
 
   @override
-  String get adminEmbyBackupsNoPlugin => 'Backup & Restore प्लगइन इंस्टॉल नहीं है. इस सर्वर का बैकअप लेने के लिए इसे प्लगइन कैटलॉग से इंस्टॉल करें।';
+  String get adminEmbyBackupsNoPlugin =>
+      'Backup & Restore प्लगइन इंस्टॉल नहीं है. इस सर्वर का बैकअप लेने के लिए इसे प्लगइन कैटलॉग से इंस्टॉल करें।';
 
   @override
   String get adminEmbyBackupNow => 'अभी बैकअप लें';
@@ -7025,19 +7336,24 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminEmbyRestoreServerId => 'सर्वर ID रीस्टोर करें';
 
   @override
-  String get adminEmbyRestoreServerIdHelp => 'एक ही बैकअप को एक से ज़्यादा सर्वरों पर रीस्टोर करते समय इसे बंद रखें।';
+  String get adminEmbyRestoreServerIdHelp =>
+      'एक ही बैकअप को एक से ज़्यादा सर्वरों पर रीस्टोर करते समय इसे बंद रखें।';
 
   @override
-  String get adminEmbyRestoreShuttingDown => 'रीस्टोर पूरा हो गया है और सर्वर बंद हो रहा है. अगर यह अपने आप रीस्टार्ट न हो, तो इसे फिर से शुरू करें।';
+  String get adminEmbyRestoreShuttingDown =>
+      'रीस्टोर पूरा हो गया है और सर्वर बंद हो रहा है. अगर यह अपने आप रीस्टार्ट न हो, तो इसे फिर से शुरू करें।';
 
   @override
-  String get adminHiddenRemotely => 'रिमोट से कनेक्ट होने पर लॉगिन स्क्रीन से छिपाएँ';
+  String get adminHiddenRemotely =>
+      'रिमोट से कनेक्ट होने पर लॉगिन स्क्रीन से छिपाएँ';
 
   @override
-  String get adminHiddenFromUnusedDevices => 'उन डिवाइसों की लॉगिन स्क्रीन से छिपाएँ जिन पर उन्होंने कभी साइन इन नहीं किया है';
+  String get adminHiddenFromUnusedDevices =>
+      'उन डिवाइसों की लॉगिन स्क्रीन से छिपाएँ जिन पर उन्होंने कभी साइन इन नहीं किया है';
 
   @override
-  String get adminSimultaneousStreamLimitHelp => 'तय करता है कि यह उपयोगकर्ता एक साथ कितने वीडियो चला सकता है।';
+  String get adminSimultaneousStreamLimitHelp =>
+      'तय करता है कि यह उपयोगकर्ता एक साथ कितने वीडियो चला सकता है।';
 
   @override
   String get adminUnlimited => 'असीमित';
@@ -7046,25 +7362,30 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminAutoRemoteQuality => 'ऑटो रिमोट क्वालिटी (Mbps)';
 
   @override
-  String get adminAutoRemoteQualityHelp => 'प्लेयर के ऑटो क्वालिटी पर सेट होने पर रिमोट से उपयोग की जाती है. अपने आप पता लगाने के लिए इसे खाली छोड़ दें।';
+  String get adminAutoRemoteQualityHelp =>
+      'प्लेयर के ऑटो क्वालिटी पर सेट होने पर रिमोट से उपयोग की जाती है. अपने आप पता लगाने के लिए इसे खाली छोड़ दें।';
 
   @override
   String get adminAllowCameraUpload => 'कैमरा अपलोड की अनुमति दें';
 
   @override
-  String get adminAllowSubtitleDownloading => 'सबटाइटल डाउनलोड करने की अनुमति दें';
+  String get adminAllowSubtitleDownloading =>
+      'सबटाइटल डाउनलोड करने की अनुमति दें';
 
   @override
   String get adminAllowMediaConversion => 'मीडिया कन्वर्ज़न की अनुमति दें';
 
   @override
-  String get adminAllowSyncTranscoding => 'ट्रांसकोडिंग की ज़रूरत वाले डाउनलोड की अनुमति दें';
+  String get adminAllowSyncTranscoding =>
+      'ट्रांसकोडिंग की ज़रूरत वाले डाउनलोड की अनुमति दें';
 
   @override
-  String get adminAllowSharingPersonalItems => 'अन्य उपयोगकर्ताओं के साथ प्लेलिस्ट शेयर करने की अनुमति दें';
+  String get adminAllowSharingPersonalItems =>
+      'अन्य उपयोगकर्ताओं के साथ प्लेलिस्ट शेयर करने की अनुमति दें';
 
   @override
-  String get adminAllowPreferenceAccess => 'अपना पासवर्ड और प्रोफ़ाइल इमेज बदलने की अनुमति दें';
+  String get adminAllowPreferenceAccess =>
+      'अपना पासवर्ड और प्रोफ़ाइल इमेज बदलने की अनुमति दें';
 
   @override
   String get adminTagMode => 'टैग मोड';
@@ -7076,7 +7397,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminEmbyConnectUser => 'Emby Connect यूज़रनेम या ईमेल';
 
   @override
-  String get adminEmbyConnectHelp => 'इससे यह उपयोगकर्ता सर्वर पता जाने बिना किसी भी Emby ऐप से साइन इन कर सकता है।';
+  String get adminEmbyConnectHelp =>
+      'इससे यह उपयोगकर्ता सर्वर पता जाने बिना किसी भी Emby ऐप से साइन इन कर सकता है।';
 
   @override
   String get adminEmbyConnectLink => 'लिंक करें';
@@ -7088,13 +7410,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminEmbyConnectLinked => 'Emby Connect से लिंक किया गया';
 
   @override
-  String get adminEmbyConnectPending => 'निमंत्रण भेज दिया गया है. उनके स्वीकार करते ही लिंक बन जाएगा।';
+  String get adminEmbyConnectPending =>
+      'निमंत्रण भेज दिया गया है. उनके स्वीकार करते ही लिंक बन जाएगा।';
 
   @override
   String get adminEmbyConnectUnlinked => 'Emby Connect लिंक हटा दिया गया';
 
   @override
-  String get adminEmbyConnectNotFound => 'इस यूज़रनेम या ईमेल वाला कोई Emby Connect खाता नहीं है।';
+  String get adminEmbyConnectNotFound =>
+      'इस यूज़रनेम या ईमेल वाला कोई Emby Connect खाता नहीं है।';
 
   @override
   String get adminLibImportPlaylists => 'प्लेलिस्ट फ़ाइलें इंपोर्ट करें';
@@ -7103,10 +7427,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLibExcludeFromSearch => 'ग्लोबल खोज से बाहर रखें';
 
   @override
-  String get adminLibForcedSubtitlesOnly => 'केवल फ़ोर्स्ड सबटाइटल डाउनलोड करें';
+  String get adminLibForcedSubtitlesOnly =>
+      'केवल फ़ोर्स्ड सबटाइटल डाउनलोड करें';
 
   @override
-  String get adminLibImportCollections => 'मेटाडेटा डाउनलोडर से कलेक्शन इंपोर्ट करें';
+  String get adminLibImportCollections =>
+      'मेटाडेटा डाउनलोडर से कलेक्शन इंपोर्ट करें';
 
   @override
   String get adminLibThumbnailInterval => 'प्रीव्यू थंबनेल अंतराल';
@@ -7120,7 +7446,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLibThumbnailAtChapters => 'अध्याय मार्कर पर';
 
   @override
-  String get adminLibSaveThumbnailsWithMedia => 'प्रीव्यू थंबनेल मीडिया फ़ोल्डरों में सहेजें';
+  String get adminLibSaveThumbnailsWithMedia =>
+      'प्रीव्यू थंबनेल मीडिया फ़ोल्डरों में सहेजें';
 
   @override
   String get adminLibrarySectionMarkers => 'इंट्रो मार्कर';
@@ -7129,13 +7456,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLibIntroDetection => 'इंट्रो का पता लगाएँ';
 
   @override
-  String get adminLibIntroDetectionDuringScan => 'लाइब्रेरी स्कैन के दौरान इंट्रो का पता लगाएँ';
+  String get adminLibIntroDetectionDuringScan =>
+      'लाइब्रेरी स्कैन के दौरान इंट्रो का पता लगाएँ';
 
   @override
   String get adminProviderEmbyGuide => 'Emby गाइड डेटा';
 
   @override
-  String get adminLiveTvEmbyGuideSelectLineup => 'लाइनअप चुनें. अगर कोई सूचीबद्ध नहीं है, तो पोस्टल कोड जाँचें. लाइनअप के लिए Emby Premiere ज़रूरी है।';
+  String get adminLiveTvEmbyGuideSelectLineup =>
+      'लाइनअप चुनें. अगर कोई सूचीबद्ध नहीं है, तो पोस्टल कोड जाँचें. लाइनअप के लिए Emby Premiere ज़रूरी है।';
 
   @override
   String get adminLiveTvWakeServer => 'रिकॉर्डिंग के लिए सर्वर को जगाएँ';
@@ -7144,16 +7473,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminDrawerLiveTvChannels => 'लाइव टीवी चैनल';
 
   @override
-  String get adminPageDescLiveTvChannels => 'चैनल चालू या बंद करें और उनका क्रम सेट करें';
+  String get adminPageDescLiveTvChannels =>
+      'चैनल चालू या बंद करें और उनका क्रम सेट करें';
 
   @override
-  String get adminLiveTvChannelsEmpty => 'अभी कोई चैनल नहीं है. ट्यूनर सेट अप होने और सर्वर द्वारा चैनल इंपोर्ट कर लेने के बाद वे यहाँ दिखेंगे।';
+  String get adminLiveTvChannelsEmpty =>
+      'अभी कोई चैनल नहीं है. ट्यूनर सेट अप होने और सर्वर द्वारा चैनल इंपोर्ट कर लेने के बाद वे यहाँ दिखेंगे।';
 
   @override
   String get adminTranscodingHwaAdvanced => 'उन्नत';
 
   @override
-  String get adminTranscodingHwaHelp => 'एडवांस्ड विकल्पों से आप हार्डवेयर कोडेक चुन सकते हैं और उनका क्रम सेट कर सकते हैं।';
+  String get adminTranscodingHwaHelp =>
+      'एडवांस्ड विकल्पों से आप हार्डवेयर कोडेक चुन सकते हैं और उनका क्रम सेट कर सकते हैं।';
 
   @override
   String get adminTranscodingHwDecoders => 'पसंदीदा हार्डवेयर डिकोडर';
@@ -7162,67 +7494,84 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminTranscodingHwEncoders => 'पसंदीदा हार्डवेयर एनकोडर';
 
   @override
-  String get adminTranscodingTempPathHelp => 'वह जगह जहाँ ट्रांसकोडर अपनी वर्किंग फ़ाइलें रखता है. सर्वर के डेटा फ़ोल्डर का उपयोग करने के लिए इसे खाली छोड़ दें।';
+  String get adminTranscodingTempPathHelp =>
+      'वह जगह जहाँ ट्रांसकोडर अपनी वर्किंग फ़ाइलें रखता है. सर्वर के डेटा फ़ोल्डर का उपयोग करने के लिए इसे खाली छोड़ दें।';
 
   @override
-  String get adminTranscodingThrottleHelp => 'पर्याप्त बफ़र हो जाने पर CPU उपयोग कम करने के लिए ट्रांसकोडिंग धीमी कर देता है।';
+  String get adminTranscodingThrottleHelp =>
+      'पर्याप्त बफ़र हो जाने पर CPU उपयोग कम करने के लिए ट्रांसकोडिंग धीमी कर देता है।';
 
   @override
-  String get adminTranscodingDownmixHelp => 'ऑडियो डाउनमिक्स होने पर वॉल्यूम बढ़ाता है. 1 रखने पर मूल वॉल्यूम बना रहता है।';
+  String get adminTranscodingDownmixHelp =>
+      'ऑडियो डाउनमिक्स होने पर वॉल्यूम बढ़ाता है. 1 रखने पर मूल वॉल्यूम बना रहता है।';
 
   @override
-  String get adminTranscodingFontExtraction => 'प्लेबैक के दौरान फ़ॉन्ट एक्सट्रैक्ट करने की अनुमति दें';
+  String get adminTranscodingFontExtraction =>
+      'प्लेबैक के दौरान फ़ॉन्ट एक्सट्रैक्ट करने की अनुमति दें';
 
   @override
   String get adminTranscodingMaxResolution => 'अधिकतम ट्रांसकोडिंग रेज़ोल्यूशन';
 
   @override
-  String get adminTranscodingMaxResolutionHelp => 'ऐप चाहे जो भी क्वालिटी माँगे, हर ट्रांसकोड पर यह सीमा लागू होगी।';
+  String get adminTranscodingMaxResolutionHelp =>
+      'ऐप चाहे जो भी क्वालिटी माँगे, हर ट्रांसकोड पर यह सीमा लागू होगी।';
 
   @override
-  String get adminTranscodingToneMapSoftware => 'सॉफ़्टवेयर ट्रांसकोड में टोन मैपिंग';
+  String get adminTranscodingToneMapSoftware =>
+      'सॉफ़्टवेयर ट्रांसकोड में टोन मैपिंग';
 
   @override
-  String get adminTranscodingToneMapHardware => 'हार्डवेयर ट्रांसकोड में टोन मैपिंग';
+  String get adminTranscodingToneMapHardware =>
+      'हार्डवेयर ट्रांसकोड में टोन मैपिंग';
 
   @override
-  String get adminTranscodingToneMapHelp => 'ट्रांसकोड होने पर HDR वीडियो को कम चमकीला और फीका दिखने से रोकता है।';
+  String get adminTranscodingToneMapHelp =>
+      'ट्रांसकोड होने पर HDR वीडियो को कम चमकीला और फीका दिखने से रोकता है।';
 
   @override
   String get adminNetworkingLocalAddress => 'लोकल IP पता';
 
   @override
-  String get adminNetworkingLocalAddressHelp => 'वह लोकल पता जो सर्वर ऐप्स को देता है. इसे अपने आप पहचानने के लिए खाली छोड़ दें।';
+  String get adminNetworkingLocalAddressHelp =>
+      'वह लोकल पता जो सर्वर ऐप्स को देता है. इसे अपने आप पहचानने के लिए खाली छोड़ दें।';
 
   @override
-  String get adminNetworkingBehindProxy => 'HTTPS को रिवर्स प्रॉक्सी संभालता है';
+  String get adminNetworkingBehindProxy =>
+      'HTTPS को रिवर्स प्रॉक्सी संभालता है';
 
   @override
   String get adminNetworkingExternalDomain => 'बाहरी डोमेन';
 
   @override
-  String get adminNetworkingExternalDomainHelp => 'रिमोट कनेक्शन के लिए बिना प्रोटोकॉल या पोर्ट वाला डोमेन या डायनेमिक DNS नाम. कस्टम सर्टिफ़िकेट के लिए यह ज़रूरी है।';
+  String get adminNetworkingExternalDomainHelp =>
+      'रिमोट कनेक्शन के लिए बिना प्रोटोकॉल या पोर्ट वाला डोमेन या डायनेमिक DNS नाम. कस्टम सर्टिफ़िकेट के लिए यह ज़रूरी है।';
 
   @override
   String get adminNetworkingUpnp => 'ऑटोमैटिक पोर्ट मैपिंग चालू करें';
 
   @override
-  String get adminNetworkingUpnpHelp => 'UPnP से पब्लिक पोर्ट को लोकल पोर्ट से मैप करने की कोशिश करता है. कुछ राउटर इसका समर्थन नहीं करते।';
+  String get adminNetworkingUpnpHelp =>
+      'UPnP से पब्लिक पोर्ट को लोकल पोर्ट से मैप करने की कोशिश करता है. कुछ राउटर इसका समर्थन नहीं करते।';
 
   @override
-  String get adminNetworkingProxyHeaders => 'क्लाइंट पतों के लिए प्रॉक्सी हेडर पढ़ें';
+  String get adminNetworkingProxyHeaders =>
+      'क्लाइंट पतों के लिए प्रॉक्सी हेडर पढ़ें';
 
   @override
-  String get adminNetworkingProxyHeadersHelp => 'हर क्लाइंट का पता जानने के लिए X-Forwarded-For जैसे हेडर का उपयोग करता है. इसे केवल रिवर्स प्रॉक्सी के पीछे होने पर ही चालू करें।';
+  String get adminNetworkingProxyHeadersHelp =>
+      'हर क्लाइंट का पता जानने के लिए X-Forwarded-For जैसे हेडर का उपयोग करता है. इसे केवल रिवर्स प्रॉक्सी के पीछे होने पर ही चालू करें।';
 
   @override
-  String get adminNetworkingProxyHeadersRemote => 'केवल तब जब उनमें रिमोट पते हों';
+  String get adminNetworkingProxyHeadersRemote =>
+      'केवल तब जब उनमें रिमोट पते हों';
 
   @override
-  String get adminNetworkingIpv4Only => 'आउटगोइंग अनुरोधों के लिए IPv4 का उपयोग करें';
+  String get adminNetworkingIpv4Only =>
+      'आउटगोइंग अनुरोधों के लिए IPv4 का उपयोग करें';
 
   @override
-  String get adminNetworkingIpv4OnlyHelp => 'जब मेटाडेटा प्रोवाइडर और अन्य सेवाओं तक IPv6 के ज़रिए पहुँचा न जा सके।';
+  String get adminNetworkingIpv4OnlyHelp =>
+      'जब मेटाडेटा प्रोवाइडर और अन्य सेवाओं तक IPv6 के ज़रिए पहुँचा न जा सके।';
 
   @override
   String get adminOnePerLine => 'हर लाइन में एक';
@@ -7231,7 +7580,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminStreamingStreamLimit => 'एक साथ अधिकतम वीडियो स्ट्रीम';
 
   @override
-  String get adminStreamingStreamLimitHelp => 'पूरे सर्वर पर एक साथ कितने वीडियो चल सकते हैं. 0 का मतलब कोई सीमा नहीं है।';
+  String get adminStreamingStreamLimitHelp =>
+      'पूरे सर्वर पर एक साथ कितने वीडियो चल सकते हैं. 0 का मतलब कोई सीमा नहीं है।';
 
   @override
   String get adminSyncJobsConversions => 'कन्वर्ज़न कार्य';
@@ -7280,31 +7630,37 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPageDescDatabase => 'कैश साइज़ और रखरखाव';
 
   @override
-  String get adminDatabaseWarning => 'ये एडवांस्ड विकल्प हैं. जब तक इन्हें बदलने का कोई कारण न हो, इन्हें डिफ़ॉल्ट पर ही रहने दें।';
+  String get adminDatabaseWarning =>
+      'ये एडवांस्ड विकल्प हैं. जब तक इन्हें बदलने का कोई कारण न हो, इन्हें डिफ़ॉल्ट पर ही रहने दें।';
 
   @override
   String get adminDatabaseCacheSize => 'डेटाबेस कैश साइज़ (MB)';
 
   @override
-  String get adminDatabaseCacheSizeHelp => 'सर्वर हर डेटाबेस फ़ाइल का कितना हिस्सा मेमोरी में रखता है. ज़्यादा रखने से सर्वर तेज़ हो सकता है. यह बदलाव रीस्टार्ट के बाद लागू होता है।';
+  String get adminDatabaseCacheSizeHelp =>
+      'सर्वर हर डेटाबेस फ़ाइल का कितना हिस्सा मेमोरी में रखता है. ज़्यादा रखने से सर्वर तेज़ हो सकता है. यह बदलाव रीस्टार्ट के बाद लागू होता है।';
 
   @override
-  String get adminDatabaseOptimize => 'सर्वर बंद होते समय डेटाबेस ऑप्टिमाइज़ करें';
+  String get adminDatabaseOptimize =>
+      'सर्वर बंद होते समय डेटाबेस ऑप्टिमाइज़ करें';
 
   @override
-  String get adminDatabaseOptimizeHelp => 'आमतौर पर इससे कुछ नहीं होता, लेकिन कभी-कभी यह विश्लेषण करता है जिससे सर्वर की क्वेरी बेहतर होती हैं. इससे सर्वर बंद होने में ज़्यादा समय लग सकता है।';
+  String get adminDatabaseOptimizeHelp =>
+      'आमतौर पर इससे कुछ नहीं होता, लेकिन कभी-कभी यह विश्लेषण करता है जिससे सर्वर की क्वेरी बेहतर होती हैं. इससे सर्वर बंद होने में ज़्यादा समय लग सकता है।';
 
   @override
   String get adminDatabaseAnalysisLimit => 'विश्लेषण पंक्ति सीमा';
 
   @override
-  String get adminDatabaseAnalysisLimitHelp => 'ऑप्टिमाइज़ चरण हर इंडेक्स की लगभग कितनी पंक्तियाँ पढ़ता है. ज़्यादा पंक्तियाँ बेहतर परिणाम देती हैं, लेकिन इससे सर्वर बंद होना धीमा हो सकता है।';
+  String get adminDatabaseAnalysisLimitHelp =>
+      'ऑप्टिमाइज़ चरण हर इंडेक्स की लगभग कितनी पंक्तियाँ पढ़ता है. ज़्यादा पंक्तियाँ बेहतर परिणाम देती हैं, लेकिन इससे सर्वर बंद होना धीमा हो सकता है।';
 
   @override
   String get adminDatabaseVacuum => 'अगले स्टार्टअप पर डेटाबेस वैक्यूम करें';
 
   @override
-  String get adminDatabaseVacuumHelp => 'डेटाबेस फ़ाइल को दोबारा बनाता है ताकि वह कम से कम जगह ले, जिससे परफ़ॉर्मेंस बेहतर हो सकती है. इस दौरान सर्वर का उपयोग नहीं किया जा सकता और कोई प्रगति नहीं दिखती, इसलिए इसे ज़बरदस्ती बंद न करें. उस स्टार्टअप के बाद यह अपने आप बंद हो जाता है।';
+  String get adminDatabaseVacuumHelp =>
+      'डेटाबेस फ़ाइल को दोबारा बनाता है ताकि वह कम से कम जगह ले, जिससे परफ़ॉर्मेंस बेहतर हो सकती है. इस दौरान सर्वर का उपयोग नहीं किया जा सकता और कोई प्रगति नहीं दिखती, इसलिए इसे ज़बरदस्ती बंद न करें. उस स्टार्टअप के बाद यह अपने आप बंद हो जाता है।';
 
   @override
   String get adminDrawerCinemaIntros => 'सिनेमा इंट्रो';
@@ -7316,16 +7672,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminCinemaIntrosPlayBefore => 'इनके पहले इंट्रो चलाएँ';
 
   @override
-  String get adminCinemaIntrosUpcoming => 'नई और आने वाली फ़िल्मों के ट्रेलर शामिल करें';
+  String get adminCinemaIntrosUpcoming =>
+      'नई और आने वाली फ़िल्मों के ट्रेलर शामिल करें';
 
   @override
   String get adminCinemaIntrosOlder => 'पुरानी फ़िल्मों के ट्रेलर शामिल करें';
 
   @override
-  String get adminCinemaIntrosLibrary => 'मेरी लाइब्रेरी की फ़िल्मों के ट्रेलर शामिल करें';
+  String get adminCinemaIntrosLibrary =>
+      'मेरी लाइब्रेरी की फ़िल्मों के ट्रेलर शामिल करें';
 
   @override
-  String get adminCinemaIntrosLibraryHelp => 'इसके लिए लोकल ट्रेलर सेट अप होना ज़रूरी है।';
+  String get adminCinemaIntrosLibraryHelp =>
+      'इसके लिए लोकल ट्रेलर सेट अप होना ज़रूरी है।';
 
   @override
   String get adminCinemaIntrosCount => 'चलाए जाने वाले ट्रेलर की संख्या';
@@ -7334,16 +7693,20 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminCinemaIntrosParental => 'स्मार्ट पैरेंटल कंट्रोल';
 
   @override
-  String get adminCinemaIntrosParentalHelp => 'केवल उन्हीं ट्रेलर को चुनता है जिनकी रेटिंग देखी जा रही सामग्री के बराबर या उससे कम हो।';
+  String get adminCinemaIntrosParentalHelp =>
+      'केवल उन्हीं ट्रेलर को चुनता है जिनकी रेटिंग देखी जा रही सामग्री के बराबर या उससे कम हो।';
 
   @override
-  String get adminCinemaIntrosUnwatchedOnly => 'केवल नहीं देखी गई सामग्री से पहले इंट्रो चलाएँ';
+  String get adminCinemaIntrosUnwatchedOnly =>
+      'केवल नहीं देखी गई सामग्री से पहले इंट्रो चलाएँ';
 
   @override
-  String get adminCinemaIntrosSimilarOnly => 'केवल देखी जा रही सामग्री से मिलते-जुलते ट्रेलर चलाएँ';
+  String get adminCinemaIntrosSimilarOnly =>
+      'केवल देखी जा रही सामग्री से मिलते-जुलते ट्रेलर चलाएँ';
 
   @override
-  String get adminCinemaIntrosSimilarOnlyHelp => 'साझा शैलियों, टैग, स्टूडियो आदि के आधार पर।';
+  String get adminCinemaIntrosSimilarOnlyHelp =>
+      'साझा शैलियों, टैग, स्टूडियो आदि के आधार पर।';
 
   @override
   String get adminCinemaIntrosCustom => 'कस्टम इंट्रो';
@@ -7352,13 +7715,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminCinemaIntrosCustomPath => 'कस्टम इंट्रो फ़ोल्डर';
 
   @override
-  String get adminCinemaIntrosCustomPathHelp => 'वीडियो का एक फ़ोल्डर. इनमें से कोई एक रैंडम तरीके से चुनकर ट्रेलर के बाद चलाया जाता है।';
+  String get adminCinemaIntrosCustomPathHelp =>
+      'वीडियो का एक फ़ोल्डर. इनमें से कोई एक रैंडम तरीके से चुनकर ट्रेलर के बाद चलाया जाता है।';
 
   @override
   String get adminCinemaIntrosCodecPath => 'कोडेक इंट्रो फ़ोल्डर';
 
   @override
-  String get adminCinemaIntrosCodecPathHelp => 'वीडियो का एक फ़ोल्डर. जिस वीडियो फ़ाइल का नाम वीडियो कोडेक, ऑडियो कोडेक, ऑडियो प्रोफ़ाइल या किसी टैग से मेल खाता है, वह मुख्य वीडियो से पहले चलता है।';
+  String get adminCinemaIntrosCodecPathHelp =>
+      'वीडियो का एक फ़ोल्डर. जिस वीडियो फ़ाइल का नाम वीडियो कोडेक, ऑडियो कोडेक, ऑडियो प्रोफ़ाइल या किसी टैग से मेल खाता है, वह मुख्य वीडियो से पहले चलता है।';
 
   @override
   String get adminDrawerDlna => 'DLNA';
@@ -7370,40 +7735,47 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminDlnaPlayTo => 'DLNA Play To चालू करें';
 
   @override
-  String get adminDlnaPlayToHelp => 'Emby आपके नेटवर्क पर मौजूद डिवाइस खोज सकता है और उन्हें दूर से नियंत्रित कर सकता है।';
+  String get adminDlnaPlayToHelp =>
+      'Emby आपके नेटवर्क पर मौजूद डिवाइस खोज सकता है और उन्हें दूर से नियंत्रित कर सकता है।';
 
   @override
   String get adminDlnaServer => 'DLNA सर्वर चालू करें';
 
   @override
-  String get adminDlnaServerHelp => 'इससे सर्वर DLNA डिवाइस पर मीडिया स्ट्रीम कर सकता है।';
+  String get adminDlnaServerHelp =>
+      'इससे सर्वर DLNA डिवाइस पर मीडिया स्ट्रीम कर सकता है।';
 
   @override
   String get adminDlnaDefaultUser => 'डिफ़ॉल्ट उपयोगकर्ता';
 
   @override
-  String get adminDlnaDefaultUserHelp => 'कनेक्ट किए गए डिवाइस किसकी लाइब्रेरी देख पाएँगे. डिवाइस प्रोफ़ाइल इसे ओवरराइड कर सकती है।';
+  String get adminDlnaDefaultUserHelp =>
+      'कनेक्ट किए गए डिवाइस किसकी लाइब्रेरी देख पाएँगे. डिवाइस प्रोफ़ाइल इसे ओवरराइड कर सकती है।';
 
   @override
   String get adminDlnaDebugLog => 'DLNA डीबग लॉगिंग चालू करें';
 
   @override
-  String get adminDlnaDebugLogHelp => 'इससे बड़ी लॉग फ़ाइलें बनती हैं. इसे केवल समस्या ठीक करते समय ही चालू करें।';
+  String get adminDlnaDebugLogHelp =>
+      'इससे बड़ी लॉग फ़ाइलें बनती हैं. इसे केवल समस्या ठीक करते समय ही चालू करें।';
 
   @override
   String get adminDrawerCameraUpload => 'कैमरा अपलोड';
 
   @override
-  String get adminPageDescCameraUpload => 'वह जगह जहाँ फ़ोन के फ़ोटो सहेजे जाते हैं';
+  String get adminPageDescCameraUpload =>
+      'वह जगह जहाँ फ़ोन के फ़ोटो सहेजे जाते हैं';
 
   @override
   String get adminCameraUploadPath => 'कैमरा अपलोड फ़ोल्डर';
 
   @override
-  String get adminCameraUploadPathHelp => 'डिफ़ॉल्ट फ़ोल्डर का उपयोग करने के लिए इसे खाली छोड़ दें. कस्टम फ़ोल्डर को लाइब्रेरी के रूप में भी जोड़ना ज़रूरी है।';
+  String get adminCameraUploadPathHelp =>
+      'डिफ़ॉल्ट फ़ोल्डर का उपयोग करने के लिए इसे खाली छोड़ दें. कस्टम फ़ोल्डर को लाइब्रेरी के रूप में भी जोड़ना ज़रूरी है।';
 
   @override
-  String get adminCameraUploadSubfolders => 'हर डिवाइस के लिए एक सबफ़ोल्डर बनाएँ';
+  String get adminCameraUploadSubfolders =>
+      'हर डिवाइस के लिए एक सबफ़ोल्डर बनाएँ';
 
   @override
   String get adminDrawerConversions => 'कन्वर्ज़न';
@@ -7415,13 +7787,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminConversionsTempPath => 'अस्थायी फ़ाइल फ़ोल्डर';
 
   @override
-  String get adminConversionsTempPathHelp => 'वह जगह जहाँ कन्वर्ट होते समय मीडिया रखा जाता है।';
+  String get adminConversionsTempPathHelp =>
+      'वह जगह जहाँ कन्वर्ट होते समय मीडिया रखा जाता है।';
 
   @override
   String get adminConversionsFullSpeed => 'पूरी स्पीड पर कन्वर्ट करें';
 
   @override
-  String get adminConversionsFullSpeedHelp => 'लोड कम रखने के लिए कन्वर्ज़न डिफ़ॉल्ट रूप से धीमे चलते हैं।';
+  String get adminConversionsFullSpeedHelp =>
+      'लोड कम रखने के लिए कन्वर्ज़न डिफ़ॉल्ट रूप से धीमे चलते हैं।';
 
   @override
   String get adminDrawerPremiere => 'Emby Premiere';
@@ -7436,7 +7810,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPremiereInactive => 'इस सर्वर पर कोई Premiere कुंजी नहीं है।';
 
   @override
-  String get adminPremiereKeyInvalid => 'एक कुंजी सेट है, लेकिन वह सक्रिय नहीं है. हो सकता है यह गलत टाइप की गई हो या इसकी समय-सीमा समाप्त हो गई हो।';
+  String get adminPremiereKeyInvalid =>
+      'एक कुंजी सेट है, लेकिन वह सक्रिय नहीं है. हो सकता है यह गलत टाइप की गई हो या इसकी समय-सीमा समाप्त हो गई हो।';
 
   @override
   String get adminPremiereCurrentKey => 'वर्तमान कुंजी';
@@ -7445,7 +7820,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPremiereNewKey => 'नई कुंजी';
 
   @override
-  String get adminPremiereNewKeyHint => 'अपने Emby Premiere ईमेल से कुंजी पेस्ट करें।';
+  String get adminPremiereNewKeyHint =>
+      'अपने Emby Premiere ईमेल से कुंजी पेस्ट करें।';
 
   @override
   String get adminPremiereSaveKey => 'कुंजी सहेजें';
@@ -7454,7 +7830,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPremiereRemoveKey => 'कुंजी हटाएँ';
 
   @override
-  String get adminPremiereKeyRejected => 'Emby ने कुंजी सहेज ली, लेकिन उसे स्वीकार नहीं किया।';
+  String get adminPremiereKeyRejected =>
+      'Emby ने कुंजी सहेज ली, लेकिन उसे स्वीकार नहीं किया।';
 
   @override
   String get adminPremiereLoadFailed => 'Premiere स्थिति लोड नहीं हो सकी';
@@ -7463,10 +7840,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get embyPremiereRequiredTitle => 'Emby Premiere ज़रूरी है';
 
   @override
-  String get embyPremiereRequiredBody => 'इसके लिए सर्वर पर सक्रिय Emby Premiere सब्सक्रिप्शन ज़रूरी है।';
+  String get embyPremiereRequiredBody =>
+      'इसके लिए सर्वर पर सक्रिय Emby Premiere सब्सक्रिप्शन ज़रूरी है।';
 
   @override
-  String get embyPremiereRequiredSaveBody => 'इसके लिए सक्रिय Emby Premiere सब्सक्रिप्शन ज़रूरी है. Emby इस सेटिंग को सहेजकर रखेगा, लेकिन Premiere सक्रिय होने तक इसका इस्तेमाल नहीं करेगा।';
+  String get embyPremiereRequiredSaveBody =>
+      'इसके लिए सक्रिय Emby Premiere सब्सक्रिप्शन ज़रूरी है. Emby इस सेटिंग को सहेजकर रखेगा, लेकिन Premiere सक्रिय होने तक इसका इस्तेमाल नहीं करेगा।';
 
   @override
   String get embyPremiereLearnMore => 'और जानें';
@@ -7478,7 +7857,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get embyPremiereEnterKey => 'कुंजी दर्ज करें';
 
   @override
-  String get adminPremiereNote => 'इसके लिए Emby Premiere ज़रूरी है. सर्वर इस सेटिंग को सहेजकर रखेगा, लेकिन Premiere सक्रिय होने तक इसका इस्तेमाल नहीं करेगा।';
+  String get adminPremiereNote =>
+      'इसके लिए Emby Premiere ज़रूरी है. सर्वर इस सेटिंग को सहेजकर रखेगा, लेकिन Premiere सक्रिय होने तक इसका इस्तेमाल नहीं करेगा।';
 
   @override
   String adminExternalIdLabel(String name) {
@@ -7504,10 +7884,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminExternalIdTypeBook => 'किताब';
 
   @override
-  String get adminPlaybackHwAccelWarning => 'हार्डवेयर एक्सेलरेशन कुछ सिस्टम पर अस्थिर हो सकता है. ऑपरेटिंग सिस्टम और वीडियो ड्राइवर अपडेट रखें, और अगर वीडियो चलना बंद हो जाए, तो इसे वापस \'कोई नहीं\' पर सेट करें।';
+  String get adminPlaybackHwAccelWarning =>
+      'हार्डवेयर एक्सेलरेशन कुछ सिस्टम पर अस्थिर हो सकता है. ऑपरेटिंग सिस्टम और वीडियो ड्राइवर अपडेट रखें, और अगर वीडियो चलना बंद हो जाए, तो इसे वापस \'कोई नहीं\' पर सेट करें।';
 
   @override
-  String get adminLibMetadataChangeHelp => 'मेटाडेटा सेटिंग्स में बदलाव नए कंटेंट पर लागू होते हैं. मौजूदा कंटेंट को अपडेट करने के लिए इसे विवरण पेज से या लाइब्रेरी को रीफ़्रेश करें।';
+  String get adminLibMetadataChangeHelp =>
+      'मेटाडेटा सेटिंग्स में बदलाव नए कंटेंट पर लागू होते हैं. मौजूदा कंटेंट को अपडेट करने के लिए इसे विवरण पेज से या लाइब्रेरी को रीफ़्रेश करें।';
 
   @override
   String get adminLibFetcherSettings => 'फ़ेचर सेटिंग्स';
@@ -7545,7 +7927,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminActivityMediaDetails => 'मीडिया विवरण';
 
   @override
-  String get adminNetworkingOtherPublishedUriHint => 'जैसे 192.168.1.0/24=http://192.168.1.5:8096';
+  String get adminNetworkingOtherPublishedUriHint =>
+      'जैसे 192.168.1.0/24=http://192.168.1.5:8096';
 
   @override
   String get adminMetadataFieldOriginalLanguage => 'मूल भाषा';
@@ -7608,13 +7991,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminMetadataFieldAirsBeforeEpisode => 'एपिसोड से पहले प्रसारण';
 
   @override
-  String get adminMetadataNamesHelp => 'एक से ज़्यादा नामों को सेमीकोलन से अलग करें।';
+  String get adminMetadataNamesHelp =>
+      'एक से ज़्यादा नामों को सेमीकोलन से अलग करें।';
 
   @override
   String get adminMetadataSectionRatings => 'रेटिंग';
 
   @override
-  String get adminMetadataItemLocked => 'इस आइटम का मेटाडेटा लॉक है. इसकी पहचान करने से पहले इसे अनलॉक करें।';
+  String get adminMetadataItemLocked =>
+      'इस आइटम का मेटाडेटा लॉक है. इसकी पहचान करने से पहले इसे अनलॉक करें।';
 
   @override
   String get adminMetadataNameOrIdRequired => 'कोई नाम या बाहरी ID दर्ज करें।';
@@ -7634,34 +8019,41 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLibEnableLibrary => 'लाइब्रेरी सक्षम करें';
 
   @override
-  String get adminLibEnableLibraryHelp => 'लाइब्रेरी अक्षम करने से यह सभी उपयोगकर्ता व्यू से छिप जाती है।';
+  String get adminLibEnableLibraryHelp =>
+      'लाइब्रेरी अक्षम करने से यह सभी उपयोगकर्ता व्यू से छिप जाती है।';
 
   @override
-  String get adminLibSaveLyricsWithMedia => 'लिरिक्स को मीडिया फ़ोल्डर में सहेजें';
+  String get adminLibSaveLyricsWithMedia =>
+      'लिरिक्स को मीडिया फ़ोल्डर में सहेजें';
 
   @override
-  String get adminLibUseCustomTagDelimiters => 'कस्टम टैग डेलिमिटर इस्तेमाल करें';
+  String get adminLibUseCustomTagDelimiters =>
+      'कस्टम टैग डेलिमिटर इस्तेमाल करें';
 
   @override
   String get adminLibCustomTagDelimiters => 'कस्टम टैग डेलिमिटर';
 
   @override
-  String get adminLibCustomTagDelimitersHelp => 'वे कैरेक्टर जो टैग अलग करने वाले डेलिमिटर का काम करेंगे।';
+  String get adminLibCustomTagDelimitersHelp =>
+      'वे कैरेक्टर जो टैग अलग करने वाले डेलिमिटर का काम करेंगे।';
 
   @override
   String get adminLibDelimiterWhitelist => 'डेलिमिटर वाइटलिस्ट';
 
   @override
-  String get adminLibDelimiterWhitelistHelp => 'टैग अलग करने से बाहर रखे जाने वाले आइटम, हर लाइन में एक।';
+  String get adminLibDelimiterWhitelistHelp =>
+      'टैग अलग करने से बाहर रखे जाने वाले आइटम, हर लाइन में एक।';
 
   @override
   String get adminLibDownloadLanguages => 'डाउनलोड भाषाएँ';
 
   @override
-  String get adminLibraryFolderRequired => 'इस लाइब्रेरी में कम से कम एक फ़ोल्डर जोड़ें।';
+  String get adminLibraryFolderRequired =>
+      'इस लाइब्रेरी में कम से कम एक फ़ोल्डर जोड़ें।';
 
   @override
-  String get adminRenameLibraryWarning => 'लाइब्रेरी का नाम बदलने से उसका सारा मेटाडेटा खो जाएगा. सावधानी से आगे बढ़ें।';
+  String get adminRenameLibraryWarning =>
+      'लाइब्रेरी का नाम बदलने से उसका सारा मेटाडेटा खो जाएगा. सावधानी से आगे बढ़ें।';
 
   @override
   String adminDeleteLibraryConfirm(String name) {
@@ -7669,13 +8061,15 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get adminDeleteLibraryLocations => 'ये मीडिया स्थान लाइब्रेरी से हटा दिए जाएँगे:';
+  String get adminDeleteLibraryLocations =>
+      'ये मीडिया स्थान लाइब्रेरी से हटा दिए जाएँगे:';
 
   @override
   String get adminRefreshMode => 'रीफ़्रेश मोड';
 
   @override
-  String get adminRefreshModeScan => 'नई और अपडेट की गई फ़ाइलों के लिए स्कैन करें';
+  String get adminRefreshModeScan =>
+      'नई और अपडेट की गई फ़ाइलों के लिए स्कैन करें';
 
   @override
   String get adminRefreshModeMissing => 'अनुपलब्ध मेटाडेटा खोजें';
@@ -7684,7 +8078,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminReplaceTrickplayImages => 'मौजूदा ट्रिकप्ले इमेज बदलें';
 
   @override
-  String get adminRefreshDialogHelp => 'डैशबोर्ड में सक्षम की गई सेटिंग्स और इंटरनेट सेवाओं के आधार पर मेटाडेटा रीफ़्रेश किया जाता है।';
+  String get adminRefreshDialogHelp =>
+      'डैशबोर्ड में सक्षम की गई सेटिंग्स और इंटरनेट सेवाओं के आधार पर मेटाडेटा रीफ़्रेश किया जाता है।';
 
   @override
   String adminActivityCount(String shown, String total) {
@@ -7722,13 +8117,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLiveTvDeleteTuner => 'ट्यूनर डिवाइस डिलीट करें';
 
   @override
-  String get adminLiveTvDeleteTunerConfirm => 'क्या आप वाकई इस ट्यूनर डिवाइस को डिलीट करना चाहते हैं?';
+  String get adminLiveTvDeleteTunerConfirm =>
+      'क्या आप वाकई इस ट्यूनर डिवाइस को डिलीट करना चाहते हैं?';
 
   @override
   String get adminLiveTvDeleteProvider => 'गाइड प्रदाता डिलीट करें';
 
   @override
-  String get adminLiveTvDeleteProviderConfirm => 'क्या आप वाकई इस गाइड प्रदाता को डिलीट करना चाहते हैं?';
+  String get adminLiveTvDeleteProviderConfirm =>
+      'क्या आप वाकई इस गाइड प्रदाता को डिलीट करना चाहते हैं?';
 
   @override
   String get adminLiveTvProviderSaved => 'गाइड प्रदाता सहेजा गया';
@@ -7746,7 +8143,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLiveTvNoTunerChannels => 'कोई ट्यूनर चैनल नहीं मिला';
 
   @override
-  String get adminLiveTvXmltvPathHelp => 'किसी XMLTV फ़ाइल का पाथ या URL. सर्वर इसे पढ़ता है और अपडेट की जाँच करता है. इस फ़ाइल को बनाने और अपडेट करने की ज़िम्मेदारी आपकी है।';
+  String get adminLiveTvXmltvPathHelp =>
+      'किसी XMLTV फ़ाइल का पाथ या URL. सर्वर इसे पढ़ता है और अपडेट की जाँच करता है. इस फ़ाइल को बनाने और अपडेट करने की ज़िम्मेदारी आपकी है।';
 
   @override
   String adminLiveTvSdCreateAccount(String url) {
@@ -7760,19 +8158,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLiveTvSdLineup => 'लाइनअप';
 
   @override
-  String get adminLiveTvSdSelectLineup => 'लाइनअप चुनें. अगर कोई सूची में नहीं है, तो अपना उपयोगकर्ता नाम, पासवर्ड और पोस्टल कोड जाँचें।';
+  String get adminLiveTvSdSelectLineup =>
+      'लाइनअप चुनें. अगर कोई सूची में नहीं है, तो अपना उपयोगकर्ता नाम, पासवर्ड और पोस्टल कोड जाँचें।';
 
   @override
-  String get adminLiveTvGuideDays => 'डाउनलोड करने के लिए गाइड डेटा के दिनों की संख्या';
+  String get adminLiveTvGuideDays =>
+      'डाउनलोड करने के लिए गाइड डेटा के दिनों की संख्या';
 
   @override
-  String get adminLiveTvGuideDaysHelp => 'ज़्यादा दिन चुनने से आप आगे तक शेड्यूल कर सकते हैं और ज़्यादा प्रोग्राम देख सकते हैं, लेकिन डाउनलोड में ज़्यादा समय लगता है. ऑटोमैटिक विकल्प चैनलों की संख्या के आधार पर एक मान चुनता है।';
+  String get adminLiveTvGuideDaysHelp =>
+      'ज़्यादा दिन चुनने से आप आगे तक शेड्यूल कर सकते हैं और ज़्यादा प्रोग्राम देख सकते हैं, लेकिन डाउनलोड में ज़्यादा समय लगता है. ऑटोमैटिक विकल्प चैनलों की संख्या के आधार पर एक मान चुनता है।';
 
   @override
   String get adminLiveTvRecordingPath => 'डिफ़ॉल्ट रिकॉर्डिंग पाथ';
 
   @override
-  String get adminLiveTvRecordingPathHelp => 'रिकॉर्डिंग कहाँ सहेजी जाती हैं. खाली छोड़ने पर सर्वर के प्रोग्राम डेटा फ़ोल्डर का उपयोग होता है।';
+  String get adminLiveTvRecordingPathHelp =>
+      'रिकॉर्डिंग कहाँ सहेजी जाती हैं. खाली छोड़ने पर सर्वर के प्रोग्राम डेटा फ़ोल्डर का उपयोग होता है।';
 
   @override
   String get adminLiveTvStartWhenPossible => 'संभव होने पर शुरू करें';
@@ -7790,7 +8192,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLiveTvSectionGuide => 'गाइड डेटा';
 
   @override
-  String get adminLiveTvSectionDefaultRecording => 'डिफ़ॉल्ट रिकॉर्डिंग सेटिंग्स';
+  String get adminLiveTvSectionDefaultRecording =>
+      'डिफ़ॉल्ट रिकॉर्डिंग सेटिंग्स';
 
   @override
   String get adminLiveTvSectionMetadata => 'रिकॉर्डिंग मेटाडेटा';
@@ -7813,13 +8216,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminDeleteFromAllLibraries => 'सभी लाइब्रेरी';
 
   @override
-  String get adminUserDisabledBanner => 'यह उपयोगकर्ता अक्षम है. उन्हें फिर से साइन इन करने देने के लिए \'अनुमतियाँ\' में \'अक्षम\' बंद करें।';
+  String get adminUserDisabledBanner =>
+      'यह उपयोगकर्ता अक्षम है. उन्हें फिर से साइन इन करने देने के लिए \'अनुमतियाँ\' में \'अक्षम\' बंद करें।';
 
   @override
   String get adminNewPasswordEmpty => 'नया पासवर्ड खाली नहीं हो सकता';
 
   @override
-  String get adminScheduleStartBeforeEnd => 'शुरू होने का समय समाप्त होने के समय से पहले होना चाहिए';
+  String get adminScheduleStartBeforeEnd =>
+      'शुरू होने का समय समाप्त होने के समय से पहले होना चाहिए';
 
   @override
   String get adminDashboardAlerts => 'अलर्ट';
@@ -7883,7 +8288,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminDeleteTaskTrigger => 'टास्क ट्रिगर हटाएँ';
 
   @override
-  String get adminDeleteTaskTriggerConfirm => 'क्या आप वाकई इस टास्क ट्रिगर को हटाना चाहते हैं?';
+  String get adminDeleteTaskTriggerConfirm =>
+      'क्या आप वाकई इस टास्क ट्रिगर को हटाना चाहते हैं?';
 
   @override
   String adminTaskTriggerEveryMinutes(String minutes) {
@@ -7909,10 +8315,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminTimeLimitHours => 'समय सीमा (घंटे)';
 
   @override
-  String get adminTranscodingDecodingFor => 'इनके लिए हार्डवेयर डिकोडिंग चालू करें';
+  String get adminTranscodingDecodingFor =>
+      'इनके लिए हार्डवेयर डिकोडिंग चालू करें';
 
   @override
-  String get adminTranscodingThreadCountHelp => 'ट्रांसकोड के लिए अधिकतम थ्रेड. कम थ्रेड से CPU का उपयोग कम होता है, लेकिन सुचारु प्लेबैक के लिए यह धीमा पड़ सकता है।';
+  String get adminTranscodingThreadCountHelp =>
+      'ट्रांसकोड के लिए अधिकतम थ्रेड. कम थ्रेड से CPU का उपयोग कम होता है, लेकिन सुचारु प्लेबैक के लिए यह धीमा पड़ सकता है।';
 
   @override
   String get adminTranscodingThreadMax => 'अधिकतम';
@@ -7921,31 +8329,38 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminTranscodingFfmpegPath => 'FFmpeg पाथ';
 
   @override
-  String get adminTranscodingFfmpegPathHelp => 'वह FFmpeg जिसे सर्वर चलाता है. इसे सर्वर पर सेट किया जाता है, यहाँ नहीं।';
+  String get adminTranscodingFfmpegPathHelp =>
+      'वह FFmpeg जिसे सर्वर चलाता है. इसे सर्वर पर सेट किया जाता है, यहाँ नहीं।';
 
   @override
   String get adminTranscodingAudioSeek => 'ऑडियो सीक तरीका';
 
   @override
-  String get adminTranscodingAudioSeekHelp => 'HLS स्ट्रीम में सीक करने पर सर्वर ऑडियो को कैसे संभालता है।';
+  String get adminTranscodingAudioSeekHelp =>
+      'HLS स्ट्रीम में सीक करने पर सर्वर ऑडियो को कैसे संभालता है।';
 
   @override
-  String get adminTranscodingTrimCopiedAudio => 'कॉपी किया गया ऑडियो ट्रिम करें';
+  String get adminTranscodingTrimCopiedAudio =>
+      'कॉपी किया गया ऑडियो ट्रिम करें';
 
   @override
   String get adminTranscodingTranscodeAudio => 'ऑडियो ट्रांसकोड करें';
 
   @override
-  String get adminResumeMinAudiobookMinutes => 'ऑडियोबुक फिर से शुरू करने का न्यूनतम समय (मिनट)';
+  String get adminResumeMinAudiobookMinutes =>
+      'ऑडियोबुक फिर से शुरू करने का न्यूनतम समय (मिनट)';
 
   @override
-  String get adminResumeMinAudiobookHelp => 'इस समय से पहले रोकी गई ऑडियोबुक नहीं सुनी गई मानी जाती हैं।';
+  String get adminResumeMinAudiobookHelp =>
+      'इस समय से पहले रोकी गई ऑडियोबुक नहीं सुनी गई मानी जाती हैं।';
 
   @override
-  String get adminResumeAudiobookRemaining => 'ऑडियोबुक फिर से शुरू करने के लिए शेष मिनट';
+  String get adminResumeAudiobookRemaining =>
+      'ऑडियोबुक फिर से शुरू करने के लिए शेष मिनट';
 
   @override
-  String get adminResumeAudiobookRemainingHelp => 'इससे कम मिनट बाकी रहते रोकी गई ऑडियोबुक सुनी गई मानी जाती हैं।';
+  String get adminResumeAudiobookRemainingHelp =>
+      'इससे कम मिनट बाकी रहते रोकी गई ऑडियोबुक सुनी गई मानी जाती हैं।';
 
   @override
   String get adminBrandingSplashSection => 'स्प्लैश स्क्रीन';
@@ -7954,7 +8369,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminBrandingSectionWebClient => 'वेब क्लाइंट';
 
   @override
-  String get adminBrandingSplashSizeHint => 'कस्टम इमेज का अनुपात 16x9 और साइज़ कम से कम 1920x1080 होना चाहिए।';
+  String get adminBrandingSplashSizeHint =>
+      'कस्टम इमेज का अनुपात 16x9 और साइज़ कम से कम 1920x1080 होना चाहिए।';
 
   @override
   String get adminNetworkingSectionServerAddress => 'सर्वर पते की सेटिंग्स';
@@ -7978,112 +8394,137 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminNetworkingLocalHttpPort => 'स्थानीय HTTP पोर्ट नंबर';
 
   @override
-  String get adminNetworkingLocalHttpPortHelp => 'HTTP सर्वर के लिए TCP पोर्ट नंबर।';
+  String get adminNetworkingLocalHttpPortHelp =>
+      'HTTP सर्वर के लिए TCP पोर्ट नंबर।';
 
   @override
-  String get adminNetworkingEnableHttpsHelp => 'HTTPS पोर्ट पर कनेक्शन स्वीकार करें. इसके लागू होने के लिए एक मान्य सर्टिफिकेट सेट होना भी ज़रूरी है।';
+  String get adminNetworkingEnableHttpsHelp =>
+      'HTTPS पोर्ट पर कनेक्शन स्वीकार करें. इसके लागू होने के लिए एक मान्य सर्टिफिकेट सेट होना भी ज़रूरी है।';
 
   @override
   String get adminNetworkingLocalHttpsPort => 'स्थानीय HTTPS पोर्ट नंबर';
 
   @override
-  String get adminNetworkingLocalHttpsPortHelp => 'HTTPS सर्वर के लिए TCP पोर्ट नंबर।';
+  String get adminNetworkingLocalHttpsPortHelp =>
+      'HTTPS सर्वर के लिए TCP पोर्ट नंबर।';
 
   @override
-  String get adminNetworkingBaseUrlHelp => 'सर्वर URL में एक सबडायरेक्टरी जोड़ता है, जैसे https://example.com/jellyfin।';
+  String get adminNetworkingBaseUrlHelp =>
+      'सर्वर URL में एक सबडायरेक्टरी जोड़ता है, जैसे https://example.com/jellyfin।';
 
   @override
   String get adminNetworkingBindAddress => 'स्थानीय नेटवर्क पते से बाइंड करें';
 
   @override
-  String get adminNetworkingBindAddressHelp => 'HTTP सर्वर के स्थानीय IP पते को ओवरराइड करता है. सभी पतों से बाइंड करने के लिए इसे खाली छोड़ दें. बदलाव के लिए रीस्टार्ट ज़रूरी है।';
+  String get adminNetworkingBindAddressHelp =>
+      'HTTP सर्वर के स्थानीय IP पते को ओवरराइड करता है. सभी पतों से बाइंड करने के लिए इसे खाली छोड़ दें. बदलाव के लिए रीस्टार्ट ज़रूरी है।';
 
   @override
-  String get adminNetworkingLanNetworksHelp => 'बैंडविड्थ और रिमोट एक्सेस सीमाओं के लिए स्थानीय माने जाने वाले नेटवर्क के IP पते या IP/नेटमास्क एंट्री. सभी RFC1918 पतों को स्थानीय मानने के लिए इसे खाली छोड़ दें।';
+  String get adminNetworkingLanNetworksHelp =>
+      'बैंडविड्थ और रिमोट एक्सेस सीमाओं के लिए स्थानीय माने जाने वाले नेटवर्क के IP पते या IP/नेटमास्क एंट्री. सभी RFC1918 पतों को स्थानीय मानने के लिए इसे खाली छोड़ दें।';
 
   @override
-  String get adminNetworkingKnownProxiesHelp => 'इस सर्वर के आगे मौजूद प्रॉक्सी के IP पते या होस्टनेम. X-Forwarded-For हेडर पढ़ने के लिए ज़रूरी हैं. बदलाव के लिए रीस्टार्ट ज़रूरी है।';
+  String get adminNetworkingKnownProxiesHelp =>
+      'इस सर्वर के आगे मौजूद प्रॉक्सी के IP पते या होस्टनेम. X-Forwarded-For हेडर पढ़ने के लिए ज़रूरी हैं. बदलाव के लिए रीस्टार्ट ज़रूरी है।';
 
   @override
   String get adminNetworkingCustomCertPath => 'कस्टम SSL सर्टिफिकेट पाथ';
 
   @override
-  String get adminNetworkingCertPathHelp => 'कस्टम डोमेन पर TLS के लिए सर्टिफिकेट और निजी कुंजी वाली PKCS #12 फ़ाइल का पाथ।';
+  String get adminNetworkingCertPathHelp =>
+      'कस्टम डोमेन पर TLS के लिए सर्टिफिकेट और निजी कुंजी वाली PKCS #12 फ़ाइल का पाथ।';
 
   @override
-  String get adminNetworkingCertPasswordHelp => 'अगर आपके सर्टिफिकेट के लिए पासवर्ड ज़रूरी है, तो उसे दर्ज करें।';
+  String get adminNetworkingCertPasswordHelp =>
+      'अगर आपके सर्टिफिकेट के लिए पासवर्ड ज़रूरी है, तो उसे दर्ज करें।';
 
   @override
-  String get adminNetworkingAllowRemote => 'इस सर्वर पर रिमोट कनेक्शन की अनुमति दें';
+  String get adminNetworkingAllowRemote =>
+      'इस सर्वर पर रिमोट कनेक्शन की अनुमति दें';
 
   @override
-  String get adminNetworkingAllowRemoteHelp => 'बंद होने पर सभी रिमोट कनेक्शन ब्लॉक कर दिए जाते हैं।';
+  String get adminNetworkingAllowRemoteHelp =>
+      'बंद होने पर सभी रिमोट कनेक्शन ब्लॉक कर दिए जाते हैं।';
 
   @override
-  String get adminNetworkingRemoteIpFilterHelp => 'रिमोट नेटवर्क के IP पते या IP/नेटमास्क एंट्री. सभी रिमोट पतों को अनुमति देने के लिए इसे खाली छोड़ दें।';
+  String get adminNetworkingRemoteIpFilterHelp =>
+      'रिमोट नेटवर्क के IP पते या IP/नेटमास्क एंट्री. सभी रिमोट पतों को अनुमति देने के लिए इसे खाली छोड़ दें।';
 
   @override
   String get adminNetworkingRemoteIpFilterMode => 'रिमोट IP पता फ़िल्टर मोड';
 
   @override
-  String get adminNetworkingPublicHttpPortHelp => 'स्थानीय HTTP पोर्ट से मैप किया गया सार्वजनिक पोर्ट।';
+  String get adminNetworkingPublicHttpPortHelp =>
+      'स्थानीय HTTP पोर्ट से मैप किया गया सार्वजनिक पोर्ट।';
 
   @override
-  String get adminNetworkingPublicHttpsPortHelp => 'स्थानीय HTTPS पोर्ट से मैप किया गया सार्वजनिक पोर्ट।';
+  String get adminNetworkingPublicHttpsPortHelp =>
+      'स्थानीय HTTPS पोर्ट से मैप किया गया सार्वजनिक पोर्ट।';
 
   @override
   String get adminNetworkingAutoDiscoveryLabel => 'ऑटो डिस्कवरी चालू करें';
 
   @override
-  String get adminNetworkingAutoDiscoveryHelp => 'इससे ऐप UDP पोर्ट 7359 पर इस सर्वर को खोज सकते हैं।';
+  String get adminNetworkingAutoDiscoveryHelp =>
+      'इससे ऐप UDP पोर्ट 7359 पर इस सर्वर को खोज सकते हैं।';
 
   @override
-  String get adminNetworkingSamePublishedUri => 'आंतरिक और बाहरी एक्सेस के लिए एक ही प्रकाशित सर्वर URI उपयोग करें';
+  String get adminNetworkingSamePublishedUri =>
+      'आंतरिक और बाहरी एक्सेस के लिए एक ही प्रकाशित सर्वर URI उपयोग करें';
 
   @override
   String get adminNetworkingPublishedUri => 'प्रकाशित सर्वर URI';
 
   @override
-  String get adminNetworkingPublishedUriHelp => 'इंटरफ़ेस या क्लाइंट IP पते के आधार पर सर्वर द्वारा दिए जाने वाले URI को ओवरराइड करता है।';
+  String get adminNetworkingPublishedUriHelp =>
+      'इंटरफ़ेस या क्लाइंट IP पते के आधार पर सर्वर द्वारा दिए जाने वाले URI को ओवरराइड करता है।';
 
   @override
   String get adminNetworkingInternalUri => 'आंतरिक URI';
 
   @override
-  String get adminNetworkingInternalUriHelp => 'आंतरिक एक्सेस के लिए प्रकाशित सर्वर URI।';
+  String get adminNetworkingInternalUriHelp =>
+      'आंतरिक एक्सेस के लिए प्रकाशित सर्वर URI।';
 
   @override
   String get adminNetworkingExternalUri => 'बाहरी URI';
 
   @override
-  String get adminNetworkingExternalUriHelp => 'बाहरी एक्सेस के लिए प्रकाशित सर्वर URI।';
+  String get adminNetworkingExternalUriHelp =>
+      'बाहरी एक्सेस के लिए प्रकाशित सर्वर URI।';
 
   @override
   String get adminNetworkingOtherPublishedUris => 'अन्य प्रकाशित URI';
 
   @override
-  String get adminNetworkingOtherPublishedUrisHelp => 'किसी एक सबनेट या इंटरफ़ेस के लिए URI, जिसे subnet=URI के रूप में लिखा जाता है।';
+  String get adminNetworkingOtherPublishedUrisHelp =>
+      'किसी एक सबनेट या इंटरफ़ेस के लिए URI, जिसे subnet=URI के रूप में लिखा जाता है।';
 
   @override
-  String get adminBackupsHelp => 'अपने सर्वर के स्नैपशॉट बनाएँ और रिस्टोर करें. इनमें ट्रिकप्ले इमेज, डेटाबेस, मेटाडेटा और सबटाइटल शामिल हो सकते हैं।';
+  String get adminBackupsHelp =>
+      'अपने सर्वर के स्नैपशॉट बनाएँ और रिस्टोर करें. इनमें ट्रिकप्ले इमेज, डेटाबेस, मेटाडेटा और सबटाइटल शामिल हो सकते हैं।';
 
   @override
-  String get adminBackupDisclaimer => 'आपकी लाइब्रेरी के साइज़ के आधार पर बैकअप में थोड़ा समय लग सकता है।';
+  String get adminBackupDisclaimer =>
+      'आपकी लाइब्रेरी के साइज़ के आधार पर बैकअप में थोड़ा समय लग सकता है।';
 
   @override
   String get adminBackupTasksWarningTitle => 'शेड्यूल किए गए टास्क चल रहे हैं';
 
   @override
-  String get adminBackupTasksWarning => 'बैकअप बनाने से पहले इन टास्क को रोक दें या इनके पूरा होने की प्रतीक्षा करें।';
+  String get adminBackupTasksWarning =>
+      'बैकअप बनाने से पहले इन टास्क को रोक दें या इनके पूरा होने की प्रतीक्षा करें।';
 
   @override
-  String get adminBackupArchiveNotFound => 'सर्वर को यह बैकअप आर्काइव नहीं मिला।';
+  String get adminBackupArchiveNotFound =>
+      'सर्वर को यह बैकअप आर्काइव नहीं मिला।';
 
   @override
   String get adminRestoreInProgress => 'रिस्टोर जारी है';
 
   @override
-  String get adminRestoreWaitingForServer => 'सर्वर के फिर से चालू होने की प्रतीक्षा हो रही है।';
+  String get adminRestoreWaitingForServer =>
+      'सर्वर के फिर से चालू होने की प्रतीक्षा हो रही है।';
 
   @override
   String get adminRestoreSucceeded => 'रिस्टोर पूरा हुआ';
@@ -8095,10 +8536,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLogStopWatching => 'देखना बंद करें';
 
   @override
-  String get adminPluginInstallConfirmTitle => 'प्लगइन इंस्टॉलेशन की पुष्टि करें';
+  String get adminPluginInstallConfirmTitle =>
+      'प्लगइन इंस्टॉलेशन की पुष्टि करें';
 
   @override
-  String get adminPluginInstallDisclaimer => 'थर्ड-पार्टी प्लगइन इंस्टॉल करने में जोखिम होता है. इसमें अस्थिर या नुकसानदेह कोड हो सकता है और यह कभी भी बदल सकता है. केवल भरोसेमंद डेवलपर के प्लगइन ही इंस्टॉल करें और जानें कि वे क्या कर सकते हैं, जैसे बाहरी सेवाओं से संपर्क करना, लाइब्रेरी स्कैन धीमा करना या बैकग्राउंड में अतिरिक्त काम जोड़ना।';
+  String get adminPluginInstallDisclaimer =>
+      'थर्ड-पार्टी प्लगइन इंस्टॉल करने में जोखिम होता है. इसमें अस्थिर या नुकसानदेह कोड हो सकता है और यह कभी भी बदल सकता है. केवल भरोसेमंद डेवलपर के प्लगइन ही इंस्टॉल करें और जानें कि वे क्या कर सकते हैं, जैसे बाहरी सेवाओं से संपर्क करना, लाइब्रेरी स्कैन धीमा करना या बैकग्राउंड में अतिरिक्त काम जोड़ना।';
 
   @override
   String get adminGroupOverview => 'सिंहावलोकन';
@@ -8122,7 +8565,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPagesLabel => 'पेज';
 
   @override
-  String get adminPageDescDashboard => 'सर्वर की स्थिति, सेशन और हाल की गतिविधि';
+  String get adminPageDescDashboard =>
+      'सर्वर की स्थिति, सेशन और हाल की गतिविधि';
 
   @override
   String get adminPageDescAnalytics => 'लाइब्रेरी साइज़, कोडेक और फ़ॉर्मेट';
@@ -8149,7 +8593,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPageDescLiveTv => 'ट्यूनर, गाइड डेटा और रिकॉर्डिंग';
 
   @override
-  String get adminPageDescTranscoding => 'हार्डवेयर एक्सेलरेशन, एनकोडर, टोन मैपिंग';
+  String get adminPageDescTranscoding =>
+      'हार्डवेयर एक्सेलरेशन, एनकोडर, टोन मैपिंग';
 
   @override
   String get adminPageDescResume => 'कब आइटम शुरू या देखा गया माना जाए';
@@ -8211,7 +8656,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLeaveTitle => 'बिना सहेजे बदलाव छोड़ें?';
 
   @override
-  String get adminLeaveMessage => 'इस पेज पर किए गए बदलाव अभी तक सहेजे नहीं गए हैं।';
+  String get adminLeaveMessage =>
+      'इस पेज पर किए गए बदलाव अभी तक सहेजे नहीं गए हैं।';
 
   @override
   String get adminKeepEditing => 'संपादन जारी रखें';
@@ -8226,7 +8672,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminMediaTotalsError => 'सर्वर मीडिया योग लोड नहीं किया जा सका.';
 
   @override
-  String get adminMediaOverviewSubtitle => 'इस सर्वर पर कितनी सामग्री है, इस पर एक त्वरित नज़र डालें।';
+  String get adminMediaOverviewSubtitle =>
+      'इस सर्वर पर कितनी सामग्री है, इस पर एक त्वरित नज़र डालें।';
 
   @override
   String adminPluginUpdatesAvailable(int count) {
@@ -8303,7 +8750,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminServerRebootInProgress => 'सर्वर रीबूट प्रगति पर है';
 
   @override
-  String get adminServerRebootMessage => 'सर्वर रीबूट प्रगति पर है, कृपया पुनः आरंभ करें BooPlayer';
+  String get adminServerRebootMessage =>
+      'सर्वर रीबूट प्रगति पर है, कृपया पुनः आरंभ करें BooPlayer';
 
   @override
   String get adminActiveSessions => 'सक्रिय सत्र';
@@ -8568,7 +9016,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get adminLibNoDownloaders => 'यह सर्वर इस लाइब्रेरी प्रकार के लिए कोई डाउनलोडर उपलब्ध नहीं कराता।';
+  String get adminLibNoDownloaders =>
+      'यह सर्वर इस लाइब्रेरी प्रकार के लिए कोई डाउनलोडर उपलब्ध नहीं कराता।';
 
   @override
   String get adminLibrarySectionGeneral => 'सामान्य';
@@ -8598,7 +9047,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLibRealtimeMonitor => 'रीयल-टाइम मॉनिटरिंग चालू करें';
 
   @override
-  String get adminLibRealtimeMonitorHint => 'फ़ाइल बदलावों का पता लगाकर उन्हें अपने आप प्रोसेस करें।';
+  String get adminLibRealtimeMonitorHint =>
+      'फ़ाइल बदलावों का पता लगाकर उन्हें अपने आप प्रोसेस करें।';
 
   @override
   String get adminLibEnablePhotos => 'फ़ोटो दिखाएँ';
@@ -8622,10 +9072,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLibDisplaySection => 'लाइब्रेरी डिस्प्ले';
 
   @override
-  String get adminLibFolderView => 'सादे मीडिया फ़ोल्डर दिखाने के लिए फ़ोल्डर व्यू दिखाएँ';
+  String get adminLibFolderView =>
+      'सादे मीडिया फ़ोल्डर दिखाने के लिए फ़ोल्डर व्यू दिखाएँ';
 
   @override
-  String get adminLibSpecialsInSeasons => 'स्पेशल एपिसोड उसी सीज़न में दिखाएँ जिसमें वे प्रसारित हुए थे';
+  String get adminLibSpecialsInSeasons =>
+      'स्पेशल एपिसोड उसी सीज़न में दिखाएँ जिसमें वे प्रसारित हुए थे';
 
   @override
   String get adminLibGroupMovies => 'फ़िल्मों को कलेक्शन में समूहित करें';
@@ -8661,7 +9113,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLibDummyChapterDuration => 'डमी चैप्टर अवधि (सेकंड)';
 
   @override
-  String get adminLibDummyChapterDurationHint => 'जिस मीडिया में चैप्टर नहीं हैं, उसके लिए बनाए गए चैप्टर की लंबाई। बंद करने के लिए 0 सेट करें।';
+  String get adminLibDummyChapterDurationHint =>
+      'जिस मीडिया में चैप्टर नहीं हैं, उसके लिए बनाए गए चैप्टर की लंबाई। बंद करने के लिए 0 सेट करें।';
 
   @override
   String get adminLibChapterImageResolution => 'चैप्टर इमेज रिज़ॉल्यूशन';
@@ -8670,19 +9123,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLibNfoTitle => 'NFO सेटिंग्स';
 
   @override
-  String get adminLibNfoHelp => 'NFO मेटाडेटा Kodi और इस तरह के अन्य क्लाइंट के साथ काम करता है। ये सेटिंग्स उन सभी लाइब्रेरी पर लागू होती हैं जो NFO मेटाडेटा सहेजती हैं।';
+  String get adminLibNfoHelp =>
+      'NFO मेटाडेटा Kodi और इस तरह के अन्य क्लाइंट के साथ काम करता है। ये सेटिंग्स उन सभी लाइब्रेरी पर लागू होती हैं जो NFO मेटाडेटा सहेजती हैं।';
 
   @override
-  String get adminLibKodiUser => 'वह उपयोगकर्ता जिसका देखने का डेटा NFO फ़ाइलों में सहेजा जाए';
+  String get adminLibKodiUser =>
+      'वह उपयोगकर्ता जिसका देखने का डेटा NFO फ़ाइलों में सहेजा जाए';
 
   @override
   String get adminLibSaveImagePaths => 'NFO फ़ाइलों में इमेज पथ सहेजें';
 
   @override
-  String get adminLibPathSubstitution => 'NFO इमेज पथ के लिए पथ प्रतिस्थापन चालू करें';
+  String get adminLibPathSubstitution =>
+      'NFO इमेज पथ के लिए पथ प्रतिस्थापन चालू करें';
 
   @override
-  String get adminLibExtraThumbs => 'extrafanart इमेज को extrathumbs फ़ोल्डर में कॉपी करें';
+  String get adminLibExtraThumbs =>
+      'extrafanart इमेज को extrathumbs फ़ोल्डर में कॉपी करें';
 
   @override
   String get adminLibNone => 'कोई नहीं';
@@ -8696,10 +9153,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLibEmbeddedTitles => 'एम्बेडेड टाइटल का उपयोग करें';
 
   @override
-  String get adminLibEmbeddedExtrasTitles => 'एक्स्ट्रा के लिए एम्बेडेड टाइटल का उपयोग करें';
+  String get adminLibEmbeddedExtrasTitles =>
+      'एक्स्ट्रा के लिए एम्बेडेड टाइटल का उपयोग करें';
 
   @override
-  String get adminLibEmbeddedEpisodeInfos => 'एम्बेडेड एपिसोड जानकारी का उपयोग करें';
+  String get adminLibEmbeddedEpisodeInfos =>
+      'एम्बेडेड एपिसोड जानकारी का उपयोग करें';
 
   @override
   String get adminLibAllowEmbeddedSubtitles => 'एम्बेडेड सबटाइटल की अनुमति दें';
@@ -8717,46 +9176,57 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLibEmbeddedAllowNone => 'कोई नहीं';
 
   @override
-  String get adminLibSkipIfEmbeddedSubs => 'एम्बेडेड सबटाइटल मौजूद होने पर डाउनलोड छोड़ दें';
+  String get adminLibSkipIfEmbeddedSubs =>
+      'एम्बेडेड सबटाइटल मौजूद होने पर डाउनलोड छोड़ दें';
 
   @override
-  String get adminLibSkipIfAudioMatches => 'ऑडियो ट्रैक डाउनलोड भाषा से मेल खाने पर डाउनलोड छोड़ दें';
+  String get adminLibSkipIfAudioMatches =>
+      'ऑडियो ट्रैक डाउनलोड भाषा से मेल खाने पर डाउनलोड छोड़ दें';
 
   @override
-  String get adminLibRequirePerfectMatch => 'सबटाइटल का पूरी तरह मेल खाना ज़रूरी करें';
+  String get adminLibRequirePerfectMatch =>
+      'सबटाइटल का पूरी तरह मेल खाना ज़रूरी करें';
 
   @override
-  String get adminLibSaveSubtitlesWithMedia => 'सबटाइटल मीडिया फ़ोल्डर में सहेजें';
+  String get adminLibSaveSubtitlesWithMedia =>
+      'सबटाइटल मीडिया फ़ोल्डर में सहेजें';
 
   @override
   String get adminLibChapterImageExtraction => 'चैप्टर इमेज निकालें';
 
   @override
-  String get adminLibChapterImagesDuringScan => 'लाइब्रेरी स्कैन के दौरान चैप्टर इमेज निकालें';
+  String get adminLibChapterImagesDuringScan =>
+      'लाइब्रेरी स्कैन के दौरान चैप्टर इमेज निकालें';
 
   @override
   String get adminLibTrickplayExtraction => 'Trickplay इमेज निकालना चालू करें';
 
   @override
-  String get adminLibTrickplayDuringScan => 'लाइब्रेरी स्कैन के दौरान Trickplay इमेज निकालें';
+  String get adminLibTrickplayDuringScan =>
+      'लाइब्रेरी स्कैन के दौरान Trickplay इमेज निकालें';
 
   @override
-  String get adminLibSaveTrickplayWithMedia => 'Trickplay इमेज मीडिया फ़ोल्डर में सहेजें';
+  String get adminLibSaveTrickplayWithMedia =>
+      'Trickplay इमेज मीडिया फ़ोल्डर में सहेजें';
 
   @override
-  String get adminLibAutomaticSeriesGrouping => 'कई फ़ोल्डर में फैली सीरीज़ को अपने आप मर्ज करें';
+  String get adminLibAutomaticSeriesGrouping =>
+      'कई फ़ोल्डर में फैली सीरीज़ को अपने आप मर्ज करें';
 
   @override
   String get adminLibSeasonZeroName => 'सीज़न शून्य का प्रदर्शित नाम';
 
   @override
-  String get adminLibLufsScan => 'ऑडियो नॉर्मलाइज़ेशन के लिए LUFS स्कैन चालू करें';
+  String get adminLibLufsScan =>
+      'ऑडियो नॉर्मलाइज़ेशन के लिए LUFS स्कैन चालू करें';
 
   @override
-  String get adminLibPreferNonstandardArtist => 'गैर-मानक आर्टिस्ट टैग को प्राथमिकता दें';
+  String get adminLibPreferNonstandardArtist =>
+      'गैर-मानक आर्टिस्ट टैग को प्राथमिकता दें';
 
   @override
-  String get adminLibAutoAddToCollection => 'फ़िल्मों को अपने आप कलेक्शन में जोड़ें';
+  String get adminLibAutoAddToCollection =>
+      'फ़िल्मों को अपने आप कलेक्शन में जोड़ें';
 
   @override
   String get adminLibraryNameRequired => 'लाइब्रेरी का नाम आवश्यक है';
@@ -8858,7 +9328,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get admin => 'व्यवस्थापक';
 
   @override
-  String get adminFullAccessWarning => 'प्रशासकों के पास सर्वर तक पूरी पहुंच होती है. सावधानी से अनुदान दें.';
+  String get adminFullAccessWarning =>
+      'प्रशासकों के पास सर्वर तक पूरी पहुंच होती है. सावधानी से अनुदान दें.';
 
   @override
   String get administrator => 'प्रशासक';
@@ -8879,19 +9350,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminAllowRemuxing => 'रीमक्सिंग की अनुमति दें';
 
   @override
-  String get adminForceRemoteTranscoding => 'दूरस्थ स्रोत ट्रांसकोडिंग को बाध्य करें';
+  String get adminForceRemoteTranscoding =>
+      'दूरस्थ स्रोत ट्रांसकोडिंग को बाध्य करें';
 
   @override
-  String get adminAllowContentDownloading => 'सामग्री डाउनलोड करने की अनुमति दें';
+  String get adminAllowContentDownloading =>
+      'सामग्री डाउनलोड करने की अनुमति दें';
 
   @override
   String get adminAllowPublicSharing => 'सार्वजनिक साझाकरण की अनुमति दें';
 
   @override
-  String get adminAllowRemoteControl => 'अन्य उपयोगकर्ताओं को रिमोट कंट्रोल की अनुमति दें';
+  String get adminAllowRemoteControl =>
+      'अन्य उपयोगकर्ताओं को रिमोट कंट्रोल की अनुमति दें';
 
   @override
-  String get adminAllowSharedDeviceControl => 'साझा डिवाइस नियंत्रण की अनुमति दें';
+  String get adminAllowSharedDeviceControl =>
+      'साझा डिवाइस नियंत्रण की अनुमति दें';
 
   @override
   String get adminAllowRemoteAccess => 'रिमोट एक्सेस की अनुमति दें';
@@ -8918,7 +9393,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminAllowLyricManagement => 'गीत प्रबंधन की अनुमति दें';
 
   @override
-  String get adminEnableAllLibraryAccess => 'सभी पुस्तकालयों तक पहुंच सक्षम करें';
+  String get adminEnableAllLibraryAccess =>
+      'सभी पुस्तकालयों तक पहुंच सक्षम करें';
 
   @override
   String get adminChangePassword => 'पासवर्ड बदलें';
@@ -8960,13 +9436,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminMaxParentalRating => 'अधिकतम अनुमत आयु रेटिंग';
 
   @override
-  String get adminMaxParentalRatingHint => 'इससे ऊँची रेटिंग वाला कॉन्टेंट इस उपयोगकर्ता से छिपा रहेगा।';
+  String get adminMaxParentalRatingHint =>
+      'इससे ऊँची रेटिंग वाला कॉन्टेंट इस उपयोगकर्ता से छिपा रहेगा।';
 
   @override
   String get adminParentalRatingNone => 'कोई नहीं';
 
   @override
-  String get adminBlockUnratedItems => 'बिना रेटिंग या अपरिचित रेटिंग वाली आइटम ब्लॉक करें';
+  String get adminBlockUnratedItems =>
+      'बिना रेटिंग या अपरिचित रेटिंग वाली आइटम ब्लॉक करें';
 
   @override
   String get adminUnratedBook => 'किताबें';
@@ -8993,7 +9471,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminAccessSchedules => 'एक्सेस शेड्यूल';
 
   @override
-  String get adminAccessSchedulesHint => 'केवल नीचे दिए गए शेड्यूल के समय पर ही एक्सेस दें। कोई शेड्यूल न होने पर पूरे दिन एक्सेस मिलता है।';
+  String get adminAccessSchedulesHint =>
+      'केवल नीचे दिए गए शेड्यूल के समय पर ही एक्सेस दें। कोई शेड्यूल न होने पर पूरे दिन एक्सेस मिलता है।';
 
   @override
   String get adminAddSchedule => 'शेड्यूल जोड़ें';
@@ -9041,13 +9520,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminAllowedTags => 'अनुमत टैग';
 
   @override
-  String get adminAllowedTagsHint => 'केवल इन टैग वाला कॉन्टेंट दिखेगा। सब कुछ दिखाने के लिए खाली छोड़ें।';
+  String get adminAllowedTagsHint =>
+      'केवल इन टैग वाला कॉन्टेंट दिखेगा। सब कुछ दिखाने के लिए खाली छोड़ें।';
 
   @override
   String get adminBlockedTags => 'ब्लॉक किए गए टैग';
 
   @override
-  String get adminBlockedTagsHint => 'इन टैग वाला कॉन्टेंट इस उपयोगकर्ता से छिपा रहेगा।';
+  String get adminBlockedTagsHint =>
+      'इन टैग वाला कॉन्टेंट इस उपयोगकर्ता से छिपा रहेगा।';
 
   @override
   String get adminAddTag => 'टैग जोड़ें';
@@ -9059,16 +9540,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPasswordResetProvider => 'पासवर्ड रीसेट प्रदाता';
 
   @override
-  String get adminLoginAttemptsBeforeLockout => 'लॉकआउट से पहले अधिकतम विफल लॉगिन प्रयास';
+  String get adminLoginAttemptsBeforeLockout =>
+      'लॉकआउट से पहले अधिकतम विफल लॉगिन प्रयास';
 
   @override
-  String get adminLoginAttemptsHint => 'डिफ़ॉल्ट के लिए 0 सेट करें, या लॉकआउट बंद करने के लिए -1।';
+  String get adminLoginAttemptsHint =>
+      'डिफ़ॉल्ट के लिए 0 सेट करें, या लॉकआउट बंद करने के लिए -1।';
 
   @override
   String get adminSyncPlayAccess => 'SyncPlay एक्सेस';
 
   @override
-  String get adminSyncPlayCreateAndJoin => 'ग्रुप बनाने और उनमें शामिल होने की अनुमति दें';
+  String get adminSyncPlayCreateAndJoin =>
+      'ग्रुप बनाने और उनमें शामिल होने की अनुमति दें';
 
   @override
   String get adminSyncPlayJoin => 'ग्रुप में शामिल होने की अनुमति दें';
@@ -9077,10 +9561,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminSyncPlayNone => 'कोई एक्सेस नहीं';
 
   @override
-  String get adminContentDeletionFolders => 'यहाँ से कॉन्टेंट हटाने की अनुमति दें';
+  String get adminContentDeletionFolders =>
+      'यहाँ से कॉन्टेंट हटाने की अनुमति दें';
 
   @override
-  String get adminResetPasswordWarning => 'इससे पासवर्ड हट जाएगा. यूजर बिना पासवर्ड के लॉग इन कर सकेगा।';
+  String get adminResetPasswordWarning =>
+      'इससे पासवर्ड हट जाएगा. यूजर बिना पासवर्ड के लॉग इन कर सकेगा।';
 
   @override
   String adminServerReturnedHttp(int status) {
@@ -9112,7 +9598,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminApiKeyCreated => 'एपीआई कुंजी बनाई गई';
 
   @override
-  String get adminApiKeyCreatedNoToken => 'कुंजी सफलतापूर्वक बनाई गई. सर्वर ने टोकन वापस नहीं किया. सर्वर एपीआई कुंजियाँ जाँचें।';
+  String get adminApiKeyCreatedNoToken =>
+      'कुंजी सफलतापूर्वक बनाई गई. सर्वर ने टोकन वापस नहीं किया. सर्वर एपीआई कुंजियाँ जाँचें।';
 
   @override
   String get adminKeyCopied => 'कुंजी को क्लिपबोर्ड पर कॉपी किया गया';
@@ -9271,7 +9758,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminNoScheduledTasks => 'कोई निर्धारित कार्य नहीं मिला';
 
   @override
-  String get adminNoTasksMatchFilter => 'कोई भी कार्य वर्तमान फ़िल्टर से मेल नहीं खाता';
+  String get adminNoTasksMatchFilter =>
+      'कोई भी कार्य वर्तमान फ़िल्टर से मेल नहीं खाता';
 
   @override
   String adminTaskStartFailed(String error) {
@@ -9364,7 +9852,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get adminNoPluginsMatchSearch => 'कोई भी प्लगइन आपकी खोज से मेल नहीं खाता';
+  String get adminNoPluginsMatchSearch =>
+      'कोई भी प्लगइन आपकी खोज से मेल नहीं खाता';
 
   @override
   String get adminNoPluginsInstalled => 'कोई प्लगइन्स स्थापित नहीं है';
@@ -9380,7 +9869,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get adminNoPackagesMatchSearch => 'कोई भी पैकेज आपकी खोज से मेल नहीं खाता';
+  String get adminNoPackagesMatchSearch =>
+      'कोई भी पैकेज आपकी खोज से मेल नहीं खाता';
 
   @override
   String get adminNoPackagesAvailable => 'कोई पैकेज उपलब्ध नहीं है';
@@ -9389,7 +9879,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminExperimentalIntegration => 'प्रायोगिक एकीकरण';
 
   @override
-  String get adminExperimentalWarning => 'प्लगइन सेटिंग्स एकीकरण अभी भी प्रयोगात्मक है। हो सकता है कि कुछ सेटिंग पृष्ठ ठीक से प्रस्तुत न हों.';
+  String get adminExperimentalWarning =>
+      'प्लगइन सेटिंग्स एकीकरण अभी भी प्रयोगात्मक है। हो सकता है कि कुछ सेटिंग पृष्ठ ठीक से प्रस्तुत न हों.';
 
   @override
   String get continueAction => 'जारी रखना';
@@ -9511,7 +10002,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminLoginDisclaimer => 'लॉगिन अस्वीकरण';
 
   @override
-  String get adminLoginDisclaimerHint => 'HTML लॉगिन फॉर्म के नीचे प्रदर्शित होता है';
+  String get adminLoginDisclaimerHint =>
+      'HTML लॉगिन फॉर्म के नीचे प्रदर्शित होता है';
 
   @override
   String get adminCustomCss => 'कस्टम सीएसएस';
@@ -9526,10 +10018,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminStreamingLoadFailed => 'स्ट्रीमिंग सेटिंग लोड करने में विफल';
 
   @override
-  String get adminStreamingDescription => 'दूरस्थ कनेक्शन के लिए वैश्विक स्ट्रीमिंग बिटरेट सीमाएँ निर्धारित करें।';
+  String get adminStreamingDescription =>
+      'दूरस्थ कनेक्शन के लिए वैश्विक स्ट्रीमिंग बिटरेट सीमाएँ निर्धारित करें।';
 
   @override
-  String get adminRemoteBitrateLimitMbps => 'दूरस्थ क्लाइंट बिटरेट सीमा (एमबीपीएस)';
+  String get adminRemoteBitrateLimitMbps =>
+      'दूरस्थ क्लाइंट बिटरेट सीमा (एमबीपीएस)';
 
   @override
   String get adminLeaveEmptyForUnlimited => 'असीमित के लिए खाली या 0 छोड़ें';
@@ -9547,7 +10041,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminEnableHardwareEncoding => 'हार्डवेयर एन्कोडिंग सक्षम करें';
 
   @override
-  String get adminEnableHardwareDecoding => 'इसके लिए हार्डवेयर डिकोडिंग सक्षम करें:';
+  String get adminEnableHardwareDecoding =>
+      'इसके लिए हार्डवेयर डिकोडिंग सक्षम करें:';
 
   @override
   String get adminEncodingThreads => 'एन्कोडिंग धागे';
@@ -9580,7 +10075,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminEnableHardwareAcceleration => 'हार्डवेयर त्वरण सक्षम करें';
 
   @override
-  String get adminEnableKeyFrameExtraction => 'केवल कुंजी फ़्रेम निष्कर्षण सक्षम करें';
+  String get adminEnableKeyFrameExtraction =>
+      'केवल कुंजी फ़्रेम निष्कर्षण सक्षम करें';
 
   @override
   String get adminKeyFrameSubtitle => 'तेज़ लेकिन कम सटीकता';
@@ -9619,25 +10115,29 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminResumeLoadFailed => 'बायोडाटा सेटिंग लोड करने में विफल';
 
   @override
-  String get adminResumeDescription => 'कॉन्फ़िगर करें जब सामग्री को आंशिक रूप से चलाया गया या पूरी तरह से चलाया गया के रूप में चिह्नित किया जाना चाहिए।';
+  String get adminResumeDescription =>
+      'कॉन्फ़िगर करें जब सामग्री को आंशिक रूप से चलाया गया या पूरी तरह से चलाया गया के रूप में चिह्नित किया जाना चाहिए।';
 
   @override
   String get adminMinResumePercentage => 'न्यूनतम बायोडाटा प्रतिशत';
 
   @override
-  String get adminMinResumeSubtitle => 'प्रगति को बचाने के लिए सामग्री को इस प्रतिशत से पहले चलाया जाना चाहिए';
+  String get adminMinResumeSubtitle =>
+      'प्रगति को बचाने के लिए सामग्री को इस प्रतिशत से पहले चलाया जाना चाहिए';
 
   @override
   String get adminMaxResumePercentage => 'अधिकतम बायोडाटा प्रतिशत';
 
   @override
-  String get adminMaxResumeSubtitle => 'इस प्रतिशत के बाद सामग्री को पूरी तरह से चलाया हुआ माना जाता है';
+  String get adminMaxResumeSubtitle =>
+      'इस प्रतिशत के बाद सामग्री को पूरी तरह से चलाया हुआ माना जाता है';
 
   @override
   String get adminMinResumeDuration => 'न्यूनतम बायोडाटा अवधि (सेकंड)';
 
   @override
-  String get adminMinResumeDurationSubtitle => 'इससे छोटे आइटम दोबारा शुरू नहीं किए जा सकते';
+  String get adminMinResumeDurationSubtitle =>
+      'इससे छोटे आइटम दोबारा शुरू नहीं किए जा सकते';
 
   @override
   String get adminMinAudiobookResume => 'न्यूनतम ऑडियोबुक बायोडाटा प्रतिशत';
@@ -9649,7 +10149,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminNetworkingLoadFailed => 'नेटवर्किंग सेटिंग लोड करने में विफल';
 
   @override
-  String get adminNetworkingWarning => 'नेटवर्किंग सेटिंग्स में बदलाव के लिए सर्वर को पुनरारंभ करने की आवश्यकता हो सकती है।';
+  String get adminNetworkingWarning =>
+      'नेटवर्किंग सेटिंग्स में बदलाव के लिए सर्वर को पुनरारंभ करने की आवश्यकता हो सकती है।';
 
   @override
   String get adminEnableRemoteAccess => 'रिमोट एक्सेस सक्षम करें';
@@ -9720,7 +10221,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminReplaceAllMetadata => 'सभी मेटाडेटा बदलें';
 
   @override
-  String get adminMetadataRefreshRequested => 'मेटाडेटा ताज़ा करने का अनुरोध किया गया';
+  String get adminMetadataRefreshRequested =>
+      'मेटाडेटा ताज़ा करने का अनुरोध किया गया';
 
   @override
   String adminMetadataRefreshFailed(String error) {
@@ -9756,7 +10258,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataEditorLoadFailed => 'मेटाडेटा संपादक लोड करने में विफल';
+  String get adminMetadataEditorLoadFailed =>
+      'मेटाडेटा संपादक लोड करने में विफल';
 
   @override
   String get adminNoPeopleEntries => 'कोई भी व्यक्ति प्रवेश नहीं करता';
@@ -9838,7 +10341,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminTunerCount => 'एक साथ कनेक्शन की सीमा';
 
   @override
-  String get adminTunerCountHelp => 'ट्यूनर एक साथ जितनी अधिकतम स्ट्रीम की अनुमति देता है। असीमित के लिए 0 सेट करें।';
+  String get adminTunerCountHelp =>
+      'ट्यूनर एक साथ जितनी अधिकतम स्ट्रीम की अनुमति देता है। असीमित के लिए 0 सेट करें।';
 
   @override
   String get adminTunerFallbackBitrate => 'फ़ॉलबैक अधिकतम स्ट्रीमिंग बिटरेट';
@@ -9847,7 +10351,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminTunerImportFavoritesOnly => 'केवल पसंदीदा चैनल इंपोर्ट करें';
 
   @override
-  String get adminTunerAllowHwTranscoding => 'हार्डवेयर ट्रांसकोडिंग की अनुमति दें';
+  String get adminTunerAllowHwTranscoding =>
+      'हार्डवेयर ट्रांसकोडिंग की अनुमति दें';
 
   @override
   String get adminTunerAllowFmp4 => 'fMP4 ट्रांसकोडिंग कंटेनर की अनुमति दें';
@@ -9862,7 +10367,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminTunerIgnoreDts => 'DTS अनदेखा करें';
 
   @override
-  String get adminTunerReadAtNativeFramerate => 'इनपुट को नेटिव फ़्रेम रेट पर पढ़ें';
+  String get adminTunerReadAtNativeFramerate =>
+      'इनपुट को नेटिव फ़्रेम रेट पर पढ़ें';
 
   @override
   String get adminProviderXmltv => 'XMLTV';
@@ -9880,7 +10386,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminXmltvMovieCategories => 'फ़िल्म श्रेणियाँ';
 
   @override
-  String get adminXmltvCategoriesHelp => 'एक से ज़्यादा श्रेणियों को वर्टिकल बार से अलग करें।';
+  String get adminXmltvCategoriesHelp =>
+      'एक से ज़्यादा श्रेणियों को वर्टिकल बार से अलग करें।';
 
   @override
   String get adminXmltvKidsCategories => 'बच्चों की श्रेणियाँ';
@@ -9967,25 +10474,31 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminGuideRefreshStarted => 'गाइड डेटा रीफ़्रेश शुरू हुआ';
 
   @override
-  String get adminGuideRefreshUnavailable => 'इस सर्वर पर गाइड रीफ़्रेश टास्क उपलब्ध नहीं है।';
+  String get adminGuideRefreshUnavailable =>
+      'इस सर्वर पर गाइड रीफ़्रेश टास्क उपलब्ध नहीं है।';
 
   @override
-  String get adminNoListingProviders => 'कोई लिस्टिंग प्रदाता कॉन्फ़िगर नहीं किया गया';
+  String get adminNoListingProviders =>
+      'कोई लिस्टिंग प्रदाता कॉन्फ़िगर नहीं किया गया';
 
   @override
   String get adminSettingsSaved => 'सेटिंग्स को सहेजा गया';
 
   @override
-  String get adminBackupsNotAvailable => 'इस सर्वर बिल्ड पर बैकअप उपलब्ध नहीं हैं।';
+  String get adminBackupsNotAvailable =>
+      'इस सर्वर बिल्ड पर बैकअप उपलब्ध नहीं हैं।';
 
   @override
-  String get adminRestoreWarning1 => 'पुनर्स्थापित करने से सभी मौजूदा सर्वर डेटा को बैकअप डेटा से बदल दिया जाएगा।';
+  String get adminRestoreWarning1 =>
+      'पुनर्स्थापित करने से सभी मौजूदा सर्वर डेटा को बैकअप डेटा से बदल दिया जाएगा।';
 
   @override
-  String get adminRestoreWarning2 => 'वर्तमान सर्वर सेटिंग्स, उपयोगकर्ता और लाइब्रेरी डेटा को अधिलेखित कर दिया जाएगा।';
+  String get adminRestoreWarning2 =>
+      'वर्तमान सर्वर सेटिंग्स, उपयोगकर्ता और लाइब्रेरी डेटा को अधिलेखित कर दिया जाएगा।';
 
   @override
-  String get adminRestoreWarning3 => 'पुनर्स्थापना के बाद सर्वर पुनः आरंभ होगा।';
+  String get adminRestoreWarning3 =>
+      'पुनर्स्थापना के बाद सर्वर पुनः आरंभ होगा।';
 
   @override
   String adminRestoreConfirmMessage(String name) {
@@ -10153,7 +10666,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminMetadataCountryRegion => 'देश/क्षेत्र';
 
   @override
-  String get adminMetadataInheritHelp => 'इसे डिफ़ॉल्ट पर छोड़ दें ताकि सेटिंग मूल आइटम या सर्वर डिफ़ॉल्ट से ली जाए।';
+  String get adminMetadataInheritHelp =>
+      'इसे डिफ़ॉल्ट पर छोड़ दें ताकि सेटिंग मूल आइटम या सर्वर डिफ़ॉल्ट से ली जाए।';
 
   @override
   String get adminMetadataField3DFormat => '3D फ़ॉर्मेट';
@@ -10237,13 +10751,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminMetadataAirDays => 'प्रसारण के दिन';
 
   @override
-  String get adminMetadataLockItem => 'भविष्य में मेटाडेटा बदलाव रोकने के लिए इस आइटम को लॉक करें';
+  String get adminMetadataLockItem =>
+      'भविष्य में मेटाडेटा बदलाव रोकने के लिए इस आइटम को लॉक करें';
 
   @override
   String get adminMetadataEnabledFields => 'सक्रिय फ़ील्ड';
 
   @override
-  String get adminMetadataEnabledFieldsHelp => 'किसी फ़ील्ड को लॉक करने और उसका डेटा बदलने से रोकने के लिए उसे अनचेक करें।';
+  String get adminMetadataEnabledFieldsHelp =>
+      'किसी फ़ील्ड को लॉक करने और उसका डेटा बदलने से रोकने के लिए उसे अनचेक करें।';
 
   @override
   String get adminMetadataLockFieldName => 'नाम';
@@ -10357,7 +10873,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataDeleteImageContent => 'यह आइटम से वर्तमान छवि को हटा देता है।';
+  String get adminMetadataDeleteImageContent =>
+      'यह आइटम से वर्तमान छवि को हटा देता है।';
 
   @override
   String adminMetadataImageDeleteFailed(String error) {
@@ -10394,7 +10911,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPluginsRestartRequired => 'पुनः आरंभ ज़रूरी';
 
   @override
-  String get adminPluginsNoSearchResults => 'कोई भी प्लगइन आपकी खोज से मेल नहीं खाता';
+  String get adminPluginsNoSearchResults =>
+      'कोई भी प्लगइन आपकी खोज से मेल नहीं खाता';
 
   @override
   String get adminPluginsNoneInstalled => 'कोई प्लगइन्स स्थापित नहीं है';
@@ -10403,7 +10921,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPluginsNoneActive => 'कोई सक्रिय प्लगइन नहीं';
 
   @override
-  String get adminPluginsNoneRequireRestart => 'किसी भी प्लगइन के लिए सर्वर रीस्टार्ट ज़रूरी नहीं है';
+  String get adminPluginsNoneRequireRestart =>
+      'किसी भी प्लगइन के लिए सर्वर रीस्टार्ट ज़रूरी नहीं है';
 
   @override
   String adminPluginsUpdateAvailable(String version) {
@@ -10417,7 +10936,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPluginsPendingRemoval => 'पुनरारंभ के बाद निष्कासन लंबित है';
 
   @override
-  String get adminPluginsChangesPending => 'परिवर्तन पुनः आरंभ होने तक लंबित हैं';
+  String get adminPluginsChangesPending =>
+      'परिवर्तन पुनः आरंभ होने तक लंबित हैं';
 
   @override
   String get adminPluginsEnable => 'सक्षम';
@@ -10434,7 +10954,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get adminPluginsCatalogNoSearchResults => 'कोई भी पैकेज आपकी खोज से मेल नहीं खाता';
+  String get adminPluginsCatalogNoSearchResults =>
+      'कोई भी पैकेज आपकी खोज से मेल नहीं खाता';
 
   @override
   String get adminPluginsCatalogEmpty => 'कोई पैकेज उपलब्ध नहीं है';
@@ -10448,13 +10969,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPluginDetailExperimental => 'प्रायोगिक एकीकरण';
 
   @override
-  String get adminPluginDetailExperimentalContent => 'प्लगइन सेटिंग्स एकीकरण अभी भी प्रयोगात्मक है। हो सकता है कि कुछ फ़ील्ड या लेआउट अभी तक सही ढंग से प्रस्तुत न हों।';
+  String get adminPluginDetailExperimentalContent =>
+      'प्लगइन सेटिंग्स एकीकरण अभी भी प्रयोगात्मक है। हो सकता है कि कुछ फ़ील्ड या लेआउट अभी तक सही ढंग से प्रस्तुत न हों।';
 
   @override
-  String get adminPluginDetailToggle404 => 'प्लगइन टॉगल करने में विफल. सर्वर को यह प्लगइन संस्करण नहीं मिल सका। प्लगइन्स को ताज़ा करने का प्रयास करें, फिर पुनः प्रयास करें।';
+  String get adminPluginDetailToggle404 =>
+      'प्लगइन टॉगल करने में विफल. सर्वर को यह प्लगइन संस्करण नहीं मिल सका। प्लगइन्स को ताज़ा करने का प्रयास करें, फिर पुनः प्रयास करें।';
 
   @override
-  String get adminPluginDetailToggleDioError => 'प्लगइन टॉगल करने में विफल. विवरण के लिए कृपया सर्वर लॉग जांचें।';
+  String get adminPluginDetailToggleDioError =>
+      'प्लगइन टॉगल करने में विफल. विवरण के लिए कृपया सर्वर लॉग जांचें।';
 
   @override
   String adminPluginDetailSettingsTitle(String name) {
@@ -10477,19 +11001,24 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPluginDetailEnablePlugin => 'प्लगइन सक्षम करें';
 
   @override
-  String get adminPluginDetailRestartRequired => 'परिवर्तनों को प्रभावी करने के लिए सर्वर पुनरारंभ की आवश्यकता होती है।';
+  String get adminPluginDetailRestartRequired =>
+      'परिवर्तनों को प्रभावी करने के लिए सर्वर पुनरारंभ की आवश्यकता होती है।';
 
   @override
-  String get adminPluginDetailRemovalPending => 'सर्वर पुनरारंभ होने के बाद यह प्लगइन हटा दिया जाएगा.';
+  String get adminPluginDetailRemovalPending =>
+      'सर्वर पुनरारंभ होने के बाद यह प्लगइन हटा दिया जाएगा.';
 
   @override
-  String get adminPluginDetailMalfunctioned => 'यह प्लगइन ख़राब हो गया है और हो सकता है कि ठीक से काम न करे।';
+  String get adminPluginDetailMalfunctioned =>
+      'यह प्लगइन ख़राब हो गया है और हो सकता है कि ठीक से काम न करे।';
 
   @override
-  String get adminPluginDetailNotSupported => 'यह प्लगइन वर्तमान सर्वर संस्करण द्वारा समर्थित नहीं है।';
+  String get adminPluginDetailNotSupported =>
+      'यह प्लगइन वर्तमान सर्वर संस्करण द्वारा समर्थित नहीं है।';
 
   @override
-  String get adminPluginDetailSuperseded => 'इस प्लगइन को एक नए संस्करण द्वारा प्रतिस्थापित कर दिया गया है।';
+  String get adminPluginDetailSuperseded =>
+      'इस प्लगइन को एक नए संस्करण द्वारा प्रतिस्थापित कर दिया गया है।';
 
   @override
   String adminReposLoadFailed(String error) {
@@ -10516,7 +11045,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminReposEmpty => 'कोई रिपॉजिटरी कॉन्फ़िगर नहीं की गई';
 
   @override
-  String get adminReposEmptySubtitle => 'उपलब्ध प्लगइन्स ब्राउज़ करने के लिए एक रिपॉजिटरी जोड़ें';
+  String get adminReposEmptySubtitle =>
+      'उपलब्ध प्लगइन्स ब्राउज़ करने के लिए एक रिपॉजिटरी जोड़ें';
 
   @override
   String get adminReposUnnamed => '(अनाम)';
@@ -10570,7 +11100,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminNetworkingTitle => 'नेटवर्किंग';
 
   @override
-  String get adminNetworkingRestartWarning => 'नेटवर्किंग सेटिंग्स में बदलाव के लिए सर्वर को पुनरारंभ करने की आवश्यकता हो सकती है।';
+  String get adminNetworkingRestartWarning =>
+      'नेटवर्किंग सेटिंग्स में बदलाव के लिए सर्वर को पुनरारंभ करने की आवश्यकता हो सकती है।';
 
   @override
   String get adminNetworkingEnableHttps => 'HTTPS सक्षम करें';
@@ -10600,13 +11131,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminBrandingLoginDisclaimer => 'लॉगिन अस्वीकरण';
 
   @override
-  String get adminBrandingLoginDisclaimerHint => 'HTML लॉगिन फॉर्म के नीचे प्रदर्शित होता है';
+  String get adminBrandingLoginDisclaimerHint =>
+      'HTML लॉगिन फॉर्म के नीचे प्रदर्शित होता है';
 
   @override
   String get adminBrandingCustomCss => 'कस्टम सीएसएस';
 
   @override
-  String get adminBrandingCustomCssHint => 'कस्टम सीएसएस वेब इंटरफ़ेस पर लागू किया गया';
+  String get adminBrandingCustomCssHint =>
+      'कस्टम सीएसएस वेब इंटरफ़ेस पर लागू किया गया';
 
   @override
   String get adminBrandingEnableSplash => 'स्प्लैश स्क्रीन सक्षम करें';
@@ -10618,7 +11151,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminBrandingSplashUploaded => 'स्प्लैशस्क्रीन अपडेट हो गई';
 
   @override
-  String get adminBrandingSplashUploadFailed => 'स्प्लैशस्क्रीन अपलोड नहीं हो सकी';
+  String get adminBrandingSplashUploadFailed =>
+      'स्प्लैशस्क्रीन अपलोड नहीं हो सकी';
 
   @override
   String get adminBrandingSplashDeleted => 'स्प्लैशस्क्रीन हटा दी गई';
@@ -10642,7 +11176,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPlaybackEnhancedNvdec => 'एन्हांस्ड NVDEC डिकोडर चालू करें';
 
   @override
-  String get adminPlaybackPreferNativeDecoder => 'सिस्टम के नेटिव हार्डवेयर डिकोडर को प्राथमिकता दें';
+  String get adminPlaybackPreferNativeDecoder =>
+      'सिस्टम के नेटिव हार्डवेयर डिकोडर को प्राथमिकता दें';
 
   @override
   String get adminPlaybackColorDepth10Hevc => '10-बिट HEVC डिकोडिंग';
@@ -10666,10 +11201,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPlaybackAllowAv1Encoding => 'AV1 एन्कोडिंग की अनुमति दें';
 
   @override
-  String get adminPlaybackIntelLowPowerH264 => 'Intel लो-पावर H.264 एन्कोडर चालू करें';
+  String get adminPlaybackIntelLowPowerH264 =>
+      'Intel लो-पावर H.264 एन्कोडर चालू करें';
 
   @override
-  String get adminPlaybackIntelLowPowerHevc => 'Intel लो-पावर HEVC एन्कोडर चालू करें';
+  String get adminPlaybackIntelLowPowerHevc =>
+      'Intel लो-पावर HEVC एन्कोडर चालू करें';
 
   @override
   String get adminPlaybackToneMapping => 'टोन मैपिंग';
@@ -10681,7 +11218,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPlaybackEnableVppTonemapping => 'VPP टोन मैपिंग चालू करें';
 
   @override
-  String get adminPlaybackEnableVtTonemapping => 'VideoToolbox टोन मैपिंग चालू करें';
+  String get adminPlaybackEnableVtTonemapping =>
+      'VideoToolbox टोन मैपिंग चालू करें';
 
   @override
   String get adminPlaybackTonemappingAlgorithm => 'टोन मैपिंग एल्गोरिदम';
@@ -10702,7 +11240,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPlaybackTonemappingParam => 'टोन मैपिंग पैरामीटर';
 
   @override
-  String get adminPlaybackVppTonemappingBrightness => 'VPP टोन मैपिंग ब्राइटनेस';
+  String get adminPlaybackVppTonemappingBrightness =>
+      'VPP टोन मैपिंग ब्राइटनेस';
 
   @override
   String get adminPlaybackVppTonemappingContrast => 'VPP टोन मैपिंग कंट्रास्ट';
@@ -10720,7 +11259,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPlaybackDeinterlaceMethod => 'डीइंटरलेस विधि';
 
   @override
-  String get adminPlaybackDeinterlaceDoubleRate => 'डीइंटरलेस करते समय फ़्रेम रेट दोगुना करें';
+  String get adminPlaybackDeinterlaceDoubleRate =>
+      'डीइंटरलेस करते समय फ़्रेम रेट दोगुना करें';
 
   @override
   String get adminPlaybackAudioSection => 'ऑडियो';
@@ -10762,7 +11302,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminResumeAudiobooks => 'ऑडियो पुस्तकें';
 
   @override
-  String get adminStreamingBitrateLimit => 'दूरस्थ क्लाइंट बिटरेट सीमा (एमबीपीएस)';
+  String get adminStreamingBitrateLimit =>
+      'दूरस्थ क्लाइंट बिटरेट सीमा (एमबीपीएस)';
 
   @override
   String get adminStreamingBitrateLimitHint => 'असीमित के लिए खाली या 0 छोड़ें';
@@ -10774,7 +11315,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminTrickplayHwEncoding => 'हार्डवेयर एन्कोडिंग सक्षम करें';
 
   @override
-  String get adminTrickplayKeyFrameOnly => 'केवल कुंजी फ़्रेम निष्कर्षण सक्षम करें';
+  String get adminTrickplayKeyFrameOnly =>
+      'केवल कुंजी फ़्रेम निष्कर्षण सक्षम करें';
 
   @override
   String get adminTrickplayKeyFrameOnlySubtitle => 'तेज़ लेकिन कम सटीकता';
@@ -10807,10 +11349,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminTrickplayInterval => 'अंतराल (एमएस)';
 
   @override
-  String get adminTrickplayIntervalSubtitle => 'फ़्रेम को कितनी बार कैप्चर करना है';
+  String get adminTrickplayIntervalSubtitle =>
+      'फ़्रेम को कितनी बार कैप्चर करना है';
 
   @override
-  String get adminTrickplayWidthResolutionsHint => 'अल्पविराम से अलग की गई पिक्सेल चौड़ाई (उदा. 320)';
+  String get adminTrickplayWidthResolutionsHint =>
+      'अल्पविराम से अलग की गई पिक्सेल चौड़ाई (उदा. 320)';
 
   @override
   String get adminTrickplayQuality => 'गुणवत्ता';
@@ -10819,7 +11363,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminTrickplayQScale => 'गुणवत्ता पैमाना';
 
   @override
-  String get adminTrickplayQScaleSubtitle => 'कम मान = बेहतर गुणवत्ता, बड़ी फ़ाइलें';
+  String get adminTrickplayQScaleSubtitle =>
+      'कम मान = बेहतर गुणवत्ता, बड़ी फ़ाइलें';
 
   @override
   String get adminTrickplayJpegQuality => 'जेपीईजी गुणवत्ता';
@@ -10831,7 +11376,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminTasksEmpty => 'कोई निर्धारित कार्य नहीं मिला';
 
   @override
-  String get adminTasksNoFilterMatch => 'कोई भी कार्य वर्तमान फ़िल्टर से मेल नहीं खाता';
+  String get adminTasksNoFilterMatch =>
+      'कोई भी कार्य वर्तमान फ़िल्टर से मेल नहीं खाता';
 
   @override
   String get adminTaskCancelling => 'रद्द किया जा रहा है...';
@@ -10962,7 +11508,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get adminTrickplayDescription => 'सीक प्रीव्यू थंबनेल के लिए trickplay इमेज जनरेशन कॉन्फ़िगर करें।';
+  String get adminTrickplayDescription =>
+      'सीक प्रीव्यू थंबनेल के लिए trickplay इमेज जनरेशन कॉन्फ़िगर करें।';
 
   @override
   String get adminNetworkingPublicHttpsPort => 'सार्वजनिक HTTPS पोर्ट';
@@ -10980,7 +11527,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminNetworkingRequireHttps => 'HTTPS अनिवार्य करें';
 
   @override
-  String get adminNetworkingRequireHttpsHint => 'सभी रिमोट अनुरोधों को HTTPS पर रीडायरेक्ट करें। यदि सर्वर पर वैध प्रमाणपत्र नहीं है तो इसका कोई असर नहीं होगा।';
+  String get adminNetworkingRequireHttpsHint =>
+      'सभी रिमोट अनुरोधों को HTTPS पर रीडायरेक्ट करें। यदि सर्वर पर वैध प्रमाणपत्र नहीं है तो इसका कोई असर नहीं होगा।';
 
   @override
   String get adminNetworkingCertPassword => 'प्रमाणपत्र पासवर्ड';
@@ -11019,25 +11567,29 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminPlaybackThrottleDelay => 'थ्रॉटल देरी (सेकंड)';
 
   @override
-  String get adminPlaybackEnableSubtitleExtraction => 'चलते समय सबटाइटल निकालने की अनुमति दें';
+  String get adminPlaybackEnableSubtitleExtraction =>
+      'चलते समय सबटाइटल निकालने की अनुमति दें';
 
   @override
   String get adminResumeMinPct => 'न्यूनतम बायोडाटा प्रतिशत';
 
   @override
-  String get adminResumeMinPctSubtitle => 'प्रगति को बचाने के लिए सामग्री को इस प्रतिशत से पहले चलाया जाना चाहिए';
+  String get adminResumeMinPctSubtitle =>
+      'प्रगति को बचाने के लिए सामग्री को इस प्रतिशत से पहले चलाया जाना चाहिए';
 
   @override
   String get adminResumeMaxPct => 'अधिकतम बायोडाटा प्रतिशत';
 
   @override
-  String get adminResumeMaxPctSubtitle => 'इस प्रतिशत के बाद सामग्री को पूरी तरह से चलाया हुआ माना जाता है';
+  String get adminResumeMaxPctSubtitle =>
+      'इस प्रतिशत के बाद सामग्री को पूरी तरह से चलाया हुआ माना जाता है';
 
   @override
   String get adminResumeMinDuration => 'न्यूनतम बायोडाटा अवधि (सेकंड)';
 
   @override
-  String get adminResumeMinDurationSubtitle => 'इससे छोटे आइटम दोबारा शुरू नहीं किए जा सकते';
+  String get adminResumeMinDurationSubtitle =>
+      'इससे छोटे आइटम दोबारा शुरू नहीं किए जा सकते';
 
   @override
   String get adminTrickplayScanBehavior => 'व्यवहार को स्कैन करें';
@@ -11061,7 +11613,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminMetadataDefault => 'गलती करना';
 
   @override
-  String get adminMetadataContentTypeUpdated => 'सामग्री प्रकार अद्यतन किया गया';
+  String get adminMetadataContentTypeUpdated =>
+      'सामग्री प्रकार अद्यतन किया गया';
 
   @override
   String adminMetadataContentTypeFailed(String error) {
@@ -11069,10 +11622,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get adminGeneralSlowResponseThreshold => 'धीमी प्रतिक्रिया सीमा (एमएस)';
+  String get adminGeneralSlowResponseThreshold =>
+      'धीमी प्रतिक्रिया सीमा (एमएस)';
 
   @override
-  String get adminGeneralEnableSlowResponse => 'धीमी प्रतिक्रिया की चेतावनियाँ चालू करें';
+  String get adminGeneralEnableSlowResponse =>
+      'धीमी प्रतिक्रिया की चेतावनियाँ चालू करें';
 
   @override
   String get adminGeneralQuickConnect => 'Quick Connect चालू करें';
@@ -11127,13 +11682,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get syncPlayDisabledTitle => 'SyncPlay अक्षम';
 
   @override
-  String get syncPlayDisabledMessage => 'सिंक्रनाइज़ प्लेबैक का उपयोग करने के लिए सेटिंग्स में SyncPlay सक्षम करें।';
+  String get syncPlayDisabledMessage =>
+      'सिंक्रनाइज़ प्लेबैक का उपयोग करने के लिए सेटिंग्स में SyncPlay सक्षम करें।';
 
   @override
   String get syncPlayServerUnsupportedTitle => 'सर्वर असमर्थित';
 
   @override
-  String get syncPlayServerUnsupportedMessage => 'SyncPlay को Jellyfin सर्वर की आवश्यकता है। वर्तमान सर्वर इसका समर्थन नहीं करता.';
+  String get syncPlayServerUnsupportedMessage =>
+      'SyncPlay को Jellyfin सर्वर की आवश्यकता है। वर्तमान सर्वर इसका समर्थन नहीं करता.';
 
   @override
   String get syncPlayGroupFallbackName => 'SyncPlay समूह';
@@ -11156,10 +11713,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get syncPlayIgnoreWait => 'प्रतीक्षा पर ध्यान न दें';
 
   @override
-  String get syncPlayIgnoreWaitSubtitle => 'इस डिवाइस के बफ़र होने पर समूह को पकड़कर न रखें';
+  String get syncPlayIgnoreWaitSubtitle =>
+      'इस डिवाइस के बफ़र होने पर समूह को पकड़कर न रखें';
 
   @override
-  String get syncPlayContinueLocallyNoWait => 'धीमे सदस्यों की प्रतीक्षा किए बिना स्थानीय रूप से जारी रखें';
+  String get syncPlayContinueLocallyNoWait =>
+      'धीमे सदस्यों की प्रतीक्षा किए बिना स्थानीय रूप से जारी रखें';
 
   @override
   String get syncPlayRepeat => 'दोहराना';
@@ -11191,13 +11750,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get syncPlayNothingQueued => 'अभी कतार में कुछ नहीं';
 
   @override
-  String get syncPlayOthersCanJoinHint => 'जब तक यह ग्रुप मौजूद है, दूसरे लोग अपनी SyncPlay स्क्रीन से जुड़ सकते हैं।';
+  String get syncPlayOthersCanJoinHint =>
+      'जब तक यह ग्रुप मौजूद है, दूसरे लोग अपनी SyncPlay स्क्रीन से जुड़ सकते हैं।';
 
   @override
   String get syncPlaySyncCurrentQueue => 'वर्तमान प्लेबैक कतार को सिंक करें';
 
   @override
-  String get syncPlaySyncCurrentQueueSubtitle => 'समूह कतार को स्थानीय स्तर पर जो चल रहा है उससे बदलें';
+  String get syncPlaySyncCurrentQueueSubtitle =>
+      'समूह कतार को स्थानीय स्तर पर जो चल रहा है उससे बदलें';
 
   @override
   String get syncPlayLeaveGroup => 'समूह छोड़ दें';
@@ -11217,7 +11778,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get syncPlayCreateNewGroup => 'एक नया समूह बनाएं';
 
   @override
-  String get syncPlayCreateGroupSubtitle => 'शामिल होने वाले सभी लोगों के साथ मिलकर देखें';
+  String get syncPlayCreateGroupSubtitle =>
+      'शामिल होने वाले सभी लोगों के साथ मिलकर देखें';
 
   @override
   String get syncPlayGroupName => 'समूह नाम';
@@ -11240,16 +11802,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get syncPlayNoGroupsAvailable => 'कोई समूह उपलब्ध नहीं';
 
   @override
-  String get syncPlayNoGroupsAvailableHint => 'इस सर्वर पर दूसरे लोगों के बनाए ग्रुप यहाँ दिखेंगे।';
+  String get syncPlayNoGroupsAvailableHint =>
+      'इस सर्वर पर दूसरे लोगों के बनाए ग्रुप यहाँ दिखेंगे।';
 
   @override
   String get syncPlayJoinGroupQuestion => 'SyncPlay समूह में शामिल हों?';
 
   @override
-  String get syncPlayJoinGroupWarning => 'SyncPlay समूह में शामिल होने से आपकी वर्तमान प्लेबैक कतार प्रतिस्थापित हो सकती है। जारी रखना?';
+  String get syncPlayJoinGroupWarning =>
+      'SyncPlay समूह में शामिल होने से आपकी वर्तमान प्लेबैक कतार प्रतिस्थापित हो सकती है। जारी रखना?';
 
   @override
-  String get syncPlayJoinReplacesQueueNote => 'किसी ग्रुप में शामिल होने से आपकी मौजूदा प्लेबैक कतार बदल सकती है।';
+  String get syncPlayJoinReplacesQueueNote =>
+      'किसी ग्रुप में शामिल होने से आपकी मौजूदा प्लेबैक कतार बदल सकती है।';
 
   @override
   String get syncPlayJoin => 'जोड़ना';
@@ -11280,7 +11845,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get syncPlayAccessDeniedTitle => 'SyncPlay पहुंच अस्वीकृत';
 
   @override
-  String get syncPlayAccessDeniedMessage => 'आपके पास इस SyncPlay समूह में एक या अधिक आइटम तक पहुंच नहीं है। समूह स्वामी से लाइब्रेरी अनुमतियों को सत्यापित करने या एक अलग कतार चुनने के लिए कहें।';
+  String get syncPlayAccessDeniedMessage =>
+      'आपके पास इस SyncPlay समूह में एक या अधिक आइटम तक पहुंच नहीं है। समूह स्वामी से लाइब्रेरी अनुमतियों को सत्यापित करने या एक अलग कतार चुनने के लिए कहें।';
 
   @override
   String syncPlaySyncingPlaybackToGroup(String groupName) {
@@ -11291,10 +11857,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get voiceSearchUnavailable => 'ध्वनि खोज अनुपलब्ध है.';
 
   @override
-  String get dolbyVisionDirectPlayFailedTitle => 'Dolby Vision डायरेक्ट प्ले विफल';
+  String get dolbyVisionDirectPlayFailedTitle =>
+      'Dolby Vision डायरेक्ट प्ले विफल';
 
   @override
-  String get dolbyVisionDirectPlayFailedMessage => 'इस Dolby Vision स्ट्रीम के लिए सीधा प्ले शुरू होने में विफल रहा। सर्वर ट्रांसकोड का उपयोग करके पुनः प्रयास करें?';
+  String get dolbyVisionDirectPlayFailedMessage =>
+      'इस Dolby Vision स्ट्रीम के लिए सीधा प्ले शुरू होने में विफल रहा। सर्वर ट्रांसकोड का उपयोग करके पुनः प्रयास करें?';
 
   @override
   String get retryWithTranscode => 'ट्रांसकोड के साथ पुनः प्रयास करें';
@@ -11303,7 +11871,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get dolbyVisionNotSupportedTitle => 'Dolby Vision समर्थित नहीं';
 
   @override
-  String get dolbyVisionNotSupportedMessage => 'यह डिवाइस Dolby Vision सामग्री को सीधे डीकोड नहीं कर सकता। HDR10 फ़ॉलबैक का उपयोग करें या सर्वर ट्रांसकोडिंग का अनुरोध करें।';
+  String get dolbyVisionNotSupportedMessage =>
+      'यह डिवाइस Dolby Vision सामग्री को सीधे डीकोड नहीं कर सकता। HDR10 फ़ॉलबैक का उपयोग करें या सर्वर ट्रांसकोडिंग का अनुरोध करें।';
 
   @override
   String get rememberMyChoice => 'मेरी पसंद याद रखें';
@@ -11344,10 +11913,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get mediaBarError => 'मीडिया बार लोड होने में विफल रहा';
 
   @override
-  String get offlineServerUnavailable => 'इंटरनेट से कनेक्ट है, लेकिन वर्तमान सर्वर अनुपलब्ध है।';
+  String get offlineServerUnavailable =>
+      'इंटरनेट से कनेक्ट है, लेकिन वर्तमान सर्वर अनुपलब्ध है।';
 
   @override
-  String get offlineNoInternet => 'आप संपर्क में नहीं हैं। केवल डाउनलोड की गई सामग्री ही उपलब्ध है।';
+  String get offlineNoInternet =>
+      'आप संपर्क में नहीं हैं। केवल डाउनलोड की गई सामग्री ही उपलब्ध है।';
 
   @override
   String get offlineFileNotAvailable => 'फ़ाइल उपलब्ध नहीं है';
@@ -11368,7 +11939,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get serverUnreachableBannerTitle => 'आपके सर्वर तक नहीं पहुँच पा रहे';
 
   @override
-  String get serverUnreachableBannerSubtitle => 'वापस आने तक डाउनलोड से चलाया जा रहा है';
+  String get serverUnreachableBannerSubtitle =>
+      'वापस आने तक डाउनलोड से चलाया जा रहा है';
 
   @override
   String get castGoogleCast => 'Google Cast';
@@ -11419,7 +11991,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get pinEnterTitle => 'पिन दर्ज करें';
 
   @override
-  String get pinReenterToConfirm => 'पुष्टि करने के लिए अपना पिन पुनः दर्ज करें';
+  String get pinReenterToConfirm =>
+      'पुष्टि करने के लिए अपना पिन पुनः दर्ज करें';
 
   @override
   String pinEnterNDigit(int length) {
@@ -11435,16 +12008,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get kidsMode => 'किड्स मोड';
 
   @override
-  String get kidsModeSubtitle => 'ऐप को सरल बनाएँ और बाहर निकलना PIN से लॉक करें';
+  String get kidsModeSubtitle =>
+      'ऐप को सरल बनाएँ और बाहर निकलना PIN से लॉक करें';
 
   @override
   String get kidsModeExit => 'किड्स मोड से बाहर निकलें';
 
   @override
-  String get kidsModeExitSubtitle => 'पूरा ऐप वापस लाने के लिए अपना PIN दर्ज करें';
+  String get kidsModeExitSubtitle =>
+      'पूरा ऐप वापस लाने के लिए अपना PIN दर्ज करें';
 
   @override
-  String get kidsModeNoPin => 'इस डिवाइस पर किड्स मोड का कोई PIN नहीं है, इसलिए किड्स मोड चालू रहेगा. ऐप का डेटा साफ़ करने से यह बंद हो जाएगा।';
+  String get kidsModeNoPin =>
+      'इस डिवाइस पर किड्स मोड का कोई PIN नहीं है, इसलिए किड्स मोड चालू रहेगा. ऐप का डेटा साफ़ करने से यह बंद हो जाएगा।';
 
   @override
   String get kidsShowsTitle => 'मेरे शो';
@@ -11467,7 +12043,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get kidsSpellTryAnother => 'कोई दूसरा अक्षर आज़माएँ, या इनमें से कोई चुनें';
+  String get kidsSpellTryAnother =>
+      'कोई दूसरा अक्षर आज़माएँ, या इनमें से कोई चुनें';
 
   @override
   String get kidsMoviesTitle => 'मेरी फ़िल्में';
@@ -11492,7 +12069,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get kidsModeAskSubtitle => 'किड्स मोड बंद करने के लिए उन्हें संदेश भेजता है';
+  String get kidsModeAskSubtitle =>
+      'किड्स मोड बंद करने के लिए उन्हें संदेश भेजता है';
 
   @override
   String kidsModeAskOr(String first, String last) {
@@ -11515,7 +12093,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get kidsModeAskEnded => 'किसी ने जवाब नहीं दिया। आप बाद में फिर पूछ सकते हैं।';
+  String get kidsModeAskEnded =>
+      'किसी ने जवाब नहीं दिया। आप बाद में फिर पूछ सकते हैं।';
 
   @override
   String get kidsModeAskFailed => 'संदेश नहीं जा सका। दोबारा कोशिश करें।';
@@ -11549,7 +12128,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get kidsAskGone => 'यह अनुरोध समाप्त हो गया है';
 
   @override
-  String get kidsAskInKidsMode => 'यह डिवाइस किड्स मोड में है, इसलिए किसी बड़े को अपने डिवाइस से जवाब देना होगा।';
+  String get kidsAskInKidsMode =>
+      'यह डिवाइस किड्स मोड में है, इसलिए किसी बड़े को अपने डिवाइस से जवाब देना होगा।';
 
   @override
   String kidsModePinToSwitchUser(String name) {
@@ -11586,22 +12166,27 @@ class AppLocalizationsHi extends AppLocalizations {
   String get quickConnectAuthorized => 'Quick Connect अनुरोध अधिकृत हो गया।';
 
   @override
-  String get quickConnectInvalidOrExpired => 'Quick Connect कोड अमान्य है या उसकी अवधि समाप्त हो चुकी है।';
+  String get quickConnectInvalidOrExpired =>
+      'Quick Connect कोड अमान्य है या उसकी अवधि समाप्त हो चुकी है।';
 
   @override
-  String get quickConnectNotSupported => 'इस सर्वर पर Quick Connect समर्थित नहीं है।';
+  String get quickConnectNotSupported =>
+      'इस सर्वर पर Quick Connect समर्थित नहीं है।';
 
   @override
-  String get quickConnectAuthorizeFailed => 'Quick Connect कोड अधिकृत नहीं हो सका।';
+  String get quickConnectAuthorizeFailed =>
+      'Quick Connect कोड अधिकृत नहीं हो सका।';
 
   @override
   String get quickConnectDisabled => 'इस सर्वर पर Quick Connect बंद है।';
 
   @override
-  String get quickConnectForbidden => 'आपका खाता इस Quick Connect अनुरोध को अधिकृत नहीं कर सकता।';
+  String get quickConnectForbidden =>
+      'आपका खाता इस Quick Connect अनुरोध को अधिकृत नहीं कर सकता।';
 
   @override
-  String get quickConnectNotFound => 'Quick Connect कोड नहीं मिला। नया कोड आज़माएँ।';
+  String get quickConnectNotFound =>
+      'Quick Connect कोड नहीं मिला। नया कोड आज़माएँ।';
 
   @override
   String quickConnectFailedWithMessage(String message) {
@@ -11652,7 +12237,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get noRemoteDevices => 'कोई रिमोट प्लेबैक डिवाइस उपलब्ध नहीं है.';
 
   @override
-  String get noRemoteDevicesIos => 'कोई रिमोट प्लेबैक डिवाइस उपलब्ध नहीं है.\n\niOS पर, सिम्युलेटर में AirPlay लक्ष्य अनुपलब्ध हो सकते हैं।';
+  String get noRemoteDevicesIos =>
+      'कोई रिमोट प्लेबैक डिवाइस उपलब्ध नहीं है.\n\niOS पर, सिम्युलेटर में AirPlay लक्ष्य अनुपलब्ध हो सकते हैं।';
 
   @override
   String get trackActionPlayNext => 'अगला खेलें';
@@ -11699,7 +12285,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get trackActionDeletedFile => 'डाउनलोड की गई फ़ाइल हटा दी गई';
 
   @override
-  String get trackActionDeleteFileFailed => 'डाउनलोड की गई फ़ाइल को हटाया नहीं जा सका';
+  String get trackActionDeleteFileFailed =>
+      'डाउनलोड की गई फ़ाइल को हटाया नहीं जा सका';
 
   @override
   String get shuffleBy => 'द्वारा शफ़ल करें';
@@ -11767,7 +12354,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get playNext => 'अगला खेलें';
 
   @override
-  String get stillWatchingContent => 'प्लेबैक रोक दिया गया है. क्या आप अभी भी देख रहे हैं?';
+  String get stillWatchingContent =>
+      'प्लेबैक रोक दिया गया है. क्या आप अभी भी देख रहे हैं?';
 
   @override
   String get stillWatchingStop => 'रोकें';
@@ -11827,10 +12415,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get playerTooltipPictureInPicture => 'पिक्चर-इन-पिक्चर';
 
   @override
-  String get playerTooltipExitPictureInPicture => 'पिक्चर-इन-पिक्चर से बाहर निकलें';
+  String get playerTooltipExitPictureInPicture =>
+      'पिक्चर-इन-पिक्चर से बाहर निकलें';
 
   @override
-  String get playerPlayingInPictureInPicture => 'पिक्चर-इन-पिक्चर में चल रहा है';
+  String get playerPlayingInPictureInPicture =>
+      'पिक्चर-इन-पिक्चर में चल रहा है';
 
   @override
   String get playerTooltipLockLandscape => 'परिदृश्य लॉक करें';
@@ -11872,7 +12462,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get contextMenuGoToSeries => 'श्रृंखला पर जाएँ';
 
   @override
-  String get contextMenuHideFromContinueWatching => 'Continue Watching से छिपाएँ';
+  String get contextMenuHideFromContinueWatching =>
+      'Continue Watching से छिपाएँ';
 
   @override
   String get contextMenuHideFromNextUp => 'Next Up से छिपाएँ';
@@ -11913,13 +12504,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsAlphabetical => 'वर्णमाला';
 
   @override
-  String get settingsAllowSelfSignedCerts => 'सेल्फ़-साइन्ड प्रमाणपत्रों की अनुमति दें';
+  String get settingsAllowSelfSignedCerts =>
+      'सेल्फ़-साइन्ड प्रमाणपत्रों की अनुमति दें';
 
   @override
-  String get settingsAllowSelfSignedCertsSubtitle => 'सेल्फ़-साइन्ड या निजी-CA TLS प्रमाणपत्र वाले सर्वरों पर भरोसा करें। इसे केवल अपने नियंत्रण वाले सर्वरों के लिए चालू करें। इससे सभी कनेक्शनों के लिए प्रमाणपत्र सत्यापन बंद हो जाता है।';
+  String get settingsAllowSelfSignedCertsSubtitle =>
+      'सेल्फ़-साइन्ड या निजी-CA TLS प्रमाणपत्र वाले सर्वरों पर भरोसा करें। इसे केवल अपने नियंत्रण वाले सर्वरों के लिए चालू करें। इससे सभी कनेक्शनों के लिए प्रमाणपत्र सत्यापन बंद हो जाता है।';
 
   @override
-  String get untrustedServerCertificate => 'इस सर्वर का सर्टिफ़िकेट विश्वसनीय नहीं है. अगर यह आपका अपना सर्वर है और इसमें सेल्फ़-साइन्ड या निजी सर्टिफ़िकेट का इस्तेमाल होता है, तो आप यहाँ इसकी अनुमति दे सकते हैं।';
+  String get untrustedServerCertificate =>
+      'इस सर्वर का सर्टिफ़िकेट विश्वसनीय नहीं है. अगर यह आपका अपना सर्वर है और इसमें सेल्फ़-साइन्ड या निजी सर्टिफ़िकेट का इस्तेमाल होता है, तो आप यहाँ इसकी अनुमति दे सकते हैं।';
 
   @override
   String get clientCertTitle => 'क्लाइंट सर्टिफ़िकेट';
@@ -11939,31 +12533,38 @@ class AppLocalizationsHi extends AppLocalizations {
   String get clientCertStartUpload => 'फ़ोन से भेजें';
 
   @override
-  String get clientCertUploadHint => 'अपने फ़ोन से यह कोड स्कैन करें या उसके ब्राउज़र में यह पता खोलें, फिर फ़ाइल चुनें और उसका पासवर्ड डालें।';
+  String get clientCertUploadHint =>
+      'अपने फ़ोन से यह कोड स्कैन करें या उसके ब्राउज़र में यह पता खोलें, फिर फ़ाइल चुनें और उसका पासवर्ड डालें।';
 
   @override
   String get clientCertStopUpload => 'प्रतीक्षा बंद करें';
 
   @override
-  String get clientCertNoFileData => 'फ़ाइल पढ़ी नहीं जा सकी. फिर से कोशिश करें।';
+  String get clientCertNoFileData =>
+      'फ़ाइल पढ़ी नहीं जा सकी. फिर से कोशिश करें।';
 
   @override
   String get clientCertPickFailed => 'फ़ाइल पिकर नहीं खोला जा सका।';
 
   @override
-  String get clientCertUploadFailed => 'अपलोड पेज शुरू नहीं हो सका. फिर से कोशिश करें।';
+  String get clientCertUploadFailed =>
+      'अपलोड पेज शुरू नहीं हो सका. फिर से कोशिश करें।';
 
   @override
-  String get clientCertNoSecureStorage => 'इस डिवाइस में सुरक्षित स्टोरेज नहीं है, इसलिए सर्टिफ़िकेट सहेजा नहीं जा सकता. Linux पर libsecret इंस्टॉल करें और फिर से कोशिश करें।';
+  String get clientCertNoSecureStorage =>
+      'इस डिवाइस में सुरक्षित स्टोरेज नहीं है, इसलिए सर्टिफ़िकेट सहेजा नहीं जा सकता. Linux पर libsecret इंस्टॉल करें और फिर से कोशिश करें।';
 
   @override
-  String get clientCertDecodeFailed => 'इस फ़ाइल को सर्टिफ़िकेट के रूप में पढ़ा नहीं जा सका. सुनिश्चित करें कि यह .p12 या .pfx फ़ाइल है।';
+  String get clientCertDecodeFailed =>
+      'इस फ़ाइल को सर्टिफ़िकेट के रूप में पढ़ा नहीं जा सका. सुनिश्चित करें कि यह .p12 या .pfx फ़ाइल है।';
 
   @override
-  String get clientCertWrongPassword => 'इस पासवर्ड से यह सर्टिफ़िकेट अनलॉक नहीं होता।';
+  String get clientCertWrongPassword =>
+      'इस पासवर्ड से यह सर्टिफ़िकेट अनलॉक नहीं होता।';
 
   @override
-  String get clientCertRequired => 'इस सर्वर को क्लाइंट सर्टिफ़िकेट (mTLS) की ज़रूरत है. जारी रखने के लिए इस होस्ट के लिए एक सर्टिफ़िकेट जोड़ें।';
+  String get clientCertRequired =>
+      'इस सर्वर को क्लाइंट सर्टिफ़िकेट (mTLS) की ज़रूरत है. जारी रखने के लिए इस होस्ट के लिए एक सर्टिफ़िकेट जोड़ें।';
 
   @override
   String clientCertExpired(String date) {
@@ -11977,7 +12578,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsClientCertificates => 'क्लाइंट सर्टिफ़िकेट';
 
   @override
-  String get settingsClientCertificatesSubtitle => 'वे सर्टिफ़िकेट जो यह ऐप ऐसे सर्वरों को देता है जिन्हें इनकी ज़रूरत होती है (mTLS)';
+  String get settingsClientCertificatesSubtitle =>
+      'वे सर्टिफ़िकेट जो यह ऐप ऐसे सर्वरों को देता है जिन्हें इनकी ज़रूरत होती है (mTLS)';
 
   @override
   String get clientCertSubject => 'विषय';
@@ -11994,13 +12596,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get clientCertAdd => 'सर्टिफ़िकेट जोड़ें';
 
   @override
-  String get clientCertAddHostPrompt => 'किस सर्वर होस्ट को सर्टिफ़िकेट की ज़रूरत है?';
+  String get clientCertAddHostPrompt =>
+      'किस सर्वर होस्ट को सर्टिफ़िकेट की ज़रूरत है?';
 
   @override
   String get itemBlockedByParentalControls => 'यह उपलब्ध नहीं है';
 
   @override
-  String get blockedRatingsCeilingHint => 'किसी रेटिंग को ब्लॉक करने पर उससे अधिक परिपक्व सभी रेटिंग भी ब्लॉक हो जाती हैं।';
+  String get blockedRatingsCeilingHint =>
+      'किसी रेटिंग को ब्लॉक करने पर उससे अधिक परिपक्व सभी रेटिंग भी ब्लॉक हो जाती हैं।';
 
   @override
   String get blockedRatingsUnrankedSection => 'केवल इसी को ब्लॉक करता है';
@@ -12012,13 +12616,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsTwentyFourHourClock => '24 घंटे की घड़ी';
 
   @override
-  String get settingsTwentyFourHourClockSubtitle => 'जहां भी घड़ी दिखाई दे, वहां 24-घंटे के समय स्वरूपण का उपयोग करें';
+  String get settingsTwentyFourHourClockSubtitle =>
+      'जहां भी घड़ी दिखाई दे, वहां 24-घंटे के समय स्वरूपण का उपयोग करें';
 
   @override
   String get settingsDateFormat => 'तारीख़ का फ़ॉर्मेट';
 
   @override
-  String get settingsDateFormatDescription => 'कैलेंडर और रिलीज़ की तारीख़ों के लिए महीना-दिन, दिन-महीना या स्थानीय डिफ़ॉल्ट चुनें';
+  String get settingsDateFormatDescription =>
+      'कैलेंडर और रिलीज़ की तारीख़ों के लिए महीना-दिन, दिन-महीना या स्थानीय डिफ़ॉल्ट चुनें';
 
   @override
   String get dateFormatSystem => 'स्थानीय डिफ़ॉल्ट';
@@ -12030,31 +12636,40 @@ class AppLocalizationsHi extends AppLocalizations {
   String get dateFormatDayMonth => 'दिन / महीना (10 नवंबर)';
 
   @override
-  String get settingsShowShuffleButtonInNavigation => 'नेविगेशन बार में शफ़ल बटन दिखाएँ';
+  String get settingsShowShuffleButtonInNavigation =>
+      'नेविगेशन बार में शफ़ल बटन दिखाएँ';
 
   @override
-  String get settingsShowGenresButtonInNavigation => 'नेविगेशन बार में शैलियाँ बटन दिखाएँ';
+  String get settingsShowGenresButtonInNavigation =>
+      'नेविगेशन बार में शैलियाँ बटन दिखाएँ';
 
   @override
-  String get settingsShowFavoritesButtonInNavigation => 'नेविगेशन बार में पसंदीदा बटन दिखाएँ';
+  String get settingsShowFavoritesButtonInNavigation =>
+      'नेविगेशन बार में पसंदीदा बटन दिखाएँ';
 
   @override
-  String get settingsShowLiveTvButtonInNavigation => 'जब सर्वर में लाइव टीवी लाइब्रेरी हो, तब नेविगेशन बार में लाइव टीवी बटन दिखाएँ';
+  String get settingsShowLiveTvButtonInNavigation =>
+      'जब सर्वर में लाइव टीवी लाइब्रेरी हो, तब नेविगेशन बार में लाइव टीवी बटन दिखाएँ';
 
   @override
-  String get settingsShowLibrariesButtonInNavigation => 'नेविगेशन बार में लाइब्रेरीज़ बटन दिखाएँ';
+  String get settingsShowLibrariesButtonInNavigation =>
+      'नेविगेशन बार में लाइब्रेरीज़ बटन दिखाएँ';
 
   @override
-  String get settingsShowSeerrButtonInNavigation => 'नेविगेशन बार में Seerr बटन दिखाएँ';
+  String get settingsShowSeerrButtonInNavigation =>
+      'नेविगेशन बार में Seerr बटन दिखाएँ';
 
   @override
-  String get settingsAlwaysExpandNavbarLabels => 'ऊपरी नेविगेशन बार में टेक्स्ट लेबल हमेशा दिखाएँ';
+  String get settingsAlwaysExpandNavbarLabels =>
+      'ऊपरी नेविगेशन बार में टेक्स्ट लेबल हमेशा दिखाएँ';
 
   @override
-  String get settingsLibraryVisibilitySubtitle => 'प्रति लाइब्रेरी होम पेज दृश्यता टॉगल करें। परिवर्तनों को प्रभावी करने के लिए BooPlayer को पुनः आरंभ करें।';
+  String get settingsLibraryVisibilitySubtitle =>
+      'प्रति लाइब्रेरी होम पेज दृश्यता टॉगल करें। परिवर्तनों को प्रभावी करने के लिए BooPlayer को पुनः आरंभ करें।';
 
   @override
-  String get settingsMediaBarAndLocalPreviews => 'मीडिया बार एवं स्थानीय पूर्वावलोकन';
+  String get settingsMediaBarAndLocalPreviews =>
+      'मीडिया बार एवं स्थानीय पूर्वावलोकन';
 
   @override
   String get settingsVisualOverlays => 'दृश्य ओवरले';
@@ -12066,16 +12681,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get useNativeEmulator => 'नेटिव एमुलेशन';
 
   @override
-  String get useNativeEmulatorSubtitle => 'EmulatorJS वेब प्लेयर के बजाय नेटिव कोर से गेम चलाएँ';
+  String get useNativeEmulatorSubtitle =>
+      'EmulatorJS वेब प्लेयर के बजाय नेटिव कोर से गेम चलाएँ';
 
   @override
   String get emulatorCores => 'एमुलेटर कोर';
 
   @override
-  String get emulatorCoresSubtitle => 'गेम को नेटिव रूप से चलाने के लिए सिस्टम डाउनलोड करें';
+  String get emulatorCoresSubtitle =>
+      'गेम को नेटिव रूप से चलाने के लिए सिस्टम डाउनलोड करें';
 
   @override
-  String get emulatorCoresDescription => 'चुनें कि कौन-से सिस्टम इंस्टॉल करने हैं. कोर libretro प्रोजेक्ट द्वारा उपलब्ध कराए जाते हैं और गेम को ब्राउज़र व्यू के बजाय नेटिव रूप से चलाने देते हैं।';
+  String get emulatorCoresDescription =>
+      'चुनें कि कौन-से सिस्टम इंस्टॉल करने हैं. कोर libretro प्रोजेक्ट द्वारा उपलब्ध कराए जाते हैं और गेम को ब्राउज़र व्यू के बजाय नेटिव रूप से चलाने देते हैं।';
 
   @override
   String get emulatorCoreDownloading => 'डाउनलोड';
@@ -12084,7 +12702,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get emulatorCoreUnavailable => 'इस डिवाइस के लिए उपलब्ध नहीं';
 
   @override
-  String get emulatorCoreDownloadFailed => 'कोर डाउनलोड नहीं हो सका. अपना कनेक्शन जाँचें और फिर से कोशिश करें।';
+  String get emulatorCoreDownloadFailed =>
+      'कोर डाउनलोड नहीं हो सका. अपना कनेक्शन जाँचें और फिर से कोशिश करें।';
 
   @override
   String emulatorCoreResetSettings(String system) {
@@ -12095,7 +12714,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get emulatorCoreSettingsReset => 'सेटिंग्स डिफ़ॉल्ट पर रीसेट हो गईं।';
 
   @override
-  String get emulatorCoreResetSettingsFailed => 'सेटिंग्स रीसेट नहीं हो सकीं. अपना कनेक्शन जाँचें और फिर से कोशिश करें।';
+  String get emulatorCoreResetSettingsFailed =>
+      'सेटिंग्स रीसेट नहीं हो सकीं. अपना कनेक्शन जाँचें और फिर से कोशिश करें।';
 
   @override
   String get downloadedGames => 'डाउनलोड किए गए गेम';
@@ -12104,10 +12724,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get downloadedGamesSubtitle => 'गेम फ़ाइलों का स्पेस खाली करें';
 
   @override
-  String get downloadedGamesDescription => 'गेम चलने से पहले इस डिवाइस पर कॉपी किए जाते हैं. स्पेस खाली करने के लिए पूरे हो चुके गेम हटा दें. सेव डेटा सर्वर पर सुरक्षित रहता है और हटाया नहीं जाता।';
+  String get downloadedGamesDescription =>
+      'गेम चलने से पहले इस डिवाइस पर कॉपी किए जाते हैं. स्पेस खाली करने के लिए पूरे हो चुके गेम हटा दें. सेव डेटा सर्वर पर सुरक्षित रहता है और हटाया नहीं जाता।';
 
   @override
-  String get downloadedGamesEmpty => 'अभी तक इस डिवाइस पर कोई गेम डाउनलोड नहीं किया गया है।';
+  String get downloadedGamesEmpty =>
+      'अभी तक इस डिवाइस पर कोई गेम डाउनलोड नहीं किया गया है।';
 
   @override
   String downloadedGamesTotal(int count, String size) {
@@ -12123,7 +12745,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get removeAllDownloadedGamesConfirm => 'क्या इस डिवाइस से सभी डाउनलोड किए गए गेम हटाएँ? अगली बार चलाने पर ये फिर से डाउनलोड होंगे।';
+  String get removeAllDownloadedGamesConfirm =>
+      'क्या इस डिवाइस से सभी डाउनलोड किए गए गेम हटाएँ? अगली बार चलाने पर ये फिर से डाउनलोड होंगे।';
 
   @override
   String get settingsHigh => 'उच्च';
@@ -12141,7 +12764,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsConcurrentDownloads => 'समवर्ती डाउनलोड';
 
   @override
-  String get settingsConcurrentDownloadsDescription => 'एक बार में डाउनलोड करने के लिए आइटम की अधिकतम संख्या.';
+  String get settingsConcurrentDownloadsDescription =>
+      'एक बार में डाउनलोड करने के लिए आइटम की अधिकतम संख्या.';
 
   @override
   String get settingsAppInfo => 'अनुप्रयोग की जानकारी';
@@ -12180,25 +12804,30 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsPrivacyPolicy => 'गोपनीयता नीति';
 
   @override
-  String get settingsPrivacyPolicySubtitle => 'BooPlayer आपके डेटा को कैसे संभालता है';
+  String get settingsPrivacyPolicySubtitle =>
+      'BooPlayer आपके डेटा को कैसे संभालता है';
 
   @override
   String get settingsCheckForUpdates => 'अद्यतन के लिए जाँच';
 
   @override
-  String get settingsCheckForUpdatesSubtitle => 'नवीनतम BooPlayer रिलीज़ की जाँच करें';
+  String get settingsCheckForUpdatesSubtitle =>
+      'नवीनतम BooPlayer रिलीज़ की जाँच करें';
 
   @override
   String get settingsBoth => 'दोनों';
 
   @override
-  String get settingsShuffleContentTypeFilter => 'सामग्री प्रकार फ़िल्टर को शफ़ल करें';
+  String get settingsShuffleContentTypeFilter =>
+      'सामग्री प्रकार फ़िल्टर को शफ़ल करें';
 
   @override
-  String get settingsAudioPreferencesSubtitle => 'ऑडियो ट्रैक, प्रोसेसिंग और पासथ्रू विकल्प';
+  String get settingsAudioPreferencesSubtitle =>
+      'ऑडियो ट्रैक, प्रोसेसिंग और पासथ्रू विकल्प';
 
   @override
-  String get settingsAutomationAndQueueSubtitle => 'स्वचालित प्लेबैक और अनुक्रमण';
+  String get settingsAutomationAndQueueSubtitle =>
+      'स्वचालित प्लेबैक और अनुक्रमण';
 
   @override
   String get settingsSyncplaySubtitle => 'समूह सत्रों के लिए तुल्यकालन तर्क';
@@ -12227,7 +12856,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsSkipButtonAutoHide => 'स्किप बटन अपने आप छिपाएँ';
 
   @override
-  String get settingsSkipButtonAutoHideDescription => 'कुछ सेकंड बाद इंट्रो और आउट्रो छोड़ें बटन अपने आप छिप जाएगा।';
+  String get settingsSkipButtonAutoHideDescription =>
+      'कुछ सेकंड बाद इंट्रो और आउट्रो छोड़ें बटन अपने आप छिप जाएगा।';
 
   @override
   String get settingsPromptUser => 'शीघ्र उपयोगकर्ता';
@@ -12239,19 +12869,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsDoNothing => 'कुछ भी नहीं है';
 
   @override
-  String get settingsMaxBitrateDescription => 'स्ट्रीमिंग बिटरेट को कैप करें. इस सीमा से ऊपर की सामग्री को फिट करने के लिए ट्रांसकोड किया जाएगा।';
+  String get settingsMaxBitrateDescription =>
+      'स्ट्रीमिंग बिटरेट को कैप करें. इस सीमा से ऊपर की सामग्री को फिट करने के लिए ट्रांसकोड किया जाएगा।';
 
   @override
-  String get settingsMaxResolutionDescription => 'खिलाड़ी द्वारा अनुरोधित अधिकतम रिज़ॉल्यूशन को सीमित करें। उच्च-रिज़ॉल्यूशन सामग्री को नीचे ट्रांसकोड किया जाएगा।';
+  String get settingsMaxResolutionDescription =>
+      'खिलाड़ी द्वारा अनुरोधित अधिकतम रिज़ॉल्यूशन को सीमित करें। उच्च-रिज़ॉल्यूशन सामग्री को नीचे ट्रांसकोड किया जाएगा।';
 
   @override
-  String get settingsPlayerZoomDescription => 'स्क्रीन पर फ़िट होने के लिए वीडियो को कैसे स्केल किया जाना चाहिए।';
+  String get settingsPlayerZoomDescription =>
+      'स्क्रीन पर फ़िट होने के लिए वीडियो को कैसे स्केल किया जाना चाहिए।';
 
   @override
   String get settingsPlaybackEngineAndroidTv => 'प्लेबैक इंजन (एंड्रॉइड टीवी)';
 
   @override
-  String get settingsPlaybackEngineAndroidTvDescription => 'एंड्रॉइड टीवी उपकरणों पर डिफ़ॉल्ट प्लेबैक इंजन चुनें। परिवर्तन अगले प्लेबैक सत्र पर लागू होते हैं।';
+  String get settingsPlaybackEngineAndroidTvDescription =>
+      'एंड्रॉइड टीवी उपकरणों पर डिफ़ॉल्ट प्लेबैक इंजन चुनें। परिवर्तन अगले प्लेबैक सत्र पर लागू होते हैं।';
 
   @override
   String get settingsPlaybackEngineMedia3Recommended => 'Media3 (अनुशंसित)';
@@ -12263,13 +12897,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsRedetectDisplay => 'डिस्प्ले फिर से पहचानें';
 
   @override
-  String get settingsRedetectDisplayDescription => 'टीवी से फिर से जाँचें कि वह किन HDR फ़ॉर्मेट को सपोर्ट करता है. अगर टीवी या रिसीवर देर से चालू करने पर Dolby Vision या HDR10 टाइटल ट्रांसकोड हो रहे हों, तो इसका इस्तेमाल करें।';
+  String get settingsRedetectDisplayDescription =>
+      'टीवी से फिर से जाँचें कि वह किन HDR फ़ॉर्मेट को सपोर्ट करता है. अगर टीवी या रिसीवर देर से चालू करने पर Dolby Vision या HDR10 टाइटल ट्रांसकोड हो रहे हों, तो इसका इस्तेमाल करें।';
 
   @override
   String get settingsDisplayIsSdr => 'मेरा टीवी HDR नहीं है';
 
   @override
-  String get settingsDisplayIsSdrDescription => 'इस डिस्प्ले के लिए HDR सपोर्ट की जानकारी भेजना बंद करें. इसका इस्तेमाल तभी करें जब डिटेक्शन में बार-बार ऐसा HDR दिखे जिसे आपका टीवी असल में दिखा नहीं सकता।';
+  String get settingsDisplayIsSdrDescription =>
+      'इस डिस्प्ले के लिए HDR सपोर्ट की जानकारी भेजना बंद करें. इसका इस्तेमाल तभी करें जब डिटेक्शन में बार-बार ऐसा HDR दिखे जिसे आपका टीवी असल में दिखा नहीं सकता।';
 
   @override
   String settingsDisplayRedetected(String formats) {
@@ -12286,7 +12922,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsDolbyVisionFallback => 'Dolby Vision फ़ॉलबैक';
 
   @override
-  String get settingsDolbyVisionFallbackDescription => 'Dolby Vision डिकोडिंग के बिना उपकरणों पर Dolby Vision शीर्षकों के लिए व्यवहार।';
+  String get settingsDolbyVisionFallbackDescription =>
+      'Dolby Vision डिकोडिंग के बिना उपकरणों पर Dolby Vision शीर्षकों के लिए व्यवहार।';
 
   @override
   String get settingsAskEachTime => 'हर बार पूछें';
@@ -12295,13 +12932,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsPreferHdr10Fallback => 'HDR10 फ़ॉलबैक को प्राथमिकता दें';
 
   @override
-  String get settingsPreferServerTranscode => 'सर्वर ट्रांसकोड को प्राथमिकता दें';
+  String get settingsPreferServerTranscode =>
+      'सर्वर ट्रांसकोड को प्राथमिकता दें';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlay => 'Dolby Vision प्रोफ़ाइल 7 डायरेक्ट प्ले';
+  String get settingsDolbyVisionProfile7DirectPlay =>
+      'Dolby Vision प्रोफ़ाइल 7 डायरेक्ट प्ले';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlayDescription => 'नियंत्रित करता है कि क्या Dolby Vision प्रोफ़ाइल 7 एन्हांसमेंट-लेयर स्ट्रीम को निर्देशित करना चाहिए।';
+  String get settingsDolbyVisionProfile7DirectPlayDescription =>
+      'नियंत्रित करता है कि क्या Dolby Vision प्रोफ़ाइल 7 एन्हांसमेंट-लेयर स्ट्रीम को निर्देशित करना चाहिए।';
 
   @override
   String get settingsAutoAftkrtEnabled => 'ऑटो';
@@ -12313,13 +12953,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsDisabledPreferTranscode => 'बंद';
 
   @override
-  String get settingsResumeRewindDescription => 'प्लेबैक फिर से शुरू करते समय (कंटिन्यू वॉचिंग या मीडिया आइटम पेज से), कितने सेकंड रीवाइंड किया जाना चाहिए?';
+  String get settingsResumeRewindDescription =>
+      'प्लेबैक फिर से शुरू करते समय (कंटिन्यू वॉचिंग या मीडिया आइटम पेज से), कितने सेकंड रीवाइंड किया जाना चाहिए?';
 
   @override
-  String get settingsUnpauseRewindDescription => 'पॉज़ बटन दबाने के बाद प्लेबैक फिर से शुरू करते समय, कितने सेकंड तक रिवाइंड किया जाना चाहिए?';
+  String get settingsUnpauseRewindDescription =>
+      'पॉज़ बटन दबाने के बाद प्लेबैक फिर से शुरू करते समय, कितने सेकंड तक रिवाइंड किया जाना चाहिए?';
 
   @override
-  String get settingsSkipBackLengthDescription => 'रिवाइंड बटन दबाने के बाद कितने सेकंड पीछे कूदना है।';
+  String get settingsSkipBackLengthDescription =>
+      'रिवाइंड बटन दबाने के बाद कितने सेकंड पीछे कूदना है।';
 
   @override
   String get settingsOneSecond => '1 सेकंड';
@@ -12334,37 +12977,44 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsSixtySeconds => '60 सेकंड';
 
   @override
-  String get settingsSkipForwardLengthDescription => 'फ़ास्ट फ़ॉरवर्ड बटन दबाने के बाद कितने सेकंड आगे कूदना है।';
+  String get settingsSkipForwardLengthDescription =>
+      'फ़ास्ट फ़ॉरवर्ड बटन दबाने के बाद कितने सेकंड आगे कूदना है।';
 
   @override
   String get settingsHideControlsAfter => 'कंट्रोल छुपाने का समय';
 
   @override
-  String get settingsHideControlsAfterDescription => 'आख़िरी बार बटन दबाने, टैप करने या माउस हिलाने के बाद प्लेयर कंट्रोल स्क्रीन पर कितनी देर दिखेंगे।';
+  String get settingsHideControlsAfterDescription =>
+      'आख़िरी बार बटन दबाने, टैप करने या माउस हिलाने के बाद प्लेयर कंट्रोल स्क्रीन पर कितनी देर दिखेंगे।';
 
   @override
   String get settingsHdrControlsDimming => 'HDR में कंट्रोल डिम करें';
 
   @override
-  String get settingsHdrControlsDimmingDescription => 'HDR वीडियो के पास सफ़ेद रंग ज़्यादा तेज़ दिखता है, इसलिए प्लेबैक के दौरान प्लेयर कंट्रोल इतने डिम हो जाते हैं।';
+  String get settingsHdrControlsDimmingDescription =>
+      'HDR वीडियो के पास सफ़ेद रंग ज़्यादा तेज़ दिखता है, इसलिए प्लेबैक के दौरान प्लेयर कंट्रोल इतने डिम हो जाते हैं।';
 
   @override
-  String get settingsBitstreamAc3ToExternalDecoder => 'बाहरी डिकोडर के लिए बिटस्ट्रीम AC3';
+  String get settingsBitstreamAc3ToExternalDecoder =>
+      'बाहरी डिकोडर के लिए बिटस्ट्रीम AC3';
 
   @override
   String get settingsCinemaMode => 'सिनेमा मोड';
 
   @override
-  String get settingsCinemaModeSubtitle => 'मुख्य फीचर से पहले ट्रेलर/प्रीरोल चलाएं';
+  String get settingsCinemaModeSubtitle =>
+      'मुख्य फीचर से पहले ट्रेलर/प्रीरोल चलाएं';
 
   @override
   String get settingsCinemaModeEpisodes => 'एपिसोड के लिए सिनेमा मोड';
 
   @override
-  String get settingsCinemaModeEpisodesSubtitle => 'टीवी एपिसोड से पहले प्री-रोल भी चलाएँ';
+  String get settingsCinemaModeEpisodesSubtitle =>
+      'टीवी एपिसोड से पहले प्री-रोल भी चलाएँ';
 
   @override
-  String get settingsNextUpDisplayDescription => 'विस्तारित एपिसोड कलाकृति और विवरण के साथ एक पूरा कार्ड दिखाता है। मिनिमल एक कॉम्पैक्ट काउंटडाउन ओवरले दिखाता है। अक्षम प्रॉम्प्ट को पूरी तरह छुपा देता है.';
+  String get settingsNextUpDisplayDescription =>
+      'विस्तारित एपिसोड कलाकृति और विवरण के साथ एक पूरा कार्ड दिखाता है। मिनिमल एक कॉम्पैक्ट काउंटडाउन ओवरले दिखाता है। अक्षम प्रॉम्प्ट को पूरी तरह छुपा देता है.';
 
   @override
   String get settingsShort => 'छोटा';
@@ -12387,49 +13037,57 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsLiveTvDirect => 'लाइव टीवी डायरेक्ट';
 
   @override
-  String get settingsLiveTvDirectSubtitle => 'लाइव टीवी के लिए सीधा प्ले सक्षम करें';
+  String get settingsLiveTvDirectSubtitle =>
+      'लाइव टीवी के लिए सीधा प्ले सक्षम करें';
 
   @override
   String get settingsOpenGroups => 'समूह खोलें';
 
   @override
-  String get settingsOpenGroupsSubtitle => 'SyncPlay समूह बनाएं, शामिल हों या प्रबंधित करें';
+  String get settingsOpenGroupsSubtitle =>
+      'SyncPlay समूह बनाएं, शामिल हों या प्रबंधित करें';
 
   @override
   String get settingsSyncplayEnabled => 'SyncPlay सक्षम';
 
   @override
-  String get settingsSyncplayEnabledSubtitle => 'समूह देखने की सुविधाएँ सक्षम करें';
+  String get settingsSyncplayEnabledSubtitle =>
+      'समूह देखने की सुविधाएँ सक्षम करें';
 
   @override
   String get settingsSyncplayButton => 'SyncPlay बटन';
 
   @override
-  String get settingsSyncplayButtonSubtitle => 'नेविगेशन बार पर SyncPlay बटन दिखाएँ';
+  String get settingsSyncplayButtonSubtitle =>
+      'नेविगेशन बार पर SyncPlay बटन दिखाएँ';
 
   @override
   String get settingsSyncplayAdvancedCorrection => 'उन्नत सुधार';
 
   @override
-  String get settingsSyncplayAdvancedCorrectionSubtitle => 'सुक्ष्म सिंक तर्क सक्षम करें';
+  String get settingsSyncplayAdvancedCorrectionSubtitle =>
+      'सुक्ष्म सिंक तर्क सक्षम करें';
 
   @override
   String get settingsSyncplaySyncCorrection => 'समन्वयन सुधार';
 
   @override
-  String get settingsSyncplaySyncCorrectionSubtitle => 'सिंक में बने रहने के लिए प्लेबैक को स्वचालित रूप से समायोजित करें';
+  String get settingsSyncplaySyncCorrectionSubtitle =>
+      'सिंक में बने रहने के लिए प्लेबैक को स्वचालित रूप से समायोजित करें';
 
   @override
   String get settingsSyncplaySpeedToSync => 'सिंक करने की गति';
 
   @override
-  String get settingsSyncplaySpeedToSyncSubtitle => 'सिंक करने के लिए प्लेबैक गति समायोजन का उपयोग करें';
+  String get settingsSyncplaySpeedToSyncSubtitle =>
+      'सिंक करने के लिए प्लेबैक गति समायोजन का उपयोग करें';
 
   @override
   String get settingsSyncplaySkipToSync => 'सिंक करने के लिए आगे बढ़ें';
 
   @override
-  String get settingsSyncplaySkipToSyncSubtitle => 'सिंक करने के लिए खोज का उपयोग करें';
+  String get settingsSyncplaySkipToSyncSubtitle =>
+      'सिंक करने के लिए खोज का उपयोग करें';
 
   @override
   String get settingsSyncplayMinimumSpeedDelay => 'न्यूनतम गति विलंब';
@@ -12474,73 +13132,90 @@ class AppLocalizationsHi extends AppLocalizations {
   String get autoplayNextEpisode => 'अगला एपिसोड अपने आप चलाएँ';
 
   @override
-  String get autoplayNextEpisodeSubtitle => 'उपलब्ध होने पर अगला एपिसोड अपने आप चलाएँ।';
+  String get autoplayNextEpisodeSubtitle =>
+      'उपलब्ध होने पर अगला एपिसोड अपने आप चलाएँ।';
 
   @override
   String get skipSilenceTitle => 'ख़ामोशी स्किप करें';
 
   @override
-  String get skipSilenceSubtitle => 'स्ट्रीम में समर्थित होने पर ऑडियो के ख़ामोश हिस्से अपने आप स्किप करें।';
+  String get skipSilenceSubtitle =>
+      'स्ट्रीम में समर्थित होने पर ऑडियो के ख़ामोश हिस्से अपने आप स्किप करें।';
 
   @override
-  String get allowExternalAudioEffectsTitle => 'बाहरी ऑडियो इफ़ेक्ट की अनुमति दें';
+  String get allowExternalAudioEffectsTitle =>
+      'बाहरी ऑडियो इफ़ेक्ट की अनुमति दें';
 
   @override
-  String get allowExternalAudioEffectsSubtitle => 'इक्वलाइज़र और इफ़ेक्ट ऐप्स (जैसे Wavelet) को Media3 प्लेबैक सेशन से जुड़ने दें।';
+  String get allowExternalAudioEffectsSubtitle =>
+      'इक्वलाइज़र और इफ़ेक्ट ऐप्स (जैसे Wavelet) को Media3 प्लेबैक सेशन से जुड़ने दें।';
 
   @override
   String get disableTunnelingTitle => 'टनलिंग बंद करें';
 
   @override
-  String get disableTunnelingSubtitle => 'बिना टनलिंग वाला प्लेबैक ज़बरदस्ती करें। उन डिवाइस पर उपयोगी है जहाँ टनलिंग से ऑडियो/वीडियो में रुकावट आती है।';
+  String get disableTunnelingSubtitle =>
+      'बिना टनलिंग वाला प्लेबैक ज़बरदस्ती करें। उन डिवाइस पर उपयोगी है जहाँ टनलिंग से ऑडियो/वीडियो में रुकावट आती है।';
 
   @override
   String get enableTunnelingTitle => 'टनलिंग चालू करें';
 
   @override
-  String get enableTunnelingSubtitle => 'उन्नत। ऑडियो और वीडियो को एक जुड़े हुए हार्डवेयर पथ से भेजता है। डिफ़ॉल्ट रूप से बंद है क्योंकि कुछ डिवाइस पर इससे ऑडियो/वीडियो कट जाता है।';
+  String get enableTunnelingSubtitle =>
+      'उन्नत। ऑडियो और वीडियो को एक जुड़े हुए हार्डवेयर पथ से भेजता है। डिफ़ॉल्ट रूप से बंद है क्योंकि कुछ डिवाइस पर इससे ऑडियो/वीडियो कट जाता है।';
 
   @override
-  String get mapDolbyVisionP7Title => 'Dolby Vision प्रोफ़ाइल 7 को HEVC पर मैप करें';
+  String get mapDolbyVisionP7Title =>
+      'Dolby Vision प्रोफ़ाइल 7 को HEVC पर मैप करें';
 
   @override
-  String get mapDolbyVisionP7Subtitle => 'गैर-DV डिवाइस पर Dolby Vision प्रोफ़ाइल 7 स्ट्रीम को HDR10-संगत HEVC के रूप में चलाएँ।';
+  String get mapDolbyVisionP7Subtitle =>
+      'गैर-DV डिवाइस पर Dolby Vision प्रोफ़ाइल 7 स्ट्रीम को HDR10-संगत HEVC के रूप में चलाएँ।';
 
   @override
-  String get stripDolbyVisionHdr10PlusTitle => 'HDR10+ के साथ Dolby Vision को HDR10+ के रूप में चलाएँ';
+  String get stripDolbyVisionHdr10PlusTitle =>
+      'HDR10+ के साथ Dolby Vision को HDR10+ के रूप में चलाएँ';
 
   @override
-  String get stripDolbyVisionHdr10PlusSubtitle => 'जिन वीडियो में HDR10+ भी है, उनसे Dolby Vision लेयर हटा दें. अगर ऐसे वीडियो में आवाज़ आती है लेकिन स्क्रीन काली रहती है, तो इसे चालू करें।';
+  String get stripDolbyVisionHdr10PlusSubtitle =>
+      'जिन वीडियो में HDR10+ भी है, उनसे Dolby Vision लेयर हटा दें. अगर ऐसे वीडियो में आवाज़ आती है लेकिन स्क्रीन काली रहती है, तो इसे चालू करें।';
 
   @override
-  String get subtitlesUseEmbeddedStyles => 'एम्बेडेड सबटाइटल स्टाइल इस्तेमाल करें';
+  String get subtitlesUseEmbeddedStyles =>
+      'एम्बेडेड सबटाइटल स्टाइल इस्तेमाल करें';
 
   @override
-  String get subtitlesUseEmbeddedStylesSubtitle => 'सबटाइटल ट्रैक में एम्बेड किए गए रंग, फ़ॉन्ट और पोज़िशनिंग लागू करें। इसके बजाय अपनी कैप्शन स्टाइल प्राथमिकताएँ इस्तेमाल करने के लिए इसे बंद करें।';
+  String get subtitlesUseEmbeddedStylesSubtitle =>
+      'सबटाइटल ट्रैक में एम्बेड किए गए रंग, फ़ॉन्ट और पोज़िशनिंग लागू करें। इसके बजाय अपनी कैप्शन स्टाइल प्राथमिकताएँ इस्तेमाल करने के लिए इसे बंद करें।';
 
   @override
-  String get subtitlesUseEmbeddedFontSizes => 'एम्बेडेड सबटाइटल फ़ॉन्ट आकार इस्तेमाल करें';
+  String get subtitlesUseEmbeddedFontSizes =>
+      'एम्बेडेड सबटाइटल फ़ॉन्ट आकार इस्तेमाल करें';
 
   @override
-  String get subtitlesUseEmbeddedFontSizesSubtitle => 'सबटाइटल ट्रैक में एम्बेड किए गए फ़ॉन्ट-आकार संकेत लागू करें। अपनी स्टाइल प्राथमिकताओं का सबटाइटल आकार इस्तेमाल करने के लिए इसे बंद करें।';
+  String get subtitlesUseEmbeddedFontSizesSubtitle =>
+      'सबटाइटल ट्रैक में एम्बेड किए गए फ़ॉन्ट-आकार संकेत लागू करें। अपनी स्टाइल प्राथमिकताओं का सबटाइटल आकार इस्तेमाल करने के लिए इसे बंद करें।';
 
   @override
   String get showMediaDetailsOnLibraryPage => 'मीडिया विवरण दिखाएँ';
 
   @override
-  String get showMediaDetailsOnLibraryPageDescription => 'लाइब्रेरी पेजों के शीर्ष पर चुने गए आइटम का विवरण दिखाएँ।';
+  String get showMediaDetailsOnLibraryPageDescription =>
+      'लाइब्रेरी पेजों के शीर्ष पर चुने गए आइटम का विवरण दिखाएँ।';
 
   @override
   String get libraryCardTitles => 'पोस्टर के नीचे शीर्षक';
 
   @override
-  String get libraryCardTitlesDescription => 'लाइब्रेरी ग्रिड में हर आइटम के आर्टवर्क के नीचे उसका शीर्षक और विवरण दिखाएँ।';
+  String get libraryCardTitlesDescription =>
+      'लाइब्रेरी ग्रिड में हर आइटम के आर्टवर्क के नीचे उसका शीर्षक और विवरण दिखाएँ।';
 
   @override
   String get useDetailedSubHeadings => 'विस्तृत उप-शीर्षक इस्तेमाल करें';
 
   @override
-  String get useDetailedSubHeadingsDescription => 'लाइब्रेरी पेजों पर विस्तृत या न्यूनतम सब-रो दिखाएँ।';
+  String get useDetailedSubHeadingsDescription =>
+      'लाइब्रेरी पेजों पर विस्तृत या न्यूनतम सब-रो दिखाएँ।';
 
   @override
   String get savedThemesDeleteDialogTitle => 'सहेजी गई थीम हटाएँ?';
@@ -12557,13 +13232,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get themeStoreSubtitle => 'कम्युनिटी थीम ब्राउज़ करें और सहेजें';
 
   @override
-  String get themeStoreDescription => 'थीम को अपनी दूसरी सहेजी गई थीम की तरह इस्तेमाल करने के लिए उसे सहेजें।';
+  String get themeStoreDescription =>
+      'थीम को अपनी दूसरी सहेजी गई थीम की तरह इस्तेमाल करने के लिए उसे सहेजें।';
 
   @override
   String get themeStoreEmpty => 'अभी कोई थीम उपलब्ध नहीं है।';
 
   @override
-  String get themeStoreLoadFailed => 'थीम स्टोर लोड नहीं हो सका। अपना कनेक्शन जाँचें और फिर कोशिश करें।';
+  String get themeStoreLoadFailed =>
+      'थीम स्टोर लोड नहीं हो सका। अपना कनेक्शन जाँचें और फिर कोशिश करें।';
 
   @override
   String get themeStoreSave => 'सहेजें';
@@ -12578,7 +13255,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get themeStoreInvalidMessage => 'यह थीम लोड नहीं हो सकी।';
 
   @override
-  String get themeStoreNetworkErrorMessage => 'यह थीम डाउनलोड नहीं हो सकी. अपना कनेक्शन जांचें और फिर से कोशिश करें।';
+  String get themeStoreNetworkErrorMessage =>
+      'यह थीम डाउनलोड नहीं हो सकी. अपना कनेक्शन जांचें और फिर से कोशिश करें।';
 
   @override
   String themeStoreSavedMessage(String themeName) {
@@ -12602,7 +13280,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get savedThemesEmpty => 'इस सर्वर के लिए कोई सहेजी गई थीम नहीं मिली।';
 
   @override
-  String get savedThemesListDescription => 'आपके सर्वर की थीम और थीम स्टोर से सहेजी गई थीम. यहाँ केवल थीम स्टोर की थीम ही हटाई जा सकती हैं।';
+  String get savedThemesListDescription =>
+      'आपके सर्वर की थीम और थीम स्टोर से सहेजी गई थीम. यहाँ केवल थीम स्टोर की थीम ही हटाई जा सकती हैं।';
 
   @override
   String savedThemesCurrentThemeId(String themeId) {
@@ -12613,7 +13292,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get savedThemesDeleteTooltip => 'सहेजी गई थीम हटाएँ';
 
   @override
-  String get savedThemesManageSubtitle => 'इस डिवाइस पर डाउनलोड की गई प्लगइन थीम प्रबंधित करें';
+  String get savedThemesManageSubtitle =>
+      'इस डिवाइस पर डाउनलोड की गई प्लगइन थीम प्रबंधित करें';
 
   @override
   String get themePreview => 'प्रीव्यू';
@@ -12690,22 +13370,27 @@ class AppLocalizationsHi extends AppLocalizations {
   String get rowsType => 'Rows Type';
 
   @override
-  String get rowsTypeDescription => 'क्लासिक में हर पंक्ति का इमेज टाइप और इन्फ़ो ओवरले बना रहता है। मॉडर्न पोर्ट्रेट-से-बैकड्रॉप पंक्तियों का उपयोग करता है।';
+  String get rowsTypeDescription =>
+      'क्लासिक में हर पंक्ति का इमेज टाइप और इन्फ़ो ओवरले बना रहता है। मॉडर्न पोर्ट्रेट-से-बैकड्रॉप पंक्तियों का उपयोग करता है।';
 
   @override
-  String get modernCardsOnMyMediaRow => '\'मेरा मीडिया\' पंक्ति पर आधुनिक कार्ड';
+  String get modernCardsOnMyMediaRow =>
+      '\'मेरा मीडिया\' पंक्ति पर आधुनिक कार्ड';
 
   @override
-  String get modernCardsOnMyMediaRowDescription => 'कस्टमाइज़ करने योग्य पोस्टर दिखाएँ जो फ़ोकस होने पर बड़े हो जाते हैं. हमेशा लैंडस्केप थंबनेल दिखाने के लिए इसे बंद करें।';
+  String get modernCardsOnMyMediaRowDescription =>
+      'कस्टमाइज़ करने योग्य पोस्टर दिखाएँ जो फ़ोकस होने पर बड़े हो जाते हैं. हमेशा लैंडस्केप थंबनेल दिखाने के लिए इसे बंद करें।';
 
   @override
   String get homeRowsAllRows => 'सभी पंक्तियाँ';
 
   @override
-  String get homeRowsAllRowsTypeDescription => 'सभी पंक्तियों के अनुसार सेट पंक्तियाँ इसका उपयोग करती हैं';
+  String get homeRowsAllRowsTypeDescription =>
+      'सभी पंक्तियों के अनुसार सेट पंक्तियाँ इसका उपयोग करती हैं';
 
   @override
-  String get homeRowsAllRowsImageTypeDescription => 'सभी पंक्तियों के अनुसार सेट पंक्तियों के लिए कार्ड इमेज';
+  String get homeRowsAllRowsImageTypeDescription =>
+      'सभी पंक्तियों के अनुसार सेट पंक्तियों के लिए कार्ड इमेज';
 
   @override
   String get homeRowTypeCarouselDescription => 'पंक्ति के नीचे विवरण पैनल';
@@ -12714,10 +13399,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get homeRowTypeModernDescription => 'कार्ड के नीचे संक्षिप्त जानकारी';
 
   @override
-  String get homeRowTypeClassicDescription => 'इमेज का प्रकार चुनें, विवरण होम के ऊपर दिखता है';
+  String get homeRowTypeClassicDescription =>
+      'इमेज का प्रकार चुनें, विवरण होम के ऊपर दिखता है';
 
   @override
-  String get homeRowTypeClassicPlainDescription => 'कार्ड अपना आकार बनाए रखते हैं, कोई विवरण नहीं';
+  String get homeRowTypeClassicPlainDescription =>
+      'कार्ड अपना आकार बनाए रखते हैं, कोई विवरण नहीं';
 
   @override
   String get homeRowFollowAllRows => 'सभी पंक्तियों के अनुसार';
@@ -12739,13 +13426,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get homeRowDetailsOff => 'विवरण बंद';
 
   @override
-  String get homeRowDetailsCarouselDescription => 'पंक्ति के नीचे के पैनल में फ़ोकस किए गए आइटम का विवरण दिखाएँ';
+  String get homeRowDetailsCarouselDescription =>
+      'पंक्ति के नीचे के पैनल में फ़ोकस किए गए आइटम का विवरण दिखाएँ';
 
   @override
-  String get homeRowDetailsModernDescription => 'कार्ड के नीचे फ़ोकस किए गए आइटम की रेटिंग और सारांश दिखाएँ';
+  String get homeRowDetailsModernDescription =>
+      'कार्ड के नीचे फ़ोकस किए गए आइटम की रेटिंग और सारांश दिखाएँ';
 
   @override
-  String get homeRowDetailsClassicDescription => 'होम के ऊपर फ़ोकस किए गए आइटम का विवरण दिखाएँ';
+  String get homeRowDetailsClassicDescription =>
+      'होम के ऊपर फ़ोकस किए गए आइटम का विवरण दिखाएँ';
 
   @override
   String get homeRowImageTypeDescription => 'इस पंक्ति के लिए कार्ड इमेज';
@@ -12757,13 +13447,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get homeRowShowOnHome => 'होम पर दिखाएँ';
 
   @override
-  String get homeRowMusicNote => 'संगीत पंक्तियों में कवर चौकोर रहते हैं और विवरण नहीं दिखता, इसलिए यहाँ कैरोसेल, इमेज प्रकार और विवरण के विकल्प उपलब्ध नहीं हैं।';
+  String get homeRowMusicNote =>
+      'संगीत पंक्तियों में कवर चौकोर रहते हैं और विवरण नहीं दिखता, इसलिए यहाँ कैरोसेल, इमेज प्रकार और विवरण के विकल्प उपलब्ध नहीं हैं।';
 
   @override
-  String get homeRowMyMediaNote => 'मेरा मीडिया अपनी लाइब्रेरी टाइल बनाए रखता है और विवरण नहीं दिखाता, इसलिए यहाँ कैरोसेल, इमेज प्रकार और विवरण के विकल्प उपलब्ध नहीं हैं।';
+  String get homeRowMyMediaNote =>
+      'मेरा मीडिया अपनी लाइब्रेरी टाइल बनाए रखता है और विवरण नहीं दिखाता, इसलिए यहाँ कैरोसेल, इमेज प्रकार और विवरण के विकल्प उपलब्ध नहीं हैं।';
 
   @override
-  String get homeRowMergedNextUpNote => 'देखना जारी रखें में मर्ज किया गया है, जो इस पंक्ति का लुक तय करता है।';
+  String get homeRowMergedNextUpNote =>
+      'देखना जारी रखें में मर्ज किया गया है, जो इस पंक्ति का लुक तय करता है।';
 
   @override
   String get sortOrder => 'क्रम';
@@ -12778,64 +13471,76 @@ class AppLocalizationsHi extends AppLocalizations {
   String get displayFavoritesRows => 'पसंदीदा पंक्तियाँ दिखाएँ';
 
   @override
-  String get displayFavoritesRowsSubtitle => 'होम सेक्शन में पसंदीदा फ़िल्में, सीरीज़ और अन्य पसंदीदा पंक्तियाँ दिखाएँ।';
+  String get displayFavoritesRowsSubtitle =>
+      'होम सेक्शन में पसंदीदा फ़िल्में, सीरीज़ और अन्य पसंदीदा पंक्तियाँ दिखाएँ।';
 
   @override
   String get favoritesRowSorting => 'पसंदीदा पंक्ति क्रम';
 
   @override
-  String get favoritesRowSortingDescription => 'पसंदीदा पंक्तियों को जोड़ने की तारीख़, रिलीज़ तारीख़, वर्णक्रम और अन्य आधार पर क्रमबद्ध करें।';
+  String get favoritesRowSortingDescription =>
+      'पसंदीदा पंक्तियों को जोड़ने की तारीख़, रिलीज़ तारीख़, वर्णक्रम और अन्य आधार पर क्रमबद्ध करें।';
 
   @override
-  String get favoritesRowSortOrderDescription => 'पसंदीदा पंक्तियों को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
+  String get favoritesRowSortOrderDescription =>
+      'पसंदीदा पंक्तियों को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
 
   @override
   String get displayCollectionsRows => 'कलेक्शन पंक्तियाँ दिखाएँ';
 
   @override
-  String get displayCollectionsRowsSubtitle => 'होम सेक्शन में कलेक्शन पंक्तियाँ दिखाएँ।';
+  String get displayCollectionsRowsSubtitle =>
+      'होम सेक्शन में कलेक्शन पंक्तियाँ दिखाएँ।';
 
   @override
   String get collectionsRowSorting => 'कलेक्शन पंक्ति क्रम';
 
   @override
-  String get collectionsRowSortingDescription => 'कलेक्शन पंक्तियों को जोड़ने की तारीख़, रिलीज़ तारीख़, वर्णक्रम और अन्य आधार पर क्रमबद्ध करें।';
+  String get collectionsRowSortingDescription =>
+      'कलेक्शन पंक्तियों को जोड़ने की तारीख़, रिलीज़ तारीख़, वर्णक्रम और अन्य आधार पर क्रमबद्ध करें।';
 
   @override
-  String get collectionsRowSortOrderDescription => 'कलेक्शन पंक्तियों को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
+  String get collectionsRowSortOrderDescription =>
+      'कलेक्शन पंक्तियों को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
 
   @override
   String get collectionsRowShowEpisodes => 'अलग-अलग एपिसोड दिखाएँ';
 
   @override
-  String get collectionsRowShowEpisodesSubtitle => 'हर एपिसोड को अलग-अलग दिखाने के लिए टीवी शो का विस्तार करें।';
+  String get collectionsRowShowEpisodesSubtitle =>
+      'हर एपिसोड को अलग-अलग दिखाने के लिए टीवी शो का विस्तार करें।';
 
   @override
   String get displayGenresRows => 'शैली पंक्तियाँ दिखाएँ';
 
   @override
-  String get displayGenresRowsSubtitle => 'होम सेक्शन में शैली पंक्तियाँ दिखाएँ।';
+  String get displayGenresRowsSubtitle =>
+      'होम सेक्शन में शैली पंक्तियाँ दिखाएँ।';
 
   @override
   String get genresRowSorting => 'शैली पंक्ति क्रम';
 
   @override
-  String get genresRowSortingDescription => 'शैली पंक्तियों को जोड़ने की तारीख़, रिलीज़ तारीख़, वर्णक्रम और अन्य आधार पर क्रमबद्ध करें।';
+  String get genresRowSortingDescription =>
+      'शैली पंक्तियों को जोड़ने की तारीख़, रिलीज़ तारीख़, वर्णक्रम और अन्य आधार पर क्रमबद्ध करें।';
 
   @override
-  String get genresRowSortOrderDescription => 'शैली पंक्तियों को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
+  String get genresRowSortOrderDescription =>
+      'शैली पंक्तियों को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
 
   @override
   String get genresRowItems => 'शैली पंक्ति आइटम';
 
   @override
-  String get genresRowItemsDescription => 'शैली पंक्तियों में फ़िल्में, सीरीज़ या दोनों दिखाएँ।';
+  String get genresRowItemsDescription =>
+      'शैली पंक्तियों में फ़िल्में, सीरीज़ या दोनों दिखाएँ।';
 
   @override
   String get displayStudiosRows => 'स्टूडियो पंक्ति दिखाएँ';
 
   @override
-  String get displayStudiosRowsSubtitle => 'होम सेक्शन में \'स्टूडियो\' पंक्ति दिखाएँ।';
+  String get displayStudiosRowsSubtitle =>
+      'होम सेक्शन में \'स्टूडियो\' पंक्ति दिखाएँ।';
 
   @override
   String get sinceYouWatched => 'क्योंकि आपने देखा';
@@ -12854,16 +13559,19 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get displaySinceYouWatchedRows => '\'क्योंकि आपने देखा\' पंक्तियाँ दिखाएँ';
+  String get displaySinceYouWatchedRows =>
+      '\'क्योंकि आपने देखा\' पंक्तियाँ दिखाएँ';
 
   @override
-  String get displaySinceYouWatchedRowsSubtitle => 'होम सेक्शन में \'क्योंकि आपने देखा\' पंक्तियाँ दिखाएँ और कस्टमाइज़ करें।';
+  String get displaySinceYouWatchedRowsSubtitle =>
+      'होम सेक्शन में \'क्योंकि आपने देखा\' पंक्तियाँ दिखाएँ और कस्टमाइज़ करें।';
 
   @override
   String get sinceYouWatchedSource => 'सुझाव स्रोत';
 
   @override
-  String get sinceYouWatchedSourceDescription => 'सुझाव का स्रोत चुनें (BooPlayer सुझाव का कस्टम लोकल एल्गोरिथ्म, आपके मीडिया सर्वर से सर्वर सुझाव, या TMDb के समानता मेट्रिक्स. ध्यान दें: ऑनलाइन सुझावों के लिए Seerr इंटीग्रेशन ज़रूरी है)।';
+  String get sinceYouWatchedSourceDescription =>
+      'सुझाव का स्रोत चुनें (BooPlayer सुझाव का कस्टम लोकल एल्गोरिथ्म, आपके मीडिया सर्वर से सर्वर सुझाव, या TMDb के समानता मेट्रिक्स. ध्यान दें: ऑनलाइन सुझावों के लिए Seerr इंटीग्रेशन ज़रूरी है)।';
 
   @override
   String get sinceYouWatchedSourceLocal => 'BooPlayer Recommends';
@@ -12878,13 +13586,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get sinceYouWatchedSourceType => 'स्रोत प्रकार';
 
   @override
-  String get sinceYouWatchedSourceTypeDescription => 'सुझाए जाने वाले आइटम का प्रकार चुनें';
+  String get sinceYouWatchedSourceTypeDescription =>
+      'सुझाए जाने वाले आइटम का प्रकार चुनें';
 
   @override
   String get sinceYouWatchedSourceItem => 'स्रोत आइटम';
 
   @override
-  String get sinceYouWatchedSourceItemDescription => 'चुनें कि सुझाव किस स्रोत आइटम पर आधारित हों';
+  String get sinceYouWatchedSourceItemDescription =>
+      'चुनें कि सुझाव किस स्रोत आइटम पर आधारित हों';
 
   @override
   String get sinceYouWatchedRecentlyWatched => 'हाल ही में देखा गया';
@@ -12893,19 +13603,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get sinceYouWatchedNumRows => 'जोड़ी जाने वाली पंक्तियों की संख्या';
 
   @override
-  String get sinceYouWatchedNumRowsDescription => 'दिखाने के लिए \'क्योंकि आपने देखा\' पंक्तियों की संख्या चुनें (1-5)';
+  String get sinceYouWatchedNumRowsDescription =>
+      'दिखाने के लिए \'क्योंकि आपने देखा\' पंक्तियों की संख्या चुनें (1-5)';
 
   @override
   String get sinceYouWatchedIncludeWatched => 'पहले देखे गए आइटम शामिल करें';
 
   @override
-  String get sinceYouWatchedIncludeWatchedSubtitle => 'सुझावों में देखे गए आइटम शामिल करें';
+  String get sinceYouWatchedIncludeWatchedSubtitle =>
+      'सुझावों में देखे गए आइटम शामिल करें';
 
   @override
   String get studiosRowSorting => 'स्टूडियो पंक्ति क्रम';
 
   @override
-  String get studiosRowSortingDescription => 'नाम, हाल ही में जोड़े गए और अन्य विकल्पों के अनुसार स्टूडियो पंक्ति।';
+  String get studiosRowSortingDescription =>
+      'नाम, हाल ही में जोड़े गए और अन्य विकल्पों के अनुसार स्टूडियो पंक्ति।';
 
   @override
   String get studiosRowSortOrderDescription => 'बढ़ता या घटता क्रम चुनें।';
@@ -12914,7 +13627,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get selectStudiosToInclude => 'शामिल करने के लिए स्टूडियो चुनें';
 
   @override
-  String get selectStudiosToIncludeDescription => 'चुनें कि होम पंक्ति में कौन-से स्टूडियो शामिल किए जाएँ।';
+  String get selectStudiosToIncludeDescription =>
+      'चुनें कि होम पंक्ति में कौन-से स्टूडियो शामिल किए जाएँ।';
 
   @override
   String get selectAllStudios => 'सबका चयन करें';
@@ -12944,37 +13658,44 @@ class AppLocalizationsHi extends AppLocalizations {
   String get displayPlaylistsRows => 'प्लेलिस्ट पंक्तियाँ दिखाएँ';
 
   @override
-  String get displayPlaylistsRowsSubtitle => 'होम सेक्शन में प्लेलिस्ट पंक्तियाँ दिखाएँ।';
+  String get displayPlaylistsRowsSubtitle =>
+      'होम सेक्शन में प्लेलिस्ट पंक्तियाँ दिखाएँ।';
 
   @override
   String get playlistsRowSorting => 'प्लेलिस्ट पंक्ति क्रम';
 
   @override
-  String get playlistsRowSortingDescription => 'प्लेलिस्ट पंक्तियों को जोड़ने की तारीख़, रिलीज़ तारीख़, वर्णक्रम और अन्य आधार पर क्रमबद्ध करें।';
+  String get playlistsRowSortingDescription =>
+      'प्लेलिस्ट पंक्तियों को जोड़ने की तारीख़, रिलीज़ तारीख़, वर्णक्रम और अन्य आधार पर क्रमबद्ध करें।';
 
   @override
-  String get playlistsRowSortOrderDescription => 'प्लेलिस्ट पंक्तियों को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
+  String get playlistsRowSortOrderDescription =>
+      'प्लेलिस्ट पंक्तियों को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
 
   @override
   String get playlistsRowShowEpisodes => 'अलग-अलग एपिसोड दिखाएँ';
 
   @override
-  String get playlistsRowShowEpisodesSubtitle => 'हर एपिसोड को अलग-अलग दिखाने के लिए टीवी शो का विस्तार करें।';
+  String get playlistsRowShowEpisodesSubtitle =>
+      'हर एपिसोड को अलग-अलग दिखाने के लिए टीवी शो का विस्तार करें।';
 
   @override
   String get displayAudioRows => 'ऑडियो पंक्तियाँ दिखाएँ';
 
   @override
-  String get displayAudioRowsSubtitle => 'होम सेक्शन में ऑडियो पंक्तियाँ दिखाएँ।';
+  String get displayAudioRowsSubtitle =>
+      'होम सेक्शन में ऑडियो पंक्तियाँ दिखाएँ।';
 
   @override
   String get audioRowsSorting => 'ऑडियो पंक्तियों का क्रम';
 
   @override
-  String get audioRowsSortingDescription => 'ऑडियो पंक्तियों को जोड़ने की तारीख़, रिलीज़ तारीख़, वर्णक्रम और अन्य आधार पर क्रमबद्ध करें।';
+  String get audioRowsSortingDescription =>
+      'ऑडियो पंक्तियों को जोड़ने की तारीख़, रिलीज़ तारीख़, वर्णक्रम और अन्य आधार पर क्रमबद्ध करें।';
 
   @override
-  String get audioRowsSortOrderDescription => 'ऑडियो पंक्तियों को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
+  String get audioRowsSortOrderDescription =>
+      'ऑडियो पंक्तियों को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
 
   @override
   String get sorting => 'क्रम';
@@ -12983,28 +13704,34 @@ class AppLocalizationsHi extends AppLocalizations {
   String get imdbRowsSorting => 'IMDb रो क्रम';
 
   @override
-  String get imdbRowsSortingDescription => 'IMDb रो को नाम, रिलीज़ तारीख़, रेटिंग आदि के अनुसार क्रमबद्ध करें।';
+  String get imdbRowsSortingDescription =>
+      'IMDb रो को नाम, रिलीज़ तारीख़, रेटिंग आदि के अनुसार क्रमबद्ध करें।';
 
   @override
-  String get imdbRowsSortOrderDescription => 'IMDb रो को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
+  String get imdbRowsSortOrderDescription =>
+      'IMDb रो को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
 
   @override
   String get tmdbRowsSorting => 'TMDB रो क्रम';
 
   @override
-  String get tmdbRowsSortingDescription => 'TMDB रो को नाम, रिलीज़ तारीख़, रेटिंग आदि के अनुसार क्रमबद्ध करें।';
+  String get tmdbRowsSortingDescription =>
+      'TMDB रो को नाम, रिलीज़ तारीख़, रेटिंग आदि के अनुसार क्रमबद्ध करें।';
 
   @override
-  String get tmdbRowsSortOrderDescription => 'TMDB रो को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
+  String get tmdbRowsSortOrderDescription =>
+      'TMDB रो को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
 
   @override
   String get seerrRowsSorting => 'Seerr रो क्रम';
 
   @override
-  String get seerrRowsSortingDescription => 'Seerr रो को नाम, रिलीज़ तारीख़, रेटिंग आदि के अनुसार क्रमबद्ध करें।';
+  String get seerrRowsSortingDescription =>
+      'Seerr रो को नाम, रिलीज़ तारीख़, रेटिंग आदि के अनुसार क्रमबद्ध करें।';
 
   @override
-  String get seerrRowsSortOrderDescription => 'Seerr रो को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
+  String get seerrRowsSortOrderDescription =>
+      'Seerr रो को बढ़ते या घटते क्रम में क्रमबद्ध करें।';
 
   @override
   String get externalRowSortDefault => 'डिफ़ॉल्ट (लिस्ट क्रम)';
@@ -13055,13 +13782,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get externalPlayerApp => 'बाहरी प्लेयर ऐप';
 
   @override
-  String get externalPlayerAppDescription => 'लंबे प्रेस पर चलाने का विकल्प पाने के लिए बाहरी प्लेयर सेट करें';
+  String get externalPlayerAppDescription =>
+      'लंबे प्रेस पर चलाने का विकल्प पाने के लिए बाहरी प्लेयर सेट करें';
 
   @override
-  String get externalPlayerAskEachTimeSubtitle => 'प्लेबैक शुरू होने पर ऐप चुनने का विकल्प दिखाएँ।';
+  String get externalPlayerAskEachTimeSubtitle =>
+      'प्लेबैक शुरू होने पर ऐप चुनने का विकल्प दिखाएँ।';
 
   @override
-  String get loadingInstalledPlayers => 'इंस्टॉल किए गए प्लेयर लोड हो रहे हैं...';
+  String get loadingInstalledPlayers =>
+      'इंस्टॉल किए गए प्लेयर लोड हो रहे हैं...';
 
   @override
   String get connection => 'कनेक्शन';
@@ -13091,10 +13821,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get alwaysOn => 'हमेशा चालू।';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplay => 'Skip Outro की जगह Next Up डिस्प्ले दिखाएँ';
+  String get replaceSkipOutroWithNextUpDisplay =>
+      'Skip Outro की जगह Next Up डिस्प्ले दिखाएँ';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplaySubtitle => 'Skip Outro बटन के बजाय Next Up ओवरले दिखाएँ।';
+  String get replaceSkipOutroWithNextUpDisplaySubtitle =>
+      'Skip Outro बटन के बजाय Next Up ओवरले दिखाएँ।';
 
   @override
   String get playerRouting => 'प्लेयर रूटिंग';
@@ -13103,67 +13835,79 @@ class AppLocalizationsHi extends AppLocalizations {
   String get preferSoftwareDecoders => 'सॉफ़्टवेयर डिकोडर को प्राथमिकता दें';
 
   @override
-  String get preferSoftwareDecodersSubtitle => 'हार्डवेयर डिकोडर से पहले FFmpeg (ऑडियो) और libgav1 (AV1) इस्तेमाल करें। अगर HDMI ऑडियो पासथ्रू काम न करे तो इसे बंद करें।';
+  String get preferSoftwareDecodersSubtitle =>
+      'हार्डवेयर डिकोडर से पहले FFmpeg (ऑडियो) और libgav1 (AV1) इस्तेमाल करें। अगर HDMI ऑडियो पासथ्रू काम न करे तो इसे बंद करें।';
 
   @override
   String get hevcSoftwareDirectPlay => 'HEVC डायरेक्ट प्ले (सॉफ़्टवेयर डिकोड)';
 
   @override
-  String get hevcSoftwareDirectPlaySubtitle => '1080p तक के HEVC वीडियो को सर्वर से ट्रांसकोड कराने के बजाय मूल फ़ाइल से चलाएँ. यह Apple TV इसे सॉफ़्टवेयर में डिकोड करता है, इसलिए भारी 10-bit या ज़्यादा बिटरेट वाली फ़ाइलें रुक-रुक कर चल सकती हैं।';
+  String get hevcSoftwareDirectPlaySubtitle =>
+      '1080p तक के HEVC वीडियो को सर्वर से ट्रांसकोड कराने के बजाय मूल फ़ाइल से चलाएँ. यह Apple TV इसे सॉफ़्टवेयर में डिकोड करता है, इसलिए भारी 10-bit या ज़्यादा बिटरेट वाली फ़ाइलें रुक-रुक कर चल सकती हैं।';
 
   @override
-  String get av1SoftwareUhdDirectPlay => '4K AV1 डायरेक्ट प्ले (सॉफ़्टवेयर डिकोड)';
+  String get av1SoftwareUhdDirectPlay =>
+      '4K AV1 डायरेक्ट प्ले (सॉफ़्टवेयर डिकोड)';
 
   @override
-  String get av1SoftwareUhdDirectPlaySubtitle => 'HDR10 समेत 1080p से ऊपर के AV1 वीडियो को सर्वर से ट्रांसकोड कराने के बजाय मूल फ़ाइल से चलाएँ. यह डिवाइस AV1 को सॉफ़्टवेयर में डिकोड करता है, इसलिए भारी 4K या ज़्यादा बिटरेट वाली फ़ाइलें रुक-रुक कर चल सकती हैं।';
+  String get av1SoftwareUhdDirectPlaySubtitle =>
+      'HDR10 समेत 1080p से ऊपर के AV1 वीडियो को सर्वर से ट्रांसकोड कराने के बजाय मूल फ़ाइल से चलाएँ. यह डिवाइस AV1 को सॉफ़्टवेयर में डिकोड करता है, इसलिए भारी 4K या ज़्यादा बिटरेट वाली फ़ाइलें रुक-रुक कर चल सकती हैं।';
 
   @override
   String get cadenceSlowdown => '60 Hz टीवी पर स्मूद 24 fps';
 
   @override
-  String get cadenceSlowdownSubtitle => 'फ़्रेम रेट मिलान बंद होने पर, 24 fps वीडियो को 0.1% धीमा चलाएँ ताकि बिना फ़्रेम ड्रॉप किए यह टीवी पर सहज चले. रिसीवर पर ऑडियो पासथ्रू होने पर यह लागू नहीं होता।';
+  String get cadenceSlowdownSubtitle =>
+      'फ़्रेम रेट मिलान बंद होने पर, 24 fps वीडियो को 0.1% धीमा चलाएँ ताकि बिना फ़्रेम ड्रॉप किए यह टीवी पर सहज चले. रिसीवर पर ऑडियो पासथ्रू होने पर यह लागू नहीं होता।';
 
   @override
   String get upscaleLowResolutionVideo => '1080p से कम वीडियो अपस्केल करें';
 
   @override
-  String get upscaleLowResolutionVideoSubtitle => 'आपकी स्क्रीन के अनुसार SD और 720p वीडियो को शार्प बनाता है. इसके लिए iOS, tvOS या macOS 26 ज़रूरी है और इसमें ज़्यादा पावर लगती है. HDR और Dolby Vision सामान्य रूप से चलते हैं।';
+  String get upscaleLowResolutionVideoSubtitle =>
+      'आपकी स्क्रीन के अनुसार SD और 720p वीडियो को शार्प बनाता है. इसके लिए iOS, tvOS या macOS 26 ज़रूरी है और इसमें ज़्यादा पावर लगती है. HDR और Dolby Vision सामान्य रूप से चलते हैं।';
 
   @override
   String get upscaleFullHdVideo => '1080p वीडियो अपस्केल करें';
 
   @override
-  String get upscaleFullHdVideoSubtitle => '4K टीवी जैसी 1080p से बड़ी स्क्रीन पर 1080p वीडियो को शार्प बनाता है. इसके लिए iOS, tvOS या macOS 26 ज़रूरी है और इसमें ज़्यादा पावर लगती है. Apple TV पर, Dolby Digital Plus में Dolby Atmos साधारण सराउंड साउंड की तरह चलता है।';
+  String get upscaleFullHdVideoSubtitle =>
+      '4K टीवी जैसी 1080p से बड़ी स्क्रीन पर 1080p वीडियो को शार्प बनाता है. इसके लिए iOS, tvOS या macOS 26 ज़रूरी है और इसमें ज़्यादा पावर लगती है. Apple TV पर, Dolby Digital Plus में Dolby Atmos साधारण सराउंड साउंड की तरह चलता है।';
 
   @override
   String get upscaleAnimationLineArt => 'लाइन आर्ट से एनीमे अपस्केल करें';
 
   @override
-  String get upscaleAnimationLineArtSubtitle => '1080p तक के एनिमेटेड शो और Anime शैली के सभी कंटेंट पर ड्रॉन एनिमेशन के लिए बने स्केलर का उपयोग करता है. इसके लिए iOS, tvOS या macOS 26 ज़रूरी है और इसमें ज़्यादा पावर लगती है।';
+  String get upscaleAnimationLineArtSubtitle =>
+      '1080p तक के एनिमेटेड शो और Anime शैली के सभी कंटेंट पर ड्रॉन एनिमेशन के लिए बने स्केलर का उपयोग करता है. इसके लिए iOS, tvOS या macOS 26 ज़रूरी है और इसमें ज़्यादा पावर लगती है।';
 
   @override
   String get hdrToneMapping => 'HDR टोन मैपिंग';
 
   @override
-  String get hdrToneMappingDescription => 'इसे अपनी स्क्रीन की पीक ब्राइटनेस पर सेट करें, ताकि उससे अधिक ब्राइटनेस वाले HDR10 टाइटल स्क्रीन के बजाय BooPlayer में टोन मैप हो सकें. इसके लिए tvOS या macOS 26 ज़रूरी है. Dolby Vision और HDR10+ सामान्य रूप से चलते हैं. Apple TV पर, Dolby Digital Plus में Dolby Atmos साधारण सराउंड साउंड की तरह चलता है।';
+  String get hdrToneMappingDescription =>
+      'इसे अपनी स्क्रीन की पीक ब्राइटनेस पर सेट करें, ताकि उससे अधिक ब्राइटनेस वाले HDR10 टाइटल स्क्रीन के बजाय BooPlayer में टोन मैप हो सकें. इसके लिए tvOS या macOS 26 ज़रूरी है. Dolby Vision और HDR10+ सामान्य रूप से चलते हैं. Apple TV पर, Dolby Digital Plus में Dolby Atmos साधारण सराउंड साउंड की तरह चलता है।';
 
   @override
   String get binauralHeadphones => 'हेडफ़ोन के लिए बाइनॉरल ऑडियो';
 
   @override
-  String get binauralHeadphonesSubtitle => '5.1 और 7.1 ऑडियो को 3D स्टीरियो के रूप में चलाता है, ताकि सराउंड साउंड आपके चारों ओर से सुनाई दे. केवल हेडफ़ोन कनेक्ट होने पर काम करता है।';
+  String get binauralHeadphonesSubtitle =>
+      '5.1 और 7.1 ऑडियो को 3D स्टीरियो के रूप में चलाता है, ताकि सराउंड साउंड आपके चारों ओर से सुनाई दे. केवल हेडफ़ोन कनेक्ट होने पर काम करता है।';
 
   @override
   String get atmosSpeakerLayout => 'Atmos स्पीकर लेआउट';
 
   @override
-  String get atmosSpeakerLayoutDescription => 'AV1 जैसे वीडियो पर Dolby Atmos बनाए रखता है जिन्हें Apple TV खुद डिकोड करता है. अपने रिसीवर या साउंडबार का स्पीकर लेआउट चुनें, या Atmos न होने पर इसे बंद रखें।';
+  String get atmosSpeakerLayoutDescription =>
+      'AV1 जैसे वीडियो पर Dolby Atmos बनाए रखता है जिन्हें Apple TV खुद डिकोड करता है. अपने रिसीवर या साउंडबार का स्पीकर लेआउट चुनें, या Atmos न होने पर इसे बंद रखें।';
 
   @override
   String get loudnessTarget => 'लाउडनेस टारगेट';
 
   @override
-  String get loudnessTargetDescription => 'धीमी आवाज़ वाली फ़िल्मों और शो को एक समान लाउडनेस तक बढ़ाता है. यह कभी किसी आवाज़ को कम नहीं करता. इसके चालू रहने पर Atmos साधारण सराउंड के रूप में चलता है और पासथ्रू बंद रहता है।';
+  String get loudnessTargetDescription =>
+      'धीमी आवाज़ वाली फ़िल्मों और शो को एक समान लाउडनेस तक बढ़ाता है. यह कभी किसी आवाज़ को कम नहीं करता. इसके चालू रहने पर Atmos साधारण सराउंड के रूप में चलता है और पासथ्रू बंद रहता है।';
 
   @override
   String get loudnessTargetStandard => 'स्टैंडर्ड (-24 LUFS)';
@@ -13175,7 +13919,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get bufferAhead => 'आगे का बफ़र';
 
   @override
-  String get bufferAheadDescription => 'वीडियो चलने के दौरान वह कितना आगे तक लोड हो. ज़्यादा बफ़र धीमे कनेक्शन में मदद करता है लेकिन ज़्यादा स्टोरेज लेता है. लाइव टीवी और ट्रांसकोड वीडियो पर इसका असर नहीं पड़ता।';
+  String get bufferAheadDescription =>
+      'वीडियो चलने के दौरान वह कितना आगे तक लोड हो. ज़्यादा बफ़र धीमे कनेक्शन में मदद करता है लेकिन ज़्यादा स्टोरेज लेता है. लाइव टीवी और ट्रांसकोड वीडियो पर इसका असर नहीं पड़ता।';
 
   @override
   String get bufferAheadWholeVideo => 'पूरा वीडियो';
@@ -13184,22 +13929,26 @@ class AppLocalizationsHi extends AppLocalizations {
   String get cadenceTipTitle => 'फ़्रेम रेट मिलान चालू करें';
 
   @override
-  String get cadenceTipMessage => 'यह वीडियो आपके टीवी के मौजूदा रीफ़्रेश रेट पर सहज रूप से नहीं चल सकता. अपने Apple TV पर सेटिंग्स > वीडियो और ऑडियो > कंटेंट मिलान खोलें और फ़्रेम रेट मिलान चालू करें।';
+  String get cadenceTipMessage =>
+      'यह वीडियो आपके टीवी के मौजूदा रीफ़्रेश रेट पर सहज रूप से नहीं चल सकता. अपने Apple TV पर सेटिंग्स > वीडियो और ऑडियो > कंटेंट मिलान खोलें और फ़्रेम रेट मिलान चालू करें।';
 
   @override
-  String get cadenceTipSlowdownHint => 'या BooPlayer में प्लेबैक > क्वालिटी और डिकोडिंग के तहत \'60 Hz टीवी पर स्मूद 24 fps\' चालू करें।';
+  String get cadenceTipSlowdownHint =>
+      'या BooPlayer में प्लेबैक > क्वालिटी और डिकोडिंग के तहत \'60 Hz टीवी पर स्मूद 24 fps\' चालू करें।';
 
   @override
   String get useExternalPlayer => 'Use external player';
 
   @override
-  String get useExternalPlayerSubtitle => 'Android TV पर वीडियो प्लेबैक आपके चुने हुए बाहरी ऐप में खोलें।';
+  String get useExternalPlayerSubtitle =>
+      'Android TV पर वीडियो प्लेबैक आपके चुने हुए बाहरी ऐप में खोलें।';
 
   @override
   String get externalPlayerLiveTvOnly => 'केवल लाइव टीवी';
 
   @override
-  String get externalPlayerLiveTvOnlySubtitle => 'लाइव टीवी के लिए बाहरी प्लेयर का उपयोग करें और बाकी सब कुछ बिल्ट-इन प्लेयर में चलाएँ।';
+  String get externalPlayerLiveTvOnlySubtitle =>
+      'लाइव टीवी के लिए बाहरी प्लेयर का उपयोग करें और बाकी सब कुछ बिल्ट-इन प्लेयर में चलाएँ।';
 
   @override
   String get automaticQueuing => 'स्वचालित क्यूइंग';
@@ -13208,43 +13957,51 @@ class AppLocalizationsHi extends AppLocalizations {
   String get preferSdhSubtitles => 'SDH सबटाइटल को प्राथमिकता दें';
 
   @override
-  String get preferSdhSubtitlesSubtitle => 'अपने आप चुनते समय SDH/CC सबटाइटल ट्रैक को प्राथमिकता दें।';
+  String get preferSdhSubtitlesSubtitle =>
+      'अपने आप चुनते समय SDH/CC सबटाइटल ट्रैक को प्राथमिकता दें।';
 
   @override
   String get preferTextSubtitles => 'टेक्स्ट सबटाइटल को प्राथमिकता दें';
 
   @override
-  String get preferTextSubtitlesSubtitle => 'इमेज-आधारित फ़ॉर्मैट (PGS, VobSub) के बजाय टेक्स्ट-आधारित सबटाइटल (SRT, VTT) को प्राथमिकता दें।';
+  String get preferTextSubtitlesSubtitle =>
+      'इमेज-आधारित फ़ॉर्मैट (PGS, VobSub) के बजाय टेक्स्ट-आधारित सबटाइटल (SRT, VTT) को प्राथमिकता दें।';
 
   @override
   String get preferExternalSubtitles => 'बाहरी सबटाइटल को प्राथमिकता दें';
 
   @override
-  String get preferExternalSubtitlesSubtitle => 'एम्बेडेड ट्रैक के बजाय बाहरी सबटाइटल फ़ाइलों को प्राथमिकता दें।';
+  String get preferExternalSubtitlesSubtitle =>
+      'एम्बेडेड ट्रैक के बजाय बाहरी सबटाइटल फ़ाइलों को प्राथमिकता दें।';
 
   @override
   String get rewindSubtitles => 'छोटे रिवाइंड पर सबटाइटल';
 
   @override
-  String get rewindSubtitlesDescription => 'सबटाइटल बंद होने पर, 30 सेकंड या उससे कम पीछे जाने से प्लेबैक उसी जगह पहुँचने तक वे दिखाई देंगे।';
+  String get rewindSubtitlesDescription =>
+      'सबटाइटल बंद होने पर, 30 सेकंड या उससे कम पीछे जाने से प्लेबैक उसी जगह पहुँचने तक वे दिखाई देंगे।';
 
   @override
   String get quickSubtitleToggle => 'क्विक सबटाइटल टॉगल';
 
   @override
-  String get quickSubtitleToggleDescriptionTv => 'कंट्रोल छिपे होने पर ऊपर बटन दबाएँ या सबटाइटल चालू/बंद करने के लिए रिमोट पर CC बटन को एक बार दबाएँ. ट्रैक चुनने के लिए CC बटन दबाकर रखें।';
+  String get quickSubtitleToggleDescriptionTv =>
+      'कंट्रोल छिपे होने पर ऊपर बटन दबाएँ या सबटाइटल चालू/बंद करने के लिए रिमोट पर CC बटन को एक बार दबाएँ. ट्रैक चुनने के लिए CC बटन दबाकर रखें।';
 
   @override
-  String get quickSubtitleToggleDescriptionMobile => 'सबटाइटल चालू/बंद करने के लिए सबटाइटल बटन पर टैप करें. ट्रैक चुनने के लिए इसे दबाकर रखें।';
+  String get quickSubtitleToggleDescriptionMobile =>
+      'सबटाइटल चालू/बंद करने के लिए सबटाइटल बटन पर टैप करें. ट्रैक चुनने के लिए इसे दबाकर रखें।';
 
   @override
-  String get quickSubtitleToggleDescriptionDesktop => 'सबटाइटल चालू/बंद करने के लिए C दबाएँ या सबटाइटल बटन पर क्लिक करें. ट्रैक चुनने के लिए बटन दबाकर रखें।';
+  String get quickSubtitleToggleDescriptionDesktop =>
+      'सबटाइटल चालू/बंद करने के लिए C दबाएँ या सबटाइटल बटन पर क्लिक करें. ट्रैक चुनने के लिए बटन दबाकर रखें।';
 
   @override
   String get quickSubtitleToggleToast => 'सबटाइटल टॉगल नोटिफ़िकेशन';
 
   @override
-  String get quickSubtitleToggleToastDescription => 'सबटाइटल को तुरंत चालू/बंद करते समय संक्षिप्त नोटिफ़िकेशन दिखाएँ।';
+  String get quickSubtitleToggleToastDescription =>
+      'सबटाइटल को तुरंत चालू/बंद करते समय संक्षिप्त नोटिफ़िकेशन दिखाएँ।';
 
   @override
   String get playerSubtitlesOff => 'सबटाइटल: बंद';
@@ -13264,19 +14021,24 @@ class AppLocalizationsHi extends AppLocalizations {
   String get webDiagnosticsTitle => 'BooPlayer वेब डायग्नोस्टिक्स';
 
   @override
-  String get webDiagnosticsIntro => 'ब्राउज़र कनेक्टिविटी समस्याओं (CORS, मिक्स्ड कंटेंट और डिस्कवरी सेटिंग्स) की जाँच के लिए इस पेज का उपयोग करें।';
+  String get webDiagnosticsIntro =>
+      'ब्राउज़र कनेक्टिविटी समस्याओं (CORS, मिक्स्ड कंटेंट और डिस्कवरी सेटिंग्स) की जाँच के लिए इस पेज का उपयोग करें।';
 
   @override
-  String get webDiagnosticsDetectedMixedContentFailure => 'मिक्स्ड-कंटेंट विफलता मिली';
+  String get webDiagnosticsDetectedMixedContentFailure =>
+      'मिक्स्ड-कंटेंट विफलता मिली';
 
   @override
-  String get webDiagnosticsDetectedCorsPreflightFailure => 'CORS/प्रीफ़्लाइट विफलता मिली';
+  String get webDiagnosticsDetectedCorsPreflightFailure =>
+      'CORS/प्रीफ़्लाइट विफलता मिली';
 
   @override
-  String get webDiagnosticsMixedContentFailureBody => 'BooPlayer ने पाया कि कोई HTTPS पेज किसी HTTP सर्वर URL को कॉल करने की कोशिश कर रहा है। ब्राउज़र यह अनुरोध आपके सर्वर तक पहुँचने से पहले ही रोक देते हैं।';
+  String get webDiagnosticsMixedContentFailureBody =>
+      'BooPlayer ने पाया कि कोई HTTPS पेज किसी HTTP सर्वर URL को कॉल करने की कोशिश कर रहा है। ब्राउज़र यह अनुरोध आपके सर्वर तक पहुँचने से पहले ही रोक देते हैं।';
 
   @override
-  String get webDiagnosticsCorsFailureBody => 'BooPlayer ने ब्राउज़र-स्तर की अनुरोध विफलता पाई, जो आमतौर पर मीडिया सर्वर पर CORS या प्रीफ़्लाइट हेडर न होने से होती है।';
+  String get webDiagnosticsCorsFailureBody =>
+      'BooPlayer ने ब्राउज़र-स्तर की अनुरोध विफलता पाई, जो आमतौर पर मीडिया सर्वर पर CORS या प्रीफ़्लाइट हेडर न होने से होती है।';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -13319,37 +14081,46 @@ class AppLocalizationsHi extends AppLocalizations {
   String get webDiagnosticsMixedContent => 'मिक्स्ड कंटेंट';
 
   @override
-  String get webDiagnosticsMixedContentDetected => 'यह पेज HTTPS पर लोड हुआ है, लेकिन एक या अधिक कॉन्फ़िगर किए गए URL HTTP हैं। ब्राउज़र HTTPS पेजों को HTTP API कॉल करने से रोकते हैं।';
+  String get webDiagnosticsMixedContentDetected =>
+      'यह पेज HTTPS पर लोड हुआ है, लेकिन एक या अधिक कॉन्फ़िगर किए गए URL HTTP हैं। ब्राउज़र HTTPS पेजों को HTTP API कॉल करने से रोकते हैं।';
 
   @override
-  String get webDiagnosticsMixedContentFix => 'समाधान: अपने मीडिया सर्वर या प्रॉक्सी एंडपॉइंट को HTTPS पर चलाएँ, या BooPlayer को HTTP पर सिर्फ़ भरोसेमंद लोकल नेटवर्क पर ही लोड करें।';
+  String get webDiagnosticsMixedContentFix =>
+      'समाधान: अपने मीडिया सर्वर या प्रॉक्सी एंडपॉइंट को HTTPS पर चलाएँ, या BooPlayer को HTTP पर सिर्फ़ भरोसेमंद लोकल नेटवर्क पर ही लोड करें।';
 
   @override
-  String get webDiagnosticsNoMixedContentDetected => 'मौजूदा रनटाइम सेटिंग्स में मिक्स्ड-कंटेंट से जुड़ी कोई स्पष्ट गड़बड़ी नहीं मिली।';
+  String get webDiagnosticsNoMixedContentDetected =>
+      'मौजूदा रनटाइम सेटिंग्स में मिक्स्ड-कंटेंट से जुड़ी कोई स्पष्ट गड़बड़ी नहीं मिली।';
 
   @override
   String get webDiagnosticsCorsChecklist => 'CORS चेकलिस्ट';
 
   @override
-  String get webDiagnosticsCorsChecklistItem1 => '• Access-Control-Allow-Origin में ब्राउज़र ऑरिजिन को अनुमति दें।';
+  String get webDiagnosticsCorsChecklistItem1 =>
+      '• Access-Control-Allow-Origin में ब्राउज़र ऑरिजिन को अनुमति दें।';
 
   @override
-  String get webDiagnosticsCorsChecklistItem2 => '• Access-Control-Allow-Headers में Authorization, X-Emby-Authorization और X-Emby-Token शामिल करें।';
+  String get webDiagnosticsCorsChecklistItem2 =>
+      '• Access-Control-Allow-Headers में Authorization, X-Emby-Authorization और X-Emby-Token शामिल करें।';
 
   @override
-  String get webDiagnosticsCorsChecklistItem3 => '• स्ट्रीमिंग और सीक व्यवहार के लिए Content-Range और Accept-Ranges को एक्सपोज़ करें।';
+  String get webDiagnosticsCorsChecklistItem3 =>
+      '• स्ट्रीमिंग और सीक व्यवहार के लिए Content-Range और Accept-Ranges को एक्सपोज़ करें।';
 
   @override
-  String get webDiagnosticsCorsChecklistItem4 => '• OPTIONS प्रीफ़्लाइट अनुरोधों पर 204 लौटाएँ।';
+  String get webDiagnosticsCorsChecklistItem4 =>
+      '• OPTIONS प्रीफ़्लाइट अनुरोधों पर 204 लौटाएँ।';
 
   @override
-  String get webDiagnosticsHeaderSnippetTitle => 'उदाहरण हेडर स्निपेट (nginx-शैली)';
+  String get webDiagnosticsHeaderSnippetTitle =>
+      'उदाहरण हेडर स्निपेट (nginx-शैली)';
 
   @override
   String get note => 'नोट';
 
   @override
-  String get webDiagnosticsNonWebNote => 'यह डायग्नोस्टिक्स रूट वेब बिल्ड के लिए है। अगर आप इसे किसी दूसरे प्लेटफ़ॉर्म पर देख रहे हैं, तो ये जाँचें लागू नहीं हो सकतीं।';
+  String get webDiagnosticsNonWebNote =>
+      'यह डायग्नोस्टिक्स रूट वेब बिल्ड के लिए है। अगर आप इसे किसी दूसरे प्लेटफ़ॉर्म पर देख रहे हैं, तो ये जाँचें लागू नहीं हो सकतीं।';
 
   @override
   String get backToServerSelect => 'सर्वर चुनने पर वापस जाएँ';
@@ -13358,10 +14129,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get signOutAllUsers => 'सभी उपयोगकर्ताओं को साइन आउट करें';
 
   @override
-  String get voiceSearchPermissionPermanentlyDenied => 'माइक्रोफ़ोन की अनुमति स्थायी रूप से अस्वीकृत है। इसे सिस्टम सेटिंग्स में चालू करें।';
+  String get voiceSearchPermissionPermanentlyDenied =>
+      'माइक्रोफ़ोन की अनुमति स्थायी रूप से अस्वीकृत है। इसे सिस्टम सेटिंग्स में चालू करें।';
 
   @override
-  String get voiceSearchPermissionRequired => 'वॉइस सर्च के लिए माइक्रोफ़ोन की अनुमति ज़रूरी है।';
+  String get voiceSearchPermissionRequired =>
+      'वॉइस सर्च के लिए माइक्रोफ़ोन की अनुमति ज़रूरी है।';
 
   @override
   String get voiceSearchNoMatch => 'यह समझ नहीं आया। फिर कोशिश करें।';
@@ -13379,19 +14152,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get voiceSearchServiceBusy => 'वॉइस सेवा व्यस्त है। फिर कोशिश करें।';
 
   @override
-  String get microphonePermissionPermanentlyDenied => 'माइक्रोफ़ोन की अनुमति स्थायी रूप से अस्वीकृत है।';
+  String get microphonePermissionPermanentlyDenied =>
+      'माइक्रोफ़ोन की अनुमति स्थायी रूप से अस्वीकृत है।';
 
   @override
   String get microphonePermissionDenied => 'माइक्रोफ़ोन की अनुमति अस्वीकृत है।';
 
   @override
-  String get speechRecognitionUnavailable => 'इस डिवाइस पर वाक् पहचान उपलब्ध नहीं है।';
+  String get speechRecognitionUnavailable =>
+      'इस डिवाइस पर वाक् पहचान उपलब्ध नहीं है।';
 
   @override
   String get openIosRoutePicker => 'iOS रूट पिकर खोलें';
 
   @override
-  String get airPlayRoutePickerUnavailable => 'इस डिवाइस पर AirPlay रूट पिकर उपलब्ध नहीं है।';
+  String get airPlayRoutePickerUnavailable =>
+      'इस डिवाइस पर AirPlay रूट पिकर उपलब्ध नहीं है।';
 
   @override
   String get videos => 'वीडियो';
@@ -13460,16 +14236,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get watchPartyLetEveryoneVote => 'सभी को फ़िल्मों पर वोट देने दें';
 
   @override
-  String get watchPartyVoteHelp => 'सभी के वोट करने के लिए फ़िल्में जोड़ें, फिर अपनी पसंद की फ़िल्म चलाएँ. टीवी एपिसोड अब भी आपकी ही पसंद से चलेंगे।';
+  String get watchPartyVoteHelp =>
+      'सभी के वोट करने के लिए फ़िल्में जोड़ें, फिर अपनी पसंद की फ़िल्म चलाएँ. टीवी एपिसोड अब भी आपकी ही पसंद से चलेंगे।';
 
   @override
-  String get watchPartyGuestVoteHelp => 'आप जो देखना चाहते हैं, उसके लिए वोट करें. होस्ट इनमें से एक चलाएंगे।';
+  String get watchPartyGuestVoteHelp =>
+      'आप जो देखना चाहते हैं, उसके लिए वोट करें. होस्ट इनमें से एक चलाएंगे।';
 
   @override
   String get watchPartySearchMovies => 'फ़िल्में खोजें';
 
   @override
-  String get watchPartyNoSuggestions => 'अभी वोट करने के लिए कोई फ़िल्म नहीं है।';
+  String get watchPartyNoSuggestions =>
+      'अभी वोट करने के लिए कोई फ़िल्म नहीं है।';
 
   @override
   String get watchPartySuggested => 'वॉच पार्टी वोट में जोड़ा गया';
@@ -13489,7 +14268,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get watchParty => 'वॉच पार्टी';
 
   @override
-  String get watchPartyUnavailable => 'यह सर्वर वॉच पार्टी की सुविधा नहीं देता।';
+  String get watchPartyUnavailable =>
+      'यह सर्वर वॉच पार्टी की सुविधा नहीं देता।';
 
   @override
   String get watchPartyRoomCode => 'रूम कोड';
@@ -13498,13 +14278,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get watchPartyStart => 'वॉच पार्टी शुरू करें';
 
   @override
-  String get watchPartyPickTitle => 'सबके लिए क्या चलाना है, यह चुनने के लिए कोई टाइटल खोलें और \'ग्रुप के साथ देखें\' चुनें।';
+  String get watchPartyPickTitle =>
+      'सबके लिए क्या चलाना है, यह चुनने के लिए कोई टाइटल खोलें और \'ग्रुप के साथ देखें\' चुनें।';
 
   @override
   String get watchPartyWaitingForHost => 'होस्ट के कुछ चुनने का इंतज़ार है।';
 
   @override
-  String get watchPartyShareCode => 'बाकी लोग अपनी वॉच पार्टी स्क्रीन से इस कोड के ज़रिए जुड़ सकते हैं।';
+  String get watchPartyShareCode =>
+      'बाकी लोग अपनी वॉच पार्टी स्क्रीन से इस कोड के ज़रिए जुड़ सकते हैं।';
 
   @override
   String get watchPartyReconnecting => 'फिर से कनेक्ट हो रहा है..।';
@@ -13529,10 +14311,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get watchPartyResumeEarliest => 'वह सबसे शुरुआती जगह जहाँ तक यहाँ कोई सदस्य पहुँचा है।';
+  String get watchPartyResumeEarliest =>
+      'वह सबसे शुरुआती जगह जहाँ तक यहाँ कोई सदस्य पहुँचा है।';
 
   @override
-  String get watchPartyResumeYours => 'जहाँ आपने छोड़ा था. सभी वहीं से शुरू करेंगे।';
+  String get watchPartyResumeYours =>
+      'जहाँ आपने छोड़ा था. सभी वहीं से शुरू करेंगे।';
 
   @override
   String watchPartyResumeNotStarted(int count) {
@@ -13572,13 +14356,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get watchPartyStartWith => 'पार्टी इसके साथ शुरू करें';
 
   @override
-  String get watchPartyServiceMoonbaseHint => 'चैट, रिएक्शन और वोटिंग. Moonbase पर चलता है।';
+  String get watchPartyServiceMoonbaseHint =>
+      'चैट, रिएक्शन और वोटिंग. Moonbase पर चलता है।';
 
   @override
-  String get watchPartyServiceSyncPlayHint => 'Jellyfin का अपना फ़ीचर. अन्य Jellyfin ऐप्स के दोस्त शामिल हो सकते हैं।';
+  String get watchPartyServiceSyncPlayHint =>
+      'Jellyfin का अपना फ़ीचर. अन्य Jellyfin ऐप्स के दोस्त शामिल हो सकते हैं।';
 
   @override
-  String get watchPartyServiceNote => 'आप दोनों तरह के रूम में शामिल हो सकते हैं. इससे केवल यह तय होता है कि आप क्या शुरू करते हैं।';
+  String get watchPartyServiceNote =>
+      'आप दोनों तरह के रूम में शामिल हो सकते हैं. इससे केवल यह तय होता है कि आप क्या शुरू करते हैं।';
 
   @override
   String get watchPartyDuringParty => 'पार्टी के दौरान';
@@ -13587,13 +14374,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get watchPartyChatOverlay => 'वीडियो के ऊपर चैट दिखाएँ';
 
   @override
-  String get watchPartyChatOverlaySubtitle => 'नए मैसेज कुछ सेकंड के लिए दिखते हैं';
+  String get watchPartyChatOverlaySubtitle =>
+      'नए मैसेज कुछ सेकंड के लिए दिखते हैं';
 
   @override
   String get watchPartyAlerts => 'पार्टी अलर्ट';
 
   @override
-  String get watchPartyAlertsSubtitle => 'इस सर्वर पर कोई पार्टी शुरू होने पर मुझे सूचना दें';
+  String get watchPartyAlertsSubtitle =>
+      'इस सर्वर पर कोई पार्टी शुरू होने पर मुझे सूचना दें';
 
   @override
   String get watchPartyJoinWithCode => 'कोड से जुड़ें';
@@ -13607,13 +14396,16 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get watchPartyRoomsHint => 'शामिल होने के लिए आपके पास उस आइटम का एक्सेस होना चाहिए. आखिरी व्यक्ति के जाने पर रूम बंद हो जाता है।';
+  String get watchPartyRoomsHint =>
+      'शामिल होने के लिए आपके पास उस आइटम का एक्सेस होना चाहिए. आखिरी व्यक्ति के जाने पर रूम बंद हो जाता है।';
 
   @override
-  String get watchPartyRoomsEmpty => 'वे पार्टियाँ यहाँ दिखती हैं जिन्हें आप देख सकते हैं. किसी से कोड मिला है? कोड से जुड़ें चुनें।';
+  String get watchPartyRoomsEmpty =>
+      'वे पार्टियाँ यहाँ दिखती हैं जिन्हें आप देख सकते हैं. किसी से कोड मिला है? कोड से जुड़ें चुनें।';
 
   @override
-  String get watchPartyPasteHint => 'यहाँ इनवाइट लिंक पेस्ट करना भी काम करेगा. फ़ोन पर यह लिंक BooPlayer को सीधे पार्टी में खोलता है।';
+  String get watchPartyPasteHint =>
+      'यहाँ इनवाइट लिंक पेस्ट करना भी काम करेगा. फ़ोन पर यह लिंक BooPlayer को सीधे पार्टी में खोलता है।';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -13638,16 +14430,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get watchPartyVotingNow => 'क्या देखें, इस पर वोटिंग चल रही है';
 
   @override
-  String get watchPartyNeedsMoonbase => 'वॉच पार्टियों के लिए इस सर्वर पर Moonbase ज़रूरी है';
+  String get watchPartyNeedsMoonbase =>
+      'वॉच पार्टियों के लिए इस सर्वर पर Moonbase ज़रूरी है';
 
   @override
-  String get watchPartyNeedsMoonbaseHint => 'सर्वर चलाने वाले से Moonbase प्लगइन इंस्टॉल करने को कहें. Jellyfin पर इसके बिना भी SyncPlay काम करता है।';
+  String get watchPartyNeedsMoonbaseHint =>
+      'सर्वर चलाने वाले से Moonbase प्लगइन इंस्टॉल करने को कहें. Jellyfin पर इसके बिना भी SyncPlay काम करता है।';
 
   @override
   String get watchPartyWrongPin => 'यह PIN सही नहीं है. फिर से कोशिश करें।';
 
   @override
-  String get watchPartyTooManyTries => 'बहुत ज़्यादा कोशिशें की गईं. एक मिनट प्रतीक्षा करें।';
+  String get watchPartyTooManyTries =>
+      'बहुत ज़्यादा कोशिशें की गईं. एक मिनट प्रतीक्षा करें।';
 
   @override
   String get watchPartyFull => 'यह पार्टी भर चुकी है।';
@@ -13656,7 +14451,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get watchPartyNoSuchCode => 'उस कोड वाला कोई रूम नहीं है।';
 
   @override
-  String get watchPartyNoAccess => 'वे जो देख रहे हैं, उसका एक्सेस आपके पास नहीं है।';
+  String get watchPartyNoAccess =>
+      'वे जो देख रहे हैं, उसका एक्सेस आपके पास नहीं है।';
 
   @override
   String get watchPartyRemoved => 'होस्ट ने आपको पार्टी से हटा दिया है।';
@@ -13665,16 +14461,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get watchPartyYours => 'आपकी वॉच पार्टी';
 
   @override
-  String get watchPartyInviteHint => 'इसे किसी भी चैट में पेस्ट करें. यह इस सर्वर पर एक पेज खोलता है जिसमें \'BooPlayer में खोलें\' बटन होता है।';
+  String get watchPartyInviteHint =>
+      'इसे किसी भी चैट में पेस्ट करें. यह इस सर्वर पर एक पेज खोलता है जिसमें \'BooPlayer में खोलें\' बटन होता है।';
 
   @override
   String get watchPartySendInvite => 'आमंत्रण भेजें';
 
   @override
-  String get watchPartyScanInvite => 'आमंत्रण लिंक पाने के लिए अपने फ़ोन से स्कैन करें, फिर वहाँ से भेजें. या बस कोड साझा करें।';
+  String get watchPartyScanInvite =>
+      'आमंत्रण लिंक पाने के लिए अपने फ़ोन से स्कैन करें, फिर वहाँ से भेजें. या बस कोड साझा करें।';
 
   @override
-  String get watchPartyStartsTogether => 'चलाने पर सभी के प्लेयर की अधिकतम 10 सेकंड प्रतीक्षा होती है, फिर 3, 2, 1 की उल्टी गिनती शुरू होती है।';
+  String get watchPartyStartsTogether =>
+      'चलाने पर सभी के प्लेयर की अधिकतम 10 सेकंड प्रतीक्षा होती है, फिर 3, 2, 1 की उल्टी गिनती शुरू होती है।';
 
   @override
   String get watchPartyStatusInSync => 'सिंक में';
@@ -13760,16 +14559,20 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get watchPartyToastEveryoneControls => 'अब सभी प्लेबैक नियंत्रित कर सकते हैं';
+  String get watchPartyToastEveryoneControls =>
+      'अब सभी प्लेबैक नियंत्रित कर सकते हैं';
 
   @override
-  String get watchPartyToastHostControls => 'अब प्लेबैक का कंट्रोल केवल होस्ट के पास है';
+  String get watchPartyToastHostControls =>
+      'अब प्लेबैक का कंट्रोल केवल होस्ट के पास है';
 
   @override
-  String get watchPartyOnlyHostControls => 'केवल होस्ट ही प्लेबैक कंट्रोल कर सकते हैं।';
+  String get watchPartyOnlyHostControls =>
+      'केवल होस्ट ही प्लेबैक कंट्रोल कर सकते हैं।';
 
   @override
-  String get watchPartyToastReconnecting => 'पार्टी से दोबारा कनेक्ट हो रहा है..।';
+  String get watchPartyToastReconnecting =>
+      'पार्टी से दोबारा कनेक्ट हो रहा है..।';
 
   @override
   String get watchPartyToastReconnected => 'पार्टी में वापस जुड़ गए';
@@ -13831,7 +14634,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get watchPartyEveryoneControls => 'सभी प्लेबैक नियंत्रित कर सकते हैं';
 
   @override
-  String get watchPartyEveryoneControlsHint => 'कोई भी चला, रोक और स्किप कर सकता है';
+  String get watchPartyEveryoneControlsHint =>
+      'कोई भी चला, रोक और स्किप कर सकता है';
 
   @override
   String get watchPartyRoomPin => 'रूम PIN';
@@ -13884,7 +14688,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get achievementBadges => 'उपलब्धि बैज';
 
   @override
-  String get achievementBadgesSubtitle => 'जो आप देखते हैं, उससे मिले बैज, रैंक और क्वेस्ट';
+  String get achievementBadgesSubtitle =>
+      'जो आप देखते हैं, उससे मिले बैज, रैंक और क्वेस्ट';
 
   @override
   String get achievementsBadges => 'बैज';
@@ -13898,7 +14703,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get achievementsUnlockToasts => 'अनलॉक सूचनाएँ';
 
   @override
-  String get achievementsUnlockToastsSubtitle => 'बैज अनलॉक होने पर सूचना दिखाएँ';
+  String get achievementsUnlockToastsSubtitle =>
+      'बैज अनलॉक होने पर सूचना दिखाएँ';
 
   @override
   String get achievementsUnlockedNotification => 'उपलब्धि अनलॉक हुई';
@@ -13931,7 +14737,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get achievementsLeaderboard => 'लीडरबोर्ड';
 
   @override
-  String get achievementsLeaderboardSubtitle => 'इस सर्वर के अन्य यूज़र की तुलना में आपकी स्थिति';
+  String get achievementsLeaderboardSubtitle =>
+      'इस सर्वर के अन्य यूज़र की तुलना में आपकी स्थिति';
 
   @override
   String get achievementsRecap => 'रीकैप';
@@ -14019,19 +14826,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get achievementsRerollOffer => 'इस सेट को दूसरे सेट से बदलें';
 
   @override
-  String get achievementsRerollSpentDaily => 'आज उपयोग हो चुका, मध्यरात्रि UTC को फिर उपलब्ध होगा';
+  String get achievementsRerollSpentDaily =>
+      'आज उपयोग हो चुका, मध्यरात्रि UTC को फिर उपलब्ध होगा';
 
   @override
-  String get achievementsRerollSpentWeekly => 'इस सप्ताह उपयोग हो चुका, सोमवार UTC को फिर उपलब्ध होगा';
+  String get achievementsRerollSpentWeekly =>
+      'इस सप्ताह उपयोग हो चुका, सोमवार UTC को फिर उपलब्ध होगा';
 
   @override
   String get achievementsRerollConfirm => 'क्या इन क्वेस्ट को रीरोल करें?';
 
   @override
-  String get achievementsRerollConfirmBody => 'आपको हर दिन एक और हर सप्ताह एक रीरोल मिलता है, और इससे वह उपयोग हो जाएगा।';
+  String get achievementsRerollConfirmBody =>
+      'आपको हर दिन एक और हर सप्ताह एक रीरोल मिलता है, और इससे वह उपयोग हो जाएगा।';
 
   @override
-  String get achievementsRerollFailed => 'उन क्वेस्ट को रीरोल नहीं किया जा सका।';
+  String get achievementsRerollFailed =>
+      'उन क्वेस्ट को रीरोल नहीं किया जा सका।';
 
   @override
   String get achievementsSuggested => 'देखने के लिए सुझाए गए आइटम';
@@ -14046,13 +14857,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get achievementsLoadout => 'लोडआउट';
 
   @override
-  String get achievementsLoadoutSubtitle => 'खर्च करने के लिए स्कोर और आपके पास मौजूद बूस्ट';
+  String get achievementsLoadoutSubtitle =>
+      'खर्च करने के लिए स्कोर और आपके पास मौजूद बूस्ट';
 
   @override
   String get achievementsAppearance => 'दिखावट';
 
   @override
-  String get achievementsAppearanceSubtitle => 'आपकी प्रोफ़ाइल का अवतार और शीर्षक';
+  String get achievementsAppearanceSubtitle =>
+      'आपकी प्रोफ़ाइल का अवतार और शीर्षक';
 
   @override
   String get achievementsAvatars => 'अवतार';
@@ -14072,10 +14885,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get achievementsAppearanceEmpty => 'इस सर्वर पर लगाने के लिए कोई अवतार या शीर्षक नहीं है।';
+  String get achievementsAppearanceEmpty =>
+      'इस सर्वर पर लगाने के लिए कोई अवतार या शीर्षक नहीं है।';
 
   @override
-  String get achievementsAppearanceFailed => 'प्रोफ़ाइल का लुक बदला नहीं जा सका।';
+  String get achievementsAppearanceFailed =>
+      'प्रोफ़ाइल का लुक बदला नहीं जा सका।';
 
   @override
   String get achievementsPowerUps => 'पावर-अप';
@@ -14183,7 +14998,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get achievementsActivity => 'गतिविधि';
 
   @override
-  String get achievementsActivitySubtitle => 'सर्वर पर हाल ही में क्या अनलॉक हुआ';
+  String get achievementsActivitySubtitle =>
+      'सर्वर पर हाल ही में क्या अनलॉक हुआ';
 
   @override
   String achievementsActivityUnlocked(String user, String badge) {
@@ -14202,7 +15018,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get achievementsShopEmpty => 'फ़िलहाल बिक्री के लिए कुछ उपलब्ध नहीं है।';
+  String get achievementsShopEmpty =>
+      'फ़िलहाल बिक्री के लिए कुछ उपलब्ध नहीं है।';
 
   @override
   String get achievementsBuyConfirm => 'इसे खरीदें?';
@@ -14220,19 +15037,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get achievementsBoost => 'XP बूस्ट';
 
   @override
-  String get achievementsBoostBody => 'एक घंटे के लिए स्कोर दोगुना करता है. इसे दोबारा इस्तेमाल करने पर एक घंटे का समय फिर से शुरू हो जाता है।';
+  String get achievementsBoostBody =>
+      'एक घंटे के लिए स्कोर दोगुना करता है. इसे दोबारा इस्तेमाल करने पर एक घंटे का समय फिर से शुरू हो जाता है।';
 
   @override
   String get achievementsDoubleCredit => 'डबल क्रेडिट';
 
   @override
-  String get achievementsDoubleCreditBody => 'आप जो अगला आइटम पूरा करेंगे, उसकी गिनती बैज के लिए दोगुनी होगी।';
+  String get achievementsDoubleCreditBody =>
+      'आप जो अगला आइटम पूरा करेंगे, उसकी गिनती बैज के लिए दोगुनी होगी।';
 
   @override
   String get achievementsStreakFreeze => 'स्ट्रीक फ़्रीज़';
 
   @override
-  String get achievementsStreakFreezeBody => 'एक छूटे हुए दिन की भरपाई करता है. सिर्फ़ एक ही जमा किया जा सकता है।';
+  String get achievementsStreakFreezeBody =>
+      'एक छूटे हुए दिन की भरपाई करता है. सिर्फ़ एक ही जमा किया जा सकता है।';
 
   @override
   String achievementsPowerUpHeld(int count) {
@@ -14256,7 +15076,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get achievementsUsePowerUpBody => 'पुष्टि करते ही यह खर्च हो जाएगा।';
 
   @override
-  String get achievementsPowerUpFailed => 'उस पावर-अप का उपयोग नहीं किया जा सका।';
+  String get achievementsPowerUpFailed =>
+      'उस पावर-अप का उपयोग नहीं किया जा सका।';
 
   @override
   String get achievementsHours => 'घंटे';
@@ -14296,13 +15117,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get friends => 'दोस्त';
 
   @override
-  String get friendsSubtitle => 'देखें कौन ऑनलाइन है और इस सर्वर पर लोगों से चैट करें';
+  String get friendsSubtitle =>
+      'देखें कौन ऑनलाइन है और इस सर्वर पर लोगों से चैट करें';
 
   @override
   String get friendsShowButton => 'दोस्त बटन दिखाएँ';
 
   @override
-  String get friendsShowButtonSubtitle => 'Achievement Badges प्लगइन से दोस्त और चैट';
+  String get friendsShowButtonSubtitle =>
+      'Achievement Badges प्लगइन से दोस्त और चैट';
 
   @override
   String get friendsMessages => 'संदेश';
@@ -14353,7 +15176,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get friendsOffline => 'ऑफ़लाइन';
 
   @override
-  String get friendsNone => 'अभी कोई दोस्त नहीं है. उन्हें यहाँ देखने के लिए इस सर्वर से लोगों को जोड़ें।';
+  String get friendsNone =>
+      'अभी कोई दोस्त नहीं है. उन्हें यहाँ देखने के लिए इस सर्वर से लोगों को जोड़ें।';
 
   @override
   String friendsWatching(String title) {
@@ -14371,10 +15195,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get friendsLoadFailed => 'यह लोड नहीं हो सका. अपना कनेक्शन जाँचें और फिर से प्रयास करें।';
+  String get friendsLoadFailed =>
+      'यह लोड नहीं हो सका. अपना कनेक्शन जाँचें और फिर से प्रयास करें।';
 
   @override
-  String get friendsActionFailed => 'ऐसा नहीं हो सका. थोड़ी देर में फिर से कोशिश करें।';
+  String get friendsActionFailed =>
+      'ऐसा नहीं हो सका. थोड़ी देर में फिर से कोशिश करें।';
 
   @override
   String get friendsIncoming => 'आपकी प्रतीक्षा में';
@@ -14468,25 +15294,29 @@ class AppLocalizationsHi extends AppLocalizations {
   String get friendsHideNowPlaying => 'जो देख रहे हैं, उसे छिपाएँ';
 
   @override
-  String get friendsHideNowPlayingSubtitle => 'दोस्त आपको ऑनलाइन देखेंगे, लेकिन यह नहीं कि क्या चल रहा है';
+  String get friendsHideNowPlayingSubtitle =>
+      'दोस्त आपको ऑनलाइन देखेंगे, लेकिन यह नहीं कि क्या चल रहा है';
 
   @override
   String get friendsHideLastWatched => 'आखिरी बार देखा गया आइटम छिपाएँ';
 
   @override
-  String get friendsHideLastWatchedSubtitle => 'ऑफ़लाइन रहने पर दोस्त यह नहीं देख पाएँगे कि आपने पिछली बार क्या देखा था';
+  String get friendsHideLastWatchedSubtitle =>
+      'ऑफ़लाइन रहने पर दोस्त यह नहीं देख पाएँगे कि आपने पिछली बार क्या देखा था';
 
   @override
   String get friendsMessageNotifications => 'मैसेज सूचनाएँ';
 
   @override
-  String get friendsMessageNotificationsSubtitle => 'जब कोई दोस्त आपको संदेश भेजे तो बैनर दिखाएँ';
+  String get friendsMessageNotificationsSubtitle =>
+      'जब कोई दोस्त आपको संदेश भेजे तो बैनर दिखाएँ';
 
   @override
   String get friendsMuteDuringPlayback => 'प्लेबैक के दौरान म्यूट करें';
 
   @override
-  String get friendsMuteDuringPlaybackSubtitle => 'वीडियो या गेम चलते समय कोई मैसेज बैनर नहीं';
+  String get friendsMuteDuringPlaybackSubtitle =>
+      'वीडियो या गेम चलते समय कोई मैसेज बैनर नहीं';
 
   @override
   String get friendsSaveFailed => 'आपकी सेटिंग्स सहेजी नहीं जा सकीं।';
@@ -14601,7 +15431,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get chatLeave => 'समूह छोड़ दें';
 
   @override
-  String get chatLeaveBody => 'क्या इस ग्रुप से बाहर निकलना चाहते हैं? फिर से जुड़ने के लिए किसी को आपको वापस जोड़ना होगा।';
+  String get chatLeaveBody =>
+      'क्या इस ग्रुप से बाहर निकलना चाहते हैं? फिर से जुड़ने के लिए किसी को आपको वापस जोड़ना होगा।';
 
   @override
   String get chatCreate => 'समूह बनाना';
@@ -14618,16 +15449,20 @@ class AppLocalizationsHi extends AppLocalizations {
   String get chatImageTooLarge => 'यह इमेज 8 MB से बड़ी है।';
 
   @override
-  String get chatImageUnsupported => 'केवल PNG, JPEG, GIF और WebP इमेज ही भेजी जा सकती हैं।';
+  String get chatImageUnsupported =>
+      'केवल PNG, JPEG, GIF और WebP इमेज ही भेजी जा सकती हैं।';
 
   @override
-  String get embeddedBrowserNotAvailable => 'इस प्लेटफ़ॉर्म पर एम्बेडेड ब्राउज़र उपलब्ध नहीं है।';
+  String get embeddedBrowserNotAvailable =>
+      'इस प्लेटफ़ॉर्म पर एम्बेडेड ब्राउज़र उपलब्ध नहीं है।';
 
   @override
-  String get adminRestartServerConfirmation => 'क्या आप वाकई सर्वर को रीस्टार्ट करना चाहते हैं?';
+  String get adminRestartServerConfirmation =>
+      'क्या आप वाकई सर्वर को रीस्टार्ट करना चाहते हैं?';
 
   @override
-  String get adminShutdownServerConfirmation => 'क्या आप वाकई सर्वर को बंद करना चाहते हैं? आपको इसे मैन्युअल रूप से फिर से शुरू करना होगा।';
+  String get adminShutdownServerConfirmation =>
+      'क्या आप वाकई सर्वर को बंद करना चाहते हैं? आपको इसे मैन्युअल रूप से फिर से शुरू करना होगा।';
 
   @override
   String get internal => 'आंतरिक';
@@ -14642,13 +15477,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminNoUsersFound => 'कोई उपयोगकर्ता नहीं मिला';
 
   @override
-  String get adminNoUsersMatchSearch => 'आपकी खोज से कोई उपयोगकर्ता मेल नहीं खाता';
+  String get adminNoUsersMatchSearch =>
+      'आपकी खोज से कोई उपयोगकर्ता मेल नहीं खाता';
 
   @override
   String get adminNoDevicesFound => 'कोई डिवाइस नहीं मिला';
 
   @override
-  String get adminNoDevicesMatchCurrentFilters => 'मौजूदा फ़िल्टर से कोई डिवाइस मेल नहीं खाता';
+  String get adminNoDevicesMatchCurrentFilters =>
+      'मौजूदा फ़िल्टर से कोई डिवाइस मेल नहीं खाता';
 
   @override
   String get remoteAccess => 'रिमोट एक्सेस';
@@ -14657,10 +15494,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get localOnly => 'केवल लोकल';
 
   @override
-  String get adminMediaAnalyticsLoadFailed => 'मीडिया एनालिटिक्स लोड नहीं हो सका';
+  String get adminMediaAnalyticsLoadFailed =>
+      'मीडिया एनालिटिक्स लोड नहीं हो सका';
 
   @override
-  String get analyticsCombinedAcrossLibraries => 'सभी मीडिया लाइब्रेरी का संयुक्त एनालिटिक्स।';
+  String get analyticsCombinedAcrossLibraries =>
+      'सभी मीडिया लाइब्रेरी का संयुक्त एनालिटिक्स।';
 
   @override
   String get analyticsTopArtists => 'टॉप कलाकार';
@@ -14683,7 +15522,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get analyticsNoIndexedMediaTotals => 'इस चयन के लिए अभी कोई इंडेक्स किया गया मीडिया कुल उपलब्ध नहीं है।';
+  String get analyticsNoIndexedMediaTotals =>
+      'इस चयन के लिए अभी कोई इंडेक्स किया गया मीडिया कुल उपलब्ध नहीं है।';
 
   @override
   String get analyticsLibraryDetails => 'लाइब्रेरी विवरण';
@@ -14733,7 +15573,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get adminServerPathWeb => 'Web';
 
   @override
-  String get adminNoServerPathsReturned => 'इस सर्वर ने कोई सर्वर पाथ नहीं लौटाया।';
+  String get adminNoServerPathsReturned =>
+      'इस सर्वर ने कोई सर्वर पाथ नहीं लौटाया।';
 
   @override
   String adminPercentUsed(int percent) {
@@ -14793,7 +15634,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get noReadableBookEndpointAvailable => 'कोई पठनीय बुक एंडपॉइंट उपलब्ध नहीं';
+  String get noReadableBookEndpointAvailable =>
+      'कोई पठनीय बुक एंडपॉइंट उपलब्ध नहीं';
 
   @override
   String unsupportedComicArchiveFormat(String extension) {
@@ -14801,22 +15643,27 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get cbrExtractionPluginUnavailable => 'इस प्लेटफ़ॉर्म पर CBR एक्सट्रैक्शन प्लगइन उपलब्ध नहीं है।';
+  String get cbrExtractionPluginUnavailable =>
+      'इस प्लेटफ़ॉर्म पर CBR एक्सट्रैक्शन प्लगइन उपलब्ध नहीं है।';
 
   @override
-  String get failedToExtractCbrArchive => '.cbr आर्काइव एक्सट्रैक्ट नहीं हो सका।';
+  String get failedToExtractCbrArchive =>
+      '.cbr आर्काइव एक्सट्रैक्ट नहीं हो सका।';
 
   @override
-  String get cb7ExtractionUnavailable => 'इस प्लेटफ़ॉर्म पर CB7 एक्सट्रैक्शन उपलब्ध नहीं है।';
+  String get cb7ExtractionUnavailable =>
+      'इस प्लेटफ़ॉर्म पर CB7 एक्सट्रैक्शन उपलब्ध नहीं है।';
 
   @override
-  String get cb7ExtractionPluginUnavailable => 'इस प्लेटफ़ॉर्म पर CB7 एक्सट्रैक्शन प्लगइन उपलब्ध नहीं है।';
+  String get cb7ExtractionPluginUnavailable =>
+      'इस प्लेटफ़ॉर्म पर CB7 एक्सट्रैक्शन प्लगइन उपलब्ध नहीं है।';
 
   @override
   String get autoHdrSwitching => 'ऑटो HDR स्विचिंग';
 
   @override
-  String get autoHdrSwitchingDescription => 'HDR वीडियो प्लेबैक के लिए HDR अपने आप चालू करें और बाहर निकलने पर डिस्प्ले मोड बहाल करें।';
+  String get autoHdrSwitchingDescription =>
+      'HDR वीडियो प्लेबैक के लिए HDR अपने आप चालू करें और बाहर निकलने पर डिस्प्ले मोड बहाल करें।';
 
   @override
   String get whenFullscreen => 'फ़ुलस्क्रीन में';
@@ -14831,7 +15678,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get clearAllArtworkButton => 'सारा आर्टवर्क हटाएँ?';
 
   @override
-  String get clearAllArtworkWarning => 'क्या आप वाकई सारा डाउनलोड किया गया आर्टवर्क हटाना चाहते हैं?';
+  String get clearAllArtworkWarning =>
+      'क्या आप वाकई सारा डाउनलोड किया गया आर्टवर्क हटाना चाहते हैं?';
 
   @override
   String get confirmClear => 'हटाने की पुष्टि करें';
@@ -14848,7 +15696,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get resolutionLabel => 'रिज़ॉल्यूशन: ';
 
   @override
-  String get onlyShowInterfaceLanguage => 'केवल इंटरफ़ेस भाषा वाला आर्टवर्क दिखाएँ';
+  String get onlyShowInterfaceLanguage =>
+      'केवल इंटरफ़ेस भाषा वाला आर्टवर्क दिखाएँ';
 
   @override
   String get confirmClearAll => 'सब हटाने की पुष्टि करें';
@@ -15108,7 +15957,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get audiobookDelete => 'मिटाएँ';
 
   @override
-  String get subtitlePreferencesDescription => 'सबटाइटल मोड, डिफ़ॉल्ट भाषाएँ, दिखावट और रेंडरिंग विकल्प बदलें।';
+  String get subtitlePreferencesDescription =>
+      'सबटाइटल मोड, डिफ़ॉल्ट भाषाएँ, दिखावट और रेंडरिंग विकल्प बदलें।';
 
   @override
   String get subtitleRendering => 'सबटाइटल रेंडरिंग';
@@ -15135,18 +15985,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get libraryWriteAccessHowToFix => 'इसे कैसे ठीक करें:';
 
   @override
-  String get libraryWriteAccessFixSteps => '1. सर्वर पर अपने मीडिया लाइब्रेरी फ़ोल्डर के लिए Jellyfin सेवा उपयोगकर्ता (जैसे jellyfin या Docker PUID/PGID) को राइट अनुमतियाँ दें।\n\n2. या, अपने Jellyfin Dashboard -> Libraries पर जाएँ, इस लाइब्रेरी को संपादित करें, और आर्टवर्क को Jellyfin के आंतरिक डेटाबेस में सहेजने के लिए \'Save artwork into media folders\' बंद करें।';
+  String get libraryWriteAccessFixSteps =>
+      '1. सर्वर पर अपने मीडिया लाइब्रेरी फ़ोल्डर के लिए Jellyfin सेवा उपयोगकर्ता (जैसे jellyfin या Docker PUID/PGID) को राइट अनुमतियाँ दें।\n\n2. या, अपने Jellyfin Dashboard -> Libraries पर जाएँ, इस लाइब्रेरी को संपादित करें, और आर्टवर्क को Jellyfin के आंतरिक डेटाबेस में सहेजने के लिए \'Save artwork into media folders\' बंद करें।';
 
   @override
   String get dismiss => 'खारिज करें';
 
   @override
-  String libraryWriteAccessProactiveBody(String libraryName, String failedPath) {
+  String libraryWriteAccessProactiveBody(
+    String libraryName,
+    String failedPath,
+  ) {
     return 'आपकी \"$libraryName\" लाइब्रेरी आर्टवर्क को सीधे मीडिया फ़ोल्डर में सहेजने के लिए कॉन्फ़िगर है (\'Save artwork into media folders\' चालू है)। हालाँकि, Jellyfin ने राइट एक्सेस जाँचा और उसे इस डायरेक्टरी में फ़ाइलें लिखने की अनुमति नहीं है:\n\n$failedPath';
   }
 
   @override
-  String get libraryWriteAccessReactiveBody => 'लगता है Jellyfin आर्टवर्क अपडेट नहीं कर सका। आपकी लाइब्रेरी आर्टवर्क को सीधे मीडिया फ़ोल्डर में सहेजने के लिए कॉन्फ़िगर है (\'Save artwork into media folders\' चालू है)। यह त्रुटि आम तौर पर तब होती है जब Jellyfin सर्वर प्रोसेस के पास आपकी मीडिया डायरेक्टरी में फ़ाइलें लिखने की अनुमति नहीं होती।';
+  String get libraryWriteAccessReactiveBody =>
+      'लगता है Jellyfin आर्टवर्क अपडेट नहीं कर सका। आपकी लाइब्रेरी आर्टवर्क को सीधे मीडिया फ़ोल्डर में सहेजने के लिए कॉन्फ़िगर है (\'Save artwork into media folders\' चालू है)। यह त्रुटि आम तौर पर तब होती है जब Jellyfin सर्वर प्रोसेस के पास आपकी मीडिया डायरेक्टरी में फ़ाइलें लिखने की अनुमति नहीं होती।';
 
   @override
   String get replay => 'फिर से चलाएँ';
@@ -15184,7 +16039,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get forced => 'फ़ोर्स्ड';
 
   @override
-  String get transcodeContainerNotSupported => 'प्लेयर इस कंटेनर फ़ॉर्मेट का समर्थन नहीं करता।';
+  String get transcodeContainerNotSupported =>
+      'प्लेयर इस कंटेनर फ़ॉर्मेट का समर्थन नहीं करता।';
 
   @override
   String get transcodeVideoCodecNotSupported => 'वीडियो कोडेक समर्थित नहीं है।';
@@ -15193,37 +16049,47 @@ class AppLocalizationsHi extends AppLocalizations {
   String get transcodeAudioCodecNotSupported => 'ऑडियो कोडेक समर्थित नहीं है।';
 
   @override
-  String get transcodeSubtitleCodecNotSupported => 'सबटाइटल फ़ॉर्मेट समर्थित नहीं है (बर्निंग ज़रूरी है)।';
+  String get transcodeSubtitleCodecNotSupported =>
+      'सबटाइटल फ़ॉर्मेट समर्थित नहीं है (बर्निंग ज़रूरी है)।';
 
   @override
-  String get transcodeAudioProfileNotSupported => 'ऑडियो प्रोफ़ाइल समर्थित नहीं है।';
+  String get transcodeAudioProfileNotSupported =>
+      'ऑडियो प्रोफ़ाइल समर्थित नहीं है।';
 
   @override
-  String get transcodeVideoProfileNotSupported => 'वीडियो प्रोफ़ाइल समर्थित नहीं है।';
+  String get transcodeVideoProfileNotSupported =>
+      'वीडियो प्रोफ़ाइल समर्थित नहीं है।';
 
   @override
   String get transcodeVideoLevelNotSupported => 'वीडियो लेवल समर्थित नहीं है।';
 
   @override
-  String get transcodeVideoResolutionNotSupported => 'यह डिवाइस इस वीडियो रिज़ॉल्यूशन का समर्थन नहीं करता।';
+  String get transcodeVideoResolutionNotSupported =>
+      'यह डिवाइस इस वीडियो रिज़ॉल्यूशन का समर्थन नहीं करता।';
 
   @override
-  String get transcodeVideoBitDepthNotSupported => 'वीडियो बिट डेप्थ समर्थित नहीं है।';
+  String get transcodeVideoBitDepthNotSupported =>
+      'वीडियो बिट डेप्थ समर्थित नहीं है।';
 
   @override
-  String get transcodeVideoFramerateNotSupported => 'वीडियो फ़्रेमरेट समर्थित नहीं है।';
+  String get transcodeVideoFramerateNotSupported =>
+      'वीडियो फ़्रेमरेट समर्थित नहीं है।';
 
   @override
-  String get transcodeContainerBitrateExceedsLimit => 'फ़ाइल बिटरेट प्लेयर की स्ट्रीमिंग सीमा से अधिक है।';
+  String get transcodeContainerBitrateExceedsLimit =>
+      'फ़ाइल बिटरेट प्लेयर की स्ट्रीमिंग सीमा से अधिक है।';
 
   @override
-  String get transcodeVideoBitrateExceedsLimit => 'वीडियो बिटरेट स्ट्रीमिंग सीमा से अधिक है।';
+  String get transcodeVideoBitrateExceedsLimit =>
+      'वीडियो बिटरेट स्ट्रीमिंग सीमा से अधिक है।';
 
   @override
-  String get transcodeAudioBitrateExceedsLimit => 'ऑडियो बिटरेट स्ट्रीमिंग सीमा से अधिक है।';
+  String get transcodeAudioBitrateExceedsLimit =>
+      'ऑडियो बिटरेट स्ट्रीमिंग सीमा से अधिक है।';
 
   @override
-  String get transcodeAudioChannelsNotSupported => 'ऑडियो चैनलों की संख्या समर्थित नहीं है।';
+  String get transcodeAudioChannelsNotSupported =>
+      'ऑडियो चैनलों की संख्या समर्थित नहीं है।';
 
   @override
   String transcodeAudioCodecWithCodec(String codec) {
@@ -15241,19 +16107,24 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get transcodeAudioChannelsHint => 'सुझाव: ऑडियो सेटिंग्स में \'अधिकतम ऑडियो चैनल\' या मल्टीचैनल डाउनमिक्सिंग एडजस्ट करें।';
+  String get transcodeAudioChannelsHint =>
+      'सुझाव: ऑडियो सेटिंग्स में \'अधिकतम ऑडियो चैनल\' या मल्टीचैनल डाउनमिक्सिंग एडजस्ट करें।';
 
   @override
-  String get transcodeSubtitleBurnInAssDisabled => 'डायरेक्ट प्ले बंद है, इसलिए ASS/SSA सबटाइटल के लिए ट्रांसकोडिंग ज़रूरी है।';
+  String get transcodeSubtitleBurnInAssDisabled =>
+      'डायरेक्ट प्ले बंद है, इसलिए ASS/SSA सबटाइटल के लिए ट्रांसकोडिंग ज़रूरी है।';
 
   @override
-  String get transcodeSubtitleBurnInAssHint => 'सुझाव: बिना ट्रांसकोड के सीधे चलाने के लिए प्लेबैक सेटिंग्स में \'ASS/SSA डायरेक्ट प्ले\' चालू करें।';
+  String get transcodeSubtitleBurnInAssHint =>
+      'सुझाव: बिना ट्रांसकोड के सीधे चलाने के लिए प्लेबैक सेटिंग्स में \'ASS/SSA डायरेक्ट प्ले\' चालू करें।';
 
   @override
-  String get transcodeSubtitleBurnInPgsDisabled => 'डायरेक्ट प्ले बंद होने के कारण PGS सबटाइटल के लिए ट्रांसकोडिंग ज़रूरी है।';
+  String get transcodeSubtitleBurnInPgsDisabled =>
+      'डायरेक्ट प्ले बंद होने के कारण PGS सबटाइटल के लिए ट्रांसकोडिंग ज़रूरी है।';
 
   @override
-  String get transcodeSubtitleBurnInPgsHint => 'सुझाव: बिना ट्रांसकोड के सीधे चलाने के लिए प्लेबैक सेटिंग्स में \'PGS डायरेक्ट प्ले\' चालू करें।';
+  String get transcodeSubtitleBurnInPgsHint =>
+      'सुझाव: बिना ट्रांसकोड के सीधे चलाने के लिए प्लेबैक सेटिंग्स में \'PGS डायरेक्ट प्ले\' चालू करें।';
 
   @override
   String transcodeSubtitleNotSupportedWithCodec(String codec) {
@@ -15261,62 +16132,84 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String transcodeBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
+  String transcodeBitrateExceededWithValues(
+    String fileBitrate,
+    String maxBitrate,
+  ) {
     return 'फ़ाइल बिटरेट ($fileBitrate) निर्धारित स्ट्रीमिंग सीमा ($maxBitrate) से अधिक है।';
   }
 
   @override
-  String transcodeServerBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
+  String transcodeServerBitrateExceededWithValues(
+    String fileBitrate,
+    String maxBitrate,
+  ) {
     return 'फ़ाइल बिटरेट ($fileBitrate) सर्वर पर सेट स्ट्रीमिंग सीमा ($maxBitrate) से अधिक है।';
   }
 
   @override
-  String get transcodeBitrateHint => 'सुझाव: डायरेक्ट स्ट्रीमिंग की अनुमति देने के लिए प्लेबैक सेटिंग्स में \'अधिकतम स्ट्रीमिंग बिटरेट\' बढ़ाएँ।';
+  String get transcodeBitrateHint =>
+      'सुझाव: डायरेक्ट स्ट्रीमिंग की अनुमति देने के लिए प्लेबैक सेटिंग्स में \'अधिकतम स्ट्रीमिंग बिटरेट\' बढ़ाएँ।';
 
   @override
-  String get transcodeResolutionHint => 'सुझाव: डायरेक्ट स्ट्रीमिंग की अनुमति देने के लिए प्लेबैक सेटिंग्स में \'अधिकतम रेज़ोल्यूशन\' बढ़ाएँ।';
+  String get transcodeResolutionHint =>
+      'सुझाव: डायरेक्ट स्ट्रीमिंग की अनुमति देने के लिए प्लेबैक सेटिंग्स में \'अधिकतम रेज़ोल्यूशन\' बढ़ाएँ।';
 
   @override
-  String get transcodeVideoRangeNotSupported => 'यह डिस्प्ले वीडियो डायनामिक रेंज (जैसे Dolby Vision / HDR) को सपोर्ट नहीं करता है।';
+  String get transcodeVideoRangeNotSupported =>
+      'यह डिस्प्ले वीडियो डायनामिक रेंज (जैसे Dolby Vision / HDR) को सपोर्ट नहीं करता है।';
 
   @override
-  String get transcodeDolbyVisionProfile7ElDisabled => 'Dolby Vision प्रोफ़ाइल 7 एन्हांसमेंट लेयर डायरेक्ट प्ले बंद है।';
+  String get transcodeDolbyVisionProfile7ElDisabled =>
+      'Dolby Vision प्रोफ़ाइल 7 एन्हांसमेंट लेयर डायरेक्ट प्ले बंद है।';
 
   @override
-  String get transcodeDolbyVisionProfile7ElHint => 'सुझाव: यदि आपका डिस्प्ले इसे सपोर्ट करता है, तो प्लेबैक सेटिंग्स में \'Dolby Vision प्रोफ़ाइल 7 डायरेक्ट प्ले\' चालू करें।';
+  String get transcodeDolbyVisionProfile7ElHint =>
+      'सुझाव: यदि आपका डिस्प्ले इसे सपोर्ट करता है, तो प्लेबैक सेटिंग्स में \'Dolby Vision प्रोफ़ाइल 7 डायरेक्ट प्ले\' चालू करें।';
 
   @override
-  String get transcodeDolbyVisionFallbackPreferenceTranscode => 'यूज़र सेटिंग्स के अनुसार Dolby Vision फ़ॉलबैक के लिए ट्रांसकोड को प्राथमिकता दी गई है।';
+  String get transcodeDolbyVisionFallbackPreferenceTranscode =>
+      'यूज़र सेटिंग्स के अनुसार Dolby Vision फ़ॉलबैक के लिए ट्रांसकोड को प्राथमिकता दी गई है।';
 
   @override
-  String get transcodeDolbyVisionFallbackHint => 'सुझाव: ट्रांसकोड से बचने के लिए प्लेबैक सेटिंग्स में \'Dolby Vision फ़ॉलबैक\' को \'HDR10 के रूप में चलाएँ\' पर सेट करें।';
+  String get transcodeDolbyVisionFallbackHint =>
+      'सुझाव: ट्रांसकोड से बचने के लिए प्लेबैक सेटिंग्स में \'Dolby Vision फ़ॉलबैक\' को \'HDR10 के रूप में चलाएँ\' पर सेट करें।';
 
   @override
-  String get transcodeDisplayReportsNoHdr => 'कनेक्टेड डिस्प्ले से HDR या Dolby Vision सपोर्ट की जानकारी नहीं मिली।';
+  String get transcodeDisplayReportsNoHdr =>
+      'कनेक्टेड डिस्प्ले से HDR या Dolby Vision सपोर्ट की जानकारी नहीं मिली।';
 
   @override
-  String get transcodeDisplayLacksHdr10ForFallback => 'कनेक्टेड डिस्प्ले में Dolby Vision फ़ॉलबैक के लिए ज़रूरी HDR10 सपोर्ट नहीं है।';
+  String get transcodeDisplayLacksHdr10ForFallback =>
+      'कनेक्टेड डिस्प्ले में Dolby Vision फ़ॉलबैक के लिए ज़रूरी HDR10 सपोर्ट नहीं है।';
 
   @override
-  String get transcodeAudioSampleRateNotSupported => 'ऑडियो सैंपल रेट समर्थित नहीं है।';
+  String get transcodeAudioSampleRateNotSupported =>
+      'ऑडियो सैंपल रेट समर्थित नहीं है।';
 
   @override
-  String get transcodeAudioBitDepthNotSupported => 'ऑडियो बिट डेप्थ समर्थित नहीं है।';
+  String get transcodeAudioBitDepthNotSupported =>
+      'ऑडियो बिट डेप्थ समर्थित नहीं है।';
 
   @override
-  String get transcodeRefFramesNotSupported => 'वीडियो रेफ़रेंस फ़्रेम प्लेयर की सीमा से अधिक हैं।';
+  String get transcodeRefFramesNotSupported =>
+      'वीडियो रेफ़रेंस फ़्रेम प्लेयर की सीमा से अधिक हैं।';
 
   @override
-  String get transcodeAnamorphicVideoNotSupported => 'एनामॉर्फ़िक वीडियो समर्थित नहीं है।';
+  String get transcodeAnamorphicVideoNotSupported =>
+      'एनामॉर्फ़िक वीडियो समर्थित नहीं है।';
 
   @override
-  String get transcodeInterlacedVideoNotSupported => 'इंटरलेस्ड वीडियो समर्थित नहीं है।';
+  String get transcodeInterlacedVideoNotSupported =>
+      'इंटरलेस्ड वीडियो समर्थित नहीं है।';
 
   @override
-  String get transcodeSecondaryAudioNotSupported => 'सेकेंडरी ऑडियो स्ट्रीम के लिए ट्रांसकोडिंग ज़रूरी है।';
+  String get transcodeSecondaryAudioNotSupported =>
+      'सेकेंडरी ऑडियो स्ट्रीम के लिए ट्रांसकोडिंग ज़रूरी है।';
 
   @override
-  String get transcodeDirectPlayError => 'इस मीडिया फ़ॉर्मैट के लिए डायरेक्ट प्ले समर्थित नहीं है।';
+  String get transcodeDirectPlayError =>
+      'इस मीडिया फ़ॉर्मैट के लिए डायरेक्ट प्ले समर्थित नहीं है।';
 
   @override
   String get sortServerOrder => 'सर्वर क्रम';
@@ -15372,7 +16265,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get impellerRendering => 'रेंडरिंग इंजन (Impeller)';
 
   @override
-  String get impellerRenderingSubtitle => 'Impeller, Flutter का आधुनिक GPU रेंडरर है जो एनिमेशन को स्मूद बनाता है और अटकन कम करता है। कुछ TV बॉक्स और पुराने GPU पर यह ग्लिच या ब्लैक वीडियो दे सकता है; ऐसा दिखे तो इसे बंद कर दें। स्वचालित आपके डिवाइस के लिए सबसे अच्छा डिफ़ॉल्ट चुनता है। लागू करने के लिए BooPlayer को फिर से शुरू करें।';
+  String get impellerRenderingSubtitle =>
+      'Impeller, Flutter का आधुनिक GPU रेंडरर है जो एनिमेशन को स्मूद बनाता है और अटकन कम करता है। कुछ TV बॉक्स और पुराने GPU पर यह ग्लिच या ब्लैक वीडियो दे सकता है; ऐसा दिखे तो इसे बंद कर दें। स्वचालित आपके डिवाइस के लिए सबसे अच्छा डिफ़ॉल्ट चुनता है। लागू करने के लिए BooPlayer को फिर से शुरू करें।';
 
   @override
   String get impellerAuto => 'स्वचालित';
@@ -15387,7 +16281,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get impellerRestartTitle => 'पुनः आरंभ ज़रूरी';
 
   @override
-  String get impellerRestartMessage => 'रेंडरिंग इंजन बदलने के लिए BooPlayer को फिर से शुरू करना होगा। ऐप अभी बंद करें, फिर लागू करने के लिए उसे दोबारा खोलें।';
+  String get impellerRestartMessage =>
+      'रेंडरिंग इंजन बदलने के लिए BooPlayer को फिर से शुरू करना होगा। ऐप अभी बंद करें, फिर लागू करने के लिए उसे दोबारा खोलें।';
 
   @override
   String get impellerCloseNow => 'ऐप अभी बंद करें';
@@ -15518,7 +16413,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get playbackTimeDisplay => 'प्रोग्रेस बार समय';
 
   @override
-  String get settingsPlaybackTimeDisplayDescription => 'चुनें कि प्लेबैक प्रोग्रेस बार के आस-पास कौन-से समय लेबल दिखें।';
+  String get settingsPlaybackTimeDisplayDescription =>
+      'चुनें कि प्लेबैक प्रोग्रेस बार के आस-पास कौन-से समय लेबल दिखें।';
 
   @override
   String get playbackTimeTotal => 'कुल अवधि';
@@ -15539,7 +16435,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get playbackTimeMusicSection => 'म्यूज़िक प्लेयर';
 
   @override
-  String get playbackTimeSlotDescription => 'चुनें कि यहाँ क्या दिखाया जाए, या इसे छिपाएँ।';
+  String get playbackTimeSlotDescription =>
+      'चुनें कि यहाँ क्या दिखाया जाए, या इसे छिपाएँ।';
 
   @override
   String get playbackTimeAboveBarLeft => 'बार के ऊपर, बाएँ';
@@ -15560,7 +16457,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get playbackTimeBelowBarRight => 'बार के नीचे, दाएँ';
 
   @override
-  String get settingsMusicPlaybackTimeDescription => 'चुनें कि म्यूज़िक प्रोग्रेस बार के दाईं ओर क्या दिखाया जाए।';
+  String get settingsMusicPlaybackTimeDescription =>
+      'चुनें कि म्यूज़िक प्रोग्रेस बार के दाईं ओर क्या दिखाया जाए।';
 
   @override
   String get groupByTitle => 'समूह बनाएँ';
@@ -15741,7 +16639,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get subtitleHdrSeparate => 'अलग HDR स्टाइल';
 
   @override
-  String get subtitleHdrSeparateSubtitle => 'HDR में सफ़ेद रंग SDR की तुलना में कहीं ज़्यादा चमकदार होता है, इसलिए यहाँ हल्की स्टाइल आँखों की चकाचौंध से बचाती है';
+  String get subtitleHdrSeparateSubtitle =>
+      'HDR में सफ़ेद रंग SDR की तुलना में कहीं ज़्यादा चमकदार होता है, इसलिए यहाँ हल्की स्टाइल आँखों की चकाचौंध से बचाती है';
 
   @override
   String get subtitleBold => 'बोल्ड टेक्स्ट';
@@ -15753,7 +16652,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get subtitleFont => 'फ़ॉन्ट';
 
   @override
-  String get subtitleFontDescription => 'पहली बार चुनने पर फ़ॉन्ट Google Fonts से डाउनलोड होते हैं';
+  String get subtitleFontDescription =>
+      'पहली बार चुनने पर फ़ॉन्ट Google Fonts से डाउनलोड होते हैं';
 
   @override
   String subtitleFontDownloadFailed(String font) {
@@ -15776,7 +16676,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get scrollSensitivity => 'स्क्रॉल सेंसिटिविटी';
 
   @override
-  String get scrollSensitivitySubtitle => 'माउस व्हील के एक नॉच से कितनी दूरी स्क्रॉल हो';
+  String get scrollSensitivitySubtitle =>
+      'माउस व्हील के एक नॉच से कितनी दूरी स्क्रॉल हो';
 
   @override
   String get mediaDetailsAndSpoilers => 'मीडिया विवरण और स्पॉइलर';
@@ -15785,19 +16686,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get openTrailersExternally => 'ट्रेलर बाहरी ऐप में खोलें';
 
   @override
-  String get openTrailersExternallySubtitle => 'ट्रेलर बिल्ट-इन प्लेयर के बजाय YouTube ऐप या ब्राउज़र में खुलते हैं';
+  String get openTrailersExternallySubtitle =>
+      'ट्रेलर बिल्ट-इन प्लेयर के बजाय YouTube ऐप या ब्राउज़र में खुलते हैं';
 
   @override
   String get hideDetailsMediaDescription => 'मीडिया विवरण छिपाएँ';
 
   @override
-  String get hideDetailsMediaDescriptionSubtitle => 'फ़िल्म या एपिसोड का विवरण छिपाएँ।';
+  String get hideDetailsMediaDescriptionSubtitle =>
+      'फ़िल्म या एपिसोड का विवरण छिपाएँ।';
 
   @override
-  String get toggleMediaDescriptionVisibility => 'मीडिया विवरण दिखाएँ या छिपाएँ';
+  String get toggleMediaDescriptionVisibility =>
+      'मीडिया विवरण दिखाएँ या छिपाएँ';
 
   @override
-  String get toggleMediaDescriptionVisibilityDescription => 'अलग-अलग विवरण पेज पर मीडिया विवरण छिपाएँ।';
+  String get toggleMediaDescriptionVisibilityDescription =>
+      'अलग-अलग विवरण पेज पर मीडिया विवरण छिपाएँ।';
 
   @override
   String get mediaDescriptionVisibilityTitle => 'मीडिया विवरण दृश्यता';
@@ -15806,61 +16711,71 @@ class AppLocalizationsHi extends AppLocalizations {
   String get hideMediaDescriptionMovie => 'फ़िल्म पेज';
 
   @override
-  String get hideMediaDescriptionMovieSubtitle => 'फ़िल्म विवरण पेज पर विवरण छिपाएँ';
+  String get hideMediaDescriptionMovieSubtitle =>
+      'फ़िल्म विवरण पेज पर विवरण छिपाएँ';
 
   @override
   String get hideMediaDescriptionShow => 'शो पेज';
 
   @override
-  String get hideMediaDescriptionShowSubtitle => 'टीवी शो के डिटेल पेजों पर विवरण छिपाएँ';
+  String get hideMediaDescriptionShowSubtitle =>
+      'टीवी शो के डिटेल पेजों पर विवरण छिपाएँ';
 
   @override
   String get hideMediaDescriptionSeason => 'सीज़न पेज';
 
   @override
-  String get hideMediaDescriptionSeasonSubtitle => 'सीज़न के डिटेल पेजों पर विवरण छिपाएँ';
+  String get hideMediaDescriptionSeasonSubtitle =>
+      'सीज़न के डिटेल पेजों पर विवरण छिपाएँ';
 
   @override
   String get hideMediaDescriptionEpisode => 'एपिसोड पेज';
 
   @override
-  String get hideMediaDescriptionEpisodeSubtitle => 'एपिसोड के डिटेल पेजों, सीज़न एपिसोड सूचियों और प्लेयर ड्रॉअर में विवरण छिपाएँ';
+  String get hideMediaDescriptionEpisodeSubtitle =>
+      'एपिसोड के डिटेल पेजों, सीज़न एपिसोड सूचियों और प्लेयर ड्रॉअर में विवरण छिपाएँ';
 
   @override
   String get hideMediaDescriptionBoxSet => 'कलेक्शन पेज';
 
   @override
-  String get hideMediaDescriptionBoxSetSubtitle => 'कलेक्शन और बॉक्स सेट पेजों पर विवरण छिपाएँ';
+  String get hideMediaDescriptionBoxSetSubtitle =>
+      'कलेक्शन और बॉक्स सेट पेजों पर विवरण छिपाएँ';
 
   @override
   String get detailUseSeriesThumbnails => 'सीरीज़ थंबनेल उपयोग करें';
 
   @override
-  String get detailUseSeriesThumbnailsSubtitle => 'क्लासिक विवरण पेज पर सभी थंबनेल को सीरीज़ के थंबनेल से बदलें';
+  String get detailUseSeriesThumbnailsSubtitle =>
+      'क्लासिक विवरण पेज पर सभी थंबनेल को सीरीज़ के थंबनेल से बदलें';
 
   @override
   String get minimalistEpisodeDetails => 'मिनिमलिस्ट एपिसोड विवरण';
 
   @override
-  String get minimalistEpisodeDetailsSubtitle => 'मिनिमलिस्ट के एपिसोड कार्ड पर हर एपिसोड का विवरण, अवधि और प्रगति दिखाएँ।';
+  String get minimalistEpisodeDetailsSubtitle =>
+      'मिनिमलिस्ट के एपिसोड कार्ड पर हर एपिसोड का विवरण, अवधि और प्रगति दिखाएँ।';
 
   @override
   String get hideHomeMediaDescription => 'मीडिया विवरण छिपाएँ';
 
   @override
-  String get hideHomeMediaDescriptionSubtitle => 'फ़िल्म या एपिसोड का विवरण छिपाएँ।';
+  String get hideHomeMediaDescriptionSubtitle =>
+      'फ़िल्म या एपिसोड का विवरण छिपाएँ।';
 
   @override
   String get hideHomeWatchProgress => 'देखने की प्रोग्रेस छुपाएँ';
 
   @override
-  String get hideHomeWatchProgressSubtitle => 'जिन पोस्टर को आपने देखना शुरू किया है, उन पर प्रोग्रेस बार छुपाएँ।';
+  String get hideHomeWatchProgressSubtitle =>
+      'जिन पोस्टर को आपने देखना शुरू किया है, उन पर प्रोग्रेस बार छुपाएँ।';
 
   @override
   String get hideHomeUnwatchedCount => 'नहीं देखे गए आइटम की संख्या छिपाएँ';
 
   @override
-  String get hideHomeUnwatchedCountSubtitle => 'कितने एपिसोड देखने बाकी हैं, यह दिखाने वाला बैज छुपाएँ।';
+  String get hideHomeUnwatchedCountSubtitle =>
+      'कितने एपिसोड देखने बाकी हैं, यह दिखाने वाला बैज छुपाएँ।';
 
   @override
   String get continueWatchingAndNextUpHeader => 'देखना जारी रखें और अगला देखें';
@@ -15872,13 +16787,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get setupNavbarQuestion => 'नेविगेशन कहाँ रखें?';
 
   @override
-  String get setupMediaBarQuestion => 'आपकी होम स्क्रीन का ऊपरी हिस्सा कैसा दिखना चाहिए?';
+  String get setupMediaBarQuestion =>
+      'आपकी होम स्क्रीन का ऊपरी हिस्सा कैसा दिखना चाहिए?';
 
   @override
   String get setupHomeRowsQuestion => 'आपकी पंक्तियाँ कैसी दिखनी चाहिए?';
 
   @override
-  String get setupDetailQuestion => 'खोलने पर फ़िल्म या सीरीज़ कैसी दिखनी चाहिए?';
+  String get setupDetailQuestion =>
+      'खोलने पर फ़िल्म या सीरीज़ कैसी दिखनी चाहिए?';
 
   @override
   String get setupTourQuestion => 'सब तैयार है. यहाँ और भी बहुत कुछ है।';
@@ -15896,7 +16813,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get setupStyleModern => 'मॉडर्न';
 
   @override
-  String get setupRowsClassicHint => 'कॉम्पैक्ट. स्क्रीन पर एक साथ ज़्यादा पंक्तियाँ।';
+  String get setupRowsClassicHint =>
+      'कॉम्पैक्ट. स्क्रीन पर एक साथ ज़्यादा पंक्तियाँ।';
 
   @override
   String get setupRowsModernHint => 'नीचे शीर्षक वाले बड़े कार्ड।';
@@ -15908,19 +16826,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get setupDetailClassicHint => 'सब कुछ केंद्र में एक के नीचे एक।';
 
   @override
-  String get setupDetailModernHint => 'सिनेमैटिक, कलाकारों और एक्स्ट्रा के टैब के साथ।';
+  String get setupDetailModernHint =>
+      'सिनेमैटिक, कलाकारों और एक्स्ट्रा के टैब के साथ।';
 
   @override
   String get setupStyleSpotlight => 'स्पॉटलाइट';
 
   @override
-  String get setupDetailSpotlightHint => 'मुख्य बैनर पर केंद्रित, जिसमें कलाकारों और एक्स्ट्रा के लिए पॉप-अप कार्ड हैं।';
+  String get setupDetailSpotlightHint =>
+      'मुख्य बैनर पर केंद्रित, जिसमें कलाकारों और एक्स्ट्रा के लिए पॉप-अप कार्ड हैं।';
 
   @override
   String get setupStyleNouveau => 'Nouveau';
 
   @override
-  String get setupDetailNouveauHint => 'फ़ुल-स्क्रीन, जहाँ टैब के बजाय सेक्शन एक के नीचे एक होते हैं।';
+  String get setupDetailNouveauHint =>
+      'फ़ुल-स्क्रीन, जहाँ टैब के बजाय सेक्शन एक के नीचे एक होते हैं।';
 
   @override
   String get setupStyleMinimalist => 'मिनिमलिस्ट';
@@ -15932,31 +16853,36 @@ class AppLocalizationsHi extends AppLocalizations {
   String get setupStyleStage => 'स्टेज';
 
   @override
-  String get setupDetailStageHint => 'पोस्टर आगे की ओर, उसके नीचे चलाएँ बटन और बगल में विवरण।';
+  String get setupDetailStageHint =>
+      'पोस्टर आगे की ओर, उसके नीचे चलाएँ बटन और बगल में विवरण।';
 
   @override
   String get setupStylePremiere => 'प्रीमियर';
 
   @override
-  String get setupDetailPremiereHint => 'पूरी स्क्रीन के बैकड्रॉप के बीच में शीर्षक, और बाकी सब पेज में नीचे।';
+  String get setupDetailPremiereHint =>
+      'पूरी स्क्रीन के बैकड्रॉप के बीच में शीर्षक, और बाकी सब पेज में नीचे।';
 
   @override
   String get setupStyleQuickLook => 'क्विक लुक';
 
   @override
-  String get setupDetailQuickLookHint => 'मौजूदा स्क्रीन के ऊपर खुलने वाला ड्रॉअर, जिसमें प्ले और बुनियादी विकल्प मिलते हैं, और पूरा पेज बस एक बटन दूर है।';
+  String get setupDetailQuickLookHint =>
+      'मौजूदा स्क्रीन के ऊपर खुलने वाला ड्रॉअर, जिसमें प्ले और बुनियादी विकल्प मिलते हैं, और पूरा पेज बस एक बटन दूर है।';
 
   @override
   String get setupStyleFrost => 'फ़्रॉस्ट';
 
   @override
-  String get setupDetailFrostHint => 'धुंधले आर्टवर्क के ऊपर ग्लास विंडो में शीर्षक, और बटनों के नीचे टैब।';
+  String get setupDetailFrostHint =>
+      'धुंधले आर्टवर्क के ऊपर ग्लास विंडो में शीर्षक, और बटनों के नीचे टैब।';
 
   @override
   String get setupStyleMarquee => 'मार्की';
 
   @override
-  String get setupDetailMarqueeHint => 'टाइटल के ऊपर चमकते टैब, चलाने के लिए टिकट जैसा बटन, और पेज का हर हिस्सा अपने अलग टैब में।';
+  String get setupDetailMarqueeHint =>
+      'टाइटल के ऊपर चमकते टैब, चलाने के लिए टिकट जैसा बटन, और पेज का हर हिस्सा अपने अलग टैब में।';
 
   @override
   String get marqueeNowShowing => 'अभी चल रहा है';
@@ -16072,13 +16998,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get setupSidebarStyleQuestion => 'साइडबार कैसा दिखना चाहिए?';
 
   @override
-  String get setupNavbarStyleDockHint => 'एक फ़्लोटिंग पिल, जिसमें हर टैब के नीचे लेबल होता है।';
+  String get setupNavbarStyleDockHint =>
+      'एक फ़्लोटिंग पिल, जिसमें हर टैब के नीचे लेबल होता है।';
 
   @override
-  String get setupNavbarStyleSplitHint => 'खोजें के लिए अलग बटन मिलता है, और स्क्रॉल करने पर बार छोटा हो जाता है।';
+  String get setupNavbarStyleSplitHint =>
+      'खोजें के लिए अलग बटन मिलता है, और स्क्रॉल करने पर बार छोटा हो जाता है।';
 
   @override
-  String get setupNavbarStyleStripHint => 'निचले किनारे पर पूरी चौड़ाई वाला बार।';
+  String get setupNavbarStyleStripHint =>
+      'निचले किनारे पर पूरी चौड़ाई वाला बार।';
 
   @override
   String get setupPickALook => 'लुक चुनें';
@@ -16110,25 +17039,31 @@ class AppLocalizationsHi extends AppLocalizations {
   String get setupMoonbaseTitle => 'अपने सर्वर में Moonbase जोड़ें';
 
   @override
-  String get setupMoonbaseHint => 'एक मुफ़्त सर्वर प्लगइन जो BooPlayer की और सुविधाएँ अनलॉक करता है';
+  String get setupMoonbaseHint =>
+      'एक मुफ़्त सर्वर प्लगइन जो BooPlayer की और सुविधाएँ अनलॉक करता है';
 
   @override
-  String get setupMoonbaseIntro => 'Moonbase मुफ़्त है और आपके सर्वर पर चलता है। इसके साथ BooPlayer को ये सुविधाएँ मिलती हैं:';
+  String get setupMoonbaseIntro =>
+      'Moonbase मुफ़्त है और आपके सर्वर पर चलता है। इसके साथ BooPlayer को ये सुविधाएँ मिलती हैं:';
 
   @override
-  String get setupMoonbaseAskAdmin => 'इसे केवल सर्वर एडमिन ही इंस्टॉल कर सकते हैं. उन्हें यह लिंक भेजें।';
+  String get setupMoonbaseAskAdmin =>
+      'इसे केवल सर्वर एडमिन ही इंस्टॉल कर सकते हैं. उन्हें यह लिंक भेजें।';
 
   @override
-  String get setupMoonbaseManualSteps => 'इसे आपके सर्वर पर इंस्टॉल करने में कुछ चरण लगते हैं। सभी निर्देश इस लिंक पर हैं।';
+  String get setupMoonbaseManualSteps =>
+      'इसे आपके सर्वर पर इंस्टॉल करने में कुछ चरण लगते हैं। सभी निर्देश इस लिंक पर हैं।';
 
   @override
   String get setupMoonbaseInstalling => 'Moonbase इंस्टॉल हो रहा है..।';
 
   @override
-  String get setupMoonbaseInstalled => 'Moonbase इंस्टॉल हो गया है. यह सर्वर रीस्टार्ट होने पर चालू होगा, जिससे अभी चल रहा कोई भी प्लेबैक रुक जाएगा।';
+  String get setupMoonbaseInstalled =>
+      'Moonbase इंस्टॉल हो गया है. यह सर्वर रीस्टार्ट होने पर चालू होगा, जिससे अभी चल रहा कोई भी प्लेबैक रुक जाएगा।';
 
   @override
-  String get setupMoonbaseRestarting => 'सर्वर रीस्टार्ट हो रहा है. वापस चालू होने पर Moonbase सक्रिय हो जाएगा।';
+  String get setupMoonbaseRestarting =>
+      'सर्वर रीस्टार्ट हो रहा है. वापस चालू होने पर Moonbase सक्रिय हो जाएगा।';
 
   @override
   String get moonbaseFeatureSync => 'आपके डिवाइस पर सिंक की गई सेटिंग्स';
@@ -16157,7 +17092,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get setupTvHint => 'प्रीव्यू के लिए ऊपर और नीचे · चुनने के लिए OK · छोड़ने के लिए दो बार वापस';
+  String get setupTvHint =>
+      'प्रीव्यू के लिए ऊपर और नीचे · चुनने के लिए OK · छोड़ने के लिए दो बार वापस';
 
   @override
   String get setupNavbarTopHint => 'स्क्रीन के सबसे ऊपर टैब।';
@@ -16166,28 +17102,36 @@ class AppLocalizationsHi extends AppLocalizations {
   String get setupNavbarLeftHint => 'बाईं ओर आइकन की एक पतली पट्टी।';
 
   @override
-  String get setupNavbarBottomHint => 'निचले किनारे पर टैब, आपके अंगूठे की आसान पहुँच में।';
+  String get setupNavbarBottomHint =>
+      'निचले किनारे पर टैब, आपके अंगूठे की आसान पहुँच में।';
 
   @override
-  String get setupMediaBarMoonfinHint => 'बड़ा आर्टवर्क, जिसके ऊपर टाइटल, विवरण और सारांश दिखाए जाते हैं।';
+  String get setupMediaBarMoonfinHint =>
+      'बड़ा आर्टवर्क, जिसके ऊपर टाइटल, विवरण और सारांश दिखाए जाते हैं।';
 
   @override
-  String get setupMediaBarMakdHint => 'बड़ा आर्टवर्क, जिसके ऊपर बड़ा टाइटल लोगो प्रमुखता से दिखता है।';
+  String get setupMediaBarMakdHint =>
+      'बड़ा आर्टवर्क, जिसके ऊपर बड़ा टाइटल लोगो प्रमुखता से दिखता है।';
 
   @override
-  String get setupMediaBarBookshelfHint => 'शीर्षक शेल्फ़ में किताबों की स्पाइन की तरह सजे होते हैं, और प्रमुख शीर्षक सामने की ओर दिखता है।';
+  String get setupMediaBarBookshelfHint =>
+      'शीर्षक शेल्फ़ में किताबों की स्पाइन की तरह सजे होते हैं, और प्रमुख शीर्षक सामने की ओर दिखता है।';
 
   @override
-  String get setupMediaBarGalleryHint => 'प्रमुख शीर्षक बड़े रूप में खुलता है, और अगले कुछ शीर्षक उसके बगल में लगे होते हैं।';
+  String get setupMediaBarGalleryHint =>
+      'प्रमुख शीर्षक बड़े रूप में खुलता है, और अगले कुछ शीर्षक उसके बगल में लगे होते हैं।';
 
   @override
-  String get setupMediaBarBannerHint => 'आपकी पंक्तियों के ऊपर एक छोटा बैनर, ताकि स्क्रीन पर ज़्यादा पंक्तियाँ आ सकें।';
+  String get setupMediaBarBannerHint =>
+      'आपकी पंक्तियों के ऊपर एक छोटा बैनर, ताकि स्क्रीन पर ज़्यादा पंक्तियाँ आ सकें।';
 
   @override
-  String get setupMediaBarAyaHint => 'फ़्रेम वाले पैनल में सबसे पहले आर्टवर्क, और ठीक उसके नीचे आपकी पंक्तियाँ।';
+  String get setupMediaBarAyaHint =>
+      'फ़्रेम वाले पैनल में सबसे पहले आर्टवर्क, और ठीक उसके नीचे आपकी पंक्तियाँ।';
 
   @override
-  String get setupMediaBarOffHint => 'कोई फ़ीचर्ड सेक्शन नहीं. होम सीधे आपकी पंक्तियों पर खुलता है।';
+  String get setupMediaBarOffHint =>
+      'कोई फ़ीचर्ड सेक्शन नहीं. होम सीधे आपकी पंक्तियों पर खुलता है।';
 
   @override
   String get runSetupAgain => 'सेटअप फिर से चलाएँ';
@@ -16205,19 +17149,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get serverMessagesShowButton => 'संदेश बटन दिखाएँ';
 
   @override
-  String get serverMessagesShowButtonSubtitle => 'आपके सर्वर एडमिन द्वारा भेजे गए संदेशों के लिए मेन्यू में एक बटन जोड़ता है';
+  String get serverMessagesShowButtonSubtitle =>
+      'आपके सर्वर एडमिन द्वारा भेजे गए संदेशों के लिए मेन्यू में एक बटन जोड़ता है';
 
   @override
   String get showBookDiscoverTab => 'किताब लाइब्रेरी में डिस्कवर दिखाएँ';
 
   @override
-  String get showBookDiscoverTabDescription => 'अपनी किताब और ऑडियोबुक लाइब्रेरी में Open Library और LibriVox के टाइटल ब्राउज़ करें';
+  String get showBookDiscoverTabDescription =>
+      'अपनी किताब और ऑडियोबुक लाइब्रेरी में Open Library और LibriVox के टाइटल ब्राउज़ करें';
 
   @override
   String get bookFoldersAsSeries => 'किताब के फ़ोल्डरों को सीरीज़ मानें';
 
   @override
-  String get bookFoldersAsSeriesDescription => 'किताबों के अलग-अलग मेटाडेटा पर निर्भर रहने के बजाय उनके फ़ोल्डर को सीरीज़ मानें';
+  String get bookFoldersAsSeriesDescription =>
+      'किताबों के अलग-अलग मेटाडेटा पर निर्भर रहने के बजाय उनके फ़ोल्डर को सीरीज़ मानें';
 
   @override
   String get autoDownloadNewEpisodes => 'नए एपिसोड ऑटो-डाउनलोड करें';
@@ -16230,7 +17177,8 @@ class AppLocalizationsHi extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'नए एपिसोड डाउनलोड करता है, एक समय में अधिकतम $count बिना देखे एपिसोड',
+      other:
+          'नए एपिसोड डाउनलोड करता है, एक समय में अधिकतम $count बिना देखे एपिसोड',
       one: 'नए एपिसोड डाउनलोड करता है, एक समय में अधिकतम 1 बिना देखा एपिसोड',
       zero: 'हर नया एपिसोड डाउनलोड करता है',
     );
@@ -16243,13 +17191,16 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadTranscodedForegroundNote => 'ट्रांसकोड की गई क्वालिटी सिर्फ़ BooPlayer खुला रहने पर डाउनलोड होती है. ओरिजिनल क्वालिटी बैकग्राउंड में भी डाउनलोड होती है।';
+  String get autoDownloadTranscodedForegroundNote =>
+      'ट्रांसकोड की गई क्वालिटी सिर्फ़ BooPlayer खुला रहने पर डाउनलोड होती है. ओरिजिनल क्वालिटी बैकग्राउंड में भी डाउनलोड होती है।';
 
   @override
-  String get autoDownloadTranscodedRunningNote => 'रुकावट के बाद ट्रांसकोड डाउनलोड वहीं से जारी नहीं रह सकते और दोबारा शुरू होते हैं. ओरिजिनल क्वालिटी के डाउनलोड जारी रखे जा सकते हैं।';
+  String get autoDownloadTranscodedRunningNote =>
+      'रुकावट के बाद ट्रांसकोड डाउनलोड वहीं से जारी नहीं रह सकते और दोबारा शुरू होते हैं. ओरिजिनल क्वालिटी के डाउनलोड जारी रखे जा सकते हैं।';
 
   @override
-  String get autoDownloadForegroundOnly => 'सिर्फ़ BooPlayer खुला रहने पर डाउनलोड होता है';
+  String get autoDownloadForegroundOnly =>
+      'सिर्फ़ BooPlayer खुला रहने पर डाउनलोड होता है';
 
   @override
   String get autoDownloadQualityTitle => 'ऑटो-डाउनलोड क्वालिटी';
@@ -16271,7 +17222,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get smartDownloadsEnable => 'अगले एपिसोड डाउनलोड करें';
 
   @override
-  String get smartDownloadsEnableDescription => 'किसी भी डिवाइस पर एपिसोड पूरा देखने के बाद, BooPlayer अगले एपिसोड डाउनलोड करता है. इसके डाउनलोड किए गए एपिसोड देखे जाने के बाद हटा दिए जाते हैं।';
+  String get smartDownloadsEnableDescription =>
+      'किसी भी डिवाइस पर एपिसोड पूरा देखने के बाद, BooPlayer अगले एपिसोड डाउनलोड करता है. इसके डाउनलोड किए गए एपिसोड देखे जाने के बाद हटा दिए जाते हैं।';
 
   @override
   String get smartDownloadsKeepReady => 'कितने एपिसोड डाउनलोड रखें';
@@ -16288,7 +17240,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get smartDownloadsKeepReadyLowered => 'पहले से डाउनलोड एपिसोड आपके डिवाइस पर बने रहेंगे. नई संख्या आगे के डाउनलोड पर लागू होगी।';
+  String get smartDownloadsKeepReadyLowered =>
+      'पहले से डाउनलोड एपिसोड आपके डिवाइस पर बने रहेंगे. नई संख्या आगे के डाउनलोड पर लागू होगी।';
 
   @override
   String get autoDownloadSection => 'ऑटोमैटिक डाउनलोड';
@@ -16297,7 +17250,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get autoDownloadEnable => 'ऑटोमैटिक डाउनलोड चालू करें';
 
   @override
-  String get autoDownloadEnableSubtitle => 'आप जिन सीरीज़ को फ़ॉलो करते हैं, उनके नए एपिसोड डाउनलोड करता है. मौजूदा एपिसोड अब भी मैन्युअल रूप से डाउनलोड किए जा सकते हैं।';
+  String get autoDownloadEnableSubtitle =>
+      'आप जिन सीरीज़ को फ़ॉलो करते हैं, उनके नए एपिसोड डाउनलोड करता है. मौजूदा एपिसोड अब भी मैन्युअल रूप से डाउनलोड किए जा सकते हैं।';
 
   @override
   String get autoDownloadKeepUnwatched => 'नहीं देखे गए कितने एपिसोड रखें';
@@ -16309,13 +17263,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get autoDownloadDelete => 'डाउनलोड एपिसोड हटाएँ';
 
   @override
-  String get autoDownloadDeleteFollowedSubtitle => 'फ़ॉलो की गई सीरीज़ के डाउनलोड किए गए एपिसोड देखने के बाद कब हटाए जाएँ';
+  String get autoDownloadDeleteFollowedSubtitle =>
+      'फ़ॉलो की गई सीरीज़ के डाउनलोड किए गए एपिसोड देखने के बाद कब हटाए जाएँ';
 
   @override
   String get removeWatchedDownloads => 'देखे गए डाउनलोड हटाएँ';
 
   @override
-  String get removeWatchedDownloadsSubtitle => 'आपके खुद डाउनलोड किए गए एपिसोड और फ़िल्में कब हटाई जाएँ. सिर्फ़ इसे चालू करने के बाद देखे गए आइटम ही हटाए जाएँगे';
+  String get removeWatchedDownloadsSubtitle =>
+      'आपके खुद डाउनलोड किए गए एपिसोड और फ़िल्में कब हटाई जाएँ. सिर्फ़ इसे चालू करने के बाद देखे गए आइटम ही हटाए जाएँगे';
 
   @override
   String get removeWatchedAsk => 'मुझसे पूछें';
@@ -16353,13 +17309,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get autoDownloadBackgroundRefresh => 'बैकग्राउंड में जाँच करें';
 
   @override
-  String get autoDownloadBackgroundRefreshSubtitle => 'BooPlayer बंद रहने पर सिस्टम को समय-समय पर नए एपिसोड की जाँच करने दें';
+  String get autoDownloadBackgroundRefreshSubtitle =>
+      'BooPlayer बंद रहने पर सिस्टम को समय-समय पर नए एपिसोड की जाँच करने दें';
 
   @override
-  String get autoDownloadBackgroundRefreshDenied => 'BooPlayer के लिए बैकग्राउंड ऐप रीफ़्रेश बंद है. इसे iOS सेटिंग्स में चालू करें।';
+  String get autoDownloadBackgroundRefreshDenied =>
+      'BooPlayer के लिए बैकग्राउंड ऐप रीफ़्रेश बंद है. इसे iOS सेटिंग्स में चालू करें।';
 
   @override
-  String get autoDownloadBackgroundRestrictedAndroid => 'Android सेटिंग्स में BooPlayer के लिए बैकग्राउंड उपयोग सीमित है।';
+  String get autoDownloadBackgroundRestrictedAndroid =>
+      'Android सेटिंग्स में BooPlayer के लिए बैकग्राउंड उपयोग सीमित है।';
 
   @override
   String get autoDownloadCheckNow => 'अभी जाँचें';
@@ -16391,7 +17350,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get autoDownloadFollowedSeries => 'फ़ॉलो की गई सीरीज़';
 
   @override
-  String get autoDownloadNoSubscriptions => 'कोई सीरीज़ खोलें और उसके डाउनलोड मेनू से \"नए एपिसोड ऑटो-डाउनलोड करें\" चुनें';
+  String get autoDownloadNoSubscriptions =>
+      'कोई सीरीज़ खोलें और उसके डाउनलोड मेनू से \"नए एपिसोड ऑटो-डाउनलोड करें\" चुनें';
 
   @override
   String get autoDownloadRemove => 'फ़ॉलो करना बंद करें';
@@ -16416,7 +17376,11 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String downloadNotificationTransfer(String name, String progress, String timeRemaining) {
+  String downloadNotificationTransfer(
+    String name,
+    String progress,
+    String timeRemaining,
+  ) {
     return '$name — $progress · $timeRemaining';
   }
 
@@ -16478,7 +17442,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get serverMessagesNotificationReceived => 'संदेश मिला';
 
   @override
-  String get downloadStorageLimitReached => 'स्टोरेज की सीमा पूरी हो गई है. जगह खाली करें या सीमा बढ़ाएँ।';
+  String get downloadStorageLimitReached =>
+      'स्टोरेज की सीमा पूरी हो गई है. जगह खाली करें या सीमा बढ़ाएँ।';
 
   @override
   String downloadNotEnoughStorage(String needed, String free) {
@@ -16486,7 +17451,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadStorageFullTitle => 'नए एपिसोड के लिए पर्याप्त स्टोरेज नहीं है';
+  String get autoDownloadStorageFullTitle =>
+      'नए एपिसोड के लिए पर्याप्त स्टोरेज नहीं है';
 
   @override
   String autoDownloadStorageFullBody(int count, String name, String size) {
@@ -16503,19 +17469,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get pageTransitions => 'पेज ट्रांज़िशन';
 
   @override
-  String get pageTransitionsSubtitle => 'पेजों के बीच जाते समय फ़ेड का समय तय करता है';
+  String get pageTransitionsSubtitle =>
+      'पेजों के बीच जाते समय फ़ेड का समय तय करता है';
 
   @override
   String get navigationSpeed => 'नेविगेशन गति';
 
   @override
-  String get navigationSpeedSubtitle => 'तय करता है कि फ़ोकस इंडिकेटर आइटम और रो के बीच कितनी तेज़ी से जाता है';
+  String get navigationSpeedSubtitle =>
+      'तय करता है कि फ़ोकस इंडिकेटर आइटम और रो के बीच कितनी तेज़ी से जाता है';
 
   @override
   String get modernCardsTransitionSpeed => 'मॉडर्न कार्ड ट्रांज़िशन गति';
 
   @override
-  String get modernCardsTransitionSpeedSubtitle => 'फ़ोकस किए गए मॉडर्न कार्ड के बड़े होने पर एनीमेशन की गति बदलता है';
+  String get modernCardsTransitionSpeedSubtitle =>
+      'फ़ोकस किए गए मॉडर्न कार्ड के बड़े होने पर एनीमेशन की गति बदलता है';
 
   @override
   String get animationSpeedExtraSlow => 'अत्यधिक धीमा';
@@ -16548,7 +17517,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siriRemoteSwipeSensitivity => 'टचपैड स्वाइप संवेदनशीलता';
 
   @override
-  String get siriRemoteSwipeSensitivityDescription => 'Siri Remote टचपैड पर हर स्वाइप से फ़ोकस कितनी दूर जाता है';
+  String get siriRemoteSwipeSensitivityDescription =>
+      'Siri Remote टचपैड पर हर स्वाइप से फ़ोकस कितनी दूर जाता है';
 
   @override
   String get appleTvHomeScreen => 'Apple TV होम स्क्रीन';
@@ -16557,7 +17527,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get topShelf => 'Top Shelf';
 
   @override
-  String get topShelfDescription => 'जब BooPlayer आइकन चुना जाता है, तो Apple TV होम स्क्रीन उसके ऊपर क्या दिखाती है. यह सेटिंग सिर्फ़ इसी डिवाइस पर रहती है।';
+  String get topShelfDescription =>
+      'जब BooPlayer आइकन चुना जाता है, तो Apple TV होम स्क्रीन उसके ऊपर क्या दिखाती है. यह सेटिंग सिर्फ़ इसी डिवाइस पर रहती है।';
 
   @override
   String get topShelfLatestMedia => 'नवीनतम मीडिया';
@@ -16566,10 +17537,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get topShelfAppBanner => 'BooPlayer बैनर';
 
   @override
-  String get keepVideoClearOfDynamicIsland => 'वीडियो को Dynamic Island से दूर रखें';
+  String get keepVideoClearOfDynamicIsland =>
+      'वीडियो को Dynamic Island से दूर रखें';
 
   @override
-  String get keepVideoClearOfDynamicIslandDescription => 'लैंडस्केप मोड में कैमरा स्क्रीन के एक किनारे को ढकता है. यह सेटिंग तस्वीर को उससे दूर रखती है; इसका असर सिर्फ़ उन वीडियो पर पड़ता है जो इतने चौड़े हों कि वहाँ तक पहुँचें।';
+  String get keepVideoClearOfDynamicIslandDescription =>
+      'लैंडस्केप मोड में कैमरा स्क्रीन के एक किनारे को ढकता है. यह सेटिंग तस्वीर को उससे दूर रखती है; इसका असर सिर्फ़ उन वीडियो पर पड़ता है जो इतने चौड़े हों कि वहाँ तक पहुँचें।';
 
   @override
   String get bottomNavbarStyle => 'बॉटम बार स्टाइल';
@@ -16587,7 +17560,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get bottomNavbarTabs => 'बॉटम बार टैब';
 
   @override
-  String get bottomNavbarTabsDescription => 'होम और आप के बीच अधिकतम 3 टैब पिन करें. बाकी सब बॉटम नेवबार हब में रहता है।';
+  String get bottomNavbarTabsDescription =>
+      'होम और आप के बीच अधिकतम 3 टैब पिन करें. बाकी सब बॉटम नेवबार हब में रहता है।';
 
   @override
   String get bottomNavbarTabsAutomatic => 'स्वचालित';
@@ -16602,16 +17576,19 @@ class AppLocalizationsHi extends AppLocalizations {
   String get bottomNavbarTabsReset => 'ऑटोमैटिक पर रीसेट करें';
 
   @override
-  String get bottomNavbarTabsLimit => 'आप अधिकतम 3 टैब पिन कर सकते हैं. दूसरा पिन करने के लिए पहले किसी एक को हटाएँ।';
+  String get bottomNavbarTabsLimit =>
+      'आप अधिकतम 3 टैब पिन कर सकते हैं. दूसरा पिन करने के लिए पहले किसी एक को हटाएँ।';
 
   @override
   String get bottomNavbarTabTurnedOff => 'बटन के तहत बंद है';
 
   @override
-  String get bottomNavbarSplitSearchNote => 'स्प्लिट स्टाइल में, खोजें के लिए हमेशा अलग बटन होता है।';
+  String get bottomNavbarSplitSearchNote =>
+      'स्प्लिट स्टाइल में, खोजें के लिए हमेशा अलग बटन होता है।';
 
   @override
-  String get bottomNavbarButtonsNote => 'इनसे तय होता है कि बॉटम नेवबार हब में क्या दिखेगा और आप बॉटम बार पर कौन-से टैब पिन कर सकते हैं. जो टैब पहले से बार पर हैं, वे यहाँ नहीं दिखाए जाते।';
+  String get bottomNavbarButtonsNote =>
+      'इनसे तय होता है कि बॉटम नेवबार हब में क्या दिखेगा और आप बॉटम बार पर कौन-से टैब पिन कर सकते हैं. जो टैब पहले से बार पर हैं, वे यहाँ नहीं दिखाए जाते।';
 
   @override
   String get navYou => 'आप';
@@ -16620,7 +17597,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get cinemaSkipPrerolls => 'सिनेमा मोड स्किप बटन';
 
   @override
-  String get cinemaSkipPrerollsDescription => 'सिनेमा मोड के ट्रेलर, विज्ञापन और दूसरे प्री-रोल के दौरान \'छोड़ें\' बटन दिखाएँ।';
+  String get cinemaSkipPrerollsDescription =>
+      'सिनेमा मोड के ट्रेलर, विज्ञापन और दूसरे प्री-रोल के दौरान \'छोड़ें\' बटन दिखाएँ।';
 
   @override
   String get detailsPage => 'विवरण पेज';
@@ -16635,7 +17613,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsSync => 'सेटिंग्स सिंक';
 
   @override
-  String get settingsSyncSubtitle => 'Moonbase प्लगइन सिंक और कस्टमाइज़ेशन प्रोफ़ाइल';
+  String get settingsSyncSubtitle =>
+      'Moonbase प्लगइन सिंक और कस्टमाइज़ेशन प्रोफ़ाइल';
 
   @override
   String get navigationBar => 'नेविगेशन बार';
@@ -16647,7 +17626,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get arrangeRows => 'रो व्यवस्थित करें';
 
   @override
-  String get arrangeRowsSubtitle => 'रो चालू/बंद करें और बाएँ या दाएँ से उनकी जगह बदलें';
+  String get arrangeRowsSubtitle =>
+      'रो चालू/बंद करें और बाएँ या दाएँ से उनकी जगह बदलें';
 
   @override
   String get homeRowsSubtitle => 'रो चालू या बंद करें और उनका क्रम बदलें';
@@ -16668,7 +17648,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get qualityAndDecoding => 'गुणवत्ता और डिकोडिंग';
 
   @override
-  String get qualityAndDecodingSubtitle => 'बिटरेट, रेज़ोल्यूशन, डिकोडिंग, HDR और Dolby Vision';
+  String get qualityAndDecodingSubtitle =>
+      'बिटरेट, रेज़ोल्यूशन, डिकोडिंग, HDR और Dolby Vision';
 
   @override
   String get skippingAndAutoplay => 'स्किपिंग और ऑटोप्ले';
@@ -16683,34 +17664,43 @@ class AppLocalizationsHi extends AppLocalizations {
   String get advancedPlaybackOpenInExternalPlayer => 'बाहरी प्लेयर में खोलें';
 
   @override
-  String get advancedPlaybackTranscodeHigh => 'ट्रांसकोड स्ट्रीम: उच्च क्वालिटी (1080p)';
+  String get advancedPlaybackTranscodeHigh =>
+      'ट्रांसकोड स्ट्रीम: उच्च क्वालिटी (1080p)';
 
   @override
-  String get advancedPlaybackTranscodeMedium => 'ट्रांसकोड स्ट्रीम: मध्यम क्वालिटी (720p)';
+  String get advancedPlaybackTranscodeMedium =>
+      'ट्रांसकोड स्ट्रीम: मध्यम क्वालिटी (720p)';
 
   @override
-  String get advancedPlaybackTranscodeLow => 'ट्रांसकोड स्ट्रीम: कम क्वालिटी (480p)';
+  String get advancedPlaybackTranscodeLow =>
+      'ट्रांसकोड स्ट्रीम: कम क्वालिटी (480p)';
 
   @override
-  String get settingsAccountSubtitle => 'साइन इन, PIN कोड, किड्स मोड, पैरेंटल कंट्रोल और सेटिंग्स सिंक';
+  String get settingsAccountSubtitle =>
+      'साइन इन, PIN कोड, किड्स मोड, पैरेंटल कंट्रोल और सेटिंग्स सिंक';
 
   @override
   String get settingsGeneralSubtitle => 'भाषा, घड़ी, इनपुट और परफ़ॉर्मेंस';
 
   @override
-  String get settingsAppearanceSubtitle => 'नेविगेशन, होम स्क्रीन, लाइब्रेरी, विवरण पेज और थीम';
+  String get settingsAppearanceSubtitle =>
+      'नेविगेशन, होम स्क्रीन, लाइब्रेरी, विवरण पेज और थीम';
 
   @override
-  String get settingsHomeScreenSubtitle => 'पंक्तियाँ, मीडिया बार, लुक और बाहरी स्रोत';
+  String get settingsHomeScreenSubtitle =>
+      'पंक्तियाँ, मीडिया बार, लुक और बाहरी स्रोत';
 
   @override
-  String get settingsLibrariesEntrySubtitle => 'लाइब्रेरी की दृश्यता, क्रम और पेज';
+  String get settingsLibrariesEntrySubtitle =>
+      'लाइब्रेरी की दृश्यता, क्रम और पेज';
 
   @override
-  String get settingsDetailsPageSubtitle => 'लेआउट, बटन, सेक्शन, रेटिंग और थीम म्यूज़िक';
+  String get settingsDetailsPageSubtitle =>
+      'लेआउट, बटन, सेक्शन, रेटिंग और थीम म्यूज़िक';
 
   @override
-  String get settingsPlaybackSubtitle => 'प्लेयर, क्वालिटी, ऑडियो, सबटाइटल, स्किपिंग और वॉच पार्टी';
+  String get settingsPlaybackSubtitle =>
+      'प्लेयर, क्वालिटी, ऑडियो, सबटाइटल, स्किपिंग और वॉच पार्टी';
 
   @override
   String get settingsStorageSubtitle => 'डाउनलोड, स्टोरेज लोकेशन और इमेज कैश';
@@ -16779,13 +17769,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get favoritesSwitchViewSection => 'व्यू बदलें';
 
   @override
-  String get playerSettingsSubtitle => 'कंट्रोल, सीकिंग, प्लेयर बटन और ट्रिक प्ले';
+  String get playerSettingsSubtitle =>
+      'कंट्रोल, सीकिंग, प्लेयर बटन और ट्रिक प्ले';
 
   @override
   String get siloPasswordChangeTitle => 'नया पासवर्ड चुनें';
 
   @override
-  String get siloPasswordChangeMessage => 'इस खाते का पासवर्ड अस्थायी है. साइन इन पूरा करने के लिए नया पासवर्ड चुनें।';
+  String get siloPasswordChangeMessage =>
+      'इस खाते का पासवर्ड अस्थायी है. साइन इन पूरा करने के लिए नया पासवर्ड चुनें।';
 
   @override
   String get siloPasswordChangeNew => 'नया पासवर्ड';
@@ -16814,16 +17806,20 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloPasswordChangeMismatch => 'पासवर्ड मेल नहीं खाते';
 
   @override
-  String get siloPasswordChangeSameAsTemporary => 'अस्थायी पासवर्ड से अलग कोई नया पासवर्ड चुनें';
+  String get siloPasswordChangeSameAsTemporary =>
+      'अस्थायी पासवर्ड से अलग कोई नया पासवर्ड चुनें';
 
   @override
-  String get siloPasswordChangeFailed => 'पासवर्ड बदला नहीं जा सका. फिर से कोशिश करें।';
+  String get siloPasswordChangeFailed =>
+      'पासवर्ड बदला नहीं जा सका. फिर से कोशिश करें।';
 
   @override
-  String get siloPasswordChangeUnavailable => 'इस खाते का पासवर्ड अस्थायी है और यह सर्वर इसे यहाँ बदलने की अनुमति नहीं देता. इसे Silo के वेब ऐप में बदलें और फिर से साइन इन करें।';
+  String get siloPasswordChangeUnavailable =>
+      'इस खाते का पासवर्ड अस्थायी है और यह सर्वर इसे यहाँ बदलने की अनुमति नहीं देता. इसे Silo के वेब ऐप में बदलें और फिर से साइन इन करें।';
 
   @override
-  String get siloPasswordChangedSignInAgain => 'आपका पासवर्ड बदल दिया गया है. नए पासवर्ड से साइन इन करें।';
+  String get siloPasswordChangedSignInAgain =>
+      'आपका पासवर्ड बदल दिया गया है. नए पासवर्ड से साइन इन करें।';
 
   @override
   String get siloServerRowSubtitle => 'आपके सर्वर से';
@@ -16858,7 +17854,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get playlistNoMatchingTracks => 'सक्रिय फ़िल्टर से कोई ट्रैक मेल नहीं खाता';
+  String get playlistNoMatchingTracks =>
+      'सक्रिय फ़िल्टर से कोई ट्रैक मेल नहीं खाता';
 
   @override
   String get librarySortPlaylistOrder => 'प्लेलिस्ट क्रम';
@@ -16915,7 +17912,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get shuffleBackdrops => 'बैकड्रॉप शफ़ल करें';
 
   @override
-  String get shuffleBackdropsDescription => 'बैकड्रॉप को सर्वर के या रैंडम क्रम में दिखाएँ';
+  String get shuffleBackdropsDescription =>
+      'बैकड्रॉप को सर्वर के या रैंडम क्रम में दिखाएँ';
 
   @override
   String get backdropDuration => 'बैकड्रॉप अवधि';
@@ -16993,18 +17991,25 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String playbackInfoResolutionConverted(String name, String size, String source) {
+  String playbackInfoResolutionConverted(
+    String name,
+    String size,
+    String source,
+  ) {
     return '$name ($size, $source से कन्वर्ट किया गया)';
   }
 
   @override
-  String get playbackInfoNoteDirectPlay => 'ओरिजिनल फ़ाइल बिना बदलाव के चलाई जा रही है।';
+  String get playbackInfoNoteDirectPlay =>
+      'ओरिजिनल फ़ाइल बिना बदलाव के चलाई जा रही है।';
 
   @override
-  String get playbackInfoNoteDirectStream => 'सर्वर फ़ाइल को बिना कन्वर्ट किए दोबारा पैक कर रहा है।';
+  String get playbackInfoNoteDirectStream =>
+      'सर्वर फ़ाइल को बिना कन्वर्ट किए दोबारा पैक कर रहा है।';
 
   @override
-  String get playbackInfoNoteLiveRelay => 'सर्वर इस चैनल को बिना बदले आगे भेज रहा है।';
+  String get playbackInfoNoteLiveRelay =>
+      'सर्वर इस चैनल को बिना बदले आगे भेज रहा है।';
 
   @override
   String playbackInfoFrameRateFrom(String rate, String source) {
@@ -17060,52 +18065,65 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoNoteTranscodeVideo => 'सर्वर वीडियो को कन्वर्ट कर रहा है ताकि यह डिवाइस इसे चला सके।';
+  String get playbackInfoNoteTranscodeVideo =>
+      'सर्वर वीडियो को कन्वर्ट कर रहा है ताकि यह डिवाइस इसे चला सके।';
 
   @override
-  String get playbackInfoNoteTranscodeAudio => 'सर्वर ऑडियो को कन्वर्ट कर रहा है ताकि यह डिवाइस इसे चला सके।';
+  String get playbackInfoNoteTranscodeAudio =>
+      'सर्वर ऑडियो को कन्वर्ट कर रहा है ताकि यह डिवाइस इसे चला सके।';
 
   @override
-  String get playbackInfoNoteTranscodeBoth => 'सर्वर वीडियो और ऑडियो को कन्वर्ट कर रहा है ताकि यह डिवाइस इन्हें चला सके।';
+  String get playbackInfoNoteTranscodeBoth =>
+      'सर्वर वीडियो और ऑडियो को कन्वर्ट कर रहा है ताकि यह डिवाइस इन्हें चला सके।';
 
   @override
-  String get playbackInfoNoteTranscodeUnknown => 'सर्वर इस फ़ाइल को कन्वर्ट कर रहा है ताकि यह डिवाइस इसे चला सके।';
+  String get playbackInfoNoteTranscodeUnknown =>
+      'सर्वर इस फ़ाइल को कन्वर्ट कर रहा है ताकि यह डिवाइस इसे चला सके।';
 
   @override
-  String get playbackInfoNoteTranscodeVideoBitrate => 'स्ट्रीमिंग सीमा के अंदर रहने के लिए सर्वर वीडियो कन्वर्ट कर रहा है।';
+  String get playbackInfoNoteTranscodeVideoBitrate =>
+      'स्ट्रीमिंग सीमा के अंदर रहने के लिए सर्वर वीडियो कन्वर्ट कर रहा है।';
 
   @override
-  String get playbackInfoNoteTranscodeAudioBitrate => 'स्ट्रीमिंग सीमा के अंदर रहने के लिए सर्वर ऑडियो कन्वर्ट कर रहा है।';
+  String get playbackInfoNoteTranscodeAudioBitrate =>
+      'स्ट्रीमिंग सीमा के अंदर रहने के लिए सर्वर ऑडियो कन्वर्ट कर रहा है।';
 
   @override
-  String get playbackInfoNoteTranscodeBothBitrate => 'स्ट्रीमिंग सीमा के अंदर रहने के लिए सर्वर वीडियो और ऑडियो कन्वर्ट कर रहा है।';
+  String get playbackInfoNoteTranscodeBothBitrate =>
+      'स्ट्रीमिंग सीमा के अंदर रहने के लिए सर्वर वीडियो और ऑडियो कन्वर्ट कर रहा है।';
 
   @override
-  String get playbackInfoNoteTranscodeUnknownBitrate => 'स्ट्रीमिंग सीमा के अंदर रहने के लिए सर्वर इस फ़ाइल को कन्वर्ट कर रहा है।';
+  String get playbackInfoNoteTranscodeUnknownBitrate =>
+      'स्ट्रीमिंग सीमा के अंदर रहने के लिए सर्वर इस फ़ाइल को कन्वर्ट कर रहा है।';
 
   @override
   String get playbackInfoNoteOffline => 'डाउनलोड की गई कॉपी चल रही है।';
 
   @override
-  String get playbackInfoWhyForced => 'सेटिंग्स में ट्रांसकोडिंग अनिवार्य की गई है';
+  String get playbackInfoWhyForced =>
+      'सेटिंग्स में ट्रांसकोडिंग अनिवार्य की गई है';
 
   @override
   String get playbackInfoWhyBitrate => 'बिटरेट स्ट्रीमिंग सीमा से ज़्यादा है';
 
   @override
-  String get playbackInfoWhyContainer => 'यह डिवाइस यह फ़ाइल प्रकार नहीं चला सकता';
+  String get playbackInfoWhyContainer =>
+      'यह डिवाइस यह फ़ाइल प्रकार नहीं चला सकता';
 
   @override
-  String get playbackInfoWhyVideo => 'यह डिवाइस यह वीडियो फ़ॉर्मेट नहीं चला सकता';
+  String get playbackInfoWhyVideo =>
+      'यह डिवाइस यह वीडियो फ़ॉर्मेट नहीं चला सकता';
 
   @override
   String get playbackInfoWhyHdr => 'यह डिवाइस यह HDR फ़ॉर्मेट नहीं दिखा सकता';
 
   @override
-  String get playbackInfoWhyAudio => 'यह डिवाइस यह ऑडियो फ़ॉर्मेट नहीं चला सकता';
+  String get playbackInfoWhyAudio =>
+      'यह डिवाइस यह ऑडियो फ़ॉर्मेट नहीं चला सकता';
 
   @override
-  String get playbackInfoWhySubtitles => 'सबटाइटल वीडियो में बर्न किए जा रहे हैं';
+  String get playbackInfoWhySubtitles =>
+      'सबटाइटल वीडियो में बर्न किए जा रहे हैं';
 
   @override
   String get playbackInfoWhyOther => 'फ़ाइल सीधे नहीं चलाई जा सकी';
@@ -17156,10 +18174,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoWhyInterlaced => 'यह डिवाइस इंटरलेस्ड वीडियो नहीं चला सकता';
+  String get playbackInfoWhyInterlaced =>
+      'यह डिवाइस इंटरलेस्ड वीडियो नहीं चला सकता';
 
   @override
-  String get playbackInfoWhyAnamorphic => 'यह डिवाइस एनामॉर्फ़िक वीडियो नहीं चला सकता';
+  String get playbackInfoWhyAnamorphic =>
+      'यह डिवाइस एनामॉर्फ़िक वीडियो नहीं चला सकता';
 
   @override
   String playbackInfoWhyHdrName(String range) {
@@ -17195,7 +18215,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get playbackInfoWhyAudioExternal => 'ऑडियो ट्रैक एक अलग फ़ाइल में है';
 
   @override
-  String get playbackInfoWhySecondaryAudio => 'यह डिवाइस सिर्फ़ पहला ऑडियो ट्रैक चला सकता है';
+  String get playbackInfoWhySecondaryAudio =>
+      'यह डिवाइस सिर्फ़ पहला ऑडियो ट्रैक चला सकता है';
 
   @override
   String playbackInfoWhySubtitleFormat(String format) {
@@ -17221,7 +18242,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get playerTransportPosition => 'प्ले बटन';
 
   @override
-  String get playerTransportPositionDescription => 'प्ले, स्किप और सीक बटन वीडियो के बीच में या निचले बार में दिखाएँ';
+  String get playerTransportPositionDescription =>
+      'प्ले, स्किप और सीक बटन वीडियो के बीच में या निचले बार में दिखाएँ';
 
   @override
   String get playerTransportOnScreen => 'स्क्रीन पर';
@@ -17269,17 +18291,20 @@ class AppLocalizationsHi extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       minutes,
       locale: localeName,
-      other: 'यह प्रसारण $minutes मिनट पहले शुरू हुआ था, इसलिए रिकॉर्डिंग में इसकी शुरुआत छूट जाएगी.',
+      other:
+          'यह प्रसारण $minutes मिनट पहले शुरू हुआ था, इसलिए रिकॉर्डिंग में इसकी शुरुआत छूट जाएगी.',
       one: 'यह प्रसारण 1 मिनट पहले शुरू हुआ था, इसलिए रिकॉर्डिंग में इसकी शुरुआत छूट जाएगी.',
     );
     return '$_temp0';
   }
 
   @override
-  String get recordPromptAlsoRecordLater => 'पूरी रिकॉर्डिंग के लिए अगले प्रसारण को भी रिकॉर्ड करें?';
+  String get recordPromptAlsoRecordLater =>
+      'पूरी रिकॉर्डिंग के लिए अगले प्रसारण को भी रिकॉर्ड करें?';
 
   @override
-  String get recordPromptSearchLater => 'पूरी रिकॉर्डिंग के लिए, कोई अगला प्रसारण मिलने पर उसे भी अपने-आप रिकॉर्ड करें?';
+  String get recordPromptSearchLater =>
+      'पूरी रिकॉर्डिंग के लिए, कोई अगला प्रसारण मिलने पर उसे भी अपने-आप रिकॉर्ड करें?';
 
   @override
   String get recordPromptNow => 'अब';
@@ -17299,10 +18324,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get recordPromptUncertainMatch => 'केवल शीर्षक और विवरण के आधार पर मैच किया गया। जाँच लें कि यह वही कार्यक्रम है।';
+  String get recordPromptUncertainMatch =>
+      'केवल शीर्षक और विवरण के आधार पर मैच किया गया। जाँच लें कि यह वही कार्यक्रम है।';
 
   @override
-  String get recordPromptDescriptionsDiffer => 'विवरण अलग-अलग हैं, इसलिए यह कोई अलग कार्यक्रम हो सकता है।';
+  String get recordPromptDescriptionsDiffer =>
+      'विवरण अलग-अलग हैं, इसलिए यह कोई अलग कार्यक्रम हो सकता है।';
 
   @override
   String recordPromptSameEpisode(int season, int episode) {
@@ -17335,16 +18362,20 @@ class AppLocalizationsHi extends AppLocalizations {
   String get recordLaterShowingOnly => 'सिर्फ़ आगामी प्रसारण रिकॉर्ड करें';
 
   @override
-  String get laterShowingOnlyRequested => 'आने वाला प्रसारण रिकॉर्ड किया जाएगा।';
+  String get laterShowingOnlyRequested =>
+      'आने वाला प्रसारण रिकॉर्ड किया जाएगा।';
 
   @override
-  String get unableToRequestLaterShowingOnly => 'आने वाले प्रसारण का अनुरोध नहीं हो सका, इसलिए कुछ भी रिकॉर्ड नहीं होगा।';
+  String get unableToRequestLaterShowingOnly =>
+      'आने वाले प्रसारण का अनुरोध नहीं हो सका, इसलिए कुछ भी रिकॉर्ड नहीं होगा।';
 
   @override
-  String get laterShowingRequested => 'रिकॉर्डिंग शुरू हो गई. आगामी प्रसारण भी रिकॉर्ड किया जाएगा।';
+  String get laterShowingRequested =>
+      'रिकॉर्डिंग शुरू हो गई. आगामी प्रसारण भी रिकॉर्ड किया जाएगा।';
 
   @override
-  String get unableToRequestLaterShowing => 'रिकॉर्डिंग शुरू हो गई, लेकिन आगामी प्रसारण का अनुरोध नहीं किया जा सका।';
+  String get unableToRequestLaterShowing =>
+      'रिकॉर्डिंग शुरू हो गई, लेकिन आगामी प्रसारण का अनुरोध नहीं किया जा सका।';
 
   @override
   String get siloCodeSignIn => 'कोड से साइन इन करें';
@@ -17355,10 +18386,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get siloCodeSignInInstructionNoLink => 'जिस डिवाइस पर आप साइन इन हैं, वहाँ Silo में यह कोड दर्ज करें:';
+  String get siloCodeSignInInstructionNoLink =>
+      'जिस डिवाइस पर आप साइन इन हैं, वहाँ Silo में यह कोड दर्ज करें:';
 
   @override
-  String get siloCodeSignInOpened => 'कोड मिल गया. अपने दूसरे डिवाइस पर साइन-इन को मंज़ूरी दें।';
+  String get siloCodeSignInOpened =>
+      'कोड मिल गया. अपने दूसरे डिवाइस पर साइन-इन को मंज़ूरी दें।';
 
   @override
   String get siloCodeSignInDenied => 'यह साइन-इन अस्वीकार कर दिया गया।';
@@ -17370,7 +18403,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloCodeSignInOff => 'इस सर्वर पर कोड से साइन इन करना बंद है।';
 
   @override
-  String get siloCodeSignInPasswordChangeRequired => 'इस खाते का पासवर्ड अस्थायी है. इसे बदलने के लिए एक बार पासवर्ड से साइन इन करें।';
+  String get siloCodeSignInPasswordChangeRequired =>
+      'इस खाते का पासवर्ड अस्थायी है. इसे बदलने के लिए एक बार पासवर्ड से साइन इन करें।';
 
   @override
   String get siloApproveSignIn => 'साइन-इन को मंज़ूरी दें';
@@ -17382,10 +18416,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloApproveSignInApprove => 'मंज़ूरी देना';
 
   @override
-  String get siloApproveSignInDone => 'मंज़ूरी मिल गई. दूसरा डिवाइस साइन इन हो रहा है।';
+  String get siloApproveSignInDone =>
+      'मंज़ूरी मिल गई. दूसरा डिवाइस साइन इन हो रहा है।';
 
   @override
-  String get siloApproveSignInNoRequest => 'इस कोड के साथ कोई साइन-इन प्रतीक्षा में नहीं है. कोड जाँचें या दूसरे डिवाइस पर नया कोड पाएँ।';
+  String get siloApproveSignInNoRequest =>
+      'इस कोड के साथ कोई साइन-इन प्रतीक्षा में नहीं है. कोड जाँचें या दूसरे डिवाइस पर नया कोड पाएँ।';
 
   @override
   String get siloNativeOfferTitle => 'Silo से सीधे कनेक्ट करें?';
@@ -17402,13 +18438,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloNativeOfferKeep => 'Jellyfin ही रखें';
 
   @override
-  String get siloAppUpdateRequired => 'इस Silo सर्वर के लिए Moonfin का नया वर्ज़न ज़रूरी है. इसे इस्तेमाल करने के लिए Moonfin अपडेट करें।';
+  String get siloAppUpdateRequired =>
+      'इस Silo सर्वर के लिए Moonfin का नया वर्ज़न ज़रूरी है. इसे इस्तेमाल करने के लिए Moonfin अपडेट करें।';
 
   @override
-  String get siloServerUpdateRequired => 'यह Silo सर्वर Moonfin के इस वर्ज़न के लिए बहुत पुराना है. इसे इस्तेमाल करने के लिए Silo अपडेट करें।';
+  String get siloServerUpdateRequired =>
+      'यह Silo सर्वर Moonfin के इस वर्ज़न के लिए बहुत पुराना है. इसे इस्तेमाल करने के लिए Silo अपडेट करें।';
 
   @override
-  String get siloTooManyAttempts => 'बहुत ज़्यादा प्रयास हो गए. बाद में फिर से कोशिश करें।';
+  String get siloTooManyAttempts =>
+      'बहुत ज़्यादा प्रयास हो गए. बाद में फिर से कोशिश करें।';
 
   @override
   String siloTooManyAttemptsWait(String wait) {
@@ -17416,7 +18455,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get siloServerBusy => 'सर्वर व्यस्त है या अभी शुरू हो रहा है. बाद में फिर से कोशिश करें।';
+  String get siloServerBusy =>
+      'सर्वर व्यस्त है या अभी शुरू हो रहा है. बाद में फिर से कोशिश करें।';
 
   @override
   String siloServerBusyWait(String wait) {
@@ -17446,16 +18486,20 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get siloPlaybackUnavailable => 'इस Silo सर्वर पर प्लेबैक उपलब्ध नहीं है।';
+  String get siloPlaybackUnavailable =>
+      'इस Silo सर्वर पर प्लेबैक उपलब्ध नहीं है।';
 
   @override
-  String get siloPlaybackUpdateRequired => 'चलाने के लिए इस Silo सर्वर को Moonfin के नए वर्ज़न की ज़रूरत है।';
+  String get siloPlaybackUpdateRequired =>
+      'चलाने के लिए इस Silo सर्वर को Moonfin के नए वर्ज़न की ज़रूरत है।';
 
   @override
-  String get siloPlaybackEndedOnServer => 'Silo सर्वर पर प्लेबैक बंद कर दिया गया।';
+  String get siloPlaybackEndedOnServer =>
+      'Silo सर्वर पर प्लेबैक बंद कर दिया गया।';
 
   @override
-  String get siloPlaybackStoppedOnServer => 'Silo सर्वर पर प्लेबैक रोक दिया गया था।';
+  String get siloPlaybackStoppedOnServer =>
+      'Silo सर्वर पर प्लेबैक रोक दिया गया था।';
 
   @override
   String siloPinTitle(String name) {
@@ -17475,7 +18519,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloPinWrong => 'वह PIN सही नहीं है।';
 
   @override
-  String get siloPinLocked => 'कई बार गलत PIN दर्ज किया गया. बाद में फिर से कोशिश करें।';
+  String get siloPinLocked =>
+      'कई बार गलत PIN दर्ज किया गया. बाद में फिर से कोशिश करें।';
 
   @override
   String siloPinLockedWait(String wait) {
@@ -17508,13 +18553,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get rommAccount => 'RomM खाता';
 
   @override
-  String get rommAccountIntro => 'अपनी RomM लाइब्रेरी से गेम खेलने और सेव फ़ाइलें RomM में रखने के लिए अपना RomM खाता लिंक करें।';
+  String get rommAccountIntro =>
+      'अपनी RomM लाइब्रेरी से गेम खेलने और सेव फ़ाइलें RomM में रखने के लिए अपना RomM खाता लिंक करें।';
 
   @override
   String get rommLinkAccount => 'RomM खाता लिंक करें';
 
   @override
-  String get rommLinkInstructions => 'अपना खाता लिंक करने के लिए RomM में साइन इन करें और यह कोड दर्ज करें।';
+  String get rommLinkInstructions =>
+      'अपना खाता लिंक करने के लिए RomM में साइन इन करें और यह कोड दर्ज करें।';
 
   @override
   String rommLinkScanOrVisit(String url) {
@@ -17525,7 +18572,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get rommOpen => 'RomM खोलें';
 
   @override
-  String get rommWaitingForApproval => 'RomM में कोड को मंज़ूरी मिलने की प्रतीक्षा हो रही है..।';
+  String get rommWaitingForApproval =>
+      'RomM में कोड को मंज़ूरी मिलने की प्रतीक्षा हो रही है..।';
 
   @override
   String rommLinkedAs(String username) {
@@ -17536,19 +18584,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get rommLinked => 'आपका RomM खाता लिंक हो गया है।';
 
   @override
-  String get rommUnlinkNote => 'अनलिंक करने पर BooPlayer आपकी RomM कुंजी का इस्तेमाल बंद कर देगा. जब तक आप इसे RomM के API टोकन से नहीं हटाते, यह वहीं बनी रहेगी।';
+  String get rommUnlinkNote =>
+      'अनलिंक करने पर BooPlayer आपकी RomM कुंजी का इस्तेमाल बंद कर देगा. जब तक आप इसे RomM के API टोकन से नहीं हटाते, यह वहीं बनी रहेगी।';
 
   @override
   String get rommUnlink => 'अनलिंक करें';
 
   @override
-  String get rommLinkExpired => 'मंज़ूरी मिलने से पहले कोड की समय-सीमा समाप्त हो गई. नया कोड पाने के लिए फिर से लिंक करें।';
+  String get rommLinkExpired =>
+      'मंज़ूरी मिलने से पहले कोड की समय-सीमा समाप्त हो गई. नया कोड पाने के लिए फिर से लिंक करें।';
 
   @override
   String get rommLinkDenied => 'RomM में लिंक अस्वीकार कर दिया गया।';
 
   @override
-  String get rommUnreachable => 'BooPlayer, RomM से कनेक्ट नहीं हो सका. थोड़ी देर में फिर से कोशिश करें।';
+  String get rommUnreachable =>
+      'BooPlayer, RomM से कनेक्ट नहीं हो सका. थोड़ी देर में फिर से कोशिश करें।';
 
   @override
   String get rommNotAvailable => 'इस सर्वर पर कोई RomM लाइब्रेरी नहीं है।';
@@ -17577,10 +18628,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get readOnTmdb => 'TMDB पर पढ़ें';
 
   @override
-  String get embyOnlyAddServerSubtitle => 'With your Emby Connect account, or by address';
+  String get embyOnlyAddServerSubtitle =>
+      'With your Emby Connect account, or by address';
 
   @override
-  String get embyOnlyAddressChoice => 'An Emby server on your network or online';
+  String get embyOnlyAddressChoice =>
+      'An Emby server on your network or online';
 
   @override
   String get embyOnlyDetectNote => 'Works with Emby servers.';
@@ -17591,22 +18644,27 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get addServerButtonSubtitle => 'पते से, या Plex या Emby Connect खाते से';
+  String get addServerButtonSubtitle =>
+      'पते से, या Plex या Emby Connect खाते से';
 
   @override
   String get addServerChooseHow => 'चुनें कि आप कैसे कनेक्ट करना चाहते हैं।';
 
   @override
-  String get addServerAddressChoice => 'आपके नेटवर्क पर या ऑनलाइन Jellyfin, Emby या Silo';
+  String get addServerAddressChoice =>
+      'आपके नेटवर्क पर या ऑनलाइन Jellyfin, Emby या Silo';
 
   @override
-  String get addServerPlexChoice => 'इसके सर्वर खोजने के लिए अपने Plex अकाउंट का उपयोग करें';
+  String get addServerPlexChoice =>
+      'इसके सर्वर खोजने के लिए अपने Plex अकाउंट का उपयोग करें';
 
   @override
-  String get addServerAddressHelp => 'पोर्ट सहित वही पता जो आप ब्राउज़र में खोलते हैं।';
+  String get addServerAddressHelp =>
+      'पोर्ट सहित वही पता जो आप ब्राउज़र में खोलते हैं।';
 
   @override
-  String get addServerDetectNote => 'Jellyfin, Emby और Silo के साथ काम करता है. Plex पता डालने पर Plex साइन इन खुलता है।';
+  String get addServerDetectNote =>
+      'Jellyfin, Emby और Silo के साथ काम करता है. Plex पता डालने पर Plex साइन इन खुलता है।';
 
   @override
   String addServerChecking(String address) {
@@ -17614,13 +18672,15 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get addServerUnreachableDetail => 'पता और पोर्ट जांचें, और सुनिश्चित करें कि सर्वर चल रहा है।';
+  String get addServerUnreachableDetail =>
+      'पता और पोर्ट जांचें, और सुनिश्चित करें कि सर्वर चल रहा है।';
 
   @override
   String get addServerFound => 'सर्वर मिल गया';
 
   @override
-  String get addServerFoundNote => 'साइन इन करने वाले व्यक्ति को चुनने के लिए आगे बढ़ें।';
+  String get addServerFoundNote =>
+      'साइन इन करने वाले व्यक्ति को चुनने के लिए आगे बढ़ें।';
 
   @override
   String get addServerUseDifferentAddress => 'कोई दूसरा पता उपयोग करें';
@@ -17718,7 +18778,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get musicMixRediscover => 'फिर से सुनें';
 
   @override
-  String get musicMixRediscoverSubtitle => 'पसंदीदा जो आपने हाल ही में नहीं चलाए हैं';
+  String get musicMixRediscoverSubtitle =>
+      'पसंदीदा जो आपने हाल ही में नहीं चलाए हैं';
 
   @override
   String get musicSortMostAlbums => 'सबसे ज़्यादा एल्बम';
@@ -17795,22 +18856,34 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
+  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(
+    String setting,
+    String group,
+    String disabled,
+  ) {
     return 'होम पर एल्बम, कलाकार या ऑडियो प्लेलिस्ट देखने के लिए पहले $setting चालू करें. फिर पंक्तियाँ में जाएँ, $disabled के अंतर्गत $group खोलें और किसी एक को चालू करें।';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRows(String group, String disabled) {
+  String settingsPreviewCollectionsOffInHomeRows(
+    String group,
+    String disabled,
+  ) {
     return 'कलेक्शन पंक्ति बंद है. इसे दिखाने के लिए, \"पंक्तियाँ\" में जाएँ, $disabled के अंतर्गत $group खोलें और इसे चालू करें।';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
+  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(
+    String setting,
+    String group,
+    String disabled,
+  ) {
     return 'होम पर कलेक्शन पंक्ति देखने के लिए, पहले $setting चालू करें. फिर \"पंक्तियाँ\" में जाएँ, $disabled के अंतर्गत $group खोलें और इसे चालू करें।';
   }
 
   @override
-  String get settingsPreviewRowsOffInKidsMode => 'किड्स मोड इन पंक्तियों को होम से बाहर रखता है, इसलिए इन सेटिंग्स से होम नहीं बदलता।';
+  String get settingsPreviewRowsOffInKidsMode =>
+      'किड्स मोड इन पंक्तियों को होम से बाहर रखता है, इसलिए इन सेटिंग्स से होम नहीं बदलता।';
 
   @override
   String settingsPreviewNeedsRowInRows(String disabled) {
@@ -17823,19 +18896,24 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get settingsPreviewKeptOffByKidsMode => 'किड्स मोड इसे होम पर नहीं दिखाता';
+  String get settingsPreviewKeptOffByKidsMode =>
+      'किड्स मोड इसे होम पर नहीं दिखाता';
 
   @override
-  String get settingsPreviewAudioRowsEmpty => 'दिखाने के लिए कोई संगीत नहीं है, इसलिए होम पर ये पंक्तियाँ नहीं दिखाई जातीं।';
+  String get settingsPreviewAudioRowsEmpty =>
+      'दिखाने के लिए कोई संगीत नहीं है, इसलिए होम पर ये पंक्तियाँ नहीं दिखाई जातीं।';
 
   @override
-  String get settingsPreviewRowsEmpty => 'इन पंक्तियों में दिखाने के लिए कुछ नहीं है, इसलिए होम इन्हें छोड़ देता है।';
+  String get settingsPreviewRowsEmpty =>
+      'इन पंक्तियों में दिखाने के लिए कुछ नहीं है, इसलिए होम इन्हें छोड़ देता है।';
 
   @override
-  String get settingsPreviewCollectionsEmpty => 'दिखाने के लिए कोई कलेक्शन नहीं है, इसलिए होम पर यह पंक्ति नहीं दिखाई जाती।';
+  String get settingsPreviewCollectionsEmpty =>
+      'दिखाने के लिए कोई कलेक्शन नहीं है, इसलिए होम पर यह पंक्ति नहीं दिखाई जाती।';
 
   @override
-  String get settingsPreviewShowEpisodesNote => 'यह केवल \"पंक्तियाँ\" में जोड़े गए किसी एक कलेक्शन की पंक्तियों को बदलता है. कलेक्शन पंक्ति वैसी ही रहेगी।';
+  String get settingsPreviewShowEpisodesNote =>
+      'यह केवल \"पंक्तियाँ\" में जोड़े गए किसी एक कलेक्शन की पंक्तियों को बदलता है. कलेक्शन पंक्ति वैसी ही रहेगी।';
 
   @override
   String get settingsPreviewSaved => 'सहेजी गई';
@@ -17855,7 +18933,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get showCalendarButton => 'कैलेंडर बटन दिखाएँ';
 
   @override
-  String get showCalendarButtonSubtitle => 'नेविगेशन बार में आने वाले एपिसोड और फ़िल्मों का कैलेंडर दिखाएँ';
+  String get showCalendarButtonSubtitle =>
+      'नेविगेशन बार में आने वाले एपिसोड और फ़िल्मों का कैलेंडर दिखाएँ';
 
   @override
   String get calendarFullCalendar => 'पूरा कैलेंडर';
@@ -17938,19 +19017,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get calendarMovieDetails => 'फ़िल्म विवरण';
 
   @override
-  String get calendarProblemAdminsOnly => 'इस सर्वर पर कैलेंडर केवल एडमिन के लिए उपलब्ध है।';
+  String get calendarProblemAdminsOnly =>
+      'इस सर्वर पर कैलेंडर केवल एडमिन के लिए उपलब्ध है।';
 
   @override
-  String get calendarProblemNeedsSeerr => 'कैलेंडर लोड होने से पहले किसी एडमिन को BooPlayer में Seerr पर साइन इन करना होगा।';
+  String get calendarProblemNeedsSeerr =>
+      'कैलेंडर लोड होने से पहले किसी एडमिन को BooPlayer में Seerr पर साइन इन करना होगा।';
 
   @override
-  String get calendarProblemNotConfigured => 'अभी कोई Sonarr या Radarr सर्वर लिंक नहीं है।';
+  String get calendarProblemNotConfigured =>
+      'अभी कोई Sonarr या Radarr सर्वर लिंक नहीं है।';
 
   @override
   String get calendarProblemFailed => 'कैलेंडर लोड नहीं हो सका।';
 
   @override
-  String get calendarSettingsSubtitle => 'कैलेंडर का स्टाइल, फ़िल्टर और कार्रवाइयाँ';
+  String get calendarSettingsSubtitle =>
+      'कैलेंडर का स्टाइल, फ़िल्टर और कार्रवाइयाँ';
 
   @override
   String get calendarSettingsView => 'देखना';
@@ -17959,7 +19042,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get calendarSettingsStyle => 'कैलेंडर स्टाइल';
 
   @override
-  String get calendarSettingsStyleDescription => 'कैलेंडर बटन से क्या खुलता है. दोनों में पूरा महीना बस एक बटन की दूरी पर है।';
+  String get calendarSettingsStyleDescription =>
+      'कैलेंडर बटन से क्या खुलता है. दोनों में पूरा महीना बस एक बटन की दूरी पर है।';
 
   @override
   String get calendarSettingsStyleAgenda => 'एजेंडा';
@@ -17977,7 +19061,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get calendarSettingsScope => 'दिखाएँ';
 
   @override
-  String get calendarSettingsScopeDescription => 'मेरे शो में वे सीरीज़ रहती हैं जिन्हें आपने पसंदीदा बनाया है या देखना शुरू किया है';
+  String get calendarSettingsScopeDescription =>
+      'मेरे शो में वे सीरीज़ रहती हैं जिन्हें आपने पसंदीदा बनाया है या देखना शुरू किया है';
 
   @override
   String get calendarSettingsScopeEverything => 'सब कुछ';
@@ -17989,25 +19074,29 @@ class AppLocalizationsHi extends AppLocalizations {
   String get calendarSettingsUnmonitored => 'अनमॉनिटर्ड शामिल करें';
 
   @override
-  String get calendarSettingsUnmonitoredSubtitle => 'ऐसे एपिसोड और फ़िल्में भी दिखाएँ जो Sonarr और Radarr में डाउनलोड के लिए सेट नहीं हैं';
+  String get calendarSettingsUnmonitoredSubtitle =>
+      'ऐसे एपिसोड और फ़िल्में भी दिखाएँ जो Sonarr और Radarr में डाउनलोड के लिए सेट नहीं हैं';
 
   @override
   String get calendarSettingsSpecials => 'स्पेशल';
 
   @override
-  String get calendarSettingsSpecialsSubtitle => 'सीज़न 0 के एपिसोड, जैसे एक्स्ट्रा और हॉलिडे स्पेशल';
+  String get calendarSettingsSpecialsSubtitle =>
+      'सीज़न 0 के एपिसोड, जैसे एक्स्ट्रा और हॉलिडे स्पेशल';
 
   @override
   String get calendarSettingsBadges => 'प्रीमियर और फ़िनाले टैग';
 
   @override
-  String get calendarSettingsBadgesSubtitle => 'प्रीमियर, फ़िनाले और नए सीज़न चिह्नित करें';
+  String get calendarSettingsBadgesSubtitle =>
+      'प्रीमियर, फ़िनाले और नए सीज़न चिह्नित करें';
 
   @override
   String get calendarSettingsColorBy => 'रंग का आधार';
 
   @override
-  String get calendarSettingsColorByDescription => 'प्रकार से एपिसोड और फ़िल्मों में अंतर पता चलता है. स्थिति दिखाती है कि आपकी लाइब्रेरी में क्या है, क्या आने वाला है या क्या उपलब्ध नहीं है।';
+  String get calendarSettingsColorByDescription =>
+      'प्रकार से एपिसोड और फ़िल्मों में अंतर पता चलता है. स्थिति दिखाती है कि आपकी लाइब्रेरी में क्या है, क्या आने वाला है या क्या उपलब्ध नहीं है।';
 
   @override
   String get calendarSettingsColorByType => 'प्रकार';
@@ -18016,13 +19105,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get calendarSettingsImageType => 'कार्ड इमेज';
 
   @override
-  String get calendarSettingsImageTypeDescription => 'काउंटडाउन पंक्तियों पर दिखने वाला आर्टवर्क';
+  String get calendarSettingsImageTypeDescription =>
+      'काउंटडाउन पंक्तियों पर दिखने वाला आर्टवर्क';
 
   @override
   String get calendarSettingsSpoilerSafe => 'स्पॉइलर से सुरक्षित';
 
   @override
-  String get calendarSettingsSpoilerSafeSubtitle => 'जिन शो में आप पीछे हैं, उनके एपिसोड के शीर्षक और तस्वीरें छिपाएँ';
+  String get calendarSettingsSpoilerSafeSubtitle =>
+      'जिन शो में आप पीछे हैं, उनके एपिसोड के शीर्षक और तस्वीरें छिपाएँ';
 
   @override
   String get calendarSettingsActions => 'कार्रवाई';
@@ -18031,7 +19122,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get calendarSettingsSelectAction => 'आइटम चुनने पर';
 
   @override
-  String get calendarSettingsSelectActionDescription => 'जो आइटम आपकी लाइब्रेरी में पहले से है, उस पर OK या टैप करने से क्या होगा';
+  String get calendarSettingsSelectActionDescription =>
+      'जो आइटम आपकी लाइब्रेरी में पहले से है, उस पर OK या टैप करने से क्या होगा';
 
   @override
   String get calendarSettingsSelectDetails => 'विवरण खोलें';
@@ -18043,25 +19135,29 @@ class AppLocalizationsHi extends AppLocalizations {
   String get calendarSettingsRequestButton => 'अनुरोध बटन';
 
   @override
-  String get calendarSettingsRequestButtonSubtitle => 'अनुपलब्ध फ़िल्मों और सीज़न पर Seerr अनुरोध बटन दिखाएँ';
+  String get calendarSettingsRequestButtonSubtitle =>
+      'अनुपलब्ध फ़िल्मों और सीज़न पर Seerr अनुरोध बटन दिखाएँ';
 
   @override
   String get calendarSettingsReminders => 'रिमाइंडर';
 
   @override
-  String get calendarSettingsRemindersSubtitle => '\'मुझे याद दिलाएँ\' दिखाएँ, जो आपकी लाइब्रेरी में कोई टाइटल आने पर सूचना भेजता है';
+  String get calendarSettingsRemindersSubtitle =>
+      '\'मुझे याद दिलाएँ\' दिखाएँ, जो आपकी लाइब्रेरी में कोई टाइटल आने पर सूचना भेजता है';
 
   @override
   String get calendarRowSeeAll => '\'सभी देखें\' कार्ड';
 
   @override
-  String get calendarRowSeeAllSubtitle => 'आगामी पंक्तियों के अंत में एक कार्ड जोड़ें जो कैलेंडर खोलता है';
+  String get calendarRowSeeAllSubtitle =>
+      'आगामी पंक्तियों के अंत में एक कार्ड जोड़ें जो कैलेंडर खोलता है';
 
   @override
   String get showNextAirDate => 'अंत में अगले प्रसारण की तारीख़';
 
   @override
-  String get showNextAirDateSubtitle => 'जब अगला एपिसोड अभी आपकी लाइब्रेरी में न हो, तो एपिसोड के अंत वाले कार्ड पर उसके प्रसारण का समय दिखता है';
+  String get showNextAirDateSubtitle =>
+      'जब अगला एपिसोड अभी आपकी लाइब्रेरी में न हो, तो एपिसोड के अंत वाले कार्ड पर उसके प्रसारण का समय दिखता है';
 
   @override
   String get afterHoursTitle => 'After Hours';
@@ -18126,7 +19222,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursArcade => 'आर्केड';
 
   @override
-  String get afterHoursLandscapeNote => 'खेलते समय स्क्रीन लैंडस्केप हो जाती है';
+  String get afterHoursLandscapeNote =>
+      'खेलते समय स्क्रीन लैंडस्केप हो जाती है';
 
   @override
   String get afterHoursTouch => 'टच';
@@ -18150,13 +19247,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursBufferRunGenre => 'ग्रैविटी फ़्लिप वाला एंडलेस रनर';
 
   @override
-  String get afterHoursBufferRunPitch => 'लोडिंग स्क्रीन के रनर को आख़िरकार जाने के लिए एक जगह मिल गई. डबल जंप और ग्रेविटी से यह छत पर उल्टा दौड़ने लगता है।';
+  String get afterHoursBufferRunPitch =>
+      'लोडिंग स्क्रीन के रनर को आख़िरकार जाने के लिए एक जगह मिल गई. डबल जंप और ग्रेविटी से यह छत पर उल्टा दौड़ने लगता है।';
 
   @override
-  String get afterHoursBufferRunRemote => 'OK से कूदें, हवा में फिर दबाकर साइड बदलें. नीचे से स्लाइड. छत पर ऊपर-नीचे पलट जाते हैं।';
+  String get afterHoursBufferRunRemote =>
+      'OK से कूदें, हवा में फिर दबाकर साइड बदलें. नीचे से स्लाइड. छत पर ऊपर-नीचे पलट जाते हैं।';
 
   @override
-  String get afterHoursBufferRunTouch => 'कूदने के लिए टैप करें, हवा में फिर टैप से पलटें. स्लाइड के लिए अपनी ओर स्वाइप करें।';
+  String get afterHoursBufferRunTouch =>
+      'कूदने के लिए टैप करें, हवा में फिर टैप से पलटें. स्लाइड के लिए अपनी ओर स्वाइप करें।';
 
   @override
   String get afterHoursFastForward => 'फ़ास्ट फ़ॉरवर्ड';
@@ -18165,13 +19265,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursFastForwardGenre => 'तीन-लेन रनर';
 
   @override
-  String get afterHoursFastForwardPitch => 'लॉबी की तीन गलियों में तेज़ दौड़. छोटी चीज़ों पर से कूदें, और याद रखें कि पॉपकॉर्न कार्ट किसी के लिए नहीं रुकते।';
+  String get afterHoursFastForwardPitch =>
+      'लॉबी की तीन गलियों में तेज़ दौड़. छोटी चीज़ों पर से कूदें, और याद रखें कि पॉपकॉर्न कार्ट किसी के लिए नहीं रुकते।';
 
   @override
-  String get afterHoursFastForwardRemote => 'ऊपर और नीचे बटन से लेन बदलें. OK से कूदें।';
+  String get afterHoursFastForwardRemote =>
+      'ऊपर और नीचे बटन से लेन बदलें. OK से कूदें।';
 
   @override
-  String get afterHoursFastForwardTouch => 'लेन बदलने के लिए ऊपर या नीचे स्वाइप करें. कूदने के लिए टैप करें।';
+  String get afterHoursFastForwardTouch =>
+      'लेन बदलने के लिए ऊपर या नीचे स्वाइप करें. कूदने के लिए टैप करें।';
 
   @override
   String get afterHoursCableCrawl => 'केबल क्रॉल';
@@ -18180,10 +19283,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursCableCrawlGenre => 'ग्रिड क्रॉलर';
 
   @override
-  String get afterHoursCableCrawlPitch => 'टीवी कैबिनेट के पीछे HDMI केबल चलाएँ और सिग्नल से जोड़ें. हर सिग्नल बार इसे और लंबा कर देता है।';
+  String get afterHoursCableCrawlPitch =>
+      'टीवी कैबिनेट के पीछे HDMI केबल चलाएँ और सिग्नल से जोड़ें. हर सिग्नल बार इसे और लंबा कर देता है।';
 
   @override
-  String get afterHoursCableCrawlRemote => 'तीर बटन से मोड़ें. केबल कभी नहीं रुकती।';
+  String get afterHoursCableCrawlRemote =>
+      'तीर बटन से मोड़ें. केबल कभी नहीं रुकती।';
 
   @override
   String get afterHoursCableCrawlTouch => 'मुड़ने के लिए स्वाइप करें।';
@@ -18195,7 +19300,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursCaseStackGenre => 'एक-बटन स्टैकर';
 
   @override
-  String get afterHoursCaseStackPitch => 'अपनी लाइब्रेरी के टाइटल वाले Blu-ray केस का शेल्फ़ जितना ऊँचा टावर बनाएँ. किनारे से बाहर निकला हिस्सा कट जाता है, इसलिए उन्हें बिल्कुल सटीक रखें।';
+  String get afterHoursCaseStackPitch =>
+      'अपनी लाइब्रेरी के टाइटल वाले Blu-ray केस का शेल्फ़ जितना ऊँचा टावर बनाएँ. किनारे से बाहर निकला हिस्सा कट जाता है, इसलिए उन्हें बिल्कुल सटीक रखें।';
 
   @override
   String get afterHoursCaseStackRemote => 'OK से केस गिराएँ।';
@@ -18210,10 +19316,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursPixelPurgeGenre => 'पैडल ब्रेकर';
 
   @override
-  String get afterHoursPixelPurgePitch => 'ख़राब एनकोड से तस्वीर में चौकोर ब्लॉक भर गए हैं, जो हर सेकंड थोड़ा नीचे खिसकते हैं. इनके नीचे पहुँचने से पहले सीक बार से प्ले बटन उछालकर इन्हें साफ़ करें।';
+  String get afterHoursPixelPurgePitch =>
+      'ख़राब एनकोड से तस्वीर में चौकोर ब्लॉक भर गए हैं, जो हर सेकंड थोड़ा नीचे खिसकते हैं. इनके नीचे पहुँचने से पहले सीक बार से प्ले बटन उछालकर इन्हें साफ़ करें।';
 
   @override
-  String get afterHoursPixelPurgeRemote => 'बाएँ और दाएँ से स्क्रबर खिसकाएँ. बॉल अपने आप लॉन्च होती है।';
+  String get afterHoursPixelPurgeRemote =>
+      'बाएँ और दाएँ से स्क्रबर खिसकाएँ. बॉल अपने आप लॉन्च होती है।';
 
   @override
   String get afterHoursPixelPurgeTouch => 'स्क्रबर खिसकाने के लिए ड्रैग करें।';
@@ -18246,31 +19354,36 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursCastLagBat => 'लैग बैट';
 
   @override
-  String get afterHoursCastLagBatLine => 'सिर की ऊँचाई से झपटता है. नीचे से स्लाइड करें।';
+  String get afterHoursCastLagBatLine =>
+      'सिर की ऊँचाई से झपटता है. नीचे से स्लाइड करें।';
 
   @override
   String get afterHoursCastGremlin => 'स्टैटिक ग्रेमलिन';
 
   @override
-  String get afterHoursCastGremlinLine => 'फ़र्श या छत पर उछलकर आता है. इस पर से कूदें।';
+  String get afterHoursCastGremlinLine =>
+      'फ़र्श या छत पर उछलकर आता है. इस पर से कूदें।';
 
   @override
   String get afterHoursCastCable => 'केबल कॉइल';
 
   @override
-  String get afterHoursCastCableLine => 'फ़र्श या छत पर नीचे रहता है. इसे कूदकर पार करें।';
+  String get afterHoursCastCableLine =>
+      'फ़र्श या छत पर नीचे रहता है. इसे कूदकर पार करें।';
 
   @override
   String get afterHoursCastBanner => 'बफ़रिंग बैनर';
 
   @override
-  String get afterHoursCastBannerLine => 'साइन के नीचे स्लाइड करें. दूसरी ओर इसका खंभा दीवार है।';
+  String get afterHoursCastBannerLine =>
+      'साइन के नीचे स्लाइड करें. दूसरी ओर इसका खंभा दीवार है।';
 
   @override
   String get afterHoursCastSkipIntro => 'इंट्रो छोड़ें';
 
   @override
-  String get afterHoursCastSkipIntroLine => 'तीन सेकंड का डैश जो सब कुछ तोड़ देता है।';
+  String get afterHoursCastSkipIntroLine =>
+      'तीन सेकंड का डैश जो सब कुछ तोड़ देता है।';
 
   @override
   String get afterHoursCastPopcorn => 'पॉपकॉर्न';
@@ -18279,25 +19392,29 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursCastRollingReel => 'लूज़ रील';
 
   @override
-  String get afterHoursCastRollingReelLine => 'आपसे तेज़ आपकी लेन में लुढ़कती है. इस पर से कूदें।';
+  String get afterHoursCastRollingReelLine =>
+      'आपसे तेज़ आपकी लेन में लुढ़कती है. इस पर से कूदें।';
 
   @override
   String get afterHoursCastUsher => 'अशर';
 
   @override
-  String get afterHoursCastUsherLine => 'आपकी ओर आता है और एक बार लेन बदलता है।';
+  String get afterHoursCastUsherLine =>
+      'आपकी ओर आता है और एक बार लेन बदलता है।';
 
   @override
   String get afterHoursCastVelvetRope => 'वेलवेट रोप';
 
   @override
-  String get afterHoursCastVelvetRopeLine => 'नीची है. कूदकर पार करें या लेन बदलें।';
+  String get afterHoursCastVelvetRopeLine =>
+      'नीची है. कूदकर पार करें या लेन बदलें।';
 
   @override
   String get afterHoursCastPopcornCart => 'पॉपकॉर्न कार्ट';
 
   @override
-  String get afterHoursCastPopcornCartLine => 'कूदने के लिए बहुत ऊँची है. लेन बदलें।';
+  String get afterHoursCastPopcornCartLine =>
+      'कूदने के लिए बहुत ऊँची है. लेन बदलें।';
 
   @override
   String get afterHoursCastFrontRowPass => 'फ्रंट रो पास';
@@ -18327,7 +19444,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursCastStatic => 'स्थिर';
 
   @override
-  String get afterHoursCastStaticLine => 'एक डेड सेल. हर तीसरे सिग्नल पर एक आता है।';
+  String get afterHoursCastStaticLine =>
+      'एक डेड सेल. हर तीसरे सिग्नल पर एक आता है।';
 
   @override
   String get afterHoursCastBrick => 'पावर ब्रिक';
@@ -18339,13 +19457,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursCastGhost => 'घोस्ट';
 
   @override
-  String get afterHoursCastGhostLine => '5 सेकंड तक किनारे छोड़कर सबके आर-पार जाएँ।';
+  String get afterHoursCastGhostLine =>
+      '5 सेकंड तक किनारे छोड़कर सबके आर-पार जाएँ।';
 
   @override
   String get afterHoursCastSnip => 'स्निप';
 
   @override
-  String get afterHoursCastSnipLine => 'बोनस अंकों के लिए केबल को आधा काटता है।';
+  String get afterHoursCastSnipLine =>
+      'बोनस अंकों के लिए केबल को आधा काटता है।';
 
   @override
   String get afterHoursCastSignal => 'सिग्नल';
@@ -18357,37 +19477,43 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursCastShelfCat => 'शेल्फ़ बिल्ली';
 
   @override
-  String get afterHoursCastShelfCatLine => 'आते केस को पंजा मारती है, जिससे वह तेज़ फिसलता है।';
+  String get afterHoursCastShelfCatLine =>
+      'आते केस को पंजा मारती है, जिससे वह तेज़ फिसलता है।';
 
   @override
   String get afterHoursCastBluCase => 'Blu-ray केस';
 
   @override
-  String get afterHoursCastBluCaseLine => 'आपकी लाइब्रेरी का टाइटल. बाहर निकला हिस्सा कट जाता है।';
+  String get afterHoursCastBluCaseLine =>
+      'आपकी लाइब्रेरी का टाइटल. बाहर निकला हिस्सा कट जाता है।';
 
   @override
   String get afterHoursCastSteelbook => 'स्टीलबुक';
 
   @override
-  String get afterHoursCastSteelbookLine => 'हर दसवाँ केस. बहुत तेज़ फिसलता है।';
+  String get afterHoursCastSteelbookLine =>
+      'हर दसवाँ केस. बहुत तेज़ फिसलता है।';
 
   @override
   String get afterHoursCastPerfect => 'परफ़ेक्ट ड्रॉप';
 
   @override
-  String get afterHoursCastPerfectLine => 'बिल्कुल सटीक गिराएँ, तो स्टैक थोड़ा चौड़ा होगा।';
+  String get afterHoursCastPerfectLine =>
+      'बिल्कुल सटीक गिराएँ, तो स्टैक थोड़ा चौड़ा होगा।';
 
   @override
   String get afterHoursCastBoxSet => 'बॉक्स सेट';
 
   @override
-  String get afterHoursCastBoxSetLine => 'लगातार 3 परफ़ेक्ट ड्रॉप से यह काफ़ी चौड़ा हो जाता है।';
+  String get afterHoursCastBoxSetLine =>
+      'लगातार 3 परफ़ेक्ट ड्रॉप से यह काफ़ी चौड़ा हो जाता है।';
 
   @override
   String get afterHoursCastDeadPixel => 'डेड पिक्सेल';
 
   @override
-  String get afterHoursCastDeadPixelLine => 'हटे ब्लॉक से गिरता है. पकड़ने पर स्क्रबर छोटा हो जाता है।';
+  String get afterHoursCastDeadPixelLine =>
+      'हटे ब्लॉक से गिरता है. पकड़ने पर स्क्रबर छोटा हो जाता है।';
 
   @override
   String get afterHoursCastMacroblock => 'मैक्रोब्लॉक';
@@ -18399,28 +19525,34 @@ class AppLocalizationsHi extends AppLocalizations {
   String get afterHoursCastKeyframe => 'कीफ़्रेम';
 
   @override
-  String get afterHoursCastKeyframeLine => '3 हिट लेता है और एक पावरअप गिराता है।';
+  String get afterHoursCastKeyframeLine =>
+      '3 हिट लेता है और एक पावरअप गिराता है।';
 
   @override
-  String get afterHoursCastHdrLine => '8 सेकंड के लिए स्क्रबर दोगुना चौड़ा हो जाता है।';
+  String get afterHoursCastHdrLine =>
+      '8 सेकंड के लिए स्क्रबर दोगुना चौड़ा हो जाता है।';
 
   @override
   String get afterHoursCastBufferNet => 'बफ़र';
 
   @override
-  String get afterHoursCastBufferNetLine => 'स्क्रबर के नीचे एक जाल जो एक चूक बचाता है।';
+  String get afterHoursCastBufferNetLine =>
+      'स्क्रबर के नीचे एक जाल जो एक चूक बचाता है।';
 
   @override
-  String get afterHoursBufferRunCardTouch => 'कूदने को टैप, हवा में फिर टैप से साइड पलटें. स्लाइड को अपनी ओर स्वाइप करें।';
+  String get afterHoursBufferRunCardTouch =>
+      'कूदने को टैप, हवा में फिर टैप से साइड पलटें. स्लाइड को अपनी ओर स्वाइप करें।';
 
   @override
-  String get afterHoursPixelPurgeCardRemote => 'बाएँ और दाएँ से स्क्रबर खिसकाएँ।';
+  String get afterHoursPixelPurgeCardRemote =>
+      'बाएँ और दाएँ से स्क्रबर खिसकाएँ।';
 
   @override
   String get remoteMediaNotificationTitle => 'रिमोट प्लेबैक सूचना';
 
   @override
-  String get remoteMediaNotificationSubtitle => 'दूसरे डिवाइस पर देखते समय सिस्टम मीडिया कंट्रोल दिखाएँ';
+  String get remoteMediaNotificationSubtitle =>
+      'दूसरे डिवाइस पर देखते समय सिस्टम मीडिया कंट्रोल दिखाएँ';
 
   @override
   String get remoteActivityWatching => 'BooPlayer पर देख रहे हैं';
@@ -18432,7 +19564,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get clickpadSeeking => 'क्लिकपैड सीकिंग की अनुमति दें';
 
   @override
-  String get clickpadSeekingDescription => 'तय करें कि बाएँ, दाएँ और टचपैड स्वाइप कब सीक कर सकें. अन्यथा पहली बार सिर्फ़ कंट्रोल दिखते हैं।';
+  String get clickpadSeekingDescription =>
+      'तय करें कि बाएँ, दाएँ और टचपैड स्वाइप कब सीक कर सकें. अन्यथा पहली बार सिर्फ़ कंट्रोल दिखते हैं।';
 
   @override
   String get clickpadSeekingControlsVisible => 'जब कंट्रोल दिख रहे हों';
@@ -18456,10 +19589,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get topNavbarStyleClassicHint => 'स्टैंडर्ड बार';
 
   @override
-  String get topNavbarStyleTablineHint => 'अंडरलाइन वाले टेक्स्ट टैब, बिना पिल के';
+  String get topNavbarStyleTablineHint =>
+      'अंडरलाइन वाले टेक्स्ट टैब, बिना पिल के';
 
   @override
-  String get topNavbarStyleAtlasHint => 'टैब से शॉर्टकट और आर्टवर्क वाला पैनल खुलता है';
+  String get topNavbarStyleAtlasHint =>
+      'टैब से शॉर्टकट और आर्टवर्क वाला पैनल खुलता है';
 
   @override
   String get sidebarStyle => 'साइडबार स्टाइल';
@@ -18496,7 +19631,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get navOpenMenu => 'मेनू खोलें';
 
   @override
-  String get navReelSwipeHint => 'घुमाने के लिए स्वाइप करें, जाने के लिए बीच में टैप करें';
+  String get navReelSwipeHint =>
+      'घुमाने के लिए स्वाइप करें, जाने के लिए बीच में टैप करें';
 
   @override
   String siloSectionBecauseYouEnjoy(String genres) {
@@ -18518,7 +19654,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloSectionHiddenGems => 'छिपे हुए रत्न';
 
   @override
-  String get siloSectionHighlyRatedInLibrary => 'आपकी लाइब्रेरी में उच्च रेटिंग';
+  String get siloSectionHighlyRatedInLibrary =>
+      'आपकी लाइब्रेरी में उच्च रेटिंग';
 
   @override
   String get siloSectionNextInYourSeries => 'आपकी सीरीज़ में अगला';
@@ -18536,7 +19673,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloSectionRandomPicks => 'रैंडम पसंद';
 
   @override
-  String get siloSectionRecentlyAddedAudiobooks => 'हाल ही में जोड़ी गई ऑडियोबुक';
+  String get siloSectionRecentlyAddedAudiobooks =>
+      'हाल ही में जोड़ी गई ऑडियोबुक';
 
   @override
   String get siloSectionRecentlyAddedEbooks => 'हाल ही में जोड़ी गई ईबुक';
@@ -18556,7 +19694,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloSectionRecentlyAddedTv => 'हाल ही में जोड़े गए टीवी शो';
 
   @override
-  String get siloSectionRecentlyReleasedAudiobooks => 'हाल ही में रिलीज़ हुई ऑडियोबुक';
+  String get siloSectionRecentlyReleasedAudiobooks =>
+      'हाल ही में रिलीज़ हुई ऑडियोबुक';
 
   @override
   String get siloSectionRecentlyReleasedEbooks => 'हाल ही में रिलीज़ हुई ईबुक';
@@ -18575,7 +19714,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloSectionRecentlyReleasedManga => 'हाल ही में रिलीज़ हुई मंगा';
 
   @override
-  String get siloSectionRecentlyReleasedMovies => 'हाल ही में रिलीज़ हुई फ़िल्में';
+  String get siloSectionRecentlyReleasedMovies =>
+      'हाल ही में रिलीज़ हुई फ़िल्में';
 
   @override
   String get siloSectionRecommendedForYou => 'आपके लिए सुझाव';
@@ -18602,7 +19742,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloSectionSeasonalChristmasRomcoms => 'क्रिसमस रॉम-कॉम';
 
   @override
-  String get siloSectionSeasonalFamilyMovieNightFavorites => 'परिवार के पसंदीदा';
+  String get siloSectionSeasonalFamilyMovieNightFavorites =>
+      'परिवार के पसंदीदा';
 
   @override
   String get siloSectionSeasonalFamilyMovieNight => 'पारिवारिक फ़िल्म नाइट';
@@ -18626,13 +19767,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloSectionSeasonalNewYearFavorites => 'नए साल की फ़िल्में';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningCartoons => 'शनिवार सुबह के कार्टून';
+  String get siloSectionSeasonalSaturdayMorningCartoons =>
+      'शनिवार सुबह के कार्टून';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningModern => 'शनिवार सुबह के पसंदीदा';
+  String get siloSectionSeasonalSaturdayMorningModern =>
+      'शनिवार सुबह के पसंदीदा';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningNineties => '90 के दशक की शनिवार सुबह';
+  String get siloSectionSeasonalSaturdayMorningNineties =>
+      '90 के दशक की शनिवार सुबह';
 
   @override
   String get siloSectionSeasonalStPatricksIrishFilm => 'आयरिश फ़िल्में';
@@ -18644,13 +19788,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloSectionSeasonalSummerBlockbusters => 'समर ब्लॉकबस्टर';
 
   @override
-  String get siloSectionSeasonalSummerClassicSummer => 'गर्मियों की क्लासिक फ़िल्में';
+  String get siloSectionSeasonalSummerClassicSummer =>
+      'गर्मियों की क्लासिक फ़िल्में';
 
   @override
   String get siloSectionSeasonalSummerNostalgia => 'गर्मियों की यादें';
 
   @override
-  String get siloSectionSeasonalThanksgivingFavorites => 'थैंक्सगिविंग फ़िल्में';
+  String get siloSectionSeasonalThanksgivingFavorites =>
+      'थैंक्सगिविंग फ़िल्में';
 
   @override
   String get siloSectionSeasonalThanksgivingFeelGood => 'फ़ील-गुड पसंदीदा';
@@ -18659,7 +19805,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get siloSectionSeasonalValentinesFavorites => 'वैलेंटाइन पसंदीदा';
 
   @override
-  String get siloSectionSeasonalValentinesLoveStories => 'क्लासिक प्रेम कहानियाँ';
+  String get siloSectionSeasonalValentinesLoveStories =>
+      'क्लासिक प्रेम कहानियाँ';
 
   @override
   String get siloSectionSeasonalValentinesRomanticDramas => 'रोमांटिक ड्रामा';
@@ -18703,7 +19850,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get myRecordings => 'मेरी रिकॉर्डिंग';
 
   @override
-  String get myRecordingsEmpty => 'आप जो रिकॉर्डिंग शेड्यूल करेंगे, वे यहाँ दिखेंगी।';
+  String get myRecordingsEmpty =>
+      'आप जो रिकॉर्डिंग शेड्यूल करेंगे, वे यहाँ दिखेंगी।';
 
   @override
   String get addToMyRecordings => 'मेरी रिकॉर्डिंग में जोड़ें';
@@ -18769,7 +19917,8 @@ class AppLocalizationsHi extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count अन्य उपयोगकर्ताओं के पास भी यह मेरी रिकॉर्डिंग में है. रद्द करने पर यह सभी के लिए बंद हो जाएगी.',
+      other:
+          '$count अन्य उपयोगकर्ताओं के पास भी यह मेरी रिकॉर्डिंग में है. रद्द करने पर यह सभी के लिए बंद हो जाएगी.',
     );
     return '$_temp0';
   }
@@ -18789,7 +19938,8 @@ class AppLocalizationsHi extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count अन्य उपयोगकर्ताओं के पास भी यह मेरी रिकॉर्डिंग में है. हटाने पर यह सभी के पास से हट जाएगी.',
+      other:
+          '$count अन्य उपयोगकर्ताओं के पास भी यह मेरी रिकॉर्डिंग में है. हटाने पर यह सभी के पास से हट जाएगी.',
     );
     return '$_temp0';
   }
@@ -18804,7 +19954,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get sharedDeleteForEveryone => 'सभी के लिए हटाएँ';
 
   @override
-  String get sharedSeriesChange => 'अन्य उपयोगकर्ता भी यह सीरीज़ रिकॉर्ड करते हैं. बदलाव सभी पर लागू होंगे।';
+  String get sharedSeriesChange =>
+      'अन्य उपयोगकर्ता भी यह सीरीज़ रिकॉर्ड करते हैं. बदलाव सभी पर लागू होंगे।';
 
   @override
   String get sharedKeepAsIs => 'जैसा है वैसा रखें';
@@ -18816,10 +19967,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get showOriginalTitle => 'मूल टाइटल दिखाएँ';
 
   @override
-  String get showOriginalTitleDetailsDescription => 'जब मूल टाइटल स्थानीयकृत टाइटल से अलग हो, तो विवरण पेज पर उसे दिखाएँ';
+  String get showOriginalTitleDetailsDescription =>
+      'जब मूल टाइटल स्थानीयकृत टाइटल से अलग हो, तो विवरण पेज पर उसे दिखाएँ';
 
   @override
-  String get showOriginalTitleLibraryDescription => 'जब मूल टाइटल स्थानीयकृत टाइटल से अलग हो, तो लाइब्रेरी आइटम पर उसे दिखाएँ';
+  String get showOriginalTitleLibraryDescription =>
+      'जब मूल टाइटल स्थानीयकृत टाइटल से अलग हो, तो लाइब्रेरी आइटम पर उसे दिखाएँ';
 
   @override
   String get originalTitleModeOff => 'बंद';
@@ -18972,7 +20125,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get shufflePickTypeTitle => 'फ़िल्म या शो?';
 
   @override
-  String get shufflePickTypeSub => 'कोई एक चुनें, या दोनों का विकल्प खुला रखें।';
+  String get shufflePickTypeSub =>
+      'कोई एक चुनें, या दोनों का विकल्प खुला रखें।';
 
   @override
   String get shufflePickMovie => 'फ़िल्म';
@@ -18991,7 +20145,8 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String shufflePickMovieCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19005,7 +20160,8 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String shufflePickShowCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19019,7 +20175,8 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String shufflePickTitleCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19035,13 +20192,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get shufflePickLibraryTitle => 'कौन-सी लाइब्रेरी?';
 
   @override
-  String get shufflePickLibrarySubMovies => 'केवल फ़िल्मों वाली लाइब्रेरी दिखाई गई हैं।';
+  String get shufflePickLibrarySubMovies =>
+      'केवल फ़िल्मों वाली लाइब्रेरी दिखाई गई हैं।';
 
   @override
-  String get shufflePickLibrarySubShows => 'केवल शो वाली लाइब्रेरी दिखाई गई हैं।';
+  String get shufflePickLibrarySubShows =>
+      'केवल शो वाली लाइब्रेरी दिखाई गई हैं।';
 
   @override
-  String get shufflePickLibrarySubBoth => 'केवल फ़िल्मों या शो वाली लाइब्रेरी दिखाई गई हैं।';
+  String get shufflePickLibrarySubBoth =>
+      'केवल फ़िल्मों या शो वाली लाइब्रेरी दिखाई गई हैं।';
 
   @override
   String get shufflePickAllLibraries => 'सभी लाइब्रेरी';
@@ -19059,7 +20219,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get shufflePickTimeTitle => 'आपके पास कितना समय है?';
 
   @override
-  String get shufflePickTimeSub => 'हम केवल वही फ़िल्में चुनेंगे जो इस समय में आ जाएँ।';
+  String get shufflePickTimeSub =>
+      'हम केवल वही फ़िल्में चुनेंगे जो इस समय में आ जाएँ।';
 
   @override
   String get shufflePickTimeShort => '90 मिनट से कम';
@@ -19089,7 +20250,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get shufflePickSeenTitle => 'पहले देख चुके हैं?';
 
   @override
-  String get shufflePickSeenSub => 'कुछ नया देखें, या फिर किसी पुराने पसंदीदा को चुनें।';
+  String get shufflePickSeenSub =>
+      'कुछ नया देखें, या फिर किसी पुराने पसंदीदा को चुनें।';
 
   @override
   String get shufflePickSomethingNew => 'कुछ नया';
@@ -19110,7 +20272,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get shufflePickProgressTitle => 'कुछ नया देखें या देखना जारी रखें?';
 
   @override
-  String get shufflePickProgressSub => 'कोई नया शो शुरू करें या अधूरा छोड़ा शो आगे देखें।';
+  String get shufflePickProgressSub =>
+      'कोई नया शो शुरू करें या अधूरा छोड़ा शो आगे देखें।';
 
   @override
   String get shufflePickStartNew => 'कुछ नया शुरू करें';
@@ -19141,8 +20304,10 @@ class AppLocalizationsHi extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'सभी उत्तरों से कुछ भी मेल नहीं खाया, इसलिए इसमें आपके $answers उत्तर शामिल नहीं हैं.',
-      one: 'सभी उत्तरों से कुछ भी मेल नहीं खाया, इसलिए इसमें आपका $answers उत्तर शामिल नहीं है.',
+      other:
+          'सभी उत्तरों से कुछ भी मेल नहीं खाया, इसलिए इसमें आपके $answers उत्तर शामिल नहीं हैं.',
+      one:
+          'सभी उत्तरों से कुछ भी मेल नहीं खाया, इसलिए इसमें आपका $answers उत्तर शामिल नहीं है.',
     );
     return '$_temp0';
   }
@@ -19181,7 +20346,8 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String shufflePickCount(int current, int total) {
-    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19218,7 +20384,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get subtitleSyncOriginalTiming => 'ओरिजिनल टाइमिंग';
 
   @override
-  String get subtitleSyncHint => 'सर्वर ऑडियो सुनकर सबटाइटल को उससे मिलाने के लिए आगे-पीछे करता है. लंबे वीडियो में इसमें कुछ मिनट लग सकते हैं।';
+  String get subtitleSyncHint =>
+      'सर्वर ऑडियो सुनकर सबटाइटल को उससे मिलाने के लिए आगे-पीछे करता है. लंबे वीडियो में इसमें कुछ मिनट लग सकते हैं।';
 
   @override
   String get subtitleSyncQueued => 'सर्वर की प्रतीक्षा हो रही है';
@@ -19230,19 +20397,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get subtitleSyncMatching => 'सबटाइटल का मिलान किया जा रहा है';
 
   @override
-  String get subtitleSyncAlreadySynced => 'सबटाइटल पहले से ही ऑडियो से मेल खाते हैं।';
+  String get subtitleSyncAlreadySynced =>
+      'सबटाइटल पहले से ही ऑडियो से मेल खाते हैं।';
 
   @override
-  String get subtitleSyncNoMatch => 'ये सबटाइटल ऑडियो से मेल नहीं खाते. शायद ये किसी दूसरी रिलीज़ के लिए हैं।';
+  String get subtitleSyncNoMatch =>
+      'ये सबटाइटल ऑडियो से मेल नहीं खाते. शायद ये किसी दूसरी रिलीज़ के लिए हैं।';
 
   @override
   String get subtitleSyncNoAudio => 'सर्वर इस वीडियो का ऑडियो नहीं पढ़ सकता।';
 
   @override
-  String get subtitleSyncUnavailable => 'सर्वर अभी सबटाइटल सिंक नहीं कर सकता. बाद में फिर से कोशिश करें।';
+  String get subtitleSyncUnavailable =>
+      'सर्वर अभी सबटाइटल सिंक नहीं कर सकता. बाद में फिर से कोशिश करें।';
 
   @override
-  String get subtitleSyncChanged => 'सिंक करते समय सबटाइटल बदल गए. फिर से कोशिश करें।';
+  String get subtitleSyncChanged =>
+      'सिंक करते समय सबटाइटल बदल गए. फिर से कोशिश करें।';
 
   @override
   String get subtitleSyncFailed => 'सबटाइटल सिंक नहीं हो सके।';
@@ -19251,10 +20422,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get subtitleSyncResetDone => 'ओरिजिनल टाइमिंग रीस्टोर हो गई।';
 
   @override
-  String get subtitleSyncError => 'सर्वर के सबटाइटल सिंक से संपर्क नहीं हो सका।';
+  String get subtitleSyncError =>
+      'सर्वर के सबटाइटल सिंक से संपर्क नहीं हो सका।';
 
   @override
-  String get subtitleSyncForbidden => 'इस खाते से सबटाइटल सिंक नहीं किए जा सकते।';
+  String get subtitleSyncForbidden =>
+      'इस खाते से सबटाइटल सिंक नहीं किए जा सकते।';
 
   @override
   String subtitleSyncSynced(String offset) {
@@ -19262,7 +20435,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get subtitleSyncStillRunning => 'सर्वर अभी भी सिंक कर रहा है. अगली बार सबटाइटल लोड होने पर नया समय दिखेगा।';
+  String get subtitleSyncStillRunning =>
+      'सर्वर अभी भी सिंक कर रहा है. अगली बार सबटाइटल लोड होने पर नया समय दिखेगा।';
 
   @override
   String get favoriteMoviesRow => 'पसंदीदा फ़िल्में';
@@ -19301,7 +20475,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get tmdbListsSubtitle => 'TMDB चार्ट पंक्तियों को क्रमबद्ध करें।';
 
   @override
-  String get tmdbListsNeedsKey => 'इस सुविधा का उपयोग करने के लिए Moonbase सेटिंग्स में TMDB API कुंजी कॉन्फ़िगर होनी चाहिए।';
+  String get tmdbListsNeedsKey =>
+      'इस सुविधा का उपयोग करने के लिए Moonbase सेटिंग्स में TMDB API कुंजी कॉन्फ़िगर होनी चाहिए।';
 
   @override
   String get seerrRowsTitle => 'Seerr पंक्तियाँ';
@@ -19313,25 +20488,30 @@ class AppLocalizationsHi extends AppLocalizations {
   String get customRowsTitle => 'कस्टम पंक्तियाँ';
 
   @override
-  String get customRowsSubtitle => 'उन्नत: विभिन्न स्रोतों से कस्टमाइज़ की गई होम पंक्तियाँ कॉन्फ़िगर करें।';
+  String get customRowsSubtitle =>
+      'उन्नत: विभिन्न स्रोतों से कस्टमाइज़ की गई होम पंक्तियाँ कॉन्फ़िगर करें।';
 
   @override
   String get mediaTypeBadgesTitle => 'मीडिया प्रकार बैज';
 
   @override
-  String get mediaTypeBadgesSubtitle => 'बाहरी होम पंक्ति के कार्ड पर फ़िल्म / सीरीज़ लेबल दिखाएँ';
+  String get mediaTypeBadgesSubtitle =>
+      'बाहरी होम पंक्ति के कार्ड पर फ़िल्म / सीरीज़ लेबल दिखाएँ';
 
   @override
   String get refreshCustomRowsTitle => 'कस्टम पंक्तियाँ रीफ़्रेश करें';
 
   @override
-  String get refreshCustomRowsSubtitle => 'कस्टम पंक्तियों के कैश को फिर से पूरी तरह अपडेट करें।';
+  String get refreshCustomRowsSubtitle =>
+      'कस्टम पंक्तियों के कैश को फिर से पूरी तरह अपडेट करें।';
 
   @override
-  String get refreshCustomRowsProgressTitle => 'कस्टम पंक्तियाँ रीफ़्रेश हो रही हैं';
+  String get refreshCustomRowsProgressTitle =>
+      'कस्टम पंक्तियाँ रीफ़्रेश हो रही हैं';
 
   @override
-  String get refreshCustomRowsProgressBody => 'आपकी कस्टम पंक्तियाँ रीफ़्रेश हो रही हैं और उनके कैश अपडेट हो रहे हैं..।';
+  String get refreshCustomRowsProgressBody =>
+      'आपकी कस्टम पंक्तियाँ रीफ़्रेश हो रही हैं और उनके कैश अपडेट हो रहे हैं..।';
 
   @override
   String get refreshCustomRowsDone => 'आपकी कस्टम पंक्तियाँ रीफ़्रेश हो गईं।';
@@ -19348,10 +20528,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get displayRewatchRow => 'दोबारा देखने की पंक्ति दिखाएँ';
 
   @override
-  String get displayRewatchRowSubtitle => 'होम सेक्शन में \'फिर से देखें\' पंक्ति दिखाएँ।';
+  String get displayRewatchRowSubtitle =>
+      'होम सेक्शन में \'फिर से देखें\' पंक्ति दिखाएँ।';
 
   @override
-  String get rewatchSortDescription => 'पूरे किए गए आइटम को क्रमबद्ध करने का तरीका चुनें';
+  String get rewatchSortDescription =>
+      'पूरे किए गए आइटम को क्रमबद्ध करने का तरीका चुनें';
 
   @override
   String get rewatchSortRecentlyWatched => 'हाल ही में देखा गया';
@@ -19363,19 +20545,22 @@ class AppLocalizationsHi extends AppLocalizations {
   String get rewatchIncludeMovies => 'फ़िल्में शामिल करें';
 
   @override
-  String get rewatchIncludeMoviesSubtitle => '\'फिर से देखें\' पंक्ति में देखी जा चुकी फ़िल्में दिखाएँ';
+  String get rewatchIncludeMoviesSubtitle =>
+      '\'फिर से देखें\' पंक्ति में देखी जा चुकी फ़िल्में दिखाएँ';
 
   @override
   String get rewatchIncludeShows => 'सीरीज़ शामिल करें';
 
   @override
-  String get rewatchIncludeShowsSubtitle => '\'फिर से देखें\' पंक्ति में देखे जा चुके टीवी शो दिखाएँ';
+  String get rewatchIncludeShowsSubtitle =>
+      '\'फिर से देखें\' पंक्ति में देखे जा चुके टीवी शो दिखाएँ';
 
   @override
   String get rewatchIncludeCollections => 'कलेक्शन शामिल करें';
 
   @override
-  String get rewatchIncludeCollectionsSubtitle => '\'फिर से देखें\' पंक्ति में देखे जा चुके कलेक्शन दिखाएँ';
+  String get rewatchIncludeCollectionsSubtitle =>
+      '\'फिर से देखें\' पंक्ति में देखे जा चुके कलेक्शन दिखाएँ';
 
   @override
   String get homeRowKindCollections => 'कलेक्शन पंक्ति';
@@ -19395,19 +20580,23 @@ class AppLocalizationsHi extends AppLocalizations {
   String get homeRowKindAudio => 'ऑडियो पंक्ति';
 
   @override
-  String get stillWatchingPromptDescription => 'लगातार X एपिसोड के बाद \'देखना जारी रखें\' प्रॉम्प्ट दिखाएँ।';
+  String get stillWatchingPromptDescription =>
+      'लगातार X एपिसोड के बाद \'देखना जारी रखें\' प्रॉम्प्ट दिखाएँ।';
 
   @override
-  String get audioRedetectTitle => 'फिर से पहचानें और अनुशंसित सेटिंग्स लागू करें';
+  String get audioRedetectTitle =>
+      'फिर से पहचानें और अनुशंसित सेटिंग्स लागू करें';
 
   @override
-  String get audioRedetectSubtitle => 'ऑडियो की पहचान फिर से करें और अनुशंसित सेटिंग्स पर रीसेट करें।';
+  String get audioRedetectSubtitle =>
+      'ऑडियो की पहचान फिर से करें और अनुशंसित सेटिंग्स पर रीसेट करें।';
 
   @override
   String get detailScreenStyleAmber => 'Amber';
 
   @override
-  String get setupDetailAmberHint => 'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+  String get setupDetailAmberHint =>
+      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
 
   @override
   String get themeAmber => 'Amber';
@@ -19451,7 +20640,8 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get exploreSearchEverything => 'Search everything, with people and episodes';
+  String get exploreSearchEverything =>
+      'Search everything, with people and episodes';
 
   @override
   String get playerCaptionSleep => 'Sleep';
@@ -19497,10 +20687,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get playerTroubleGeneric => 'The player couldn\'t open this file.';
 
   @override
-  String get playerTroubleNothingCame => 'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
+  String get playerTroubleNothingCame =>
+      'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
 
   @override
-  String get playerTroubleServerRefused => 'The server wouldn\'t send this file.';
+  String get playerTroubleServerRefused =>
+      'The server wouldn\'t send this file.';
 
   @override
   String playerTroubleLower(String rate) {
@@ -19561,7 +20753,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get artworkForEveryone => 'Use for everyone';
 
   @override
-  String get artworkForEveryoneNote => 'This replaces the picture on the server for everyone who uses it.';
+  String get artworkForEveryoneNote =>
+      'This replaces the picture on the server for everyone who uses it.';
 
   @override
   String get artworkShared => 'The picture is on the server now';
@@ -19661,7 +20854,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get calendarCaughtUp => 'You haven\'t missed a thing';
 
   @override
-  String get calendarFollowNothing => 'Shows you watch or add to your list turn up here with the dates of their next episodes';
+  String get calendarFollowNothing =>
+      'Shows you watch or add to your list turn up here with the dates of their next episodes';
 
   @override
   String get calendarFindShow => 'Find a title';
@@ -19756,7 +20950,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get arabicTitles => 'Arabic titles, posters and logos';
 
   @override
-  String get arabicTitlesNote => 'Shows the Arabic ones a movie or show has. Library names stay as they are.';
+  String get arabicTitlesNote =>
+      'Shows the Arabic ones a movie or show has. Library names stay as they are.';
 
   @override
   String get orbitTitle => 'Orbit';
@@ -19819,7 +21014,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get showDownloadProgress => 'Show download progress';
 
   @override
-  String get showDownloadProgressSubtitle => 'A small pill above the tabs while something downloads';
+  String get showDownloadProgressSubtitle =>
+      'A small pill above the tabs while something downloads';
 
   @override
   String get hideDownloadProgress => 'Hide until the next download';
@@ -19834,13 +21030,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get downloadKeepOpenTitle => 'Download in progress';
 
   @override
-  String get downloadKeepOpenBody => 'Stay in the app for a faster download. Closing it stops the download.';
+  String get downloadKeepOpenBody =>
+      'Stay in the app for a faster download. Closing it stops the download.';
 
   @override
   String get downloadStoppedTitle => 'Download stopped';
 
   @override
-  String get downloadStoppedBody => 'The download stopped because the app was closed';
+  String get downloadStoppedBody =>
+      'The download stopped because the app was closed';
 
   @override
   String get waitGamesPlay => 'Play while it downloads';
@@ -19896,10 +21094,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get searchRecent => 'Recent searches';
 
   @override
-  String get artworkNoSources => 'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
+  String get artworkNoSources =>
+      'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
 
   @override
-  String get artworkNoOthers => 'The sources have no other pictures for this title';
+  String get artworkNoOthers =>
+      'The sources have no other pictures for this title';
 
   @override
   String get viewerNameTitle => 'What should we call you?';
@@ -20010,7 +21210,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get arabicArtCheck => 'Check Arabic posters';
 
   @override
-  String get arabicArtCheckNote => 'Asks your server about a few titles and shows what it answered.';
+  String get arabicArtCheckNote =>
+      'Asks your server about a few titles and shows what it answered.';
 
   @override
   String get arabicArtCheckStart => 'Start';
@@ -20030,10 +21231,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get arabicArtCheckContents => 'The copied result has the names of the titles below. It has no server address and no account name.';
+  String get arabicArtCheckContents =>
+      'The copied result has the names of the titles below. It has no server address and no account name.';
 
   @override
-  String get arabicArtCheckOff => 'Arabic titles and posters are turned off in Appearance.';
+  String get arabicArtCheckOff =>
+      'Arabic titles and posters are turned off in Appearance.';
 
   @override
   String arabicArtCheckWorking(int count, int total) {
@@ -20041,16 +21244,20 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get arabicArtCheckBlocked => 'Your server has Arabic posters, but this device couldn\'t load the picture. The network may be blocking its source.';
+  String get arabicArtCheckBlocked =>
+      'Your server has Arabic posters, but this device couldn\'t load the picture. The network may be blocking its source.';
 
   @override
-  String get arabicArtCheckNone => 'The picture sources answered, but had no Arabic poster for these titles.';
+  String get arabicArtCheckNone =>
+      'The picture sources answered, but had no Arabic poster for these titles.';
 
   @override
-  String get arabicArtCheckNoPictures => 'Your server found no pictures at all. It may not be able to reach its picture sources, or they\'re turned off for the library.';
+  String get arabicArtCheckNoPictures =>
+      'Your server found no pictures at all. It may not be able to reach its picture sources, or they\'re turned off for the library.';
 
   @override
-  String get arabicArtCheckRefused => 'Your server doesn\'t let this account look for pictures.';
+  String get arabicArtCheckRefused =>
+      'Your server doesn\'t let this account look for pictures.';
 
   @override
   String get arabicArtCheckUnreachable => 'Your server didn\'t answer.';
