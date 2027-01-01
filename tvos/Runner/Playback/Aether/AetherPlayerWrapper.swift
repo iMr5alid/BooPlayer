@@ -1500,6 +1500,37 @@ final class AetherPlayerWrapper: NSObject, ObservableObject {
         resetAssState()
     }
 
+    /// Starts the television's change into the film's mode before its stream is
+    /// known. The load that follows waits for this change instead of starting it.
+    static func prepareDisplay(_ args: [String: Any]) {
+        #if os(tvOS)
+            guard let engine = sharedEngine(),
+                keyWindow()?.avDisplayManager.isDisplayCriteriaMatchingEnabled == true,
+                let rate = (args["frameRate"] as? NSNumber)?.doubleValue
+            else { return }
+            let format: VideoFormat
+            switch args["format"] as? String {
+            case "sdr": format = .sdr
+            case "hdr10": format = .hdr10
+            case "hlg": format = .hlg
+            case "dolbyVision": format = .dolbyVision
+            default: return
+            }
+            engine.prepareDisplay(
+                for: ExpectedVideoPresentation(
+                    format: format, frameRate: rate,
+                    dolbyVisionProfile: (args["dvProfile"] as? NSNumber)?.intValue,
+                    dolbyVisionCompatibilityID: (args["dvCompatibility"] as? NSNumber)?.intValue))
+        #endif
+    }
+
+    /// Puts the television back when no film came after `prepareDisplay`.
+    static func abandonPreparedDisplay() {
+        #if os(tvOS)
+            _sharedEngine?.stop(resetDisplayCriteria: true)
+        #endif
+    }
+
     /// Full teardown on dismiss: resets display criteria, releases the view
     /// binding and the audio session. The engine itself stays alive.
     func shutdown() {

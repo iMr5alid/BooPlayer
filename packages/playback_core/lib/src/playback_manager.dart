@@ -1741,6 +1741,39 @@ class PlaybackManager implements AudioOwnable {
     }
   }
 
+  /// The video stream [item] is going to play, as far as the item itself says
+  /// it before the server answers: the chosen source, or the only one. Null
+  /// when that is not settled, or when the source is over [maxBitrate] and the
+  /// server will convert it.
+  Map<String, dynamic>? _knownVideoStream(dynamic item, int? maxBitrate) {
+    try {
+      final sources = (item.mediaSources as List?)?.whereType<Map>().toList();
+      if (sources == null || sources.isEmpty) return null;
+      final source = _mediaSourceId == null
+          ? (sources.length == 1 ? sources.single : null)
+          : sources.where((s) => s['Id'] == _mediaSourceId).firstOrNull;
+      if (source == null) return null;
+      final bitrate = source['Bitrate'];
+      if (maxBitrate != null && bitrate is num && bitrate > maxBitrate) {
+        return null;
+      }
+      return (source['MediaStreams'] as List?)
+          ?.whereType<Map>()
+          .where((s) => s['Type'] == 'Video')
+          .firstOrNull
+          ?.cast<String, dynamic>();
+    } catch (_) {
+      return null;
+    }
+  }
+
+  void _prepareDisplay(Map<String, dynamic>? videoStream) {
+    if (videoStream == null) return;
+    if (_backend case final DisplayPreparingBackend backend) {
+      unawaited(backend.prepareDisplay(videoStream).catchError((_) {}));
+    }
+  }
+
   Duration _resolvedItemDuration(dynamic item, String? mediaSourceId) {
     if (mediaSourceId != null) {
       try {
@@ -3674,6 +3707,11 @@ class PlaybackManager implements AudioOwnable {
       }
     }
 
+    // Only a film that will play as it is says now how the screen has to be.
+    if (enableDirectPlay && replanFrom == null) {
+      _prepareDisplay(_knownVideoStream(item, maxBitrate));
+    }
+
     StreamResolutionResult resolution;
     try {
       resolution = await resolve(maxBitrate);
@@ -3705,6 +3743,14 @@ class PlaybackManager implements AudioOwnable {
       return;
     }
     autoPlay = autoPlayIntent?.call() ?? autoPlay;
+
+    // An item that came without its sources says it only now.
+    if (replanFrom == null &&
+        resolution.playMethod == StreamPlayMethod.directPlay) {
+      _prepareDisplay(
+        resolution.mediaStreams.where((s) => s['Type'] == 'Video').firstOrNull,
+      );
+    }
 
     // Unless the request names the source as well, the server judges the
     // audio by its own default track whatever track was asked for, and with

@@ -73,24 +73,13 @@ abs_files.each do |abs|
 end
 
 # --- AetherEngine ---
-# Pinned to a revision of the fork, which carries client certificate support
-# and turns on the Dolby Vision FEL curve fold. An engine bump is a deliberate
-# change rather than something a resolve should pick up on its own.
-aether_remote_url = 'https://github.com/RadicalMuffinMan/AetherEngine'
-aether_revision = '59b77d1dc5d307fb3cb6a03cb0f6c182a1b773db'
-aether_local_path = File.expand_path(File.join(project_dir, '..', '..', 'AetherEngine'))
-use_local_aether = ENV['AETHER_LOCAL'] == '1'
-
-if use_local_aether && !File.directory?(aether_local_path)
-  abort("AETHER_LOCAL=1 but no checkout at #{aether_local_path}")
-end
+# The engine is part of this project (see packages/AetherEngine/README.md). A
+# reference to the repository it came from is dropped.
+aether_path = '../packages/AetherEngine'
 
 project.root_object.package_references.dup.each do |p|
-  is_remote_aether = p.respond_to?(:repositoryURL) &&
-                     File.basename(p.repositoryURL.to_s.chomp('/'), '.git') == 'AetherEngine'
-  is_local_aether = p.is_a?(Xcodeproj::Project::Object::XCLocalSwiftPackageReference) &&
-                    File.basename(p.relative_path.to_s) == 'AetherEngine'
-  next unless (is_remote_aether && use_local_aether) || (is_local_aether && !use_local_aether)
+  next unless p.respond_to?(:repositoryURL) &&
+              File.basename(p.repositoryURL.to_s.chomp('/'), '.git') == 'AetherEngine'
   target.package_product_dependencies.dup.each do |d|
     next unless d.package&.uuid == p.uuid
     d.referrers.grep(Xcodeproj::Project::Object::PBXBuildFile).each(&:remove_from_project)
@@ -99,42 +88,18 @@ project.root_object.package_references.dup.each do |p|
   end
   project.root_object.package_references.delete(p)
   p.remove_from_project
-  puts 'removed stale AetherEngine package reference'
+  puts 'removed the remote AetherEngine package reference'
 end
 
-# Match on the repository name rather than the whole url. A url that does not
-# match adds a second reference for the same product, and the project then
-# fails to resolve.
 aether_pkg = project.root_object.package_references.find do |p|
-  (p.respond_to?(:repositoryURL) &&
-   File.basename(p.repositoryURL.to_s.chomp('/'), '.git') == 'AetherEngine') ||
-    (p.is_a?(Xcodeproj::Project::Object::XCLocalSwiftPackageReference) &&
-     File.basename(p.relative_path.to_s) == 'AetherEngine')
+  p.is_a?(Xcodeproj::Project::Object::XCLocalSwiftPackageReference) &&
+    File.basename(p.relative_path.to_s) == 'AetherEngine'
 end
 unless aether_pkg
-  if use_local_aether
-    aether_pkg = project.new(Xcodeproj::Project::Object::XCLocalSwiftPackageReference)
-    aether_pkg.relative_path = aether_local_path
-    puts "added AetherEngine local package reference (#{aether_local_path})"
-  else
-    aether_pkg = project.new(Xcodeproj::Project::Object::XCRemoteSwiftPackageReference)
-    aether_pkg.repositoryURL = aether_remote_url
-    aether_pkg.requirement = { 'kind' => 'revision', 'revision' => aether_revision }
-    puts "added AetherEngine remote package reference (#{aether_revision})"
-  end
+  aether_pkg = project.new(Xcodeproj::Project::Object::XCLocalSwiftPackageReference)
+  aether_pkg.relative_path = aether_path
   project.root_object.package_references << aether_pkg
-end
-
-# A reference that is already there keeps whatever it was written with, so an
-# engine bump would land in this script and nowhere else. Reconcile it, which
-# also makes running this twice a no-op.
-if !use_local_aether &&
-   aether_pkg.is_a?(Xcodeproj::Project::Object::XCRemoteSwiftPackageReference) &&
-   (aether_pkg.repositoryURL != aether_remote_url ||
-    aether_pkg.requirement != { 'kind' => 'revision', 'revision' => aether_revision })
-  aether_pkg.repositoryURL = aether_remote_url
-  aether_pkg.requirement = { 'kind' => 'revision', 'revision' => aether_revision }
-  puts "repointed AetherEngine at #{aether_remote_url} #{aether_revision}"
+  puts "added AetherEngine package reference (#{aether_path})"
 end
 
 unless target.package_product_dependencies.any? { |d| d.product_name == 'AetherEngine' }

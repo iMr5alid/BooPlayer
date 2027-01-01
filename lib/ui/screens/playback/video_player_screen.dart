@@ -1644,7 +1644,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
 
   /// How the stream plays, for the line under the title.
   Widget? _buildStreamBadge(AppLocalizations l10n) {
-    if (!amberOsd ||
+    if (!(amberOsd || amberTv) ||
         _castOwnsTransport ||
         _isCurrentPreroll ||
         _bringupState.phase != PlaybackBringupPhase.ready) {
@@ -1656,8 +1656,49 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     );
     return info == null
         ? null
-        : StreamBadge(info: info, onTap: _showStreamInfo);
+        : StreamBadge(
+            info: info,
+            onTap: amberTv ? null : _showStreamInfo,
+            scale: amberTv ? _tvBadgeScale : 1,
+          );
   }
+
+  static const _tvBadgeScale = 1.5;
+
+  /// How far a television's controls keep from the edges of the picture.
+  static const _tvSide = 48.0;
+
+  /// What plays and how, in the top left corner while the controls are up and
+  /// for as long as the film is paused.
+  Widget _buildTvStreamBadge() => StreamBuilder<bool>(
+    stream: _state.bufferingStream,
+    builder: (context, _) {
+      final badge = _buildStreamBadge(AppLocalizations.of(context));
+      final shown =
+          badge != null &&
+          !_subtitleDelayOpen &&
+          ((_controlsVisible && !_isOsdLocked) ||
+              (_hasPausedDescriptionCard && !_isPlayingShown));
+      return Positioned(
+        top: MediaQuery.paddingOf(context).top + 24,
+        left: _tvSide,
+        right: _tvSide,
+        child: IgnorePointer(
+          child: AnimatedOpacity(
+            duration: const Duration(milliseconds: 220),
+            opacity: shown ? 1 : 0,
+            child: _leftToRight(
+              Align(
+                alignment: Alignment.topLeft,
+                heightFactor: 1,
+                child: badge ?? const SizedBox.shrink(),
+              ),
+            ),
+          ),
+        ),
+      );
+    },
+  );
 
   Future<void> _refreshRemoteVolume() async {
     final kind = _castService.activeKind;
@@ -4772,6 +4813,8 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
                             ),
                           ),
                         ),
+                      if (amberTv && !kidsMode && !hideOsdForPreroll)
+                        _dimForHdr(_buildTvStreamBadge()),
                       // Above the controls so the dim doesn't cover it.
                       ?_buildPlaybackStatsOverlay(
                         context,
@@ -5332,6 +5375,8 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
               child: DecoratedBox(
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
+                    begin: AlignmentDirectional.centerStart,
+                    end: AlignmentDirectional.centerEnd,
                     colors: [
                       Colors.black.withValues(alpha: 0.85),
                       Colors.black.withValues(alpha: 0.3),
@@ -5629,6 +5674,28 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
   Widget _buildTopOverlay(BuildContext context) {
     if (amberOsd) return _leftToRight(_buildAmberTopOverlay(context));
     _scheduleOverlayMeasurement();
+    if (amberTv) {
+      // The shade the quality marks stand on. They outlast the controls, so
+      // they aren't in here.
+      return Positioned(
+        top: 0,
+        left: 0,
+        right: 0,
+        child: IgnorePointer(
+          child: Container(
+            key: _topOverlayKey,
+            height: MediaQuery.paddingOf(context).top + 104,
+            decoration: const BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [Colors.black87, Colors.transparent],
+              ),
+            ),
+          ),
+        ),
+      );
+    }
     final l10n = AppLocalizations.of(context);
     final padding = MediaQuery.of(context).padding;
     // Apple TV reports its overscan margins as side insets, so a TV keeps the
@@ -5738,7 +5805,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     ].where((s) => s.isNotEmpty).join(' - ');
     final logoUrl = _logoUrlForQueueItem(item);
 
-    if (amberOsd) {
+    if (amberOsd || amberTv) {
       return AmberOsdTitle(
         logo: logoUrl == null
             ? null
@@ -5747,7 +5814,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
                   logoUrl,
                   headers: serverImageHeaders,
                 ),
-                maxHeight: 44,
+                maxHeight: amberTv ? 60 : 44,
                 errorBuilder: (_, _, _) =>
                     AmberOsdTitle(logo: null, title: seriesName ?? title),
               ),
@@ -5986,6 +6053,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
 
   Widget _buildTvBottomOverlay(BuildContext context) {
     final padding = MediaQuery.of(context).padding;
+    final side = amberTv ? _tvSide : AppSpacing.spaceLg;
     return Positioned(
       bottom: 0,
       left: 0,
@@ -5995,18 +6063,15 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Padding(
-            padding: const EdgeInsets.only(
-              left: AppSpacing.spaceLg,
-              right: AppSpacing.spaceLg,
-            ),
+            padding: EdgeInsets.symmetric(horizontal: side),
             child: _buildTrickplaySeekPreview(),
           ),
           Container(
             key: _bottomOverlayKey,
             padding: EdgeInsets.only(
-              bottom: padding.bottom + AppSpacing.spaceSm,
-              left: AppSpacing.spaceLg,
-              right: AppSpacing.spaceLg,
+              bottom: padding.bottom + (amberTv ? 20 : AppSpacing.spaceSm),
+              left: side,
+              right: side,
             ),
             decoration: const BoxDecoration(
               gradient: LinearGradient(
@@ -6018,6 +6083,19 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
+                if (amberTv) ...[
+                  Padding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: ChapterMarkerTrack.trackInset,
+                    ),
+                    child: Align(
+                      alignment: Alignment.centerLeft,
+                      heightFactor: 1,
+                      child: _buildTitleInfo(),
+                    ),
+                  ),
+                  const SizedBox(height: AppSpacing.spaceSm),
+                ],
                 _buildSeekbar(),
                 const SizedBox(height: AppSpacing.spaceXs),
                 _buildTvBottomControlsRow(),

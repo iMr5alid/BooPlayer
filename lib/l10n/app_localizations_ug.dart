@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -81,16 +80,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get email => 'ئېلخەت';
 
   @override
-  String get quickConnectInstruction =>
-      'مۇلازىمېتىرنىڭ تور باشقۇرۇش سۇپىسىغا بۇ كودنى كىرگۈزۈڭ:';
+  String get quickConnectInstruction => 'مۇلازىمېتىرنىڭ تور باشقۇرۇش سۇپىسىغا بۇ كودنى كىرگۈزۈڭ:';
 
   @override
-  String get quickConnectScanHint =>
-      'ياكى مۇلازىمېتىرىڭىزغا كىرگەن تېلېفون بىلەن بۇنى سكانىرلاڭ';
+  String get quickConnectScanHint => 'ياكى مۇلازىمېتىرىڭىزغا كىرگەن تېلېفون بىلەن بۇنى سكانىرلاڭ';
 
   @override
-  String get quickConnectTapOrScanHint =>
-      'تور كۆرگۈچتە تەستىقلاش ئۈچۈن بېسىڭ ياكى باشقا ئۈسكۈنىدە سىكاننېرلاڭ';
+  String get quickConnectTapOrScanHint => 'تور كۆرگۈچتە تەستىقلاش ئۈچۈن بېسىڭ ياكى باشقا ئۈسكۈنىدە سىكاننېرلاڭ';
 
   @override
   String get timesUpTitle => 'ۋاقىت توشتى';
@@ -142,8 +138,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get loginFailed => 'كىرىش مەغلۇب بولدى';
 
   @override
-  String get loginForbidden =>
-      'بۇ ھېسابات بىلەن ھازىر كىرىشكە بولمايدۇ. ئۇ رۇخسەت قىلىنغان ۋاقىت سىرتىدا، قۇلۇپلانغان ياكى توختىتىلغان بولۇشى مۇمكىن. كېيىنرەك قايتا سىناڭ ياكى باشقۇرغۇچىدىن سوراڭ.';
+  String get loginForbidden => 'بۇ ھېسابات بىلەن ھازىر كىرىشكە بولمايدۇ. ئۇ رۇخسەت قىلىنغان ۋاقىت سىرتىدا، قۇلۇپلانغان ياكى توختىتىلغان بولۇشى مۇمكىن. كېيىنرەك قايتا سىناڭ ياكى باشقۇرغۇچىدىن سوراڭ.';
 
   @override
   String quickConnectUnavailable(String detail) {
@@ -206,8 +201,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get avatarPickerTitle => 'ئاۋاتار تاللاش';
 
   @override
-  String get avatarPickerSubtitle =>
-      'بۇ سۈرەت مۇشۇ مۇلازىمېتىردىكى پروفىل سۈرىتىڭىز بولىدۇ.';
+  String get avatarPickerSubtitle => 'بۇ سۈرەت مۇشۇ مۇلازىمېتىردىكى پروفىل سۈرىتىڭىز بولىدۇ.';
 
   @override
   String get avatarPickerPeople => 'كىشىلەر';
@@ -295,8 +289,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get secureStorageUnavailable => 'بىخەتەر ساقلاشنى ئىشلەتكىلى بولمايدۇ';
 
   @override
-  String get secureStorageUnavailableMessage =>
-      'BooPlayer سىستېمىڭىزنىڭ ئاچقۇچلىرىنى زىيارەت قىلالمىدى. كىرىشنى داۋاملاشتۇرغىلى بولىدۇ ، ئەمما ئاچقۇچ ئېچىلمىغۇچە بىخەتەر بەلگە ساقلاشنى ئىشلەتكىلى بولمايدۇ.';
+  String get secureStorageUnavailableMessage => 'BooPlayer سىستېمىڭىزنىڭ ئاچقۇچلىرىنى زىيارەت قىلالمىدى. كىرىشنى داۋاملاشتۇرغىلى بولىدۇ ، ئەمما ئاچقۇچ ئېچىلمىغۇچە بىخەتەر بەلگە ساقلاشنى ئىشلەتكىلى بولمايدۇ.';
 
   @override
   String get ok => 'ماقۇل';
@@ -308,8 +301,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get detailScreenStyle => 'تەپسىلات ئېكرانى ئۇسلۇبى';
 
   @override
-  String get detailScreenStyleSubtitle =>
-      'كلاسسىك — moonfin نىڭ ئەسلى ئوتتۇرىغا توغرىلانغان ئورۇنلاشتۇرۇلۇشى. زامانىۋى — ماسلىشىشچان كىنو ئۇسلۇبىدىكى ئورۇنلاشتۇرۇلۇش.';
+  String get detailScreenStyleSubtitle => 'كلاسسىك — moonfin نىڭ ئەسلى ئوتتۇرىغا توغرىلانغان ئورۇنلاشتۇرۇلۇشى. زامانىۋى — ماسلىشىشچان كىنو ئۇسلۇبىدىكى ئورۇنلاشتۇرۇلۇش.';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -329,8 +321,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get spotlightMoreActions => 'تېخىمۇ كۆپ مەشغۇلاتلار';
 
   @override
-  String get spotlightCastCrewStudios =>
-      'ئارتىسلار، ئىجادىيەت گۇرۇپپىسى ۋە ستۇدىيەلەر';
+  String get spotlightCastCrewStudios => 'ئارتىسلار، ئىجادىيەت گۇرۇپپىسى ۋە ستۇدىيەلەر';
 
   @override
   String get spotlightChaptersExtras => 'بابلار ۋە قوشۇمچە مەزمۇنلار';
@@ -566,29 +557,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get expandedTabs => 'كېڭەيتىلگەن بەتكۈچلەر';
 
   @override
-  String get expandedTabsSubtitle =>
-      'بەتكۈچلەرنى كۆرگەندە مەزمۇنىنى ئۆزلۈكىدىن كۆرسىتىدۇ. تاقىۋەتسىڭىز، ھەر بىر بەتكۈچنى قولدا ئېچىپ-ياپىسىز.';
+  String get expandedTabsSubtitle => 'بەتكۈچلەرنى كۆرگەندە مەزمۇنىنى ئۆزلۈكىدىن كۆرسىتىدۇ. تاقىۋەتسىڭىز، ھەر بىر بەتكۈچنى قولدا ئېچىپ-ياپىسىز.';
 
   @override
   String get showTechnicalDetails => 'تېخنىكىلىق تەپسىلاتلار كۆرسىتىلسۇنمۇ؟';
 
   @override
-  String get showTechnicalDetailsSubtitle =>
-      'لەۋھە خۇلاسىسىدە كودېك، ئېنىقلىق ۋە ئېقىم ئۇچۇرلىرىنى كۆرسىتىدۇ';
+  String get showTechnicalDetailsSubtitle => 'لەۋھە خۇلاسىسىدە كودېك، ئېنىقلىق ۋە ئېقىم ئۇچۇرلىرىنى كۆرسىتىدۇ';
 
   @override
   String get detailShowFullDate => 'تولۇق چېسلانى كۆرسىتىش';
 
   @override
-  String get detailShowFullDateSubtitle =>
-      'تەپسىلات بەتلىرىدە پەقەت يىلنىلا ئەمەس، تولۇق تارقىتىلغان ياكى قويۇلغان چېسلانى كۆرسىتىدۇ';
+  String get detailShowFullDateSubtitle => 'تەپسىلات بەتلىرىدە پەقەت يىلنىلا ئەمەس، تولۇق تارقىتىلغان ياكى قويۇلغان چېسلانى كۆرسىتىدۇ';
 
   @override
   String get recommendationSystem => 'تەۋسىيە سىستېمىسى';
 
   @override
-  String get recommendationSystemSubtitle =>
-      'BooPlayer Recommends يەرلىك ئامبار ئالگورىتمىنى ياكى توردىكى TMDb ئوخشاشلىق ئۆلچەملىرىنى ئىشلىتىڭ. ئەسكەرتىش: توردىكى تەۋسىيەلەرگە Seerr بىرىكمىسى كېرەك.';
+  String get recommendationSystemSubtitle => 'BooPlayer Recommends يەرلىك ئامبار ئالگورىتمىنى ياكى توردىكى TMDb ئوخشاشلىق ئۆلچەملىرىنى ئىشلىتىڭ. ئەسكەرتىش: توردىكى تەۋسىيەلەرگە Seerr بىرىكمىسى كېرەك.';
 
   @override
   String get recommendationSystemMoonfin => 'BooPlayer Recommends';
@@ -603,19 +590,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get recommendationSystemHybrid => 'ئارىلاش';
 
   @override
-  String get recommendationsApplyParentalRatingCap =>
-      'ياش چەكلىمىسى چېكى قوللىنىلسۇنمۇ؟';
+  String get recommendationsApplyParentalRatingCap => 'ياش چەكلىمىسى چېكى قوللىنىلسۇنمۇ؟';
 
   @override
-  String get recommendationsApplyParentalRatingCapSubtitle =>
-      'BooPlayer Recommends تەۋسىيەلىرىنى نىشان مېدىيانىڭ ياش چەكلىمىسى بويىچە چەكلەيدۇ';
+  String get recommendationsApplyParentalRatingCapSubtitle => 'BooPlayer Recommends تەۋسىيەلىرىنى نىشان مېدىيانىڭ ياش چەكلىمىسى بويىچە چەكلەيدۇ';
 
   @override
   String get interfaceStyle => 'كۆرۈنمە يۈز ئۇسلۇبى';
 
   @override
-  String get interfaceStyleSubtitle =>
-      'ئاپتوماتىك ئۈسكۈنىڭىزگە ماسلىشىدۇ. مۇئەييەن كۆرۈنۈشنى تاللاش ئۈچۈن Apple ياكى Material نى تاللاڭ.';
+  String get interfaceStyleSubtitle => 'ئاپتوماتىك ئۈسكۈنىڭىزگە ماسلىشىدۇ. مۇئەييەن كۆرۈنۈشنى تاللاش ئۈچۈن Apple ياكى Material نى تاللاڭ.';
 
   @override
   String get appIcon => 'ئەپ سىنبەلگىسى';
@@ -657,8 +641,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get appIconStarlight => 'يۇلتۇز نۇرى';
 
   @override
-  String get appIconAndroidCloses =>
-      'سىنبەلگىسىنى ئالماشتۇرۇش ئۈچۈن BooPlayer تاقىلىدۇ. ئۇنى يېڭى سىنبەلگىدىن قايتا ئېچىڭ.';
+  String get appIconAndroidCloses => 'سىنبەلگىسىنى ئالماشتۇرۇش ئۈچۈن BooPlayer تاقىلىدۇ. ئۇنى يېڭى سىنبەلگىدىن قايتا ئېچىڭ.';
 
   @override
   String get interfaceStyleAutomatic => 'ئاپتوماتىك';
@@ -673,8 +656,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get interfaceLayout => 'كۆرۈنمە يۈز ئورۇنلاشتۇرمىسى';
 
   @override
-  String get interfaceLayoutSubtitle =>
-      'بۇ ئۈسكۈنە خاتا تونۇلغاندا، بايقالغان ئورۇنلاشتۇرمىنى ئۆزىڭىز ئۆزگەرتىڭ. ئۆزگىرىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.';
+  String get interfaceLayoutSubtitle => 'بۇ ئۈسكۈنە خاتا تونۇلغاندا، بايقالغان ئورۇنلاشتۇرمىنى ئۆزىڭىز ئۆزگەرتىڭ. ئۆزگىرىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.';
 
   @override
   String get interfaceLayoutAutomatic => 'ئاپتوماتىك';
@@ -695,8 +677,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get oledMode => 'OLED ھالىتى';
 
   @override
-  String get oledModeSubtitle =>
-      'قارا رەڭنى چوڭقۇرلاشتۇرۇپ، رەسىملەرنى تېخىمۇ جانلىق كۆرسىتىدۇ. OLED ئېكرانلاردا ئەڭ ياخشى ئۈنۈم بېرىدۇ.';
+  String get oledModeSubtitle => 'قارا رەڭنى چوڭقۇرلاشتۇرۇپ، رەسىملەرنى تېخىمۇ جانلىق كۆرسىتىدۇ. OLED ئېكرانلاردا ئەڭ ياخشى ئۈنۈم بېرىدۇ.';
 
   @override
   String get oledModeSubtle => 'يېنىك';
@@ -705,8 +686,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get oledModeVivid => 'يارقىن';
 
   @override
-  String get glassQualitySubtitle =>
-      'ئاپتوماتىك بۇ ئۈسكۈنىگە ئەڭ ماس ئەينەك ئۈنۈمىنى تاللايدۇ. تولۇق ھەقىقىي گۇڭگالاشتۇرۇشنى ئىشلىتىدۇ؛ يېنىكلىتىلگەن GPU قۇۋۋىتىنى تېجەيدىغان يېنىك ئەينەكنى ئىشلىتىدۇ.';
+  String get glassQualitySubtitle => 'ئاپتوماتىك بۇ ئۈسكۈنىگە ئەڭ ماس ئەينەك ئۈنۈمىنى تاللايدۇ. تولۇق ھەقىقىي گۇڭگالاشتۇرۇشنى ئىشلىتىدۇ؛ يېنىكلىتىلگەن GPU قۇۋۋىتىنى تېجەيدىغان يېنىك ئەينەكنى ئىشلىتىدۇ.';
 
   @override
   String get glassQualityAuto => 'ئاپتوماتىك';
@@ -721,8 +701,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get performanceMode => 'ئۈنۈم';
 
   @override
-  String get performanceModeSubtitle =>
-      'ئاپتوماتىك ھالەت بۇ ئۈسكۈنىنىڭ ئىقتىدارىنى ئۆلچەپ، ئىچكى ساقلىغۇچى ئاز ئۈسكۈنىلەردە بايلىق تېجەيدۇ؛ يەنى ساقلىغۇچتا ئازراق سۈرەت ساقلايدۇ ۋە تەشۋىقات فىلىملىرىنى تۇراقلىق سۈرەت قىلىپ كۆرسىتىدۇ. كېيىنكى قېتىم ئاچقاندا تولۇق كۈچكە ئىگە بولىدۇ.';
+  String get performanceModeSubtitle => 'ئاپتوماتىك ھالەت بۇ ئۈسكۈنىنىڭ ئىقتىدارىنى ئۆلچەپ، ئىچكى ساقلىغۇچى ئاز ئۈسكۈنىلەردە بايلىق تېجەيدۇ؛ يەنى ساقلىغۇچتا ئازراق سۈرەت ساقلايدۇ ۋە تەشۋىقات فىلىملىرىنى تۇراقلىق سۈرەت قىلىپ كۆرسىتىدۇ. كېيىنكى قېتىم ئاچقاندا تولۇق كۈچكە ئىگە بولىدۇ.';
 
   @override
   String get performanceModeAuto => 'ئاپتوماتىك';
@@ -737,8 +716,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get rendererMode => 'رېندېرلىغۇچ';
 
   @override
-  String get rendererModeSubtitle =>
-      'ئاپتوماتىك ھالەت Impeller نى راۋان ئىجرا قىلالايدىغان ئۈسكۈنىلەردە Impeller نى، قالغانلىرىدا بولسا Skia نى ئىشلىتىدۇ. جانلاندۇرۇم ياكى سىن نورمال كۆرۈنمىسە Skia نى تاللاڭ. كېيىنكى قېتىم ئاچقاندا كۈچكە ئىگە بولىدۇ.';
+  String get rendererModeSubtitle => 'ئاپتوماتىك ھالەت Impeller نى راۋان ئىجرا قىلالايدىغان ئۈسكۈنىلەردە Impeller نى، قالغانلىرىدا بولسا Skia نى ئىشلىتىدۇ. جانلاندۇرۇم ياكى سىن نورمال كۆرۈنمىسە Skia نى تاللاڭ. كېيىنكى قېتىم ئاچقاندا كۈچكە ئىگە بولىدۇ.';
 
   @override
   String get rendererModeAuto => 'ئاپتوماتىك';
@@ -747,26 +725,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get rendererModeSkia => 'Skia';
 
   @override
-  String get trailerPreviewHeldBack =>
-      'بۇ ئۈسكۈنىدە ئىقتىدار «تۆۋەنلىتىلگەن» قىلىپ تەڭشەلگەنلىكى ئۈچۈن تاقاق';
+  String get trailerPreviewHeldBack => 'بۇ ئۈسكۈنىدە ئىقتىدار «تۆۋەنلىتىلگەن» قىلىپ تەڭشەلگەنلىكى ئۈچۈن تاقاق';
 
   @override
-  String get settingsAppearanceThemeSubtitle =>
-      'بۇ دېتالنى قايتا قوزغىماي BooPlayer بىلەن Neon Pulse نى ئالماشتۇرۇڭ';
+  String get settingsAppearanceThemeSubtitle => 'بۇ دېتالنى قايتا قوزغىماي BooPlayer بىلەن Neon Pulse نى ئالماشتۇرۇڭ';
 
   @override
   String get customThemeTitle => 'ئىختىيارى تېما';
 
   @override
-  String get customThemeSubtitle =>
-      'ئىختىيارى تېمىلار Moonfin نىڭ كۆرۈنۈش ئېلېمېنتلىرىنى ئۆزگەرتىدۇ. ئۇسلۇبىڭىزغا ماس بىرىنى تاللاڭ.';
+  String get customThemeSubtitle => 'ئىختىيارى تېمىلار Moonfin نىڭ كۆرۈنۈش ئېلېمېنتلىرىنى ئۆزگەرتىدۇ. ئۇسلۇبىڭىزغا ماس بىرىنى تاللاڭ.';
 
   @override
   String get keyboardStyle => 'كۇنۇپكا تاختىسى ئۇسلۇبى';
 
   @override
-  String get keyboardStyleDescription =>
-      '«سىستېما» تېلېۋىزورىڭىزنىڭ ئۆز كۇنۇپكا تاختىسىنى ئىشلىتىدۇ. «كلاسسىك» Moonfin نىڭ ئەسلى كۇنۇپكا تاختىسى. «ئەينەك» چوڭراق كۇنۇپكىلىق غۇۋا تاختا. «ئاستىغا جايلاشقان» ئېكراننىڭ ئاستى قىسمىنى ئىگىلەپ، يازغانلىرىڭىزنى كۇنۇپكىلارنىڭ ئۈستىدە كۆرسىتىدۇ.';
+  String get keyboardStyleDescription => '«سىستېما» تېلېۋىزورىڭىزنىڭ ئۆز كۇنۇپكا تاختىسىنى ئىشلىتىدۇ. «كلاسسىك» Moonfin نىڭ ئەسلى كۇنۇپكا تاختىسى. «ئەينەك» چوڭراق كۇنۇپكىلىق غۇۋا تاختا. «ئاستىغا جايلاشقان» ئېكراننىڭ ئاستى قىسمىنى ئىگىلەپ، يازغانلىرىڭىزنى كۇنۇپكىلارنىڭ ئۈستىدە كۆرسىتىدۇ.';
 
   @override
   String get keyboardStyleNative => 'سىستېما';
@@ -796,40 +770,34 @@ class AppLocalizationsUg extends AppLocalizations {
   String get gamepadNavigation => 'ئويۇن كونتروللىغۇچى بىلەن باشقۇرۇش';
 
   @override
-  String get gamepadNavigationDescription =>
-      'ئۇلانغان ئويۇن كونتروللىغۇچىنىڭ فوكۇس يۆتكىشى ۋە تۈرلەرنى تاللىشىغا يول قويۇش';
+  String get gamepadNavigationDescription => 'ئۇلانغان ئويۇن كونتروللىغۇچىنىڭ فوكۇس يۆتكىشى ۋە تۈرلەرنى تاللىشىغا يول قويۇش';
 
   @override
   String get themeMoonfin => 'Moonfin';
 
   @override
-  String get themeMoonfinSubtitle =>
-      'ھازىرقى Moonfin قارىسىڭىز ھەممىڭىز ياخشى كۆرۈپ قالدىڭىز';
+  String get themeMoonfinSubtitle => 'ھازىرقى Moonfin قارىسىڭىز ھەممىڭىز ياخشى كۆرۈپ قالدىڭىز';
 
   @override
   String get themeNeonPulse => 'نېئون پۇلس';
 
   @override
-  String get themeNeonPulseSubtitle =>
-      'Magenta پارقىراقلىقى ، سىئەن تېكىستى ۋە تېخىمۇ كۈچلۈك خروم سېلىشتۇرمىسى بىلەن Synthwave ئۇسلۇبى';
+  String get themeNeonPulseSubtitle => 'Magenta پارقىراقلىقى ، سىئەن تېكىستى ۋە تېخىمۇ كۈچلۈك خروم سېلىشتۇرمىسى بىلەن Synthwave ئۇسلۇبى';
 
   @override
   String get themeGlass => 'ئەينەك';
 
   @override
-  String get themeGlassSubtitle =>
-      'لەيلىمە گىرادىيېنت تەگلىك، تۇمانلاشقان يۈزلەر ۋە Apple كۆكى بېزىكى بار سۇيۇق ئەينەك ئۇسلۇبى';
+  String get themeGlassSubtitle => 'لەيلىمە گىرادىيېنت تەگلىك، تۇمانلاشقان يۈزلەر ۋە Apple كۆكى بېزىكى بار سۇيۇق ئەينەك ئۇسلۇبى';
 
   @override
   String get theme8BitHero => '8-بىت قەھرىمان';
 
   @override
-  String get theme8BitHeroSubtitle =>
-      'قويۇق رەڭ تاختىسى، بۆلەكسىمان گىرۋەكلەر، قاتتىق سايىلەر ۋە پىكسېل خەت نۇسخىسى بار رېترو پىكسېل ئۇسلۇبى';
+  String get theme8BitHeroSubtitle => 'قويۇق رەڭ تاختىسى، بۆلەكسىمان گىرۋەكلەر، قاتتىق سايىلەر ۋە پىكسېل خەت نۇسخىسى بار رېترو پىكسېل ئۇسلۇبى';
 
   @override
-  String get embyConnectSignInSubtitle =>
-      'Emby ئۇلىنىش ھېساباتىڭىز بىلەن كىرىڭ';
+  String get embyConnectSignInSubtitle => 'Emby ئۇلىنىش ھېساباتىڭىز بىلەن كىرىڭ';
 
   @override
   String get emailOrUsername => 'ئېلېكترونلۇق خەت ياكى ئىشلەتكۈچى ئىسمى';
@@ -841,30 +809,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get tryAgain => 'قايتا سىناڭ';
 
   @override
-  String get noLinkedServers =>
-      'بۇ Emby ئۇلىنىش ھېساباتىغا ئۇلانغان مۇلازىمېتىر يوق';
+  String get noLinkedServers => 'بۇ Emby ئۇلىنىش ھېساباتىغا ئۇلانغان مۇلازىمېتىر يوق';
 
   @override
   String get invalidEmbyConnectCredentials => 'ئىناۋەتسىز Emby كىنىشكىنى ئۇلاڭ';
 
   @override
-  String get invalidEmbyConnectLogin =>
-      'ئىناۋەتسىز Emby ئۇلىنىش ئىشلەتكۈچى ئىسمى ياكى پارولى';
+  String get invalidEmbyConnectLogin => 'ئىناۋەتسىز Emby ئۇلىنىش ئىشلەتكۈچى ئىسمى ياكى پارولى';
 
   @override
-  String get embyConnectExchangeNotSupported =>
-      'مۇلازىمېتىر Emby Connect ئالماشتۇرۇشنى قوللىمايدۇ';
+  String get embyConnectExchangeNotSupported => 'مۇلازىمېتىر Emby Connect ئالماشتۇرۇشنى قوللىمايدۇ';
 
   @override
-  String get embyConnectNetworkError =>
-      'Emby Connect ياكى تاللانغان مۇلازىمېتىر بىلەن ئالاقىلاشقاندا تور خاتالىقى';
+  String get embyConnectNetworkError => 'Emby Connect ياكى تاللانغان مۇلازىمېتىر بىلەن ئالاقىلاشقاندا تور خاتالىقى';
 
   @override
   String get signInWithPlex => 'Plex بىلەن كىرىش';
 
   @override
-  String get plexLinkInstructions =>
-      'ھەرقانداق ئۈسكۈنىدە plex.tv/link غا كىرىپ، بۇ كودنى كىرگۈزۈڭ';
+  String get plexLinkInstructions => 'ھەرقانداق ئۈسكۈنىدە plex.tv/link غا كىرىپ، بۇ كودنى كىرگۈزۈڭ';
 
   @override
   String get plexOpenLink => 'plex.tv/link نى ئېچىش';
@@ -882,8 +845,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get plexNoServers => 'بۇ ھېساباتتا Plex مۇلازىمېتىرى تېپىلمىدى';
 
   @override
-  String get loadingLinkedServers =>
-      'ئۇلانغان مۇلازىمېتىرلارنى يۈكلەۋاتىدۇ ...';
+  String get loadingLinkedServers => 'ئۇلانغان مۇلازىمېتىرلارنى يۈكلەۋاتىدۇ ...';
 
   @override
   String get connectingToServerEllipsis => 'مۇلازىمېتىرغا ئۇلىنىش ...';
@@ -892,8 +854,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get noReachableAddress => 'يەتكىلى بولىدىغان ئادرېس تەمىنلەنمىدى';
 
   @override
-  String get invalidServerExchangeResponse =>
-      'مۇلازىمېتىر ئالماشتۇرۇش نۇقتىسىنىڭ ئىناۋەتسىز ئىنكاسى';
+  String get invalidServerExchangeResponse => 'مۇلازىمېتىر ئالماشتۇرۇش نۇقتىسىنىڭ ئىناۋەتسىز ئىنكاسى';
 
   @override
   String unableToConnectTo(String target) {
@@ -931,8 +892,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get gameOrientation => 'ئويۇن يۆنىلىشى';
 
   @override
-  String get gameOrientationSubtitle =>
-      'ئويۇن ئوينىغان چاغدىكى ئېكران يۆنىلىشى';
+  String get gameOrientationSubtitle => 'ئويۇن ئوينىغان چاغدىكى ئېكران يۆنىلىشى';
 
   @override
   String get landscape => 'توغرىسىغا';
@@ -944,8 +904,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get gameEmulatorSettings => 'ئېمۇلياتور تەڭشەكلىرى';
 
   @override
-  String get gameNoCoreOptions =>
-      'بۇ يادرونىڭ تەڭشىگىلى بولىدىغان تاللانمىلىرى يوق.';
+  String get gameNoCoreOptions => 'بۇ يادرونىڭ تەڭشىگىلى بولىدىغان تاللانمىلىرى يوق.';
 
   @override
   String get gameHoldToOpenMenu => 'تىزىملىكنى ئېچىش ئۈچۈن بېسىپ تۇرۇڭ';
@@ -963,19 +922,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get gameSavingBeforeExit => 'ساقلاۋاتىدۇ…';
 
   @override
-  String get gameSaveFailedStillPlaying =>
-      'ھالەتنى ساقلىغىلى بولمىدى. ئويۇن داۋاملىشىۋاتىدۇ.';
+  String get gameSaveFailedStillPlaying => 'ھالەتنى ساقلىغىلى بولمىدى. ئويۇن داۋاملىشىۋاتىدۇ.';
 
   @override
-  String get gamePlaybackUnsupported =>
-      'بۇ ئۈسكۈنە ئويۇن ئوينىتىشنى تېخى قوللىمايدۇ.';
+  String get gamePlaybackUnsupported => 'بۇ ئۈسكۈنە ئويۇن ئوينىتىشنى تېخى قوللىمايدۇ.';
 
   @override
   String get noHomeRowsLoaded => 'ھېچقانداق ئۆي قۇرلىرىنى يۈكلەشكە بولمايدۇ';
 
   @override
-  String get noHomeRowsHint =>
-      'ئاكتىپ ئائىلە بۆلەكلىرىنى يېڭىلاش ياكى ئازايتىشنى سىناپ بېقىڭ.';
+  String get noHomeRowsHint => 'ئاكتىپ ئائىلە بۆلەكلىرىنى يېڭىلاش ياكى ئازايتىشنى سىناپ بېقىڭ.';
 
   @override
   String get retryHomeRows => 'ئۆي قۇرلىرىنى قايتا سىناڭ';
@@ -1017,8 +973,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get suggestions => 'تەكلىپ';
 
   @override
-  String get suggestionsPlaceholder =>
-      'تەكلىپ قىلىنغان تۈرلەر بۇ يەردە كۆرۈنىدۇ';
+  String get suggestionsPlaceholder => 'تەكلىپ قىلىنغان تۈرلەر بۇ يەردە كۆرۈنىدۇ';
 
   @override
   String get failedToLoadLibraries => 'كۈتۈپخانىلارنى يۈكلىيەلمىدى';
@@ -1143,8 +1098,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get bookmarks => 'خەتكۈچلەر';
 
   @override
-  String get noSavedBookmarks =>
-      'بۇ ماۋزۇ ئۈچۈن ھازىرغىچە ساقلانغان خەتكۈچ يوق.';
+  String get noSavedBookmarks => 'بۇ ماۋزۇ ئۈچۈن ھازىرغىچە ساقلانغان خەتكۈچ يوق.';
 
   @override
   String get openBook => 'ئوچۇق كىتاب';
@@ -1237,30 +1191,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get pickUpAgain => 'قايتا تاللاڭ';
 
   @override
-  String get bookHighlightsDescription =>
-      'كىتابلىرىڭىز يارقىن نۇقتىلار ، ياقتۇرىدىغان ياكى ئوقۇش ئىلگىرىلەشلىرى بار.';
+  String get bookHighlightsDescription => 'كىتابلىرىڭىز يارقىن نۇقتىلار ، ياقتۇرىدىغان ياكى ئوقۇش ئىلگىرىلەشلىرى بار.';
 
   @override
   String get handPickedFromLibrary => 'كۈتۈپخانىڭىزدىن قولدا تاللانغان.';
 
   @override
-  String get handPickedFromListeningQueue =>
-      'ئاڭلاش سېپىڭىزدىن قولدا تاللانغان.';
+  String get handPickedFromListeningQueue => 'ئاڭلاش سېپىڭىزدىن قولدا تاللانغان.';
 
   @override
-  String get booksWithHighlights =>
-      'يارقىن نۇقتىلار ، ياقتۇرىدىغانلار ياكى ئوقۇش ئىلگىرىلەشلىرى بار كىتابلار.';
+  String get booksWithHighlights => 'يارقىن نۇقتىلار ، ياقتۇرىدىغانلار ياكى ئوقۇش ئىلگىرىلەشلىرى بار كىتابلار.';
 
   @override
   String get jumpBackNarration => 'ئورنىڭىزنى ئوۋلىماي بايانغا قايتىڭ.';
 
   @override
-  String get unreadBooksReady =>
-      'ئوقۇلمىغان كىتابلار كېيىنكى جىمجىت سائەت ئۈچۈن تەييار.';
+  String get unreadBooksReady => 'ئوقۇلمىغان كىتابلار كېيىنكى جىمجىت سائەت ئۈچۈن تەييار.';
 
   @override
-  String get quickAccessFavorites =>
-      'سىز قايتىپ كەلگەن كىتابلارنى تېز زىيارەت قىلىڭ.';
+  String get quickAccessFavorites => 'سىز قايتىپ كەلگەن كىتابلارنى تېز زىيارەت قىلىڭ.';
 
   @override
   String get searchAudiobooks => 'ئۈندىدارنى ئىزدەڭ';
@@ -1272,8 +1221,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get pickUpStory => 'سىز قالدۇرغان ھېكايىنى ئېلىڭ';
 
   @override
-  String get savedPlacesChapters =>
-      'ساقلىغان جايلىرىڭىز ۋە تاماملانمىغان بابلىرىڭىز';
+  String get savedPlacesChapters => 'ساقلىغان جايلىرىڭىز ۋە تاماملانمىغان بابلىرىڭىز';
 
   @override
   String authorsCount(int count) {
@@ -1329,8 +1277,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get noBookmarkedItems => 'تېخى خەتكۈچلەنمىگەن تۈرلەر يوق';
 
   @override
-  String get nothingMatchesSection =>
-      'بۇ بۆلەككە تېخى ماس كەلمەيدۇ. باشقا بەتكۈچنى سىناپ بېقىڭ ياكى كۈتۈپخانا ماسقەدەملەش ئاخىرلاشقاندىن كېيىن قايتىپ كېلىڭ.';
+  String get nothingMatchesSection => 'بۇ بۆلەككە تېخى ماس كەلمەيدۇ. باشقا بەتكۈچنى سىناپ بېقىڭ ياكى كۈتۈپخانا ماسقەدەملەش ئاخىرلاشقاندىن كېيىن قايتىپ كېلىڭ.';
 
   @override
   String get audiobooks => 'ئۈندىدار';
@@ -1409,8 +1356,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get noBooksFound => 'بۇ ئاپتور ئۈچۈن ھېچقانداق كىتاب تېپىلمىدى.';
 
   @override
-  String get noBooksFoundDescription =>
-      'بۇ كۈتۈپخانىدا تېخى ھېچقانداق كىتاب، ئاۋازلىق كىتاب ياكى كومىكس يوق.';
+  String get noBooksFoundDescription => 'بۇ كۈتۈپخانىدا تېخى ھېچقانداق كىتاب، ئاۋازلىق كىتاب ياكى كومىكس يوق.';
 
   @override
   String bookPercentRead(int percent) {
@@ -1441,8 +1387,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get overview => 'ئومۇمىي چۈشەنچە';
 
   @override
-  String get noLibrivoxDescription =>
-      'بۇ ماۋزۇ ئۈچۈن LibriVox تەمىنلىگەن ھېچقانداق چۈشەندۈرۈش يوق.';
+  String get noLibrivoxDescription => 'بۇ ماۋزۇ ئۈچۈن LibriVox تەمىنلىگەن ھېچقانداق چۈشەندۈرۈش يوق.';
 
   @override
   String get readers => 'ئوقۇرمەنلەر';
@@ -1473,8 +1418,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get noOpenLibraryOverview =>
-      'بۇ ماۋزۇ ئۈچۈن Open Library دىن ئومۇمىي چۈشەنچە يوق.';
+  String get noOpenLibraryOverview => 'بۇ ماۋزۇ ئۈچۈن Open Library دىن ئومۇمىي چۈشەنچە يوق.';
 
   @override
   String get subjects => 'تېما';
@@ -1587,8 +1531,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get noBiographyAvailable => 'بۇ ئاپتورنىڭ تەرجىمىھالى يوق.';
 
   @override
-  String get unableToLoadAuthorDetails =>
-      'ئاپتور تەپسىلاتلىرىنى ھازىرچە يۈكلىيەلمىدى.';
+  String get unableToLoadAuthorDetails => 'ئاپتور تەپسىلاتلىرىنى ھازىرچە يۈكلىيەلمىدى.';
 
   @override
   String published(int year) {
@@ -1770,8 +1713,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get deletePlaylist => 'Playlist نى ئۆچۈرۈڭ';
 
   @override
-  String get deletePlaylistMessage =>
-      'بۇ قويۇش تىزىملىكىنى مۇلازىمېتىردىن ئۆچۈرەمسىز؟';
+  String get deletePlaylistMessage => 'بۇ قويۇش تىزىملىكىنى مۇلازىمېتىردىن ئۆچۈرەمسىز؟';
 
   @override
   String get deleteItemMessage => 'بۇ تۈرنى مۇلازىمېتىردىن ئۆچۈرەمسىز؟';
@@ -1805,8 +1747,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get downloadedTracksDeleted => 'چۈشۈرۈلگەن ئىزلار ئۆچۈرۈلدى';
 
   @override
-  String get downloadedTracksDeleteFailed =>
-      'چۈشۈرۈلگەن بەزى ئىزلارنى ئۆچۈرگىلى بولمىدى';
+  String get downloadedTracksDeleteFailed => 'چۈشۈرۈلگەن بەزى ئىزلارنى ئۆچۈرگىلى بولمىدى';
 
   @override
   String get noTracksLoaded => 'ھېچقانداق يۈك يوق';
@@ -1830,8 +1771,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get itemDeleted => 'تۈر ئۆچۈرۈلدى';
 
   @override
-  String get noPlayableTrailerFound =>
-      'قويغىلى بولىدىغان يۈك ماشىنىسى تېپىلمىدى.';
+  String get noPlayableTrailerFound => 'قويغىلى بولىدىغان يۈك ماشىنىسى تېپىلمىدى.';
 
   @override
   String unsupportedBookFormat(String extension) {
@@ -1854,8 +1794,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get downloadSubtitlesLabel => 'Subtitles نى چۈشۈرۈڭ ...';
 
   @override
-  String get searchOpenSubtitlesPlugin =>
-      'OpenSubtitles قىستۇرمىسىنى ئىشلىتىپ ئىزدەڭ';
+  String get searchOpenSubtitlesPlugin => 'OpenSubtitles قىستۇرمىسىنى ئىشلىتىپ ئىزدەڭ';
 
   @override
   String get downloadSubtitles => 'Subtitles نى چۈشۈرۈڭ';
@@ -1878,8 +1817,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get subtitleDownloadedPending =>
-      'Subtitle download. Jellyfin بۇ نەرسىنى يېڭىلىغاندا بىر ئاز ۋاقىت كېتىشى مۇمكىن.';
+  String get subtitleDownloadedPending => 'Subtitle download. Jellyfin بۇ نەرسىنى يېڭىلىغاندا بىر ئاز ۋاقىت كېتىشى مۇمكىن.';
 
   @override
   String noRemoteSubtitlesFound(String language) {
@@ -1946,8 +1884,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get downloadScopeLoading => 'تۈرلەر يۈكلىنىۋاتىدۇ...';
 
   @override
-  String get downloadScopeLoadFailed =>
-      'چۈشۈرىدىغان تۈرلەرنى يۈكلىگىلى بولمىدى';
+  String get downloadScopeLoadFailed => 'چۈشۈرىدىغان تۈرلەرنى يۈكلىگىلى بولمىدى';
 
   @override
   String downloadEstimateTotal(String size) {
@@ -2209,8 +2146,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get castingUnavailableOffline =>
-      'تورسىز قويۇش جەريانىدا رول ئالغىلى بولمايدۇ.';
+  String get castingUnavailableOffline => 'تورسىز قويۇش جەريانىدا رول ئالغىلى بولمايدۇ.';
 
   @override
   String castActionFailed(String label, String error) {
@@ -2361,12 +2297,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get keyboardShortcutsTitle => 'كۇنۇپكا تېزلەتمىلىرى';
 
   @override
-  String get keyboardShortcutsSubtitle =>
-      'ئەپ، سىن قويغۇچ ۋە ئوقۇغۇچ كۇنۇپكىلىرى';
+  String get keyboardShortcutsSubtitle => 'ئەپ، سىن قويغۇچ ۋە ئوقۇغۇچ كۇنۇپكىلىرى';
 
   @override
-  String get keyboardShortcutsPlayerHint =>
-      'سىن قويۇلۇۋاتقاندا قويغۇچتىن چىقمايلا بۇ تىزىملىكنى كۆرۈش ئۈچۈن ? ياكى F1 نى بېسىڭ.';
+  String get keyboardShortcutsPlayerHint => 'سىن قويۇلۇۋاتقاندا قويغۇچتىن چىقمايلا بۇ تىزىملىكنى كۆرۈش ئۈچۈن ? ياكى F1 نى بېسىڭ.';
 
   @override
   String get keyboardShortcutsSectionApp => 'ھەممە يەردە';
@@ -2378,15 +2312,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get keyboardShortcutsSectionPlayer => 'سىن قويغۇچ';
 
   @override
-  String get keyboardShortcutsSectionPlayerScope =>
-      'سىن ئوچۇق، قويۇلۇۋاتقان ياكى ۋاقىتلىق توختىتىلغان چاغدا';
+  String get keyboardShortcutsSectionPlayerScope => 'سىن ئوچۇق، قويۇلۇۋاتقان ياكى ۋاقىتلىق توختىتىلغان چاغدا';
 
   @override
   String get keyboardShortcutsSectionReader => 'كىتاب ۋە كومىكس ئوقۇغۇچ';
 
   @override
-  String get keyboardShortcutsSectionReaderScope =>
-      'كىتاب ياكى كومىكس ئوقۇۋاتقان چاغدا';
+  String get keyboardShortcutsSectionReaderScope => 'كىتاب ياكى كومىكس ئوقۇۋاتقان چاغدا';
 
   @override
   String get keyNameArrowKeys => 'يۆنىلىش كۇنۇپكىلىرى';
@@ -2449,16 +2381,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get shortcutPlayPause => 'قويۇش ياكى ۋاقىتلىق توختىتىش';
 
   @override
-  String get shortcutShowControlsOrPlayPause =>
-      'تىزگىنلەرنى كۆرسىتىش، كۆرۈنۈپ تۇرغان بولسا قويۇش/ۋاقىتلىق توختىتىش';
+  String get shortcutShowControlsOrPlayPause => 'تىزگىنلەرنى كۆرسىتىش، كۆرۈنۈپ تۇرغان بولسا قويۇش/ۋاقىتلىق توختىتىش';
 
   @override
-  String get shortcutSeekBack =>
-      'ئارقىغا سۈرۈش (چوڭراق ئاتلاش ئۈچۈن بېسىپ تۇرۇڭ)';
+  String get shortcutSeekBack => 'ئارقىغا سۈرۈش (چوڭراق ئاتلاش ئۈچۈن بېسىپ تۇرۇڭ)';
 
   @override
-  String get shortcutSeekForward =>
-      'ئالدىغا سۈرۈش (چوڭراق ئاتلاش ئۈچۈن بېسىپ تۇرۇڭ)';
+  String get shortcutSeekForward => 'ئالدىغا سۈرۈش (چوڭراق ئاتلاش ئۈچۈن بېسىپ تۇرۇڭ)';
 
   @override
   String get shortcutVolumeUp => 'ئاۋازنى كۆتۈرۈش';
@@ -2488,8 +2417,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get shortcutRecropBlackBars => 'قارا گىرۋەكلەرنى قايتا كېسىش';
 
   @override
-  String get shortcutLeaveFullscreenOrStop =>
-      'پۈتۈن ئېكراندىن چىقىش، ئۇنداق بولمىسا توختىتىش';
+  String get shortcutLeaveFullscreenOrStop => 'پۈتۈن ئېكراندىن چىقىش، ئۇنداق بولمىسا توختىتىش';
 
   @override
   String get shortcutHideControls => 'تىزگىنلەرنى يوشۇرۇش';
@@ -2504,8 +2432,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get shortcutPreviousItem => 'ئالدىنقى تۈر';
 
   @override
-  String get shortcutSkipSegment =>
-      'كۆرۈنگەندە باشلىنىشنى ياكى ئاخىرقى تىزىمنى ئاتلاش';
+  String get shortcutSkipSegment => 'كۆرۈنگەندە باشلىنىشنى ياكى ئاخىرقى تىزىمنى ئاتلاش';
 
   @override
   String get shortcutShowShortcuts => 'بۇ تىزىملىكنى كۆرسىتىش';
@@ -2571,8 +2498,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get videoRenderer => 'سىن رېندېرلىغۇچ';
 
   @override
-  String get videoRendererDescription =>
-      'ئەسلى كۆزنەك ئەڭ راۋان ھەرىكەت بىلەن تەمىنلەيدۇ ھەمدە HDR نى ئېكرانغا شۇ پېتى يەتكۈزىدۇ. سىندا مەسىلە كۆرۈلسە، باشقا تاللاشنى سىناپ بېقىڭ.';
+  String get videoRendererDescription => 'ئەسلى كۆزنەك ئەڭ راۋان ھەرىكەت بىلەن تەمىنلەيدۇ ھەمدە HDR نى ئېكرانغا شۇ پېتى يەتكۈزىدۇ. سىندا مەسىلە كۆرۈلسە، باشقا تاللاشنى سىناپ بېقىڭ.';
 
   @override
   String get videoRendererNativeWindow => 'ئەسلى كۆزنەك (تەۋسىيە قىلىنىدۇ)';
@@ -2609,16 +2535,13 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get epubUnavailableOnPlatform =>
-      'بۇ سۇپىدا EPUB نى كۆرسىتىش تېخىچە يوق.';
+  String get epubUnavailableOnPlatform => 'بۇ سۇپىدا EPUB نى كۆرسىتىش تېخىچە يوق.';
 
   @override
-  String get bookReadingUnavailableTitle =>
-      'Apple TV دا كىتاب ئوقۇغىلى بولمايدۇ';
+  String get bookReadingUnavailableTitle => 'Apple TV دا كىتاب ئوقۇغىلى بولمايدۇ';
 
   @override
-  String get bookReadingUnavailableMessage =>
-      'ئوقۇش ئۈچۈن ئۇنى تېلېفون، تاختا كومپيۇتېر ياكى كومپيۇتېردىكى BooPlayer دا ئېچىڭ. ئاۋازلىق كىتابلارنى يەنىلا مۇشۇ يەردە قويغىلى بولىدۇ.';
+  String get bookReadingUnavailableMessage => 'ئوقۇش ئۈچۈن ئۇنى تېلېفون، تاختا كومپيۇتېر ياكى كومپيۇتېردىكى BooPlayer دا ئېچىڭ. ئاۋازلىق كىتابلارنى يەنىلا مۇشۇ يەردە قويغىلى بولىدۇ.';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -2626,8 +2549,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get embeddedRenderingUnavailable =>
-      'قىستۇرما ھۆججەتلەرنى بۇ سۇپىدا ئىشلەتكىلى بولمايدۇ.';
+  String get embeddedRenderingUnavailable => 'قىستۇرما ھۆججەتلەرنى بۇ سۇپىدا ئىشلەتكىلى بولمايدۇ.';
 
   @override
   String get couldNotOpenExternalViewer => 'سىرتقى كۆرگۈچنى ئاچالمىدى.';
@@ -2648,8 +2570,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get noBookmarksYet =>
-      'خەتكۈچ يوق.\nئورنىڭىزنى ساقلاش ئۈچۈن ئوقۇۋاتقاندا خەتكۈچ سىنبەلگىسىنى چېكىڭ.';
+  String get noBookmarksYet => 'خەتكۈچ يوق.\nئورنىڭىزنى ساقلاش ئۈچۈن ئوقۇۋاتقاندا خەتكۈچ سىنبەلگىسىنى چېكىڭ.';
 
   @override
   String get noTableOfContentsAvailable => 'جەدۋەل يوق';
@@ -2734,8 +2655,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get themeSepia => 'تېما: سېپىيە';
 
   @override
-  String get invertColorsFixedLayout =>
-      'رەڭلەرنى ئۆزگەرتىش (مۇقىم ئورۇنلاشتۇرۇش)';
+  String get invertColorsFixedLayout => 'رەڭلەرنى ئۆزگەرتىش (مۇقىم ئورۇنلاشتۇرۇش)';
 
   @override
   String get invertColorsPdf => 'رەڭلەرنى ئۆزگەرتىش (PDF)';
@@ -2755,8 +2675,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get reloadReaderPlatformHint =>
-      'قوللايدىغان سۇپا نىشانىغا (ئاندىرويىد ، iOS ، macOS) غا ئالماشتۇرغاندىن كېيىن قايتا يۈكلىگۈچنى ئىشلىتىڭ.';
+  String get reloadReaderPlatformHint => 'قوللايدىغان سۇپا نىشانىغا (ئاندىرويىد ، iOS ، macOS) غا ئالماشتۇرغاندىن كېيىن قايتا يۈكلىگۈچنى ئىشلىتىڭ.';
 
   @override
   String get openExternally => 'سىرتقا ئېچىڭ';
@@ -2832,15 +2751,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get movie => 'كىنو';
 
   @override
-  String get removedFromFavoriteChannels =>
-      'ياقتۇرىدىغان قاناللاردىن چىقىرىۋېتىلدى';
+  String get removedFromFavoriteChannels => 'ياقتۇرىدىغان قاناللاردىن چىقىرىۋېتىلدى';
 
   @override
   String get addedToFavoriteChannels => 'ياقتۇرىدىغان قاناللارغا قوشۇلدى';
 
   @override
-  String get failedToUpdateFavoriteChannel =>
-      'ياقتۇرىدىغان قانالنى يېڭىلاش مەغلۇب بولدى';
+  String get failedToUpdateFavoriteChannel => 'ياقتۇرىدىغان قانالنى يېڭىلاش مەغلۇب بولدى';
 
   @override
   String get unfavoriteChannel => 'ياقتۇرمايدىغان قانال';
@@ -2857,12 +2774,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get noUpcomingSeriesRecording =>
-      'يۈرۈشلۈك خاتىرىلەش پىلانلانغان، ئەمما پروگرامما يېتەكچىسىدە كېلىدىغان قىسىملار يوق';
+  String get noUpcomingSeriesRecording => 'يۈرۈشلۈك خاتىرىلەش پىلانلانغان، ئەمما پروگرامما يېتەكچىسىدە كېلىدىغان قىسىملار يوق';
 
   @override
-  String get seriesRecordingSkipsShowing =>
-      'يۈرۈشلۈكنى خاتىرىلەش بۇ تارقىتىشنى ئاتلايدۇ';
+  String get seriesRecordingSkipsShowing => 'يۈرۈشلۈكنى خاتىرىلەش بۇ تارقىتىشنى ئاتلايدۇ';
 
   @override
   String get seriesRecordingEpisodesQuestion => 'قايسى قىسىملار خاتىرىلەنسۇن؟';
@@ -2871,23 +2786,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get seriesRecordingAllEpisodes => 'بارلىق بۆلۈملەر';
 
   @override
-  String get seriesRecordingAllEpisodesDescription =>
-      'تەكرارلىرىنى ئۆز ئىچىگە ئالغان بارلىق تارقىتىلىشلار';
+  String get seriesRecordingAllEpisodesDescription => 'تەكرارلىرىنى ئۆز ئىچىگە ئالغان بارلىق تارقىتىلىشلار';
 
   @override
-  String get seriesRecordingNotRecordedEpisodes =>
-      'تېخى خاتىرىلەنمىگەن قىسىملار';
+  String get seriesRecordingNotRecordedEpisodes => 'تېخى خاتىرىلەنمىگەن قىسىملار';
 
   @override
-  String get seriesRecordingNotRecordedEpisodesDescription =>
-      'كۈتۈپخانىڭىزدا بار قىسىملارنى ئاتلاپ، ھەر بىر قىسىمنى بىرلا قېتىم خاتىرىلەيدۇ';
+  String get seriesRecordingNotRecordedEpisodesDescription => 'كۈتۈپخانىڭىزدا بار قىسىملارنى ئاتلاپ، ھەر بىر قىسىمنى بىرلا قېتىم خاتىرىلەيدۇ';
 
   @override
   String get seriesRecordingNewEpisodesOnly => 'پەقەت يېڭى قىسىملار';
 
   @override
-  String get seriesRecordingNewEpisodesOnlyDescription =>
-      'پەقەت تۇنجى تارقىتىلىشلار، تەكرار يوق';
+  String get seriesRecordingNewEpisodesOnlyDescription => 'پەقەت تۇنجى تارقىتىلىشلار، تەكرار يوق';
 
   @override
   String get seriesRecordingSettings => 'يۈرۈشلۈك تەڭشەكلىرى';
@@ -2896,8 +2807,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get seriesRecordingUpdated => 'يۈرۈشلۈك خاتىرىلەش يېڭىلاندى';
 
   @override
-  String get failedToUpdateSeriesRecording =>
-      'يۈرۈشلۈك خاتىرىلەشنى يېڭىلىغىلى بولمىدى';
+  String get failedToUpdateSeriesRecording => 'يۈرۈشلۈك خاتىرىلەشنى يېڭىلىغىلى بولمىدى';
 
   @override
   String get recordCurrentEpisode => 'بۇ قىسىمنى خاتىرىلەش';
@@ -2930,8 +2840,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get seriesRecordingCancelled => 'يۈرۈشلۈك خاتىرىلەش بىكار قىلىندى';
 
   @override
-  String get unableToCreateSeriesRecording =>
-      'يۈرۈشلۈك خاتىرىلەشنى قۇرغىلى بولمىدى';
+  String get unableToCreateSeriesRecording => 'يۈرۈشلۈك خاتىرىلەشنى قۇرغىلى بولمىدى';
 
   @override
   String get watch => 'كۆرۈش';
@@ -2943,8 +2852,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get liveTvWatchFromStart => 'باشتىن كۆرۈش';
 
   @override
-  String get liveTvRecordingFromStartPrompt =>
-      'بۇ پروگرامما خاتىرىلىنىۋاتىدۇ، شۇڭا ئۇنى بېشىدىن كۆرەلەيسىز.';
+  String get liveTvRecordingFromStartPrompt => 'بۇ پروگرامما خاتىرىلىنىۋاتىدۇ، شۇڭا ئۇنى بېشىدىن كۆرەلەيسىز.';
 
   @override
   String get close => 'تاقاش';
@@ -2955,12 +2863,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get playbackStreamLost =>
-      'قويۇش توختاپ قالدى، ئەسلىگە كەلتۈرگىلى بولمىدى.';
+  String get playbackStreamLost => 'قويۇش توختاپ قالدى، ئەسلىگە كەلتۈرگىلى بولمىدى.';
 
   @override
-  String get playbackVideoUnsupported =>
-      'بۇ ئۈسكۈنە بۇ سىن فورماتىنى قويالمايدۇ. سىرتقى قويغۇچنى سىناپ بېقىڭ.';
+  String get playbackVideoUnsupported => 'بۇ ئۈسكۈنە بۇ سىن فورماتىنى قويالمايدۇ. سىرتقى قويغۇچنى سىناپ بېقىڭ.';
 
   @override
   String liveReconnecting(int attempt, int total) {
@@ -2979,15 +2885,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get playerStoppingPrevious => 'ئالدىنقى قويۇش توختىتىلىۋاتىدۇ...';
 
   @override
-  String get playerRestoringPosition =>
-      'قويۇش ئورنى ئەسلىگە كەلتۈرۈلۈۋاتىدۇ...';
+  String get playerRestoringPosition => 'قويۇش ئورنى ئەسلىگە كەلتۈرۈلۈۋاتىدۇ...';
 
   @override
   String get failedToLoadRecordings => 'خاتىرىلەرنى يۈكلىيەلمىدى';
 
   @override
-  String get scheduledInNext24Hours =>
-      'كېيىنكى 24 سائەت ئىچىدە ئورۇنلاشتۇرۇلغان';
+  String get scheduledInNext24Hours => 'كېيىنكى 24 سائەت ئىچىدە ئورۇنلاشتۇرۇلغان';
 
   @override
   String get recentRecordings => 'يېقىنقى خاتىرىلەر';
@@ -3019,8 +2923,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get failedToCancelRecording => 'خاتىرىلەشنى ئەمەلدىن قالدۇرمىدى';
 
   @override
-  String get failedToLoadSeriesRecordings =>
-      'يۈرۈشلۈك خاتىرىلەرنى يۈكلىيەلمىدى';
+  String get failedToLoadSeriesRecordings => 'يۈرۈشلۈك خاتىرىلەرنى يۈكلىيەلمىدى';
 
   @override
   String get noSeriesRecordings => 'يۈرۈشلۈك خاتىرىلەر يوق';
@@ -3029,8 +2932,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get cancelSeriesRecording => 'يۈرۈشلۈك خاتىرىلەرنى ئەمەلدىن قالدۇرۇڭ';
 
   @override
-  String get cancelSeriesRecordingQuestion =>
-      'يۈرۈشلۈك خاتىرىلەرنى بىكار قىلامسىز؟';
+  String get cancelSeriesRecordingQuestion => 'يۈرۈشلۈك خاتىرىلەرنى بىكار قىلامسىز؟';
 
   @override
   String stopRecordingName(String name) {
@@ -3038,8 +2940,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get failedToCancelSeriesRecording =>
-      'يۈرۈشلۈك خاتىرىلەرنى ئەمەلدىن قالدۇرمىدى';
+  String get failedToCancelSeriesRecording => 'يۈرۈشلۈك خاتىرىلەرنى ئەمەلدىن قالدۇرمىدى';
 
   @override
   String get searchThisLibrary => 'بۇ كۇتۇپخانىنى ئىزدەڭ ...';
@@ -3242,8 +3143,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get savedMediaNoDownloads => 'تېخى ھېچنېمە ساقلانمىدى';
 
   @override
-  String get savedMediaNoDownloadsDetail =>
-      'باشلىغان چۈشۈرۈشلىرىڭىز بۇ يەردە كۆرۈنىدۇ ھەمدە تور ئۇلانمىسىمۇ قويغىلى بولىدۇ.';
+  String get savedMediaNoDownloadsDetail => 'باشلىغان چۈشۈرۈشلىرىڭىز بۇ يەردە كۆرۈنىدۇ ھەمدە تور ئۇلانمىسىمۇ قويغىلى بولىدۇ.';
 
   @override
   String get savedMediaNoActiveDownloads => 'ھازىر ھېچنېمە چۈشۈرۈلمەيۋاتىدۇ';
@@ -3307,8 +3207,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get deleteAllDownloads => 'بارلىق چۈشۈرۈشلەرنى ئۆچۈرۈڭ';
 
   @override
-  String get deleteAllDownloadsWarning =>
-      'بۇ چۈشۈرۈلگەن بارلىق مېدىيا ھۆججەتلىرىنى ئۆچۈرۈۋېتىدۇ ، ئەمەلدىن قالدۇرغىلى بولمايدۇ.';
+  String get deleteAllDownloadsWarning => 'بۇ چۈشۈرۈلگەن بارلىق مېدىيا ھۆججەتلىرىنى ئۆچۈرۈۋېتىدۇ ، ئەمەلدىن قالدۇرغىلى بولمايدۇ.';
 
   @override
   String get deleteAll => 'ھەممىنى ئۆچۈرۈڭ';
@@ -3345,8 +3244,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get authentication => 'دەلىللەش';
 
   @override
-  String get autoLoginServerManagement =>
-      'ئاپتوماتىك كىرىش ، مۇلازىمېتىر باشقۇرۇش';
+  String get autoLoginServerManagement => 'ئاپتوماتىك كىرىش ، مۇلازىمېتىر باشقۇرۇش';
 
   @override
   String get pinCode => 'PIN كودى';
@@ -3391,8 +3289,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get administration => 'باشقۇرۇش';
 
   @override
-  String get serverSettingsUsersLibraries =>
-      'مۇلازىمېتىر تەڭشىكى ، ئىشلەتكۈچى ، كۈتۈپخانىلار';
+  String get serverSettingsUsersLibraries => 'مۇلازىمېتىر تەڭشىكى ، ئىشلەتكۈچى ، كۈتۈپخانىلار';
 
   @override
   String get customization => 'خاسلاشتۇرۇش';
@@ -3407,8 +3304,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get pluginAndRequests => 'قىستۇرما ۋە تەلەپلەر';
 
   @override
-  String get customizeAccountPlaybackInterface =>
-      'ھېسابات ، قويۇش ۋە كۆرۈنمە يۈز ھەرىكىتىنى خاسلاشتۇرۇڭ';
+  String get customizeAccountPlaybackInterface => 'ھېسابات ، قويۇش ۋە كۆرۈنمە يۈز ھەرىكىتىنى خاسلاشتۇرۇڭ';
 
   @override
   String optionsCount(int count) {
@@ -3431,8 +3327,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get showPosterLabels => 'پوستېر بەلگىلىرى';
 
   @override
-  String get showPosterLabelsSubtitle =>
-      'پوستېرلاردا 4K ياكى HDR قاتارلىق بەلگىلەرنى كۆرسىتىش.';
+  String get showPosterLabelsSubtitle => 'پوستېرلاردا 4K ياكى HDR قاتارلىق بەلگىلەرنى كۆرسىتىش.';
 
   @override
   String get always => 'ھەمىشە';
@@ -3456,22 +3351,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get desktopUiScale => 'ئۈستەل يۈزى UI ئۆلچىمى';
 
   @override
-  String get scaleFocusedCards =>
-      'تارازا فوكۇسلانغان ياكى يانتۇ كارتا ۋە كاھىش';
+  String get scaleFocusedCards => 'تارازا فوكۇسلانغان ياكى يانتۇ كارتا ۋە كاھىش';
 
   @override
   String get seriesThumbnails => 'Series Thumbnails';
 
   @override
-  String get seriesThumbnailsDescription =>
-      'پەقەت بۆلەكلەر: ھەر بىر قۇر رەسىم تىپىغا ماس كېلىدىغان يۈرۈشلۈك سەنئەت ئەسەرلىرىنى ئىشلىتىڭ';
+  String get seriesThumbnailsDescription => 'پەقەت بۆلەكلەر: ھەر بىر قۇر رەسىم تىپىغا ماس كېلىدىغان يۈرۈشلۈك سەنئەت ئەسەرلىرىنى ئىشلىتىڭ';
 
   @override
   String get homeRowInfoOverlay => 'باش بەت ئۇچۇرى';
 
   @override
-  String get showTitleMetadataOnHomeRows =>
-      'ئائىلە قۇرلىرىنى كۆرگەندە ماۋزۇ ۋە مېتا سانلىق مەلۇماتنى كۆرسىتىڭ';
+  String get showTitleMetadataOnHomeRows => 'ئائىلە قۇرلىرىنى كۆرگەندە ماۋزۇ ۋە مېتا سانلىق مەلۇماتنى كۆرسىتىڭ';
 
   @override
   String get clockDisplay => 'سائەت كۆرسىتىش';
@@ -3486,19 +3378,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get seasonalEffects => 'پەسىل خاراكتېرلىك ئۈنۈم';
 
   @override
-  String get seasonalEffectsDescription =>
-      'كۆرۈنۈش ئۈنۈمى ۋە پەسىللىك بېزەكلەر';
+  String get seasonalEffectsDescription => 'كۆرۈنۈش ئۈنۈمى ۋە پەسىللىك بېزەكلەر';
 
   @override
   String get loadingAnimation => 'يۈكلىنىش جانلاندۇرمىسى';
 
   @override
-  String get loadingAnimationDescription =>
-      'BooPlayer نىڭ بارلىق يەرلىرىدە ئىشلىتىلىدىغان يۈكلەش ئانىماتسىيىلىرىنى خاسلاشتۇرۇش';
+  String get loadingAnimationDescription => 'BooPlayer نىڭ بارلىق يەرلىرىدە ئىشلىتىلىدىغان يۈكلەش ئانىماتسىيىلىرىنى خاسلاشتۇرۇش';
 
   @override
-  String get loadingAnimationConfiguration =>
-      'يۈكلىنىش جانلاندۇرمىسى سەپلىمىسى';
+  String get loadingAnimationConfiguration => 'يۈكلىنىش جانلاندۇرمىسى سەپلىمىسى';
 
   @override
   String get loadingAnimationImage => 'رەسىم';
@@ -3630,19 +3519,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get seasonalFollower => 'فوكۇس ئەگەشكۈچىسى';
 
   @override
-  String get seasonalFollowerDescription =>
-      'باش بەتتە تاللىغان تۈرىڭىزگە بايراملىق بېزەك (مەسىلەن، ھاللوۋىننىڭ پىلانشېتى) ئەگىشىپ ماڭىدۇ';
+  String get seasonalFollowerDescription => 'باش بەتتە تاللىغان تۈرىڭىزگە بايراملىق بېزەك (مەسىلەن، ھاللوۋىننىڭ پىلانشېتى) ئەگىشىپ ماڭىدۇ';
 
   @override
-  String get seasonalFollowerPointerDescription =>
-      'بايراملىق بېزەك، مەسىلەن Halloween دىكى پال كۆرسەتكۈچى (planchette)، باش بەتتە مائۇس كۆرسەتكۈچىنىڭ ئورنىنى ئالىدۇ';
+  String get seasonalFollowerPointerDescription => 'بايراملىق بېزەك، مەسىلەن Halloween دىكى پال كۆرسەتكۈچى (planchette)، باش بەتتە مائۇس كۆرسەتكۈچىنىڭ ئورنىنى ئالىدۇ';
 
   @override
   String get seasonalRow => 'پەسىللىك قۇر';
 
   @override
-  String get seasonalRowDescription =>
-      'كۈتۈپخانىڭىزدىكى بايراملىق كىنولاردىن بىر قۇر كۆرسىتىش، بار بولسا Seerr تەۋسىيەلىرىمۇ قوشۇلىدۇ.';
+  String get seasonalRowDescription => 'كۈتۈپخانىڭىزدىكى بايراملىق كىنولاردىن بىر قۇر كۆرسىتىش، بار بولسا Seerr تەۋسىيەلىرىمۇ قوشۇلىدۇ.';
 
   @override
   String get seasonalRowSubtitle => 'پەسىللىك';
@@ -3666,15 +3552,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get seasonalRowHolidays => 'بايراملار';
 
   @override
-  String get seasonalRowHolidaysHint =>
-      'بايرام قۇرىنى يوشۇرۇش ئۈچۈن تاللاشنى ئېلىۋېتىڭ.';
+  String get seasonalRowHolidaysHint => 'بايرام قۇرىنى يوشۇرۇش ئۈچۈن تاللاشنى ئېلىۋېتىڭ.';
 
   @override
   String get seasonalRowAllYear => 'يىل بويى كۆرسىتىش';
 
   @override
-  String get seasonalRowAllYearDescription =>
-      'بايرام كۈنلىرىنىڭ سىرتىدىمۇ بىر بايرام قۇرى كۆرسىتىدۇ، ھەر كۈنى تاللانغان باشقا بىر بايرام چىقىدۇ.';
+  String get seasonalRowAllYearDescription => 'بايرام كۈنلىرىنىڭ سىرتىدىمۇ بىر بايرام قۇرى كۆرسىتىدۇ، ھەر كۈنى تاللانغان باشقا بىر بايرام چىقىدۇ.';
 
   @override
   String get holidayNewYear => 'يېڭى يىل';
@@ -3704,8 +3588,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get themeMusic => 'تېما مۇزىكىسى';
 
   @override
-  String get playThemeMusicOnDetailPages =>
-      'باشتېما مۇزىكىسىنى تەپسىلىي بەتلەردە قويۇڭ';
+  String get playThemeMusicOnDetailPages => 'باشتېما مۇزىكىسىنى تەپسىلىي بەتلەردە قويۇڭ';
 
   @override
   String get themeMusicVolume => 'تېما مۇزىكا ھەجىمى';
@@ -3725,8 +3608,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get loopThemeMusic => 'تېما مۇزىكىسىنى تەكرارلاش';
 
   @override
-  String get loopThemeMusicSubtitle =>
-      'بىر قېتىملا قويماي، ناخشىنى تەكرار قويىدۇ';
+  String get loopThemeMusicSubtitle => 'بىر قېتىملا قويماي، ناخشىنى تەكرار قويىدۇ';
 
   @override
   String get detailsBackgroundBlur => 'تەپسىلاتى ئارقا كۆرۈنۈش';
@@ -3755,8 +3637,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsScrollWheelAction => 'مائۇس سىيرىش چاقى';
 
   @override
-  String get settingsScrollWheelActionDescription =>
-      'قويۇش جەريانىدا مائۇس چاقىنى سىن ئۈستىدە سىيرىغاندا نېمە بولىدىغانلىقىنى تاللاڭ.';
+  String get settingsScrollWheelActionDescription => 'قويۇش جەريانىدا مائۇس چاقىنى سىن ئۈستىدە سىيرىغاندا نېمە بولىدىغانلىقىنى تاللاڭ.';
 
   @override
   String get scrollWheelActionOff => 'تاقاق';
@@ -3780,8 +3661,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get cropBlackBars => 'قارا گىرۋەكلەرنى كېسىش';
 
   @override
-  String get settingsCropBlackBarsDescription =>
-      'قويۇش باشلانغاندىن كېيىن كودلانغان قارا گىرۋەكلەرنى بايقاپ كېسىپ، ئېكراننى تولدۇرىدۇ. قويغۇچنىڭ چوڭايتىش كۇنۇپكىسىدىن قايتا كېسىڭ.';
+  String get settingsCropBlackBarsDescription => 'قويۇش باشلانغاندىن كېيىن كودلانغان قارا گىرۋەكلەرنى بايقاپ كېسىپ، ئېكراننى تولدۇرىدۇ. قويغۇچنىڭ چوڭايتىش كۇنۇپكىسىدىن قايتا كېسىڭ.';
 
   @override
   String get cropBlackBarsRecropInterval => 'قايتا كېسىش ئارىلىقى';
@@ -3793,8 +3673,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get cropBlackBarsEverySecond => 'ھەر سېكۇنتتا';
 
   @override
-  String get settingsCropBlackBarsIntervalDescription =>
-      'قويۇش جەريانىدا كۆرۈنۈش نىسبىتى ئۆزگىرىشلىرىگە ئەگىشىدۇ.';
+  String get settingsCropBlackBarsIntervalDescription => 'قويۇش جەريانىدا كۆرۈنۈش نىسبىتى ئۆزگىرىشلىرىگە ئەگىشىدۇ.';
 
   @override
   String get playerRecroppingBlackBars => 'قارا گىرۋەكلەر قايتا كېسىلىۋاتىدۇ';
@@ -3806,8 +3685,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get playerNoBlackBarsFound => 'قارا گىرۋەك تېپىلمىدى';
 
   @override
-  String get playerBlackBarsNotDetected =>
-      'قارا گىرۋەكلەرنى بايقىغىلى بولمىدى. يورۇقراق كۆرۈنۈشتە قايتا سىناپ بېقىڭ';
+  String get playerBlackBarsNotDetected => 'قارا گىرۋەكلەرنى بايقىغىلى بولمىدى. يورۇقراق كۆرۈنۈشتە قايتا سىناپ بېقىڭ';
 
   @override
   String get stretch => 'سوزۇش';
@@ -3834,8 +3712,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get trickPlay => 'Trick Play';
 
   @override
-  String get showPreviewThumbnailsWhenSeeking =>
-      'ئىزدىگەندە ئالدىن كۆرۈش كىچىك كۆرۈنۈشىنى كۆرسىتىڭ';
+  String get showPreviewThumbnailsWhenSeeking => 'ئىزدىگەندە ئالدىن كۆرۈش كىچىك كۆرۈنۈشىنى كۆرسىتىڭ';
 
   @override
   String get trickplayDisplayStyleSingle => 'يەككە كىچىك سۈرەت';
@@ -3847,8 +3724,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get trickplayModeFull => 'پۈتۈن ئېكران';
 
   @override
-  String get trickplaySettingsPreviewHint =>
-      'ۋاقىت سۈرۈشنى ئالدىن كۆرۈش ئۈچۈن سىيرىغۇچنى سۆرەڭ';
+  String get trickplaySettingsPreviewHint => 'ۋاقىت سۈرۈشنى ئالدىن كۆرۈش ئۈچۈن سىيرىغۇچنى سۆرەڭ';
 
   @override
   String get trickplayPreviewScale => 'ئالدىن كۆرۈش چوڭلۇقى';
@@ -3860,57 +3736,49 @@ class AppLocalizationsUg extends AppLocalizations {
   String get trickplayFollowScrubPosition => 'سۈرۈش ئورنىغا ئەگىشىش';
 
   @override
-  String get trickplayFollowScrubPositionSubtitle =>
-      'ئالدىن كۆرۈش كۆزنىكى ئوتتۇرىدا تۇرۇۋالماي، سىز سۈرگەنسېرى سۈرۈش بالدىقى بويلاپ سىيرىلىدۇ';
+  String get trickplayFollowScrubPositionSubtitle => 'ئالدىن كۆرۈش كۆزنىكى ئوتتۇرىدا تۇرۇۋالماي، سىز سۈرگەنسېرى سۈرۈش بالدىقى بويلاپ سىيرىلىدۇ';
 
   @override
   String get trickplayPauseWhileScrubbing => 'سۈرگەندە ۋاقىتلىق توختىتىش';
 
   @override
-  String get trickplayPauseWhileScrubbingSubtitle =>
-      'ۋاقىت سۈرگەندە قويۇش ۋاقىتلىق توختاپ، قويۇش كۇنۇپكىسىنى باسقاندا داۋاملىشىدۇ. ئۈزۈلمەي قويۇلۇپ يېڭى ئورۇنغا ئۇدۇل سەكرىشى ئۈچۈن بۇنى تاقاڭ';
+  String get trickplayPauseWhileScrubbingSubtitle => 'ۋاقىت سۈرگەندە قويۇش ۋاقىتلىق توختاپ، قويۇش كۇنۇپكىسىنى باسقاندا داۋاملىشىدۇ. ئۈزۈلمەي قويۇلۇپ يېڭى ئورۇنغا ئۇدۇل سەكرىشى ئۈچۈن بۇنى تاقاڭ';
 
   @override
   String get showDescriptionOnPause => 'توختاپ قېلىشنى چۈشەندۈرۈڭ';
 
   @override
-  String get dimVideoShowOverview =>
-      'توختاپ قالغاندا سىننى كۆرسىتىش ۋە ئومۇمىي تېكىستنى كۆرسىتىش';
+  String get dimVideoShowOverview => 'توختاپ قالغاندا سىننى كۆرسىتىش ۋە ئومۇمىي تېكىستنى كۆرسىتىش';
 
   @override
   String get showChapterMarkers => 'باب بەلگىلىرى';
 
   @override
-  String get showChapterMarkersDescription =>
-      'سۈرۈش بالدىقىدا ھەر بىر بابنىڭ باشلىنىش ئورنىنى بەلگىلەش';
+  String get showChapterMarkersDescription => 'سۈرۈش بالدىقىدا ھەر بىر بابنىڭ باشلىنىش ئورنىنى بەلگىلەش';
 
   @override
   String get osdLockButton => 'OSD قۇلۇپلاش كۇنۇپكىسى';
 
   @override
-  String get osdLockButtonDescription =>
-      'ئۇزۇن ۋاقىت بېسىلغۇچە چەكمە كىرگۈزۈشنى چەكلەيدىغان قۇلۇپ كۇنۇپكىسىنى كۆرسىتىڭ';
+  String get osdLockButtonDescription => 'ئۇزۇن ۋاقىت بېسىلغۇچە چەكمە كىرگۈزۈشنى چەكلەيدىغان قۇلۇپ كۇنۇپكىسىنى كۆرسىتىڭ';
 
   @override
   String get playerSwipeGestures => 'ئاۋاز ۋە يورۇقلۇقنى سىيرىپ تەڭشەش';
 
   @override
-  String get playerSwipeGesturesDescription =>
-      'سول تەرەپتە يورۇقلۇقنى، ئوڭ تەرەپتە ئاۋازنى ئۆزگەرتىش ئۈچۈن قويغۇچتا ئۈستىگە ياكى ئاستىغا سىيرىڭ';
+  String get playerSwipeGesturesDescription => 'سول تەرەپتە يورۇقلۇقنى، ئوڭ تەرەپتە ئاۋازنى ئۆزگەرتىش ئۈچۈن قويغۇچتا ئۈستىگە ياكى ئاستىغا سىيرىڭ';
 
   @override
   String get playerSwipeSeek => 'سىيرىپ سۈرۈش';
 
   @override
-  String get playerSwipeSeekDescription =>
-      'تىزگىنلەر يوشۇرۇن ۋاقىتتا ئارقىغا ياكى ئالدىغا ئۆتۈش ئۈچۈن قويغۇچتا سولغا ياكى ئوڭغا سىيرىڭ';
+  String get playerSwipeSeekDescription => 'تىزگىنلەر يوشۇرۇن ۋاقىتتا ئارقىغا ياكى ئالدىغا ئۆتۈش ئۈچۈن قويغۇچتا سولغا ياكى ئوڭغا سىيرىڭ';
 
   @override
   String get invertGestureIndicators => 'ئىشارەت كۆرسەتكۈچلىرىنى تەتۈر قىلىش';
 
   @override
-  String get invertGestureIndicatorsDescription =>
-      'يورۇقلۇق ۋە ئاۋاز كۆرسەتكۈچلىرىنى ئېكراننىڭ سىيرىغان تەرىپىدە ياكى قارشى تەرىپىدە كۆرسىتىش';
+  String get invertGestureIndicatorsDescription => 'يورۇقلۇق ۋە ئاۋاز كۆرسەتكۈچلىرىنى ئېكراننىڭ سىيرىغان تەرىپىدە ياكى قارشى تەرىپىدە كۆرسىتىش';
 
   @override
   String get gestureIndicatorSame => 'ئوخشاش';
@@ -3922,34 +3790,28 @@ class AppLocalizationsUg extends AppLocalizations {
   String get osdButtons => 'قويغۇچ كۇنۇپكىلىرى';
 
   @override
-  String get osdButtonsDescription =>
-      'قويغۇچتا كۆرسىتىلىدىغان كۇنۇپكىلارنى تاللاش';
+  String get osdButtonsDescription => 'قويغۇچتا كۆرسىتىلىدىغان كۇنۇپكىلارنى تاللاش';
 
   @override
-  String get osdButtonsSectionDescription =>
-      'قويۇش تىزگىنلىرى ھەمىشە كۆرسىتىلىدۇ. تۆۋەندىكىلەرنىڭ ھەممىسى ئۆز تاللىشىڭىزغا باغلىق، ھەر بىر تۈردىكى ئۈسكۈنىنىڭ ئۆز تىزىملىكى ساقلىنىدۇ.';
+  String get osdButtonsSectionDescription => 'قويۇش تىزگىنلىرى ھەمىشە كۆرسىتىلىدۇ. تۆۋەندىكىلەرنىڭ ھەممىسى ئۆز تاللىشىڭىزغا باغلىق، ھەر بىر تۈردىكى ئۈسكۈنىنىڭ ئۆز تىزىملىكى ساقلىنىدۇ.';
 
   @override
   String get detailButtons => 'مەشغۇلات كۇنۇپكىلىرى';
 
   @override
-  String get detailButtonsDescription =>
-      'تەپسىلاتلار ئېكرانىدا كۆرسىتىلىدىغان كۇنۇپكىلارنى تاللاش';
+  String get detailButtonsDescription => 'تەپسىلاتلار ئېكرانىدا كۆرسىتىلىدىغان كۇنۇپكىلارنى تاللاش';
 
   @override
-  String get detailButtonsSectionDescription =>
-      'قويۇش كۇنۇپكىسى ھەمىشە بىرىنچى ئورۇندا تۇرىدۇ، قۇلۇپلانغان كۇنۇپكىلار ھەمىشە كۆرسىتىلىدۇ. قالغانلىرىنىڭ ھەممىسى ئۆز تاللىشىڭىزغا باغلىق، ھەر بىر تۈردىكى ئۈسكۈنىنىڭ ئۆز تىزىملىكى ساقلىنىدۇ.';
+  String get detailButtonsSectionDescription => 'قويۇش كۇنۇپكىسى ھەمىشە بىرىنچى ئورۇندا تۇرىدۇ، قۇلۇپلانغان كۇنۇپكىلار ھەمىشە كۆرسىتىلىدۇ. قالغانلىرىنىڭ ھەممىسى ئۆز تاللىشىڭىزغا باغلىق، ھەر بىر تۈردىكى ئۈسكۈنىنىڭ ئۆز تىزىملىكى ساقلىنىدۇ.';
 
   @override
   String get actionButtonsOnScreen => 'ئېكراندىكى مەشغۇلات كۇنۇپكىلىرى';
 
   @override
-  String get actionButtonsOnScreenDescription =>
-      '«تېخىمۇ كۆپ مەشغۇلات» تىزىملىكىگە يىغىلىشتىن بۇرۇن قانچە مەشغۇلات كۇنۇپكىسى كۆرۈنىدىغانلىقىنى خاسلاشتۇرۇڭ.';
+  String get actionButtonsOnScreenDescription => '«تېخىمۇ كۆپ مەشغۇلات» تىزىملىكىگە يىغىلىشتىن بۇرۇن قانچە مەشغۇلات كۇنۇپكىسى كۆرۈنىدىغانلىقىنى خاسلاشتۇرۇڭ.';
 
   @override
-  String get actionButtonsOnScreenCappedDescription =>
-      'Stage ئەڭ كۆپ بولغاندا 5 كۇنۇپكا، Quick Look 6 كۇنۇپكا، Frost بولسا ئېكرانغا قاراپ 5 ياكى 6 كۇنۇپكا كۆرسىتىدۇ. قالغانلىرى «تېخىمۇ كۆپ» ئىچىدە بولىدۇ.';
+  String get actionButtonsOnScreenCappedDescription => 'Stage ئەڭ كۆپ بولغاندا 5 كۇنۇپكا، Quick Look 6 كۇنۇپكا، Frost بولسا ئېكرانغا قاراپ 5 ياكى 6 كۇنۇپكا كۆرسىتىدۇ. قالغانلىرى «تېخىمۇ كۆپ» ئىچىدە بولىدۇ.';
 
   @override
   String get actionButtonsOnScreenAuto => 'ئاپتوماتىك (تېما سۈكۈتتىكىسى)';
@@ -3964,12 +3826,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get detailMetadata => 'مېتامەلۇمات قۇرى';
 
   @override
-  String get detailMetadataDescription =>
-      'تەپسىلاتلار ئېكرانىدا كۆرسىتىلىدىغان مېتا سانلىق مەلۇماتلارنى تاللاش ۋە تەرتىپلەش';
+  String get detailMetadataDescription => 'تەپسىلاتلار ئېكرانىدا كۆرسىتىلىدىغان مېتا سانلىق مەلۇماتلارنى تاللاش ۋە تەرتىپلەش';
 
   @override
-  String get detailMetadataSectionDescription =>
-      'مېتا ئۇچۇر تۈرلىرىنى ئېچىڭ ياكى تاقاڭ ھەمدە ئۇلارنىڭ تەپسىلاتلار ئېكرانىدا كۆرۈنۈش تەرتىپىنى تەڭشەڭ. ھەر بىر تۈردىكى ئۈسكۈنىنىڭ ئۆز تىزىملىكى ساقلىنىدۇ.';
+  String get detailMetadataSectionDescription => 'مېتا ئۇچۇر تۈرلىرىنى ئېچىڭ ياكى تاقاڭ ھەمدە ئۇلارنىڭ تەپسىلاتلار ئېكرانىدا كۆرۈنۈش تەرتىپىنى تەڭشەڭ. ھەر بىر تۈردىكى ئۈسكۈنىنىڭ ئۆز تىزىملىكى ساقلىنىدۇ.';
 
   @override
   String get detailMetadataYear => 'تارقىتىلغان يىلى';
@@ -3984,8 +3844,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get detailMetadataStatus => 'يۈرۈشلۈك ھالىتى';
 
   @override
-  String get detailMetadataStatusSubtitle =>
-      'يۈرۈشلۈكنىڭ داۋاملىشىۋاتقانلىقى، ئاخىرلاشقانلىقى ياكى قايتىپ كېلىدىغانلىقىنى كۆرسىتىدۇ';
+  String get detailMetadataStatusSubtitle => 'يۈرۈشلۈكنىڭ داۋاملىشىۋاتقانلىقى، ئاخىرلاشقانلىقى ياكى قايتىپ كېلىدىغانلىقىنى كۆرسىتىدۇ';
 
   @override
   String get detailMetadataGenres => 'ژانىرلار';
@@ -3994,26 +3853,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get detailMetadataSeerrAvailability => 'Seerr مەۋجۇتلۇقى';
 
   @override
-  String get detailMetadataSeerrAvailabilitySubtitle =>
-      'Seerr دىن تەلەپ ۋە مېدىيا بار-يوقلۇق ھالىتىنى كۆرسىتىدۇ';
+  String get detailMetadataSeerrAvailabilitySubtitle => 'Seerr دىن تەلەپ ۋە مېدىيا بار-يوقلۇق ھالىتىنى كۆرسىتىدۇ';
 
   @override
   String get detailMetadataUpcomingEpisodeDate => 'پات ئارىدىكى قىسىملار';
 
   @override
-  String get detailMetadataUpcomingEpisodeDateSubtitle =>
-      'Sonarr ۋە TMDB ئارقىلىق پات ئارىدىكى تارقىتىش كۈنلىرىنى كۆرسىتىدۇ';
+  String get detailMetadataUpcomingEpisodeDateSubtitle => 'Sonarr ۋە TMDB ئارقىلىق پات ئارىدىكى تارقىتىش كۈنلىرىنى كۆرسىتىدۇ';
 
   @override
   String get detailSections => 'بۆلەكلەر';
 
   @override
-  String get detailSectionsDescription =>
-      'تەپسىلاتلار ئېكرانىنىڭ قايسى بۆلەكلىرىنى كۆرسىتىشنى تاللاش';
+  String get detailSectionsDescription => 'تەپسىلاتلار ئېكرانىنىڭ قايسى بۆلەكلىرىنى كۆرسىتىشنى تاللاش';
 
   @override
-  String get detailSectionsScreenDescription =>
-      'پەقەت نۆۋەتتىكى تەپسىلات بېتى ئۇسلۇبى كۆرسىتەلەيدىغان بۆلەكلەرلا تىزىلدى. بىرەر بۆلەكنى يوشۇرسىڭىز، ئۇ شۇ بۆلەك بار بارلىق ئۇسلۇبلاردا يوشۇرۇلىدۇ.';
+  String get detailSectionsScreenDescription => 'پەقەت نۆۋەتتىكى تەپسىلات بېتى ئۇسلۇبى كۆرسىتەلەيدىغان بۆلەكلەرلا تىزىلدى. بىرەر بۆلەكنى يوشۇرسىڭىز، ئۇ شۇ بۆلەك بار بارلىق ئۇسلۇبلاردا يوشۇرۇلىدۇ.';
 
   @override
   String get detailSectionGroupHeader => 'باش قىسىم';
@@ -4034,8 +3889,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get detailSectionLogo => 'لوگو';
 
   @override
-  String get detailSectionLogoSubtitle =>
-      'ئۆچۈرۈلگەندە ئەسەر ئىسمىنى تېكىست قىلىپ كۆرسىتىدۇ';
+  String get detailSectionLogoSubtitle => 'ئۆچۈرۈلگەندە ئەسەر ئىسمىنى تېكىست قىلىپ كۆرسىتىدۇ';
 
   @override
   String get detailSectionTagline => 'خەتكۈچ';
@@ -4077,8 +3931,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get detailSectionMoreLikeThis => 'بۇنىڭغا ئوخشاش';
 
   @override
-  String get detailSectionMoreLikeThisSubtitle =>
-      'ئوخشاش ئالبوم ۋە سەنئەتكارلارنىمۇ كۆرسىتىش';
+  String get detailSectionMoreLikeThisSubtitle => 'ئوخشاش ئالبوم ۋە سەنئەتكارلارنىمۇ كۆرسىتىش';
 
   @override
   String get detailSectionMoreEpisodes => 'باشقا قىسىملار';
@@ -4090,8 +3943,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get detailSectionMediaInfo => 'مېدىيا ئۇچۇرى';
 
   @override
-  String get detailSectionMediaInfoSubtitle =>
-      'ھۆججەت، ئېقىملار ۋە بىۋاسىتە قويۇش تەكشۈرۈشى';
+  String get detailSectionMediaInfoSubtitle => 'ھۆججەت، ئېقىملار ۋە بىۋاسىتە قويۇش تەكشۈرۈشى';
 
   @override
   String get detailSectionSeerrGenresTags => 'ژانىر ۋە خەتكۈچلەر';
@@ -4118,8 +3970,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get detailSectionSeerrPersonAppearances => 'قاتناشقان ئەسەرلەر';
 
   @override
-  String get detailSectionSeerrPersonCrew =>
-      'ئىجادىيەت گۇرۇپپىسىدىكى ئەسەرلىرى';
+  String get detailSectionSeerrPersonCrew => 'ئىجادىيەت گۇرۇپپىسىدىكى ئەسەرلىرى';
 
   @override
   String get detailSectionPersonPagesSubtitle => 'شەخس بەتلىرىدە';
@@ -4134,12 +3985,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get detailSectionPersonLinks => 'ئۇلانمىلار';
 
   @override
-  String get detailSectionPersonLinksSubtitle =>
-      'IMDb، TMDB ۋە ئىجتىمائىي تاراتقۇلار';
+  String get detailSectionPersonLinksSubtitle => 'IMDb، TMDB ۋە ئىجتىمائىي تاراتقۇلار';
 
   @override
-  String get detailSectionMinimalistFallbackSubtitle =>
-      'Minimalist ئۇسلۇبى Spotlight قا تاپشۇرغان بەتلەردە كۆرسىتىلىدۇ';
+  String get detailSectionMinimalistFallbackSubtitle => 'Minimalist ئۇسلۇبى Spotlight قا تاپشۇرغان بەتلەردە كۆرسىتىلىدۇ';
 
   @override
   String get detailSectionGuestAppearances => 'مېھمان سۈپىتىدە قاتناشقانلىرى';
@@ -4210,38 +4059,31 @@ class AppLocalizationsUg extends AppLocalizations {
   String get upcomingCalendars => 'پات ئارىدىكى كالېندارلار';
 
   @override
-  String get upcomingCalendarsDescription =>
-      'Radarr ۋە Sonarr قۇرلىرىدا نېمە كۆرسىتىلىدىغانلىقىنى تاللاڭ.';
+  String get upcomingCalendarsDescription => 'Radarr ۋە Sonarr قۇرلىرىدا نېمە كۆرسىتىلىدىغانلىقىنى تاللاڭ.';
 
   @override
-  String get radarrCalendarShowCinema =>
-      'يېقىندا كىنوخانىغا چىقىدىغان كىنولارنى كۆرسىتىش';
+  String get radarrCalendarShowCinema => 'يېقىندا كىنوخانىغا چىقىدىغان كىنولارنى كۆرسىتىش';
 
   @override
-  String get radarrCalendarShowDigital =>
-      'يېقىندا رەقەملىك چىقىدىغان كىنولارنى كۆرسىتىش';
+  String get radarrCalendarShowDigital => 'يېقىندا رەقەملىك چىقىدىغان كىنولارنى كۆرسىتىش';
 
   @override
-  String get radarrCalendarShowPhysical =>
-      'يېقىندا دىسكىدا چىقىدىغان كىنولارنى كۆرسىتىش';
+  String get radarrCalendarShowPhysical => 'يېقىندا دىسكىدا چىقىدىغان كىنولارنى كۆرسىتىش';
 
   @override
   String get calendarShowReleaseDate => 'باش بەتتە تارقىتىش ۋاقتىنى كۆرسىتىش';
 
   @override
-  String get radarrCalendarHideDownloaded =>
-      'مۇلازىمېتىردا بار كىنولارنى يوشۇرۇش';
+  String get radarrCalendarHideDownloaded => 'مۇلازىمېتىردا بار كىنولارنى يوشۇرۇش';
 
   @override
   String get sonarrCalendarShowEpisodeInfo => 'قىسىم ئۇچۇرىنى كۆرسىتىش';
 
   @override
-  String get sonarrCalendarHideDownloaded =>
-      'مۇلازىمېتىردا بار قىسىملارنى يوشۇرۇش';
+  String get sonarrCalendarHideDownloaded => 'مۇلازىمېتىردا بار قىسىملارنى يوشۇرۇش';
 
   @override
-  String get mergeRadarrSonarrCalendars =>
-      'Sonarr ۋە Radarr كالېندارلىرىنى بىرلەشتۈرۈش';
+  String get mergeRadarrSonarrCalendars => 'Sonarr ۋە Radarr كالېندارلىرىنى بىرلەشتۈرۈش';
 
   @override
   String get moveUp => 'يۆتكەڭ';
@@ -4250,12 +4092,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get moveDown => 'تۆۋەنگە يۆتكەڭ';
 
   @override
-  String get buttonOrderHint =>
-      'تەرتىپنى ئۆزگەرتىش ئۈچۈن ئوق كۇنۇپكىلىرىنى ئىشلىتىڭ. يىراقتىن تىزگىنلىگۈچتە سول ۋە ئوڭ كۇنۇپكا گەۋدىلەنگەن كۇنۇپكىنى يۆتكەيدۇ. بىرىنى تاقىسىڭىز، ئۇ باشقىلىرىنىڭ ئاستىغا چۈشۈپ كېتىدۇ.';
+  String get buttonOrderHint => 'تەرتىپنى ئۆزگەرتىش ئۈچۈن ئوق كۇنۇپكىلىرىنى ئىشلىتىڭ. يىراقتىن تىزگىنلىگۈچتە سول ۋە ئوڭ كۇنۇپكا گەۋدىلەنگەن كۇنۇپكىنى يۆتكەيدۇ. بىرىنى تاقىسىڭىز، ئۇ باشقىلىرىنىڭ ئاستىغا چۈشۈپ كېتىدۇ.';
 
   @override
-  String get buttonShownInSyncPlayGroup =>
-      'پەقەت بىرگە كۆرۈش گۇرۇپپىسىدا بولغاندا كۆرسىتىلىدۇ';
+  String get buttonShownInSyncPlayGroup => 'پەقەت بىرگە كۆرۈش گۇرۇپپىسىدا بولغاندا كۆرسىتىلىدۇ';
 
   @override
   String get orientationLock => 'يۆنىلىش قۇلۇپى';
@@ -4279,16 +4119,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get preferDefaultAudioTrack => 'سۈكۈتتىكى ئاۋاز يولىنى ئالدىن تاللاش';
 
   @override
-  String get preferFileDefaultAudioTrackDescription =>
-      'تىللارنى ماسلاشتۇرۇشتىن بۇرۇن ھۆججەتتە سۈكۈتتىكى دەپ بەلگىلەنگەن يولنى تاللاش.';
+  String get preferFileDefaultAudioTrackDescription => 'تىللارنى ماسلاشتۇرۇشتىن بۇرۇن ھۆججەتتە سۈكۈتتىكى دەپ بەلگىلەنگەن يولنى تاللاش.';
 
   @override
-  String get preferAudioDescription =>
-      'ئاۋازلىق چۈشەندۈرۈش يوللىرىنى ئالدىن تاللاش';
+  String get preferAudioDescription => 'ئاۋازلىق چۈشەندۈرۈش يوللىرىنى ئالدىن تاللاش';
 
   @override
-  String get preferAudioDescriptionDescription =>
-      'نورمال يوللاردىن كۆرە ئاۋازلىق چۈشەندۈرۈش يوللىرىنى ئالدىن تاللايدۇ.';
+  String get preferAudioDescriptionDescription => 'نورمال يوللاردىن كۆرە ئاۋازلىق چۈشەندۈرۈش يوللىرىنى ئالدىن تاللايدۇ.';
 
   @override
   String get autoServerDefault => 'ئاپتوماتىك (مۇلازىمېتىر سۈكۈتتىكى)';
@@ -4357,22 +4194,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get trueHdSupport => 'TrueHD قوللاش';
 
   @override
-  String get enableDtsPassthrough =>
-      'Bitstream DTS ئاۋاز پەقەت AVR غا; قوبۇللىغۇچنى قوللاش ۋە DTS مەنبە يولىنى تەلەپ قىلىدۇ';
+  String get enableDtsPassthrough => 'Bitstream DTS ئاۋاز پەقەت AVR غا; قوبۇللىغۇچنى قوللاش ۋە DTS مەنبە يولىنى تەلەپ قىلىدۇ';
 
   @override
   String get settingsAudioFallbackCodec => 'زاپاس ئاۋاز كودېكى';
 
   @override
-  String get settingsAudioFallbackCodecDescription =>
-      'مەنبە ئېقىمنى بىۋاسىتە قويغىلى ياكى بىۋاسىتە ئۆتكۈزگىلى بولمىغاندا، كۆپ قاناللىق ئاۋازنى كود ئۆزگەرتىدىغان نىشان فورماتنى تاللاڭ.';
+  String get settingsAudioFallbackCodecDescription => 'مەنبە ئېقىمنى بىۋاسىتە قويغىلى ياكى بىۋاسىتە ئۆتكۈزگىلى بولمىغاندا، كۆپ قاناللىق ئاۋازنى كود ئۆزگەرتىدىغان نىشان فورماتنى تاللاڭ.';
 
   @override
   String get transcodeAudioCodecs => 'كود ئايلاندۇرىدىغان ئاۋاز كودېكلىرى';
 
   @override
-  String get transcodeAudioCodecsDescription =>
-      'مۇلازىمېتىر بۇ فورماتلاردىكى ئاۋازلارنى ئەسلى پېتى ئەۋەتمەستىن ئايلاندۇرىدۇ.';
+  String get transcodeAudioCodecsDescription => 'مۇلازىمېتىر بۇ فورماتلاردىكى ئاۋازلارنى ئەسلى پېتى ئەۋەتمەستىن ئايلاندۇرىدۇ.';
 
   @override
   String get settingsAudioFallbackCodecAuto => 'ئاپتوماتىك تونۇش\n(تەۋسىيە)';
@@ -4399,12 +4233,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsMaxAudioChannels => 'ئەڭ كۆپ ئاۋاز قاناللىرى';
 
   @override
-  String get settingsMaxAudioChannelsDescription =>
-      'ئاۋاز ئۈسكۈنىڭىزنىڭ ئەڭ كۆپ قانال سانىنى تەڭشەڭ. بۇ چەكتىن ئاشقان كۆپ قاناللىق ئېقىملار تۆۋەنلىتىلىدۇ ياكى كود ئۆزگەرتىلىدۇ.';
+  String get settingsMaxAudioChannelsDescription => 'ئاۋاز ئۈسكۈنىڭىزنىڭ ئەڭ كۆپ قانال سانىنى تەڭشەڭ. بۇ چەكتىن ئاشقان كۆپ قاناللىق ئېقىملار تۆۋەنلىتىلىدۇ ياكى كود ئۆزگەرتىلىدۇ.';
 
   @override
-  String get settingsMaxAudioChannelsAuto =>
-      'ئاپتوماتىك تونۇش\n(قاتتىق دېتال سۈكۈتتىكىسى)';
+  String get settingsMaxAudioChannelsAuto => 'ئاپتوماتىك تونۇش\n(قاتتىق دېتال سۈكۈتتىكىسى)';
 
   @override
   String get settingsMaxAudioChannelsMono => '1.0 مونو';
@@ -4437,8 +4269,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsAudioCodecPassthrough => 'كودېك بىۋاسىتە ئۆتكۈزۈش';
 
   @override
-  String get settingsAudioCodecPassthroughDescription =>
-      'پەقەت AVR ياكى HDMI ئۈسكۈنىڭىز قوللايدىغان فورماتلارنىلا قوزغىتىڭ.';
+  String get settingsAudioCodecPassthroughDescription => 'پەقەت AVR ياكى HDMI ئۈسكۈنىڭىز قوللايدىغان فورماتلارنىلا قوزغىتىڭ.';
 
   @override
   String get settingsAudioEac3Passthrough => 'EAC3 بىۋاسىتە ئۆتكۈزۈش';
@@ -4453,101 +4284,79 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsAudioPassthroughMode => 'بىۋاسىتە ئۆتكۈزۈش';
 
   @override
-  String get settingsAudioPassthroughModeDescription =>
-      'قىسىلغان ئايلانما ئاۋازنىڭ تېلېۋىزور ياكى قوبۇللىغۇچقا قانداق يەتكۈزۈلۈشى.';
+  String get settingsAudioPassthroughModeDescription => 'قىسىلغان ئايلانما ئاۋازنىڭ تېلېۋىزور ياكى قوبۇللىغۇچقا قانداق يەتكۈزۈلۈشى.';
 
   @override
   String get settingsAudioDelayDecoded => 'ئاۋاز كېچىكىشى (كود يېشىلگەن)';
 
   @override
-  String get settingsAudioDelayDecodedDescription =>
-      'بۇ ئۈسكۈنە ئاۋاز كودىنى يەشكەندە بارلىق سىنلارغا قوللىنىلىدۇ. مەنپىي قىممەت ئاۋازنى بالدۇرراق قويىدۇ.';
+  String get settingsAudioDelayDecodedDescription => 'بۇ ئۈسكۈنە ئاۋاز كودىنى يەشكەندە بارلىق سىنلارغا قوللىنىلىدۇ. مەنپىي قىممەت ئاۋازنى بالدۇرراق قويىدۇ.';
 
   @override
-  String get settingsAudioDelayPassthrough =>
-      'ئاۋاز كېچىكىشى (بىۋاسىتە ئۆتكۈزۈش)';
+  String get settingsAudioDelayPassthrough => 'ئاۋاز كېچىكىشى (بىۋاسىتە ئۆتكۈزۈش)';
 
   @override
-  String get settingsAudioDelayPassthroughDescription =>
-      'ئاۋاز تېلېۋىزورىڭىز ياكى قوبۇللىغۇچىڭىزغا بىۋاسىتە ئۆتكۈزۈلگەندە بارلىق سىنلارغا قوللىنىلىدۇ. مەنپىي قىممەت ئاۋازنى بالدۇرراق قويىدۇ.';
+  String get settingsAudioDelayPassthroughDescription => 'ئاۋاز تېلېۋىزورىڭىز ياكى قوبۇللىغۇچىڭىزغا بىۋاسىتە ئۆتكۈزۈلگەندە بارلىق سىنلارغا قوللىنىلىدۇ. مەنپىي قىممەت ئاۋازنى بالدۇرراق قويىدۇ.';
 
   @override
-  String get settingsAudioPassthroughModeDisabled =>
-      'تاقالغان (ھەمىشە بۇ ئۈسكۈنىدە كود يېشىلىدۇ)';
+  String get settingsAudioPassthroughModeDisabled => 'تاقالغان (ھەمىشە بۇ ئۈسكۈنىدە كود يېشىلىدۇ)';
 
   @override
-  String get settingsAudioPassthroughModeAuto =>
-      'ئاپتوماتىك (بايقالغان ئۈسكۈنە ئىقتىدارىغا ماسلاشتۇرۇش)';
+  String get settingsAudioPassthroughModeAuto => 'ئاپتوماتىك (بايقالغان ئۈسكۈنە ئىقتىدارىغا ماسلاشتۇرۇش)';
 
   @override
-  String get settingsAudioPassthroughModeManual =>
-      'قولدا (تۆۋەندىن فورماتلارنى تاللاڭ)';
+  String get settingsAudioPassthroughModeManual => 'قولدا (تۆۋەندىن فورماتلارنى تاللاڭ)';
 
   @override
-  String get settingsAudioPassthroughSystemNote =>
-      'Apple ئۈسكۈنىڭىز قايسى ئاۋازنىڭ قوبۇللىغۇچىڭىزغا شۇ پېتى يەتكۈزۈلىدىغانلىقىنى ئۆزى قارار قىلىدۇ. DTS ۋە TrueHD ھەمىشە ئاۋۋال ئۈسكۈنىدە كودى يېشىلىدۇ.';
+  String get settingsAudioPassthroughSystemNote => 'Apple ئۈسكۈنىڭىز قايسى ئاۋازنىڭ قوبۇللىغۇچىڭىزغا شۇ پېتى يەتكۈزۈلىدىغانلىقىنى ئۆزى قارار قىلىدۇ. DTS ۋە TrueHD ھەمىشە ئاۋۋال ئۈسكۈنىدە كودى يېشىلىدۇ.';
 
   @override
   String get settingsAudioPassthroughOutput => 'بىۋاسىتە ئۆتكۈزۈش چىقىشى';
 
   @override
-  String get settingsAudioPassthroughOutputDescription =>
-      'HDMI ئۇلىنىشى ئۈچۈن بىت ئېقىمىنى ئوراش ئۇسۇلى. بۇ ئۈسكۈنىدە بىۋاسىتە ئۆتكۈزۈشتە ئاۋاز چىقمىسا ياكى ئۈزۈلۈپ قالسا، ئەپ ئورىغۇچىنى سىناپ بېقىڭ.';
+  String get settingsAudioPassthroughOutputDescription => 'HDMI ئۇلىنىشى ئۈچۈن بىت ئېقىمىنى ئوراش ئۇسۇلى. بۇ ئۈسكۈنىدە بىۋاسىتە ئۆتكۈزۈشتە ئاۋاز چىقمىسا ياكى ئۈزۈلۈپ قالسا، ئەپ ئورىغۇچىنى سىناپ بېقىڭ.';
 
   @override
-  String get settingsAudioPassthroughOutputPlatform =>
-      'ئاپتوماتىك، سىستېما ئورىغۇچى (AudioTrack RAW)';
+  String get settingsAudioPassthroughOutputPlatform => 'ئاپتوماتىك، سىستېما ئورىغۇچى (AudioTrack RAW)';
 
   @override
-  String get settingsAudioPassthroughOutputIec =>
-      'ئەپ ئورىغۇچى (AudioTrack IEC)';
+  String get settingsAudioPassthroughOutputIec => 'ئەپ ئورىغۇچى (AudioTrack IEC)';
 
   @override
   String get settingsAudioPassthroughOutputIecLabel => 'ئەپ (IEC)';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHd =>
-      'پەقەت TrueHD ئۈچۈن ئەپ ئورىغۇچى';
+  String get settingsAudioPassthroughOutputIecTrueHd => 'پەقەت TrueHD ئۈچۈن ئەپ ئورىغۇچى';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdLabel =>
-      'ئەپ (پەقەت TrueHD)';
+  String get settingsAudioPassthroughOutputIecTrueHdLabel => 'ئەپ (پەقەت TrueHD)';
 
   @override
-  String get settingsAudioPassthroughOutputPlatformHint =>
-      'كۆپىنچە تېلېۋىزور ۋە قوبۇللىغۇچلار بىلەن نورمال ئىشلەيدۇ. مۇشۇنىڭدىن باشلاڭ.';
+  String get settingsAudioPassthroughOutputPlatformHint => 'كۆپىنچە تېلېۋىزور ۋە قوبۇللىغۇچلار بىلەن نورمال ئىشلەيدۇ. مۇشۇنىڭدىن باشلاڭ.';
 
   @override
-  String get settingsAudioPassthroughOutputIecHint =>
-      'ئاپتوماتىك ھالەتتە بىۋاسىتە ئۆتكۈزۈشتە ئاۋاز چىقمىسا ياكى ئۈزۈلۈپ قالسا، بۇنى سىناپ بېقىڭ.';
+  String get settingsAudioPassthroughOutputIecHint => 'ئاپتوماتىك ھالەتتە بىۋاسىتە ئۆتكۈزۈشتە ئاۋاز چىقمىسا ياكى ئۈزۈلۈپ قالسا، بۇنى سىناپ بېقىڭ.';
 
   @override
-  String get settingsAudioPassthroughOutputIecTrueHdHint =>
-      'ئاپتوماتىك ھالەتتە TrueHD قويۇلغاندا Atmos چىقمىسا، ئەمما ئەپ ئورىغۇچى بىلەن باشقا فورماتلار باشلانمىسا، بۇنى سىناپ بېقىڭ.';
+  String get settingsAudioPassthroughOutputIecTrueHdHint => 'ئاپتوماتىك ھالەتتە TrueHD قويۇلغاندا Atmos چىقمىسا، ئەمما ئەپ ئورىغۇچى بىلەن باشقا فورماتلار باشلانمىسا، بۇنى سىناپ بېقىڭ.';
 
   @override
-  String get settingsAudioPassthroughFallback =>
-      'ئاۋازسىز بىۋاسىتە ئۆتكۈزۈشنىڭ كودىنى يېشىش';
+  String get settingsAudioPassthroughFallback => 'ئاۋازسىز بىۋاسىتە ئۆتكۈزۈشنىڭ كودىنى يېشىش';
 
   @override
-  String get settingsAudioPassthroughFallbackDescription =>
-      'ئەگەر چىقىش ئۈسكۈنىسى بىۋاسىتە ئۆتكۈزۈش يولىنى قويالماي ئاۋازسىز قالسا، ئۇنىڭ ئورنىغا كودىنى بۇ ئۈسكۈنىدە يېشىدۇ.';
+  String get settingsAudioPassthroughFallbackDescription => 'ئەگەر چىقىش ئۈسكۈنىسى بىۋاسىتە ئۆتكۈزۈش يولىنى قويالماي ئاۋازسىز قالسا، ئۇنىڭ ئورنىغا كودىنى بۇ ئۈسكۈنىدە يېشىدۇ.';
 
   @override
-  String get settingsDownmixToStereoDescription =>
-      'كودى يېشىلگەن بارلىق ئاۋازنى ئىككى قانالغا قىسقارتىپ ئارىلاشتۇرىدۇ.';
+  String get settingsDownmixToStereoDescription => 'كودى يېشىلگەن بارلىق ئاۋازنى ئىككى قانالغا قىسقارتىپ ئارىلاشتۇرىدۇ.';
 
   @override
-  String get settingsAudioEac3IncludesAtmos =>
-      'E-AC-3 نى بىۋاسىتە ئۆتكۈزۈش، Dolby Atmos (JOC) نىمۇ ئۆز ئىچىگە ئالىدۇ.';
+  String get settingsAudioEac3IncludesAtmos => 'E-AC-3 نى بىۋاسىتە ئۆتكۈزۈش، Dolby Atmos (JOC) نىمۇ ئۆز ئىچىگە ئالىدۇ.';
 
   @override
-  String get settingsAudioDtsHdIncludesDtsX =>
-      'DTS-HD نى بىۋاسىتە ئۆتكۈزۈش، DTS:X نىمۇ ئۆز ئىچىگە ئالىدۇ.';
+  String get settingsAudioDtsHdIncludesDtsX => 'DTS-HD نى بىۋاسىتە ئۆتكۈزۈش، DTS:X نىمۇ ئۆز ئىچىگە ئالىدۇ.';
 
   @override
-  String get settingsAudioTrueHdIncludesAtmos =>
-      'TrueHD نى بىۋاسىتە ئۆتكۈزۈش، Dolby Atmos نىمۇ ئۆز ئىچىگە ئالىدۇ.';
+  String get settingsAudioTrueHdIncludesAtmos => 'TrueHD نى بىۋاسىتە ئۆتكۈزۈش، Dolby Atmos نىمۇ ئۆز ئىچىگە ئالىدۇ.';
 
   @override
   String get settingsAudioTrueHdPassthrough => 'TrueHD بىۋاسىتە ئۆتكۈزۈش';
@@ -4556,8 +4365,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsDetectedAudioCapabilities => 'تونۇلغان ئاۋاز ئىقتىدارلىرى';
 
   @override
-  String get settingsDetectedAudioCapabilitiesUnavailable =>
-      'ئىجرا ۋاقتى ئىقتىدار كۆرۈنۈشى تېخى يوق.';
+  String get settingsDetectedAudioCapabilitiesUnavailable => 'ئىجرا ۋاقتى ئىقتىدار كۆرۈنۈشى تېخى يوق.';
 
   @override
   String get settingsAudioRouteLabel => 'يۆنىلىش';
@@ -4607,22 +4415,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get enableCustomMpvConf => 'Custom mpv.conf نى قوزغىتىڭ';
 
   @override
-  String get applyMpvConfBeforePlayback =>
-      'قويۇش باشلىنىشتىن بۇرۇن ئىشلەتكۈچى بەلگىلىگەن mpv.conf نى ئىشلىتىڭ';
+  String get applyMpvConfBeforePlayback => 'قويۇش باشلىنىشتىن بۇرۇن ئىشلەتكۈچى بەلگىلىگەن mpv.conf نى ئىشلىتىڭ';
 
   @override
   String get unsafeAdvancedMpvOptions => 'بىخەتەر ئىلغار mpv تاللانمىلىرى';
 
   @override
-  String get unsafeMpvOptionsDescription =>
-      'تېخىمۇ كەڭ بولغان mpv تاللانمىلىرىغا يول قويۇڭ. ئويناش ھەرىكىتىنى بۇزۇشى مۇمكىن.';
+  String get unsafeMpvOptionsDescription => 'تېخىمۇ كەڭ بولغان mpv تاللانمىلىرىغا يول قويۇڭ. ئويناش ھەرىكىتىنى بۇزۇشى مۇمكىن.';
 
   @override
   String get hardwareDecoding => 'قاتتىق دېتال يېشىش';
 
   @override
-  String get hardwareDecodingSubtitle =>
-      'ئىقتىدارنى ئۆستۈرۈشى مۇمكىن ، ئەمما بەزى ئۈسكۈنىلەردە قويۇش مەسىلىسى كېلىپ چىقىشى مۇمكىن.';
+  String get hardwareDecodingSubtitle => 'ئىقتىدارنى ئۆستۈرۈشى مۇمكىن ، ئەمما بەزى ئۈسكۈنىلەردە قويۇش مەسىلىسى كېلىپ چىقىشى مۇمكىن.';
 
   @override
   String get nextUpAndQueuing => 'كېيىنكى Up & ئۆچرەت';
@@ -4689,8 +4494,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get customMpvConfPath => 'خاسلاشتۇرۇلغان mpv.conf يولى';
 
   @override
-  String get notSetMpvConf =>
-      'تەڭشەلمىدى. BooPlayer ئەپ / سانلىق مەلۇمات قىسقۇچتا سۈكۈتتىكى mpv.conf نى سىنايدۇ.';
+  String get notSetMpvConf => 'تەڭشەلمىدى. BooPlayer ئەپ / سانلىق مەلۇمات قىسقۇچتا سۈكۈتتىكى mpv.conf نى سىنايدۇ.';
 
   @override
   String get selectMpvConf => 'mpv.conf نى تاللاڭ';
@@ -4699,8 +4503,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get pathToMpvConf => '/path/to/mpv.conf';
 
   @override
-  String get subtitleStyleDescription =>
-      'ئۇسلۇب تەڭشىكى (چوڭ-كىچىكلىكى ، رەڭگى ، offset) تېكىستنى ئاساس قىلغان تارماق مەزمۇنلارغا ئىشلىتىلىدۇ (SRT, VTT, TTML). «ASS / SSA Direct Play» ئېتىۋېتىلمىسە ، ASS / SSA تارماق تېمىسى ئۆزىگە قىستۇرۇلغان ئۇسلۇبنى ئىشلىتىدۇ. Bitmap subtitles (PGS, DVB, VobSub) نى ئەسلىگە كەلتۈرگىلى بولمايدۇ.';
+  String get subtitleStyleDescription => 'ئۇسلۇب تەڭشىكى (چوڭ-كىچىكلىكى ، رەڭگى ، offset) تېكىستنى ئاساس قىلغان تارماق مەزمۇنلارغا ئىشلىتىلىدۇ (SRT, VTT, TTML). «ASS / SSA Direct Play» ئېتىۋېتىلمىسە ، ASS / SSA تارماق تېمىسى ئۆزىگە قىستۇرۇلغان ئۇسلۇبنى ئىشلىتىدۇ. Bitmap subtitles (PGS, DVB, VobSub) نى ئەسلىگە كەلتۈرگىلى بولمايدۇ.';
 
   @override
   String get defaultSubtitleLanguage => 'سۈكۈتتىكى تېما تىلى';
@@ -4709,16 +4512,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get subtitleDownloadLanguages => 'ئاستى خەت چۈشۈرۈش تىللىرى';
 
   @override
-  String get subtitleDownloadLanguagesDescription =>
-      'ئاستى خەت چۈشۈرگەندە ئىزدىلىدىغان تىللار، ئەڭ كۆپ بولغاندا 5 تىل. ئاپتوماتىك ھالەتتە سۈكۈتتىكى ئاستى خەت تىلىڭىز ياكى سىندىن تاللانغان بىر تىل ئىزدىلىدۇ.';
+  String get subtitleDownloadLanguagesDescription => 'ئاستى خەت چۈشۈرگەندە ئىزدىلىدىغان تىللار، ئەڭ كۆپ بولغاندا 5 تىل. ئاپتوماتىك ھالەتتە سۈكۈتتىكى ئاستى خەت تىلىڭىز ياكى سىندىن تاللانغان بىر تىل ئىزدىلىدۇ.';
 
   @override
-  String get preferredSecondarySubtitleLanguage =>
-      'ئالدىن تاللىنىدىغان قوشۇمچە ئاستى خەت تىلى';
+  String get preferredSecondarySubtitleLanguage => 'ئالدىن تاللىنىدىغان قوشۇمچە ئاستى خەت تىلى';
 
   @override
-  String get secondarySubtitlesEnabledSubtitle =>
-      'بىرلا ۋاقىتتا ئىككىنچى ئاستى خەت يولىنىمۇ كۆرسىتىش. ئاستى خەت تىزىملىكىدە ئالدى بىلەن ئاساسىي ياكى ئىككىنچى يول سورىلىدۇ';
+  String get secondarySubtitlesEnabledSubtitle => 'بىرلا ۋاقىتتا ئىككىنچى ئاستى خەت يولىنىمۇ كۆرسىتىش. ئاستى خەت تىزىملىكىدە ئالدى بىلەن ئاساسىي ياكى ئىككىنچى يول سورىلىدۇ';
 
   @override
   String get defaultToNoSubtitles => 'سۈكۈتتىكى مەزمۇن يوق';
@@ -4782,24 +4582,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get subtitleModeForced => 'مەجبۇرىي';
 
   @override
-  String get subtitleModeFlaggedDescription =>
-      'مېدىيا ھۆججىتىنىڭ مېتا ئۇچۇرىدا «سۈكۈتتىكى» ياكى «مەجبۇرىي» دەپ بەلگىلەنگەن يوللارنى قويىدۇ.';
+  String get subtitleModeFlaggedDescription => 'مېدىيا ھۆججىتىنىڭ مېتا ئۇچۇرىدا «سۈكۈتتىكى» ياكى «مەجبۇرىي» دەپ بەلگىلەنگەن يوللارنى قويىدۇ.';
 
   @override
-  String get subtitleModeAlwaysDescription =>
-      'سىن ھەر قېتىم باشلانغاندا ئېكران خېتىنى ئۆزلۈكىدىن يۈكلەپ كۆرسىتىدۇ.';
+  String get subtitleModeAlwaysDescription => 'سىن ھەر قېتىم باشلانغاندا ئېكران خېتىنى ئۆزلۈكىدىن يۈكلەپ كۆرسىتىدۇ.';
 
   @override
-  String get subtitleModeForeignDescription =>
-      'سۈكۈتتىكى ئاۋاز يولى چەت تىلىدا بولسا، ئېكران خېتىنى ئۆزلۈكىدىن ئاچىدۇ.';
+  String get subtitleModeForeignDescription => 'سۈكۈتتىكى ئاۋاز يولى چەت تىلىدا بولسا، ئېكران خېتىنى ئۆزلۈكىدىن ئاچىدۇ.';
 
   @override
-  String get subtitleModeForcedDescription =>
-      'پەقەت مەجبۇرىي مېتا بەلگىسى قويۇلغان ئېكران خەتلىرىنىلا يۈكلەيدۇ.';
+  String get subtitleModeForcedDescription => 'پەقەت مەجبۇرىي مېتا بەلگىسى قويۇلغان ئېكران خەتلىرىنىلا يۈكلەيدۇ.';
 
   @override
-  String get subtitleModeNoneDescription =>
-      'ئېكران خېتىنى ئۆزلۈكىدىن يۈكلەشنى پۈتۈنلەي تاقايدۇ.';
+  String get subtitleModeNoneDescription => 'ئېكران خېتىنى ئۆزلۈكىدىن يۈكلەشنى پۈتۈنلەي تاقايدۇ.';
 
   @override
   String get fallbackSubtitleLanguage => 'زاپاس ئېكران خېتى تىلى';
@@ -4808,8 +4603,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get subtitleStream => 'ئېكران خېتى ئېقىمى';
 
   @override
-  String get subtitlePreviewText =>
-      'تېز قوڭۇر تۈلكە ھورۇن ئىتنىڭ ئۈستىگە سەكرىدى';
+  String get subtitlePreviewText => 'تېز قوڭۇر تۈلكە ھورۇن ئىتنىڭ ئۈستىگە سەكرىدى';
 
   @override
   String get verticalOffset => 'تىك يۆنىلىشتىكى ئېغىش';
@@ -4824,8 +4618,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get assSsaDirectPlay => 'ASS / SSA Direct Play';
 
   @override
-  String get directPlayAssSsaSubtitles =>
-      'بىۋاسىتە ئويناش ASS / SSA تارماق تېما';
+  String get directPlayAssSsaSubtitles => 'بىۋاسىتە ئويناش ASS / SSA تارماق تېما';
 
   @override
   String get white => 'ئاق';
@@ -4907,8 +4700,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get resetGlobalProfileDescription =>
-      'بۇ مەشغۇلات ساقلانغان بارلىق پروفىللارنى مۇلازىمېتىردىن ئۆچۈرىدۇ ھەمدە بۇ ئۈسكۈنىدىكى بارلىق ماسقەدەملەنگەن تەڭشەكلەرنى سۈكۈتتىكى ھالىتىگە قايتۇرىدۇ.';
+  String get resetGlobalProfileDescription => 'بۇ مەشغۇلات ساقلانغان بارلىق پروفىللارنى مۇلازىمېتىردىن ئۆچۈرىدۇ ھەمدە بۇ ئۈسكۈنىدىكى بارلىق ماسقەدەملەنگەن تەڭشەكلەرنى سۈكۈتتىكى ھالىتىگە قايتۇرىدۇ.';
 
   @override
   String profileReset(String profile) {
@@ -4919,8 +4711,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get resetRatingsTitle => 'باھالارنى ئەسلىگە قايتۇرامسىز؟';
 
   @override
-  String get resetRatingsDescription =>
-      'بۇ مەشغۇلات قايسى مەنبەلەرنىڭ كۆرۈنىدىغانلىقى ۋە كۆرۈنۈش تەرتىپىنى ئۆز ئىچىگە ئالغان بارلىق باھا تەڭشەكلىرىنى سۈكۈتتىكى ھالىتىگە قايتۇرىدۇ.';
+  String get resetRatingsDescription => 'بۇ مەشغۇلات قايسى مەنبەلەرنىڭ كۆرۈنىدىغانلىقى ۋە كۆرۈنۈش تەرتىپىنى ئۆز ئىچىگە ئالغان بارلىق باھا تەڭشەكلىرىنى سۈكۈتتىكى ھالىتىگە قايتۇرىدۇ.';
 
   @override
   String get ratingsReset => 'باھا تەڭشەكلىرى سۈكۈتتىكى ھالىتىگە قايتۇرۇلدى.';
@@ -4934,8 +4725,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get profileSyncHidden => 'ئارخىپ ماسقەدەملەش يوشۇرۇنغان';
 
   @override
-  String get enablePluginSyncDescription =>
-      'قىستۇرما تەڭشەكلىرىدە مۇلازىمېتىر قىستۇرما ماسقەدەملەشنى قوزغىتىپ ، بۇ يەردىكى ئارخىپ كونتروللىرىنى كۆرسىتىدۇ.';
+  String get enablePluginSyncDescription => 'قىستۇرما تەڭشەكلىرىدە مۇلازىمېتىر قىستۇرما ماسقەدەملەشنى قوزغىتىپ ، بۇ يەردىكى ئارخىپ كونتروللىرىنى كۆرسىتىدۇ.';
 
   @override
   String get quality => 'سۈپەت';
@@ -4953,15 +4743,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get tvOfflineDownloads => 'تورسىز چۈشۈرۈشنى قوزغىتىش';
 
   @override
-  String get tvOfflineDownloadsSubtitle =>
-      'مەزمۇن بەتلىرىدە چۈشۈرۈش مەشغۇلاتلىرىنى كۆرسىتىش';
+  String get tvOfflineDownloadsSubtitle => 'مەزمۇن بەتلىرىدە چۈشۈرۈش مەشغۇلاتلىرىنى كۆرسىتىش';
 
   @override
   String get reportDownloadsActivity => 'چۈشۈرۈشلەرنى مۇلازىمېتىردا كۆرسىتىش';
 
   @override
-  String get reportDownloadsActivitySubtitle =>
-      'مۇلازىمېتىر باشقۇرغۇچىسىنىڭ كود ئۆزگەرتىلگەن چۈشۈرۈشلىرىڭىزنى باشقۇرۇش تاختىسىدا كۆرۈشىگە يول قويىدۇ';
+  String get reportDownloadsActivitySubtitle => 'مۇلازىمېتىر باشقۇرغۇچىسىنىڭ كود ئۆزگەرتىلگەن چۈشۈرۈشلىرىڭىزنى باشقۇرۇش تاختىسىدا كۆرۈشىگە يول قويىدۇ';
 
   @override
   String get onlyDownloadOnWifi => 'پەقەت WiFi غا ئۇلانغاندىلا چۈشۈرۈڭ';
@@ -4988,15 +4776,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get sdCard => 'SD كارتا';
 
   @override
-  String get downloadLocationLimitedByAndroid =>
-      'Android پەقەت BooPlayer نىڭ ئۆز قىسقۇچلىرىغىلا يېزىشىغا يول قويىدۇ، بۇ ئۈسكۈنىدە بولسا ئېلىۋېتىشكە بولىدىغان ساقلىغۇچ يوق. چۈشۈرۈلگەن مەزمۇنلارنى باشقا ئەپلەرمۇ زىيارەت قىلالايدىغان ئورۇندا ساقلاش ئۈچۈن، يۇقىرىدىكى «چۈشۈرۈش قىسقۇچىغا ساقلاش» تاللانمىسىنى قوزغىتىڭ.';
+  String get downloadLocationLimitedByAndroid => 'Android پەقەت BooPlayer نىڭ ئۆز قىسقۇچلىرىغىلا يېزىشىغا يول قويىدۇ، بۇ ئۈسكۈنىدە بولسا ئېلىۋېتىشكە بولىدىغان ساقلىغۇچ يوق. چۈشۈرۈلگەن مەزمۇنلارنى باشقا ئەپلەرمۇ زىيارەت قىلالايدىغان ئورۇندا ساقلاش ئۈچۈن، يۇقىرىدىكى «چۈشۈرۈش قىسقۇچىغا ساقلاش» تاللانمىسىنى قوزغىتىڭ.';
 
   @override
   String get saveToDownloadsFolder => 'چۈشۈرۈش قىسقۇچىغا ساقلاڭ';
 
   @override
-  String get downloadsVisibleToOtherApps =>
-      'چۈشۈرۈش / Moonfin - باشقا ئەپلەرگە كۆرۈنىدۇ';
+  String get downloadsVisibleToOtherApps => 'چۈشۈرۈش / Moonfin - باشقا ئەپلەرگە كۆرۈنىدۇ';
 
   @override
   String get dangerZone => 'خەتەر رايونى';
@@ -5011,33 +4797,28 @@ class AppLocalizationsUg extends AppLocalizations {
   String get changeDownloadLocation => 'چۈشۈرۈش ئورنىنى ئۆزگەرتىش';
 
   @override
-  String get changeDownloadLocationDescription =>
-      'يېڭى چۈشۈرۈشلەر تاللانغان ھۆججەت قىسقۇچقا ساقلىنىدۇ. ھازىر بار بولغان چۈشۈرۈشلەر ھازىرقى ئورنىدا ساقلىنىدۇ ، ساقلاش تەڭشىكىدىن باشقۇرغىلى بولىدۇ.';
+  String get changeDownloadLocationDescription => 'يېڭى چۈشۈرۈشلەر تاللانغان ھۆججەت قىسقۇچقا ساقلىنىدۇ. ھازىر بار بولغان چۈشۈرۈشلەر ھازىرقى ئورنىدا ساقلىنىدۇ ، ساقلاش تەڭشىكىدىن باشقۇرغىلى بولىدۇ.';
 
   @override
   String get confirm => 'جەزملەشتۈرۈڭ';
 
   @override
-  String get cannotWriteToFolder =>
-      'تاللانغان قىسقۇچقا يازغىلى بولمايدۇ. باشقا ئورۇننى تاللاڭ ياكى ساقلاش ئىجازەتنامىسى بېرىڭ.';
+  String get cannotWriteToFolder => 'تاللانغان قىسقۇچقا يازغىلى بولمايدۇ. باشقا ئورۇننى تاللاڭ ياكى ساقلاش ئىجازەتنامىسى بېرىڭ.';
 
   @override
   String get saveToDownloadsFolderQuestion => 'چۈشۈرۈش قىسقۇچىغا ساقلامسىز؟';
 
   @override
-  String get saveToDownloadsFolderDescription =>
-      'چۈشۈرۈلگەن مېدىيا ئۈسكۈنىڭىزدىكى چۈشۈرۈش / Moonfin غا ساقلىنىدۇ. بۇ ھۆججەتلەر سىزنىڭ رەسىم ئامبىرىڭىز ياكى مۇزىكا قويغۇچ قاتارلىق باشقا ئەپلەرگە كۆرۈنىدۇ.\n\nھازىر بار بولغان چۈشۈرۈشلەر ھازىرقى ئورنىدا قالىدۇ.';
+  String get saveToDownloadsFolderDescription => 'چۈشۈرۈلگەن مېدىيا ئۈسكۈنىڭىزدىكى چۈشۈرۈش / Moonfin غا ساقلىنىدۇ. بۇ ھۆججەتلەر سىزنىڭ رەسىم ئامبىرىڭىز ياكى مۇزىكا قويغۇچ قاتارلىق باشقا ئەپلەرگە كۆرۈنىدۇ.\n\nھازىر بار بولغان چۈشۈرۈشلەر ھازىرقى ئورنىدا قالىدۇ.';
 
   @override
-  String get transcodingTimeRemainingUnavailable =>
-      'كود ئايلاندۇرۇلۇۋاتىدۇ: قالغان ۋاقىت نامەلۇم';
+  String get transcodingTimeRemainingUnavailable => 'كود ئايلاندۇرۇلۇۋاتىدۇ: قالغان ۋاقىت نامەلۇم';
 
   @override
   String get enable => 'قوزغىتىش';
 
   @override
-  String get clearAllDownloadsWarning =>
-      'بۇ چۈشۈرۈلگەن بارلىق مېدىيانى ئۆچۈرۈۋېتىدۇ ، ئەمەلدىن قالدۇرغىلى بولمايدۇ.';
+  String get clearAllDownloadsWarning => 'بۇ چۈشۈرۈلگەن بارلىق مېدىيانى ئۆچۈرۈۋېتىدۇ ، ئەمەلدىن قالدۇرغىلى بولمايدۇ.';
 
   @override
   String get clearAll => 'ھەممىنى تازىلاش';
@@ -5073,12 +4854,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get showLibrariesIndividually => 'كۈتۈپخانىلارنى ئايرىم كۆرسىتىش';
 
   @override
-  String get showLibrariesIndividuallySubtitle =>
-      'ھەر بىر كۈتۈپخانىنى كۈتۈپخانىلار تىزىملىكىنىڭ ئورنىغا يېتەكلەش بالدىقىدا ئايرىم كۇنۇپكا قىلىپ كۆرسىتىش';
+  String get showLibrariesIndividuallySubtitle => 'ھەر بىر كۈتۈپخانىنى كۈتۈپخانىلار تىزىملىكىنىڭ ئورنىغا يېتەكلەش بالدىقىدا ئايرىم كۇنۇپكا قىلىپ كۆرسىتىش';
 
   @override
-  String get navbarAlwaysExpanded =>
-      'يولباشچى بالداق خەتلىرىنى ھەمىشە كۆرسىتىش';
+  String get navbarAlwaysExpanded => 'يولباشچى بالداق خەتلىرىنى ھەمىشە كۆرسىتىش';
 
   @override
   String get showSeerrButton => 'Seerr كۇنۇپكىسىنى كۆرسىتىش';
@@ -5141,27 +4920,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get bannerLabel => 'بايراق';
 
   @override
-  String get overridePerLibrarySettings =>
-      'كۈتۈپخانىنىڭ تەڭشەكلىرىنى قاپلىۋېتىڭ';
+  String get overridePerLibrarySettings => 'كۈتۈپخانىنىڭ تەڭشەكلىرىنى قاپلىۋېتىڭ';
 
   @override
-  String get applyImageTypeToAllLibraries =>
-      'رەسىم ئامبىرىنى بارلىق كۈتۈپخانىلارغا ئىشلىتىڭ';
+  String get applyImageTypeToAllLibraries => 'رەسىم ئامبىرىنى بارلىق كۈتۈپخانىلارغا ئىشلىتىڭ';
 
   @override
   String get multiServerLibraries => 'كۆپ مۇلازىمېتىر كۈتۈپخانىلىرى';
 
   @override
-  String get showLibrariesFromAllServers =>
-      'بارلىق ئۇلانغان مۇلازىمېتىرلاردىكى كۈتۈپخانىلارنى كۆرسەت';
+  String get showLibrariesFromAllServers => 'بارلىق ئۇلانغان مۇلازىمېتىرلاردىكى كۈتۈپخانىلارنى كۆرسەت';
 
   @override
-  String get mergeLibrariesByType =>
-      'كىنو ۋە يۈرۈشلۈك كۈتۈپخانىلىرىنى بىرلەشتۈرۈش';
+  String get mergeLibrariesByType => 'كىنو ۋە يۈرۈشلۈك كۈتۈپخانىلىرىنى بىرلەشتۈرۈش';
 
   @override
-  String get mergeLibrariesByTypeDescription =>
-      'كۆپ مۇلازىمېتىرلىق كۈتۈپخانىلار قوزغىتىلغاندا، بارلىق مۇلازىمېتىرلار ئۈچۈن بىر «كىنولار» كۈتۈپخانىسى ۋە بىر «يۈرۈشلۈكلەر» كۈتۈپخانىسى كۆرسىتىلىدۇ. بىر قانچە مۇلازىمېتىردا بار مەزمۇن پەقەت بىر قېتىملا تىزىلىدۇ.';
+  String get mergeLibrariesByTypeDescription => 'كۆپ مۇلازىمېتىرلىق كۈتۈپخانىلار قوزغىتىلغاندا، بارلىق مۇلازىمېتىرلار ئۈچۈن بىر «كىنولار» كۈتۈپخانىسى ۋە بىر «يۈرۈشلۈكلەر» كۈتۈپخانىسى كۆرسىتىلىدۇ. بىر قانچە مۇلازىمېتىردا بار مەزمۇن پەقەت بىر قېتىملا تىزىلىدۇ.';
 
   @override
   String mergedServerCount(int count) {
@@ -5186,16 +4960,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get hideWatchedInRecentRows => 'كۆرۈلگەنلەرنى يوشۇرۇش';
 
   @override
-  String get hideWatchedInRecentRowsDescription =>
-      'يېقىندا قوشۇلغان ۋە تارقىتىلغان باش بەت قۇرلىرىدىن كۆرۈلگەن مەزمۇنلارنى يوشۇرىدۇ.';
+  String get hideWatchedInRecentRowsDescription => 'يېقىندا قوشۇلغان ۋە تارقىتىلغان باش بەت قۇرلىرىدىن كۆرۈلگەن مەزمۇنلارنى يوشۇرىدۇ.';
 
   @override
-  String get mergeRecentRowsByType =>
-      'يېقىنقى قۇرلارنى تۈرى بويىچە بىرلەشتۈرۈش';
+  String get mergeRecentRowsByType => 'يېقىنقى قۇرلارنى تۈرى بويىچە بىرلەشتۈرۈش';
 
   @override
-  String get mergeRecentRowsByTypeDescription =>
-      'باش بەتتىكى «يېقىندا قوشۇلغان» ۋە «يېقىندا تارقىتىلغان» قۇرلىرى ئۈچۈن ئوخشاش تۈردىكى ئايرىم كۈتۈپخانىلارنى بىرلەشتۈرىدۇ.';
+  String get mergeRecentRowsByTypeDescription => 'باش بەتتىكى «يېقىندا قوشۇلغان» ۋە «يېقىندا تارقىتىلغان» قۇرلىرى ئۈچۈن ئوخشاش تۈردىكى ئايرىم كۈتۈپخانىلارنى بىرلەشتۈرىدۇ.';
 
   @override
   String get libraryView => 'كۈتۈپخانا كۆرۈنۈشى';
@@ -5204,12 +4975,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get libraryStyle => 'سىن كۈتۈپخانىسى ئۇسلۇبى';
 
   @override
-  String get libraryStyleDescription =>
-      'كلاسسىك ئۇسلۇب سىنبەلگە كۇنۇپكىلىرى بار ئەسلى باش قۇردۇر. زامانىۋى ئۇسلۇب ئىزدەش بىلەن نامى يېزىلغان تەرتىپلەش، گۇرۇپپىلاش ۋە سۈزگۈچ كۇنۇپكىلىرىنى بىر بالداققا ئورۇنلاشتۇرىدۇ. چاپلانغان ئۇسلۇب كونتروللار بىلەن ھەرپلەرنى يان تاختىغا يۆتكەيدۇ.';
+  String get libraryStyleDescription => 'كلاسسىك ئۇسلۇب سىنبەلگە كۇنۇپكىلىرى بار ئەسلى باش قۇردۇر. زامانىۋى ئۇسلۇب ئىزدەش بىلەن نامى يېزىلغان تەرتىپلەش، گۇرۇپپىلاش ۋە سۈزگۈچ كۇنۇپكىلىرىنى بىر بالداققا ئورۇنلاشتۇرىدۇ. چاپلانغان ئۇسلۇب كونتروللار بىلەن ھەرپلەرنى يان تاختىغا يۆتكەيدۇ.';
 
   @override
-  String get libraryStyleDescriptionPhone =>
-      'كلاسسىك ئۇسلۇب سىنبەلگە كۇنۇپكىلىرى بار ئەسلى باش قۇردۇر. زامانىۋى ئۇسلۇب ئىزدەشنىڭ ئاستىغا نامى يېزىلغان تەرتىپلەش، گۇرۇپپىلاش ۋە سۈزگۈچ تاللانما كۇنۇپكىلىرىنى قوشىدۇ. چاپلانغان ئۇسلۇب كونتروللارنى ئېكراننىڭ ئاستىدىكى بالداقتا تۇتىدۇ.';
+  String get libraryStyleDescriptionPhone => 'كلاسسىك ئۇسلۇب سىنبەلگە كۇنۇپكىلىرى بار ئەسلى باش قۇردۇر. زامانىۋى ئۇسلۇب ئىزدەشنىڭ ئاستىغا نامى يېزىلغان تەرتىپلەش، گۇرۇپپىلاش ۋە سۈزگۈچ تاللانما كۇنۇپكىلىرىنى قوشىدۇ. چاپلانغان ئۇسلۇب كونتروللارنى ئېكراننىڭ ئاستىدىكى بالداقتا تۇتىدۇ.';
 
   @override
   String get libraryStyleClassic => 'كلاسسىك';
@@ -5224,8 +4993,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get bookLibraryStyle => 'كىتاب كۈتۈپخانىسى ئۇسلۇبى';
 
   @override
-  String get bookLibraryStyleDescription =>
-      'كلاسسىك — تەۋسىيە ئەسەر ئاستىدىكى ئەسلىدىكى تەكچىلەر. ئوقۇش زالى — ھازىر ئوقۇۋاتقان كىتابىڭىزنى چوڭ كارتىلاردا ئالدىدا كۆرسىتىدۇ. كىتابخانا — پۈتكۈل كۈتۈپخانىنى كاتەكچە شەكلىدە كۆزدىن كەچۈرىدۇ.';
+  String get bookLibraryStyleDescription => 'كلاسسىك — تەۋسىيە ئەسەر ئاستىدىكى ئەسلىدىكى تەكچىلەر. ئوقۇش زالى — ھازىر ئوقۇۋاتقان كىتابىڭىزنى چوڭ كارتىلاردا ئالدىدا كۆرسىتىدۇ. كىتابخانا — پۈتكۈل كۈتۈپخانىنى كاتەكچە شەكلىدە كۆزدىن كەچۈرىدۇ.';
 
   @override
   String get bookLibraryStyleClassic => 'كلاسسىك';
@@ -5240,8 +5008,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get musicLibraryStyle => 'مۇزىكا كۈتۈپخانىسى ئۇسلۇبى';
 
   @override
-  String get musicLibraryStyleDescription =>
-      'كلاسسىك — «داۋاملاشتۇرۇش» كارتىسى ئاستىدىكى ئەسلىدىكى قۇرلار. تېز زىيارەت — يېقىنقى ئالبوم ۋە قويۇش تىزىملىكلىرىڭىزنىڭ كاتەكچە كۆرۈنۈشىدىن باشلىنىدۇ. تەسىرلىك — ھازىر ئاڭلاۋاتقان ئالبومىڭىز بىلەن باشلىنىدۇ.';
+  String get musicLibraryStyleDescription => 'كلاسسىك — «داۋاملاشتۇرۇش» كارتىسى ئاستىدىكى ئەسلىدىكى قۇرلار. تېز زىيارەت — يېقىنقى ئالبوم ۋە قويۇش تىزىملىكلىرىڭىزنىڭ كاتەكچە كۆرۈنۈشىدىن باشلىنىدۇ. تەسىرلىك — ھازىر ئاڭلاۋاتقان ئالبومىڭىز بىلەن باشلىنىدۇ.';
 
   @override
   String get musicLibraryStyleClassic => 'كلاسسىك';
@@ -5307,23 +5074,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get groupItemsIntoCollections => 'تۈرلەرنى توپلاملارغا گۇرۇپپىلاش';
 
   @override
-  String get hideCollectionAssociatedItems =>
-      'ئامبارلارنى كۆرگەندە توپلامغا تەۋە تۈرلەرنى يوشۇرىدۇ';
+  String get hideCollectionAssociatedItems => 'ئامبارلارنى كۆرگەندە توپلامغا تەۋە تۈرلەرنى يوشۇرىدۇ';
 
   @override
-  String get groupItemsIntoCollectionsDialogTitle =>
-      'ئامبار گۇرۇپپىلاش ئەسكەرتىشى';
+  String get groupItemsIntoCollectionsDialogTitle => 'ئامبار گۇرۇپپىلاش ئەسكەرتىشى';
 
   @override
-  String get groupItemsIntoCollectionsDialogMessage =>
-      'بۇ تەڭشەكنى ئىشلىتىش ئۈچۈن، Jellyfin ياكى Emby مۇلازىمېتىرىڭىزدىكى ئامبارنىڭ كۆرسىتىش تەڭشەكلىرىدە «كىنولارنى توپلاملارغا گۇرۇپپىلاش» ۋە/ياكى «تىياتىرلارنى توپلاملارغا گۇرۇپپىلاش» تاللانمىلىرىنىڭ قوزغىتىلغانلىقىنى جەزملەڭ.';
+  String get groupItemsIntoCollectionsDialogMessage => 'بۇ تەڭشەكنى ئىشلىتىش ئۈچۈن، Jellyfin ياكى Emby مۇلازىمېتىرىڭىزدىكى ئامبارنىڭ كۆرسىتىش تەڭشەكلىرىدە «كىنولارنى توپلاملارغا گۇرۇپپىلاش» ۋە/ياكى «تىياتىرلارنى توپلاملارغا گۇرۇپپىلاش» تاللانمىلىرىنىڭ قوزغىتىلغانلىقىنى جەزملەڭ.';
 
   @override
   String get libraryVisibility => 'كۈتۈپخانىنىڭ كۆرۈنۈشچانلىقى';
 
   @override
-  String get libraryVisibilityDescription =>
-      'ھەر بىر كۈتۈپخانىنىڭ باش بېتىنىڭ كۆرۈنۈشىنى توغرىلاڭ. ئۆزگەرتىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.';
+  String get libraryVisibilityDescription => 'ھەر بىر كۈتۈپخانىنىڭ باش بېتىنىڭ كۆرۈنۈشىنى توغرىلاڭ. ئۆزگەرتىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.';
 
   @override
   String get showInNavigation => 'يول باشلاش';
@@ -5338,12 +5101,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get libraryOrderSubtitle => 'كۈتۈپخانىلىرىڭىزنىڭ تەرتىپىنى تاللاش';
 
   @override
-  String get libraryOrderDescription =>
-      'كۈتۈپخانىلىرىڭىز «مېنىڭ مېدىيام»، يېقىندا قوشۇلغانلار قۇرى ۋە يولباشلاش بالدىقىدا مۇشۇ تەرتىپ بويىچە كۆرۈنىدۇ. بۇ تەرتىپ مۇلازىمېتىر ھېساباتىڭىزدا ساقلىنىدۇ، شۇڭا سىز كىرگەن باشقا ئەپلەرمۇ ئۇنى ئىشلىتىدۇ.';
+  String get libraryOrderDescription => 'كۈتۈپخانىلىرىڭىز «مېنىڭ مېدىيام»، يېقىندا قوشۇلغانلار قۇرى ۋە يولباشلاش بالدىقىدا مۇشۇ تەرتىپ بويىچە كۆرۈنىدۇ. بۇ تەرتىپ مۇلازىمېتىر ھېساباتىڭىزدا ساقلىنىدۇ، شۇڭا سىز كىرگەن باشقا ئەپلەرمۇ ئۇنى ئىشلىتىدۇ.';
 
   @override
-  String get libraryOrderTvHint =>
-      'تاللانغان كۈتۈپخانىنى يۆتكەش ئۈچۈن سول ياكى ئوڭنى بېسىڭ.';
+  String get libraryOrderTvHint => 'تاللانغان كۈتۈپخانىنى يۆتكەش ئۈچۈن سول ياكى ئوڭنى بېسىڭ.';
 
   @override
   String get libraryOrderSaveFailed => 'كۈتۈپخانا تەرتىپىنى ساقلىغىلى بولمىدى';
@@ -5381,15 +5142,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get mediaBarMode => 'مېدىيا بالدىقى ئۇسلۇبى';
 
   @override
-  String get mediaBarModeDescription =>
-      'BooPlayer ، MakD نى تاللاڭ ياكى مېدىيا بالدىقىنى ئېتىۋېتىڭ';
+  String get mediaBarModeDescription => 'BooPlayer ، MakD نى تاللاڭ ياكى مېدىيا بالدىقىنى ئېتىۋېتىڭ';
 
   @override
   String get peekHomeRows => 'باش بەت قۇرلىرىنى ئازراق كۆرسىتىش';
 
   @override
-  String get peekHomeRowsDescription =>
-      'مېدىيا بالدىقىنىڭ ئاستىدا بىرىنچى قۇرنىڭ ئۈستۈنكى يېرىمىنى كۆرسىتىش';
+  String get peekHomeRowsDescription => 'مېدىيا بالدىقىنىڭ ئاستىدا بىرىنچى قۇرنىڭ ئۈستۈنكى يېرىمىنى كۆرسىتىش';
 
   @override
   String get mediaBarModeMoonfin => 'Moonfin';
@@ -5416,8 +5175,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get enableMediaBar => 'Media Bar نى قوزغىتىڭ';
 
   @override
-  String get showFeaturedContentSlideshow =>
-      'ئۆيدە ئالاھىدە مەزمۇن تام تەسۋىرىنى كۆرسىتىڭ';
+  String get showFeaturedContentSlideshow => 'ئۆيدە ئالاھىدە مەزمۇن تام تەسۋىرىنى كۆرسىتىڭ';
 
   @override
   String get contentType => 'مەزمۇن تىپى';
@@ -5432,8 +5190,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get mediaBarSortOrder => 'تەرتىپلەش ئۇسۇلى';
 
   @override
-  String get mediaBarSortOrderDescription =>
-      'مېدىيا بالدىقىدىكى تاللانغان سىلايدلارنىڭ كۆرۈنۈش تەرتىپى';
+  String get mediaBarSortOrderDescription => 'مېدىيا بالدىقىدىكى تاللانغان سىلايدلارنىڭ كۆرۈنۈش تەرتىپى';
 
   @override
   String get mediaBarSortDefault => 'مەنبە سۈكۈتتىكىسى';
@@ -5448,19 +5205,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get mediaBarSortDateAddedOldest => 'قوشۇلغان چېسلا (كونىسى ئالدىدا)';
 
   @override
-  String get mediaBarSortReleaseDateNewest =>
-      'چىققان ۋاقتى (ئەڭ يېڭىسى ئاۋۋال)';
+  String get mediaBarSortReleaseDateNewest => 'چىققان ۋاقتى (ئەڭ يېڭىسى ئاۋۋال)';
 
   @override
-  String get mediaBarSortReleaseDateOldest =>
-      'چىققان ۋاقتى (ئەڭ كونىسى ئاۋۋال)';
+  String get mediaBarSortReleaseDateOldest => 'چىققان ۋاقتى (ئەڭ كونىسى ئاۋۋال)';
 
   @override
   String get mediaBarNewReleaseBanner => 'يېڭى تارقىتىش بەننىرى';
 
   @override
-  String get mediaBarNewReleaseDaysDescription =>
-      'قىسىم تارقىتىلغاندىن كېيىن قانچە ۋاقىتقىچە يېڭى دەپ ھېسابلىنىدىغانلىقى.';
+  String get mediaBarNewReleaseDaysDescription => 'قىسىم تارقىتىلغاندىن كېيىن قانچە ۋاقىتقىچە يېڭى دەپ ھېسابلىنىدىغانلىقى.';
 
   @override
   String get mediaBarNewSeries => 'يېڭى يۈرۈشلۈك';
@@ -5484,8 +5238,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get mediaBarSourceNewReleasesAll => 'يېڭى تارقىتىلغانلار';
 
   @override
-  String get mediaBarNewReleaseBannerAllDescription =>
-      'يېڭى يۈرۈشلۈك، پەسىل، قىسىم ۋە كىنولارغا بەلگە قويىدۇ.';
+  String get mediaBarNewReleaseBannerAllDescription => 'يېڭى يۈرۈشلۈك، پەسىل، قىسىم ۋە كىنولارغا بەلگە قويىدۇ.';
 
   @override
   String get mediaBarNewReleaseKinds => 'بەلگىلەر';
@@ -5497,22 +5250,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get mediaBarNewMovieDays => 'يېڭى كىنو مۇددىتى';
 
   @override
-  String get mediaBarNewMovieDaysDescription =>
-      'كىنو تارقىتىلغاندىن كېيىن قانچىلىك ۋاقىت «يېڭى» ھېسابلىنىدىغانلىقى. كىنوخانىدا قويۇلغان كىنولار كۆپىنچە تارقىتىلىپ بىر مەزگىلدىن كېيىن مۇلازىمېتىرغا چىقىدۇ، شۇڭا بۇ مۇددەتنى قىسىملارنىڭكىدىن ئۇزۇنراق بەلگىلەڭ.';
+  String get mediaBarNewMovieDaysDescription => 'كىنو تارقىتىلغاندىن كېيىن قانچىلىك ۋاقىت «يېڭى» ھېسابلىنىدىغانلىقى. كىنوخانىدا قويۇلغان كىنولار كۆپىنچە تارقىتىلىپ بىر مەزگىلدىن كېيىن مۇلازىمېتىرغا چىقىدۇ، شۇڭا بۇ مۇددەتنى قىسىملارنىڭكىدىن ئۇزۇنراق بەلگىلەڭ.';
 
   @override
   String get mediaBarNewMovieDetail => 'تەشۋىقات جۈملىسىنى كۆرسىتىش';
 
   @override
-  String get mediaBarNewMovieDetailDescription =>
-      '«يېڭى كىنو» بەلگىسىنىڭ ئاستىدا كىنونىڭ تەشۋىقات جۈملىسىنى كۆرسىتىدۇ. ئەگەر بولمىسا، بەلگىنىڭ ئۆزىلا كۆرۈنىدۇ.';
+  String get mediaBarNewMovieDetailDescription => '«يېڭى كىنو» بەلگىسىنىڭ ئاستىدا كىنونىڭ تەشۋىقات جۈملىسىنى كۆرسىتىدۇ. ئەگەر بولمىسا، بەلگىنىڭ ئۆزىلا كۆرۈنىدۇ.';
 
   @override
   String get mediaBarFollowedFirst => 'ئەگەشكەن يۈرۈشلۈكلەر ئالدىدا';
 
   @override
-  String get mediaBarFollowedFirstDescription =>
-      'باشلىغان ياكى ياقتۇرغانلارغا قوشقان يۈرۈشلۈكلىرىڭىز ئالدىدا كۆرۈنىدۇ.';
+  String get mediaBarFollowedFirstDescription => 'باشلىغان ياكى ياقتۇرغانلارغا قوشقان يۈرۈشلۈكلىرىڭىز ئالدىدا كۆرۈنىدۇ.';
 
   @override
   String get moviesAndTvShows => 'كىنو ۋە تېلېۋىزىيە پروگراممىلىرى';
@@ -5536,8 +5286,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get autoAdvance => 'ئاپتوماتىك ئىلگىرىلەش';
 
   @override
-  String get autoAdvanceSlides =>
-      'كېيىنكى تام تەسۋىرگە ئاپتوماتىك ئىلگىرىلەيدۇ';
+  String get autoAdvanceSlides => 'كېيىنكى تام تەسۋىرگە ئاپتوماتىك ئىلگىرىلەيدۇ';
 
   @override
   String get autoAdvanceInterval => 'ئاپتوماتىك ئىلگىرىلەش ئارىلىقى';
@@ -5546,29 +5295,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get trailerPreview => 'ئالدىن كۆرسىتىلمە قويۇش';
 
   @override
-  String get autoPlayTrailers =>
-      'مېدىيا ستونىدا 3 سېكۇنتتىن كېيىن ئاپتوماتىك ئويناش';
+  String get autoPlayTrailers => 'مېدىيا ستونىدا 3 سېكۇنتتىن كېيىن ئاپتوماتىك ئويناش';
 
   @override
   String get trailerAudio => 'ئالدىن كۆرسىتىلمە ئاۋازى';
 
   @override
-  String get enableTrailerAudio =>
-      'مېدىيا بالداقتىكى ئالدىن كۆرسىتىلمىلەرنىڭ ئاۋازىنى قوزغىتىدۇ';
+  String get enableTrailerAudio => 'مېدىيا بالداقتىكى ئالدىن كۆرسىتىلمىلەرنىڭ ئاۋازىنى قوزغىتىدۇ';
 
   @override
   String get trailerVolume => 'تەشۋىقات فىلىمى ئاۋازى';
 
   @override
-  String get trailerVolumeDescription =>
-      'مېدىيا بالدىقىدىكى تەشۋىقات فىلىملىرىنىڭ ئاۋاز يۇقىرىلىقى';
+  String get trailerVolumeDescription => 'مېدىيا بالدىقىدىكى تەشۋىقات فىلىملىرىنىڭ ئاۋاز يۇقىرىلىقى';
 
   @override
   String get trailerCaptions => 'تەشۋىقات فىلىمى ئاستى خېتى';
 
   @override
-  String get trailerCaptionsDescription =>
-      'YouTube تەشۋىقات فىلىملىرىدە ئاستى خەتنى كۆرسىتىش';
+  String get trailerCaptionsDescription => 'YouTube تەشۋىقات فىلىملىرىدە ئاستى خەتنى كۆرسىتىش';
 
   @override
   String get episodePreview => 'بۆلۈمنى ئالدىن كۆرۈش';
@@ -5577,26 +5322,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get mediaPreview => 'مېدىيا ئالدىن كورۇش';
 
   @override
-  String get episodePreviewDescription =>
-      'فوكۇسلانغان ، يانتۇ ياكى ئۇزۇن بېسىلغان كارتىلاردا 30 سېكۇنتلۇق ئالدىن كۆرۈشنى ئويناڭ';
+  String get episodePreviewDescription => 'فوكۇسلانغان ، يانتۇ ياكى ئۇزۇن بېسىلغان كارتىلاردا 30 سېكۇنتلۇق ئالدىن كۆرۈشنى ئويناڭ';
 
   @override
-  String get mediaPreviewDescription =>
-      'فوكۇسلانغان ، يانتۇ ياكى ئۇزۇن بېسىلغان كارتىلاردا 30 سېكۇنتلۇق ئالدىن كۆرۈشنى ئويناڭ';
+  String get mediaPreviewDescription => 'فوكۇسلانغان ، يانتۇ ياكى ئۇزۇن بېسىلغان كارتىلاردا 30 سېكۇنتلۇق ئالدىن كۆرۈشنى ئويناڭ';
 
   @override
   String get previewAudio => 'ئالدىن كۆرۈش';
 
   @override
-  String get enablePreviewAudio =>
-      'يوللانما ۋە بۆلەكلەرنى ئالدىن كۆرۈش ئۈچۈن ئاۋاز قوزغىتىڭ';
+  String get enablePreviewAudio => 'يوللانما ۋە بۆلەكلەرنى ئالدىن كۆرۈش ئۈچۈن ئاۋاز قوزغىتىڭ';
 
   @override
   String get previewVolume => 'ئالدىن كۆرۈش ئاۋاز مىقدارى';
 
   @override
-  String get previewVolumeDescription =>
-      'كارتىلاردىكى مېدىيا ئالدىن كۆرۈش ئاۋازىنىڭ يۇقىرى-تۆۋەنلىكى';
+  String get previewVolumeDescription => 'كارتىلاردىكى مېدىيا ئالدىن كۆرۈش ئاۋازىنىڭ يۇقىرى-تۆۋەنلىكى';
 
   @override
   String get latestMedia => 'ئەڭ يېڭى مېدىيا';
@@ -5605,12 +5346,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get recentlyReleased => 'يېقىندا ئېلان قىلىندى';
 
   @override
-  String get recentlyReleasedSeriesType =>
-      'يېقىندا چىققان يۈرۈشلۈكلەرنى تەرتىپلەش ئۆلچىمى';
+  String get recentlyReleasedSeriesType => 'يېقىندا چىققان يۈرۈشلۈكلەرنى تەرتىپلەش ئۆلچىمى';
 
   @override
-  String get recentlyReleasedSeriesTypeDescription =>
-      'باش بەتتىكى يېقىندا تارقىتىلغان يۈرۈشلۈكلەر قۇرلىرىنى يۈرۈشلۈك، ئەڭ يېڭى پەسىل ياكى ئەڭ يېڭى قىسىمنىڭ تارقىتىلىش چېسلاسى بويىچە تەرتىپلەش';
+  String get recentlyReleasedSeriesTypeDescription => 'باش بەتتىكى يېقىندا تارقىتىلغان يۈرۈشلۈكلەر قۇرلىرىنى يۈرۈشلۈك، ئەڭ يېڭى پەسىل ياكى ئەڭ يېڭى قىسىمنىڭ تارقىتىلىش چېسلاسى بويىچە تەرتىپلەش';
 
   @override
   String get myMedia => 'مېنىڭ مېدىيا';
@@ -5646,12 +5385,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get homeRowPosterSize => 'باش بەت قۇرى پوستېر چوڭلۇقى';
 
   @override
-  String get configureImageTypeForEachRow =>
-      'ھەر بىر قوزغىتىلغان ئائىلە قۇرنىڭ رەسىم تىپىنى سەپلەڭ';
+  String get configureImageTypeForEachRow => 'ھەر بىر قوزغىتىلغان ئائىلە قۇرنىڭ رەسىم تىپىنى سەپلەڭ';
 
   @override
-  String get mergeContinueWatchingAndNextUp =>
-      'بىرلەشتۈرۈش داۋاملىق كۆزىتىش ۋە كېيىنكى باسقۇچ';
+  String get mergeContinueWatchingAndNextUp => 'بىرلەشتۈرۈش داۋاملىق كۆزىتىش ۋە كېيىنكى باسقۇچ';
 
   @override
   String get combineBothRows => 'ھەر ئىككى قۇرنى بىر ئۆي بۆلىكىگە بىرلەشتۈرۈڭ';
@@ -5660,8 +5397,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get continueWatchingDefaultAction => 'سۈكۈتتىكى مەشغۇلات';
 
   @override
-  String get continueWatchingDefaultActionDescription =>
-      '«داۋاملىق كۆرۈش» ياكى «كېيىنكىسى» تۈرىنى تاللىغاندا قىلىنىدىغان ھەرىكەت';
+  String get continueWatchingDefaultActionDescription => '«داۋاملىق كۆرۈش» ياكى «كېيىنكىسى» تۈرىنى تاللىغاندا قىلىنىدىغان ھەرىكەت';
 
   @override
   String get goToDetailsScreen => 'تەپسىلاتلارغا ئۆتۈش';
@@ -5673,8 +5409,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get nextUpMaxDays => '«كېيىنكىسى» قۇرىدىكى ئەڭ كۆپ كۈن';
 
   @override
-  String get nextUpMaxDaysDescription =>
-      'ئاخىرقى قېتىم كۆرگەندىن كېيىن، يۈرۈشلۈكنىڭ «كېيىنكىسى»دە قانچىلىك تۇرىدىغانلىقى';
+  String get nextUpMaxDaysDescription => 'ئاخىرقى قېتىم كۆرگەندىن كېيىن، يۈرۈشلۈكنىڭ «كېيىنكىسى»دە قانچىلىك تۇرىدىغانلىقى';
 
   @override
   String daysValue(int days) {
@@ -5685,15 +5420,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get fullScreenRows => 'كېڭەيتىلگەن باش بەت قۇرلىرى';
 
   @override
-  String get fullScreenRowsDescription =>
-      'ھەر ئېكرانغا باش بەت قۇرىنى 1 قۇر بىلەن چەكلەيدۇ';
+  String get fullScreenRowsDescription => 'ھەر ئېكرانغا باش بەت قۇرىنى 1 قۇر بىلەن چەكلەيدۇ';
 
   @override
   String get homeRowsPadding => 'قۇر ئارىلىقى';
 
   @override
-  String get homeRowsPaddingDescription =>
-      'باش بەت قۇرلىرى ئارىسىدىكى بوشلۇقنى خاسلاشتۇرۇش';
+  String get homeRowsPaddingDescription => 'باش بەت قۇرلىرى ئارىسىدىكى بوشلۇقنى خاسلاشتۇرۇش';
 
   @override
   String get homeRowsPaddingClassic => 'كلاسسىك قۇر ئارىلىقى';
@@ -5726,30 +5459,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get alwaysAuthenticate => 'ھەمىشە دەلىللەش';
 
   @override
-  String get requirePasswordWithToken =>
-      'ساقلانغان بەلگە بىلەنمۇ پارول تەلەپ قىلىڭ';
+  String get requirePasswordWithToken => 'ساقلانغان بەلگە بىلەنمۇ پارول تەلەپ قىلىڭ';
 
   @override
   String get confirmExit => 'چېكىنىشنى جەزملەشتۈرۈڭ';
 
   @override
-  String get showConfirmationBeforeExiting =>
-      'چىقىشتىن بۇرۇن جەزملەشتۈرۈشنى كۆرسىتىڭ';
+  String get showConfirmationBeforeExiting => 'چىقىشتىن بۇرۇن جەزملەشتۈرۈشنى كۆرسىتىڭ';
 
   @override
   String get blockContentWithRatings => 'تۆۋەندىكى باھا بىلەن مەزمۇننى چەكلەڭ:';
 
   @override
-  String get noContentRatingsFound =>
-      'بۇ مۇلازىمېتىردا ھېچقانداق مەزمۇن دەرىجىسى تېپىلمىدى.';
+  String get noContentRatingsFound => 'بۇ مۇلازىمېتىردا ھېچقانداق مەزمۇن دەرىجىسى تېپىلمىدى.';
 
   @override
-  String get couldNotLoadServerRatings =>
-      'مۇلازىمېتىر دەرىجىسىنى يۈكلىيەلمىدى. پەقەت ساقلانغان باھانىلا كۆرسىتىش.';
+  String get couldNotLoadServerRatings => 'مۇلازىمېتىر دەرىجىسىنى يۈكلىيەلمىدى. پەقەت ساقلانغان باھانىلا كۆرسىتىش.';
 
   @override
-  String get couldNotRefreshRatings =>
-      'مۇلازىمېتىرنىڭ باھاسىنى يېڭىلىيالمىدى. ساقلانغان باھانى كۆرسىتىش.';
+  String get couldNotRefreshRatings => 'مۇلازىمېتىرنىڭ باھاسىنى يېڭىلىيالمىدى. ساقلانغان باھانى كۆرسىتىش.';
 
   @override
   String get enablePinCode => 'PIN كودىنى قوزغىتىڭ';
@@ -5758,8 +5486,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get pinSynced => 'PIN ماسقەدەملەندى';
 
   @override
-  String get pinResetFailed =>
-      'مۇلازىمېتىردىكى PIN نى تازىلىغىلى بولمىدى. ئەگەر ئۇ يەنىلا تەڭشەلگەن بولسا، مۇلازىمېتىر باشقۇرغۇچىسىدىن ئۇنى ئۆچۈرۈپ بېرىشىنى سوراڭ.';
+  String get pinResetFailed => 'مۇلازىمېتىردىكى PIN نى تازىلىغىلى بولمىدى. ئەگەر ئۇ يەنىلا تەڭشەلگەن بولسا، مۇلازىمېتىر باشقۇرغۇچىسىدىن ئۇنى ئۆچۈرۈپ بېرىشىنى سوراڭ.';
 
   @override
   String get requirePinToAccess => 'ھېساباتىڭىزغا كىرىش ئۈچۈن PIN تەلەپ قىلىڭ';
@@ -5812,19 +5539,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get screensaverDuringAudio => 'مۇزىكا ۋە ئاۋازلىق كىتابتا كۆرسىتىش';
 
   @override
-  String get screensaverDuringAudioDescription =>
-      'ئاۋاز قويۇلۇۋاتقاندا مۇقاۋا سۈرىتى ئېكراندا نەچچە سائەت تۇرۇپ قالماسلىقى ئۈچۈن ئېكران قوغدىغۇچنىڭ قوزغىلىشىغا يول قويۇش.';
+  String get screensaverDuringAudioDescription => 'ئاۋاز قويۇلۇۋاتقاندا مۇقاۋا سۈرىتى ئېكراندا نەچچە سائەت تۇرۇپ قالماسلىقى ئۈچۈن ئېكران قوغدىغۇچنىڭ قوزغىلىشىغا يول قويۇش.';
 
   @override
   String get sleepAfterIdle => 'تېلېۋىزورنى ئۇخلىتىش ۋاقتى';
 
   @override
-  String get sleepAfterIdleDescriptionAndroid =>
-      'كۇنۇپكا باسماي مۇشۇنچىلىك ۋاقىت ئۆتسە، تېلېۋىزورىڭىزنىڭ ئۆز ئېكران قوغدىغۇچى بىلەن ئۇخلاش ۋاقىت بەلگىلىگۈچى ئىشلىشى ئۈچۈن Moonfin نى تاقايدۇ. ۋاقىتلىق توختىتىلغان مەزمۇن داۋاملاشتۇرۇش نۇقتىسى ساقلىنىشى ئۈچۈن ئالدى بىلەن توختىتىلىدۇ.';
+  String get sleepAfterIdleDescriptionAndroid => 'كۇنۇپكا باسماي مۇشۇنچىلىك ۋاقىت ئۆتسە، تېلېۋىزورىڭىزنىڭ ئۆز ئېكران قوغدىغۇچى بىلەن ئۇخلاش ۋاقىت بەلگىلىگۈچى ئىشلىشى ئۈچۈن Moonfin نى تاقايدۇ. ۋاقىتلىق توختىتىلغان مەزمۇن داۋاملاشتۇرۇش نۇقتىسى ساقلىنىشى ئۈچۈن ئالدى بىلەن توختىتىلىدۇ.';
 
   @override
-  String get sleepAfterIdleDescriptionAppleTv =>
-      'مۇشۇنچىلىك ۋاقىت ھېچقانداق كۇنۇپكا بېسىلمىسا، ئېكران Apple TV نىڭ ئۆز ئېكران قوغدىغۇچىسى ۋە ئۇخلاش تەڭشىكىگە قايتۇرۇلىدۇ. Moonfin ئوچۇق تۇرىدۇ، شۇڭا توختىغان يېرىڭىزدىن داۋاملاشتۇرالايسىز.';
+  String get sleepAfterIdleDescriptionAppleTv => 'مۇشۇنچىلىك ۋاقىت ھېچقانداق كۇنۇپكا بېسىلمىسا، ئېكران Apple TV نىڭ ئۆز ئېكران قوغدىغۇچىسى ۋە ئۇخلاش تەڭشىكىگە قايتۇرۇلىدۇ. Moonfin ئوچۇق تۇرىدۇ، شۇڭا توختىغان يېرىڭىزدىن داۋاملاشتۇرالايسىز.';
 
   @override
   String get maxAgeRating => 'ئەڭ يۇقىرى ياش چەكلىمىسى';
@@ -5844,8 +5568,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get onlyShowRatedContent => 'پەقەت باھالانغان مەزمۇننىلا كۆرسىتىدۇ';
 
   @override
-  String get displayClockDuringScreensaver =>
-      'ئېكران ئېكرانىدا سائەتنى كۆرسىتىش';
+  String get displayClockDuringScreensaver => 'ئېكران ئېكرانىدا سائەتنى كۆرسىتىش';
 
   @override
   String get clockModeStatic => 'مۇقىم';
@@ -5954,11 +5677,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String watchingNowLiveSummaryToday(
-    String users,
-    String movies,
-    String shows,
-  ) {
+  String watchingNowLiveSummaryToday(String users, String movies, String shows) {
     return '$users كىشى بۈگۈن كۆردى · $movies كىنو · $shows يۈرۈشلۈك';
   }
 
@@ -5969,15 +5688,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get ratingLabels => 'باھا بەلگىسى';
 
   @override
-  String get showLabelsNextToIcons =>
-      'باھالاش سىنبەلگىسىنىڭ يېنىدىكى بەلگىلەرنى كۆرسەت';
+  String get showLabelsNextToIcons => 'باھالاش سىنبەلگىسىنىڭ يېنىدىكى بەلگىلەرنى كۆرسەت';
 
   @override
   String get ratingBadges => 'باھا بەلگىسى';
 
   @override
-  String get showDecorativeBadges =>
-      'باھانىڭ ئارقىسىدىكى بېزەك بەلگىسىنى كۆرسىتىڭ';
+  String get showDecorativeBadges => 'باھانىڭ ئارقىسىدىكى بېزەك بەلگىسىنى كۆرسىتىڭ';
 
   @override
   String get episodeRatings => 'بۆلۈم باھالىرى';
@@ -5989,8 +5706,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get ratingSources => 'باھا مەنبەسى';
 
   @override
-  String get ratingSourcesDescription =>
-      'پۈتۈن دېتالدا كۆرسىتىلگەن باھالاش مەنبەلىرىنى قوزغىتىڭ ۋە رەتلەڭ';
+  String get ratingSourcesDescription => 'پۈتۈن دېتالدا كۆرسىتىلگەن باھالاش مەنبەلىرىنى قوزغىتىڭ ۋە رەتلەڭ';
 
   @override
   String get pluginDetected => 'قىستۇرما بايقالدى';
@@ -5999,8 +5715,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get pluginNotDetected => 'قىستۇرما بايقالمىدى';
 
   @override
-  String get pluginNotDetectedDescription =>
-      'مۇلازىمېتىر قىستۇرمىسى ھازىرچە بايقالمىدى. يەرلىك تەڭشەكلەر يەنىلا ساقلانغان قىممەتلىرىنى ياكى كۆڭۈلدىكى كۆڭۈلدىكى قىممەتنى ئىشلىتىدۇ.';
+  String get pluginNotDetectedDescription => 'مۇلازىمېتىر قىستۇرمىسى ھازىرچە بايقالمىدى. يەرلىك تەڭشەكلەر يەنىلا ساقلانغان قىممەتلىرىنى ياكى كۆڭۈلدىكى كۆڭۈلدىكى قىممەتنى ئىشلىتىدۇ.';
 
   @override
   String get moonbaseAddress => 'Moonbase ئادرېسى';
@@ -6020,8 +5735,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get pluginSyncOff => 'ماسقەدەملەش تاقاق';
 
   @override
-  String get syncProfileDescription =>
-      'باشقىسىنى تاللىغۇچە، بۇ ئۈسكۈنە سىز تاللىغان پروفىل بىلەن ماسقەدەملىنىدۇ.';
+  String get syncProfileDescription => 'باشقىسىنى تاللىغۇچە، بۇ ئۈسكۈنە سىز تاللىغان پروفىل بىلەن ماسقەدەملىنىدۇ.';
 
   @override
   String get profileAppliesEverywhere => 'ھەممە جايدا قوللىنىلىدۇ';
@@ -6101,12 +5815,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get enableSeerr => 'Seerr نى قوزغىتىڭ';
 
   @override
-  String get showSeerrInNavigation =>
-      'يول باشلاشتا Seerr نى كۆرسەت (مۇلازىمېتىر قىستۇرمىسىنى تەلەپ قىلىدۇ)';
+  String get showSeerrInNavigation => 'يول باشلاشتا Seerr نى كۆرسەت (مۇلازىمېتىر قىستۇرمىسىنى تەلەپ قىلىدۇ)';
 
   @override
-  String get seerrUnavailable =>
-      'مۇلازىمېتىر قىستۇرمىسى Seerr قوللاش ئىقتىدارى چەكلەنگەنلىكى ئۈچۈن ئىشلەتكىلى بولمايدۇ.';
+  String get seerrUnavailable => 'مۇلازىمېتىر قىستۇرمىسى Seerr قوللاش ئىقتىدارى چەكلەنگەنلىكى ئۈچۈن ئىشلەتكىلى بولمايدۇ.';
 
   @override
   String get nsfwFilter => 'NSFW سۈزگۈچ';
@@ -6115,27 +5827,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get hideAdultContent => 'نەتىجىدە چوڭلارنىڭ مەزمۇنىنى يوشۇرۇش';
 
   @override
-  String get showMissingCollectionItems =>
-      'توپلامدىكى كەم مەزمۇنلارنى كۆرسىتىش';
+  String get showMissingCollectionItems => 'توپلامدىكى كەم مەزمۇنلارنى كۆرسىتىش';
 
   @override
-  String get showMissingCollectionItemsDesc =>
-      'توپلام بەتلىرىدە كەم تۈرلەرنى ئۆز ئىچىگە ئېلىش';
+  String get showMissingCollectionItemsDesc => 'توپلام بەتلىرىدە كەم تۈرلەرنى ئۆز ئىچىگە ئېلىش';
 
   @override
-  String get showSeerrAvailabilityBadges =>
-      'Seerr مەۋجۇتلۇق بەلگىلىرىنى كۆرسىتىش';
+  String get showSeerrAvailabilityBadges => 'Seerr مەۋجۇتلۇق بەلگىلىرىنى كۆرسىتىش';
 
   @override
-  String get showSeerrAvailabilityBadgesDescription =>
-      'پۈتۈن ئەپتىكى پوستېر ۋە پەسىللەردە Seerr ھالىتىنى كۆرسىتىش';
+  String get showSeerrAvailabilityBadgesDescription => 'پۈتۈن ئەپتىكى پوستېر ۋە پەسىللەردە Seerr ھالىتىنى كۆرسىتىش';
 
   @override
   String get seerrBadgeStyle => 'بەلگە ئۇسلۇبى';
 
   @override
-  String get seerrBadgeStyleDescription =>
-      'بەلگە Seerr نىڭ نۇقتىسىنى بۇلۇڭغا قويىدۇ. بەننەر ھالەتنى پوستېرنىڭ ئۈستىگە توغرىسىغا كۆرسىتىدۇ.';
+  String get seerrBadgeStyleDescription => 'بەلگە Seerr نىڭ نۇقتىسىنى بۇلۇڭغا قويىدۇ. بەننەر ھالەتنى پوستېرنىڭ ئۈستىگە توغرىسىغا كۆرسىتىدۇ.';
 
   @override
   String get seerrBadgeStyleBadge => 'بەلگە';
@@ -6147,41 +5854,37 @@ class AppLocalizationsUg extends AppLocalizations {
   String get seerrNotifyNewRequestsTitle => 'يېڭى ئىلتىماس ئۇقتۇرۇشلىرى';
 
   @override
-  String get seerrNotifyNewRequestsSubtitle =>
-      'بىرسى ئىلتىماس يوللىغاندا ماڭا ئۇقتۇرسۇن';
+  String get seerrNotifyNewRequestsSubtitle => 'بىرسى ئىلتىماس يوللىغاندا ماڭا ئۇقتۇرسۇن';
 
   @override
   String get seerrNotifyLibraryAddedTitle => 'ئىلتىماس يېڭىلانمىلىرى';
 
   @override
-  String get seerrNotifyLibraryAddedSubtitle =>
-      'تەستىقلانغان، رەت قىلىنغان ۋە ئامبىرىڭىزغا قوشۇلغانلار';
+  String get seerrNotifyLibraryAddedSubtitle => 'تەستىقلانغان، رەت قىلىنغان ۋە ئامبىرىڭىزغا قوشۇلغانلار';
 
   @override
   String get seerrNotifyIssuesTitle => 'مەسىلە يېڭىلانمىلىرى';
 
   @override
-  String get seerrNotifyIssuesSubtitle =>
-      'يېڭى مەسىلىلەر، جاۋابلار ۋە ھەل قىلىنىشلار';
+  String get seerrNotifyIssuesSubtitle => 'يېڭى مەسىلىلەر، جاۋابلار ۋە ھەل قىلىنىشلار';
 
   @override
   String get seerrNotifyNewMediaTitle => 'يېڭى مېدىيا قوشۇلدى';
 
   @override
-  String get seerrNotifyNewMediaSubtitle =>
-      'مۇلازىمېتىر كۈتۈپخانىسىغا قوشۇلغان بارلىق يېڭى مەزمۇنلار';
+  String get seerrNotifyNewMediaSubtitle => 'مۇلازىمېتىر كۈتۈپخانىسىغا قوشۇلغان بارلىق يېڭى مەزمۇنلار';
 
   @override
   String get seerrTestNotification => 'سىناق ئۇقتۇرۇشى ئەۋەتىش';
 
   @override
-  String get seerrTestNotificationDesc =>
-      'ئەپ ئىچىدىكى ۋە ئارقا سۇپىدىكى ئىتتىرمە ئۇقتۇرۇش يەتكۈزۈشنى دەلىللەش';
+  String get seerrTestNotificationDesc => 'ئەپ ئىچىدىكى ۋە ئارقا سۇپىدىكى ئىتتىرمە ئۇقتۇرۇش يەتكۈزۈشنى دەلىللەش';
 
   @override
   String seerrTestNotificationSentBody(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6195,12 +5898,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get seerrTestNotificationPushDisabled =>
-      'ئەپ ئىچىدىكى ئۇقتۇرۇش ئەۋەتىلدى. مۇلازىمېتىر ئىتتىرىش ئۇقتۇرۇشى قوزغىتىلمىغان.';
+  String get seerrTestNotificationPushDisabled => 'ئەپ ئىچىدىكى ئۇقتۇرۇش ئەۋەتىلدى. مۇلازىمېتىر ئىتتىرىش ئۇقتۇرۇشى قوزغىتىلمىغان.';
 
   @override
-  String get seerrTestNotificationFailed =>
-      'سىناق ئۇقتۇرۇشىنى ئەۋەتىش مەغلۇب بولدى';
+  String get seerrTestNotificationFailed => 'سىناق ئۇقتۇرۇشىنى ئەۋەتىش مەغلۇب بولدى';
 
   @override
   String get seerrPushServerStatus => 'مۇلازىمېتىر ئىتتىرمە ئۇقتۇرۇشى';
@@ -6218,12 +5919,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get notificationsTitle => 'ئۇقتۇرۇشلار';
 
   @override
-  String get notificationsSettingsSubtitle =>
-      'مۇلازىمېتىرىڭىزنىڭ ئاگاھلاندۇرۇشلىرى، جىمجىت سائەتلەر ۋە تارىخ';
+  String get notificationsSettingsSubtitle => 'مۇلازىمېتىرىڭىزنىڭ ئاگاھلاندۇرۇشلىرى، جىمجىت سائەتلەر ۋە تارىخ';
 
   @override
-  String get notificationsSeerrLink =>
-      'قايسى تەلەپ، مەسىلە ۋە كۈتۈپخانا ئاگاھلاندۇرۇشلىرىنى ئالىدىغانلىقىڭىزنى تاللاڭ';
+  String get notificationsSeerrLink => 'قايسى تەلەپ، مەسىلە ۋە كۈتۈپخانا ئاگاھلاندۇرۇشلىرىنى ئالىدىغانلىقىڭىزنى تاللاڭ';
 
   @override
   String get notificationsLibrarySection => 'مېدىيا ئامبىرى';
@@ -6232,22 +5931,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get notificationsNewEpisodes => 'يېڭى قىسىملار';
 
   @override
-  String get notificationsNewEpisodesDescription =>
-      'كىنولار ھەمىشە ئۇقتۇرۇش ئەۋەتىدۇ. سىز كۆرىدىغان يۈرۈشلۈكلەر ياقتۇرغان ياكى باشلىغان يۈرۈشلۈكلەرنى كۆرسىتىدۇ.';
+  String get notificationsNewEpisodesDescription => 'كىنولار ھەمىشە ئۇقتۇرۇش ئەۋەتىدۇ. سىز كۆرىدىغان يۈرۈشلۈكلەر ياقتۇرغان ياكى باشلىغان يۈرۈشلۈكلەرنى كۆرسىتىدۇ.';
 
   @override
   String get notificationsNewEpisodesAll => 'بارلىق يۈرۈشلۈكلەر';
 
   @override
-  String get notificationsNewEpisodesWatching =>
-      'پەقەت مەن كۆرىدىغان يۈرۈشلۈكلەر';
+  String get notificationsNewEpisodesWatching => 'پەقەت مەن كۆرىدىغان يۈرۈشلۈكلەر';
 
   @override
   String get notificationsRecordings => 'خاتىرىلەنگەن پروگراممىلار';
 
   @override
-  String get notificationsRecordingsSubtitle =>
-      'پىلانلىغان خاتىرىلىشىڭىز تاماملانغاندا ياكى مەغلۇب بولغاندا';
+  String get notificationsRecordingsSubtitle => 'پىلانلىغان خاتىرىلىشىڭىز تاماملانغاندا ياكى مەغلۇب بولغاندا';
 
   @override
   String get notificationsOtherSection => 'باشقىلىرى';
@@ -6256,8 +5952,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get quietHours => 'جىمجىت سائەتلەر';
 
   @override
-  String get quietHoursSubtitle =>
-      'تېلېفون ئۇقتۇرۇشلىرىنى تۇتۇپ تۇرۇپ، بۇ ۋاقىت ئاخىرلاشقاندا بىر خۇلاسە ئەۋەتىدۇ';
+  String get quietHoursSubtitle => 'تېلېفون ئۇقتۇرۇشلىرىنى تۇتۇپ تۇرۇپ، بۇ ۋاقىت ئاخىرلاشقاندا بىر خۇلاسە ئەۋەتىدۇ';
 
   @override
   String get quietHoursStart => 'باشلىنىش';
@@ -6272,6 +5967,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String notificationHistoryUnread(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6292,6 +5988,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String testNotificationSent(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6308,6 +6005,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String testNotificationRemoved(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6324,6 +6022,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String testNotificationUnreachable(num count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
       locale: localeName,
+      
     );
     final String countString = countNumberFormat.format(count);
 
@@ -6337,8 +6036,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get testNotificationNoDevices =>
-      'ئەپ ئىچىدىكى ئۇقتۇرۇش ئەۋەتىلدى. ئىتتىرىش ئۇقتۇرۇشى ئۈچۈن تىزىملانغان ئۈسكۈنە يوق.';
+  String get testNotificationNoDevices => 'ئەپ ئىچىدىكى ئۇقتۇرۇش ئەۋەتىلدى. ئىتتىرىش ئۇقتۇرۇشى ئۈچۈن تىزىملانغان ئۈسكۈنە يوق.';
 
   @override
   String get notificationChannelGeneral => 'ئادەتتىكى';
@@ -6376,12 +6074,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get discoverRows => 'Seerr بايقاش بېتى';
 
   @override
-  String get discoverRowsDescriptionPlugin =>
-      'Seerr باش بېتىدە كۆرسىتىلىدىغان قۇرلارنى قوزغىتىڭ. تەرتىپىنى سۆرەپ ئۆزگەرتىڭ. ئىختىيارى تەرتىپ Moonbase بىلەن ماسقەدەملىنىدۇ.';
+  String get discoverRowsDescriptionPlugin => 'Seerr باش بېتىدە كۆرسىتىلىدىغان قۇرلارنى قوزغىتىڭ. تەرتىپىنى سۆرەپ ئۆزگەرتىڭ. ئىختىيارى تەرتىپ Moonbase بىلەن ماسقەدەملىنىدۇ.';
 
   @override
-  String get discoverRowsDescription =>
-      'Seerr باش بېتىدە كۆرسىتىلىدىغان قۇرلارنى قوزغىتىڭ. تەرتىپىنى سۆرەپ ئۆزگەرتىڭ. ئىختىيارى تەرتىپ Moonbase بىلەن ماسقەدەملىنىدۇ.';
+  String get discoverRowsDescription => 'Seerr باش بېتىدە كۆرسىتىلىدىغان قۇرلارنى قوزغىتىڭ. تەرتىپىنى سۆرەپ ئۆزگەرتىڭ. ئىختىيارى تەرتىپ Moonbase بىلەن ماسقەدەملىنىدۇ.';
 
   @override
   String get enabled => 'قوزغىتىلغان';
@@ -6410,8 +6106,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get checkForUpdatesNow => 'يېڭىلانمىلارنى تەكشۈرۈڭ';
 
   @override
-  String get checksLatestDesktopRelease =>
-      'بۇ سۇپىنىڭ ئەڭ يېڭى ئۈستەل يۈزى ئېلان قىلىنىشىنى تەكشۈرىدۇ';
+  String get checksLatestDesktopRelease => 'بۇ سۇپىنىڭ ئەڭ يېڭى ئۈستەل يۈزى ئېلان قىلىنىشىنى تەكشۈرىدۇ';
 
   @override
   String get youAreUpToDate => 'سىز ئەڭ يېڭى.';
@@ -6420,23 +6115,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get couldNotCheckForUpdates => 'ھازىر يېڭىلانمىلارنى تەكشۈرەلمىدىم.';
 
   @override
-  String get noCompatibleUpdate =>
-      'بۇ سۇپىغا ماس كېلىدىغان يېڭىلاش بولىقى تېپىلمىدى.';
+  String get noCompatibleUpdate => 'بۇ سۇپىغا ماس كېلىدىغان يېڭىلاش بولىقى تېپىلمىدى.';
 
   @override
-  String get updateChecksNotSupported =>
-      'يېڭىلاش تەكشۈرۈشى بۇ سۇپىدا قوللىمايدۇ.';
+  String get updateChecksNotSupported => 'يېڭىلاش تەكشۈرۈشى بۇ سۇپىدا قوللىمايدۇ.';
 
   @override
   String get updateNotificationsDisabled => 'يېڭىلاش ئۇقتۇرۇشى چەكلەنگەن.';
 
   @override
-  String get pleaseWaitBeforeChecking =>
-      'قايتا تەكشۈرۈشتىن بۇرۇن ساقلاپ تۇرۇڭ.';
+  String get pleaseWaitBeforeChecking => 'قايتا تەكشۈرۈشتىن بۇرۇن ساقلاپ تۇرۇڭ.';
 
   @override
-  String get latestUpdateAlreadyShown =>
-      'ئەڭ يېڭى يېڭىلاش ئاللىبۇرۇن كۆرسىتىلدى.';
+  String get latestUpdateAlreadyShown => 'ئەڭ يېڭى يېڭىلاش ئاللىبۇرۇن كۆرسىتىلدى.';
 
   @override
   String get updateAvailable => 'يېڭىلاشنى ئىشلەتكىلى بولىدۇ.';
@@ -6450,8 +6141,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get updateNotifications => 'ئۇقتۇرۇشلارنى يېڭىلاش';
 
   @override
-  String get showWhenUpdatesAvailable =>
-      'يېڭىلانمىلارنىڭ قاچان بولىدىغانلىقىنى كۆرسىتىڭ';
+  String get showWhenUpdatesAvailable => 'يېڭىلانمىلارنىڭ قاچان بولىدىغانلىقىنى كۆرسىتىڭ';
 
   @override
   String updateAvailableTitle(String version) {
@@ -6465,8 +6155,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get downloadingUpdate => 'يېڭىلاشنى چۈشۈرۈش ...';
 
   @override
-  String get updateDownloadFailed =>
-      'چۈشۈرۈش چۈشۈرۈش مەغلۇب بولدى. قايتا سىناڭ.';
+  String get updateDownloadFailed => 'چۈشۈرۈش چۈشۈرۈش مەغلۇب بولدى. قايتا سىناڭ.';
 
   @override
   String get openReleasesPage => 'ئېلان قىلىش بېتى';
@@ -6475,16 +6164,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get navigation => 'يول باشلاش';
 
   @override
-  String get watchedIndicatorsBackdrops =>
-      'كۆزىتىلگەن كۆرسەتكۈچ ، ئارقا كۆرۈنۈش';
+  String get watchedIndicatorsBackdrops => 'كۆزىتىلگەن كۆرسەتكۈچ ، ئارقا كۆرۈنۈش';
 
   @override
-  String get focusColorWatchedIndicatorsBackdrops =>
-      'فوكۇس رەڭ ، كۆزىتىلگەن كۆرسەتكۈچ ، ئارقا كۆرۈنۈش';
+  String get focusColorWatchedIndicatorsBackdrops => 'فوكۇس رەڭ ، كۆزىتىلگەن كۆرسەتكۈچ ، ئارقا كۆرۈنۈش';
 
   @override
-  String get navbarStyleToolbarAppearance =>
-      'يولباشچى ئۇسلۇبى ، قورالبالدىقى كۇنۇپكىسى ، كۆرۈنۈشى';
+  String get navbarStyleToolbarAppearance => 'يولباشچى ئۇسلۇبى ، قورالبالدىقى كۇنۇپكىسى ، كۆرۈنۈشى';
 
   @override
   String get featuredContentAppearance => 'ئالاھىدە مەزمۇن ، كۆرۈنۈش';
@@ -6599,8 +6285,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get seerrGetDifferentReleaseFailed =>
-      'چۈشۈرۈشنى چىقىرىۋەتكىلى بولمىدى';
+  String get seerrGetDifferentReleaseFailed => 'چۈشۈرۈشنى چىقىرىۋەتكىلى بولمىدى';
 
   @override
   String itemsCount(int count) {
@@ -6685,8 +6370,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestRefused =>
-      'تەلەپ ئۆچۈرۈلمىدى. قايتا سىنالدى ياكى بىر قىسمى يېتىپ كەلدى.';
+  String get removeFailedRequestRefused => 'تەلەپ ئۆچۈرۈلمىدى. قايتا سىنالدى ياكى بىر قىسمى يېتىپ كەلدى.';
 
   @override
   String removeOthersFailedRequestForTitle(String title, String name) {
@@ -6694,8 +6378,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get removeFailedRequestError =>
-      'تەلەپنى ئۆچۈرگىلى بولمىدى. قايتا سىناڭ.';
+  String get removeFailedRequestError => 'تەلەپنى ئۆچۈرگىلى بولمىدى. قايتا سىناڭ.';
 
   @override
   String get itemNotFoundInLibrary => 'BooPlayer كۈتۈپخانىسىدا تېپىلمىغان تۈر';
@@ -6735,20 +6418,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get allSeasons => 'بارلىق پەسىللەر';
 
   @override
-  String get seerrSeriesContinuing =>
-      'يۈرۈشلۈك داۋاملىشىۋاتىدۇ · كەلگۈسى پەسىللەرنى تەلەپ قىلغىلى بولىدۇ';
+  String get seerrSeriesContinuing => 'يۈرۈشلۈك داۋاملىشىۋاتىدۇ · كەلگۈسى پەسىللەرنى تەلەپ قىلغىلى بولىدۇ';
 
   @override
-  String get seerrSeriesMatchDescription =>
-      'بۇ يۈرۈشلۈكنى ئاپتوماتىك ماسلاشتۇرغىلى بولمىدى. تۆۋەندىن توغرىسىنى تاللاڭ.';
+  String get seerrSeriesMatchDescription => 'بۇ يۈرۈشلۈكنى ئاپتوماتىك ماسلاشتۇرغىلى بولمىدى. تۆۋەندىن توغرىسىنى تاللاڭ.';
 
   @override
-  String get seerrSeriesNoMatch =>
-      'بۇ يۈرۈشلۈككە ماس كېلىدىغان نەتىجە تېپىلمىدى، شۇڭا ئۇنى تەلەپ قىلغىلى بولمايدۇ.';
+  String get seerrSeriesNoMatch => 'بۇ يۈرۈشلۈككە ماس كېلىدىغان نەتىجە تېپىلمىدى، شۇڭا ئۇنى تەلەپ قىلغىلى بولمايدۇ.';
 
   @override
-  String get seerrSeriesMatchFailed =>
-      'Sonarr بۇ يۈرۈشلۈككە ماس كېلىدىغان نەتىجە تاپالمىدى ياكى ئۇنىڭغا ئۇلىنالمىدى. قايتا سىناڭ ياكى بۇ يۈرۈشلۈكنى Seerr دا تەكشۈرۈڭ.';
+  String get seerrSeriesMatchFailed => 'Sonarr بۇ يۈرۈشلۈككە ماس كېلىدىغان نەتىجە تاپالمىدى ياكى ئۇنىڭغا ئۇلىنالمىدى. قايتا سىناڭ ياكى بۇ يۈرۈشلۈكنى Seerr دا تەكشۈرۈڭ.';
 
   @override
   String get advancedOptions => 'ئالىي تاللانمىلار';
@@ -6905,8 +6584,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get issueDetailsOptional => 'تەپسىلاتلار (ئىختىيارىي)';
 
   @override
-  String get issueDetailsRequiredHint =>
-      'مەسىلىنى «باشقا» تۈرىدە مەلۇم قىلىش ئۈچۈن ئۇنى چۈشەندۈرۈپ بېرىڭ.';
+  String get issueDetailsRequiredHint => 'مەسىلىنى «باشقا» تۈرىدە مەلۇم قىلىش ئۈچۈن ئۇنى چۈشەندۈرۈپ بېرىڭ.';
 
   @override
   String issueDetailsTooLong(int max) {
@@ -6914,12 +6592,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get issueReportPrivate =>
-      'مەلۇماتىڭىزنى پەقەت سىز ۋە باشقۇرغۇچىلارلا كۆرەلەيدۇ.';
+  String get issueReportPrivate => 'مەلۇماتىڭىزنى پەقەت سىز ۋە باشقۇرغۇچىلارلا كۆرەلەيدۇ.';
 
   @override
-  String get issueReportSharedWithTracker =>
-      'Silo دا مەلۇماتىڭىزنى پەقەت سىز ۋە باشقۇرغۇچىلارلا كۆرەلەيدۇ. ئۇ يەنە ئىسمىڭىز بىلەن بىللە باشقۇرغۇچىلار ئىشلىتىدىغان مەسىلە ئىزلىگۈچكىمۇ ئەۋەتىلىدۇ.';
+  String get issueReportSharedWithTracker => 'Silo دا مەلۇماتىڭىزنى پەقەت سىز ۋە باشقۇرغۇچىلارلا كۆرەلەيدۇ. ئۇ يەنە ئىسمىڭىز بىلەن بىللە باشقۇرغۇچىلار ئىشلىتىدىغان مەسىلە ئىزلىگۈچكىمۇ ئەۋەتىلىدۇ.';
 
   @override
   String get issueReported => 'مەسىلە مەلۇم قىلىندى';
@@ -6944,42 +6620,34 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get issueCommentSharedWithTracker =>
-      'ئىنكاسلار يەنە مۇلازىمېتىرىڭىزنىڭ باشقۇرغۇچىلىرى ئىشلىتىدىغان مەسىلە ئىزلىگۈچكىمۇ ئەۋەتىلىدۇ.';
+  String get issueCommentSharedWithTracker => 'ئىنكاسلار يەنە مۇلازىمېتىرىڭىزنىڭ باشقۇرغۇچىلىرى ئىشلىتىدىغان مەسىلە ئىزلىگۈچكىمۇ ئەۋەتىلىدۇ.';
 
   @override
   String get withdrawIssueAction => 'مەسىلىنى قايتۇرۇۋېلىش';
 
   @override
-  String get withdrawIssueConfirm =>
-      'بۇ مەسىلىنى قايتۇرۇۋالامسىز؟ دوكلاتىڭىز ۋە ئىنكاسلىرىڭىز ئۆچۈرۈلىدۇ.';
+  String get withdrawIssueConfirm => 'بۇ مەسىلىنى قايتۇرۇۋالامسىز؟ دوكلاتىڭىز ۋە ئىنكاسلىرىڭىز ئۆچۈرۈلىدۇ.';
 
   @override
-  String get deleteSiloIssueConfirm =>
-      'بۇ مەسىلىنى ئۆچۈرەمسىز؟ ئۇنىڭ دوكلاتلىرى ۋە ۋاقىت لىنىيىسى ئۆچۈرۈلىدۇ. مەسىلە ئىزلىغۇچتىكى نۇسخىسى ساقلىنىپ قالىدۇ.';
+  String get deleteSiloIssueConfirm => 'بۇ مەسىلىنى ئۆچۈرەمسىز؟ ئۇنىڭ دوكلاتلىرى ۋە ۋاقىت لىنىيىسى ئۆچۈرۈلىدۇ. مەسىلە ئىزلىغۇچتىكى نۇسخىسى ساقلىنىپ قالىدۇ.';
 
   @override
-  String get issueReportDisabled =>
-      'بۇ مۇلازىمېتىردا مەسىلە مەلۇم قىلىش ئېتىۋېتىلگەن.';
+  String get issueReportDisabled => 'بۇ مۇلازىمېتىردا مەسىلە مەلۇم قىلىش ئېتىۋېتىلگەن.';
 
   @override
   String get issueReportUnavailable => 'بۇ ئەسەر ئەمدى سىزگە ئوچۇق ئەمەس.';
 
   @override
-  String get issueReportQuota =>
-      'ئوچۇق مەسىلىلىرىڭىز بەك كۆپ. بەزىلىرى ھەل قىلىنغاندىن كېيىن يەنە مەلۇم قىلالايسىز.';
+  String get issueReportQuota => 'ئوچۇق مەسىلىلىرىڭىز بەك كۆپ. بەزىلىرى ھەل قىلىنغاندىن كېيىن يەنە مەلۇم قىلالايسىز.';
 
   @override
-  String get issueReportLater =>
-      'ھازىر تېخىمۇ كۆپ مەسىلە مەلۇم قىلالمايسىز. سەل تۇرۇپ قايتا سىناڭ.';
+  String get issueReportLater => 'ھازىر تېخىمۇ كۆپ مەسىلە مەلۇم قىلالمايسىز. سەل تۇرۇپ قايتا سىناڭ.';
 
   @override
-  String get issueReportFailed =>
-      'بۇ مەسىلىنى مەلۇم قىلغىلى بولمىدى. قايتا سىناڭ.';
+  String get issueReportFailed => 'بۇ مەسىلىنى مەلۇم قىلغىلى بولمىدى. قايتا سىناڭ.';
 
   @override
-  String get issueActionFailed =>
-      'بۇ مەسىلىنى يېڭىلىغىلى بولمىدى. قايتا سىناڭ.';
+  String get issueActionFailed => 'بۇ مەسىلىنى يېڭىلىغىلى بولمىدى. قايتا سىناڭ.';
 
   @override
   String get whatsWrong => 'نېمە مەسىلە بار؟';
@@ -7277,45 +6945,37 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminExitTooltip => 'باشقۇرغۇچىدىن چېكىنىش';
 
   @override
-  String get adminPremiereNoteLiveTv =>
-      'بىۋاسىتە تېلېۋىزىيە ئۈچۈن Emby Premiere كېرەك. ئۇ بولمىسا مۇلازىمېتىر قاناللارنى كىرگۈزمەيدۇ ۋە ھېچنېمىنى خاتىرىلىمەيدۇ.';
+  String get adminPremiereNoteLiveTv => 'بىۋاسىتە تېلېۋىزىيە ئۈچۈن Emby Premiere كېرەك. ئۇ بولمىسا مۇلازىمېتىر قاناللارنى كىرگۈزمەيدۇ ۋە ھېچنېمىنى خاتىرىلىمەيدۇ.';
 
   @override
-  String get adminPremiereNoteBackups =>
-      'Backup & Restore نىڭ سىناق مۇددىتى ئاخىرلاشقاندىن كېيىن Emby Premiere كېرەك بولىدۇ.';
+  String get adminPremiereNoteBackups => 'Backup & Restore نىڭ سىناق مۇددىتى ئاخىرلاشقاندىن كېيىن Emby Premiere كېرەك بولىدۇ.';
 
   @override
-  String get adminGeneralRunAtStartup =>
-      'قوزغالغاندا مۇلازىمېتىرنى ئىجرا قىلىش';
+  String get adminGeneralRunAtStartup => 'قوزغالغاندا مۇلازىمېتىرنى ئىجرا قىلىش';
 
   @override
-  String get adminGeneralLaunchWebApp =>
-      'مۇلازىمېتىر قوزغالغاندا تور ئەپىنى توركۆرگۈچتە ئېچىش';
+  String get adminGeneralLaunchWebApp => 'مۇلازىمېتىر قوزغالغاندا تور ئەپىنى توركۆرگۈچتە ئېچىش';
 
   @override
   String get adminGeneralBannerText => 'باش بەت بەننەر تېكىستى';
 
   @override
-  String get adminGeneralBannerTextHelp =>
-      'بارلىق ئىشلەتكۈچىلەرنىڭ باش بېتىدە كۆرسىتىلىدۇ';
+  String get adminGeneralBannerTextHelp => 'بارلىق ئىشلەتكۈچىلەرنىڭ باش بېتىدە كۆرسىتىلىدۇ';
 
   @override
   String get adminGeneralSectionMaintenance => 'ئاسراش ھالىتى';
 
   @override
-  String get adminGeneralMaintenanceMode =>
-      'مۇلازىمېتىرنى ئاسراش ھالىتىگە كىرگۈزۈش';
+  String get adminGeneralMaintenanceMode => 'مۇلازىمېتىرنى ئاسراش ھالىتىگە كىرگۈزۈش';
 
   @override
-  String get adminGeneralMaintenanceModeHelp =>
-      'ئىشلەتكۈچىلەر پەقەت ئاسراش ئۇچۇرىنىلا كۆرىدۇ.';
+  String get adminGeneralMaintenanceModeHelp => 'ئىشلەتكۈچىلەر پەقەت ئاسراش ئۇچۇرىنىلا كۆرىدۇ.';
 
   @override
   String get adminGeneralMaintenanceMessage => 'ئاسراش ئۇچۇرى';
 
   @override
-  String get adminGeneralMaintenanceMessageHelp =>
-      'ھەر بىر ئىشلەتكۈچىنىڭ ئۆز تىلىدا ئومۇمىي ئۇچۇر كۆرۈنۈشى ئۈچۈن بۇ يەرنى بوش قالدۇرۇڭ.';
+  String get adminGeneralMaintenanceMessageHelp => 'ھەر بىر ئىشلەتكۈچىنىڭ ئۆز تىلىدا ئومۇمىي ئۇچۇر كۆرۈنۈشى ئۈچۈن بۇ يەرنى بوش قالدۇرۇڭ.';
 
   @override
   String get adminGeneralSectionUpdates => 'ئاپتوماتىك يېڭىلاش';
@@ -7324,12 +6984,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminGeneralAutoUpdate => 'مۇلازىمېتىرنى ئاپتوماتىك يېڭىلاش';
 
   @override
-  String get adminGeneralAutoRestart =>
-      'يېڭىلانمىلارنى قوللىنىش ئۈچۈن ئاپتوماتىك قايتا قوزغىتىش';
+  String get adminGeneralAutoRestart => 'يېڭىلانمىلارنى قوللىنىش ئۈچۈن ئاپتوماتىك قايتا قوزغىتىش';
 
   @override
-  String get adminGeneralAutoRestartHelp =>
-      'مۇلازىمېتىر پەقەت ھېچقانداق ئاكتىپ ئىشلەتكۈچى يوق ۋاقىتتىلا قايتا قوزغىلىدۇ.';
+  String get adminGeneralAutoRestartHelp => 'مۇلازىمېتىر پەقەت ھېچقانداق ئاكتىپ ئىشلەتكۈچى يوق ۋاقىتتىلا قايتا قوزغىلىدۇ.';
 
   @override
   String adminTaskTriggerSystemEvent(String event) {
@@ -7337,16 +6995,13 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminPluginNeedsPremiere =>
-      '14 كۈنلۈك ھەقسىز سىناقتىن كېيىن Emby Premiere كېرەك بولىدۇ';
+  String get adminPluginNeedsPremiere => '14 كۈنلۈك ھەقسىز سىناقتىن كېيىن Emby Premiere كېرەك بولىدۇ';
 
   @override
-  String get adminEmbyBackupsHelp =>
-      'Emby ئۆزىنىڭ Backup & Restore قىستۇرمىسى ئارقىلىق زاپاسلايدۇ.';
+  String get adminEmbyBackupsHelp => 'Emby ئۆزىنىڭ Backup & Restore قىستۇرمىسى ئارقىلىق زاپاسلايدۇ.';
 
   @override
-  String get adminEmbyBackupsNoPlugin =>
-      'Backup & Restore قىستۇرمىسى قاچىلانمىغان. بۇ مۇلازىمېتىرنى زاپاسلاش ئۈچۈن ئۇنى قىستۇرما مۇندەرىجىسىدىن قاچىلاڭ.';
+  String get adminEmbyBackupsNoPlugin => 'Backup & Restore قىستۇرمىسى قاچىلانمىغان. بۇ مۇلازىمېتىرنى زاپاسلاش ئۈچۈن ئۇنى قىستۇرما مۇندەرىجىسىدىن قاچىلاڭ.';
 
   @override
   String get adminEmbyBackupNow => 'ھازىر زاپاسلاش';
@@ -7371,35 +7026,28 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminEmbyRestoreServerId => 'مۇلازىمېتىر ID سىنى ئەسلىگە كەلتۈرۈش';
 
   @override
-  String get adminEmbyRestoreServerIdHelp =>
-      'ئوخشاش بىر زاپاس نۇسخىنى بىردىن ئارتۇق مۇلازىمېتىرغا ئەسلىگە كەلتۈرگەندە بۇنى تاقاپ قويۇڭ.';
+  String get adminEmbyRestoreServerIdHelp => 'ئوخشاش بىر زاپاس نۇسخىنى بىردىن ئارتۇق مۇلازىمېتىرغا ئەسلىگە كەلتۈرگەندە بۇنى تاقاپ قويۇڭ.';
 
   @override
-  String get adminEmbyRestoreShuttingDown =>
-      'ئەسلىگە كەلتۈرۈش تاماملاندى، مۇلازىمېتىر تاقىلىۋاتىدۇ. ئەگەر ئۆزلۈكىدىن قايتا قوزغالمىسا، قولدا قوزغىتىڭ.';
+  String get adminEmbyRestoreShuttingDown => 'ئەسلىگە كەلتۈرۈش تاماملاندى، مۇلازىمېتىر تاقىلىۋاتىدۇ. ئەگەر ئۆزلۈكىدىن قايتا قوزغالمىسا، قولدا قوزغىتىڭ.';
 
   @override
-  String get adminHiddenRemotely =>
-      'يىراقتىن ئۇلانغاندا كىرىش ئېكرانلىرىدا يوشۇرۇش';
+  String get adminHiddenRemotely => 'يىراقتىن ئۇلانغاندا كىرىش ئېكرانلىرىدا يوشۇرۇش';
 
   @override
-  String get adminHiddenFromUnusedDevices =>
-      'بۇرۇن كىرىپ باقمىغان ئۈسكۈنىلەرنىڭ كىرىش ئېكرانلىرىدا يوشۇرۇش';
+  String get adminHiddenFromUnusedDevices => 'بۇرۇن كىرىپ باقمىغان ئۈسكۈنىلەرنىڭ كىرىش ئېكرانلىرىدا يوشۇرۇش';
 
   @override
-  String get adminSimultaneousStreamLimitHelp =>
-      'بۇ ئىشلەتكۈچىنىڭ بىرلا ۋاقىتتا قويالايدىغان سىن سانىنى چەكلەيدۇ.';
+  String get adminSimultaneousStreamLimitHelp => 'بۇ ئىشلەتكۈچىنىڭ بىرلا ۋاقىتتا قويالايدىغان سىن سانىنى چەكلەيدۇ.';
 
   @override
   String get adminUnlimited => 'چەكسىز';
 
   @override
-  String get adminAutoRemoteQuality =>
-      'ئاپتوماتىك يىراقتىن كۆرۈش سۈپىتى (Mbps)';
+  String get adminAutoRemoteQuality => 'ئاپتوماتىك يىراقتىن كۆرۈش سۈپىتى (Mbps)';
 
   @override
-  String get adminAutoRemoteQualityHelp =>
-      'قويغۇچ ئاپتوماتىك سۈپەتكە تەڭشەلگەندە يىراقتىن ئىشلىتىلىدۇ. ئاپتوماتىك بايقاش ئۈچۈن بوش قويۇڭ.';
+  String get adminAutoRemoteQualityHelp => 'قويغۇچ ئاپتوماتىك سۈپەتكە تەڭشەلگەندە يىراقتىن ئىشلىتىلىدۇ. ئاپتوماتىك بايقاش ئۈچۈن بوش قويۇڭ.';
 
   @override
   String get adminAllowCameraUpload => 'كامېرادىن يۈكلەشكە يول قويۇش';
@@ -7411,16 +7059,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminAllowMediaConversion => 'مېدىيا ئايلاندۇرۇشقا يول قويۇش';
 
   @override
-  String get adminAllowSyncTranscoding =>
-      'كود ئايلاندۇرۇش تەلەپ قىلىدىغان چۈشۈرۈشلەرگە يول قويۇش';
+  String get adminAllowSyncTranscoding => 'كود ئايلاندۇرۇش تەلەپ قىلىدىغان چۈشۈرۈشلەرگە يول قويۇش';
 
   @override
-  String get adminAllowSharingPersonalItems =>
-      'قويۇش تىزىملىكلىرىنى باشقا ئىشلەتكۈچىلەر بىلەن ھەمبەھىرلەشكە يول قويۇش';
+  String get adminAllowSharingPersonalItems => 'قويۇش تىزىملىكلىرىنى باشقا ئىشلەتكۈچىلەر بىلەن ھەمبەھىرلەشكە يول قويۇش';
 
   @override
-  String get adminAllowPreferenceAccess =>
-      'ئۆزىنىڭ پارولى ۋە پروفىل رەسىمىنى ئۆزگەرتىشكە يول قويۇش';
+  String get adminAllowPreferenceAccess => 'ئۆزىنىڭ پارولى ۋە پروفىل رەسىمىنى ئۆزگەرتىشكە يول قويۇش';
 
   @override
   String get adminTagMode => 'خەتكۈچ ھالىتى';
@@ -7429,12 +7074,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminEmbyConnect => 'Emby ئۇلىنىش';
 
   @override
-  String get adminEmbyConnectUser =>
-      'Emby Connect ئىشلەتكۈچى ئىسمى ياكى ئېلخەت ئادرېسى';
+  String get adminEmbyConnectUser => 'Emby Connect ئىشلەتكۈچى ئىسمى ياكى ئېلخەت ئادرېسى';
 
   @override
-  String get adminEmbyConnectHelp =>
-      'ئىشلەتكۈچىنىڭ مۇلازىمېتىر ئادرېسىنى بىلمەي تۇرۇپمۇ، خالىغان Emby ئەپىدىن كىرىشىگە يول قويىدۇ.';
+  String get adminEmbyConnectHelp => 'ئىشلەتكۈچىنىڭ مۇلازىمېتىر ئادرېسىنى بىلمەي تۇرۇپمۇ، خالىغان Emby ئەپىدىن كىرىشىگە يول قويىدۇ.';
 
   @override
   String get adminEmbyConnectLink => 'ئۇلاش';
@@ -7446,15 +7089,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminEmbyConnectLinked => 'Emby Connect بىلەن ئۇلانغان';
 
   @override
-  String get adminEmbyConnectPending =>
-      'تەكلىپ ئەۋەتىلدى. قارشى تەرەپ قوبۇل قىلغاندىن كېيىن ئۇلىنىدۇ.';
+  String get adminEmbyConnectPending => 'تەكلىپ ئەۋەتىلدى. قارشى تەرەپ قوبۇل قىلغاندىن كېيىن ئۇلىنىدۇ.';
 
   @override
   String get adminEmbyConnectUnlinked => 'Emby Connect ئۇلىنىشى ئۆچۈرۈلدى';
 
   @override
-  String get adminEmbyConnectNotFound =>
-      'بۇ ئىشلەتكۈچى ئىسمى ياكى ئېلخەت ئادرېسىغا ئىگە Emby Connect ھېساباتى يوق.';
+  String get adminEmbyConnectNotFound => 'بۇ ئىشلەتكۈچى ئىسمى ياكى ئېلخەت ئادرېسىغا ئىگە Emby Connect ھېساباتى يوق.';
 
   @override
   String get adminLibImportPlaylists => 'قويۇش تىزىملىكى ھۆججەتلىرىنى ئەكىرىش';
@@ -7463,16 +7104,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibExcludeFromSearch => 'ئومۇمىي ئىزدەشتىن چىقىرىۋېتىش';
 
   @override
-  String get adminLibForcedSubtitlesOnly =>
-      'پەقەت مەجبۇرىي ئاستى خەتلەرنى چۈشۈرۈش';
+  String get adminLibForcedSubtitlesOnly => 'پەقەت مەجبۇرىي ئاستى خەتلەرنى چۈشۈرۈش';
 
   @override
-  String get adminLibImportCollections =>
-      'مېتا سانلىق مەلۇمات چۈشۈرگۈچىلەردىن توپلاملارنى ئەكىرىش';
+  String get adminLibImportCollections => 'مېتا سانلىق مەلۇمات چۈشۈرگۈچىلەردىن توپلاملارنى ئەكىرىش';
 
   @override
-  String get adminLibThumbnailInterval =>
-      'ئالدىن كۆرۈش كىچىك سۈرىتىنىڭ ئارىلىقى';
+  String get adminLibThumbnailInterval => 'ئالدىن كۆرۈش كىچىك سۈرىتىنىڭ ئارىلىقى';
 
   @override
   String adminLibThumbnailEverySeconds(int count) {
@@ -7483,8 +7121,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibThumbnailAtChapters => 'باب بەلگىلىرىدە';
 
   @override
-  String get adminLibSaveThumbnailsWithMedia =>
-      'ئالدىن كۆرۈش كىچىك سۈرەتلىرىنى مېدىيا قىسقۇچلىرىغا ساقلاش';
+  String get adminLibSaveThumbnailsWithMedia => 'ئالدىن كۆرۈش كىچىك سۈرەتلىرىنى مېدىيا قىسقۇچلىرىغا ساقلاش';
 
   @override
   String get adminLibrarySectionMarkers => 'باشلىنىش بەلگىلىرى';
@@ -7493,16 +7130,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibIntroDetection => 'باشلىنىشلارنى بايقاش';
 
   @override
-  String get adminLibIntroDetectionDuringScan =>
-      'كۈتۈپخانىنى تەكشۈرگەندە باشلىنىشلارنى بايقاش';
+  String get adminLibIntroDetectionDuringScan => 'كۈتۈپخانىنى تەكشۈرگەندە باشلىنىشلارنى بايقاش';
 
   @override
-  String get adminProviderEmbyGuide =>
-      'Emby پروگرامما يېتەكچىسى سانلىق مەلۇماتلىرى';
+  String get adminProviderEmbyGuide => 'Emby پروگرامما يېتەكچىسى سانلىق مەلۇماتلىرى';
 
   @override
-  String get adminLiveTvEmbyGuideSelectLineup =>
-      'قانال تىزىملىكىنى تاللاڭ. ئەگەر تىزىملىكتە ھېچنېمە بولمىسا، پوچتا نومۇرىنى تەكشۈرۈڭ. قانال تىزىملىكلىرى ئۈچۈن Emby Premiere كېرەك.';
+  String get adminLiveTvEmbyGuideSelectLineup => 'قانال تىزىملىكىنى تاللاڭ. ئەگەر تىزىملىكتە ھېچنېمە بولمىسا، پوچتا نومۇرىنى تەكشۈرۈڭ. قانال تىزىملىكلىرى ئۈچۈن Emby Premiere كېرەك.';
 
   @override
   String get adminLiveTvWakeServer => 'خاتىرىلەش ئۈچۈن مۇلازىمېتىرنى ئويغىتىش';
@@ -7511,118 +7145,94 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminDrawerLiveTvChannels => 'بىۋاسىتە تېلېۋىزىيە قاناللىرى';
 
   @override
-  String get adminPageDescLiveTvChannels =>
-      'قاناللارنى ئېچىپ-ئېتىش ۋە تەرتىپىنى بەلگىلەش';
+  String get adminPageDescLiveTvChannels => 'قاناللارنى ئېچىپ-ئېتىش ۋە تەرتىپىنى بەلگىلەش';
 
   @override
-  String get adminLiveTvChannelsEmpty =>
-      'تېخى قانال يوق. سىگنال قوبۇللىغۇچ تەڭشىلىپ، مۇلازىمېتىر ئۇنىڭ قاناللىرىنى ئەكىرگەندىن كېيىن بۇ يەردە كۆرۈنىدۇ.';
+  String get adminLiveTvChannelsEmpty => 'تېخى قانال يوق. سىگنال قوبۇللىغۇچ تەڭشىلىپ، مۇلازىمېتىر ئۇنىڭ قاناللىرىنى ئەكىرگەندىن كېيىن بۇ يەردە كۆرۈنىدۇ.';
 
   @override
   String get adminTranscodingHwaAdvanced => 'ئالىي';
 
   @override
-  String get adminTranscodingHwaHelp =>
-      'ئىلغار ھالەت قاتتىق دېتال كودېكلىرىنى تاللاش ۋە تەرتىپلەشكە يول قويىدۇ.';
+  String get adminTranscodingHwaHelp => 'ئىلغار ھالەت قاتتىق دېتال كودېكلىرىنى تاللاش ۋە تەرتىپلەشكە يول قويىدۇ.';
 
   @override
-  String get adminTranscodingHwDecoders =>
-      'ئالدىن تاللىنىدىغان قاتتىق دېتال كود يەشكۈچلىرى';
+  String get adminTranscodingHwDecoders => 'ئالدىن تاللىنىدىغان قاتتىق دېتال كود يەشكۈچلىرى';
 
   @override
-  String get adminTranscodingHwEncoders =>
-      'ئالدىن تاللىنىدىغان قاتتىق دېتال كودلىغۇچلىرى';
+  String get adminTranscodingHwEncoders => 'ئالدىن تاللىنىدىغان قاتتىق دېتال كودلىغۇچلىرى';
 
   @override
-  String get adminTranscodingTempPathHelp =>
-      'كود ئايلاندۇرغۇچ خىزمەت ھۆججەتلىرىنى ساقلايدىغان ئورۇن. مۇلازىمېتىرنىڭ سانلىق مەلۇمات قىسقۇچىنى ئىشلىتىش ئۈچۈن بوش قويۇڭ.';
+  String get adminTranscodingTempPathHelp => 'كود ئايلاندۇرغۇچ خىزمەت ھۆججەتلىرىنى ساقلايدىغان ئورۇن. مۇلازىمېتىرنىڭ سانلىق مەلۇمات قىسقۇچىنى ئىشلىتىش ئۈچۈن بوش قويۇڭ.';
 
   @override
-  String get adminTranscodingThrottleHelp =>
-      'CPU ئىشلىتىشىنى تۆۋەنلىتىش ئۈچۈن، يېتەرلىك بۇففېرلانغاندىن كېيىن كود ئايلاندۇرۇشنى ئاستىلىتىدۇ.';
+  String get adminTranscodingThrottleHelp => 'CPU ئىشلىتىشىنى تۆۋەنلىتىش ئۈچۈن، يېتەرلىك بۇففېرلانغاندىن كېيىن كود ئايلاندۇرۇشنى ئاستىلىتىدۇ.';
 
   @override
-  String get adminTranscodingDownmixHelp =>
-      'ئاۋاز قاناللىرى قىسقارتىپ بىرلەشتۈرۈلگەندە ئاۋازنى كۈچەيتىدۇ. 1 قىلىپ بەلگىلەنسە ئەسلىدىكى ئاۋاز مىقدارى ساقلىنىدۇ.';
+  String get adminTranscodingDownmixHelp => 'ئاۋاز قاناللىرى قىسقارتىپ بىرلەشتۈرۈلگەندە ئاۋازنى كۈچەيتىدۇ. 1 قىلىپ بەلگىلەنسە ئەسلىدىكى ئاۋاز مىقدارى ساقلىنىدۇ.';
 
   @override
-  String get adminTranscodingFontExtraction =>
-      'ئىجرا جەريانىدا خەت نۇسخىلىرىنى ئايرىۋېلىشقا يول قويۇش';
+  String get adminTranscodingFontExtraction => 'ئىجرا جەريانىدا خەت نۇسخىلىرىنى ئايرىۋېلىشقا يول قويۇش';
 
   @override
-  String get adminTranscodingMaxResolution =>
-      'ئەڭ يۇقىرى كود ئايلاندۇرۇش ئېنىقلىقى';
+  String get adminTranscodingMaxResolution => 'ئەڭ يۇقىرى كود ئايلاندۇرۇش ئېنىقلىقى';
 
   @override
-  String get adminTranscodingMaxResolutionHelp =>
-      'ئەپ قانداق سۈپەت تەلەپ قىلىشىدىن قەتئىينەزەر، بارلىق كود ئايلاندۇرۇشلارغا قويۇلىدىغان چەكلىمە.';
+  String get adminTranscodingMaxResolutionHelp => 'ئەپ قانداق سۈپەت تەلەپ قىلىشىدىن قەتئىينەزەر، بارلىق كود ئايلاندۇرۇشلارغا قويۇلىدىغان چەكلىمە.';
 
   @override
-  String get adminTranscodingToneMapSoftware =>
-      'يۇمشاق دېتاللىق كود ئايلاندۇرۇشتا رەڭ تونىنى ماسلاشتۇرۇش';
+  String get adminTranscodingToneMapSoftware => 'يۇمشاق دېتاللىق كود ئايلاندۇرۇشتا رەڭ تونىنى ماسلاشتۇرۇش';
 
   @override
-  String get adminTranscodingToneMapHardware =>
-      'قاتتىق دېتاللىق كود ئايلاندۇرۇشتا رەڭ تونىنى ماسلاشتۇرۇش';
+  String get adminTranscodingToneMapHardware => 'قاتتىق دېتاللىق كود ئايلاندۇرۇشتا رەڭ تونىنى ماسلاشتۇرۇش';
 
   @override
-  String get adminTranscodingToneMapHelp =>
-      'HDR سىن كود ئايلاندۇرۇلغاندا تۇتۇق ۋە سۇس كۆرۈنۈپ قېلىشىنىڭ ئالدىنى ئالىدۇ.';
+  String get adminTranscodingToneMapHelp => 'HDR سىن كود ئايلاندۇرۇلغاندا تۇتۇق ۋە سۇس كۆرۈنۈپ قېلىشىنىڭ ئالدىنى ئالىدۇ.';
 
   @override
   String get adminNetworkingLocalAddress => 'يەرلىك IP ئادرېسى';
 
   @override
-  String get adminNetworkingLocalAddressHelp =>
-      'مۇلازىمېتىر ئەپلەرگە بېرىدىغان يەرلىك ئادرېس. ئاپتوماتىك بايقاش ئۈچۈن بوش قويۇڭ.';
+  String get adminNetworkingLocalAddressHelp => 'مۇلازىمېتىر ئەپلەرگە بېرىدىغان يەرلىك ئادرېس. ئاپتوماتىك بايقاش ئۈچۈن بوش قويۇڭ.';
 
   @override
-  String get adminNetworkingBehindProxy =>
-      'HTTPS نى تەتۈر ۋاكالەتچى بىر تەرەپ قىلىدۇ';
+  String get adminNetworkingBehindProxy => 'HTTPS نى تەتۈر ۋاكالەتچى بىر تەرەپ قىلىدۇ';
 
   @override
   String get adminNetworkingExternalDomain => 'تاشقى دومېين';
 
   @override
-  String get adminNetworkingExternalDomainHelp =>
-      'يىراقتىن ئۇلىنىش ئۈچۈن ئىشلىتىلىدىغان دومېين ياكى دىنامىك DNS نامى (كېلىشىم ۋە ئېغىز نومۇرىسىز). ئىختىيارى گۇۋاھنامە ئۈچۈن بۇ كېرەك.';
+  String get adminNetworkingExternalDomainHelp => 'يىراقتىن ئۇلىنىش ئۈچۈن ئىشلىتىلىدىغان دومېين ياكى دىنامىك DNS نامى (كېلىشىم ۋە ئېغىز نومۇرىسىز). ئىختىيارى گۇۋاھنامە ئۈچۈن بۇ كېرەك.';
 
   @override
   String get adminNetworkingUpnp => 'ئاپتوماتىك ئېغىز خەرىتىلەشنى قوزغىتىش';
 
   @override
-  String get adminNetworkingUpnpHelp =>
-      'UPnP ئارقىلىق ئاممىۋى ئېغىزنى يەرلىك ئېغىزغا خەرىتىلەشكە ئۇرۇنىدۇ. بەزى روتېرلار بۇنى قوللىمايدۇ.';
+  String get adminNetworkingUpnpHelp => 'UPnP ئارقىلىق ئاممىۋى ئېغىزنى يەرلىك ئېغىزغا خەرىتىلەشكە ئۇرۇنىدۇ. بەزى روتېرلار بۇنى قوللىمايدۇ.';
 
   @override
-  String get adminNetworkingProxyHeaders =>
-      'خېرىدار ئادرېسلىرى ئۈچۈن ۋاكالەتچى ماۋزۇلىرىنى ئوقۇش';
+  String get adminNetworkingProxyHeaders => 'خېرىدار ئادرېسلىرى ئۈچۈن ۋاكالەتچى ماۋزۇلىرىنى ئوقۇش';
 
   @override
-  String get adminNetworkingProxyHeadersHelp =>
-      'ھەر بىر خېرىدارنىڭ ئادرېسىنى تېپىش ئۈچۈن X-Forwarded-For غا ئوخشاش ماۋزۇلارنى ئىشلىتىدۇ. بۇنى پەقەت تەتۈر ۋاكالەتچى ئارقىسىدىلا ئېچىڭ.';
+  String get adminNetworkingProxyHeadersHelp => 'ھەر بىر خېرىدارنىڭ ئادرېسىنى تېپىش ئۈچۈن X-Forwarded-For غا ئوخشاش ماۋزۇلارنى ئىشلىتىدۇ. بۇنى پەقەت تەتۈر ۋاكالەتچى ئارقىسىدىلا ئېچىڭ.';
 
   @override
-  String get adminNetworkingProxyHeadersRemote =>
-      'پەقەت ئۇلاردا يىراق ئادرېسلار بولغاندىلا';
+  String get adminNetworkingProxyHeadersRemote => 'پەقەت ئۇلاردا يىراق ئادرېسلار بولغاندىلا';
 
   @override
   String get adminNetworkingIpv4Only => 'چىقىدىغان تەلەپلەرگە IPv4 ئىشلىتىش';
 
   @override
-  String get adminNetworkingIpv4OnlyHelp =>
-      'مېتا سانلىق مەلۇمات تەمىنلىگۈچىلىرى ۋە باشقا مۇلازىمەتلەرگە IPv6 ئارقىلىق ئۇلانغىلى بولمىغاندا ئىشلىتىلىدۇ.';
+  String get adminNetworkingIpv4OnlyHelp => 'مېتا سانلىق مەلۇمات تەمىنلىگۈچىلىرى ۋە باشقا مۇلازىمەتلەرگە IPv6 ئارقىلىق ئۇلانغىلى بولمىغاندا ئىشلىتىلىدۇ.';
 
   @override
   String get adminOnePerLine => 'ھەر قۇردا بىردىن';
 
   @override
-  String get adminStreamingStreamLimit =>
-      'بىرلا ۋاقىتتا قويۇلىدىغان ئەڭ كۆپ سىن ئېقىمى';
+  String get adminStreamingStreamLimit => 'بىرلا ۋاقىتتا قويۇلىدىغان ئەڭ كۆپ سىن ئېقىمى';
 
   @override
-  String get adminStreamingStreamLimitHelp =>
-      'مۇلازىمېتىردا بىرلا ۋاقىتتا قانچە سىن قويغىلى بولىدىغانلىقى. 0 چەكلىمە يوق دېگەنلىك.';
+  String get adminStreamingStreamLimitHelp => 'مۇلازىمېتىردا بىرلا ۋاقىتتا قانچە سىن قويغىلى بولىدىغانلىقى. 0 چەكلىمە يوق دېگەنلىك.';
 
   @override
   String get adminSyncJobsConversions => 'ئايلاندۇرۇش ۋەزىپىلىرى';
@@ -7671,65 +7281,52 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPageDescDatabase => 'كەش سىغىمى ۋە ئاسراش';
 
   @override
-  String get adminDatabaseWarning =>
-      'بۇلار ئىلغار تاللانمىلار. ئۆزگەرتىش سەۋەبىڭىز بولمىسا، سۈكۈتتىكى قىممەتتە قالدۇرۇڭ.';
+  String get adminDatabaseWarning => 'بۇلار ئىلغار تاللانمىلار. ئۆزگەرتىش سەۋەبىڭىز بولمىسا، سۈكۈتتىكى قىممەتتە قالدۇرۇڭ.';
 
   @override
   String get adminDatabaseCacheSize => 'سانلىق مەلۇمات ئامبىرى كەش سىغىمى (MB)';
 
   @override
-  String get adminDatabaseCacheSizeHelp =>
-      'مۇلازىمېتىر ھەر بىر سانلىق مەلۇمات ئامبىرى ھۆججىتىدىن ئىچكى ساقلىغۇچتا قانچىلىك ساقلايدىغانلىقى. كۆپرەك بولسا مۇلازىمېتىرنى تېزلىتىشى مۇمكىن. قايتا قوزغاتقاندىن كېيىن كۈچكە ئىگە بولىدۇ.';
+  String get adminDatabaseCacheSizeHelp => 'مۇلازىمېتىر ھەر بىر سانلىق مەلۇمات ئامبىرى ھۆججىتىدىن ئىچكى ساقلىغۇچتا قانچىلىك ساقلايدىغانلىقى. كۆپرەك بولسا مۇلازىمېتىرنى تېزلىتىشى مۇمكىن. قايتا قوزغاتقاندىن كېيىن كۈچكە ئىگە بولىدۇ.';
 
   @override
-  String get adminDatabaseOptimize =>
-      'مۇلازىمېتىر تاقالغاندا سانلىق مەلۇمات ئامبىرىنى ئەلالاشتۇرۇش';
+  String get adminDatabaseOptimize => 'مۇلازىمېتىر تاقالغاندا سانلىق مەلۇمات ئامبىرىنى ئەلالاشتۇرۇش';
 
   @override
-  String get adminDatabaseOptimizeHelp =>
-      'بۇ ئادەتتە ھېچقانداق مەشغۇلات قىلمايدۇ، ئەمما پات-پات مۇلازىمېتىرنىڭ سۈرۈشتۈرۈشلىرىگە ياردەم بېرىدىغان تەھلىلنى ئىجرا قىلىدۇ. تاقىلىش ۋاقتى ئۇزارىپ كېتىشى مۇمكىن.';
+  String get adminDatabaseOptimizeHelp => 'بۇ ئادەتتە ھېچقانداق مەشغۇلات قىلمايدۇ، ئەمما پات-پات مۇلازىمېتىرنىڭ سۈرۈشتۈرۈشلىرىگە ياردەم بېرىدىغان تەھلىلنى ئىجرا قىلىدۇ. تاقىلىش ۋاقتى ئۇزارىپ كېتىشى مۇمكىن.';
 
   @override
   String get adminDatabaseAnalysisLimit => 'تەھلىل قۇر چەكلىمىسى';
 
   @override
-  String get adminDatabaseAnalysisLimitHelp =>
-      'ئەلالاشتۇرۇش باسقۇچى ھەر بىر ئىندېكستىن تەخمىنەن قانچە قۇر ئوقۇيدىغانلىقى. قۇر كۆپ بولسا ئۈنۈمى ياخشى، ئەمما تاقىلىشنى ئاستىلىتىشى مۇمكىن.';
+  String get adminDatabaseAnalysisLimitHelp => 'ئەلالاشتۇرۇش باسقۇچى ھەر بىر ئىندېكستىن تەخمىنەن قانچە قۇر ئوقۇيدىغانلىقى. قۇر كۆپ بولسا ئۈنۈمى ياخشى، ئەمما تاقىلىشنى ئاستىلىتىشى مۇمكىن.';
 
   @override
-  String get adminDatabaseVacuum =>
-      'كېيىنكى قوزغىتىشتا سانلىق مەلۇمات ئامبىرىنى تازىلاپ ئىخچاملاش';
+  String get adminDatabaseVacuum => 'كېيىنكى قوزغىتىشتا سانلىق مەلۇمات ئامبىرىنى تازىلاپ ئىخچاملاش';
 
   @override
-  String get adminDatabaseVacuumHelp =>
-      'سانلىق مەلۇمات ئامبىرى ھۆججىتىنى ئەڭ ئاز بوشلۇق ئىگىلەيدىغان قىلىپ قايتا قۇرىدۇ، بۇ ئىقتىدارنى ياخشىلاشقا ياردەم بېرىشى مۇمكىن. ئۇ ئىجرا بولۇۋاتقاندا مۇلازىمېتىرنى ئىشلەتكىلى بولمايدۇ، شۇنداقلا ئىلگىرىلەش كۆرسىتىلمەيدۇ، شۇڭا ئۇنى مەجبۇرىي تاقىماڭ. شۇ قېتىملىق قوزغىتىشتىن كېيىن ئۆزلۈكىدىن قايتا ئېتىلىدۇ.';
+  String get adminDatabaseVacuumHelp => 'سانلىق مەلۇمات ئامبىرى ھۆججىتىنى ئەڭ ئاز بوشلۇق ئىگىلەيدىغان قىلىپ قايتا قۇرىدۇ، بۇ ئىقتىدارنى ياخشىلاشقا ياردەم بېرىشى مۇمكىن. ئۇ ئىجرا بولۇۋاتقاندا مۇلازىمېتىرنى ئىشلەتكىلى بولمايدۇ، شۇنداقلا ئىلگىرىلەش كۆرسىتىلمەيدۇ، شۇڭا ئۇنى مەجبۇرىي تاقىماڭ. شۇ قېتىملىق قوزغىتىشتىن كېيىن ئۆزلۈكىدىن قايتا ئېتىلىدۇ.';
 
   @override
   String get adminDrawerCinemaIntros => 'كىنو باشلىنىشلىرى';
 
   @override
-  String get adminPageDescCinemaIntros =>
-      'قويۇشتىن بۇرۇنقى تەشۋىقات فىلىملىرى ۋە باشلىنىشلار';
+  String get adminPageDescCinemaIntros => 'قويۇشتىن بۇرۇنقى تەشۋىقات فىلىملىرى ۋە باشلىنىشلار';
 
   @override
-  String get adminCinemaIntrosPlayBefore =>
-      'تۆۋەندىكىلەردىن بۇرۇن باشلىنىشلارنى قويۇش';
+  String get adminCinemaIntrosPlayBefore => 'تۆۋەندىكىلەردىن بۇرۇن باشلىنىشلارنى قويۇش';
 
   @override
-  String get adminCinemaIntrosUpcoming =>
-      'يېڭى ۋە پات ئارىدا قويۇلىدىغان كىنولارنىڭ تەشۋىقات فىلىملىرىنى قوشۇش';
+  String get adminCinemaIntrosUpcoming => 'يېڭى ۋە پات ئارىدا قويۇلىدىغان كىنولارنىڭ تەشۋىقات فىلىملىرىنى قوشۇش';
 
   @override
-  String get adminCinemaIntrosOlder =>
-      'كونا كىنولارنىڭ تەشۋىقات فىلىملىرىنى قوشۇش';
+  String get adminCinemaIntrosOlder => 'كونا كىنولارنىڭ تەشۋىقات فىلىملىرىنى قوشۇش';
 
   @override
-  String get adminCinemaIntrosLibrary =>
-      'كۈتۈپخانىلىرىمدىكى كىنولارنىڭ تەشۋىقات فىلىملىرىنى قوشۇش';
+  String get adminCinemaIntrosLibrary => 'كۈتۈپخانىلىرىمدىكى كىنولارنىڭ تەشۋىقات فىلىملىرىنى قوشۇش';
 
   @override
-  String get adminCinemaIntrosLibraryHelp =>
-      'يەرلىك تەشۋىقات فىلىملىرىنى تەڭشەش كېرەك.';
+  String get adminCinemaIntrosLibraryHelp => 'يەرلىك تەشۋىقات فىلىملىرىنى تەڭشەش كېرەك.';
 
   @override
   String get adminCinemaIntrosCount => 'قويۇلىدىغان تەشۋىقات فىلىملىرىنىڭ سانى';
@@ -7738,20 +7335,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminCinemaIntrosParental => 'ئەقلىي ئاتا-ئانىلار نازارىتى';
 
   @override
-  String get adminCinemaIntrosParentalHelp =>
-      'پەقەت كۆرۈلۈۋاتقان مەزمۇننىڭ دەرىجىسى بىلەن تەڭ ياكى ئۇنىڭدىن تۆۋەن دەرىجىلىك تەشۋىقات فىلىملىرىنىلا تاللايدۇ.';
+  String get adminCinemaIntrosParentalHelp => 'پەقەت كۆرۈلۈۋاتقان مەزمۇننىڭ دەرىجىسى بىلەن تەڭ ياكى ئۇنىڭدىن تۆۋەن دەرىجىلىك تەشۋىقات فىلىملىرىنىلا تاللايدۇ.';
 
   @override
-  String get adminCinemaIntrosUnwatchedOnly =>
-      'باشلىنىشلارنى پەقەت كۆرۈلمىگەن مەزمۇنلاردىن بۇرۇنلا قويۇش';
+  String get adminCinemaIntrosUnwatchedOnly => 'باشلىنىشلارنى پەقەت كۆرۈلمىگەن مەزمۇنلاردىن بۇرۇنلا قويۇش';
 
   @override
-  String get adminCinemaIntrosSimilarOnly =>
-      'پەقەت كۆرۈلۈۋاتقان مەزمۇنغا ئوخشاپ كېتىدىغان تەشۋىقات فىلىملىرىنىلا قويۇش';
+  String get adminCinemaIntrosSimilarOnly => 'پەقەت كۆرۈلۈۋاتقان مەزمۇنغا ئوخشاپ كېتىدىغان تەشۋىقات فىلىملىرىنىلا قويۇش';
 
   @override
-  String get adminCinemaIntrosSimilarOnlyHelp =>
-      'ئورتاق ژانىر، خەتكۈچ، ستۇدىيە قاتارلىقلارغا ئاساسەن.';
+  String get adminCinemaIntrosSimilarOnlyHelp => 'ئورتاق ژانىر، خەتكۈچ، ستۇدىيە قاتارلىقلارغا ئاساسەن.';
 
   @override
   String get adminCinemaIntrosCustom => 'ئىختىيارى باشلىنىشلار';
@@ -7760,15 +7353,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminCinemaIntrosCustomPath => 'ئىختىيارى باشلىنىشلار قىسقۇچى';
 
   @override
-  String get adminCinemaIntrosCustomPathHelp =>
-      'سىنلار بار قىسقۇچ. ئىچىدىن بىرى تاسادىپىي تاللىنىپ، تەشۋىقات فىلىملىرىدىن كېيىن قويۇلىدۇ.';
+  String get adminCinemaIntrosCustomPathHelp => 'سىنلار بار قىسقۇچ. ئىچىدىن بىرى تاسادىپىي تاللىنىپ، تەشۋىقات فىلىملىرىدىن كېيىن قويۇلىدۇ.';
 
   @override
   String get adminCinemaIntrosCodecPath => 'كودېك باشلىنىشلىرى قىسقۇچى';
 
   @override
-  String get adminCinemaIntrosCodecPathHelp =>
-      'سىنلار بار قىسقۇچ. ھۆججەت نامى سىن كودېكى، ئاۋاز كودېكى، ئاۋاز پروفىلى ياكى خەتكۈچكە ماس كېلىدىغان بىرى ئاساسىي فىلىمدىن بۇرۇن قويۇلىدۇ.';
+  String get adminCinemaIntrosCodecPathHelp => 'سىنلار بار قىسقۇچ. ھۆججەت نامى سىن كودېكى، ئاۋاز كودېكى، ئاۋاز پروفىلى ياكى خەتكۈچكە ماس كېلىدىغان بىرى ئاساسىي فىلىمدىن بۇرۇن قويۇلىدۇ.';
 
   @override
   String get adminDrawerDlna => 'DLNA';
@@ -7780,47 +7371,40 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminDlnaPlayTo => 'DLNA Play To نى قوزغىتىش';
 
   @override
-  String get adminDlnaPlayToHelp =>
-      'Emby تورىڭىزدىكى ئۈسكۈنىلەرنى تېپىپ، ئۇلارنى يىراقتىن كونترول قىلالايدۇ.';
+  String get adminDlnaPlayToHelp => 'Emby تورىڭىزدىكى ئۈسكۈنىلەرنى تېپىپ، ئۇلارنى يىراقتىن كونترول قىلالايدۇ.';
 
   @override
   String get adminDlnaServer => 'DLNA مۇلازىمېتىرىنى قوزغىتىش';
 
   @override
-  String get adminDlnaServerHelp =>
-      'مۇلازىمېتىرنىڭ DLNA ئۈسكۈنىلىرىگە مېدىيا ئېقىمى يوللىشىغا يول قويىدۇ.';
+  String get adminDlnaServerHelp => 'مۇلازىمېتىرنىڭ DLNA ئۈسكۈنىلىرىگە مېدىيا ئېقىمى يوللىشىغا يول قويىدۇ.';
 
   @override
   String get adminDlnaDefaultUser => 'سۈكۈتتىكى ئىشلەتكۈچى';
 
   @override
-  String get adminDlnaDefaultUserHelp =>
-      'ئۇلانغان ئۈسكۈنىلەرنىڭ كىمنىڭ كۈتۈپخانىلىرىنى كۆرىدىغانلىقى. ئۈسكۈنە پروفىلى بۇنىڭدىن ئۈستۈن تۇرىدۇ.';
+  String get adminDlnaDefaultUserHelp => 'ئۇلانغان ئۈسكۈنىلەرنىڭ كىمنىڭ كۈتۈپخانىلىرىنى كۆرىدىغانلىقى. ئۈسكۈنە پروفىلى بۇنىڭدىن ئۈستۈن تۇرىدۇ.';
 
   @override
   String get adminDlnaDebugLog => 'DLNA سازلاش خاتىرىسىنى قوزغىتىش';
 
   @override
-  String get adminDlnaDebugLogHelp =>
-      'چوڭ خاتىرە ھۆججەتلىرىنى ھاسىل قىلىدۇ. پەقەت مەسىلە ھەل قىلغاندىلا ئېچىڭ.';
+  String get adminDlnaDebugLogHelp => 'چوڭ خاتىرە ھۆججەتلىرىنى ھاسىل قىلىدۇ. پەقەت مەسىلە ھەل قىلغاندىلا ئېچىڭ.';
 
   @override
   String get adminDrawerCameraUpload => 'كامېرادىن يۈكلەش';
 
   @override
-  String get adminPageDescCameraUpload =>
-      'تېلېفوندىكى سۈرەتلەر ساقلىنىدىغان ئورۇن';
+  String get adminPageDescCameraUpload => 'تېلېفوندىكى سۈرەتلەر ساقلىنىدىغان ئورۇن';
 
   @override
   String get adminCameraUploadPath => 'كامېرادىن يۈكلەش قىسقۇچى';
 
   @override
-  String get adminCameraUploadPathHelp =>
-      'سۈكۈتتىكى قىسقۇچنى ئىشلىتىش ئۈچۈن بوش قويۇڭ. ئىختىيارى قىسقۇچنىمۇ كۈتۈپخانا قىلىپ قوشۇش كېرەك.';
+  String get adminCameraUploadPathHelp => 'سۈكۈتتىكى قىسقۇچنى ئىشلىتىش ئۈچۈن بوش قويۇڭ. ئىختىيارى قىسقۇچنىمۇ كۈتۈپخانا قىلىپ قوشۇش كېرەك.';
 
   @override
-  String get adminCameraUploadSubfolders =>
-      'ھەر بىر ئۈسكۈنە ئۈچۈن تارماق قىسقۇچ قۇرۇش';
+  String get adminCameraUploadSubfolders => 'ھەر بىر ئۈسكۈنە ئۈچۈن تارماق قىسقۇچ قۇرۇش';
 
   @override
   String get adminDrawerConversions => 'ئايلاندۇرۇشلار';
@@ -7832,15 +7416,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminConversionsTempPath => 'ۋاقىتلىق ھۆججەت قىسقۇچى';
 
   @override
-  String get adminConversionsTempPathHelp =>
-      'ئايلاندۇرۇلۇۋاتقان مېدىيا ساقلىنىدىغان ئورۇن.';
+  String get adminConversionsTempPathHelp => 'ئايلاندۇرۇلۇۋاتقان مېدىيا ساقلىنىدىغان ئورۇن.';
 
   @override
   String get adminConversionsFullSpeed => 'تولۇق سۈرئەتتە ئايلاندۇرۇش';
 
   @override
-  String get adminConversionsFullSpeedHelp =>
-      'يۈكنى تۆۋەن ساقلاش ئۈچۈن، ئايلاندۇرۇشلار سۈكۈتتىكى ھالەتتە ئاستا ئىجرا بولىدۇ.';
+  String get adminConversionsFullSpeedHelp => 'يۈكنى تۆۋەن ساقلاش ئۈچۈن، ئايلاندۇرۇشلار سۈكۈتتىكى ھالەتتە ئاستا ئىجرا بولىدۇ.';
 
   @override
   String get adminDrawerPremiere => 'Emby Premiere';
@@ -7855,8 +7437,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPremiereInactive => 'بۇ مۇلازىمېتىردا Premiere ئاچقۇچى يوق.';
 
   @override
-  String get adminPremiereKeyInvalid =>
-      'ئاچقۇچ تەڭشەلگەن، ئەمما ئاكتىپ ئەمەس. خاتا كىرگۈزۈلگەن ياكى ۋاقتى ئۆتكەن بولۇشى مۇمكىن.';
+  String get adminPremiereKeyInvalid => 'ئاچقۇچ تەڭشەلگەن، ئەمما ئاكتىپ ئەمەس. خاتا كىرگۈزۈلگەن ياكى ۋاقتى ئۆتكەن بولۇشى مۇمكىن.';
 
   @override
   String get adminPremiereCurrentKey => 'نۆۋەتتىكى ئاچقۇچ';
@@ -7865,8 +7446,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPremiereNewKey => 'يېڭى ئاچقۇچ';
 
   @override
-  String get adminPremiereNewKeyHint =>
-      'Emby Premiere ئېلخېتىڭىزدىكى ئاچقۇچنى چاپلاڭ.';
+  String get adminPremiereNewKeyHint => 'Emby Premiere ئېلخېتىڭىزدىكى ئاچقۇچنى چاپلاڭ.';
 
   @override
   String get adminPremiereSaveKey => 'ئاچقۇچنى ساقلاش';
@@ -7875,8 +7455,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPremiereRemoveKey => 'ئاچقۇچنى چىقىرىۋېتىش';
 
   @override
-  String get adminPremiereKeyRejected =>
-      'Emby ئاچقۇچنى ساقلىدى، ئەمما قوبۇل قىلمىدى.';
+  String get adminPremiereKeyRejected => 'Emby ئاچقۇچنى ساقلىدى، ئەمما قوبۇل قىلمىدى.';
 
   @override
   String get adminPremiereLoadFailed => 'Premiere ھالىتىنى يۈكلىيەلمىدى';
@@ -7885,12 +7464,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get embyPremiereRequiredTitle => 'Emby Premiere تەلەپ قىلىنىدۇ';
 
   @override
-  String get embyPremiereRequiredBody =>
-      'بۇنىڭ ئۈچۈن مۇلازىمېتىردا ئاكتىپ Emby Premiere مۇشتەرىلىكى كېرەك.';
+  String get embyPremiereRequiredBody => 'بۇنىڭ ئۈچۈن مۇلازىمېتىردا ئاكتىپ Emby Premiere مۇشتەرىلىكى كېرەك.';
 
   @override
-  String get embyPremiereRequiredSaveBody =>
-      'بۇنىڭ ئۈچۈن ئاكتىپ Emby Premiere مۇشتەرىلىكى كېرەك. Emby تەڭشەكنى ساقلايدۇ، ئەمما Premiere ئاكتىپ بولغۇچە ئىشلەتمەيدۇ.';
+  String get embyPremiereRequiredSaveBody => 'بۇنىڭ ئۈچۈن ئاكتىپ Emby Premiere مۇشتەرىلىكى كېرەك. Emby تەڭشەكنى ساقلايدۇ، ئەمما Premiere ئاكتىپ بولغۇچە ئىشلەتمەيدۇ.';
 
   @override
   String get embyPremiereLearnMore => 'تېخىمۇ كۆپ بىلىش';
@@ -7902,8 +7479,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get embyPremiereEnterKey => 'ئاچقۇچ كىرگۈزۈش';
 
   @override
-  String get adminPremiereNote =>
-      'Emby Premiere كېرەك. مۇلازىمېتىر بۇ تەڭشەكنى ساقلايدۇ، ئەمما Premiere ئاكتىپ بولغۇچە ئىشلەتمەيدۇ.';
+  String get adminPremiereNote => 'Emby Premiere كېرەك. مۇلازىمېتىر بۇ تەڭشەكنى ساقلايدۇ، ئەمما Premiere ئاكتىپ بولغۇچە ئىشلەتمەيدۇ.';
 
   @override
   String adminExternalIdLabel(String name) {
@@ -7929,12 +7505,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminExternalIdTypeBook => 'كىتاب';
 
   @override
-  String get adminPlaybackHwAccelWarning =>
-      'قاتتىق دېتال تېزلىتىشى بەزى سىستېمىلاردا مۇقىمسىز بولۇشى مۇمكىن. مەشغۇلات سىستېمىسى ۋە سىن قوزغاتقۇچلىرىنى ئەڭ يېڭى ھالەتتە ساقلاڭ، ئەگەر سىن قويۇش توختاپ قالسا بۇنى «يوق» قا قايتۇرۇڭ.';
+  String get adminPlaybackHwAccelWarning => 'قاتتىق دېتال تېزلىتىشى بەزى سىستېمىلاردا مۇقىمسىز بولۇشى مۇمكىن. مەشغۇلات سىستېمىسى ۋە سىن قوزغاتقۇچلىرىنى ئەڭ يېڭى ھالەتتە ساقلاڭ، ئەگەر سىن قويۇش توختاپ قالسا بۇنى «يوق» قا قايتۇرۇڭ.';
 
   @override
-  String get adminLibMetadataChangeHelp =>
-      'مېتا مەلۇمات تەڭشەكلىرىدىكى ئۆزگىرىشلەر يېڭى مەزمۇنلارغا قوللىنىلىدۇ. بار بولغان مەزمۇنلارنى يېڭىلاش ئۈچۈن، تەپسىلات بېتىدىن يېڭىلاڭ ياكى كۈتۈپخانىنى يېڭىلاڭ.';
+  String get adminLibMetadataChangeHelp => 'مېتا مەلۇمات تەڭشەكلىرىدىكى ئۆزگىرىشلەر يېڭى مەزمۇنلارغا قوللىنىلىدۇ. بار بولغان مەزمۇنلارنى يېڭىلاش ئۈچۈن، تەپسىلات بېتىدىن يېڭىلاڭ ياكى كۈتۈپخانىنى يېڭىلاڭ.';
 
   @override
   String get adminLibFetcherSettings => 'ئالغۇچ تەڭشەكلىرى';
@@ -7948,12 +7522,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibFetchImages => 'رەسىملەرنى ئېلىش';
 
   @override
-  String get adminLibMaxBackdrops =>
-      'ھەر بىر تۈردىكى ئەڭ كۆپ ئارقا كۆرۈنۈش سانى';
+  String get adminLibMaxBackdrops => 'ھەر بىر تۈردىكى ئەڭ كۆپ ئارقا كۆرۈنۈش سانى';
 
   @override
-  String get adminLibMinBackdropWidth =>
-      'ئارقا كۆرۈنۈش چۈشۈرۈشنىڭ ئەڭ كىچىك كەڭلىكى';
+  String get adminLibMinBackdropWidth => 'ئارقا كۆرۈنۈش چۈشۈرۈشنىڭ ئەڭ كىچىك كەڭلىكى';
 
   @override
   String get adminImageTypeArt => 'Clearart';
@@ -7974,8 +7546,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminActivityMediaDetails => 'مېدىيا تەپسىلاتلىرى';
 
   @override
-  String get adminNetworkingOtherPublishedUriHint =>
-      'مەسىلەن، 192.168.1.0/24=http://192.168.1.5:8096';
+  String get adminNetworkingOtherPublishedUriHint => 'مەسىلەن، 192.168.1.0/24=http://192.168.1.5:8096';
 
   @override
   String get adminMetadataFieldOriginalLanguage => 'ئەسلى تىلى';
@@ -8035,19 +7606,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminMetadataFieldAirsAfterSeason => 'پەسىلدىن كېيىن كۆرسىتىلىدۇ';
 
   @override
-  String get adminMetadataFieldAirsBeforeEpisode =>
-      'قىسىمدىن بۇرۇن كۆرسىتىلىدۇ';
+  String get adminMetadataFieldAirsBeforeEpisode => 'قىسىمدىن بۇرۇن كۆرسىتىلىدۇ';
 
   @override
-  String get adminMetadataNamesHelp =>
-      'بىر نەچچە نامنى چېكىتلىك پەش (؛) بىلەن ئاجرىتىڭ.';
+  String get adminMetadataNamesHelp => 'بىر نەچچە نامنى چېكىتلىك پەش (؛) بىلەن ئاجرىتىڭ.';
 
   @override
   String get adminMetadataSectionRatings => 'باھالار';
 
   @override
-  String get adminMetadataItemLocked =>
-      'بۇ تۈرنىڭ مېتا مەلۇماتى قۇلۇپلانغان. پەرقلەندۈرۈشتىن بۇرۇن قۇلۇپىنى ئېچىڭ.';
+  String get adminMetadataItemLocked => 'بۇ تۈرنىڭ مېتا مەلۇماتى قۇلۇپلانغان. پەرقلەندۈرۈشتىن بۇرۇن قۇلۇپىنى ئېچىڭ.';
 
   @override
   String get adminMetadataNameOrIdRequired => 'نام ياكى سىرتقى ID كىرگۈزۈڭ.';
@@ -8067,41 +7635,34 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibEnableLibrary => 'كۈتۈپخانىنى قوزغىتىش';
 
   @override
-  String get adminLibEnableLibraryHelp =>
-      'كۈتۈپخانىنى تاقىسىڭىز، بارلىق ئىشلەتكۈچى كۆرۈنۈشلىرىدىن يوشۇرۇلىدۇ.';
+  String get adminLibEnableLibraryHelp => 'كۈتۈپخانىنى تاقىسىڭىز، بارلىق ئىشلەتكۈچى كۆرۈنۈشلىرىدىن يوشۇرۇلىدۇ.';
 
   @override
-  String get adminLibSaveLyricsWithMedia =>
-      'ناخشا تېكىستىنى مېدىيا قىسقۇچلىرىغا ساقلاش';
+  String get adminLibSaveLyricsWithMedia => 'ناخشا تېكىستىنى مېدىيا قىسقۇچلىرىغا ساقلاش';
 
   @override
-  String get adminLibUseCustomTagDelimiters =>
-      'ئىختىيارى خەتكۈچ ئايرىغۇچ ئىشلىتىش';
+  String get adminLibUseCustomTagDelimiters => 'ئىختىيارى خەتكۈچ ئايرىغۇچ ئىشلىتىش';
 
   @override
   String get adminLibCustomTagDelimiters => 'ئىختىيارى خەتكۈچ ئايرىغۇچ';
 
   @override
-  String get adminLibCustomTagDelimitersHelp =>
-      'خەتكۈچلەرنى ئايرىش ئۈچۈن ئىشلىتىلىدىغان ھەرپ-بەلگىلەر.';
+  String get adminLibCustomTagDelimitersHelp => 'خەتكۈچلەرنى ئايرىش ئۈچۈن ئىشلىتىلىدىغان ھەرپ-بەلگىلەر.';
 
   @override
   String get adminLibDelimiterWhitelist => 'ئايرىغۇچ ئاق تىزىملىكى';
 
   @override
-  String get adminLibDelimiterWhitelistHelp =>
-      'خەتكۈچ بۆلۈشتىن چىقىرىۋېتىلىدىغان تۈرلەر، ھەر قۇرغا بىردىن.';
+  String get adminLibDelimiterWhitelistHelp => 'خەتكۈچ بۆلۈشتىن چىقىرىۋېتىلىدىغان تۈرلەر، ھەر قۇرغا بىردىن.';
 
   @override
   String get adminLibDownloadLanguages => 'چۈشۈرۈش تىللىرى';
 
   @override
-  String get adminLibraryFolderRequired =>
-      'بۇ كۈتۈپخانىغا كەم دېگەندە بىر قىسقۇچ قوشۇڭ.';
+  String get adminLibraryFolderRequired => 'بۇ كۈتۈپخانىغا كەم دېگەندە بىر قىسقۇچ قوشۇڭ.';
 
   @override
-  String get adminRenameLibraryWarning =>
-      'كۈتۈپخانا نامىنى ئۆزگەرتسىڭىز، بارلىق مېتا مەلۇماتلىرى يوقىلىدۇ. ئېھتىيات بىلەن داۋاملاشتۇرۇڭ.';
+  String get adminRenameLibraryWarning => 'كۈتۈپخانا نامىنى ئۆزگەرتسىڭىز، بارلىق مېتا مەلۇماتلىرى يوقىلىدۇ. ئېھتىيات بىلەن داۋاملاشتۇرۇڭ.';
 
   @override
   String adminDeleteLibraryConfirm(String name) {
@@ -8109,8 +7670,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminDeleteLibraryLocations =>
-      'تۆۋەندىكى مېدىيا ئورۇنلىرى كۈتۈپخانىدىن چىقىرىۋېتىلىدۇ:';
+  String get adminDeleteLibraryLocations => 'تۆۋەندىكى مېدىيا ئورۇنلىرى كۈتۈپخانىدىن چىقىرىۋېتىلىدۇ:';
 
   @override
   String get adminRefreshMode => 'يېڭىلاش ھالىتى';
@@ -8122,12 +7682,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminRefreshModeMissing => 'كەم مېتا مەلۇماتلارنى ئىزدەش';
 
   @override
-  String get adminReplaceTrickplayImages =>
-      'بار بولغان trickplay رەسىملىرىنى ئالماشتۇرۇش';
+  String get adminReplaceTrickplayImages => 'بار بولغان trickplay رەسىملىرىنى ئالماشتۇرۇش';
 
   @override
-  String get adminRefreshDialogHelp =>
-      'مېتا مەلۇماتلار باشقۇرۇش تاختىسىدا قوزغىتىلغان تەڭشەكلەر ۋە ئىنتېرنېت مۇلازىمەتلىرىگە ئاساسەن يېڭىلىنىدۇ.';
+  String get adminRefreshDialogHelp => 'مېتا مەلۇماتلار باشقۇرۇش تاختىسىدا قوزغىتىلغان تەڭشەكلەر ۋە ئىنتېرنېت مۇلازىمەتلىرىگە ئاساسەن يېڭىلىنىدۇ.';
 
   @override
   String adminActivityCount(String shown, String total) {
@@ -8165,27 +7723,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLiveTvDeleteTuner => 'قوبۇللىغۇچ ئۈسكۈنىسىنى ئۆچۈرۈش';
 
   @override
-  String get adminLiveTvDeleteTunerConfirm =>
-      'بۇ قوبۇللىغۇچ ئۈسكۈنىسىنى راستتىنلا ئۆچۈرەمسىز؟';
+  String get adminLiveTvDeleteTunerConfirm => 'بۇ قوبۇللىغۇچ ئۈسكۈنىسىنى راستتىنلا ئۆچۈرەمسىز؟';
 
   @override
-  String get adminLiveTvDeleteProvider =>
-      'پروگرامما يېتەكچىسى تەمىنلىگۈچىسىنى ئۆچۈرۈش';
+  String get adminLiveTvDeleteProvider => 'پروگرامما يېتەكچىسى تەمىنلىگۈچىسىنى ئۆچۈرۈش';
 
   @override
-  String get adminLiveTvDeleteProviderConfirm =>
-      'بۇ پروگرامما يېتەكچىسى تەمىنلىگۈچىسىنى راستتىنلا ئۆچۈرەمسىز؟';
+  String get adminLiveTvDeleteProviderConfirm => 'بۇ پروگرامما يېتەكچىسى تەمىنلىگۈچىسىنى راستتىنلا ئۆچۈرەمسىز؟';
 
   @override
-  String get adminLiveTvProviderSaved =>
-      'پروگرامما يېتەكچىسى تەمىنلىگۈچىسى ساقلاندى';
+  String get adminLiveTvProviderSaved => 'پروگرامما يېتەكچىسى تەمىنلىگۈچىسى ساقلاندى';
 
   @override
   String get adminLiveTvAddProvider => 'تەمىنلىگۈچى قوشۇش';
 
   @override
-  String get adminLiveTvRefreshGuide =>
-      'پروگرامما يېتەكچىسى مەلۇماتلىرىنى يېڭىلاش';
+  String get adminLiveTvRefreshGuide => 'پروگرامما يېتەكچىسى مەلۇماتلىرىنى يېڭىلاش';
 
   @override
   String get adminLiveTvMapChannels => 'قاناللارنى ماسلاشتۇرۇش';
@@ -8194,8 +7747,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLiveTvNoTunerChannels => 'قوبۇللىغۇچ قاناللىرى تېپىلمىدى';
 
   @override
-  String get adminLiveTvXmltvPathHelp =>
-      'XMLTV ھۆججىتىنىڭ يولى ياكى URL ئادرېسى. مۇلازىمېتىر ئۇنى ئوقۇيدۇ ۋە يېڭىلانمىلارنى تەكشۈرىدۇ. ھۆججەتنى قۇرۇش ۋە يېڭىلاشقا سىز مەسئۇل بولىسىز.';
+  String get adminLiveTvXmltvPathHelp => 'XMLTV ھۆججىتىنىڭ يولى ياكى URL ئادرېسى. مۇلازىمېتىر ئۇنى ئوقۇيدۇ ۋە يېڭىلانمىلارنى تەكشۈرىدۇ. ھۆججەتنى قۇرۇش ۋە يېڭىلاشقا سىز مەسئۇل بولىسىز.';
 
   @override
   String adminLiveTvSdCreateAccount(String url) {
@@ -8209,23 +7761,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLiveTvSdLineup => 'قانال تىزىملىكى';
 
   @override
-  String get adminLiveTvSdSelectLineup =>
-      'بىر قانال تىزىملىكى تاللاڭ. ئەگەر ھېچقايسىسى كۆرسىتىلمىسە، ئىشلەتكۈچى نامىڭىز، پارولىڭىز ۋە پوچتا نومۇرىڭىزنى تەكشۈرۈڭ.';
+  String get adminLiveTvSdSelectLineup => 'بىر قانال تىزىملىكى تاللاڭ. ئەگەر ھېچقايسىسى كۆرسىتىلمىسە، ئىشلەتكۈچى نامىڭىز، پارولىڭىز ۋە پوچتا نومۇرىڭىزنى تەكشۈرۈڭ.';
 
   @override
-  String get adminLiveTvGuideDays =>
-      'چۈشۈرۈلىدىغان پروگرامما يېتەكچىسى مەلۇماتلىرىنىڭ كۈن سانى';
+  String get adminLiveTvGuideDays => 'چۈشۈرۈلىدىغان پروگرامما يېتەكچىسى مەلۇماتلىرىنىڭ كۈن سانى';
 
   @override
-  String get adminLiveTvGuideDaysHelp =>
-      'كۈن سانى كۆپ بولسا تېخىمۇ ئالدىن پىلانلاپ، تېخىمۇ كۆپ پروگرامما كۆرەلەيسىز، ئەمما چۈشۈرۈشكە ئۇزۇنراق ۋاقىت كېتىدۇ. «ئاپتوماتىك» تاللانمىسى قانال سانىغا قاراپ بىر قىممەت تاللايدۇ.';
+  String get adminLiveTvGuideDaysHelp => 'كۈن سانى كۆپ بولسا تېخىمۇ ئالدىن پىلانلاپ، تېخىمۇ كۆپ پروگرامما كۆرەلەيسىز، ئەمما چۈشۈرۈشكە ئۇزۇنراق ۋاقىت كېتىدۇ. «ئاپتوماتىك» تاللانمىسى قانال سانىغا قاراپ بىر قىممەت تاللايدۇ.';
 
   @override
   String get adminLiveTvRecordingPath => 'سۈكۈتتىكى خاتىرىلەش يولى';
 
   @override
-  String get adminLiveTvRecordingPathHelp =>
-      'خاتىرىلەنگەن پروگراممىلار ساقلىنىدىغان ئورۇن. قۇرۇق قويۇلسا، مۇلازىمېتىرنىڭ پروگرامما سانلىق مەلۇمات قىسقۇچى ئىشلىتىلىدۇ.';
+  String get adminLiveTvRecordingPathHelp => 'خاتىرىلەنگەن پروگراممىلار ساقلىنىدىغان ئورۇن. قۇرۇق قويۇلسا، مۇلازىمېتىرنىڭ پروگرامما سانلىق مەلۇمات قىسقۇچى ئىشلىتىلىدۇ.';
 
   @override
   String get adminLiveTvStartWhenPossible => 'مۇمكىن بولسا باشلاش';
@@ -8243,8 +7791,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLiveTvSectionGuide => 'پروگرامما يېتەكچىسى مەلۇماتلىرى';
 
   @override
-  String get adminLiveTvSectionDefaultRecording =>
-      'سۈكۈتتىكى خاتىرىلەش تەڭشەكلىرى';
+  String get adminLiveTvSectionDefaultRecording => 'سۈكۈتتىكى خاتىرىلەش تەڭشەكلىرى';
 
   @override
   String get adminLiveTvSectionMetadata => 'خاتىرىلەش مېتا مەلۇماتلىرى';
@@ -8267,15 +7814,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminDeleteFromAllLibraries => 'بارلىق كۈتۈپخانىلار';
 
   @override
-  String get adminUserDisabledBanner =>
-      'بۇ ئىشلەتكۈچى چەكلەنگەن. ئۇنىڭ قايتا كىرىشىگە يول قويۇش ئۈچۈن، «ئىجازەتلەر» ئاستىدىكى «چەكلەنگەن» نى تاقاڭ.';
+  String get adminUserDisabledBanner => 'بۇ ئىشلەتكۈچى چەكلەنگەن. ئۇنىڭ قايتا كىرىشىگە يول قويۇش ئۈچۈن، «ئىجازەتلەر» ئاستىدىكى «چەكلەنگەن» نى تاقاڭ.';
 
   @override
   String get adminNewPasswordEmpty => 'يېڭى پارول قۇرۇق بولسا بولمايدۇ';
 
   @override
-  String get adminScheduleStartBeforeEnd =>
-      'باشلىنىش ۋاقتى ئاخىرلىشىش ۋاقتىدىن بۇرۇن بولۇشى كېرەك';
+  String get adminScheduleStartBeforeEnd => 'باشلىنىش ۋاقتى ئاخىرلىشىش ۋاقتىدىن بۇرۇن بولۇشى كېرەك';
 
   @override
   String get adminDashboardAlerts => 'ئاگاھلاندۇرۇشلار';
@@ -8339,8 +7884,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminDeleteTaskTrigger => 'ۋەزىپە قوزغاتقۇچنى ئۆچۈرۈش';
 
   @override
-  String get adminDeleteTaskTriggerConfirm =>
-      'بۇ ۋەزىپە قوزغاتقۇچنى راستىنلا ئۆچۈرەمسىز؟';
+  String get adminDeleteTaskTriggerConfirm => 'بۇ ۋەزىپە قوزغاتقۇچنى راستىنلا ئۆچۈرەمسىز؟';
 
   @override
   String adminTaskTriggerEveryMinutes(String minutes) {
@@ -8366,12 +7910,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminTimeLimitHours => 'ۋاقىت چەكلىمىسى (سائەت)';
 
   @override
-  String get adminTranscodingDecodingFor =>
-      'تۆۋەندىكىلەر ئۈچۈن قاتتىق دېتالدا كود يېشىشنى قوزغىتىش';
+  String get adminTranscodingDecodingFor => 'تۆۋەندىكىلەر ئۈچۈن قاتتىق دېتالدا كود يېشىشنى قوزغىتىش';
 
   @override
-  String get adminTranscodingThreadCountHelp =>
-      'كود ئايلاندۇرۇشتا ئىشلىتىلىدىغان ئەڭ كۆپ لىنىيە سانى. لىنىيە ئاز بولسا CPU ئىشلىتىش نىسبىتى تۆۋەنلەيدۇ، ئەمما راۋان قويۇش ئۈچۈن بەك ئاستا بولۇپ قېلىشى مۇمكىن.';
+  String get adminTranscodingThreadCountHelp => 'كود ئايلاندۇرۇشتا ئىشلىتىلىدىغان ئەڭ كۆپ لىنىيە سانى. لىنىيە ئاز بولسا CPU ئىشلىتىش نىسبىتى تۆۋەنلەيدۇ، ئەمما راۋان قويۇش ئۈچۈن بەك ئاستا بولۇپ قېلىشى مۇمكىن.';
 
   @override
   String get adminTranscodingThreadMax => 'ئەڭ كۆپ';
@@ -8380,15 +7922,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminTranscodingFfmpegPath => 'FFmpeg يولى';
 
   @override
-  String get adminTranscodingFfmpegPathHelp =>
-      'مۇلازىمېتىر ئىجرا قىلىدىغان FFmpeg. ئۇ بۇ يەردە ئەمەس، مۇلازىمېتىردا تەڭشىلىدۇ.';
+  String get adminTranscodingFfmpegPathHelp => 'مۇلازىمېتىر ئىجرا قىلىدىغان FFmpeg. ئۇ بۇ يەردە ئەمەس، مۇلازىمېتىردا تەڭشىلىدۇ.';
 
   @override
   String get adminTranscodingAudioSeek => 'ئاۋاز سۈرۈش ئۇسۇلى';
 
   @override
-  String get adminTranscodingAudioSeekHelp =>
-      'HLS ئېقىمىدا سۈرگەندە مۇلازىمېتىرنىڭ ئاۋازنى قانداق بىر تەرەپ قىلىشى.';
+  String get adminTranscodingAudioSeekHelp => 'HLS ئېقىمىدا سۈرگەندە مۇلازىمېتىرنىڭ ئاۋازنى قانداق بىر تەرەپ قىلىشى.';
 
   @override
   String get adminTranscodingTrimCopiedAudio => 'كۆچۈرۈلگەن ئاۋازنى كېسىش';
@@ -8397,20 +7937,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminTranscodingTranscodeAudio => 'ئاۋازنى كود ئايلاندۇرۇش';
 
   @override
-  String get adminResumeMinAudiobookMinutes =>
-      'ئاۋازلىق كىتابنى داۋاملاشتۇرۇشنىڭ ئەڭ قىسقا ۋاقتى (مىنۇت)';
+  String get adminResumeMinAudiobookMinutes => 'ئاۋازلىق كىتابنى داۋاملاشتۇرۇشنىڭ ئەڭ قىسقا ۋاقتى (مىنۇت)';
 
   @override
-  String get adminResumeMinAudiobookHelp =>
-      'بۇ ۋاقىتتىن بۇرۇن توختىتىلغان ئاۋازلىق كىتابلار قويۇلمىغان دەپ ھېسابلىنىدۇ.';
+  String get adminResumeMinAudiobookHelp => 'بۇ ۋاقىتتىن بۇرۇن توختىتىلغان ئاۋازلىق كىتابلار قويۇلمىغان دەپ ھېسابلىنىدۇ.';
 
   @override
-  String get adminResumeAudiobookRemaining =>
-      'ئاۋازلىق كىتابنى داۋاملاشتۇرۇشتىكى قالدۇق مىنۇت';
+  String get adminResumeAudiobookRemaining => 'ئاۋازلىق كىتابنى داۋاملاشتۇرۇشتىكى قالدۇق مىنۇت';
 
   @override
-  String get adminResumeAudiobookRemainingHelp =>
-      'قالدۇق ۋاقتى بۇ مىنۇتتىن ئاز بولغاندا توختىتىلغان ئاۋازلىق كىتابلار قويۇلغان دەپ ھېسابلىنىدۇ.';
+  String get adminResumeAudiobookRemainingHelp => 'قالدۇق ۋاقتى بۇ مىنۇتتىن ئاز بولغاندا توختىتىلغان ئاۋازلىق كىتابلار قويۇلغان دەپ ھېسابلىنىدۇ.';
 
   @override
   String get adminBrandingSplashSection => 'قوزغىلىش ئېكرانى';
@@ -8419,19 +7955,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminBrandingSectionWebClient => 'تور خېرىدارى';
 
   @override
-  String get adminBrandingSplashSizeHint =>
-      'خاس رەسىملەرنىڭ كەڭلىك-ئېگىزلىك نىسبىتى 16x9، ئەڭ كىچىك چوڭلۇقى 1920x1080 بولۇشى كېرەك.';
+  String get adminBrandingSplashSizeHint => 'خاس رەسىملەرنىڭ كەڭلىك-ئېگىزلىك نىسبىتى 16x9، ئەڭ كىچىك چوڭلۇقى 1920x1080 بولۇشى كېرەك.';
 
   @override
-  String get adminNetworkingSectionServerAddress =>
-      'مۇلازىمېتىر ئادرېسى تەڭشەكلىرى';
+  String get adminNetworkingSectionServerAddress => 'مۇلازىمېتىر ئادرېسى تەڭشەكلىرى';
 
   @override
   String get adminNetworkingSectionHttps => 'HTTPS تەڭشەكلىرى';
 
   @override
-  String get adminNetworkingSectionRemoteAccess =>
-      'يىراقتىن زىيارەت قىلىش تەڭشەكلىرى';
+  String get adminNetworkingSectionRemoteAccess => 'يىراقتىن زىيارەت قىلىش تەڭشەكلىرى';
 
   @override
   String get adminNetworkingSectionIpProtocols => 'IP كېلىشىملىرى';
@@ -8440,148 +7973,118 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminNetworkingSectionDiscovery => 'توردا بايقاش';
 
   @override
-  String get adminNetworkingSectionFirewall =>
-      'مۇداپىئە تېمى ۋە ۋاكالەتچى تەڭشەكلىرى';
+  String get adminNetworkingSectionFirewall => 'مۇداپىئە تېمى ۋە ۋاكالەتچى تەڭشەكلىرى';
 
   @override
   String get adminNetworkingLocalHttpPort => 'يەرلىك HTTP ئېغىز نومۇرى';
 
   @override
-  String get adminNetworkingLocalHttpPortHelp =>
-      'HTTP مۇلازىمېتىرىنىڭ TCP ئېغىز نومۇرى.';
+  String get adminNetworkingLocalHttpPortHelp => 'HTTP مۇلازىمېتىرىنىڭ TCP ئېغىز نومۇرى.';
 
   @override
-  String get adminNetworkingEnableHttpsHelp =>
-      'HTTPS ئېغىزىنى تىڭشاش. بۇنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن ئىناۋەتلىك گۇۋاھنامىمۇ تەڭشىلىشى كېرەك.';
+  String get adminNetworkingEnableHttpsHelp => 'HTTPS ئېغىزىنى تىڭشاش. بۇنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن ئىناۋەتلىك گۇۋاھنامىمۇ تەڭشىلىشى كېرەك.';
 
   @override
   String get adminNetworkingLocalHttpsPort => 'يەرلىك HTTPS ئېغىز نومۇرى';
 
   @override
-  String get adminNetworkingLocalHttpsPortHelp =>
-      'HTTPS مۇلازىمېتىرىنىڭ TCP ئېغىز نومۇرى.';
+  String get adminNetworkingLocalHttpsPortHelp => 'HTTPS مۇلازىمېتىرىنىڭ TCP ئېغىز نومۇرى.';
 
   @override
-  String get adminNetworkingBaseUrlHelp =>
-      'مۇلازىمېتىر URL غا تارماق مۇندەرىجە قوشىدۇ، مەسىلەن https://example.com/jellyfin.';
+  String get adminNetworkingBaseUrlHelp => 'مۇلازىمېتىر URL غا تارماق مۇندەرىجە قوشىدۇ، مەسىلەن https://example.com/jellyfin.';
 
   @override
   String get adminNetworkingBindAddress => 'يەرلىك تور ئادرېسىغا باغلاش';
 
   @override
-  String get adminNetworkingBindAddressHelp =>
-      'HTTP مۇلازىمېتىرىنىڭ يەرلىك IP ئادرېسىنى ئۆزگەرتىدۇ. بارلىق ئادرېسلارغا باغلاش ئۈچۈن بوش قالدۇرۇڭ. ئۆزگەرتكەندىن كېيىن قايتا قوزغىتىش كېرەك.';
+  String get adminNetworkingBindAddressHelp => 'HTTP مۇلازىمېتىرىنىڭ يەرلىك IP ئادرېسىنى ئۆزگەرتىدۇ. بارلىق ئادرېسلارغا باغلاش ئۈچۈن بوش قالدۇرۇڭ. ئۆزگەرتكەندىن كېيىن قايتا قوزغىتىش كېرەك.';
 
   @override
-  String get adminNetworkingLanNetworksHelp =>
-      'تور كەڭلىكى ۋە يىراقتىن زىيارەت چەكلىمىسىدە يەرلىك دەپ قارىلىدىغان تورلارنىڭ IP ئادرېسلىرى ياكى IP/تور ماسكىسى تۈرلىرى. بارلىق RFC1918 ئادرېسلىرىنى يەرلىك دەپ قاراش ئۈچۈن بوش قالدۇرۇڭ.';
+  String get adminNetworkingLanNetworksHelp => 'تور كەڭلىكى ۋە يىراقتىن زىيارەت چەكلىمىسىدە يەرلىك دەپ قارىلىدىغان تورلارنىڭ IP ئادرېسلىرى ياكى IP/تور ماسكىسى تۈرلىرى. بارلىق RFC1918 ئادرېسلىرىنى يەرلىك دەپ قاراش ئۈچۈن بوش قالدۇرۇڭ.';
 
   @override
-  String get adminNetworkingKnownProxiesHelp =>
-      'بۇ مۇلازىمېتىرنىڭ ئالدىدىكى ۋاكالەتچىلەرنىڭ IP ئادرېسلىرى ياكى خوست ئىسىملىرى. X-Forwarded-For ماۋزۇلىرىنى ئوقۇش ئۈچۈن زۆرۈر. ئۆزگەرتكەندىن كېيىن قايتا قوزغىتىش كېرەك.';
+  String get adminNetworkingKnownProxiesHelp => 'بۇ مۇلازىمېتىرنىڭ ئالدىدىكى ۋاكالەتچىلەرنىڭ IP ئادرېسلىرى ياكى خوست ئىسىملىرى. X-Forwarded-For ماۋزۇلىرىنى ئوقۇش ئۈچۈن زۆرۈر. ئۆزگەرتكەندىن كېيىن قايتا قوزغىتىش كېرەك.';
 
   @override
   String get adminNetworkingCustomCertPath => 'خاس SSL گۇۋاھنامە يولى';
 
   @override
-  String get adminNetworkingCertPathHelp =>
-      'خاس دومېندا TLS ئىشلىتىش ئۈچۈن، گۇۋاھنامە ۋە شەخسىي ئاچقۇچ بار PKCS #12 ھۆججىتىنىڭ يولى.';
+  String get adminNetworkingCertPathHelp => 'خاس دومېندا TLS ئىشلىتىش ئۈچۈن، گۇۋاھنامە ۋە شەخسىي ئاچقۇچ بار PKCS #12 ھۆججىتىنىڭ يولى.';
 
   @override
-  String get adminNetworkingCertPasswordHelp =>
-      'گۇۋاھنامىڭىز پارول تەلەپ قىلسا كىرگۈزۈڭ.';
+  String get adminNetworkingCertPasswordHelp => 'گۇۋاھنامىڭىز پارول تەلەپ قىلسا كىرگۈزۈڭ.';
 
   @override
-  String get adminNetworkingAllowRemote =>
-      'بۇ مۇلازىمېتىرغا يىراقتىن ئۇلىنىشقا رۇخسەت قىلىش';
+  String get adminNetworkingAllowRemote => 'بۇ مۇلازىمېتىرغا يىراقتىن ئۇلىنىشقا رۇخسەت قىلىش';
 
   @override
-  String get adminNetworkingAllowRemoteHelp =>
-      'ئۆچۈرۈلگەندە، بارلىق يىراقتىن ئۇلىنىشلار چەكلىنىدۇ.';
+  String get adminNetworkingAllowRemoteHelp => 'ئۆچۈرۈلگەندە، بارلىق يىراقتىن ئۇلىنىشلار چەكلىنىدۇ.';
 
   @override
-  String get adminNetworkingRemoteIpFilterHelp =>
-      'يىراق تورلارنىڭ IP ئادرېسلىرى ياكى IP/تور ماسكىسى تۈرلىرى. بارلىق يىراق ئادرېسلارغا رۇخسەت قىلىش ئۈچۈن بوش قالدۇرۇڭ.';
+  String get adminNetworkingRemoteIpFilterHelp => 'يىراق تورلارنىڭ IP ئادرېسلىرى ياكى IP/تور ماسكىسى تۈرلىرى. بارلىق يىراق ئادرېسلارغا رۇخسەت قىلىش ئۈچۈن بوش قالدۇرۇڭ.';
 
   @override
-  String get adminNetworkingRemoteIpFilterMode =>
-      'يىراق IP ئادرېس سۈزگۈچ ھالىتى';
+  String get adminNetworkingRemoteIpFilterMode => 'يىراق IP ئادرېس سۈزگۈچ ھالىتى';
 
   @override
-  String get adminNetworkingPublicHttpPortHelp =>
-      'يەرلىك HTTP ئېغىزىغا ماسلاشتۇرۇلغان ئاممىۋى ئېغىز.';
+  String get adminNetworkingPublicHttpPortHelp => 'يەرلىك HTTP ئېغىزىغا ماسلاشتۇرۇلغان ئاممىۋى ئېغىز.';
 
   @override
-  String get adminNetworkingPublicHttpsPortHelp =>
-      'يەرلىك HTTPS ئېغىزىغا ماسلاشتۇرۇلغان ئاممىۋى ئېغىز.';
+  String get adminNetworkingPublicHttpsPortHelp => 'يەرلىك HTTPS ئېغىزىغا ماسلاشتۇرۇلغان ئاممىۋى ئېغىز.';
 
   @override
-  String get adminNetworkingAutoDiscoveryLabel =>
-      'ئاپتوماتىك بايقاشنى قوزغىتىش';
+  String get adminNetworkingAutoDiscoveryLabel => 'ئاپتوماتىك بايقاشنى قوزغىتىش';
 
   @override
-  String get adminNetworkingAutoDiscoveryHelp =>
-      'ئەپلەرنىڭ بۇ مۇلازىمېتىرنى UDP 7359 ئېغىزىدا تېپىشىغا يول قويىدۇ.';
+  String get adminNetworkingAutoDiscoveryHelp => 'ئەپلەرنىڭ بۇ مۇلازىمېتىرنى UDP 7359 ئېغىزىدا تېپىشىغا يول قويىدۇ.';
 
   @override
-  String get adminNetworkingSamePublishedUri =>
-      'ئىچكى ۋە تاشقى زىيارەت ئۈچۈن ئوخشاش ئېلان قىلىنغان مۇلازىمېتىر URI سىنى ئىشلىتىش';
+  String get adminNetworkingSamePublishedUri => 'ئىچكى ۋە تاشقى زىيارەت ئۈچۈن ئوخشاش ئېلان قىلىنغان مۇلازىمېتىر URI سىنى ئىشلىتىش';
 
   @override
   String get adminNetworkingPublishedUri => 'ئېلان قىلىنغان مۇلازىمېتىر URI سى';
 
   @override
-  String get adminNetworkingPublishedUriHelp =>
-      'ئىنتېرفېيس ياكى خېرىدار IP ئادرېسىغا ئاساسەن، مۇلازىمېتىر تەمىنلەيدىغان URI نى ئۆزگەرتىدۇ.';
+  String get adminNetworkingPublishedUriHelp => 'ئىنتېرفېيس ياكى خېرىدار IP ئادرېسىغا ئاساسەن، مۇلازىمېتىر تەمىنلەيدىغان URI نى ئۆزگەرتىدۇ.';
 
   @override
   String get adminNetworkingInternalUri => 'ئىچكى URI';
 
   @override
-  String get adminNetworkingInternalUriHelp =>
-      'ئىچكى زىيارەت ئۈچۈن ئېلان قىلىنغان مۇلازىمېتىر URI سى.';
+  String get adminNetworkingInternalUriHelp => 'ئىچكى زىيارەت ئۈچۈن ئېلان قىلىنغان مۇلازىمېتىر URI سى.';
 
   @override
   String get adminNetworkingExternalUri => 'تاشقى URI';
 
   @override
-  String get adminNetworkingExternalUriHelp =>
-      'تاشقى زىيارەت ئۈچۈن ئېلان قىلىنغان مۇلازىمېتىر URI سى.';
+  String get adminNetworkingExternalUriHelp => 'تاشقى زىيارەت ئۈچۈن ئېلان قىلىنغان مۇلازىمېتىر URI سى.';
 
   @override
-  String get adminNetworkingOtherPublishedUris =>
-      'باشقا ئېلان قىلىنغان URI لار';
+  String get adminNetworkingOtherPublishedUris => 'باشقا ئېلان قىلىنغان URI لار';
 
   @override
-  String get adminNetworkingOtherPublishedUrisHelp =>
-      'بىر تارماق تور ياكى ئىنتېرفېيس ئۈچۈن URI لار، subnet=URI شەكلىدە يېزىلىدۇ.';
+  String get adminNetworkingOtherPublishedUrisHelp => 'بىر تارماق تور ياكى ئىنتېرفېيس ئۈچۈن URI لار، subnet=URI شەكلىدە يېزىلىدۇ.';
 
   @override
-  String get adminBackupsHelp =>
-      'مۇلازىمېتىرىڭىزنىڭ زاپاس كۆچۈرمىلىرىنى قۇرۇڭ ۋە ئەسلىگە كەلتۈرۈڭ. ئۇلار ساندان، مېتا سانلىق مەلۇمات، ئاستى خەت ۋە سۈرۈپ كۆرۈش سۈرەتلىرىنى ئۆز ئىچىگە ئالالايدۇ.';
+  String get adminBackupsHelp => 'مۇلازىمېتىرىڭىزنىڭ زاپاس كۆچۈرمىلىرىنى قۇرۇڭ ۋە ئەسلىگە كەلتۈرۈڭ. ئۇلار ساندان، مېتا سانلىق مەلۇمات، ئاستى خەت ۋە سۈرۈپ كۆرۈش سۈرەتلىرىنى ئۆز ئىچىگە ئالالايدۇ.';
 
   @override
-  String get adminBackupDisclaimer =>
-      'كۈتۈپخانىڭىزنىڭ چوڭ-كىچىكلىكىگە ئاساسەن، زاپاسلاش بىرئاز ۋاقىت ئېلىشى مۇمكىن.';
+  String get adminBackupDisclaimer => 'كۈتۈپخانىڭىزنىڭ چوڭ-كىچىكلىكىگە ئاساسەن، زاپاسلاش بىرئاز ۋاقىت ئېلىشى مۇمكىن.';
 
   @override
-  String get adminBackupTasksWarningTitle =>
-      'پىلانلانغان ۋەزىپىلەر ئىجرا بولۇۋاتىدۇ';
+  String get adminBackupTasksWarningTitle => 'پىلانلانغان ۋەزىپىلەر ئىجرا بولۇۋاتىدۇ';
 
   @override
-  String get adminBackupTasksWarning =>
-      'زاپاس نۇسخا قۇرۇشتىن بۇرۇن بۇ ۋەزىپىلەرنى توختىتىڭ ياكى تاماملىنىشىنى ساقلاڭ.';
+  String get adminBackupTasksWarning => 'زاپاس نۇسخا قۇرۇشتىن بۇرۇن بۇ ۋەزىپىلەرنى توختىتىڭ ياكى تاماملىنىشىنى ساقلاڭ.';
 
   @override
-  String get adminBackupArchiveNotFound =>
-      'مۇلازىمېتىر بۇ زاپاس ئارخىپنى تاپالمىدى.';
+  String get adminBackupArchiveNotFound => 'مۇلازىمېتىر بۇ زاپاس ئارخىپنى تاپالمىدى.';
 
   @override
   String get adminRestoreInProgress => 'ئەسلىگە كەلتۈرۈلۈۋاتىدۇ';
 
   @override
-  String get adminRestoreWaitingForServer =>
-      'مۇلازىمېتىرنىڭ قايتا قوزغىلىشى ساقلىنىۋاتىدۇ.';
+  String get adminRestoreWaitingForServer => 'مۇلازىمېتىرنىڭ قايتا قوزغىلىشى ساقلىنىۋاتىدۇ.';
 
   @override
   String get adminRestoreSucceeded => 'ئەسلىگە كەلتۈرۈش تاماملاندى';
@@ -8593,12 +8096,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLogStopWatching => 'كۆزىتىشنى توختىتىش';
 
   @override
-  String get adminPluginInstallConfirmTitle =>
-      'قىستۇرما ئورنىتىشنى جەزملەشتۈرۈش';
+  String get adminPluginInstallConfirmTitle => 'قىستۇرما ئورنىتىشنى جەزملەشتۈرۈش';
 
   @override
-  String get adminPluginInstallDisclaimer =>
-      'ئۈچىنچى تەرەپ قىستۇرمىسىنى ئورنىتىشنىڭ خەتىرى بار. ئۇنىڭدا مۇقىمسىز ياكى زىيانلىق كود بولۇشى، شۇنداقلا خالىغان ۋاقىتتا ئۆزگىرىشى مۇمكىن. پەقەت ئۆزىڭىز ئىشىنىدىغان ئاپتورلارنىڭ قىستۇرمىلىرىنىلا ئورنىتىڭ ۋە ئۇلارنىڭ تاشقى مۇلازىمەتلەرنى سۈرۈشتۈرۈش، كۈتۈپخانا سىكانېرلاشنى ئاستىلىتىش ياكى ئارقا سۇپا ۋەزىپىلىرىنى قوشۇش قاتارلىق ئىشلارنى قىلالايدىغانلىقىدىن خەۋەردار بولۇڭ.';
+  String get adminPluginInstallDisclaimer => 'ئۈچىنچى تەرەپ قىستۇرمىسىنى ئورنىتىشنىڭ خەتىرى بار. ئۇنىڭدا مۇقىمسىز ياكى زىيانلىق كود بولۇشى، شۇنداقلا خالىغان ۋاقىتتا ئۆزگىرىشى مۇمكىن. پەقەت ئۆزىڭىز ئىشىنىدىغان ئاپتورلارنىڭ قىستۇرمىلىرىنىلا ئورنىتىڭ ۋە ئۇلارنىڭ تاشقى مۇلازىمەتلەرنى سۈرۈشتۈرۈش، كۈتۈپخانا سىكانېرلاشنى ئاستىلىتىش ياكى ئارقا سۇپا ۋەزىپىلىرىنى قوشۇش قاتارلىق ئىشلارنى قىلالايدىغانلىقىدىن خەۋەردار بولۇڭ.';
 
   @override
   String get adminGroupOverview => 'ئومۇمىي چۈشەنچە';
@@ -8622,27 +8123,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPagesLabel => 'بەتلەر';
 
   @override
-  String get adminPageDescDashboard =>
-      'مۇلازىمېتىر ھالىتى، سېسسىيەلەر ۋە يېقىنقى پائالىيەتلەر';
+  String get adminPageDescDashboard => 'مۇلازىمېتىر ھالىتى، سېسسىيەلەر ۋە يېقىنقى پائالىيەتلەر';
 
   @override
-  String get adminPageDescAnalytics =>
-      'كۈتۈپخانا چوڭلۇقلىرى، كودېكلار ۋە فورماتلار';
+  String get adminPageDescAnalytics => 'كۈتۈپخانا چوڭلۇقلىرى، كودېكلار ۋە فورماتلار';
 
   @override
   String get adminPageDescActivity => 'مۇلازىمېتىردا يۈز بەرگەن بارلىق ۋەقەلەر';
 
   @override
-  String get adminPageDescTasks =>
-      'سىكانېرلاش، تازىلاش ۋە ئۇلارنىڭ قوزغاتقۇچلىرى';
+  String get adminPageDescTasks => 'سىكانېرلاش، تازىلاش ۋە ئۇلارنىڭ قوزغاتقۇچلىرى';
 
   @override
-  String get adminPageDescLibraries =>
-      'قىسقۇچلار، سىكانېرلىغۇچلار ۋە مېتا سانلىق مەلۇمات ئالغۇچلار';
+  String get adminPageDescLibraries => 'قىسقۇچلار، سىكانېرلىغۇچلار ۋە مېتا سانلىق مەلۇمات ئالغۇچلار';
 
   @override
-  String get adminPageDescDisplay =>
-      'كۈتۈپخانىلارنىڭ ئىشلەتكۈچىلەرگە قانداق كۆرۈنۈشى';
+  String get adminPageDescDisplay => 'كۈتۈپخانىلارنىڭ ئىشلەتكۈچىلەرگە قانداق كۆرۈنۈشى';
 
   @override
   String get adminPageDescMetadata => 'سۈكۈتتىكى تىل، دۆلەت ۋە رەسىملەر';
@@ -8651,16 +8147,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPageDescNfo => 'Kodi NFO ئوقۇش ۋە ساقلاش';
 
   @override
-  String get adminPageDescLiveTv =>
-      'قوبۇللىغۇچلار، پروگرامما يېتەكچىسى سانلىق مەلۇماتى ۋە خاتىرىلەنگەنلەر';
+  String get adminPageDescLiveTv => 'قوبۇللىغۇچلار، پروگرامما يېتەكچىسى سانلىق مەلۇماتى ۋە خاتىرىلەنگەنلەر';
 
   @override
-  String get adminPageDescTranscoding =>
-      'قاتتىق دېتال تېزلىتىش، كودلىغۇچلار، رەڭ تۈسىنى ماسلاشتۇرۇش';
+  String get adminPageDescTranscoding => 'قاتتىق دېتال تېزلىتىش، كودلىغۇچلار، رەڭ تۈسىنى ماسلاشتۇرۇش';
 
   @override
-  String get adminPageDescResume =>
-      'تۈرلەرنىڭ قاچان باشلانغان ياكى قويۇلغان دەپ ھېسابلىنىشى';
+  String get adminPageDescResume => 'تۈرلەرنىڭ قاچان باشلانغان ياكى قويۇلغان دەپ ھېسابلىنىشى';
 
   @override
   String get adminPageDescStreaming => 'يىراقتىن زىيارەت بىت سۈرئىتى چەكلىمىسى';
@@ -8669,8 +8162,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPageDescTrickplay => 'سۈرۈپ كۆرۈش كىچىك سۈرەتلىرى';
 
   @override
-  String get adminPageDescUsers =>
-      'ھېساباتلار، زىيارەت ۋە ئاتا-ئانىلار نازارىتى';
+  String get adminPageDescUsers => 'ھېساباتلار، زىيارەت ۋە ئاتا-ئانىلار نازارىتى';
 
   @override
   String get adminPageDescDevices => 'كىرگەن ئۈسكۈنىلەر ۋە ئۇلارنىڭ ئىسىملىرى';
@@ -8685,8 +8177,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPageDescBranding => 'كىرىش ئۇچۇرى، خاس CSS، قوزغىلىش ئېكرانى';
 
   @override
-  String get adminPageDescNetworking =>
-      'ئېغىزلار، HTTPS، LAN ۋە يىراقتىن زىيارەت';
+  String get adminPageDescNetworking => 'ئېغىزلار، HTTPS، LAN ۋە يىراقتىن زىيارەت';
 
   @override
   String get adminPageDescPlugins => 'ئورنىتىلغان قىستۇرمىلار ۋە كاتالوگ';
@@ -8695,8 +8186,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPageDescRepositories => 'قىستۇرمىلارنىڭ مەنبەسى';
 
   @override
-  String get adminPageDescBackups =>
-      'مۇلازىمېتىر زاپاس نۇسخىلىرىنى قۇرۇش ۋە ئەسلىگە كەلتۈرۈش';
+  String get adminPageDescBackups => 'مۇلازىمېتىر زاپاس نۇسخىلىرىنى قۇرۇش ۋە ئەسلىگە كەلتۈرۈش';
 
   @override
   String get adminPageDescLogs => 'مۇلازىمېتىر خاتىرە ھۆججەتلىرى';
@@ -8734,12 +8224,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminMediaOverview => 'مېدىيا ئومۇمىي كۆرۈنۈشى';
 
   @override
-  String get adminMediaTotalsError =>
-      'مۇلازىمېتىر مېدىيا ئومۇمىي مىقدارىنى يۈكلىيەلمىدى.';
+  String get adminMediaTotalsError => 'مۇلازىمېتىر مېدىيا ئومۇمىي مىقدارىنى يۈكلىيەلمىدى.';
 
   @override
-  String get adminMediaOverviewSubtitle =>
-      'بۇ مۇلازىمېتىردا قانچىلىك مەزمۇن بارلىقىنى تېز ئوقۇڭ.';
+  String get adminMediaOverviewSubtitle => 'بۇ مۇلازىمېتىردا قانچىلىك مەزمۇن بارلىقىنى تېز ئوقۇڭ.';
 
   @override
   String adminPluginUpdatesAvailable(int count) {
@@ -8816,8 +8304,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminServerRebootInProgress => 'مۇلازىمېتىر قايتا قوزغىتىلىۋاتىدۇ';
 
   @override
-  String get adminServerRebootMessage =>
-      'مۇلازىمېتىرنى قايتا قوزغىتىش باسقۇچىدا ، BooPlayer نى قايتا قوزغىتىڭ';
+  String get adminServerRebootMessage => 'مۇلازىمېتىرنى قايتا قوزغىتىش باسقۇچىدا ، BooPlayer نى قايتا قوزغىتىڭ';
 
   @override
   String get adminActiveSessions => 'ئاكتىپ يىغىن';
@@ -9042,8 +8529,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminBrowseFilesystem => 'مۇلازىمېتىر ھۆججەت سىستېمىسىنى كۆرۈڭ:';
 
   @override
-  String get adminPreferredMetadataLanguage =>
-      'ياقتۇرىدىغان مېتا سانلىق مەلۇمات تىلى';
+  String get adminPreferredMetadataLanguage => 'ياقتۇرىدىغان مېتا سانلىق مەلۇمات تىلى';
 
   @override
   String get adminMetadataLanguageHint => 'مەسىلەن en, de, fr';
@@ -9083,8 +8569,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminLibNoDownloaders =>
-      'بۇ مۇلازىمېتىر بۇ ئامبار تىپى ئۈچۈن چۈشۈرگۈچ تەمىنلىمەيدۇ.';
+  String get adminLibNoDownloaders => 'بۇ مۇلازىمېتىر بۇ ئامبار تىپى ئۈچۈن چۈشۈرگۈچ تەمىنلىمەيدۇ.';
 
   @override
   String get adminLibrarySectionGeneral => 'ئادەتتىكى';
@@ -9114,15 +8599,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibRealtimeMonitor => 'دەل ۋاقىتلىق كۆزىتىشنى قوزغىتىش';
 
   @override
-  String get adminLibRealtimeMonitorHint =>
-      'ھۆججەت ئۆزگىرىشلىرىنى بايقاپ ئۆزلۈكىدىن بىر تەرەپ قىلىدۇ.';
+  String get adminLibRealtimeMonitorHint => 'ھۆججەت ئۆزگىرىشلىرىنى بايقاپ ئۆزلۈكىدىن بىر تەرەپ قىلىدۇ.';
 
   @override
   String get adminLibEnablePhotos => 'سۈرەتلەرنى كۆرسىتىش';
 
   @override
-  String get adminLibSaveLocalMetadata =>
-      'بېزەك رەسىملىرىنى مېدىيا قىسقۇچلىرىغا ساقلاش';
+  String get adminLibSaveLocalMetadata => 'بېزەك رەسىملىرىنى مېدىيا قىسقۇچلىرىغا ساقلاش';
 
   @override
   String get adminLibRefreshInterval => 'مېتا ئۇچۇرنى ئاپتوماتىك يېڭىلاش';
@@ -9140,12 +8623,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibDisplaySection => 'ئامبار كۆرسىتىلىشى';
 
   @override
-  String get adminLibFolderView =>
-      'ئاددىي مېدىيا قىسقۇچلىرىنى كۆرسىتىدىغان قىسقۇچ كۆرۈنۈشىنى كۆرسىتىش';
+  String get adminLibFolderView => 'ئاددىي مېدىيا قىسقۇچلىرىنى كۆرسىتىدىغان قىسقۇچ كۆرۈنۈشىنى كۆرسىتىش';
 
   @override
-  String get adminLibSpecialsInSeasons =>
-      'ئالاھىدە بۆلۈملەرنى تارقىتىلغان پەسىللىرى ئىچىدە كۆرسىتىش';
+  String get adminLibSpecialsInSeasons => 'ئالاھىدە بۆلۈملەرنى تارقىتىلغان پەسىللىرى ئىچىدە كۆرسىتىش';
 
   @override
   String get adminLibGroupMovies => 'كىنولارنى توپلاملارغا گۇرۇپپىلاش';
@@ -9154,8 +8635,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibGroupShows => 'تىياتىرلارنى توپلاملارغا گۇرۇپپىلاش';
 
   @override
-  String get adminLibExternalSuggestions =>
-      'تەۋسىيەلەردە سىرتقى مەزمۇنلارنى كۆرسىتىش';
+  String get adminLibExternalSuggestions => 'تەۋسىيەلەردە سىرتقى مەزمۇنلارنى كۆرسىتىش';
 
   @override
   String get adminLibDateAddedSection => 'قوشۇلغان چېسلا ھەرىكىتى';
@@ -9182,8 +8662,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibDummyChapterDuration => 'ساختا باب ئۇزۇنلۇقى (سېكۇنت)';
 
   @override
-  String get adminLibDummyChapterDurationHint =>
-      'بابى يوق مېدىيا ئۈچۈن ھاسىللىنىدىغان بابلارنىڭ ئۇزۇنلۇقى. تاقاش ئۈچۈن 0 قىلىڭ.';
+  String get adminLibDummyChapterDurationHint => 'بابى يوق مېدىيا ئۈچۈن ھاسىللىنىدىغان بابلارنىڭ ئۇزۇنلۇقى. تاقاش ئۈچۈن 0 قىلىڭ.';
 
   @override
   String get adminLibChapterImageResolution => 'باب رەسىمى ئېنىقلىقى';
@@ -9192,24 +8671,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibNfoTitle => 'NFO تەڭشەكلىرى';
 
   @override
-  String get adminLibNfoHelp =>
-      'NFO مېتا ئۇچۇرى Kodi ۋە شۇنىڭغا ئوخشاش خېرىدارلار بىلەن ماس كېلىدۇ. تەڭشەكلەر NFO مېتا ئۇچۇرى ساقلايدىغان بارلىق ئامبارلارغا قوللىنىلىدۇ.';
+  String get adminLibNfoHelp => 'NFO مېتا ئۇچۇرى Kodi ۋە شۇنىڭغا ئوخشاش خېرىدارلار بىلەن ماس كېلىدۇ. تەڭشەكلەر NFO مېتا ئۇچۇرى ساقلايدىغان بارلىق ئامبارلارغا قوللىنىلىدۇ.';
 
   @override
-  String get adminLibKodiUser =>
-      'NFO ھۆججەتلىرىدە كۆرۈش سانلىق مەلۇماتى ساقلىنىدىغان ئىشلەتكۈچى';
+  String get adminLibKodiUser => 'NFO ھۆججەتلىرىدە كۆرۈش سانلىق مەلۇماتى ساقلىنىدىغان ئىشلەتكۈچى';
 
   @override
-  String get adminLibSaveImagePaths =>
-      'رەسىم يوللىرىنى NFO ھۆججەتلىرى ئىچىگە ساقلاش';
+  String get adminLibSaveImagePaths => 'رەسىم يوللىرىنى NFO ھۆججەتلىرى ئىچىگە ساقلاش';
 
   @override
-  String get adminLibPathSubstitution =>
-      'NFO رەسىم يوللىرى ئۈچۈن يول ئالماشتۇرۇشنى قوزغىتىش';
+  String get adminLibPathSubstitution => 'NFO رەسىم يوللىرى ئۈچۈن يول ئالماشتۇرۇشنى قوزغىتىش';
 
   @override
-  String get adminLibExtraThumbs =>
-      'extrafanart رەسىملىرىنى extrathumbs قىسقۇچىغا كۆچۈرۈش';
+  String get adminLibExtraThumbs => 'extrafanart رەسىملىرىنى extrathumbs قىسقۇچىغا كۆچۈرۈش';
 
   @override
   String get adminLibNone => 'يوق';
@@ -9223,16 +8697,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibEmbeddedTitles => 'سىڭدۈرۈلگەن ماۋزۇلارنى ئىشلىتىش';
 
   @override
-  String get adminLibEmbeddedExtrasTitles =>
-      'قوشۇمچىلار ئۈچۈن سىڭدۈرۈلگەن ماۋزۇلارنى ئىشلىتىش';
+  String get adminLibEmbeddedExtrasTitles => 'قوشۇمچىلار ئۈچۈن سىڭدۈرۈلگەن ماۋزۇلارنى ئىشلىتىش';
 
   @override
-  String get adminLibEmbeddedEpisodeInfos =>
-      'سىڭدۈرۈلگەن بۆلۈم ئۇچۇرىنى ئىشلىتىش';
+  String get adminLibEmbeddedEpisodeInfos => 'سىڭدۈرۈلگەن بۆلۈم ئۇچۇرىنى ئىشلىتىش';
 
   @override
-  String get adminLibAllowEmbeddedSubtitles =>
-      'سىڭدۈرۈلگەن ئېكران خېتىگە يول قويۇش';
+  String get adminLibAllowEmbeddedSubtitles => 'سىڭدۈرۈلگەن ئېكران خېتىگە يول قويۇش';
 
   @override
   String get adminLibEmbeddedAllowAll => 'ھەممىسىگە يول قويۇش';
@@ -9247,43 +8718,34 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibEmbeddedAllowNone => 'يوق';
 
   @override
-  String get adminLibSkipIfEmbeddedSubs =>
-      'سىڭدۈرۈلگەن ئېكران خېتى بولسا چۈشۈرۈشتىن ئاتلاش';
+  String get adminLibSkipIfEmbeddedSubs => 'سىڭدۈرۈلگەن ئېكران خېتى بولسا چۈشۈرۈشتىن ئاتلاش';
 
   @override
-  String get adminLibSkipIfAudioMatches =>
-      'ئاۋاز يولى چۈشۈرۈش تىلىغا ماس كەلسە چۈشۈرۈشتىن ئاتلاش';
+  String get adminLibSkipIfAudioMatches => 'ئاۋاز يولى چۈشۈرۈش تىلىغا ماس كەلسە چۈشۈرۈشتىن ئاتلاش';
 
   @override
-  String get adminLibRequirePerfectMatch =>
-      'ئېكران خېتىنىڭ پۈتۈنلەي ماس كېلىشىنى تەلەپ قىلىش';
+  String get adminLibRequirePerfectMatch => 'ئېكران خېتىنىڭ پۈتۈنلەي ماس كېلىشىنى تەلەپ قىلىش';
 
   @override
-  String get adminLibSaveSubtitlesWithMedia =>
-      'ئېكران خېتىنى مېدىيا قىسقۇچلىرىغا ساقلاش';
+  String get adminLibSaveSubtitlesWithMedia => 'ئېكران خېتىنى مېدىيا قىسقۇچلىرىغا ساقلاش';
 
   @override
   String get adminLibChapterImageExtraction => 'باب رەسىملىرىنى ئاجرىتىش';
 
   @override
-  String get adminLibChapterImagesDuringScan =>
-      'ئامبار سايىلەش جەريانىدا باب رەسىملىرىنى ئاجرىتىش';
+  String get adminLibChapterImagesDuringScan => 'ئامبار سايىلەش جەريانىدا باب رەسىملىرىنى ئاجرىتىش';
 
   @override
-  String get adminLibTrickplayExtraction =>
-      'Trickplay رەسىم ئاجرىتىشنى قوزغىتىش';
+  String get adminLibTrickplayExtraction => 'Trickplay رەسىم ئاجرىتىشنى قوزغىتىش';
 
   @override
-  String get adminLibTrickplayDuringScan =>
-      'ئامبار سايىلەش جەريانىدا trickplay رەسىملىرىنى ئاجرىتىش';
+  String get adminLibTrickplayDuringScan => 'ئامبار سايىلەش جەريانىدا trickplay رەسىملىرىنى ئاجرىتىش';
 
   @override
-  String get adminLibSaveTrickplayWithMedia =>
-      'Trickplay رەسىملىرىنى مېدىيا قىسقۇچلىرىغا ساقلاش';
+  String get adminLibSaveTrickplayWithMedia => 'Trickplay رەسىملىرىنى مېدىيا قىسقۇچلىرىغا ساقلاش';
 
   @override
-  String get adminLibAutomaticSeriesGrouping =>
-      'كۆپ قىسقۇچقا تارقالغان تىياتىرلارنى ئاپتوماتىك بىرلەشتۈرۈش';
+  String get adminLibAutomaticSeriesGrouping => 'كۆپ قىسقۇچقا تارقالغان تىياتىرلارنى ئاپتوماتىك بىرلەشتۈرۈش';
 
   @override
   String get adminLibSeasonZeroName => 'نۆل-پەسىل كۆرسىتىلىش ئىسمى';
@@ -9292,12 +8754,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLibLufsScan => 'ئاۋاز نورمىلاش ئۈچۈن LUFS سايىلەشنى قوزغىتىش';
 
   @override
-  String get adminLibPreferNonstandardArtist =>
-      'ئۆلچەمدىن باشقا سەنئەتكار بەلگىسىنى ئالدىن تاللاش';
+  String get adminLibPreferNonstandardArtist => 'ئۆلچەمدىن باشقا سەنئەتكار بەلگىسىنى ئالدىن تاللاش';
 
   @override
-  String get adminLibAutoAddToCollection =>
-      'كىنولارنى توپلاملارغا ئاپتوماتىك قوشۇش';
+  String get adminLibAutoAddToCollection => 'كىنولارنى توپلاملارغا ئاپتوماتىك قوشۇش';
 
   @override
   String get adminLibraryNameRequired => 'كۈتۈپخانىنىڭ ئىسمى تەلەپ قىلىنىدۇ';
@@ -9399,8 +8859,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get admin => 'باشقۇرغۇچى';
 
   @override
-  String get adminFullAccessWarning =>
-      'باشقۇرغۇچى مۇلازىمېتىرنى تولۇق زىيارەت قىلالايدۇ. ئېھتىيات بىلەن بېرىڭ.';
+  String get adminFullAccessWarning => 'باشقۇرغۇچى مۇلازىمېتىرنى تولۇق زىيارەت قىلالايدۇ. ئېھتىيات بىلەن بېرىڭ.';
 
   @override
   String get administrator => 'باشقۇرغۇچى';
@@ -9421,8 +8880,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminAllowRemuxing => 'قايتا ئىشلەشكە يول قويۇڭ';
 
   @override
-  String get adminForceRemoteTranscoding =>
-      'يىراق مۇساپىلىك مەنبەدىن ھالقىشنى زورلاش';
+  String get adminForceRemoteTranscoding => 'يىراق مۇساپىلىك مەنبەدىن ھالقىشنى زورلاش';
 
   @override
   String get adminAllowContentDownloading => 'مەزمۇن چۈشۈرۈشكە يول قويۇڭ';
@@ -9431,12 +8889,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminAllowPublicSharing => 'ئاممىۋى ئورتاقلىشىشقا يول قويۇڭ';
 
   @override
-  String get adminAllowRemoteControl =>
-      'باشقا ئىشلەتكۈچىلەرنىڭ يىراقتىن كونترول قىلىشىغا يول قويۇڭ';
+  String get adminAllowRemoteControl => 'باشقا ئىشلەتكۈچىلەرنىڭ يىراقتىن كونترول قىلىشىغا يول قويۇڭ';
 
   @override
-  String get adminAllowSharedDeviceControl =>
-      'ئورتاق ئۈسكۈنىنى كونترول قىلىشقا يول قويۇڭ';
+  String get adminAllowSharedDeviceControl => 'ئورتاق ئۈسكۈنىنى كونترول قىلىشقا يول قويۇڭ';
 
   @override
   String get adminAllowRemoteAccess => 'يىراقتىن زىيارەت قىلىشقا يول قويۇڭ';
@@ -9451,8 +8907,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminAllowLiveTvAccess => 'Live TV زىيارەت قىلىشىغا يول قويۇڭ';
 
   @override
-  String get adminAllowLiveTvManagement =>
-      'نەق مەيدان تېلېۋىزىيە باشقۇرۇشىغا يول قويۇڭ';
+  String get adminAllowLiveTvManagement => 'نەق مەيدان تېلېۋىزىيە باشقۇرۇشىغا يول قويۇڭ';
 
   @override
   String get adminAllowCollectionManagement => 'يىغىپ باشقۇرۇشقا يول قويۇڭ';
@@ -9464,8 +8919,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminAllowLyricManagement => 'لىرىك باشقۇرۇشقا يول قويۇڭ';
 
   @override
-  String get adminEnableAllLibraryAccess =>
-      'بارلىق كۈتۈپخانىلارنى زىيارەت قىلالايسىز';
+  String get adminEnableAllLibraryAccess => 'بارلىق كۈتۈپخانىلارنى زىيارەت قىلالايسىز';
 
   @override
   String get adminChangePassword => 'پارولنى ئۆزگەرتىش';
@@ -9504,19 +8958,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminParentalControl => 'ئاتا-ئانا كونتروللۇقى';
 
   @override
-  String get adminMaxParentalRating =>
-      'يول قويۇلىدىغان ئەڭ يۇقىرى ياش چەكلىمىسى';
+  String get adminMaxParentalRating => 'يول قويۇلىدىغان ئەڭ يۇقىرى ياش چەكلىمىسى';
 
   @override
-  String get adminMaxParentalRatingHint =>
-      'بۇنىڭدىن يۇقىرى باھالانغان مەزمۇنلار بۇ ئىشلەتكۈچىدىن يوشۇرۇلىدۇ.';
+  String get adminMaxParentalRatingHint => 'بۇنىڭدىن يۇقىرى باھالانغان مەزمۇنلار بۇ ئىشلەتكۈچىدىن يوشۇرۇلىدۇ.';
 
   @override
   String get adminParentalRatingNone => 'يوق';
 
   @override
-  String get adminBlockUnratedItems =>
-      'باھا ئۇچۇرى يوق ياكى تونۇلمايدىغان تۈرلەرنى چەكلەش';
+  String get adminBlockUnratedItems => 'باھا ئۇچۇرى يوق ياكى تونۇلمايدىغان تۈرلەرنى چەكلەش';
 
   @override
   String get adminUnratedBook => 'كىتابلار';
@@ -9543,8 +8994,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminAccessSchedules => 'زىيارەت ۋاقىت جەدۋەللىرى';
 
   @override
-  String get adminAccessSchedulesHint =>
-      'پەقەت تۆۋەندىكى بەلگىلەنگەن ۋاقىتلاردىلا زىيارەتكە يول قويىدۇ. جەدۋەل بەلگىلەنمىسە پۈتۈن كۈن زىيارەتكە يول قويۇلىدۇ.';
+  String get adminAccessSchedulesHint => 'پەقەت تۆۋەندىكى بەلگىلەنگەن ۋاقىتلاردىلا زىيارەتكە يول قويىدۇ. جەدۋەل بەلگىلەنمىسە پۈتۈن كۈن زىيارەتكە يول قويۇلىدۇ.';
 
   @override
   String get adminAddSchedule => 'جەدۋەل قوشۇش';
@@ -9592,15 +9042,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminAllowedTags => 'يول قويۇلغان بەلگىلەر';
 
   @override
-  String get adminAllowedTagsHint =>
-      'پەقەت بۇ بەلگىلەر بار مەزمۇنلارلا كۆرسىتىلىدۇ. ھەممىسىگە يول قويۇش ئۈچۈن قۇرۇق قويۇڭ.';
+  String get adminAllowedTagsHint => 'پەقەت بۇ بەلگىلەر بار مەزمۇنلارلا كۆرسىتىلىدۇ. ھەممىسىگە يول قويۇش ئۈچۈن قۇرۇق قويۇڭ.';
 
   @override
   String get adminBlockedTags => 'چەكلەنگەن بەلگىلەر';
 
   @override
-  String get adminBlockedTagsHint =>
-      'بۇ بەلگىلەر بار مەزمۇنلار بۇ ئىشلەتكۈچىدىن يوشۇرۇلىدۇ.';
+  String get adminBlockedTagsHint => 'بۇ بەلگىلەر بار مەزمۇنلار بۇ ئىشلەتكۈچىدىن يوشۇرۇلىدۇ.';
 
   @override
   String get adminAddTag => 'بەلگە قوشۇش';
@@ -9612,19 +9060,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPasswordResetProvider => 'پارول ئەسلىگە قايتۇرۇش تەمىنلىگۈچى';
 
   @override
-  String get adminLoginAttemptsBeforeLockout =>
-      'قۇلۇپلىنىشتىن بۇرۇنقى ئەڭ كۆپ مەغلۇپ كىرىش سىنىقى';
+  String get adminLoginAttemptsBeforeLockout => 'قۇلۇپلىنىشتىن بۇرۇنقى ئەڭ كۆپ مەغلۇپ كىرىش سىنىقى';
 
   @override
-  String get adminLoginAttemptsHint =>
-      'سۈكۈتتىكى ئۈچۈن 0، قۇلۇپلاشنى تاقاش ئۈچۈن -1 قىلىڭ.';
+  String get adminLoginAttemptsHint => 'سۈكۈتتىكى ئۈچۈن 0، قۇلۇپلاشنى تاقاش ئۈچۈن -1 قىلىڭ.';
 
   @override
   String get adminSyncPlayAccess => 'SyncPlay زىيارىتى';
 
   @override
-  String get adminSyncPlayCreateAndJoin =>
-      'گۇرۇپپا قۇرۇش ۋە قوشۇلۇشقا يول قويۇش';
+  String get adminSyncPlayCreateAndJoin => 'گۇرۇپپا قۇرۇش ۋە قوشۇلۇشقا يول قويۇش';
 
   @override
   String get adminSyncPlayJoin => 'گۇرۇپپىغا قوشۇلۇشقا يول قويۇش';
@@ -9633,12 +9078,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminSyncPlayNone => 'زىيارەت يوق';
 
   @override
-  String get adminContentDeletionFolders =>
-      'مەزمۇن ئۆچۈرۈشكە يول قويۇلىدىغان جايلار';
+  String get adminContentDeletionFolders => 'مەزمۇن ئۆچۈرۈشكە يول قويۇلىدىغان جايلار';
 
   @override
-  String get adminResetPasswordWarning =>
-      'بۇ پارولنى ئۆچۈرۈۋېتىدۇ. ئىشلەتكۈچى پارولسىز كىرەلەيدۇ.';
+  String get adminResetPasswordWarning => 'بۇ پارولنى ئۆچۈرۈۋېتىدۇ. ئىشلەتكۈچى پارولسىز كىرەلەيدۇ.';
 
   @override
   String adminServerReturnedHttp(int status) {
@@ -9670,8 +9113,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminApiKeyCreated => 'API ئاچقۇچ قۇرۇلدى';
 
   @override
-  String get adminApiKeyCreatedNoToken =>
-      'ئاچقۇچ مۇۋەپپەقىيەتلىك قۇرۇلدى. مۇلازىمېتىر بەلگە قايتۇرمىدى. مۇلازىمېتىر API كۇنۇپكىسىنى تەكشۈرۈڭ.';
+  String get adminApiKeyCreatedNoToken => 'ئاچقۇچ مۇۋەپپەقىيەتلىك قۇرۇلدى. مۇلازىمېتىر بەلگە قايتۇرمىدى. مۇلازىمېتىر API كۇنۇپكىسىنى تەكشۈرۈڭ.';
 
   @override
   String get adminKeyCopied => 'كۇنۇپكا تاختىسىغا كۆچۈرۈلگەن';
@@ -9682,8 +9124,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminKeyTokenMissing =>
-      'مۇلازىمېتىرنىڭ ئىنكاسىدىن يوقاپ كەتكەن ئاچقۇچ بەلگىسى';
+  String get adminKeyTokenMissing => 'مۇلازىمېتىرنىڭ ئىنكاسىدىن يوقاپ كەتكەن ئاچقۇچ بەلگىسى';
 
   @override
   String get adminRevokeApiKey => 'API ئاچقۇچىنى بىكار قىلىڭ';
@@ -9751,8 +9192,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminBackupPathMissing =>
-      'مۇلازىمېتىرنىڭ ئىنكاسىدا زاپاسلاش يولى يوقاپ كەتتى';
+  String get adminBackupPathMissing => 'مۇلازىمېتىرنىڭ ئىنكاسىدا زاپاسلاش يولى يوقاپ كەتتى';
 
   @override
   String adminBackupManifest(String name) {
@@ -9832,8 +9272,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminNoScheduledTasks => 'پىلانلانغان ۋەزىپە تېپىلمىدى';
 
   @override
-  String get adminNoTasksMatchFilter =>
-      'نۆۋەتتىكى سۈزگۈچكە ھېچقانداق ۋەزىپە ماس كەلمەيدۇ';
+  String get adminNoTasksMatchFilter => 'نۆۋەتتىكى سۈزگۈچكە ھېچقانداق ۋەزىپە ماس كەلمەيدۇ';
 
   @override
   String adminTaskStartFailed(String error) {
@@ -9926,8 +9365,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminNoPluginsMatchSearch =>
-      'ھېچقانداق قىستۇرما ئىزدىشىڭىزگە ماس كەلمەيدۇ';
+  String get adminNoPluginsMatchSearch => 'ھېچقانداق قىستۇرما ئىزدىشىڭىزگە ماس كەلمەيدۇ';
 
   @override
   String get adminNoPluginsInstalled => 'قىستۇرما ئورنىتىلمىدى';
@@ -9943,8 +9381,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminNoPackagesMatchSearch =>
-      'ھېچقانداق ئورالما سىزنىڭ ئىزدىشىڭىزگە ماس كەلمەيدۇ';
+  String get adminNoPackagesMatchSearch => 'ھېچقانداق ئورالما سىزنىڭ ئىزدىشىڭىزگە ماس كەلمەيدۇ';
 
   @override
   String get adminNoPackagesAvailable => 'ئورالما يوق';
@@ -9953,8 +9390,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminExperimentalIntegration => 'تەجرىبە بىر گەۋدىلەشتۈرۈش';
 
   @override
-  String get adminExperimentalWarning =>
-      'قىستۇرما تەڭشەكلىرىنى بىرلەشتۈرۈش يەنىلا سىناق. بەزى تەڭشەك بەتلىرى توغرا كۆرسىتىلمەسلىكى مۇمكىن.';
+  String get adminExperimentalWarning => 'قىستۇرما تەڭشەكلىرىنى بىرلەشتۈرۈش يەنىلا سىناق. بەزى تەڭشەك بەتلىرى توغرا كۆرسىتىلمەسلىكى مۇمكىن.';
 
   @override
   String get continueAction => 'داۋاملاشتۇر';
@@ -10052,8 +9488,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminServerName => 'مۇلازىمېتىر ئىسمى';
 
   @override
-  String get adminPreferredMetadataCountry =>
-      'ياقتۇرىدىغان مېتا سانلىق مەلۇمات دۆلىتى';
+  String get adminPreferredMetadataCountry => 'ياقتۇرىدىغان مېتا سانلىق مەلۇمات دۆلىتى';
 
   @override
   String get adminCachePath => 'كەش يولى';
@@ -10077,15 +9512,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminLoginDisclaimer => 'كىرىشنى رەت قىلىش';
 
   @override
-  String get adminLoginDisclaimerHint =>
-      'كىرىش جەدۋىلىنىڭ ئاستىدا HTML كۆرسىتىلدى';
+  String get adminLoginDisclaimerHint => 'كىرىش جەدۋىلىنىڭ ئاستىدا HTML كۆرسىتىلدى';
 
   @override
   String get adminCustomCss => 'ئىختىيارى CSS';
 
   @override
-  String get adminCustomCssHint =>
-      'ئىختىيارى CSS تور كۆرۈنمە يۈزىگە قوللىنىلدى';
+  String get adminCustomCssHint => 'ئىختىيارى CSS تور كۆرۈنمە يۈزىگە قوللىنىلدى';
 
   @override
   String get adminEnableSplashScreen => 'چاقماق ئېكرانىنى قوزغىتىڭ';
@@ -10094,12 +9527,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminStreamingLoadFailed => 'ئېقىم تەڭشىكىنى يۈكلىيەلمىدى';
 
   @override
-  String get adminStreamingDescription =>
-      'يىراقتىن ئۇلىنىش ئۈچۈن يەرشارى ئېقىمى bitrate چەكلىمىسىنى بەلگىلەڭ.';
+  String get adminStreamingDescription => 'يىراقتىن ئۇلىنىش ئۈچۈن يەرشارى ئېقىمى bitrate چەكلىمىسىنى بەلگىلەڭ.';
 
   @override
-  String get adminRemoteBitrateLimitMbps =>
-      'يىراقتىكى خېرىدار بىت چەكلىمىسى (Mbps)';
+  String get adminRemoteBitrateLimitMbps => 'يىراقتىكى خېرىدار بىت چەكلىمىسى (Mbps)';
 
   @override
   String get adminLeaveEmptyForUnlimited => 'بوش قالدۇرۇڭ ياكى 0 چەكسىز';
@@ -10144,19 +9575,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminThrottleBuffering => 'غەملەشنى چەكلەش';
 
   @override
-  String get adminTrickplayLoadFailed =>
-      'Trickplay تەڭشەكلىرىنى يۈكلەش مەغلۇپ بولدى';
+  String get adminTrickplayLoadFailed => 'Trickplay تەڭشەكلىرىنى يۈكلەش مەغلۇپ بولدى';
 
   @override
   String get adminEnableHardwareAcceleration => 'قاتتىق دېتالنى تېزلىتىش';
 
   @override
-  String get adminEnableKeyFrameExtraction =>
-      'ئاچقۇچ رامكىسىنىلا چىقىرىشنى قوزغىتىڭ';
+  String get adminEnableKeyFrameExtraction => 'ئاچقۇچ رامكىسىنىلا چىقىرىشنى قوزغىتىڭ';
 
   @override
-  String get adminKeyFrameSubtitle =>
-      'تېخىمۇ تېز ، ئەمما ئېنىقلىق دەرىجىسى تۆۋەن';
+  String get adminKeyFrameSubtitle => 'تېخىمۇ تېز ، ئەمما ئېنىقلىق دەرىجىسى تۆۋەن';
 
   @override
   String get adminScanBehavior => 'سىكانېرلاش ھەرىكىتى';
@@ -10183,8 +9611,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminTileHeight => 'كاھىش ئېگىزلىكى';
 
   @override
-  String get adminQualitySubtitle =>
-      'تۆۋەن قىممەت = تېخىمۇ سۈپەتلىك ، چوڭ ھۆججەتلەر';
+  String get adminQualitySubtitle => 'تۆۋەن قىممەت = تېخىمۇ سۈپەتلىك ، چوڭ ھۆججەتلەر';
 
   @override
   String get adminProcessThreads => 'تېما بىر تەرەپ قىلىش';
@@ -10193,45 +9620,37 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminResumeLoadFailed => 'ئەسلىگە كەلتۈرۈش تەڭشىكىنى يۈكلىيەلمىدى';
 
   @override
-  String get adminResumeDescription =>
-      'مەزمۇننى قىسمەن ئوينىغان ياكى تولۇق ئوينىغان دەپ بەلگىلەڭ.';
+  String get adminResumeDescription => 'مەزمۇننى قىسمەن ئوينىغان ياكى تولۇق ئوينىغان دەپ بەلگىلەڭ.';
 
   @override
   String get adminMinResumePercentage => 'ئەڭ تۆۋەن ئەسلىگە كەلتۈرۈش نىسبىتى';
 
   @override
-  String get adminMinResumeSubtitle =>
-      'ئىلگىرىلەشنى تېجەش ئۈچۈن مەزمۇن چوقۇم بۇ پىرسەنتتىن ئېشىپ كېتىشى كېرەك';
+  String get adminMinResumeSubtitle => 'ئىلگىرىلەشنى تېجەش ئۈچۈن مەزمۇن چوقۇم بۇ پىرسەنتتىن ئېشىپ كېتىشى كېرەك';
 
   @override
   String get adminMaxResumePercentage => 'ئەڭ يۇقىرى ئەسلىگە كەلتۈرۈش نىسبىتى';
 
   @override
-  String get adminMaxResumeSubtitle =>
-      'بۇ نىسبەتتىن كېيىن مەزمۇن تولۇق ئوينىلىدۇ';
+  String get adminMaxResumeSubtitle => 'بۇ نىسبەتتىن كېيىن مەزمۇن تولۇق ئوينىلىدۇ';
 
   @override
-  String get adminMinResumeDuration =>
-      'ئەڭ تۆۋەن ئەسلىگە كەلتۈرۈش ۋاقتى (سېكۇنت)';
+  String get adminMinResumeDuration => 'ئەڭ تۆۋەن ئەسلىگە كەلتۈرۈش ۋاقتى (سېكۇنت)';
 
   @override
-  String get adminMinResumeDurationSubtitle =>
-      'بۇنىڭدىن قىسقا تۈرلەر ئەسلىگە كەلتۈرۈلمەيدۇ';
+  String get adminMinResumeDurationSubtitle => 'بۇنىڭدىن قىسقا تۈرلەر ئەسلىگە كەلتۈرۈلمەيدۇ';
 
   @override
-  String get adminMinAudiobookResume =>
-      'ئەڭ تۆۋەن ئاۋازلىق كىتابنىڭ ئەسلىگە كېلىش نىسبىتى';
+  String get adminMinAudiobookResume => 'ئەڭ تۆۋەن ئاۋازلىق كىتابنىڭ ئەسلىگە كېلىش نىسبىتى';
 
   @override
-  String get adminMaxAudiobookResume =>
-      'ئەڭ يۇقىرى ئاۋازلىق كىتابنىڭ ئەسلىگە كېلىش نىسبىتى';
+  String get adminMaxAudiobookResume => 'ئەڭ يۇقىرى ئاۋازلىق كىتابنىڭ ئەسلىگە كېلىش نىسبىتى';
 
   @override
   String get adminNetworkingLoadFailed => 'تور تەڭشىكىنى يۈكلىيەلمىدى';
 
   @override
-  String get adminNetworkingWarning =>
-      'تور تەڭشىكىنى ئۆزگەرتىش مۇلازىمېتىرنى قايتا قوزغىتىشنى تەلەپ قىلىشى مۇمكىن.';
+  String get adminNetworkingWarning => 'تور تەڭشىكىنى ئۆزگەرتىش مۇلازىمېتىرنى قايتا قوزغىتىشنى تەلەپ قىلىشى مۇمكىن.';
 
   @override
   String get adminEnableRemoteAccess => 'يىراقتىن زىيارەت قىلىشنى قوزغىتىڭ';
@@ -10299,8 +9718,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get recursive => 'تەكرار';
 
   @override
-  String get adminReplaceAllMetadata =>
-      'بارلىق مېتا سانلىق مەلۇماتلارنى ئالماشتۇرۇڭ';
+  String get adminReplaceAllMetadata => 'بارلىق مېتا سانلىق مەلۇماتلارنى ئالماشتۇرۇڭ';
 
   @override
   String get adminMetadataRefreshRequested => 'Metadata يېڭىلاش تەلەپ قىلىندى';
@@ -10317,8 +9735,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminRemoteResults => 'يىراقتىن نەتىجە';
 
   @override
-  String get adminRemoteMetadataApplied =>
-      'يىراقتىكى مېتا سانلىق مەلۇمات قوللىنىلدى';
+  String get adminRemoteMetadataApplied => 'يىراقتىكى مېتا سانلىق مەلۇمات قوللىنىلدى';
 
   @override
   String adminRemoteSearchFailed(String error) {
@@ -10340,8 +9757,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataEditorLoadFailed =>
-      'مېتا سانلىق مەلۇمات تەھرىرلىگۈچنى يۈكلىيەلمىدى';
+  String get adminMetadataEditorLoadFailed => 'مېتا سانلىق مەلۇمات تەھرىرلىگۈچنى يۈكلىيەلمىدى';
 
   @override
   String get adminNoPeopleEntries => 'ئادەم كىرگۈزمەيدۇ';
@@ -10423,19 +9839,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminTunerCount => 'بىرلا ۋاقىتتىكى ئۇلىنىش چېكى';
 
   @override
-  String get adminTunerCountHelp =>
-      'تيۇنېرنىڭ بىرلا ۋاقىتتا يول قويىدىغان ئەڭ كۆپ ئېقىم سانى. چەكسىز ئۈچۈن 0 قىلىڭ.';
+  String get adminTunerCountHelp => 'تيۇنېرنىڭ بىرلا ۋاقىتتا يول قويىدىغان ئەڭ كۆپ ئېقىم سانى. چەكسىز ئۈچۈن 0 قىلىڭ.';
 
   @override
   String get adminTunerFallbackBitrate => 'زاپاس ئەڭ يۇقىرى ئېقىم بىت نىسبىتى';
 
   @override
-  String get adminTunerImportFavoritesOnly =>
-      'پەقەت ئامراق قاناللارنىلا ئەكىرىش';
+  String get adminTunerImportFavoritesOnly => 'پەقەت ئامراق قاناللارنىلا ئەكىرىش';
 
   @override
-  String get adminTunerAllowHwTranscoding =>
-      'قاتتىق دېتاللىق كود ئۆزگەرتىشكە يول قويۇش';
+  String get adminTunerAllowHwTranscoding => 'قاتتىق دېتاللىق كود ئۆزگەرتىشكە يول قويۇش';
 
   @override
   String get adminTunerAllowFmp4 => 'fMP4 كود ئۆزگەرتىش قاچىسىغا يول قويۇش';
@@ -10450,8 +9863,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminTunerIgnoreDts => 'DTS نى نەزەردىن ساقىت قىلىش';
 
   @override
-  String get adminTunerReadAtNativeFramerate =>
-      'كىرگۈزۈشنى ئەسلى كادر تېزلىكىدە ئوقۇش';
+  String get adminTunerReadAtNativeFramerate => 'كىرگۈزۈشنى ئەسلى كادر تېزلىكىدە ئوقۇش';
 
   @override
   String get adminProviderXmltv => 'XMLTV';
@@ -10518,12 +9930,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminGuideDaysAuto => 'ئاپتوماتىك';
 
   @override
-  String get adminRecordingPostProcessor =>
-      'كېيىنكى بىر تەرەپ قىلىش پروگراممىسىنىڭ يولى';
+  String get adminRecordingPostProcessor => 'كېيىنكى بىر تەرەپ قىلىش پروگراممىسىنىڭ يولى';
 
   @override
-  String get adminRecordingPostProcessorArgs =>
-      'كېيىنكى بىر تەرەپ قىلغۇچ پارامېتىرلىرى';
+  String get adminRecordingPostProcessorArgs => 'كېيىنكى بىر تەرەپ قىلغۇچ پارامېتىرلىرى';
 
   @override
   String get adminSaveRecordingNfo => 'خاتىرىلەنمە NFO مېتا ئۇچۇرىنى ساقلاش';
@@ -10543,8 +9953,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminLiveTvLoadFailed =>
-      'نەق مەيدان تېلېۋىزىيە باشقۇرۇشنى يۈكلىيەلمىدى';
+  String get adminLiveTvLoadFailed => 'نەق مەيدان تېلېۋىزىيە باشقۇرۇشنى يۈكلىيەلمىدى';
 
   @override
   String get adminTunerDevices => 'تەڭشىگۈچ ئۈسكۈنىلىرى';
@@ -10556,12 +9965,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminGuideProviders => 'يېتەكچى تەمىنلىگۈچىلەر';
 
   @override
-  String get adminGuideRefreshStarted =>
-      'جەدۋەل سانلىق مەلۇماتىنى يېڭىلاش باشلاندى';
+  String get adminGuideRefreshStarted => 'جەدۋەل سانلىق مەلۇماتىنى يېڭىلاش باشلاندى';
 
   @override
-  String get adminGuideRefreshUnavailable =>
-      'بۇ مۇلازىمېتىردا جەدۋەل يېڭىلاش ۋەزىپىسى يوق.';
+  String get adminGuideRefreshUnavailable => 'بۇ مۇلازىمېتىردا جەدۋەل يېڭىلاش ۋەزىپىسى يوق.';
 
   @override
   String get adminNoListingProviders => 'تىزىملىك ​​تەمىنلىگۈچىلەر سەپلەنمىگەن';
@@ -10570,20 +9977,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminSettingsSaved => 'تەڭشەكلەر ساقلاندى';
 
   @override
-  String get adminBackupsNotAvailable =>
-      'بۇ مۇلازىمېتىردا زاپاسلاشنى ئىشلەتكىلى بولمايدۇ.';
+  String get adminBackupsNotAvailable => 'بۇ مۇلازىمېتىردا زاپاسلاشنى ئىشلەتكىلى بولمايدۇ.';
 
   @override
-  String get adminRestoreWarning1 =>
-      'ئەسلىگە كەلتۈرۈش نۆۋەتتىكى بارلىق مۇلازىمېتىر سانلىق مەلۇماتلىرىنى زاپاس سانلىق مەلۇمات بىلەن ئالماشتۇرىدۇ.';
+  String get adminRestoreWarning1 => 'ئەسلىگە كەلتۈرۈش نۆۋەتتىكى بارلىق مۇلازىمېتىر سانلىق مەلۇماتلىرىنى زاپاس سانلىق مەلۇمات بىلەن ئالماشتۇرىدۇ.';
 
   @override
-  String get adminRestoreWarning2 =>
-      'نۆۋەتتىكى مۇلازىمېتىر تەڭشىكى ، ئىشلەتكۈچى ۋە كۈتۈپخانا سانلىق مەلۇماتلىرى يېزىلىدۇ.';
+  String get adminRestoreWarning2 => 'نۆۋەتتىكى مۇلازىمېتىر تەڭشىكى ، ئىشلەتكۈچى ۋە كۈتۈپخانا سانلىق مەلۇماتلىرى يېزىلىدۇ.';
 
   @override
-  String get adminRestoreWarning3 =>
-      'ئەسلىگە كەلگەندىن كېيىن مۇلازىمېتىر قايتا قوزغىلىدۇ.';
+  String get adminRestoreWarning3 => 'ئەسلىگە كەلگەندىن كېيىن مۇلازىمېتىر قايتا قوزغىلىدۇ.';
 
   @override
   String adminRestoreConfirmMessage(String name) {
@@ -10703,8 +10106,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminMetadataDisplayOrderAired => 'تارقىتىلغان';
 
   @override
-  String get adminMetadataDisplayOrderOriginalAirDate =>
-      'تۇنجى تارقىتىلغان ۋاقتى';
+  String get adminMetadataDisplayOrderOriginalAirDate => 'تۇنجى تارقىتىلغان ۋاقتى';
 
   @override
   String get adminMetadataDisplayOrderAbsolute => 'مۇتلەق';
@@ -10752,8 +10154,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminMetadataCountryRegion => 'دۆلەت/رايون';
 
   @override
-  String get adminMetadataInheritHelp =>
-      'يۇقىرى تۈردىن ياكى مۇلازىمېتىر سۈكۈتتىكىسىدىن تەڭشەك ئېلىش ئۈچۈن بۇنى سۈكۈتتىكى ھالەتتە قويۇڭ.';
+  String get adminMetadataInheritHelp => 'يۇقىرى تۈردىن ياكى مۇلازىمېتىر سۈكۈتتىكىسىدىن تەڭشەك ئېلىش ئۈچۈن بۇنى سۈكۈتتىكى ھالەتتە قويۇڭ.';
 
   @override
   String get adminMetadataField3DFormat => '3D فورماتى';
@@ -10837,15 +10238,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminMetadataAirDays => 'قويۇلىدىغان كۈنلەر';
 
   @override
-  String get adminMetadataLockItem =>
-      'مېتا سانلىق مەلۇماتلارنىڭ كېيىن ئۆزگىرىشىنى توسۇش ئۈچۈن بۇ تۈرنى قۇلۇپلاش';
+  String get adminMetadataLockItem => 'مېتا سانلىق مەلۇماتلارنىڭ كېيىن ئۆزگىرىشىنى توسۇش ئۈچۈن بۇ تۈرنى قۇلۇپلاش';
 
   @override
   String get adminMetadataEnabledFields => 'قوزغىتىلغان بۆلەكلەر';
 
   @override
-  String get adminMetadataEnabledFieldsHelp =>
-      'بىر بۆلەكنىڭ تاللىشىنى ئېلىۋەتسىڭىز، ئۇ قۇلۇپلىنىپ، سانلىق مەلۇماتلىرى ئۆزگەرتىلمەيدۇ.';
+  String get adminMetadataEnabledFieldsHelp => 'بىر بۆلەكنىڭ تاللىشىنى ئېلىۋەتسىڭىز، ئۇ قۇلۇپلىنىپ، سانلىق مەلۇماتلىرى ئۆزگەرتىلمەيدۇ.';
 
   @override
   String get adminMetadataLockFieldName => 'ئىسمى';
@@ -10946,8 +10345,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataImageReadFailed =>
-      'تاللانغان رەسىمنى ئوقۇش مەغلۇب بولدى';
+  String get adminMetadataImageReadFailed => 'تاللانغان رەسىمنى ئوقۇش مەغلۇب بولدى';
 
   @override
   String adminMetadataImageUploadFailed(String error) {
@@ -10960,8 +10358,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminMetadataDeleteImageContent =>
-      'بۇ نۆۋەتتىكى رەسىمنى تۈردىن چىقىرىپ تاشلايدۇ.';
+  String get adminMetadataDeleteImageContent => 'بۇ نۆۋەتتىكى رەسىمنى تۈردىن چىقىرىپ تاشلايدۇ.';
 
   @override
   String adminMetadataImageDeleteFailed(String error) {
@@ -10998,8 +10395,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPluginsRestartRequired => 'قايتا قوزغىتىش كېرەك';
 
   @override
-  String get adminPluginsNoSearchResults =>
-      'ھېچقانداق قىستۇرما ئىزدىشىڭىزگە ماس كەلمەيدۇ';
+  String get adminPluginsNoSearchResults => 'ھېچقانداق قىستۇرما ئىزدىشىڭىزگە ماس كەلمەيدۇ';
 
   @override
   String get adminPluginsNoneInstalled => 'قىستۇرما ئورنىتىلمىدى';
@@ -11008,8 +10404,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPluginsNoneActive => 'ئاكتىپ قىستۇرمىلار يوق';
 
   @override
-  String get adminPluginsNoneRequireRestart =>
-      'مۇلازىمېتىرنى قايتا قوزغىتىشنى تەلەپ قىلىدىغان قىستۇرمىلار يوق';
+  String get adminPluginsNoneRequireRestart => 'مۇلازىمېتىرنى قايتا قوزغىتىشنى تەلەپ قىلىدىغان قىستۇرمىلار يوق';
 
   @override
   String adminPluginsUpdateAvailable(String version) {
@@ -11017,12 +10412,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminPluginsUpdateAvailableGeneric =>
-      'يېڭىلاشنى ئىشلەتكىلى بولىدۇ';
+  String get adminPluginsUpdateAvailableGeneric => 'يېڭىلاشنى ئىشلەتكىلى بولىدۇ';
 
   @override
-  String get adminPluginsPendingRemoval =>
-      'قايتا قوزغىتىلغاندىن كېيىن ئېلىۋېتىشنى ساقلاۋاتىدۇ';
+  String get adminPluginsPendingRemoval => 'قايتا قوزغىتىلغاندىن كېيىن ئېلىۋېتىشنى ساقلاۋاتىدۇ';
 
   @override
   String get adminPluginsChangesPending => 'قايتا قوزغىتىشنى ساقلاۋاتىدۇ';
@@ -11042,8 +10435,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminPluginsCatalogNoSearchResults =>
-      'ھېچقانداق ئورالما سىزنىڭ ئىزدىشىڭىزگە ماس كەلمەيدۇ';
+  String get adminPluginsCatalogNoSearchResults => 'ھېچقانداق ئورالما سىزنىڭ ئىزدىشىڭىزگە ماس كەلمەيدۇ';
 
   @override
   String get adminPluginsCatalogEmpty => 'ئورالما يوق';
@@ -11057,16 +10449,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPluginDetailExperimental => 'تەجرىبە بىر گەۋدىلەشتۈرۈش';
 
   @override
-  String get adminPluginDetailExperimentalContent =>
-      'قىستۇرما تەڭشەكلىرىنى بىرلەشتۈرۈش يەنىلا سىناق. بەزى ساھە ياكى ئورۇنلاشتۇرۇشلار تېخى توغرا كۆرسىتىلمەسلىكى مۇمكىن.';
+  String get adminPluginDetailExperimentalContent => 'قىستۇرما تەڭشەكلىرىنى بىرلەشتۈرۈش يەنىلا سىناق. بەزى ساھە ياكى ئورۇنلاشتۇرۇشلار تېخى توغرا كۆرسىتىلمەسلىكى مۇمكىن.';
 
   @override
-  String get adminPluginDetailToggle404 =>
-      'قىستۇرمىنى ئالماشتۇرۇش مەغلۇب بولدى. مۇلازىمېتىر بۇ قىستۇرما نۇسخىسىنى تاپالمىدى. قىستۇرمىلارنى يېڭىلاپ سىناپ بېقىڭ.';
+  String get adminPluginDetailToggle404 => 'قىستۇرمىنى ئالماشتۇرۇش مەغلۇب بولدى. مۇلازىمېتىر بۇ قىستۇرما نۇسخىسىنى تاپالمىدى. قىستۇرمىلارنى يېڭىلاپ سىناپ بېقىڭ.';
 
   @override
-  String get adminPluginDetailToggleDioError =>
-      'قىستۇرمىنى ئالماشتۇرۇش مەغلۇب بولدى. تەپسىلاتلار ئۈچۈن مۇلازىمېتىر خاتىرىسىنى تەكشۈرۈپ بېقىڭ.';
+  String get adminPluginDetailToggleDioError => 'قىستۇرمىنى ئالماشتۇرۇش مەغلۇب بولدى. تەپسىلاتلار ئۈچۈن مۇلازىمېتىر خاتىرىسىنى تەكشۈرۈپ بېقىڭ.';
 
   @override
   String adminPluginDetailSettingsTitle(String name) {
@@ -11089,24 +10478,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPluginDetailEnablePlugin => 'قىستۇرمىنى قوزغىتىڭ';
 
   @override
-  String get adminPluginDetailRestartRequired =>
-      'ئۆزگەرتىشلەرنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن مۇلازىمېتىرنى قايتا قوزغىتىش تەلەپ قىلىنىدۇ.';
+  String get adminPluginDetailRestartRequired => 'ئۆزگەرتىشلەرنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن مۇلازىمېتىرنى قايتا قوزغىتىش تەلەپ قىلىنىدۇ.';
 
   @override
-  String get adminPluginDetailRemovalPending =>
-      'مۇلازىمېتىر قايتا قوزغىتىلغاندىن كېيىن بۇ قىستۇرما ئۆچۈرۈلىدۇ.';
+  String get adminPluginDetailRemovalPending => 'مۇلازىمېتىر قايتا قوزغىتىلغاندىن كېيىن بۇ قىستۇرما ئۆچۈرۈلىدۇ.';
 
   @override
-  String get adminPluginDetailMalfunctioned =>
-      'بۇ قىستۇرما كاشىلا كۆرۈلگەن بولۇپ ، نورمال ئىشلىمەسلىكى مۇمكىن.';
+  String get adminPluginDetailMalfunctioned => 'بۇ قىستۇرما كاشىلا كۆرۈلگەن بولۇپ ، نورمال ئىشلىمەسلىكى مۇمكىن.';
 
   @override
-  String get adminPluginDetailNotSupported =>
-      'بۇ قىستۇرمىنى نۆۋەتتىكى مۇلازىمېتىر نەشرى قوللىمايدۇ.';
+  String get adminPluginDetailNotSupported => 'بۇ قىستۇرمىنى نۆۋەتتىكى مۇلازىمېتىر نەشرى قوللىمايدۇ.';
 
   @override
-  String get adminPluginDetailSuperseded =>
-      'بۇ قىستۇرما يېڭى نەشرىگە ئالماشتۇرۇلدى.';
+  String get adminPluginDetailSuperseded => 'بۇ قىستۇرما يېڭى نەشرىگە ئالماشتۇرۇلدى.';
 
   @override
   String adminReposLoadFailed(String error) {
@@ -11133,8 +10517,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminReposEmpty => 'ئامبار سەپلەنمىدى';
 
   @override
-  String get adminReposEmptySubtitle =>
-      'ئىشلەتكىلى بولىدىغان قىستۇرمىلارنى كۆرۈش ئۈچۈن ئامبار قوشۇڭ';
+  String get adminReposEmptySubtitle => 'ئىشلەتكىلى بولىدىغان قىستۇرمىلارنى كۆرۈش ئۈچۈن ئامبار قوشۇڭ';
 
   @override
   String get adminReposUnnamed => '(نامسىز)';
@@ -11158,15 +10541,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminGeneralSettingsTitle => 'ئادەتتىكى تەڭشەكلەر';
 
   @override
-  String get adminGeneralMetadataLanguage =>
-      'ياقتۇرىدىغان مېتا سانلىق مەلۇمات تىلى';
+  String get adminGeneralMetadataLanguage => 'ياقتۇرىدىغان مېتا سانلىق مەلۇمات تىلى';
 
   @override
   String get adminGeneralMetadataLanguageHint => 'مەسىلەن en, de, fr';
 
   @override
-  String get adminGeneralMetadataCountry =>
-      'ياقتۇرىدىغان مېتا سانلىق مەلۇمات دۆلىتى';
+  String get adminGeneralMetadataCountry => 'ياقتۇرىدىغان مېتا سانلىق مەلۇمات دۆلىتى';
 
   @override
   String get adminGeneralMetadataCountryHint => 'مەسىلەن US, DE, FR';
@@ -11190,8 +10571,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminNetworkingTitle => 'تور';
 
   @override
-  String get adminNetworkingRestartWarning =>
-      'تور تەڭشىكىنى ئۆزگەرتىش مۇلازىمېتىرنى قايتا قوزغىتىشنى تەلەپ قىلىشى مۇمكىن.';
+  String get adminNetworkingRestartWarning => 'تور تەڭشىكىنى ئۆزگەرتىش مۇلازىمېتىرنى قايتا قوزغىتىشنى تەلەپ قىلىشى مۇمكىن.';
 
   @override
   String get adminNetworkingEnableHttps => 'HTTPS نى قوزغىتىڭ';
@@ -11221,15 +10601,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminBrandingLoginDisclaimer => 'كىرىشنى رەت قىلىش';
 
   @override
-  String get adminBrandingLoginDisclaimerHint =>
-      'كىرىش جەدۋىلىنىڭ ئاستىدا HTML كۆرسىتىلدى';
+  String get adminBrandingLoginDisclaimerHint => 'كىرىش جەدۋىلىنىڭ ئاستىدا HTML كۆرسىتىلدى';
 
   @override
   String get adminBrandingCustomCss => 'ئىختىيارى CSS';
 
   @override
-  String get adminBrandingCustomCssHint =>
-      'ئىختىيارى CSS تور كۆرۈنمە يۈزىگە قوللىنىلدى';
+  String get adminBrandingCustomCssHint => 'ئىختىيارى CSS تور كۆرۈنمە يۈزىگە قوللىنىلدى';
 
   @override
   String get adminBrandingEnableSplash => 'چاقماق ئېكرانىنى قوزغىتىڭ';
@@ -11241,8 +10619,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminBrandingSplashUploaded => 'قوزغىلىش ئېكرانى يېڭىلاندى';
 
   @override
-  String get adminBrandingSplashUploadFailed =>
-      'قوزغىلىش ئېكرانىنى يوللاش مەغلۇپ بولدى';
+  String get adminBrandingSplashUploadFailed => 'قوزغىلىش ئېكرانىنى يوللاش مەغلۇپ بولدى';
 
   @override
   String get adminBrandingSplashDeleted => 'قوزغىلىش ئېكرانى چىقىرىۋېتىلدى';
@@ -11263,12 +10640,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPlaybackQsvDevice => 'QSV ئۈسكۈنىسى';
 
   @override
-  String get adminPlaybackEnhancedNvdec =>
-      'كۈچەيتىلگەن NVDEC كودسىزلىغۇچنى قوزغىتىش';
+  String get adminPlaybackEnhancedNvdec => 'كۈچەيتىلگەن NVDEC كودسىزلىغۇچنى قوزغىتىش';
 
   @override
-  String get adminPlaybackPreferNativeDecoder =>
-      'سىستېمىنىڭ ئۆز قاتتىق دېتال كودسىزلىغۇچىنى ئالدىن تاللاش';
+  String get adminPlaybackPreferNativeDecoder => 'سىستېمىنىڭ ئۆز قاتتىق دېتال كودسىزلىغۇچىنى ئالدىن تاللاش';
 
   @override
   String get adminPlaybackColorDepth10Hevc => '10 بىتلىق HEVC كودسىزلاش';
@@ -11277,12 +10652,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPlaybackColorDepth10Vp9 => '10 بىتلىق VP9 كودسىزلاش';
 
   @override
-  String get adminPlaybackColorDepth10HevcRext =>
-      'HEVC RExt 8/10 بىتلىق كودسىزلاش';
+  String get adminPlaybackColorDepth10HevcRext => 'HEVC RExt 8/10 بىتلىق كودسىزلاش';
 
   @override
-  String get adminPlaybackColorDepth12HevcRext =>
-      'HEVC RExt 12 بىتلىق كودسىزلاش';
+  String get adminPlaybackColorDepth12HevcRext => 'HEVC RExt 12 بىتلىق كودسىزلاش';
 
   @override
   String get adminPlaybackHwEncodingSection => 'قاتتىق دېتال كودلاش';
@@ -11294,12 +10667,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPlaybackAllowAv1Encoding => 'AV1 كودلاشقا يول قويۇش';
 
   @override
-  String get adminPlaybackIntelLowPowerH264 =>
-      'Intel تۆۋەن قۇۋۋەتلىك H.264 كودلىغۇچنى قوزغىتىش';
+  String get adminPlaybackIntelLowPowerH264 => 'Intel تۆۋەن قۇۋۋەتلىك H.264 كودلىغۇچنى قوزغىتىش';
 
   @override
-  String get adminPlaybackIntelLowPowerHevc =>
-      'Intel تۆۋەن قۇۋۋەتلىك HEVC كودلىغۇچنى قوزغىتىش';
+  String get adminPlaybackIntelLowPowerHevc => 'Intel تۆۋەن قۇۋۋەتلىك HEVC كودلىغۇچنى قوزغىتىش';
 
   @override
   String get adminPlaybackToneMapping => 'رەڭ تونى خەرىتىلەش';
@@ -11308,16 +10679,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPlaybackEnableTonemapping => 'رەڭ تونى خەرىتىلەشنى قوزغىتىش';
 
   @override
-  String get adminPlaybackEnableVppTonemapping =>
-      'VPP رەڭ تونى خەرىتىلەشنى قوزغىتىش';
+  String get adminPlaybackEnableVppTonemapping => 'VPP رەڭ تونى خەرىتىلەشنى قوزغىتىش';
 
   @override
-  String get adminPlaybackEnableVtTonemapping =>
-      'VideoToolbox رەڭ تونى خەرىتىلەشنى قوزغىتىش';
+  String get adminPlaybackEnableVtTonemapping => 'VideoToolbox رەڭ تونى خەرىتىلەشنى قوزغىتىش';
 
   @override
-  String get adminPlaybackTonemappingAlgorithm =>
-      'رەڭ تونى خەرىتىلەش ئالگورىتمى';
+  String get adminPlaybackTonemappingAlgorithm => 'رەڭ تونى خەرىتىلەش ئالگورىتمى';
 
   @override
   String get adminPlaybackTonemappingMode => 'رەڭ تونى خەرىتىلەش ھالىتى';
@@ -11326,8 +10694,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPlaybackTonemappingRange => 'رەڭ تونى خەرىتىلەش دائىرىسى';
 
   @override
-  String get adminPlaybackTonemappingDesat =>
-      'رەڭ تونى خەرىتىلەش رەڭسىزلەندۈرۈشى';
+  String get adminPlaybackTonemappingDesat => 'رەڭ تونى خەرىتىلەش رەڭسىزلەندۈرۈشى';
 
   @override
   String get adminPlaybackTonemappingPeak => 'رەڭ تونى خەرىتىلەش چوققىسى';
@@ -11336,12 +10703,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPlaybackTonemappingParam => 'رەڭ تونى خەرىتىلەش پارامېتىرى';
 
   @override
-  String get adminPlaybackVppTonemappingBrightness =>
-      'VPP رەڭ تونى خەرىتىلەش يورۇقلۇقى';
+  String get adminPlaybackVppTonemappingBrightness => 'VPP رەڭ تونى خەرىتىلەش يورۇقلۇقى';
 
   @override
-  String get adminPlaybackVppTonemappingContrast =>
-      'VPP رەڭ تونى خەرىتىلەش سېلىشتۇرمىسى';
+  String get adminPlaybackVppTonemappingContrast => 'VPP رەڭ تونى خەرىتىلەش سېلىشتۇرمىسى';
 
   @override
   String get adminPlaybackEncoderPreset => 'كودلىغۇچ ئالدىن تەڭشىكى';
@@ -11353,12 +10718,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPlaybackH265Crf => 'H.265 (HEVC) كودلاش CRF قىممىتى';
 
   @override
-  String get adminPlaybackDeinterlaceMethod =>
-      'ئارىلاشما سىزىقنى يوقىتىش ئۇسۇلى';
+  String get adminPlaybackDeinterlaceMethod => 'ئارىلاشما سىزىقنى يوقىتىش ئۇسۇلى';
 
   @override
-  String get adminPlaybackDeinterlaceDoubleRate =>
-      'ئارىلاشما سىزىقنى يوقىتىشتا كادر تېزلىكىنى ھەسسىلەش';
+  String get adminPlaybackDeinterlaceDoubleRate => 'ئارىلاشما سىزىقنى يوقىتىشتا كادر تېزلىكىنى ھەسسىلەش';
 
   @override
   String get adminPlaybackAudioSection => 'ئاۋاز';
@@ -11373,8 +10736,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPlaybackDownmixAlgorithm => 'ستېرېئوغا تۆۋەنلىتىش ئالگورىتمى';
 
   @override
-  String get adminPlaybackMaxMuxingQueue =>
-      'ئەڭ چوڭ بىرلەشتۈرۈش ئۆچرىتىنىڭ چوڭلۇقى';
+  String get adminPlaybackMaxMuxingQueue => 'ئەڭ چوڭ بىرلەشتۈرۈش ئۆچرىتىنىڭ چوڭلۇقى';
 
   @override
   String get adminPlaybackAutoOption => 'ئاپتوماتىك';
@@ -11401,8 +10763,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminResumeAudiobooks => 'ئۈندىدار';
 
   @override
-  String get adminStreamingBitrateLimit =>
-      'يىراقتىكى خېرىدار بىت چەكلىمىسى (Mbps)';
+  String get adminStreamingBitrateLimit => 'يىراقتىكى خېرىدار بىت چەكلىمىسى (Mbps)';
 
   @override
   String get adminStreamingBitrateLimitHint => 'بوش قالدۇرۇڭ ياكى 0 چەكسىز';
@@ -11414,12 +10775,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminTrickplayHwEncoding => 'قاتتىق دېتال كودلاشنى قوزغىتىڭ';
 
   @override
-  String get adminTrickplayKeyFrameOnly =>
-      'ئاچقۇچ رامكىسىنىلا چىقىرىشنى قوزغىتىڭ';
+  String get adminTrickplayKeyFrameOnly => 'ئاچقۇچ رامكىسىنىلا چىقىرىشنى قوزغىتىڭ';
 
   @override
-  String get adminTrickplayKeyFrameOnlySubtitle =>
-      'تېخىمۇ تېز ، ئەمما ئېنىقلىق دەرىجىسى تۆۋەن';
+  String get adminTrickplayKeyFrameOnlySubtitle => 'تېخىمۇ تېز ، ئەمما ئېنىقلىق دەرىجىسى تۆۋەن';
 
   @override
   String get adminTrickplayNonBlocking => 'توسۇۋالماسلىق';
@@ -11452,8 +10811,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminTrickplayIntervalSubtitle => 'رامكىنى قانچە قېتىم تۇتۇش';
 
   @override
-  String get adminTrickplayWidthResolutionsHint =>
-      'پەش بىلەن ئايرىلغان پېكسىل كەڭلىكى (مەسىلەن 320)';
+  String get adminTrickplayWidthResolutionsHint => 'پەش بىلەن ئايرىلغان پېكسىل كەڭلىكى (مەسىلەن 320)';
 
   @override
   String get adminTrickplayQuality => 'سۈپەت';
@@ -11462,8 +10820,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminTrickplayQScale => 'سۈپەت ئۆلچىمى';
 
   @override
-  String get adminTrickplayQScaleSubtitle =>
-      'تۆۋەن قىممەت = تېخىمۇ سۈپەتلىك ، چوڭ ھۆججەتلەر';
+  String get adminTrickplayQScaleSubtitle => 'تۆۋەن قىممەت = تېخىمۇ سۈپەتلىك ، چوڭ ھۆججەتلەر';
 
   @override
   String get adminTrickplayJpegQuality => 'JPEG سۈپىتى';
@@ -11475,8 +10832,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminTasksEmpty => 'پىلانلانغان ۋەزىپە تېپىلمىدى';
 
   @override
-  String get adminTasksNoFilterMatch =>
-      'نۆۋەتتىكى سۈزگۈچكە ھېچقانداق ۋەزىپە ماس كەلمەيدۇ';
+  String get adminTasksNoFilterMatch => 'نۆۋەتتىكى سۈزگۈچكە ھېچقانداق ۋەزىپە ماس كەلمەيدۇ';
 
   @override
   String get adminTaskCancelling => 'بىكار قىلىش ...';
@@ -11607,8 +10963,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminTrickplayDescription =>
-      'ئاتلاپ كۆرۈشتىكى ئالدىن كۆرۈش كىچىك رەسىملىرى ئۈچۈن trickplay رەسىم ھاسىللاشنى تەڭشەڭ.';
+  String get adminTrickplayDescription => 'ئاتلاپ كۆرۈشتىكى ئالدىن كۆرۈش كىچىك رەسىملىرى ئۈچۈن trickplay رەسىم ھاسىللاشنى تەڭشەڭ.';
 
   @override
   String get adminNetworkingPublicHttpsPort => 'ئاممىۋى HTTPS ئېغىزى';
@@ -11626,8 +10981,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminNetworkingRequireHttps => 'HTTPS تەلەپ قىلىش';
 
   @override
-  String get adminNetworkingRequireHttpsHint =>
-      'بارلىق يىراقتىن كەلگەن تەلەپلەرنى HTTPS قا يۆتكەيدۇ. مۇلازىمېتىردا ئىناۋەتلىك گۇۋاھنامە بولمىسا كۈچكە ئىگە ئەمەس.';
+  String get adminNetworkingRequireHttpsHint => 'بارلىق يىراقتىن كەلگەن تەلەپلەرنى HTTPS قا يۆتكەيدۇ. مۇلازىمېتىردا ئىناۋەتلىك گۇۋاھنامە بولمىسا كۈچكە ئىگە ئەمەس.';
 
   @override
   String get adminNetworkingCertPassword => 'گۇۋاھنامە پارولى';
@@ -11666,30 +11020,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminPlaybackThrottleDelay => 'چەكلەش كېچىكتۈرۈشى (سېكۇنت)';
 
   @override
-  String get adminPlaybackEnableSubtitleExtraction =>
-      'ئېكران خېتىنى شۇئان ئاجرىتىشقا يول قويۇش';
+  String get adminPlaybackEnableSubtitleExtraction => 'ئېكران خېتىنى شۇئان ئاجرىتىشقا يول قويۇش';
 
   @override
   String get adminResumeMinPct => 'ئەڭ تۆۋەن ئەسلىگە كەلتۈرۈش نىسبىتى';
 
   @override
-  String get adminResumeMinPctSubtitle =>
-      'ئىلگىرىلەشنى تېجەش ئۈچۈن مەزمۇن چوقۇم بۇ پىرسەنتتىن ئېشىپ كېتىشى كېرەك';
+  String get adminResumeMinPctSubtitle => 'ئىلگىرىلەشنى تېجەش ئۈچۈن مەزمۇن چوقۇم بۇ پىرسەنتتىن ئېشىپ كېتىشى كېرەك';
 
   @override
   String get adminResumeMaxPct => 'ئەڭ يۇقىرى ئەسلىگە كەلتۈرۈش نىسبىتى';
 
   @override
-  String get adminResumeMaxPctSubtitle =>
-      'بۇ نىسبەتتىن كېيىن مەزمۇن تولۇق ئوينىلىدۇ';
+  String get adminResumeMaxPctSubtitle => 'بۇ نىسبەتتىن كېيىن مەزمۇن تولۇق ئوينىلىدۇ';
 
   @override
-  String get adminResumeMinDuration =>
-      'ئەڭ تۆۋەن ئەسلىگە كەلتۈرۈش ۋاقتى (سېكۇنت)';
+  String get adminResumeMinDuration => 'ئەڭ تۆۋەن ئەسلىگە كەلتۈرۈش ۋاقتى (سېكۇنت)';
 
   @override
-  String get adminResumeMinDurationSubtitle =>
-      'بۇنىڭدىن قىسقا تۈرلەر ئەسلىگە كەلتۈرۈلمەيدۇ';
+  String get adminResumeMinDurationSubtitle => 'بۇنىڭدىن قىسقا تۈرلەر ئەسلىگە كەلتۈرۈلمەيدۇ';
 
   @override
   String get adminTrickplayScanBehavior => 'سىكانېرلاش ھەرىكىتى';
@@ -11721,12 +11070,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get adminGeneralSlowResponseThreshold =>
-      'ئاستا جاۋاب قايتۇرۇش چېكى (ms)';
+  String get adminGeneralSlowResponseThreshold => 'ئاستا جاۋاب قايتۇرۇش چېكى (ms)';
 
   @override
-  String get adminGeneralEnableSlowResponse =>
-      'ئاستا ئىنكاس ئاگاھلاندۇرۇشلىرىنى قوزغىتىش';
+  String get adminGeneralEnableSlowResponse => 'ئاستا ئىنكاس ئاگاھلاندۇرۇشلىرىنى قوزغىتىش';
 
   @override
   String get adminGeneralQuickConnect => 'Quick Connect نى قوزغىتىش';
@@ -11781,15 +11128,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get syncPlayDisabledTitle => 'SyncPlay چەكلەنگەن';
 
   @override
-  String get syncPlayDisabledMessage =>
-      'ماس قەدەملىك قويۇشنى ئىشلىتىش ئۈچۈن تەڭشەكتىكى SyncPlay نى قوزغىتىڭ.';
+  String get syncPlayDisabledMessage => 'ماس قەدەملىك قويۇشنى ئىشلىتىش ئۈچۈن تەڭشەكتىكى SyncPlay نى قوزغىتىڭ.';
 
   @override
   String get syncPlayServerUnsupportedTitle => 'مۇلازىمېتىر قوللىمايدۇ';
 
   @override
-  String get syncPlayServerUnsupportedMessage =>
-      'SyncPlay Jellyfin مۇلازىمېتىرىنى تەلەپ قىلىدۇ. نۆۋەتتىكى مۇلازىمېتىر ئۇنى قوللىمايدۇ.';
+  String get syncPlayServerUnsupportedMessage => 'SyncPlay Jellyfin مۇلازىمېتىرىنى تەلەپ قىلىدۇ. نۆۋەتتىكى مۇلازىمېتىر ئۇنى قوللىمايدۇ.';
 
   @override
   String get syncPlayGroupFallbackName => 'SyncPlay گۇرۇپپىسى';
@@ -11812,26 +11157,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get syncPlayIgnoreWait => 'ساقلاشقا پەرۋا قىلماڭ';
 
   @override
-  String get syncPlayIgnoreWaitSubtitle =>
-      'بۇ ئۈسكۈنىنى بۇففېر قىلغاندا گۇرۇپپىنى تۇتماڭ';
+  String get syncPlayIgnoreWaitSubtitle => 'بۇ ئۈسكۈنىنى بۇففېر قىلغاندا گۇرۇپپىنى تۇتماڭ';
 
   @override
-  String get syncPlayContinueLocallyNoWait =>
-      'ئاستا ئەزالارنى ساقلىماي يەرلىكنى داۋاملاشتۇرۇڭ';
+  String get syncPlayContinueLocallyNoWait => 'ئاستا ئەزالارنى ساقلىماي يەرلىكنى داۋاملاشتۇرۇڭ';
 
   @override
   String get syncPlayRepeat => 'تەكرارلاڭ';
 
   @override
-  String get syncPlayRepeatSubtitle =>
-      'بىر تۈرنى ياكى پۈتۈن قويۇش نۆۋىتىنى تەكرارلاش';
+  String get syncPlayRepeatSubtitle => 'بىر تۈرنى ياكى پۈتۈن قويۇش نۆۋىتىنى تەكرارلاش';
 
   @override
   String get syncPlayRepeatOne => 'بىرى';
 
   @override
-  String get syncPlayShuffleSubtitle =>
-      'قويۇش نۆۋىتىنى تەرتىپ بويىچە ياكى ئارىلاشتۇرۇپ قويۇش';
+  String get syncPlayShuffleSubtitle => 'قويۇش نۆۋىتىنى تەرتىپ بويىچە ياكى ئارىلاشتۇرۇپ قويۇش';
 
   @override
   String get syncPlayShuffleModeShuffled => 'تەرتىپسىز';
@@ -11851,16 +11192,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get syncPlayNothingQueued => 'تېخى ھېچنېمە نۆۋەتكە قوشۇلمىغان';
 
   @override
-  String get syncPlayOthersCanJoinHint =>
-      'بۇ گۇرۇپپا مەۋجۇت بولغاندا، باشقىلار ئۆزىنىڭ SyncPlay ئېكرانىدىن قوشۇلالايدۇ.';
+  String get syncPlayOthersCanJoinHint => 'بۇ گۇرۇپپا مەۋجۇت بولغاندا، باشقىلار ئۆزىنىڭ SyncPlay ئېكرانىدىن قوشۇلالايدۇ.';
 
   @override
-  String get syncPlaySyncCurrentQueue =>
-      'نۆۋەتتىكى قويۇش لىنىيىسىنى ماسقەدەملەڭ';
+  String get syncPlaySyncCurrentQueue => 'نۆۋەتتىكى قويۇش لىنىيىسىنى ماسقەدەملەڭ';
 
   @override
-  String get syncPlaySyncCurrentQueueSubtitle =>
-      'گۇرۇپپا ئۆچرەتلىرىنى يەرلىكتە ئويناۋاتقان نەرسىگە ئالماشتۇرۇڭ';
+  String get syncPlaySyncCurrentQueueSubtitle => 'گۇرۇپپا ئۆچرەتلىرىنى يەرلىكتە ئويناۋاتقان نەرسىگە ئالماشتۇرۇڭ';
 
   @override
   String get syncPlayLeaveGroup => 'گۇرۇپپىدىن ئايرىلىش';
@@ -11880,8 +11218,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get syncPlayCreateNewGroup => 'يېڭى گۇرۇپپا قۇرۇڭ';
 
   @override
-  String get syncPlayCreateGroupSubtitle =>
-      'قوشۇلغانلارنىڭ ھەممىسى بىلەن بىللە كۆرۈش';
+  String get syncPlayCreateGroupSubtitle => 'قوشۇلغانلارنىڭ ھەممىسى بىلەن بىللە كۆرۈش';
 
   @override
   String get syncPlayGroupName => 'گۇرۇپپا ئىسمى';
@@ -11904,19 +11241,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get syncPlayNoGroupsAvailable => 'گۇرۇپپا يوق';
 
   @override
-  String get syncPlayNoGroupsAvailableHint =>
-      'باشقىلار بۇ مۇلازىمېتىردا قۇرغان گۇرۇپپىلار بۇ يەردە كۆرۈنىدۇ.';
+  String get syncPlayNoGroupsAvailableHint => 'باشقىلار بۇ مۇلازىمېتىردا قۇرغان گۇرۇپپىلار بۇ يەردە كۆرۈنىدۇ.';
 
   @override
   String get syncPlayJoinGroupQuestion => 'SyncPlay گۇرۇپپىسىغا قوشۇلۇڭ؟';
 
   @override
-  String get syncPlayJoinGroupWarning =>
-      'SyncPlay گۇرۇپپىسىغا قوشۇلسىڭىز نۆۋەتتىكى قويۇش ئۆچرەتلىرىڭىزنىڭ ئورنىنى ئېلىشى مۇمكىن. داۋاملاشتۇرامسىز؟';
+  String get syncPlayJoinGroupWarning => 'SyncPlay گۇرۇپپىسىغا قوشۇلسىڭىز نۆۋەتتىكى قويۇش ئۆچرەتلىرىڭىزنىڭ ئورنىنى ئېلىشى مۇمكىن. داۋاملاشتۇرامسىز؟';
 
   @override
-  String get syncPlayJoinReplacesQueueNote =>
-      'بىر گۇرۇپپىغا قوشۇلۇش ھازىرقى قويۇش نۆۋىتىڭىزنى ئالماشتۇرۇۋېتىشى مۇمكىن.';
+  String get syncPlayJoinReplacesQueueNote => 'بىر گۇرۇپپىغا قوشۇلۇش ھازىرقى قويۇش نۆۋىتىڭىزنى ئالماشتۇرۇۋېتىشى مۇمكىن.';
 
   @override
   String get syncPlayJoin => 'قوشۇلۇڭ';
@@ -11947,8 +11281,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get syncPlayAccessDeniedTitle => 'SyncPlay زىيارەت قىلىش رەت قىلىندى';
 
   @override
-  String get syncPlayAccessDeniedMessage =>
-      'بۇ SyncPlay گۇرۇپپىسىدىكى بىر ياكى بىر نەچچە تۈرنى زىيارەت قىلالمايسىز. گۇرۇپپا ئىگىسىدىن كۈتۈپخانىنىڭ ئىجازىتىنى دەلىللەشنى ياكى باشقىچە ئۆچرەت تاللاشنى تەلەپ قىلىڭ.';
+  String get syncPlayAccessDeniedMessage => 'بۇ SyncPlay گۇرۇپپىسىدىكى بىر ياكى بىر نەچچە تۈرنى زىيارەت قىلالمايسىز. گۇرۇپپا ئىگىسىدىن كۈتۈپخانىنىڭ ئىجازىتىنى دەلىللەشنى ياكى باشقىچە ئۆچرەت تاللاشنى تەلەپ قىلىڭ.';
 
   @override
   String syncPlaySyncingPlaybackToGroup(String groupName) {
@@ -11959,12 +11292,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get voiceSearchUnavailable => 'ئاۋازلىق ئىزدەش مۇمكىن ئەمەس.';
 
   @override
-  String get dolbyVisionDirectPlayFailedTitle =>
-      'Dolby Vision Direct Play مەغلۇب بولدى';
+  String get dolbyVisionDirectPlayFailedTitle => 'Dolby Vision Direct Play مەغلۇب بولدى';
 
   @override
-  String get dolbyVisionDirectPlayFailedMessage =>
-      'بۇ Dolby Vision ئېقىمىغا بىۋاسىتە ئويناش مەغلۇپ بولدى. مۇلازىمېتىر كودنى ئىشلىتىپ قايتا سىناڭ؟';
+  String get dolbyVisionDirectPlayFailedMessage => 'بۇ Dolby Vision ئېقىمىغا بىۋاسىتە ئويناش مەغلۇپ بولدى. مۇلازىمېتىر كودنى ئىشلىتىپ قايتا سىناڭ؟';
 
   @override
   String get retryWithTranscode => 'Transcode بىلەن قايتا سىناڭ';
@@ -11973,8 +11304,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get dolbyVisionNotSupportedTitle => 'Dolby Vision قوللىمايدۇ';
 
   @override
-  String get dolbyVisionNotSupportedMessage =>
-      'بۇ ئۈسكۈنە Dolby Vision مەزمۇنىنى بىۋاسىتە يېشىپ بېرەلمەيدۇ. HDR10 چۈشۈشنى ئىشلىتىڭ ياكى مۇلازىمېتىرنىڭ كودلاشتۇرۇشىنى تەلەپ قىلىڭ.';
+  String get dolbyVisionNotSupportedMessage => 'بۇ ئۈسكۈنە Dolby Vision مەزمۇنىنى بىۋاسىتە يېشىپ بېرەلمەيدۇ. HDR10 چۈشۈشنى ئىشلىتىڭ ياكى مۇلازىمېتىرنىڭ كودلاشتۇرۇشىنى تەلەپ قىلىڭ.';
 
   @override
   String get rememberMyChoice => 'مېنىڭ تاللىشىمنى ئېسىڭىزدە تۇتۇڭ';
@@ -12015,12 +11345,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get mediaBarError => 'مېدىيا بالدىقى يۈكلەنمىدى';
 
   @override
-  String get offlineServerUnavailable =>
-      'تورغا ئۇلانغان ، ئەمما نۆۋەتتىكى مۇلازىمېتىرنى ئىشلەتكىلى بولمايدۇ.';
+  String get offlineServerUnavailable => 'تورغا ئۇلانغان ، ئەمما نۆۋەتتىكى مۇلازىمېتىرنى ئىشلەتكىلى بولمايدۇ.';
 
   @override
-  String get offlineNoInternet =>
-      'سىز تورسىز. پەقەت چۈشۈرۈلگەن مەزمۇنلارنىلا ئىشلەتكىلى بولىدۇ.';
+  String get offlineNoInternet => 'سىز تورسىز. پەقەت چۈشۈرۈلگەن مەزمۇنلارنىلا ئىشلەتكىلى بولىدۇ.';
 
   @override
   String get offlineFileNotAvailable => 'ھۆججەت يوق';
@@ -12038,12 +11366,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get offlineBannerSubtitle => 'چۈشۈرۈلمىلىرىڭىز كۆرسىتىلىۋاتىدۇ';
 
   @override
-  String get serverUnreachableBannerTitle =>
-      'مۇلازىمېتىرىڭىزغا ئۇلانغىلى بولمىدى';
+  String get serverUnreachableBannerTitle => 'مۇلازىمېتىرىڭىزغا ئۇلانغىلى بولمىدى';
 
   @override
-  String get serverUnreachableBannerSubtitle =>
-      'قايتا ئۇلانغۇچە چۈشۈرۈلمىلەردىن قويۇلىدۇ';
+  String get serverUnreachableBannerSubtitle => 'قايتا ئۇلانغۇچە چۈشۈرۈلمىلەردىن قويۇلىدۇ';
 
   @override
   String get castGoogleCast => 'Google Cast';
@@ -12110,19 +11436,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get kidsMode => 'بالىلار ھالىتى';
 
   @override
-  String get kidsModeSubtitle =>
-      'ئەپنى ئاددىيلاشتۇرۇپ، چىقىشنى PIN بىلەن قۇلۇپلاش';
+  String get kidsModeSubtitle => 'ئەپنى ئاددىيلاشتۇرۇپ، چىقىشنى PIN بىلەن قۇلۇپلاش';
 
   @override
   String get kidsModeExit => 'بالىلار ھالىتىدىن چىقىش';
 
   @override
-  String get kidsModeExitSubtitle =>
-      'تولۇق ئەپنى ئەسلىگە قايتۇرۇش ئۈچۈن PIN كودىڭىزنى كىرگۈزۈڭ';
+  String get kidsModeExitSubtitle => 'تولۇق ئەپنى ئەسلىگە قايتۇرۇش ئۈچۈن PIN كودىڭىزنى كىرگۈزۈڭ';
 
   @override
-  String get kidsModeNoPin =>
-      'بۇ ئۈسكۈنىدە بالىلار ھالىتى PIN كودى يوق، شۇڭا ئۇ داۋاملىق ئاكتىپ تۇرىدۇ. ئەپ سانلىق مەلۇماتلىرىنى تازىلىسىڭىز تاقىلىدۇ.';
+  String get kidsModeNoPin => 'بۇ ئۈسكۈنىدە بالىلار ھالىتى PIN كودى يوق، شۇڭا ئۇ داۋاملىق ئاكتىپ تۇرىدۇ. ئەپ سانلىق مەلۇماتلىرىنى تازىلىسىڭىز تاقىلىدۇ.';
 
   @override
   String get kidsShowsTitle => 'مېنىڭ يۈرۈشلۈكلىرىم';
@@ -12145,8 +11468,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get kidsSpellTryAnother =>
-      'باشقا ھەرپ سىناپ باق ياكى مۇنۇلاردىن بىرىنى تاللا';
+  String get kidsSpellTryAnother => 'باشقا ھەرپ سىناپ باق ياكى مۇنۇلاردىن بىرىنى تاللا';
 
   @override
   String get kidsMoviesTitle => 'مېنىڭ كىنولىرىم';
@@ -12171,8 +11493,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get kidsModeAskSubtitle =>
-      'بالىلار ھالىتىنى تاقاش ئۈچۈن ئۇلارغا ئۇچۇر ئەۋەتىدۇ';
+  String get kidsModeAskSubtitle => 'بالىلار ھالىتىنى تاقاش ئۈچۈن ئۇلارغا ئۇچۇر ئەۋەتىدۇ';
 
   @override
   String kidsModeAskOr(String first, String last) {
@@ -12195,8 +11516,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get kidsModeAskEnded =>
-      'ھېچكىم جاۋاب بەرمىدى. كېيىنرەك يەنە سوراپ باقساڭ بولىدۇ.';
+  String get kidsModeAskEnded => 'ھېچكىم جاۋاب بەرمىدى. كېيىنرەك يەنە سوراپ باقساڭ بولىدۇ.';
 
   @override
   String get kidsModeAskFailed => 'ئۇچۇر يېتىپ بارمىدى. قايتا سىناپ باق.';
@@ -12230,8 +11550,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get kidsAskGone => 'بۇ ئىلتىماس ئاخىرلاشتى';
 
   @override
-  String get kidsAskInKidsMode =>
-      'بۇ ئۈسكۈنە بالىلار ھالىتىدە بولغاچقا، چوڭلار ئۆز ئۈسكۈنىسىدە جاۋاب بېرىشى كېرەك.';
+  String get kidsAskInKidsMode => 'بۇ ئۈسكۈنە بالىلار ھالىتىدە بولغاچقا، چوڭلار ئۆز ئۈسكۈنىسىدە جاۋاب بېرىشى كېرەك.';
 
   @override
   String kidsModePinToSwitchUser(String name) {
@@ -12268,27 +11587,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get quickConnectAuthorized => 'Quick Connect تەلىپى تەستىقلاندى.';
 
   @override
-  String get quickConnectInvalidOrExpired =>
-      'Quick Connect كودى ئىناۋەتسىز ياكى ۋاقتى ئۆتكەن.';
+  String get quickConnectInvalidOrExpired => 'Quick Connect كودى ئىناۋەتسىز ياكى ۋاقتى ئۆتكەن.';
 
   @override
-  String get quickConnectNotSupported =>
-      'بۇ مۇلازىمېتىر Quick Connect نى قوللىمايدۇ.';
+  String get quickConnectNotSupported => 'بۇ مۇلازىمېتىر Quick Connect نى قوللىمايدۇ.';
 
   @override
-  String get quickConnectAuthorizeFailed =>
-      'Quick Connect كودىنى تەستىقلاش مەغلۇپ بولدى.';
+  String get quickConnectAuthorizeFailed => 'Quick Connect كودىنى تەستىقلاش مەغلۇپ بولدى.';
 
   @override
   String get quickConnectDisabled => 'بۇ مۇلازىمېتىردا Quick Connect تاقالغان.';
 
   @override
-  String get quickConnectForbidden =>
-      'ھېساباتىڭىز بۇ Quick Connect تەلىپىنى تەستىقلىيالمايدۇ.';
+  String get quickConnectForbidden => 'ھېساباتىڭىز بۇ Quick Connect تەلىپىنى تەستىقلىيالمايدۇ.';
 
   @override
-  String get quickConnectNotFound =>
-      'Quick Connect كودى تېپىلمىدى. يېڭى كود سىناڭ.';
+  String get quickConnectNotFound => 'Quick Connect كودى تېپىلمىدى. يېڭى كود سىناڭ.';
 
   @override
   String quickConnectFailedWithMessage(String message) {
@@ -12339,8 +11653,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get noRemoteDevices => 'يىراقتىن قويۇش ئۈسكۈنىسى يوق.';
 
   @override
-  String get noRemoteDevicesIos =>
-      'يىراقتىن قويۇش ئۈسكۈنىسى يوق.\n\nIOS دا ، تەقلىدلىگۈچتە AirPlay نىشانلىرى يوق بولۇشى مۇمكىن.';
+  String get noRemoteDevicesIos => 'يىراقتىن قويۇش ئۈسكۈنىسى يوق.\n\nIOS دا ، تەقلىدلىگۈچتە AirPlay نىشانلىرى يوق بولۇشى مۇمكىن.';
 
   @override
   String get trackActionPlayNext => 'كېيىنكى ئوينى';
@@ -12443,8 +11756,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get removeFromPlaylistFailed =>
-      'قويۇش تىزىملىكىدىن چىقىرىۋەتكىلى بولمىدى';
+  String get removeFromPlaylistFailed => 'قويۇش تىزىملىكىدىن چىقىرىۋەتكىلى بولمىدى';
 
   @override
   String get lyricsNotAvailable => 'تېكىست يوق';
@@ -12519,8 +11831,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get playerTooltipExitPictureInPicture => 'رەسىم ئىچىدە رەسىمدىن چىقىش';
 
   @override
-  String get playerPlayingInPictureInPicture =>
-      'رەسىم ئىچىدە رەسىمدە قويۇلۇۋاتىدۇ';
+  String get playerPlayingInPictureInPicture => 'رەسىم ئىچىدە رەسىمدە قويۇلۇۋاتىدۇ';
 
   @override
   String get playerTooltipLockLandscape => 'قۇلۇپ مەنزىرىسى';
@@ -12562,8 +11873,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get contextMenuGoToSeries => 'يۈرۈشلۈككە بېرىڭ';
 
   @override
-  String get contextMenuHideFromContinueWatching =>
-      'كۆرۈشنى داۋاملاشتۇرۇشتىن يوشۇرۇش';
+  String get contextMenuHideFromContinueWatching => 'كۆرۈشنى داۋاملاشتۇرۇشتىن يوشۇرۇش';
 
   @override
   String get contextMenuHideFromNextUp => 'كېيىنكىسىدىن يوشۇرۇش';
@@ -12583,8 +11893,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get removeFromCollectionFailed => 'توپلامدىن چىقىرىۋەتكىلى بولمىدى';
 
   @override
-  String get settingsAdministrationSubtitle =>
-      'مۇلازىمېتىر باشقۇرۇش تاختىسىغا كىرىڭ';
+  String get settingsAdministrationSubtitle => 'مۇلازىمېتىر باشقۇرۇش تاختىسىغا كىرىڭ';
 
   @override
   String get settingsDynamicContent => 'ھەرىكەتچان مەزمۇن';
@@ -12593,8 +11902,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsDynamicContentSubtitle => 'Media Bar ۋە كۆرۈنۈش قاپلاش';
 
   @override
-  String get settingsAboutSubtitle =>
-      'ئەپ نۇسخىسى ، قانۇنىي ئۇچۇرلار ۋە ئىناۋەت';
+  String get settingsAboutSubtitle => 'ئەپ نۇسخىسى ، قانۇنىي ئۇچۇرلار ۋە ئىناۋەت';
 
   @override
   String get settingsSortServersBy => 'مۇلازىمېتىرلارنى تەرتىپلەش';
@@ -12606,16 +11914,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsAlphabetical => 'ئېلىپبە';
 
   @override
-  String get settingsAllowSelfSignedCerts =>
-      'ئۆزى ئىمزالانغان گۇۋاھنامىلەرگە يول قويۇش';
+  String get settingsAllowSelfSignedCerts => 'ئۆزى ئىمزالانغان گۇۋاھنامىلەرگە يول قويۇش';
 
   @override
-  String get settingsAllowSelfSignedCertsSubtitle =>
-      'ئۆزى ئىمزالانغان ياكى شەخسىي CA TLS گۇۋاھنامىسى ئىشلىتىدىغان مۇلازىمېتىرلارغا ئىشىنىدۇ. پەقەت ئۆزىڭىز باشقۇرىدىغان مۇلازىمېتىرلار ئۈچۈنلا قوزغىتىڭ. بۇ بارلىق ئۇلىنىشلاردا گۇۋاھنامە دەلىللەشنى تاقايدۇ.';
+  String get settingsAllowSelfSignedCertsSubtitle => 'ئۆزى ئىمزالانغان ياكى شەخسىي CA TLS گۇۋاھنامىسى ئىشلىتىدىغان مۇلازىمېتىرلارغا ئىشىنىدۇ. پەقەت ئۆزىڭىز باشقۇرىدىغان مۇلازىمېتىرلار ئۈچۈنلا قوزغىتىڭ. بۇ بارلىق ئۇلىنىشلاردا گۇۋاھنامە دەلىللەشنى تاقايدۇ.';
 
   @override
-  String get untrustedServerCertificate =>
-      'بۇ مۇلازىمېتىرنىڭ گۇۋاھنامىسى ئىشەنچلىك ئەمەس. ئەگەر ئۇ ئۆزىڭىزنىڭ مۇلازىمېتىرى بولۇپ، ئۆز-ئۆزىگە ئىمزا قويغان ياكى شەخسىي گۇۋاھنامە ئىشلەتسە، بۇ يەردە ئۇنىڭغا رۇخسەت قىلالايسىز.';
+  String get untrustedServerCertificate => 'بۇ مۇلازىمېتىرنىڭ گۇۋاھنامىسى ئىشەنچلىك ئەمەس. ئەگەر ئۇ ئۆزىڭىزنىڭ مۇلازىمېتىرى بولۇپ، ئۆز-ئۆزىگە ئىمزا قويغان ياكى شەخسىي گۇۋاھنامە ئىشلەتسە، بۇ يەردە ئۇنىڭغا رۇخسەت قىلالايسىز.';
 
   @override
   String get clientCertTitle => 'خېرىدار گۇۋاھنامىسى';
@@ -12635,8 +11940,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get clientCertStartUpload => 'تېلېفوندىن ئەۋەتىش';
 
   @override
-  String get clientCertUploadHint =>
-      'تېلېفونىڭىز بىلەن بۇ كودنى سىكانىرلاڭ ياكى توركۆرگۈچتە بۇ ئادرېسنى ئېچىڭ، ئاندىن ھۆججەتنى تاللاپ پارولىنى كىرگۈزۈڭ.';
+  String get clientCertUploadHint => 'تېلېفونىڭىز بىلەن بۇ كودنى سىكانىرلاڭ ياكى توركۆرگۈچتە بۇ ئادرېسنى ئېچىڭ، ئاندىن ھۆججەتنى تاللاپ پارولىنى كىرگۈزۈڭ.';
 
   @override
   String get clientCertStopUpload => 'كۈتۈشنى توختىتىش';
@@ -12648,23 +11952,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get clientCertPickFailed => 'ھۆججەت تاللىغۇچنى ئاچقىلى بولمىدى.';
 
   @override
-  String get clientCertUploadFailed =>
-      'يۈكلەش بېتىنى قوزغاتقىلى بولمىدى. قايتا سىناڭ.';
+  String get clientCertUploadFailed => 'يۈكلەش بېتىنى قوزغاتقىلى بولمىدى. قايتا سىناڭ.';
 
   @override
-  String get clientCertNoSecureStorage =>
-      'بۇ ئۈسكۈنىدە بىخەتەر ساقلاش بوشلۇقى يوق، شۇڭا گۇۋاھنامىنى ساقلىغىلى بولمايدۇ. Linux دا libsecret نى قاچىلاپ قايتا سىناڭ.';
+  String get clientCertNoSecureStorage => 'بۇ ئۈسكۈنىدە بىخەتەر ساقلاش بوشلۇقى يوق، شۇڭا گۇۋاھنامىنى ساقلىغىلى بولمايدۇ. Linux دا libsecret نى قاچىلاپ قايتا سىناڭ.';
 
   @override
-  String get clientCertDecodeFailed =>
-      'بۇ ھۆججەتنى گۇۋاھنامە سۈپىتىدە ئوقۇغىلى بولمىدى. ئۇنىڭ .p12 ياكى .pfx ھۆججىتى ئىكەنلىكىگە كاپالەتلىك قىلىڭ.';
+  String get clientCertDecodeFailed => 'بۇ ھۆججەتنى گۇۋاھنامە سۈپىتىدە ئوقۇغىلى بولمىدى. ئۇنىڭ .p12 ياكى .pfx ھۆججىتى ئىكەنلىكىگە كاپالەتلىك قىلىڭ.';
 
   @override
   String get clientCertWrongPassword => 'بۇ پارول گۇۋاھنامىنى ئاچالمايدۇ.';
 
   @override
-  String get clientCertRequired =>
-      'بۇ مۇلازىمېتىرغا خېرىدار گۇۋاھنامىسى (mTLS) لازىم. داۋاملاشتۇرۇش ئۈچۈن بۇ ئادرېسقا بىرنى قوشۇڭ.';
+  String get clientCertRequired => 'بۇ مۇلازىمېتىرغا خېرىدار گۇۋاھنامىسى (mTLS) لازىم. داۋاملاشتۇرۇش ئۈچۈن بۇ ئادرېسقا بىرنى قوشۇڭ.';
 
   @override
   String clientCertExpired(String date) {
@@ -12678,8 +11978,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsClientCertificates => 'خېرىدار گۇۋاھنامىلىرى';
 
   @override
-  String get settingsClientCertificatesSubtitle =>
-      'بۇ ئەپ گۇۋاھنامە تەلەپ قىلىدىغان مۇلازىمېتىرلارغا تەمىنلەيدىغان گۇۋاھنامىلەر (mTLS)';
+  String get settingsClientCertificatesSubtitle => 'بۇ ئەپ گۇۋاھنامە تەلەپ قىلىدىغان مۇلازىمېتىرلارغا تەمىنلەيدىغان گۇۋاھنامىلەر (mTLS)';
 
   @override
   String get clientCertSubject => 'ئىگىسى';
@@ -12696,15 +11995,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get clientCertAdd => 'گۇۋاھنامە قوشۇش';
 
   @override
-  String get clientCertAddHostPrompt =>
-      'قايسى مۇلازىمېتىر ئادرېسىغا گۇۋاھنامە لازىم؟';
+  String get clientCertAddHostPrompt => 'قايسى مۇلازىمېتىر ئادرېسىغا گۇۋاھنامە لازىم؟';
 
   @override
   String get itemBlockedByParentalControls => 'بۇنى كۆرگىلى بولمايدۇ';
 
   @override
-  String get blockedRatingsCeilingHint =>
-      'بىر دەرىجىنى چەكلىسىڭىز، ئۇنىڭدىن يۇقىرى بارلىق دەرىجىلەرمۇ چەكلىنىدۇ.';
+  String get blockedRatingsCeilingHint => 'بىر دەرىجىنى چەكلىسىڭىز، ئۇنىڭدىن يۇقىرى بارلىق دەرىجىلەرمۇ چەكلىنىدۇ.';
 
   @override
   String get blockedRatingsUnrankedSection => 'پەقەت ئۆزىنىلا چەكلەيدۇ';
@@ -12716,15 +12013,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsTwentyFourHourClock => '24 سائەتلىك سائەت';
 
   @override
-  String get settingsTwentyFourHourClockSubtitle =>
-      'سائەت كۆرسىتىلگەن يەردە 24 سائەت ۋاقىت فورماتىنى ئىشلىتىڭ';
+  String get settingsTwentyFourHourClockSubtitle => 'سائەت كۆرسىتىلگەن يەردە 24 سائەت ۋاقىت فورماتىنى ئىشلىتىڭ';
 
   @override
   String get settingsDateFormat => 'چېسلا فورماتى';
 
   @override
-  String get settingsDateFormatDescription =>
-      'كالېندار ۋە تارقىتىلغان چېسلالار ئۈچۈن ئاي-كۈن، كۈن-ئاي ياكى تىل رايونى سۈكۈتتىكىسىنى تاللاڭ';
+  String get settingsDateFormatDescription => 'كالېندار ۋە تارقىتىلغان چېسلالار ئۈچۈن ئاي-كۈن، كۈن-ئاي ياكى تىل رايونى سۈكۈتتىكىسىنى تاللاڭ';
 
   @override
   String get dateFormatSystem => 'تىل رايونى سۈكۈتتىكىسى';
@@ -12736,40 +12031,31 @@ class AppLocalizationsUg extends AppLocalizations {
   String get dateFormatDayMonth => 'كۈن / ئاي (10 نويابىر)';
 
   @override
-  String get settingsShowShuffleButtonInNavigation =>
-      'يولباشچى ستونىدا ئالماشتۇرۇش كۇنۇپكىسىنى كۆرسىتىڭ';
+  String get settingsShowShuffleButtonInNavigation => 'يولباشچى ستونىدا ئالماشتۇرۇش كۇنۇپكىسىنى كۆرسىتىڭ';
 
   @override
-  String get settingsShowGenresButtonInNavigation =>
-      'يولباشچى ستونىدا ژانىر كۇنۇپكىسىنى كۆرسىتىڭ';
+  String get settingsShowGenresButtonInNavigation => 'يولباشچى ستونىدا ژانىر كۇنۇپكىسىنى كۆرسىتىڭ';
 
   @override
-  String get settingsShowFavoritesButtonInNavigation =>
-      'يولباشچى ستونىدا ياقتۇرىدىغان كۇنۇپكىنى كۆرسىتىڭ';
+  String get settingsShowFavoritesButtonInNavigation => 'يولباشچى ستونىدا ياقتۇرىدىغان كۇنۇپكىنى كۆرسىتىڭ';
 
   @override
-  String get settingsShowLiveTvButtonInNavigation =>
-      'مۇلازىمېتىردا بىۋاسىتە تېلېۋىزىيە كۈتۈپخانىسى بولغاندا يېتەكلەش بالدىقىدا بىۋاسىتە تېلېۋىزىيە كۇنۇپكىسىنى كۆرسىتىش';
+  String get settingsShowLiveTvButtonInNavigation => 'مۇلازىمېتىردا بىۋاسىتە تېلېۋىزىيە كۈتۈپخانىسى بولغاندا يېتەكلەش بالدىقىدا بىۋاسىتە تېلېۋىزىيە كۇنۇپكىسىنى كۆرسىتىش';
 
   @override
-  String get settingsShowLibrariesButtonInNavigation =>
-      'يولباشچى ستونىدىكى كۈتۈپخانىلار كۇنۇپكىسىنى كۆرسەت';
+  String get settingsShowLibrariesButtonInNavigation => 'يولباشچى ستونىدىكى كۈتۈپخانىلار كۇنۇپكىسىنى كۆرسەت';
 
   @override
-  String get settingsShowSeerrButtonInNavigation =>
-      'Seerr كۇنۇپكىسىنى يولباشچى بالداقتا كۆرسىتىش';
+  String get settingsShowSeerrButtonInNavigation => 'Seerr كۇنۇپكىسىنى يولباشچى بالداقتا كۆرسىتىش';
 
   @override
-  String get settingsAlwaysExpandNavbarLabels =>
-      'ئۈستى يولباشچى بالداقتا تېكىست خەتلىرىنى ھەمىشە كۆرسىتىش';
+  String get settingsAlwaysExpandNavbarLabels => 'ئۈستى يولباشچى بالداقتا تېكىست خەتلىرىنى ھەمىشە كۆرسىتىش';
 
   @override
-  String get settingsLibraryVisibilitySubtitle =>
-      'ھەر بىر كۈتۈپخانىنىڭ باش بېتىنىڭ كۆرۈنۈشىنى توغرىلاڭ. ئۆزگەرتىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.';
+  String get settingsLibraryVisibilitySubtitle => 'ھەر بىر كۈتۈپخانىنىڭ باش بېتىنىڭ كۆرۈنۈشىنى توغرىلاڭ. ئۆزگەرتىشنىڭ كۈچكە ئىگە بولۇشى ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.';
 
   @override
-  String get settingsMediaBarAndLocalPreviews =>
-      'مېدىيا بالدىقى ۋە يەرلىك ئالدىن كۆرۈشلەر';
+  String get settingsMediaBarAndLocalPreviews => 'مېدىيا بالدىقى ۋە يەرلىك ئالدىن كۆرۈشلەر';
 
   @override
   String get settingsVisualOverlays => 'كۆرۈنۈش قاپلىمىلىرى';
@@ -12781,19 +12067,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get useNativeEmulator => 'ئەسلىي تەقلىدلىگۈچ';
 
   @override
-  String get useNativeEmulatorSubtitle =>
-      'EmulatorJS تور قويغۇچىنىڭ ئورنىغا ئەسلىي يادرولار بىلەن ئويۇن ئويناش';
+  String get useNativeEmulatorSubtitle => 'EmulatorJS تور قويغۇچىنىڭ ئورنىغا ئەسلىي يادرولار بىلەن ئويۇن ئويناش';
 
   @override
   String get emulatorCores => 'تەقلىدلىگۈچ يادرولىرى';
 
   @override
-  String get emulatorCoresSubtitle =>
-      'ئويۇنلارنى ئەسلىي ھالەتتە ئويناش ئۈچۈن سىستېمىلارنى چۈشۈرۈش';
+  String get emulatorCoresSubtitle => 'ئويۇنلارنى ئەسلىي ھالەتتە ئويناش ئۈچۈن سىستېمىلارنى چۈشۈرۈش';
 
   @override
-  String get emulatorCoresDescription =>
-      'قايسى سىستېمىلارنى قاچىلاشنى تاللاڭ. يادرولار libretro تۈرى تەرىپىدىن تەمىنلىنىدۇ ۋە ئويۇنلارنىڭ توركۆرگۈچ كۆرۈنۈشىدە ئەمەس، بەلكى ئەسلىي ھالەتتە ئىجرا بولۇشىغا يول قويىدۇ.';
+  String get emulatorCoresDescription => 'قايسى سىستېمىلارنى قاچىلاشنى تاللاڭ. يادرولار libretro تۈرى تەرىپىدىن تەمىنلىنىدۇ ۋە ئويۇنلارنىڭ توركۆرگۈچ كۆرۈنۈشىدە ئەمەس، بەلكى ئەسلىي ھالەتتە ئىجرا بولۇشىغا يول قويىدۇ.';
 
   @override
   String get emulatorCoreDownloading => 'چۈشۈرۈش';
@@ -12802,8 +12085,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get emulatorCoreUnavailable => 'بۇ ئۈسكۈنىدە ئىشلەتكىلى بولمايدۇ';
 
   @override
-  String get emulatorCoreDownloadFailed =>
-      'يادرونى چۈشۈرگىلى بولمىدى. تور ئۇلىنىشىڭىزنى تەكشۈرۈپ قايتا سىناڭ.';
+  String get emulatorCoreDownloadFailed => 'يادرونى چۈشۈرگىلى بولمىدى. تور ئۇلىنىشىڭىزنى تەكشۈرۈپ قايتا سىناڭ.';
 
   @override
   String emulatorCoreResetSettings(String system) {
@@ -12811,23 +12093,19 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get emulatorCoreSettingsReset =>
-      'تەڭشەكلەر سۈكۈتتىكى ھالىتىگە قايتۇرۇلدى.';
+  String get emulatorCoreSettingsReset => 'تەڭشەكلەر سۈكۈتتىكى ھالىتىگە قايتۇرۇلدى.';
 
   @override
-  String get emulatorCoreResetSettingsFailed =>
-      'تەڭشەكلەرنى ئەسلىگە قايتۇرغىلى بولمىدى. تور ئۇلىنىشىڭىزنى تەكشۈرۈپ قايتا سىناڭ.';
+  String get emulatorCoreResetSettingsFailed => 'تەڭشەكلەرنى ئەسلىگە قايتۇرغىلى بولمىدى. تور ئۇلىنىشىڭىزنى تەكشۈرۈپ قايتا سىناڭ.';
 
   @override
   String get downloadedGames => 'چۈشۈرۈلگەن ئويۇنلار';
 
   @override
-  String get downloadedGamesSubtitle =>
-      'ئويۇن ھۆججەتلىرى ئىگىلىگەن بوشلۇقنى بوشىتىش';
+  String get downloadedGamesSubtitle => 'ئويۇن ھۆججەتلىرى ئىگىلىگەن بوشلۇقنى بوشىتىش';
 
   @override
-  String get downloadedGamesDescription =>
-      'ئويۇنلار ئوينىلىشتىن بۇرۇن بۇ ئۈسكۈنىگە كۆچۈرۈلىدۇ. بوشلۇق بوشىتىش ئۈچۈن ئويناپ بولغان ئويۇنلارنى چىقىرىۋېتىڭ. ساقلانمىلار مۇلازىمېتىردا ساقلىنىدۇ ۋە ئۆچۈرۈلمەيدۇ.';
+  String get downloadedGamesDescription => 'ئويۇنلار ئوينىلىشتىن بۇرۇن بۇ ئۈسكۈنىگە كۆچۈرۈلىدۇ. بوشلۇق بوشىتىش ئۈچۈن ئويناپ بولغان ئويۇنلارنى چىقىرىۋېتىڭ. ساقلانمىلار مۇلازىمېتىردا ساقلىنىدۇ ۋە ئۆچۈرۈلمەيدۇ.';
 
   @override
   String get downloadedGamesEmpty => 'بۇ ئۈسكۈنىگە تېخى ئويۇن چۈشۈرۈلمىدى.';
@@ -12846,8 +12124,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get removeAllDownloadedGamesConfirm =>
-      'چۈشۈرۈلگەن بارلىق ئويۇنلارنى بۇ ئۈسكۈنىدىن چىقىرىۋېتەمسىز؟ كېيىنكى قېتىم ئوينىغاندا ئۇلار قايتا چۈشۈرۈلىدۇ.';
+  String get removeAllDownloadedGamesConfirm => 'چۈشۈرۈلگەن بارلىق ئويۇنلارنى بۇ ئۈسكۈنىدىن چىقىرىۋېتەمسىز؟ كېيىنكى قېتىم ئوينىغاندا ئۇلار قايتا چۈشۈرۈلىدۇ.';
 
   @override
   String get settingsHigh => 'ئېگىز';
@@ -12859,15 +12136,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsCustomPath => 'ئىختىيارى يول';
 
   @override
-  String get settingsEnterDownloadFolderPath =>
-      'چۈشۈرۈش قىسقۇچ يولىنى كىرگۈزۈڭ';
+  String get settingsEnterDownloadFolderPath => 'چۈشۈرۈش قىسقۇچ يولىنى كىرگۈزۈڭ';
 
   @override
   String get settingsConcurrentDownloads => 'ماس قەدەملىك چۈشۈرۈش';
 
   @override
-  String get settingsConcurrentDownloadsDescription =>
-      'بىراقلا چۈشۈرەلەيدىغان ئەڭ كۆپ تۈر.';
+  String get settingsConcurrentDownloadsDescription => 'بىراقلا چۈشۈرەلەيدىغان ئەڭ كۆپ تۈر.';
 
   @override
   String get settingsAppInfo => 'ئەپ ئۇچۇرى';
@@ -12876,8 +12151,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsReportAnIssue => 'مەلۇم بىر مەسىلىنى دوكلات قىلىڭ';
 
   @override
-  String get settingsReportAnIssueSubtitle =>
-      'GitHub دا مەسىلە ئىز قوغلىغۇچنى ئېچىڭ';
+  String get settingsReportAnIssueSubtitle => 'GitHub دا مەسىلە ئىز قوغلىغۇچنى ئېچىڭ';
 
   @override
   String get settingsJoinDiscord => 'Discord غا قوشۇلۇڭ';
@@ -12892,8 +12166,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsSupportMoonfin => 'Moonfin نى قوللاڭ';
 
   @override
-  String get settingsSupportMoonfinSubtitle =>
-      'ئىجادىيەتچىگە بىر چىنە قەھۋە ئىئانە قىلىڭ';
+  String get settingsSupportMoonfinSubtitle => 'ئىجادىيەتچىگە بىر چىنە قەھۋە ئىئانە قىلىڭ';
 
   @override
   String get settingsLegal => 'قانۇنىي ئۇچۇرلار';
@@ -12902,22 +12175,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsLicenses => 'ئىجازەتنامە';
 
   @override
-  String get settingsOpenSourceLicenseNotices =>
-      'ئوچۇق كودلۇق ئىجازەتنامە ئۇقتۇرۇشى';
+  String get settingsOpenSourceLicenseNotices => 'ئوچۇق كودلۇق ئىجازەتنامە ئۇقتۇرۇشى';
 
   @override
   String get settingsPrivacyPolicy => 'مەخپىيەتلىك تۈزۈمى';
 
   @override
-  String get settingsPrivacyPolicySubtitle =>
-      'BooPlayer سانلىق مەلۇماتلىرىڭىزنى قانداق بىر تەرەپ قىلىدۇ';
+  String get settingsPrivacyPolicySubtitle => 'BooPlayer سانلىق مەلۇماتلىرىڭىزنى قانداق بىر تەرەپ قىلىدۇ';
 
   @override
   String get settingsCheckForUpdates => 'يېڭىلانمىلارنى تەكشۈرۈڭ';
 
   @override
-  String get settingsCheckForUpdatesSubtitle =>
-      'BooPlayer نىڭ ئەڭ يېڭى تارقىتىلغانلىقىنى تەكشۈرۈڭ';
+  String get settingsCheckForUpdatesSubtitle => 'BooPlayer نىڭ ئەڭ يېڭى تارقىتىلغانلىقىنى تەكشۈرۈڭ';
 
   @override
   String get settingsBoth => 'ھەر ئىككىلىسى';
@@ -12926,20 +12196,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsShuffleContentTypeFilter => 'Shuffle مەزمۇن تىپى سۈزگۈچ';
 
   @override
-  String get settingsAudioPreferencesSubtitle =>
-      'ئاۋاز يولى ، بىر تەرەپ قىلىش ۋە ئۆتكەلدىن ئۆتۈش تاللانمىلىرى';
+  String get settingsAudioPreferencesSubtitle => 'ئاۋاز يولى ، بىر تەرەپ قىلىش ۋە ئۆتكەلدىن ئۆتۈش تاللانمىلىرى';
 
   @override
-  String get settingsAutomationAndQueueSubtitle =>
-      'ئاپتوماتىك قويۇش ۋە تەرتىپلەش';
+  String get settingsAutomationAndQueueSubtitle => 'ئاپتوماتىك قويۇش ۋە تەرتىپلەش';
 
   @override
-  String get settingsSyncplaySubtitle =>
-      'گۇرۇپپا يىغىنلىرىنىڭ ماس قەدەملىك لوگىكىسى';
+  String get settingsSyncplaySubtitle => 'گۇرۇپپا يىغىنلىرىنىڭ ماس قەدەملىك لوگىكىسى';
 
   @override
-  String get settingsSkipIntrosAndOutros =>
-      'Intros ۋە Outros نى ئاتلاپ ئۆتۈپ كېتەمسىز؟';
+  String get settingsSkipIntrosAndOutros => 'Intros ۋە Outros نى ئاتلاپ ئۆتۈپ كېتەمسىز؟';
 
   @override
   String settingsMediaSegmentTypeAction(String segment) {
@@ -12959,12 +12225,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsNone => 'يوق';
 
   @override
-  String get settingsSkipButtonAutoHide =>
-      'ئاتلاش كۇنۇپكىسىنى ئاپتوماتىك يوشۇرۇش';
+  String get settingsSkipButtonAutoHide => 'ئاتلاش كۇنۇپكىسىنى ئاپتوماتىك يوشۇرۇش';
 
   @override
-  String get settingsSkipButtonAutoHideDescription =>
-      'بىر نەچچە سېكۇنتتىن كېيىن باشلىنىشنى ۋە ئاخىرىنى ئاتلاش كۇنۇپكىسىنى ئاپتوماتىك يوشۇرىدۇ.';
+  String get settingsSkipButtonAutoHideDescription => 'بىر نەچچە سېكۇنتتىن كېيىن باشلىنىشنى ۋە ئاخىرىنى ئاتلاش كۇنۇپكىسىنى ئاپتوماتىك يوشۇرىدۇ.';
 
   @override
   String get settingsPromptUser => 'تېز ئىشلەتكۈچى';
@@ -12976,27 +12240,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsDoNothing => 'ھېچ ئىش قىلماڭ';
 
   @override
-  String get settingsMaxBitrateDescription =>
-      'ئاقما بىتنى قاپلاڭ. بۇ چەكتىن يۇقىرى مەزمۇنلار ماسلاشتۇرۇلىدۇ.';
+  String get settingsMaxBitrateDescription => 'ئاقما بىتنى قاپلاڭ. بۇ چەكتىن يۇقىرى مەزمۇنلار ماسلاشتۇرۇلىدۇ.';
 
   @override
-  String get settingsMaxResolutionDescription =>
-      'قويغۇچ تەلەپ قىلىدىغان ئەڭ چوڭ ئېنىقلىقنى چەكلەڭ. تېخىمۇ يۇقىرى ئېنىقلىقتىكى مەزمۇنلار كودلىنىدۇ.';
+  String get settingsMaxResolutionDescription => 'قويغۇچ تەلەپ قىلىدىغان ئەڭ چوڭ ئېنىقلىقنى چەكلەڭ. تېخىمۇ يۇقىرى ئېنىقلىقتىكى مەزمۇنلار كودلىنىدۇ.';
 
   @override
-  String get settingsPlayerZoomDescription =>
-      'سىننى ئېكرانغا قانداق ماسلاشتۇرۇش كېرەك.';
+  String get settingsPlayerZoomDescription => 'سىننى ئېكرانغا قانداق ماسلاشتۇرۇش كېرەك.';
 
   @override
   String get settingsPlaybackEngineAndroidTv => 'قويۇش ماتورى (Android TV)';
 
   @override
-  String get settingsPlaybackEngineAndroidTvDescription =>
-      'ئاندىرويىد تېلېۋىزور ئۈسكۈنىلىرىدە سۈكۈتتىكى قويۇش ماتورىنى تاللاڭ. كېيىنكى قېتىملىق قويۇش يىغىنىغا ئۆزگەرتىشلەر قوللىنىلىدۇ.';
+  String get settingsPlaybackEngineAndroidTvDescription => 'ئاندىرويىد تېلېۋىزور ئۈسكۈنىلىرىدە سۈكۈتتىكى قويۇش ماتورىنى تاللاڭ. كېيىنكى قېتىملىق قويۇش يىغىنىغا ئۆزگەرتىشلەر قوللىنىلىدۇ.';
 
   @override
-  String get settingsPlaybackEngineMedia3Recommended =>
-      'Media3 (تەۋسىيە قىلىنغان)';
+  String get settingsPlaybackEngineMedia3Recommended => 'Media3 (تەۋسىيە قىلىنغان)';
 
   @override
   String get settingsPlaybackEngineMpvLegacy => 'mpv (مىراس)';
@@ -13005,15 +12264,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsRedetectDisplay => 'ئېكراننى قايتا بايقاش';
 
   @override
-  String get settingsRedetectDisplayDescription =>
-      'تېلېۋىزورنىڭ قايسى HDR فورماتلىرىنى قوللايدىغانلىقىنى قايتا سوراڭ. ئەگەر تېلېۋىزور ياكى قوبۇللىغۇچ كېيىن ئېچىلغانلىقتىن Dolby Vision ياكى HDR10 مەزمۇنلىرى كود ئايلاندۇرۇلۇۋاتقان بولسا، بۇنى ئىشلىتىڭ.';
+  String get settingsRedetectDisplayDescription => 'تېلېۋىزورنىڭ قايسى HDR فورماتلىرىنى قوللايدىغانلىقىنى قايتا سوراڭ. ئەگەر تېلېۋىزور ياكى قوبۇللىغۇچ كېيىن ئېچىلغانلىقتىن Dolby Vision ياكى HDR10 مەزمۇنلىرى كود ئايلاندۇرۇلۇۋاتقان بولسا، بۇنى ئىشلىتىڭ.';
 
   @override
   String get settingsDisplayIsSdr => 'تېلېۋىزورۇم HDR ئەمەس';
 
   @override
-  String get settingsDisplayIsSdrDescription =>
-      'بۇ ئېكراننىڭ HDR قوللايدىغانلىقىنى بىلدۈرۈشنى توختىتىڭ. پەقەت بايقاش نەتىجىسى تېلېۋىزورىڭىز ئەمەلىيەتتە كۆرسىتەلمەيدىغان HDR نى داۋاملىق كۆرسىتىۋەرگەندىلا بۇنى ئىشلىتىڭ.';
+  String get settingsDisplayIsSdrDescription => 'بۇ ئېكراننىڭ HDR قوللايدىغانلىقىنى بىلدۈرۈشنى توختىتىڭ. پەقەت بايقاش نەتىجىسى تېلېۋىزورىڭىز ئەمەلىيەتتە كۆرسىتەلمەيدىغان HDR نى داۋاملىق كۆرسىتىۋەرگەندىلا بۇنى ئىشلىتىڭ.';
 
   @override
   String settingsDisplayRedetected(String formats) {
@@ -13030,8 +12287,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsDolbyVisionFallback => 'Dolby Vision چۈشۈش';
 
   @override
-  String get settingsDolbyVisionFallbackDescription =>
-      'Dolby Vision كودلاش ئۈسكۈنىسى بولمىغان ئۈسكۈنىلەردە Dolby Vision ماۋزۇسىنىڭ ھەرىكىتى.';
+  String get settingsDolbyVisionFallbackDescription => 'Dolby Vision كودلاش ئۈسكۈنىسى بولمىغان ئۈسكۈنىلەردە Dolby Vision ماۋزۇسىنىڭ ھەرىكىتى.';
 
   @override
   String get settingsAskEachTime => 'ھەر قېتىم سوراڭ';
@@ -13040,16 +12296,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsPreferHdr10Fallback => 'HDR10 چۈشۈشنى ياخشى كۆرۈڭ';
 
   @override
-  String get settingsPreferServerTranscode =>
-      'مۇلازىمېتىرنىڭ كود نومۇرىنى تاللاڭ';
+  String get settingsPreferServerTranscode => 'مۇلازىمېتىرنىڭ كود نومۇرىنى تاللاڭ';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlay =>
-      'Dolby Vision ئارخىپى 7 بىۋاسىتە ئويۇن';
+  String get settingsDolbyVisionProfile7DirectPlay => 'Dolby Vision ئارخىپى 7 بىۋاسىتە ئويۇن';
 
   @override
-  String get settingsDolbyVisionProfile7DirectPlayDescription =>
-      'Dolby Vision ئارخىپى 7 كۈچەيتمە قەۋەت ئېقىمىنىڭ بىۋاسىتە ئوينىشى كېرەكلىكىنى كونترول قىلىدۇ.';
+  String get settingsDolbyVisionProfile7DirectPlayDescription => 'Dolby Vision ئارخىپى 7 كۈچەيتمە قەۋەت ئېقىمىنىڭ بىۋاسىتە ئوينىشى كېرەكلىكىنى كونترول قىلىدۇ.';
 
   @override
   String get settingsAutoAftkrtEnabled => 'ئاپتوماتىك';
@@ -13061,16 +12314,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsDisabledPreferTranscode => 'تاقاق';
 
   @override
-  String get settingsResumeRewindDescription =>
-      'قويۇشنى ئەسلىگە كەلتۈرگەندە (داۋاملىق كۆرۈشنى ياكى مېدىيا تۈر بېتىدىن) ، قانچە سېكۇنتنى قايتۇرۇش كېرەك؟';
+  String get settingsResumeRewindDescription => 'قويۇشنى ئەسلىگە كەلتۈرگەندە (داۋاملىق كۆرۈشنى ياكى مېدىيا تۈر بېتىدىن) ، قانچە سېكۇنتنى قايتۇرۇش كېرەك؟';
 
   @override
-  String get settingsUnpauseRewindDescription =>
-      'ۋاقىتلىق توختىتىش كۇنۇپكىسىنى باسقاندىن كېيىن قايتا ئويناشنى ئەسلىگە كەلتۈرگەندە ، قانچە سېكۇنت قايتىشى كېرەك؟';
+  String get settingsUnpauseRewindDescription => 'ۋاقىتلىق توختىتىش كۇنۇپكىسىنى باسقاندىن كېيىن قايتا ئويناشنى ئەسلىگە كەلتۈرگەندە ، قانچە سېكۇنت قايتىشى كېرەك؟';
 
   @override
-  String get settingsSkipBackLengthDescription =>
-      'كەينىگە قايتۇرۇش كۇنۇپكىسىنى باسقاندىن كېيىن قانچە سېكۇنت كەينىگە سەكرىگىلى بولىدۇ.';
+  String get settingsSkipBackLengthDescription => 'كەينىگە قايتۇرۇش كۇنۇپكىسىنى باسقاندىن كېيىن قانچە سېكۇنت كەينىگە سەكرىگىلى بولىدۇ.';
 
   @override
   String get settingsOneSecond => '1 سېكۇنت';
@@ -13085,44 +12335,37 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsSixtySeconds => '60 سېكۇنت';
 
   @override
-  String get settingsSkipForwardLengthDescription =>
-      'تېز ئىلگىرىلەش كۇنۇپكىسىنى باسقاندىن كېيىن قانچە سېكۇنت سەكرەش.';
+  String get settingsSkipForwardLengthDescription => 'تېز ئىلگىرىلەش كۇنۇپكىسىنى باسقاندىن كېيىن قانچە سېكۇنت سەكرەش.';
 
   @override
   String get settingsHideControlsAfter => 'كونتروللارنى يوشۇرۇش ۋاقتى';
 
   @override
-  String get settingsHideControlsAfterDescription =>
-      'ئاخىرقى قېتىم كۇنۇپكا باسقان، ئېكرانغا تەگكەن ياكى مائۇسنى يۆتكىگەندىن كېيىن، قويغۇچ كونتروللىرىنىڭ ئېكراندا قانچىلىك ۋاقىت كۆرۈنۈپ تۇرىدىغانلىقى.';
+  String get settingsHideControlsAfterDescription => 'ئاخىرقى قېتىم كۇنۇپكا باسقان، ئېكرانغا تەگكەن ياكى مائۇسنى يۆتكىگەندىن كېيىن، قويغۇچ كونتروللىرىنىڭ ئېكراندا قانچىلىك ۋاقىت كۆرۈنۈپ تۇرىدىغانلىقى.';
 
   @override
   String get settingsHdrControlsDimming => 'HDR دا كونتروللارنى غۇۋالاشتۇرۇش';
 
   @override
-  String get settingsHdrControlsDimmingDescription =>
-      'ئاق رەڭ HDR سىن يېنىدا خېلىلا يورۇق كۆرۈنىدۇ، شۇڭا سىن قويۇلۇۋاتقاندا قويغۇچ كونتروللىرى مۇشۇنچىلىك غۇۋالىشىدۇ.';
+  String get settingsHdrControlsDimmingDescription => 'ئاق رەڭ HDR سىن يېنىدا خېلىلا يورۇق كۆرۈنىدۇ، شۇڭا سىن قويۇلۇۋاتقاندا قويغۇچ كونتروللىرى مۇشۇنچىلىك غۇۋالىشىدۇ.';
 
   @override
-  String get settingsBitstreamAc3ToExternalDecoder =>
-      'Bitstream AC3 دىن سىرتقى كود يەشكۈچ';
+  String get settingsBitstreamAc3ToExternalDecoder => 'Bitstream AC3 دىن سىرتقى كود يەشكۈچ';
 
   @override
   String get settingsCinemaMode => 'كىنوخانا ھالىتى';
 
   @override
-  String get settingsCinemaModeSubtitle =>
-      'ئاساسلىق ئىقتىداردىن بۇرۇن يول باشلاش / ئالدىن ئويناش';
+  String get settingsCinemaModeSubtitle => 'ئاساسلىق ئىقتىداردىن بۇرۇن يول باشلاش / ئالدىن ئويناش';
 
   @override
   String get settingsCinemaModeEpisodes => 'قىسىملار ئۈچۈن Cinema Mode';
 
   @override
-  String get settingsCinemaModeEpisodesSubtitle =>
-      'يۈرۈشلۈك قىسىملىرىدىن بۇرۇنمۇ ئالدى قىستۇرما سىن قويۇش';
+  String get settingsCinemaModeEpisodesSubtitle => 'يۈرۈشلۈك قىسىملىرىدىن بۇرۇنمۇ ئالدى قىستۇرما سىن قويۇش';
 
   @override
-  String get settingsNextUpDisplayDescription =>
-      'كېڭەيتىلگەن بۆلەك سەنئەت ئەسەرلىرى ۋە تەسۋىرلىرى تولۇق كارتىنى كۆرسىتىدۇ. Minimal ئىخچام تەتۈر ساناقنى كۆرسىتىدۇ. چەكلەنگەنلەر ئەسكەرتىشنى پۈتۈنلەي يوشۇرىدۇ.';
+  String get settingsNextUpDisplayDescription => 'كېڭەيتىلگەن بۆلەك سەنئەت ئەسەرلىرى ۋە تەسۋىرلىرى تولۇق كارتىنى كۆرسىتىدۇ. Minimal ئىخچام تەتۈر ساناقنى كۆرسىتىدۇ. چەكلەنگەنلەر ئەسكەرتىشنى پۈتۈنلەي يوشۇرىدۇ.';
 
   @override
   String get settingsShort => 'قىسقا';
@@ -13145,50 +12388,43 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsLiveTvDirect => 'بىۋاسىتە تېلېۋىزىيەنى بىۋاسىتە قويۇش';
 
   @override
-  String get settingsLiveTvDirectSubtitle =>
-      'نەق مەيدان تېلېۋىزىيە ئۈچۈن بىۋاسىتە قويۇشنى قوزغىتىڭ';
+  String get settingsLiveTvDirectSubtitle => 'نەق مەيدان تېلېۋىزىيە ئۈچۈن بىۋاسىتە قويۇشنى قوزغىتىڭ';
 
   @override
   String get settingsOpenGroups => 'گۇرۇپپىلارنى ئېچىڭ';
 
   @override
-  String get settingsOpenGroupsSubtitle =>
-      'SyncPlay گۇرۇپپىسىنى قۇرۇش ، قوشۇش ياكى باشقۇرۇش';
+  String get settingsOpenGroupsSubtitle => 'SyncPlay گۇرۇپپىسىنى قۇرۇش ، قوشۇش ياكى باشقۇرۇش';
 
   @override
   String get settingsSyncplayEnabled => 'SyncPlay قوزغىتىلدى';
 
   @override
-  String get settingsSyncplayEnabledSubtitle =>
-      'گۇرۇپپا كۆرۈش ئىقتىدارىنى قوزغىتىڭ';
+  String get settingsSyncplayEnabledSubtitle => 'گۇرۇپپا كۆرۈش ئىقتىدارىنى قوزغىتىڭ';
 
   @override
   String get settingsSyncplayButton => 'SyncPlay كۇنۇپكىسى';
 
   @override
-  String get settingsSyncplayButtonSubtitle =>
-      'يولباشچى ستونىدا SyncPlay كۇنۇپكىسىنى كۆرسەت';
+  String get settingsSyncplayButtonSubtitle => 'يولباشچى ستونىدا SyncPlay كۇنۇپكىسىنى كۆرسەت';
 
   @override
   String get settingsSyncplayAdvancedCorrection => 'ئالىي تۈزىتىش';
 
   @override
-  String get settingsSyncplayAdvancedCorrectionSubtitle =>
-      'ئىنچىكە ماس قەدەملىك لوگىكىنى قوزغىتىڭ';
+  String get settingsSyncplayAdvancedCorrectionSubtitle => 'ئىنچىكە ماس قەدەملىك لوگىكىنى قوزغىتىڭ';
 
   @override
   String get settingsSyncplaySyncCorrection => 'ماسقەدەملەش';
 
   @override
-  String get settingsSyncplaySyncCorrectionSubtitle =>
-      'ماس قەدەمدە تۇرۇش ئۈچۈن قويۇشنى ئاپتوماتىك تەڭشەڭ';
+  String get settingsSyncplaySyncCorrectionSubtitle => 'ماس قەدەمدە تۇرۇش ئۈچۈن قويۇشنى ئاپتوماتىك تەڭشەڭ';
 
   @override
   String get settingsSyncplaySpeedToSync => 'ماسقەدەملەش';
 
   @override
-  String get settingsSyncplaySpeedToSyncSubtitle =>
-      'ماس قەدەمدە قويۇش سۈرئىتىنى تەڭشەشنى ئىشلىتىڭ';
+  String get settingsSyncplaySpeedToSyncSubtitle => 'ماس قەدەمدە قويۇش سۈرئىتىنى تەڭشەشنى ئىشلىتىڭ';
 
   @override
   String get settingsSyncplaySkipToSync => 'ماسقەدەملەش';
@@ -13239,90 +12475,73 @@ class AppLocalizationsUg extends AppLocalizations {
   String get autoplayNextEpisode => 'كېيىنكى بۆلۈمنى ئاپتوماتىك قويۇش';
 
   @override
-  String get autoplayNextEpisodeSubtitle =>
-      'كېيىنكى بۆلۈم بار بولسا ئۆزلۈكىدىن قويىدۇ.';
+  String get autoplayNextEpisodeSubtitle => 'كېيىنكى بۆلۈم بار بولسا ئۆزلۈكىدىن قويىدۇ.';
 
   @override
   String get skipSilenceTitle => 'جىمجىتلىقتىن ئاتلاش';
 
   @override
-  String get skipSilenceSubtitle =>
-      'ئېقىم قوللىغاندا ئۈنسىز ئاۋاز بۆلەكلىرىدىن ئۆزلۈكىدىن ئاتلايدۇ.';
+  String get skipSilenceSubtitle => 'ئېقىم قوللىغاندا ئۈنسىز ئاۋاز بۆلەكلىرىدىن ئۆزلۈكىدىن ئاتلايدۇ.';
 
   @override
-  String get allowExternalAudioEffectsTitle =>
-      'سىرتقى ئاۋاز ئۈنۈملىرىگە يول قويۇش';
+  String get allowExternalAudioEffectsTitle => 'سىرتقى ئاۋاز ئۈنۈملىرىگە يول قويۇش';
 
   @override
-  String get allowExternalAudioEffectsSubtitle =>
-      'تەڭشىگۈچ ۋە ئۈنۈم ئەپلىرىنىڭ (مەسىلەن Wavelet) Media3 قويۇش سېئانسلىرىغا ئۇلىنىشىغا يول قويىدۇ.';
+  String get allowExternalAudioEffectsSubtitle => 'تەڭشىگۈچ ۋە ئۈنۈم ئەپلىرىنىڭ (مەسىلەن Wavelet) Media3 قويۇش سېئانسلىرىغا ئۇلىنىشىغا يول قويىدۇ.';
 
   @override
   String get disableTunnelingTitle => 'تونېللاشنى تاقاش';
 
   @override
-  String get disableTunnelingSubtitle =>
-      'تونېلسىز قويۇشقا زورلايدۇ. تونېللىق ئاۋاز/سىن ئۈزۈلۈشى بار ئۈسكۈنىلەردە پايدىلىق.';
+  String get disableTunnelingSubtitle => 'تونېلسىز قويۇشقا زورلايدۇ. تونېللىق ئاۋاز/سىن ئۈزۈلۈشى بار ئۈسكۈنىلەردە پايدىلىق.';
 
   @override
   String get enableTunnelingTitle => 'تونېللاشنى قوزغىتىش';
 
   @override
-  String get enableTunnelingSubtitle =>
-      'ئالىي تەڭشەك. ئاۋاز ۋە سىننى ماسلاشقان قاتتىق دېتال يولى ئارقىلىق ئۆتكۈزىدۇ. بەزى ئۈسكۈنىلەردە ئاۋاز/سىن ئۈزۈلۈشى پەيدا قىلغاچقا، سۈكۈتتە تاقاق.';
+  String get enableTunnelingSubtitle => 'ئالىي تەڭشەك. ئاۋاز ۋە سىننى ماسلاشقان قاتتىق دېتال يولى ئارقىلىق ئۆتكۈزىدۇ. بەزى ئۈسكۈنىلەردە ئاۋاز/سىن ئۈزۈلۈشى پەيدا قىلغاچقا، سۈكۈتتە تاقاق.';
 
   @override
-  String get mapDolbyVisionP7Title =>
-      'Dolby Vision profile 7 نى HEVC قا خەرىتىلەش';
+  String get mapDolbyVisionP7Title => 'Dolby Vision profile 7 نى HEVC قا خەرىتىلەش';
 
   @override
-  String get mapDolbyVisionP7Subtitle =>
-      'Dolby Vision profile 7 ئېقىملىرىنى DV يوق ئۈسكۈنىلەردە HDR10 غا ماس HEVC سۈپىتىدە قويىدۇ.';
+  String get mapDolbyVisionP7Subtitle => 'Dolby Vision profile 7 ئېقىملىرىنى DV يوق ئۈسكۈنىلەردە HDR10 غا ماس HEVC سۈپىتىدە قويىدۇ.';
 
   @override
-  String get stripDolbyVisionHdr10PlusTitle =>
-      'Dolby Vision ۋە HDR10+ بار سىننى HDR10+ سۈپىتىدە قويۇش';
+  String get stripDolbyVisionHdr10PlusTitle => 'Dolby Vision ۋە HDR10+ بار سىننى HDR10+ سۈپىتىدە قويۇش';
 
   @override
-  String get stripDolbyVisionHdr10PlusSubtitle =>
-      'HDR10+ بار سىنلاردىن Dolby Vision قەۋىتىنى چىقىرىۋېتىدۇ. ئەگەر بۇنداق سىنلار ئاۋازى بار، لېكىن ئېكرانى قارا بولۇپ قويۇلسا، بۇنى ئېچىڭ.';
+  String get stripDolbyVisionHdr10PlusSubtitle => 'HDR10+ بار سىنلاردىن Dolby Vision قەۋىتىنى چىقىرىۋېتىدۇ. ئەگەر بۇنداق سىنلار ئاۋازى بار، لېكىن ئېكرانى قارا بولۇپ قويۇلسا، بۇنى ئېچىڭ.';
 
   @override
-  String get subtitlesUseEmbeddedStyles =>
-      'سىڭدۈرۈلگەن ئېكران خېتى ئۇسلۇبلىرىنى ئىشلىتىش';
+  String get subtitlesUseEmbeddedStyles => 'سىڭدۈرۈلگەن ئېكران خېتى ئۇسلۇبلىرىنى ئىشلىتىش';
 
   @override
-  String get subtitlesUseEmbeddedStylesSubtitle =>
-      'ئېكران خېتى يولىغا سىڭدۈرۈلگەن رەڭ، خەت نۇسخىسى ۋە ئورۇنلاشتۇرۇشنى قوللىنىدۇ. ئۆزىڭىزنىڭ ئۇسلۇب مايىللىقلىرىنى ئىشلىتىش ئۈچۈن تاقاڭ.';
+  String get subtitlesUseEmbeddedStylesSubtitle => 'ئېكران خېتى يولىغا سىڭدۈرۈلگەن رەڭ، خەت نۇسخىسى ۋە ئورۇنلاشتۇرۇشنى قوللىنىدۇ. ئۆزىڭىزنىڭ ئۇسلۇب مايىللىقلىرىنى ئىشلىتىش ئۈچۈن تاقاڭ.';
 
   @override
-  String get subtitlesUseEmbeddedFontSizes =>
-      'سىڭدۈرۈلگەن ئېكران خېتى خەت چوڭلۇقىنى ئىشلىتىش';
+  String get subtitlesUseEmbeddedFontSizes => 'سىڭدۈرۈلگەن ئېكران خېتى خەت چوڭلۇقىنى ئىشلىتىش';
 
   @override
-  String get subtitlesUseEmbeddedFontSizesSubtitle =>
-      'ئېكران خېتى يولىغا سىڭدۈرۈلگەن خەت چوڭلۇقى ئۇچۇرلىرىنى قوللىنىدۇ. ئۇسلۇب مايىللىقىڭىزدىكى ئېكران خېتى چوڭلۇقىنى ئىشلىتىش ئۈچۈن تاقاڭ.';
+  String get subtitlesUseEmbeddedFontSizesSubtitle => 'ئېكران خېتى يولىغا سىڭدۈرۈلگەن خەت چوڭلۇقى ئۇچۇرلىرىنى قوللىنىدۇ. ئۇسلۇب مايىللىقىڭىزدىكى ئېكران خېتى چوڭلۇقىنى ئىشلىتىش ئۈچۈن تاقاڭ.';
 
   @override
   String get showMediaDetailsOnLibraryPage => 'مېدىيا تەپسىلاتلىرىنى كۆرسىتىش';
 
   @override
-  String get showMediaDetailsOnLibraryPageDescription =>
-      'ئامبار بەتلىرىنىڭ ئۈستىدە تاللانغان تۈرنىڭ تەپسىلاتلىرىنى كۆرسىتىدۇ.';
+  String get showMediaDetailsOnLibraryPageDescription => 'ئامبار بەتلىرىنىڭ ئۈستىدە تاللانغان تۈرنىڭ تەپسىلاتلىرىنى كۆرسىتىدۇ.';
 
   @override
   String get libraryCardTitles => 'پوستېر ئاستىدىكى ئىسىملار';
 
   @override
-  String get libraryCardTitlesDescription =>
-      'كۈتۈپخانا كاتەكچىسىدە ھەر بىر تۈرنىڭ رەسىمى ئاستىدا ئىسمى ۋە تەپسىلاتىنى كۆرسىتىدۇ.';
+  String get libraryCardTitlesDescription => 'كۈتۈپخانا كاتەكچىسىدە ھەر بىر تۈرنىڭ رەسىمى ئاستىدا ئىسمى ۋە تەپسىلاتىنى كۆرسىتىدۇ.';
 
   @override
   String get useDetailedSubHeadings => 'تەپسىلىي تارماق ماۋزۇلارنى ئىشلىتىش';
 
   @override
-  String get useDetailedSubHeadingsDescription =>
-      'ئامبار بەتلىرىدە تەپسىلىي ياكى ئاددىي تارماق قۇرنى كۆرسىتىدۇ.';
+  String get useDetailedSubHeadingsDescription => 'ئامبار بەتلىرىدە تەپسىلىي ياكى ئاددىي تارماق قۇرنى كۆرسىتىدۇ.';
 
   @override
   String get savedThemesDeleteDialogTitle => 'ساقلانغان تېما ئۆچۈرۈلسۇنمۇ؟';
@@ -13339,15 +12558,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get themeStoreSubtitle => 'جامائەت تېمىلىرىنى كۆرۈپ ساقلاڭ';
 
   @override
-  String get themeStoreDescription =>
-      'تېمىنى ساقلىسىڭىز، باشقا ساقلانغان تېمىلىرىڭىزدەك ئىشلىتەلەيسىز.';
+  String get themeStoreDescription => 'تېمىنى ساقلىسىڭىز، باشقا ساقلانغان تېمىلىرىڭىزدەك ئىشلىتەلەيسىز.';
 
   @override
   String get themeStoreEmpty => 'ھازىرچە تېما يوق.';
 
   @override
-  String get themeStoreLoadFailed =>
-      'تېما دۇكىنىنى يۈكلىگىلى بولمىدى. ئۇلىنىشىڭىزنى تەكشۈرۈپ قايتا سىناڭ.';
+  String get themeStoreLoadFailed => 'تېما دۇكىنىنى يۈكلىگىلى بولمىدى. ئۇلىنىشىڭىزنى تەكشۈرۈپ قايتا سىناڭ.';
 
   @override
   String get themeStoreSave => 'ساقلاش';
@@ -13362,8 +12579,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get themeStoreInvalidMessage => 'بۇ تېمىنى يۈكلىگىلى بولمىدى.';
 
   @override
-  String get themeStoreNetworkErrorMessage =>
-      'بۇ تېمىنى چۈشۈرگىلى بولمىدى. تور ئۇلىنىشىڭىزنى تەكشۈرۈپ، قايتا سىناڭ.';
+  String get themeStoreNetworkErrorMessage => 'بۇ تېمىنى چۈشۈرگىلى بولمىدى. تور ئۇلىنىشىڭىزنى تەكشۈرۈپ، قايتا سىناڭ.';
 
   @override
   String themeStoreSavedMessage(String themeName) {
@@ -13384,12 +12600,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get savedThemesTitle => 'ساقلانغان تېمىلار';
 
   @override
-  String get savedThemesEmpty =>
-      'بۇ مۇلازىمېتىر ئۈچۈن ساقلانغان تېما تېپىلمىدى.';
+  String get savedThemesEmpty => 'بۇ مۇلازىمېتىر ئۈچۈن ساقلانغان تېما تېپىلمىدى.';
 
   @override
-  String get savedThemesListDescription =>
-      'مۇلازىمېتىرىڭىزدىكى تېمىلار ۋە تېما دۇكىنىدىن ساقلىۋالغان تېمىلار. بۇ يەردە پەقەت تېما دۇكىنى تېمىلىرىنىلا ئۆچۈرگىلى بولىدۇ.';
+  String get savedThemesListDescription => 'مۇلازىمېتىرىڭىزدىكى تېمىلار ۋە تېما دۇكىنىدىن ساقلىۋالغان تېمىلار. بۇ يەردە پەقەت تېما دۇكىنى تېمىلىرىنىلا ئۆچۈرگىلى بولىدۇ.';
 
   @override
   String savedThemesCurrentThemeId(String themeId) {
@@ -13400,8 +12614,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get savedThemesDeleteTooltip => 'ساقلانغان تېمىنى ئۆچۈرۈش';
 
   @override
-  String get savedThemesManageSubtitle =>
-      'بۇ ئۈسكۈنىدىكى چۈشۈرۈلگەن قىستۇرما تېمىلىرىنى باشقۇرۇش';
+  String get savedThemesManageSubtitle => 'بۇ ئۈسكۈنىدىكى چۈشۈرۈلگەن قىستۇرما تېمىلىرىنى باشقۇرۇش';
 
   @override
   String get themePreview => 'ئالدىن كۆرۈش';
@@ -13429,8 +12642,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get themeLayoutKeepMine => 'ئۆزۈمنىڭكىنى ساقلاش';
 
   @override
-  String get themeLayoutRestore =>
-      'ئالدىنقى ئورۇنلاشتۇرۇشۇمنى ئەسلىگە قايتۇرۇش';
+  String get themeLayoutRestore => 'ئالدىنقى ئورۇنلاشتۇرۇشۇمنى ئەسلىگە قايتۇرۇش';
 
   @override
   String get themeLayoutScreens => 'تەپسىلات بېتى ئورۇنلاشتۇرۇشى';
@@ -13455,8 +12667,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get themeEditor => 'تېما تەھرىرلىگۈچ';
 
   @override
-  String get themeEditorSubtitle =>
-      'Moonfin تېما تەھرىرلىگۈچىنى تور كۆرگۈچىڭىزدە ئېچىش';
+  String get themeEditorSubtitle => 'Moonfin تېما تەھرىرلىگۈچىنى تور كۆرگۈچىڭىزدە ئېچىش';
 
   @override
   String get homeScreen => 'باش ئېكران';
@@ -13480,27 +12691,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get rowsType => 'Rows Type';
 
   @override
-  String get rowsTypeDescription =>
-      'كلاسسىك ھەر قۇرنىڭ رەسىم تىپى ۋە ئۇچۇر قاپلىمىسىنى ساقلايدۇ. زامانىۋى بوي پوستېردىن تەگلىككە ئۆتىدىغان قۇرلارنى ئىشلىتىدۇ.';
+  String get rowsTypeDescription => 'كلاسسىك ھەر قۇرنىڭ رەسىم تىپى ۋە ئۇچۇر قاپلىمىسىنى ساقلايدۇ. زامانىۋى بوي پوستېردىن تەگلىككە ئۆتىدىغان قۇرلارنى ئىشلىتىدۇ.';
 
   @override
-  String get modernCardsOnMyMediaRow =>
-      'مېنىڭ مېدىيام قۇرىدا زامانىۋى كارتىلار';
+  String get modernCardsOnMyMediaRow => 'مېنىڭ مېدىيام قۇرىدا زامانىۋى كارتىلار';
 
   @override
-  String get modernCardsOnMyMediaRowDescription =>
-      'فوكۇس چۈشكەندە كېڭىيىدىغان خاسلاشتۇرغىلى بولىدىغان پوستېرلارنى كۆرسىتىدۇ. دائىم توغرىسىغا كىچىك سۈرەت كۆرسىتىش ئۈچۈن تاقاڭ.';
+  String get modernCardsOnMyMediaRowDescription => 'فوكۇس چۈشكەندە كېڭىيىدىغان خاسلاشتۇرغىلى بولىدىغان پوستېرلارنى كۆرسىتىدۇ. دائىم توغرىسىغا كىچىك سۈرەت كۆرسىتىش ئۈچۈن تاقاڭ.';
 
   @override
   String get homeRowsAllRows => 'بارلىق قۇرلار';
 
   @override
-  String get homeRowsAllRowsTypeDescription =>
-      '«بارلىق قۇرلارغا ئەگىشىش» قىلىپ تەڭشەلگەن قۇرلار مۇشۇنى ئىشلىتىدۇ';
+  String get homeRowsAllRowsTypeDescription => '«بارلىق قۇرلارغا ئەگىشىش» قىلىپ تەڭشەلگەن قۇرلار مۇشۇنى ئىشلىتىدۇ';
 
   @override
-  String get homeRowsAllRowsImageTypeDescription =>
-      '«بارلىق قۇرلارغا ئەگىشىش» قىلىپ تەڭشەلگەن قۇرلارنىڭ كارتا رەسىمى';
+  String get homeRowsAllRowsImageTypeDescription => '«بارلىق قۇرلارغا ئەگىشىش» قىلىپ تەڭشەلگەن قۇرلارنىڭ كارتا رەسىمى';
 
   @override
   String get homeRowTypeCarouselDescription => 'قۇر ئاستىدىكى تەپسىلات تاختىسى';
@@ -13509,12 +12715,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get homeRowTypeModernDescription => 'كارتا ئاستىدىكى قىسقا ئۇچۇر قۇرى';
 
   @override
-  String get homeRowTypeClassicDescription =>
-      'رەسىم تۈرىنى تاللاڭ، تەپسىلاتلار باش بەتنىڭ ئۈستىدە';
+  String get homeRowTypeClassicDescription => 'رەسىم تۈرىنى تاللاڭ، تەپسىلاتلار باش بەتنىڭ ئۈستىدە';
 
   @override
-  String get homeRowTypeClassicPlainDescription =>
-      'كارتىلار شەكلىنى ساقلايدۇ، تەپسىلاتلار كۆرۈنمەيدۇ';
+  String get homeRowTypeClassicPlainDescription => 'كارتىلار شەكلىنى ساقلايدۇ، تەپسىلاتلار كۆرۈنمەيدۇ';
 
   @override
   String get homeRowFollowAllRows => 'بارلىق قۇرلارغا ئەگىشىش';
@@ -13536,16 +12740,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get homeRowDetailsOff => 'تەپسىلاتلار يېپىق';
 
   @override
-  String get homeRowDetailsCarouselDescription =>
-      'نۆۋەتتىكى تۈرنىڭ تەپسىلاتلىرىنى قۇر ئاستىدىكى تاختىدا كۆرسىتىش';
+  String get homeRowDetailsCarouselDescription => 'نۆۋەتتىكى تۈرنىڭ تەپسىلاتلىرىنى قۇر ئاستىدىكى تاختىدا كۆرسىتىش';
 
   @override
-  String get homeRowDetailsModernDescription =>
-      'نۆۋەتتىكى تۈرنىڭ باھالىرى ۋە قىسقا مەزمۇنىنى كارتا ئاستىدا كۆرسىتىش';
+  String get homeRowDetailsModernDescription => 'نۆۋەتتىكى تۈرنىڭ باھالىرى ۋە قىسقا مەزمۇنىنى كارتا ئاستىدا كۆرسىتىش';
 
   @override
-  String get homeRowDetailsClassicDescription =>
-      'نۆۋەتتىكى تۈرنىڭ تەپسىلاتلىرىنى باش بەتنىڭ ئۈستىدە كۆرسىتىش';
+  String get homeRowDetailsClassicDescription => 'نۆۋەتتىكى تۈرنىڭ تەپسىلاتلىرىنى باش بەتنىڭ ئۈستىدە كۆرسىتىش';
 
   @override
   String get homeRowImageTypeDescription => 'بۇ قۇرنىڭ كارتا رەسىمى';
@@ -13557,16 +12758,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get homeRowShowOnHome => 'باش بەتتە كۆرسىتىش';
 
   @override
-  String get homeRowMusicNote =>
-      'مۇزىكا قۇرلىرى چاسا مۇقاۋىلىرىنى ساقلايدۇ ھەمدە تەپسىلات كۆرسەتمەيدۇ، شۇڭا بۇ يەردە كارۇسېل، رەسىم تۈرى ۋە تەپسىلاتلار تەمىنلەنمەيدۇ.';
+  String get homeRowMusicNote => 'مۇزىكا قۇرلىرى چاسا مۇقاۋىلىرىنى ساقلايدۇ ھەمدە تەپسىلات كۆرسەتمەيدۇ، شۇڭا بۇ يەردە كارۇسېل، رەسىم تۈرى ۋە تەپسىلاتلار تەمىنلەنمەيدۇ.';
 
   @override
-  String get homeRowMyMediaNote =>
-      '«مېدىيالىرىم» كۈتۈپخانا كارتىلىرىنى ساقلايدۇ ھەمدە تەپسىلات كۆرسەتمەيدۇ، شۇڭا بۇ يەردە كارۇسېل، رەسىم تۈرى ۋە تەپسىلاتلار تەمىنلەنمەيدۇ.';
+  String get homeRowMyMediaNote => '«مېدىيالىرىم» كۈتۈپخانا كارتىلىرىنى ساقلايدۇ ھەمدە تەپسىلات كۆرسەتمەيدۇ، شۇڭا بۇ يەردە كارۇسېل، رەسىم تۈرى ۋە تەپسىلاتلار تەمىنلەنمەيدۇ.';
 
   @override
-  String get homeRowMergedNextUpNote =>
-      '«داۋاملىق كۆرۈش» بىلەن بىرلەشتۈرۈلگەن بولۇپ، بۇ قۇرنىڭ كۆرۈنۈشىنى شۇ بەلگىلەيدۇ.';
+  String get homeRowMergedNextUpNote => '«داۋاملىق كۆرۈش» بىلەن بىرلەشتۈرۈلگەن بولۇپ، بۇ قۇرنىڭ كۆرۈنۈشىنى شۇ بەلگىلەيدۇ.';
 
   @override
   String get sortOrder => 'تەرتىپلەش ئۇسۇلى';
@@ -13581,76 +12779,64 @@ class AppLocalizationsUg extends AppLocalizations {
   String get displayFavoritesRows => 'ئامراقلار قۇرلىرىنى كۆرسىتىش';
 
   @override
-  String get displayFavoritesRowsSubtitle =>
-      'باش بەت بۆلەكلىرىدە ئامراق كىنولار، تىياتىرلار ۋە باشقا ئامراق قۇرلارنى كۆرسىتىدۇ.';
+  String get displayFavoritesRowsSubtitle => 'باش بەت بۆلەكلىرىدە ئامراق كىنولار، تىياتىرلار ۋە باشقا ئامراق قۇرلارنى كۆرسىتىدۇ.';
 
   @override
   String get favoritesRowSorting => 'ئامراقلار قۇرى تەرتىپلىنىشى';
 
   @override
-  String get favoritesRowSortingDescription =>
-      'ئامراقلار قۇرلىرىنى قوشۇلغان چېسلا، تارقىتىلغان چېسلا، ئېلىپبە تەرتىپى ۋە باشقىلار بويىچە تەرتىپلەيدۇ.';
+  String get favoritesRowSortingDescription => 'ئامراقلار قۇرلىرىنى قوشۇلغان چېسلا، تارقىتىلغان چېسلا، ئېلىپبە تەرتىپى ۋە باشقىلار بويىچە تەرتىپلەيدۇ.';
 
   @override
-  String get favoritesRowSortOrderDescription =>
-      'ياقتۇرغانلار قۇرلىرىنى ئۆسۈش ياكى كېمىيىش بويىچە تەرتىپلەيدۇ.';
+  String get favoritesRowSortOrderDescription => 'ياقتۇرغانلار قۇرلىرىنى ئۆسۈش ياكى كېمىيىش بويىچە تەرتىپلەيدۇ.';
 
   @override
   String get displayCollectionsRows => 'توپلام قۇرلىرىنى كۆرسىتىش';
 
   @override
-  String get displayCollectionsRowsSubtitle =>
-      'باش بەت بۆلەكلىرىدە توپلام قۇرلىرىنى كۆرسىتىدۇ.';
+  String get displayCollectionsRowsSubtitle => 'باش بەت بۆلەكلىرىدە توپلام قۇرلىرىنى كۆرسىتىدۇ.';
 
   @override
   String get collectionsRowSorting => 'توپلام قۇرى تەرتىپلىنىشى';
 
   @override
-  String get collectionsRowSortingDescription =>
-      'توپلام قۇرلىرىنى قوشۇلغان چېسلا، تارقىتىلغان چېسلا، ئېلىپبە تەرتىپى ۋە باشقىلار بويىچە تەرتىپلەيدۇ.';
+  String get collectionsRowSortingDescription => 'توپلام قۇرلىرىنى قوشۇلغان چېسلا، تارقىتىلغان چېسلا، ئېلىپبە تەرتىپى ۋە باشقىلار بويىچە تەرتىپلەيدۇ.';
 
   @override
-  String get collectionsRowSortOrderDescription =>
-      'توپلاملار قۇرلىرىنى ئۆسۈش ياكى كېمىيىش بويىچە تەرتىپلەيدۇ.';
+  String get collectionsRowSortOrderDescription => 'توپلاملار قۇرلىرىنى ئۆسۈش ياكى كېمىيىش بويىچە تەرتىپلەيدۇ.';
 
   @override
   String get collectionsRowShowEpisodes => 'قىسىملارنى ئايرىم كۆرسىتىش';
 
   @override
-  String get collectionsRowShowEpisodesSubtitle =>
-      'يۈرۈشلۈكلەرنى كېڭەيتىپ، ھەر بىر قىسىمنى ئايرىم كۆرسىتىدۇ.';
+  String get collectionsRowShowEpisodesSubtitle => 'يۈرۈشلۈكلەرنى كېڭەيتىپ، ھەر بىر قىسىمنى ئايرىم كۆرسىتىدۇ.';
 
   @override
   String get displayGenresRows => 'ژانىر قۇرلىرىنى كۆرسىتىش';
 
   @override
-  String get displayGenresRowsSubtitle =>
-      'باش بەت بۆلەكلىرىدە ژانىر قۇرلىرىنى كۆرسىتىدۇ.';
+  String get displayGenresRowsSubtitle => 'باش بەت بۆلەكلىرىدە ژانىر قۇرلىرىنى كۆرسىتىدۇ.';
 
   @override
   String get genresRowSorting => 'ژانىر قۇرى تەرتىپلىنىشى';
 
   @override
-  String get genresRowSortingDescription =>
-      'ژانىر قۇرلىرىنى قوشۇلغان چېسلا، تارقىتىلغان چېسلا، ئېلىپبە تەرتىپى ۋە باشقىلار بويىچە تەرتىپلەيدۇ.';
+  String get genresRowSortingDescription => 'ژانىر قۇرلىرىنى قوشۇلغان چېسلا، تارقىتىلغان چېسلا، ئېلىپبە تەرتىپى ۋە باشقىلار بويىچە تەرتىپلەيدۇ.';
 
   @override
-  String get genresRowSortOrderDescription =>
-      'ژانىرلار قۇرلىرىنى ئۆسۈش ياكى كېمىيىش بويىچە تەرتىپلەيدۇ.';
+  String get genresRowSortOrderDescription => 'ژانىرلار قۇرلىرىنى ئۆسۈش ياكى كېمىيىش بويىچە تەرتىپلەيدۇ.';
 
   @override
   String get genresRowItems => 'ژانىر قۇرى تۈرلىرى';
 
   @override
-  String get genresRowItemsDescription =>
-      'ژانىر قۇرلىرىدا كىنو، تىياتىر ياكى ھەر ئىككىسىنى كۆرسىتىدۇ.';
+  String get genresRowItemsDescription => 'ژانىر قۇرلىرىدا كىنو، تىياتىر ياكى ھەر ئىككىسىنى كۆرسىتىدۇ.';
 
   @override
   String get displayStudiosRows => 'ستۇدىيە قۇرىنى كۆرسىتىش';
 
   @override
-  String get displayStudiosRowsSubtitle =>
-      'باش بەت بۆلەكلىرىدە ستۇدىيە قۇرىنى كۆرسىتىدۇ.';
+  String get displayStudiosRowsSubtitle => 'باش بەت بۆلەكلىرىدە ستۇدىيە قۇرىنى كۆرسىتىدۇ.';
 
   @override
   String get sinceYouWatched => 'كۆرگەنلىرىڭىزگە ئاساسەن';
@@ -13669,19 +12855,16 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get displaySinceYouWatchedRows =>
-      '«كۆرگەنلىرىڭىزگە ئاساسەن» قۇرلىرىنى كۆرسىتىش';
+  String get displaySinceYouWatchedRows => '«كۆرگەنلىرىڭىزگە ئاساسەن» قۇرلىرىنى كۆرسىتىش';
 
   @override
-  String get displaySinceYouWatchedRowsSubtitle =>
-      'باش بەت بۆلەكلىرىدە «كۆرگەنلىرىڭىزگە ئاساسەن» قۇرلىرىنى كۆرسىتىڭ ۋە خاسلاشتۇرۇڭ.';
+  String get displaySinceYouWatchedRowsSubtitle => 'باش بەت بۆلەكلىرىدە «كۆرگەنلىرىڭىزگە ئاساسەن» قۇرلىرىنى كۆرسىتىڭ ۋە خاسلاشتۇرۇڭ.';
 
   @override
   String get sinceYouWatchedSource => 'تەۋسىيە مەنبەسى';
 
   @override
-  String get sinceYouWatchedSourceDescription =>
-      'تەۋسىيە مەنبەسىنى تاللاڭ (BooPlayer تەۋسىيەسى — خاس يەرلىك ئالگورىزم، مۇلازىمېتىر تەۋسىيەسى — مېدىيا مۇلازىمېتىرىڭىزدىن، ياكى TMDb نىڭ ئوخشاشلىق ئۆلچىمى. ئەسكەرتىش: تور تەۋسىيەلىرى Seerr بىرلەشتۈرۈلۈشىنى تەلەپ قىلىدۇ).';
+  String get sinceYouWatchedSourceDescription => 'تەۋسىيە مەنبەسىنى تاللاڭ (BooPlayer تەۋسىيەسى — خاس يەرلىك ئالگورىزم، مۇلازىمېتىر تەۋسىيەسى — مېدىيا مۇلازىمېتىرىڭىزدىن، ياكى TMDb نىڭ ئوخشاشلىق ئۆلچىمى. ئەسكەرتىش: تور تەۋسىيەلىرى Seerr بىرلەشتۈرۈلۈشىنى تەلەپ قىلىدۇ).';
 
   @override
   String get sinceYouWatchedSourceLocal => 'BooPlayer Recommends';
@@ -13696,15 +12879,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get sinceYouWatchedSourceType => 'مەنبە تىپى';
 
   @override
-  String get sinceYouWatchedSourceTypeDescription =>
-      'تەۋسىيە قىلىنىدىغان تۈرلەرنىڭ تىپىنى تاللاش';
+  String get sinceYouWatchedSourceTypeDescription => 'تەۋسىيە قىلىنىدىغان تۈرلەرنىڭ تىپىنى تاللاش';
 
   @override
   String get sinceYouWatchedSourceItem => 'مەنبە تۈرى';
 
   @override
-  String get sinceYouWatchedSourceItemDescription =>
-      'تەۋسىيەلەرنىڭ قايسى مەنبە تۈرگە ئاساسلىنىدىغانلىقىنى تاللاش';
+  String get sinceYouWatchedSourceItemDescription => 'تەۋسىيەلەرنىڭ قايسى مەنبە تۈرگە ئاساسلىنىدىغانلىقىنى تاللاش';
 
   @override
   String get sinceYouWatchedRecentlyWatched => 'يېقىندا كۆرۈلگەن';
@@ -13713,34 +12894,28 @@ class AppLocalizationsUg extends AppLocalizations {
   String get sinceYouWatchedNumRows => 'قوشىدىغان قۇر سانى';
 
   @override
-  String get sinceYouWatchedNumRowsDescription =>
-      'كۆرسىتىلىدىغان «كۆرگەنلىرىڭىزگە ئاساسەن» قۇر سانىنى تاللاڭ (1-5)';
+  String get sinceYouWatchedNumRowsDescription => 'كۆرسىتىلىدىغان «كۆرگەنلىرىڭىزگە ئاساسەن» قۇر سانىنى تاللاڭ (1-5)';
 
   @override
-  String get sinceYouWatchedIncludeWatched =>
-      'ئىلگىرى كۆرۈلگەنلەرنى ئۆز ئىچىگە ئېلىش';
+  String get sinceYouWatchedIncludeWatched => 'ئىلگىرى كۆرۈلگەنلەرنى ئۆز ئىچىگە ئېلىش';
 
   @override
-  String get sinceYouWatchedIncludeWatchedSubtitle =>
-      'تەۋسىيەلەردە كۆرۈلگەن تۈرلەرنى ئۆز ئىچىگە ئېلىش';
+  String get sinceYouWatchedIncludeWatchedSubtitle => 'تەۋسىيەلەردە كۆرۈلگەن تۈرلەرنى ئۆز ئىچىگە ئېلىش';
 
   @override
   String get studiosRowSorting => 'ستۇدىيە قۇرىنى تەرتىپلەش';
 
   @override
-  String get studiosRowSortingDescription =>
-      'نامى، يېقىندا قوشۇلغانلىرى ۋە باشقىلار بويىچە ستۇدىيە قۇرى.';
+  String get studiosRowSortingDescription => 'نامى، يېقىندا قوشۇلغانلىرى ۋە باشقىلار بويىچە ستۇدىيە قۇرى.';
 
   @override
-  String get studiosRowSortOrderDescription =>
-      'ئۆسكۈچى ياكى كېمەيگۈچى تەرتىپنى تاللاڭ.';
+  String get studiosRowSortOrderDescription => 'ئۆسكۈچى ياكى كېمەيگۈچى تەرتىپنى تاللاڭ.';
 
   @override
   String get selectStudiosToInclude => 'قوشىدىغان ستۇدىيەلەرنى تاللاش';
 
   @override
-  String get selectStudiosToIncludeDescription =>
-      'باش بەت قۇرىغا قوشىدىغان ستۇدىيەلەرنى تاللاڭ.';
+  String get selectStudiosToIncludeDescription => 'باش بەت قۇرىغا قوشىدىغان ستۇدىيەلەرنى تاللاڭ.';
 
   @override
   String get selectAllStudios => 'ھەممىنى تاللاڭ';
@@ -13770,44 +12945,37 @@ class AppLocalizationsUg extends AppLocalizations {
   String get displayPlaylistsRows => 'قويۇش تىزىملىكى قۇرلىرىنى كۆرسىتىش';
 
   @override
-  String get displayPlaylistsRowsSubtitle =>
-      'باش بەت بۆلەكلىرىدە قويۇش تىزىملىكى قۇرلىرىنى كۆرسىتىدۇ.';
+  String get displayPlaylistsRowsSubtitle => 'باش بەت بۆلەكلىرىدە قويۇش تىزىملىكى قۇرلىرىنى كۆرسىتىدۇ.';
 
   @override
   String get playlistsRowSorting => 'قويۇش تىزىملىكى قۇرى تەرتىپلىنىشى';
 
   @override
-  String get playlistsRowSortingDescription =>
-      'قويۇش تىزىملىكى قۇرلىرىنى قوشۇلغان چېسلا، تارقىتىلغان چېسلا، ئېلىپبە تەرتىپى ۋە باشقىلار بويىچە تەرتىپلەيدۇ.';
+  String get playlistsRowSortingDescription => 'قويۇش تىزىملىكى قۇرلىرىنى قوشۇلغان چېسلا، تارقىتىلغان چېسلا، ئېلىپبە تەرتىپى ۋە باشقىلار بويىچە تەرتىپلەيدۇ.';
 
   @override
-  String get playlistsRowSortOrderDescription =>
-      'قويۇش تىزىملىكى قۇرلىرىنى ئۆسۈش ياكى كېمىيىش بويىچە تەرتىپلەيدۇ.';
+  String get playlistsRowSortOrderDescription => 'قويۇش تىزىملىكى قۇرلىرىنى ئۆسۈش ياكى كېمىيىش بويىچە تەرتىپلەيدۇ.';
 
   @override
   String get playlistsRowShowEpisodes => 'قىسىملارنى ئايرىم كۆرسىتىش';
 
   @override
-  String get playlistsRowShowEpisodesSubtitle =>
-      'يۈرۈشلۈكلەرنى كېڭەيتىپ، ھەر بىر قىسىمنى ئايرىم كۆرسىتىدۇ.';
+  String get playlistsRowShowEpisodesSubtitle => 'يۈرۈشلۈكلەرنى كېڭەيتىپ، ھەر بىر قىسىمنى ئايرىم كۆرسىتىدۇ.';
 
   @override
   String get displayAudioRows => 'ئاۋاز قۇرلىرىنى كۆرسىتىش';
 
   @override
-  String get displayAudioRowsSubtitle =>
-      'باش بەت بۆلەكلىرىدە ئاۋاز قۇرلىرىنى كۆرسىتىدۇ.';
+  String get displayAudioRowsSubtitle => 'باش بەت بۆلەكلىرىدە ئاۋاز قۇرلىرىنى كۆرسىتىدۇ.';
 
   @override
   String get audioRowsSorting => 'ئاۋاز قۇرلىرى تەرتىپلىنىشى';
 
   @override
-  String get audioRowsSortingDescription =>
-      'ئاۋاز قۇرلىرىنى قوشۇلغان چېسلا، تارقىتىلغان چېسلا، ئېلىپبە تەرتىپى ۋە باشقىلار بويىچە تەرتىپلەيدۇ.';
+  String get audioRowsSortingDescription => 'ئاۋاز قۇرلىرىنى قوشۇلغان چېسلا، تارقىتىلغان چېسلا، ئېلىپبە تەرتىپى ۋە باشقىلار بويىچە تەرتىپلەيدۇ.';
 
   @override
-  String get audioRowsSortOrderDescription =>
-      'ئاۋاز قۇرلىرىنى ئۆسۈش ياكى كېمىيىش بويىچە تەرتىپلەيدۇ.';
+  String get audioRowsSortOrderDescription => 'ئاۋاز قۇرلىرىنى ئۆسۈش ياكى كېمىيىش بويىچە تەرتىپلەيدۇ.';
 
   @override
   String get sorting => 'تەرتىپلەش';
@@ -13816,34 +12984,28 @@ class AppLocalizationsUg extends AppLocalizations {
   String get imdbRowsSorting => 'IMDb قۇر تەرتىپلەش';
 
   @override
-  String get imdbRowsSortingDescription =>
-      'IMDb قۇرلىرىنى نامى، تارقىتىش كۈنى، باھاسى قاتارلىقلار بويىچە تەرتىپلەش.';
+  String get imdbRowsSortingDescription => 'IMDb قۇرلىرىنى نامى، تارقىتىش كۈنى، باھاسى قاتارلىقلار بويىچە تەرتىپلەش.';
 
   @override
-  String get imdbRowsSortOrderDescription =>
-      'IMDb قۇرلىرىنى ئۆسۈش ياكى كېمىيىش تەرتىپىدە تىزىش.';
+  String get imdbRowsSortOrderDescription => 'IMDb قۇرلىرىنى ئۆسۈش ياكى كېمىيىش تەرتىپىدە تىزىش.';
 
   @override
   String get tmdbRowsSorting => 'TMDB قۇرلىرىنى تەرتىپلەش';
 
   @override
-  String get tmdbRowsSortingDescription =>
-      'TMDB قۇرلىرىنى نامى، تارقىتىلغان ۋاقتى، باھاسى ۋە باشقىلار بويىچە تەرتىپلەڭ.';
+  String get tmdbRowsSortingDescription => 'TMDB قۇرلىرىنى نامى، تارقىتىلغان ۋاقتى، باھاسى ۋە باشقىلار بويىچە تەرتىپلەڭ.';
 
   @override
-  String get tmdbRowsSortOrderDescription =>
-      'TMDB قۇرلىرىنى ئۆرلەش ياكى تۆۋەنلەش تەرتىپىدە تەرتىپلەڭ.';
+  String get tmdbRowsSortOrderDescription => 'TMDB قۇرلىرىنى ئۆرلەش ياكى تۆۋەنلەش تەرتىپىدە تەرتىپلەڭ.';
 
   @override
   String get seerrRowsSorting => 'Seerr قۇر تەرتىپلەش';
 
   @override
-  String get seerrRowsSortingDescription =>
-      'Seerr قۇرلىرىنى نامى، تارقىتىش كۈنى، باھاسى قاتارلىقلار بويىچە تەرتىپلەش.';
+  String get seerrRowsSortingDescription => 'Seerr قۇرلىرىنى نامى، تارقىتىش كۈنى، باھاسى قاتارلىقلار بويىچە تەرتىپلەش.';
 
   @override
-  String get seerrRowsSortOrderDescription =>
-      'Seerr قۇرلىرىنى ئۆرلەش ياكى تۆۋەنلەش تەرتىپىدە تەرتىپلەڭ.';
+  String get seerrRowsSortOrderDescription => 'Seerr قۇرلىرىنى ئۆرلەش ياكى تۆۋەنلەش تەرتىپىدە تەرتىپلەڭ.';
 
   @override
   String get externalRowSortDefault => 'سۈكۈتتىكىسى (تىزىملىك تەرتىپى)';
@@ -13894,12 +13056,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get externalPlayerApp => 'سىرتقى قويغۇچ ئەپ';
 
   @override
-  String get externalPlayerAppDescription =>
-      'ئۇزۇن بېسىپ قويۇش تاللانمىسىنى ئېچىش ئۈچۈن سىرتقى قويغۇچنى تەڭشەڭ';
+  String get externalPlayerAppDescription => 'ئۇزۇن بېسىپ قويۇش تاللانمىسىنى ئېچىش ئۈچۈن سىرتقى قويغۇچنى تەڭشەڭ';
 
   @override
-  String get externalPlayerAskEachTimeSubtitle =>
-      'قويۇش باشلانغاندا ئەپ تاللىغۇچنى كۆرسىتىدۇ.';
+  String get externalPlayerAskEachTimeSubtitle => 'قويۇش باشلانغاندا ئەپ تاللىغۇچنى كۆرسىتىدۇ.';
 
   @override
   String get loadingInstalledPlayers => 'قاچىلانغان قويغۇچلار يۈكلىنىۋاتىدۇ...';
@@ -13932,95 +13092,79 @@ class AppLocalizationsUg extends AppLocalizations {
   String get alwaysOn => 'ھەمىشە ئوچۇق.';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplay =>
-      'ئاخىرقى قىسىمدىن ئاتلاشنى كېيىنكىسى كۆرسىتىلىشىگە ئالماشتۇرۇش';
+  String get replaceSkipOutroWithNextUpDisplay => 'ئاخىرقى قىسىمدىن ئاتلاشنى كېيىنكىسى كۆرسىتىلىشىگە ئالماشتۇرۇش';
 
   @override
-  String get replaceSkipOutroWithNextUpDisplaySubtitle =>
-      'ئاخىرقى قىسىمدىن ئاتلاش كۇنۇپكىسىنىڭ ئورنىغا كېيىنكىسى قاپلىمىسىنى كۆرسىتىدۇ.';
+  String get replaceSkipOutroWithNextUpDisplaySubtitle => 'ئاخىرقى قىسىمدىن ئاتلاش كۇنۇپكىسىنىڭ ئورنىغا كېيىنكىسى قاپلىمىسىنى كۆرسىتىدۇ.';
 
   @override
   String get playerRouting => 'قويغۇچ يۆنىلىشى';
 
   @override
-  String get preferSoftwareDecoders =>
-      'يۇمشاق دېتال كودسىزلىغۇچلارنى ئالدىن تاللاش';
+  String get preferSoftwareDecoders => 'يۇمشاق دېتال كودسىزلىغۇچلارنى ئالدىن تاللاش';
 
   @override
-  String get preferSoftwareDecodersSubtitle =>
-      'قاتتىق دېتال كودسىزلىغۇچتىن بۇرۇن FFmpeg (ئاۋاز) ۋە libgav1 (AV1) نى ئىشلىتىدۇ. HDMI ئاۋاز بىۋاسىتە ئۆتكۈزۈش بۇزۇلسا تاقاڭ.';
+  String get preferSoftwareDecodersSubtitle => 'قاتتىق دېتال كودسىزلىغۇچتىن بۇرۇن FFmpeg (ئاۋاز) ۋە libgav1 (AV1) نى ئىشلىتىدۇ. HDMI ئاۋاز بىۋاسىتە ئۆتكۈزۈش بۇزۇلسا تاقاڭ.';
 
   @override
-  String get hevcSoftwareDirectPlay =>
-      'HEVC نى بىۋاسىتە قويۇش (يۇمشاق دېتال بىلەن يېشىش)';
+  String get hevcSoftwareDirectPlay => 'HEVC نى بىۋاسىتە قويۇش (يۇمشاق دېتال بىلەن يېشىش)';
 
   @override
-  String get hevcSoftwareDirectPlaySubtitle =>
-      'مۇلازىمېتىردىن كود ئايلاندۇرۇشنى سورىماستىن، 1080p غىچە بولغان HEVC نى ئەسلى ھۆججەتتىن قويىدۇ. بۇ Apple TV ئۇنى يۇمشاق دېتال بىلەن يېشىدۇ، شۇڭا ئېغىر 10-bit ياكى يۇقىرى بىت سۈرئەتلىك ھۆججەتلەر قېتىۋېلىشى مۇمكىن.';
+  String get hevcSoftwareDirectPlaySubtitle => 'مۇلازىمېتىردىن كود ئايلاندۇرۇشنى سورىماستىن، 1080p غىچە بولغان HEVC نى ئەسلى ھۆججەتتىن قويىدۇ. بۇ Apple TV ئۇنى يۇمشاق دېتال بىلەن يېشىدۇ، شۇڭا ئېغىر 10-bit ياكى يۇقىرى بىت سۈرئەتلىك ھۆججەتلەر قېتىۋېلىشى مۇمكىن.';
 
   @override
-  String get av1SoftwareUhdDirectPlay =>
-      '4K AV1 نى بىۋاسىتە قويۇش (يۇمشاق دېتال بىلەن يېشىش)';
+  String get av1SoftwareUhdDirectPlay => '4K AV1 نى بىۋاسىتە قويۇش (يۇمشاق دېتال بىلەن يېشىش)';
 
   @override
-  String get av1SoftwareUhdDirectPlaySubtitle =>
-      'مۇلازىمېتىردىن كود ئايلاندۇرۇشنى سورىماستىن، HDR10 نى ئۆز ئىچىگە ئالغان 1080p دىن يۇقىرى AV1 نى ئەسلى ھۆججەتتىن قويىدۇ. بۇ ئۈسكۈنە AV1 نى يۇمشاق دېتال بىلەن يېشىدۇ، شۇڭا ئېغىر 4K ياكى يۇقىرى بىت سۈرئەتلىك ھۆججەتلەر قېتىۋېلىشى مۇمكىن.';
+  String get av1SoftwareUhdDirectPlaySubtitle => 'مۇلازىمېتىردىن كود ئايلاندۇرۇشنى سورىماستىن، HDR10 نى ئۆز ئىچىگە ئالغان 1080p دىن يۇقىرى AV1 نى ئەسلى ھۆججەتتىن قويىدۇ. بۇ ئۈسكۈنە AV1 نى يۇمشاق دېتال بىلەن يېشىدۇ، شۇڭا ئېغىر 4K ياكى يۇقىرى بىت سۈرئەتلىك ھۆججەتلەر قېتىۋېلىشى مۇمكىن.';
 
   @override
   String get cadenceSlowdown => '60 Hz تېلېۋىزوردا سىلىق 24 fps قويۇش';
 
   @override
-  String get cadenceSlowdownSubtitle =>
-      'كادر نىسبىتىنى ماسلاشتۇرۇش ئېتىك بولغاندا، كادر چۈشۈپ قالماي تېلېۋىزورغا ماسلىشىشى ئۈچۈن 24 fps سىننى 0.1% ئاستىراق قويىدۇ. ئاۋاز قوبۇللىغۇچقا بىۋاسىتە ئۆتكۈزۈلگەندە ئىشلىتىلمەيدۇ.';
+  String get cadenceSlowdownSubtitle => 'كادر نىسبىتىنى ماسلاشتۇرۇش ئېتىك بولغاندا، كادر چۈشۈپ قالماي تېلېۋىزورغا ماسلىشىشى ئۈچۈن 24 fps سىننى 0.1% ئاستىراق قويىدۇ. ئاۋاز قوبۇللىغۇچقا بىۋاسىتە ئۆتكۈزۈلگەندە ئىشلىتىلمەيدۇ.';
 
   @override
   String get upscaleLowResolutionVideo => '1080p دىن تۆۋەن سىننى چوڭايتىش';
 
   @override
-  String get upscaleLowResolutionVideoSubtitle =>
-      'SD ۋە 720p سىننى ئېكرانىڭىزغا ماسلاشتۇرۇپ سۈزۈكلەشتۈرىدۇ. iOS، tvOS ياكى macOS 26 كېرەك، شۇنداقلا كۆپرەك توك سەرپ قىلىدۇ. HDR ۋە Dolby Vision ئادەتتىكىدەك قويۇلىدۇ.';
+  String get upscaleLowResolutionVideoSubtitle => 'SD ۋە 720p سىننى ئېكرانىڭىزغا ماسلاشتۇرۇپ سۈزۈكلەشتۈرىدۇ. iOS، tvOS ياكى macOS 26 كېرەك، شۇنداقلا كۆپرەك توك سەرپ قىلىدۇ. HDR ۋە Dolby Vision ئادەتتىكىدەك قويۇلىدۇ.';
 
   @override
   String get upscaleFullHdVideo => '1080p سىننى چوڭايتىش';
 
   @override
-  String get upscaleFullHdVideoSubtitle =>
-      '4K تېلېۋىزورغا ئوخشاش 1080p دىن چوڭ ئېكرانلاردا 1080p سىننى سۈزۈكلەشتۈرىدۇ. iOS، tvOS ياكى macOS 26 كېرەك، شۇنداقلا كۆپرەك توك سەرپ قىلىدۇ. Apple TV دا Dolby Digital Plus ئىچىدىكى Dolby Atmos ئادەتتىكى ئەتراپ ئاۋازى بولۇپ قويۇلىدۇ.';
+  String get upscaleFullHdVideoSubtitle => '4K تېلېۋىزورغا ئوخشاش 1080p دىن چوڭ ئېكرانلاردا 1080p سىننى سۈزۈكلەشتۈرىدۇ. iOS، tvOS ياكى macOS 26 كېرەك، شۇنداقلا كۆپرەك توك سەرپ قىلىدۇ. Apple TV دا Dolby Digital Plus ئىچىدىكى Dolby Atmos ئادەتتىكى ئەتراپ ئاۋازى بولۇپ قويۇلىدۇ.';
 
   @override
   String get upscaleAnimationLineArt => 'ئانىمېنى سىزىق ئاساسىدا چوڭايتىش';
 
   @override
-  String get upscaleAnimationLineArtSubtitle =>
-      'كارتون فىلىملەر ۋە ئانىمې ژانىرىدىكى 1080p غىچە بولغان بارلىق مەزمۇنلاردا قولدا سىزىلغان كارتون ئۈچۈن ياسالغان چوڭايتقۇچنى ئىشلىتىدۇ. iOS، tvOS ياكى macOS 26 كېرەك، شۇنداقلا كۆپرەك توك سەرپ قىلىدۇ.';
+  String get upscaleAnimationLineArtSubtitle => 'كارتون فىلىملەر ۋە ئانىمې ژانىرىدىكى 1080p غىچە بولغان بارلىق مەزمۇنلاردا قولدا سىزىلغان كارتون ئۈچۈن ياسالغان چوڭايتقۇچنى ئىشلىتىدۇ. iOS، tvOS ياكى macOS 26 كېرەك، شۇنداقلا كۆپرەك توك سەرپ قىلىدۇ.';
 
   @override
   String get hdrToneMapping => 'HDR تون ماسلاشتۇرۇش';
 
   @override
-  String get hdrToneMappingDescription =>
-      'بۇنى ئېكرانىڭىزنىڭ ئەڭ يۇقىرى يورۇقلۇقىغا تەڭشەڭ، تېخىمۇ يورۇق ئىشلەنگەن HDR10 مەزمۇنلىرى ئېكران تەرىپىدىن ئەمەس، BooPlayer دا شۇنىڭغا ماسلاشتۇرۇلىدۇ. tvOS ياكى macOS 26 كېرەك. Dolby Vision ۋە HDR10+ ئادەتتىكىدەك قويۇلىدۇ. Apple TV دا Dolby Digital Plus ئىچىدىكى Dolby Atmos ئادەتتىكى ئەتراپ ئاۋازى بولۇپ قويۇلىدۇ.';
+  String get hdrToneMappingDescription => 'بۇنى ئېكرانىڭىزنىڭ ئەڭ يۇقىرى يورۇقلۇقىغا تەڭشەڭ، تېخىمۇ يورۇق ئىشلەنگەن HDR10 مەزمۇنلىرى ئېكران تەرىپىدىن ئەمەس، BooPlayer دا شۇنىڭغا ماسلاشتۇرۇلىدۇ. tvOS ياكى macOS 26 كېرەك. Dolby Vision ۋە HDR10+ ئادەتتىكىدەك قويۇلىدۇ. Apple TV دا Dolby Digital Plus ئىچىدىكى Dolby Atmos ئادەتتىكى ئەتراپ ئاۋازى بولۇپ قويۇلىدۇ.';
 
   @override
   String get binauralHeadphones => 'تىڭشىغۇچ ئۈچۈن بىنورال ئاۋاز';
 
   @override
-  String get binauralHeadphonesSubtitle =>
-      '5.1 ۋە 7.1 ئاۋازنى 3D ستېرېئو قىلىپ قويۇپ، ئەتراپ ئاۋازىنى ئەتراپىڭىزدىن كېلىۋاتقاندەك ئاڭلىتىدۇ. پەقەت تىڭشىغۇچ ئۇلانغاندا ئىشلىتىلىدۇ.';
+  String get binauralHeadphonesSubtitle => '5.1 ۋە 7.1 ئاۋازنى 3D ستېرېئو قىلىپ قويۇپ، ئەتراپ ئاۋازىنى ئەتراپىڭىزدىن كېلىۋاتقاندەك ئاڭلىتىدۇ. پەقەت تىڭشىغۇچ ئۇلانغاندا ئىشلىتىلىدۇ.';
 
   @override
   String get atmosSpeakerLayout => 'Atmos ياڭراتقۇ جايلىشىشى';
 
   @override
-  String get atmosSpeakerLayoutDescription =>
-      'AV1 قاتارلىق Apple TV ئۆزى يېشىدىغان سىنلاردا Dolby Atmos نى ساقلاپ قالىدۇ. قوبۇللىغۇچ ياكى ئاۋاز بالدىقىڭىزنىڭ ياڭراتقۇ جايلىشىشىنى تاللاڭ، Atmos بولمىسا ئېتىك قويۇڭ.';
+  String get atmosSpeakerLayoutDescription => 'AV1 قاتارلىق Apple TV ئۆزى يېشىدىغان سىنلاردا Dolby Atmos نى ساقلاپ قالىدۇ. قوبۇللىغۇچ ياكى ئاۋاز بالدىقىڭىزنىڭ ياڭراتقۇ جايلىشىشىنى تاللاڭ، Atmos بولمىسا ئېتىك قويۇڭ.';
 
   @override
   String get loudnessTarget => 'ئاۋاز كۈچى نىشانى';
 
   @override
-  String get loudnessTargetDescription =>
-      'ئاۋازى پەس ئىشلەنگەن كىنو ۋە يۈرۈشلۈكلەرنى تەكشى ئاۋاز كۈچىگە كۆتۈرىدۇ. ھېچنېمىنى پەسەيتمەيدۇ. بۇ ئوچۇق بولغاندا، Atmos ئادەتتىكى ئەتراپ ئاۋازى بولۇپ قويۇلىدۇ ۋە بىۋاسىتە ئۆتكۈزۈش ئېتىلىدۇ.';
+  String get loudnessTargetDescription => 'ئاۋازى پەس ئىشلەنگەن كىنو ۋە يۈرۈشلۈكلەرنى تەكشى ئاۋاز كۈچىگە كۆتۈرىدۇ. ھېچنېمىنى پەسەيتمەيدۇ. بۇ ئوچۇق بولغاندا، Atmos ئادەتتىكى ئەتراپ ئاۋازى بولۇپ قويۇلىدۇ ۋە بىۋاسىتە ئۆتكۈزۈش ئېتىلىدۇ.';
 
   @override
   String get loudnessTargetStandard => 'ئۆلچەملىك (-24 LUFS)';
@@ -14032,8 +13176,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get bufferAhead => 'ئالدىن بۇففېرلاش';
 
   @override
-  String get bufferAheadDescription =>
-      'سىن قويۇلۇۋاتقاندا قانچىلىك ئالدىن يۈكلىنىدىغانلىقى. كۆپرەك قىلسىڭىز تور ئاجىز ۋاقىتتا پايدىلىق، بىراق ساقلاش بوشلۇقىنى كۆپرەك ئىشلىتىدۇ. بىۋاسىتە تېلېۋىزىيە ۋە كود ئايلاندۇرۇلغان سىنلارغا تەسىر قىلمايدۇ.';
+  String get bufferAheadDescription => 'سىن قويۇلۇۋاتقاندا قانچىلىك ئالدىن يۈكلىنىدىغانلىقى. كۆپرەك قىلسىڭىز تور ئاجىز ۋاقىتتا پايدىلىق، بىراق ساقلاش بوشلۇقىنى كۆپرەك ئىشلىتىدۇ. بىۋاسىتە تېلېۋىزىيە ۋە كود ئايلاندۇرۇلغان سىنلارغا تەسىر قىلمايدۇ.';
 
   @override
   String get bufferAheadWholeVideo => 'پۈتۈن سىن';
@@ -14042,26 +13185,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get cadenceTipTitle => 'كادر نىسبىتىنى ماسلاشتۇرۇشنى ئېچىش';
 
   @override
-  String get cadenceTipMessage =>
-      'بۇ سىن تېلېۋىزورىڭىزنىڭ ھازىرقى يېڭىلاش نىسبىتىدە سىلىق قويۇلمايدۇ. Apple TV دا «تەڭشەكلەر > سىن ۋە ئاۋاز > مەزمۇننى ماسلاشتۇرۇش»نى ئېچىپ، «كادر نىسبىتىنى ماسلاشتۇرۇش»نى قوزغىتىڭ.';
+  String get cadenceTipMessage => 'بۇ سىن تېلېۋىزورىڭىزنىڭ ھازىرقى يېڭىلاش نىسبىتىدە سىلىق قويۇلمايدۇ. Apple TV دا «تەڭشەكلەر > سىن ۋە ئاۋاز > مەزمۇننى ماسلاشتۇرۇش»نى ئېچىپ، «كادر نىسبىتىنى ماسلاشتۇرۇش»نى قوزغىتىڭ.';
 
   @override
-  String get cadenceTipSlowdownHint =>
-      'ياكى BooPlayer دا «قويۇش > سۈپەت ۋە يېشىش» بۆلىكىدىن «60 Hz تېلېۋىزوردا سىلىق 24 fps قويۇش»نى قوزغىتىڭ.';
+  String get cadenceTipSlowdownHint => 'ياكى BooPlayer دا «قويۇش > سۈپەت ۋە يېشىش» بۆلىكىدىن «60 Hz تېلېۋىزوردا سىلىق 24 fps قويۇش»نى قوزغىتىڭ.';
 
   @override
   String get useExternalPlayer => 'Use external player';
 
   @override
-  String get useExternalPlayerSubtitle =>
-      'Android TV دا سىن قويۇشنى تاللانغان سىرتقى ئەپتە ئاچىدۇ.';
+  String get useExternalPlayerSubtitle => 'Android TV دا سىن قويۇشنى تاللانغان سىرتقى ئەپتە ئاچىدۇ.';
 
   @override
   String get externalPlayerLiveTvOnly => 'پەقەت بىۋاسىتە تېلېۋىزىيە';
 
   @override
-  String get externalPlayerLiveTvOnlySubtitle =>
-      'بىۋاسىتە تېلېۋىزىيە ئۈچۈن سىرتقى قويغۇچنى ئىشلىتىپ، قالغان بارلىق مەزمۇننى ئىچكى قويغۇچتا قويىدۇ.';
+  String get externalPlayerLiveTvOnlySubtitle => 'بىۋاسىتە تېلېۋىزىيە ئۈچۈن سىرتقى قويغۇچنى ئىشلىتىپ، قالغان بارلىق مەزمۇننى ئىچكى قويغۇچتا قويىدۇ.';
 
   @override
   String get automaticQueuing => 'ئاپتوماتىك ئۆچرەتكە قوشۇش';
@@ -14070,51 +13209,43 @@ class AppLocalizationsUg extends AppLocalizations {
   String get preferSdhSubtitles => 'SDH ئېكران خېتىنى ئالدىن تاللاش';
 
   @override
-  String get preferSdhSubtitlesSubtitle =>
-      'ئۆزلۈكىدىن تاللىغاندا SDH/CC ئېكران خېتى يوللىرىنى ئالدىنقى ئورۇنغا قويىدۇ.';
+  String get preferSdhSubtitlesSubtitle => 'ئۆزلۈكىدىن تاللىغاندا SDH/CC ئېكران خېتى يوللىرىنى ئالدىنقى ئورۇنغا قويىدۇ.';
 
   @override
   String get preferTextSubtitles => 'تېكىست ئاستى خەتنى ئالدىن تاللاش';
 
   @override
-  String get preferTextSubtitlesSubtitle =>
-      'رەسىم فورماتلىق ئاستى خەتلەردىن (PGS، VobSub) تېكىست ئاساسىدىكى ئاستى خەتلەرنى (SRT، VTT) ئالدىنقى ئورۇنغا قويىدۇ.';
+  String get preferTextSubtitlesSubtitle => 'رەسىم فورماتلىق ئاستى خەتلەردىن (PGS، VobSub) تېكىست ئاساسىدىكى ئاستى خەتلەرنى (SRT، VTT) ئالدىنقى ئورۇنغا قويىدۇ.';
 
   @override
   String get preferExternalSubtitles => 'سىرتقى ئاستى خەتنى ئالدىن تاللاش';
 
   @override
-  String get preferExternalSubtitlesSubtitle =>
-      'ئىچكى قىستۇرما يوللاردىن سىرتقى ئاستى خەت ھۆججەتلىرىنى ئالدىنقى ئورۇنغا قويىدۇ.';
+  String get preferExternalSubtitlesSubtitle => 'ئىچكى قىستۇرما يوللاردىن سىرتقى ئاستى خەت ھۆججەتلىرىنى ئالدىنقى ئورۇنغا قويىدۇ.';
 
   @override
   String get rewindSubtitles => 'كەينىگە قىسقا سۈرگەندە ئاستى خەت كۆرسىتىش';
 
   @override
-  String get rewindSubtitlesDescription =>
-      'ئاستى خەت تاقالغاندا، 30 سېكۇنت ياكى ئۇنىڭدىن ئاز كەينىگە سۈرسىڭىز، قويۇش ئەسلى ئورنىغا يەتكۈچە كۆرسىتىلىدۇ.';
+  String get rewindSubtitlesDescription => 'ئاستى خەت تاقالغاندا، 30 سېكۇنت ياكى ئۇنىڭدىن ئاز كەينىگە سۈرسىڭىز، قويۇش ئەسلى ئورنىغا يەتكۈچە كۆرسىتىلىدۇ.';
 
   @override
   String get quickSubtitleToggle => 'ئاستى خەتنى تېز ئېچىپ-يېپىش';
 
   @override
-  String get quickSubtitleToggleDescriptionTv =>
-      'كونترول كۇنۇپكىلىرى يوشۇرۇن ۋاقىتتا يۇقىرى كۇنۇپكىسىنى بېسىڭ ياكى تىزگىنەكتىكى CC كۇنۇپكىسىنى قىسقا بېسىپ ئاستى خەتنى ئېچىپ ئېتىڭ. يول تاللاش ئۈچۈن CC نى ئۇزۇن بېسىڭ.';
+  String get quickSubtitleToggleDescriptionTv => 'كونترول كۇنۇپكىلىرى يوشۇرۇن ۋاقىتتا يۇقىرى كۇنۇپكىسىنى بېسىڭ ياكى تىزگىنەكتىكى CC كۇنۇپكىسىنى قىسقا بېسىپ ئاستى خەتنى ئېچىپ ئېتىڭ. يول تاللاش ئۈچۈن CC نى ئۇزۇن بېسىڭ.';
 
   @override
-  String get quickSubtitleToggleDescriptionMobile =>
-      'ئاستى خەت كۇنۇپكىسىنى چېكىپ ئاستى خەتنى ئېچىپ ئېتىڭ. يول تاللاش ئۈچۈن ئۇزۇن بېسىڭ.';
+  String get quickSubtitleToggleDescriptionMobile => 'ئاستى خەت كۇنۇپكىسىنى چېكىپ ئاستى خەتنى ئېچىپ ئېتىڭ. يول تاللاش ئۈچۈن ئۇزۇن بېسىڭ.';
 
   @override
-  String get quickSubtitleToggleDescriptionDesktop =>
-      'C كۇنۇپكىسىنى بېسىڭ ياكى ئاستى خەت كۇنۇپكىسىنى چېكىپ ئاستى خەتنى ئېچىپ ئېتىڭ. يول تاللاش ئۈچۈن كۇنۇپكىنى ئۇزۇن بېسىڭ.';
+  String get quickSubtitleToggleDescriptionDesktop => 'C كۇنۇپكىسىنى بېسىڭ ياكى ئاستى خەت كۇنۇپكىسىنى چېكىپ ئاستى خەتنى ئېچىپ ئېتىڭ. يول تاللاش ئۈچۈن كۇنۇپكىنى ئۇزۇن بېسىڭ.';
 
   @override
   String get quickSubtitleToggleToast => 'ئاستى خەت ئېچىپ-يېپىش ئۇقتۇرۇشى';
 
   @override
-  String get quickSubtitleToggleToastDescription =>
-      'ئاستى خەتنى تېز ئېچىپ-ياپقاندا قىسقا ئۇقتۇرۇش كۆرسىتىش.';
+  String get quickSubtitleToggleToastDescription => 'ئاستى خەتنى تېز ئېچىپ-ياپقاندا قىسقا ئۇقتۇرۇش كۆرسىتىش.';
 
   @override
   String get playerSubtitlesOff => 'ئاستى خەت: يېپىق';
@@ -14134,24 +13265,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get webDiagnosticsTitle => 'BooPlayer تور دىئاگنوزى';
 
   @override
-  String get webDiagnosticsIntro =>
-      'بۇ بەتنى تور كۆرگۈچ ئۇلىنىش مەسىلىلىرىنى (CORS، ئارىلاش مەزمۇن ۋە بايقاش تەڭشەكلىرى) دىئاگنوز قىلىشقا ئىشلىتىڭ.';
+  String get webDiagnosticsIntro => 'بۇ بەتنى تور كۆرگۈچ ئۇلىنىش مەسىلىلىرىنى (CORS، ئارىلاش مەزمۇن ۋە بايقاش تەڭشەكلىرى) دىئاگنوز قىلىشقا ئىشلىتىڭ.';
 
   @override
-  String get webDiagnosticsDetectedMixedContentFailure =>
-      'ئارىلاش مەزمۇن خاتالىقى بايقالدى';
+  String get webDiagnosticsDetectedMixedContentFailure => 'ئارىلاش مەزمۇن خاتالىقى بايقالدى';
 
   @override
-  String get webDiagnosticsDetectedCorsPreflightFailure =>
-      'CORS/Preflight خاتالىقى بايقالدى';
+  String get webDiagnosticsDetectedCorsPreflightFailure => 'CORS/Preflight خاتالىقى بايقالدى';
 
   @override
-  String get webDiagnosticsMixedContentFailureBody =>
-      'BooPlayer بىر HTTPS بەتنىڭ HTTP مۇلازىمېتىر URL ئادرېسىنى چاقىرماقچى بولغانلىقىنى بايقىدى. تور كۆرگۈچلەر بۇ تەلەپنى مۇلازىمېتىرىڭىزغا يېتىشتىن بۇرۇن توسىدۇ.';
+  String get webDiagnosticsMixedContentFailureBody => 'BooPlayer بىر HTTPS بەتنىڭ HTTP مۇلازىمېتىر URL ئادرېسىنى چاقىرماقچى بولغانلىقىنى بايقىدى. تور كۆرگۈچلەر بۇ تەلەپنى مۇلازىمېتىرىڭىزغا يېتىشتىن بۇرۇن توسىدۇ.';
 
   @override
-  String get webDiagnosticsCorsFailureBody =>
-      'BooPlayer كۆپىنچە مېدىيا مۇلازىمېتىرىدا CORS ياكى preflight قېشى كەم بولغاندا كۆرۈلىدىغان تور كۆرگۈچ دەرىجىلىك تەلەپ خاتالىقىنى بايقىدى.';
+  String get webDiagnosticsCorsFailureBody => 'BooPlayer كۆپىنچە مېدىيا مۇلازىمېتىرىدا CORS ياكى preflight قېشى كەم بولغاندا كۆرۈلىدىغان تور كۆرگۈچ دەرىجىلىك تەلەپ خاتالىقىنى بايقىدى.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -14194,46 +13320,37 @@ class AppLocalizationsUg extends AppLocalizations {
   String get webDiagnosticsMixedContent => 'ئارىلاش مەزمۇن';
 
   @override
-  String get webDiagnosticsMixedContentDetected =>
-      'بۇ بەت HTTPS ئارقىلىق يۈكلەنگەن، ئەمما سەپلەنگەن بىر ياكى بىرنەچچە URL بولسا HTTP. تور كۆرگۈچلەر HTTPS بەتلەرنىڭ HTTP API چاقىرىشىنى توسىدۇ.';
+  String get webDiagnosticsMixedContentDetected => 'بۇ بەت HTTPS ئارقىلىق يۈكلەنگەن، ئەمما سەپلەنگەن بىر ياكى بىرنەچچە URL بولسا HTTP. تور كۆرگۈچلەر HTTPS بەتلەرنىڭ HTTP API چاقىرىشىنى توسىدۇ.';
 
   @override
-  String get webDiagnosticsMixedContentFix =>
-      'ھەل قىلىش: مېدىيا مۇلازىمېتىرىڭىز ياكى ۋاكالەتچى ئېغىزىڭىزنى HTTPS ئارقىلىق تەمىنلەڭ، ياكى BooPlayer نى پەقەت ئىشەنچلىك يەرلىك تورلاردىلا HTTP ئارقىلىق ئېچىڭ.';
+  String get webDiagnosticsMixedContentFix => 'ھەل قىلىش: مېدىيا مۇلازىمېتىرىڭىز ياكى ۋاكالەتچى ئېغىزىڭىزنى HTTPS ئارقىلىق تەمىنلەڭ، ياكى BooPlayer نى پەقەت ئىشەنچلىك يەرلىك تورلاردىلا HTTP ئارقىلىق ئېچىڭ.';
 
   @override
-  String get webDiagnosticsNoMixedContentDetected =>
-      'نۆۋەتتىكى ئىجرا تەڭشەكلىرىدىن ئېنىق ئارىلاش مەزمۇن سەپلىمىسى بايقالمىدى.';
+  String get webDiagnosticsNoMixedContentDetected => 'نۆۋەتتىكى ئىجرا تەڭشەكلىرىدىن ئېنىق ئارىلاش مەزمۇن سەپلىمىسى بايقالمىدى.';
 
   @override
   String get webDiagnosticsCorsChecklist => 'CORS تەكشۈرۈش تىزىملىكى';
 
   @override
-  String get webDiagnosticsCorsChecklistItem1 =>
-      '• تور كۆرگۈچ Origin نى Access-Control-Allow-Origin غا كىرگۈزۈڭ.';
+  String get webDiagnosticsCorsChecklistItem1 => '• تور كۆرگۈچ Origin نى Access-Control-Allow-Origin غا كىرگۈزۈڭ.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem2 =>
-      '• Authorization، X-Emby-Authorization ۋە X-Emby-Token نى Access-Control-Allow-Headers غا كىرگۈزۈڭ.';
+  String get webDiagnosticsCorsChecklistItem2 => '• Authorization، X-Emby-Authorization ۋە X-Emby-Token نى Access-Control-Allow-Headers غا كىرگۈزۈڭ.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem3 =>
-      '• ئېقىم قويۇش ۋە ئاتلاش ئۈچۈن Content-Range ۋە Accept-Ranges نى ئاشكارىلاڭ.';
+  String get webDiagnosticsCorsChecklistItem3 => '• ئېقىم قويۇش ۋە ئاتلاش ئۈچۈن Content-Range ۋە Accept-Ranges نى ئاشكارىلاڭ.';
 
   @override
-  String get webDiagnosticsCorsChecklistItem4 =>
-      '• OPTIONS preflight تەلەپلىرىگە 204 قايتۇرۇڭ.';
+  String get webDiagnosticsCorsChecklistItem4 => '• OPTIONS preflight تەلەپلىرىگە 204 قايتۇرۇڭ.';
 
   @override
-  String get webDiagnosticsHeaderSnippetTitle =>
-      'قاش مىسال پارچىسى (nginx ئۇسلۇبى)';
+  String get webDiagnosticsHeaderSnippetTitle => 'قاش مىسال پارچىسى (nginx ئۇسلۇبى)';
 
   @override
   String get note => 'ئەسكەرتىش';
 
   @override
-  String get webDiagnosticsNonWebNote =>
-      'بۇ دىئاگنوز بېتى تور نەشرى ئۈچۈن. باشقا سۇپىدا كۆرۈۋاتقان بولسىڭىز، بۇ تەكشۈرۈشلەر ماس كەلمەسلىكى مۇمكىن.';
+  String get webDiagnosticsNonWebNote => 'بۇ دىئاگنوز بېتى تور نەشرى ئۈچۈن. باشقا سۇپىدا كۆرۈۋاتقان بولسىڭىز، بۇ تەكشۈرۈشلەر ماس كەلمەسلىكى مۇمكىن.';
 
   @override
   String get backToServerSelect => 'مۇلازىمېتىر تاللاشقا قايتىش';
@@ -14242,12 +13359,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get signOutAllUsers => 'بارلىق ئىشلەتكۈچىلەرنى چىقىرىش';
 
   @override
-  String get voiceSearchPermissionPermanentlyDenied =>
-      'مىكروفون ھوقۇقى مەڭگۈلۈك رەت قىلىنغان. سىستېما تەڭشەكلىرىدىن قوزغىتىڭ.';
+  String get voiceSearchPermissionPermanentlyDenied => 'مىكروفون ھوقۇقى مەڭگۈلۈك رەت قىلىنغان. سىستېما تەڭشەكلىرىدىن قوزغىتىڭ.';
 
   @override
-  String get voiceSearchPermissionRequired =>
-      'ئاۋازلىق ئىزدەشكە مىكروفون ھوقۇقى كېرەك.';
+  String get voiceSearchPermissionRequired => 'ئاۋازلىق ئىزدەشكە مىكروفون ھوقۇقى كېرەك.';
 
   @override
   String get voiceSearchNoMatch => 'ئېنىق ئاڭلانمىدى. قايتا سىناڭ.';
@@ -14262,26 +13377,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get voiceSearchNeedsInternet => 'ئاۋازلىق ئىزدەشكە تور كېرەك.';
 
   @override
-  String get voiceSearchServiceBusy =>
-      'ئاۋاز مۇلازىمىتى ئالدىراش. قايتا سىناڭ.';
+  String get voiceSearchServiceBusy => 'ئاۋاز مۇلازىمىتى ئالدىراش. قايتا سىناڭ.';
 
   @override
-  String get microphonePermissionPermanentlyDenied =>
-      'مىكروفون ھوقۇقى مەڭگۈلۈك رەت قىلىنغان.';
+  String get microphonePermissionPermanentlyDenied => 'مىكروفون ھوقۇقى مەڭگۈلۈك رەت قىلىنغان.';
 
   @override
   String get microphonePermissionDenied => 'مىكروفون ھوقۇقى رەت قىلىندى.';
 
   @override
-  String get speechRecognitionUnavailable =>
-      'بۇ ئۈسكۈنىدە سۆز تونۇش ئىقتىدارى يوق.';
+  String get speechRecognitionUnavailable => 'بۇ ئۈسكۈنىدە سۆز تونۇش ئىقتىدارى يوق.';
 
   @override
   String get openIosRoutePicker => 'iOS يۆنىلىش تاللىغۇچنى ئېچىش';
 
   @override
-  String get airPlayRoutePickerUnavailable =>
-      'بۇ ئۈسكۈنىدە AirPlay يۆنىلىش تاللىغۇچ يوق.';
+  String get airPlayRoutePickerUnavailable => 'بۇ ئۈسكۈنىدە AirPlay يۆنىلىش تاللىغۇچ يوق.';
 
   @override
   String get videos => 'سىنلار';
@@ -14347,16 +13458,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get watchPartyInviteCopied => 'تەكلىپ ئۇلانمىسى كۆچۈرۈلدى';
 
   @override
-  String get watchPartyLetEveryoneVote =>
-      'ھەممەيلەننىڭ كىنولارغا ئاۋاز بېرىشىگە رۇخسەت قىلىش';
+  String get watchPartyLetEveryoneVote => 'ھەممەيلەننىڭ كىنولارغا ئاۋاز بېرىشىگە رۇخسەت قىلىش';
 
   @override
-  String get watchPartyVoteHelp =>
-      'ھەممەيلەن ئاۋاز بېرىشى ئۈچۈن كىنولارنى قوشۇڭ، ئاندىن خالىغىنىڭىزنى قويۇڭ. تېلېۋىزىيە قىسىملىرىنى يەنىلا ئۆزىڭىز تاللايسىز.';
+  String get watchPartyVoteHelp => 'ھەممەيلەن ئاۋاز بېرىشى ئۈچۈن كىنولارنى قوشۇڭ، ئاندىن خالىغىنىڭىزنى قويۇڭ. تېلېۋىزىيە قىسىملىرىنى يەنىلا ئۆزىڭىز تاللايسىز.';
 
   @override
-  String get watchPartyGuestVoteHelp =>
-      'كۆرمەكچى بولغىنىڭىزغا ئاۋاز بېرىڭ. ساھىبخان بىرىنى قويىدۇ.';
+  String get watchPartyGuestVoteHelp => 'كۆرمەكچى بولغىنىڭىزغا ئاۋاز بېرىڭ. ساھىبخان بىرىنى قويىدۇ.';
 
   @override
   String get watchPartySearchMovies => 'كىنو ئىزدەش';
@@ -14382,8 +13490,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get watchParty => 'بىرگە كۆرۈش';
 
   @override
-  String get watchPartyUnavailable =>
-      'بۇ مۇلازىمېتىردا بىرگە كۆرۈش ئىقتىدارى يوق.';
+  String get watchPartyUnavailable => 'بۇ مۇلازىمېتىردا بىرگە كۆرۈش ئىقتىدارى يوق.';
 
   @override
   String get watchPartyRoomCode => 'ئۆي كودى';
@@ -14392,16 +13499,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get watchPartyStart => 'ئورتاق كۆرۈشنى باشلاش';
 
   @override
-  String get watchPartyPickTitle =>
-      'بىر مەزمۇننى ئېچىپ «گۇرۇپپا بىلەن كۆرۈش» نى تاللاش ئارقىلىق ھەممەيلەن كۆرىدىغاننى بەلگىلەڭ.';
+  String get watchPartyPickTitle => 'بىر مەزمۇننى ئېچىپ «گۇرۇپپا بىلەن كۆرۈش» نى تاللاش ئارقىلىق ھەممەيلەن كۆرىدىغاننى بەلگىلەڭ.';
 
   @override
-  String get watchPartyWaitingForHost =>
-      'ساھىبخاننىڭ بىرەر مەزمۇن تاللىشىنى كۈتۈۋاتىدۇ.';
+  String get watchPartyWaitingForHost => 'ساھىبخاننىڭ بىرەر مەزمۇن تاللىشىنى كۈتۈۋاتىدۇ.';
 
   @override
-  String get watchPartyShareCode =>
-      'باشقىلار ئۆزلىرىنىڭ بىرگە كۆرۈش ئېكرانىدىن بۇ كود ئارقىلىق قوشۇلىدۇ.';
+  String get watchPartyShareCode => 'باشقىلار ئۆزلىرىنىڭ بىرگە كۆرۈش ئېكرانىدىن بۇ كود ئارقىلىق قوشۇلىدۇ.';
 
   @override
   String get watchPartyReconnecting => 'قايتا ئۇلىنىۋاتىدۇ...';
@@ -14426,12 +13530,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get watchPartyResumeEarliest =>
-      'بۇ يەردىكىلەر يەتكەن ئەڭ دەسلەپكى ئورۇن.';
+  String get watchPartyResumeEarliest => 'بۇ يەردىكىلەر يەتكەن ئەڭ دەسلەپكى ئورۇن.';
 
   @override
-  String get watchPartyResumeYours =>
-      'توختىغان يېرىڭىز. ھەممەيلەن شۇ يەردىن باشلايدۇ.';
+  String get watchPartyResumeYours => 'توختىغان يېرىڭىز. ھەممەيلەن شۇ يەردىن باشلايدۇ.';
 
   @override
   String watchPartyResumeNotStarted(int count) {
@@ -14448,8 +13550,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get watchPartyBackToLobby => 'كۈتۈش زالىغا قايتىش';
 
   @override
-  String get watchPartyGuestsCanPause =>
-      'مېھمانلار قويالايدۇ ۋە ۋاقىتلىق توختىتالايدۇ';
+  String get watchPartyGuestsCanPause => 'مېھمانلار قويالايدۇ ۋە ۋاقىتلىق توختىتالايدۇ';
 
   @override
   String get watchPartyEnd => 'ھەممەيلەن ئۈچۈن ئاخىرلاشتۇرۇش';
@@ -14472,16 +13573,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get watchPartyStartWith => 'ئورتاق كۆرۈشنى باشلاش ئۇسۇلى';
 
   @override
-  String get watchPartyServiceMoonbaseHint =>
-      'پاراڭلىشىش، ئىنكاس ۋە ئاۋاز بېرىش. Moonbase دا ئىشلەيدۇ.';
+  String get watchPartyServiceMoonbaseHint => 'پاراڭلىشىش، ئىنكاس ۋە ئاۋاز بېرىش. Moonbase دا ئىشلەيدۇ.';
 
   @override
-  String get watchPartyServiceSyncPlayHint =>
-      'Jellyfin نىڭ ئۆز ئىقتىدارى. باشقا Jellyfin ئەپلىرىدىكى دوستلىرىڭىز قاتنىشالايدۇ.';
+  String get watchPartyServiceSyncPlayHint => 'Jellyfin نىڭ ئۆز ئىقتىدارى. باشقا Jellyfin ئەپلىرىدىكى دوستلىرىڭىز قاتنىشالايدۇ.';
 
   @override
-  String get watchPartyServiceNote =>
-      'ھەر ئىككى خىل ئۆيگە قاتنىشالايسىز. بۇ پەقەت سىز باشلايدىغان تۈرنى تاللايدۇ.';
+  String get watchPartyServiceNote => 'ھەر ئىككى خىل ئۆيگە قاتنىشالايسىز. بۇ پەقەت سىز باشلايدىغان تۈرنى تاللايدۇ.';
 
   @override
   String get watchPartyDuringParty => 'بىللە كۆرۈش جەريانىدا';
@@ -14490,15 +13588,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get watchPartyChatOverlay => 'سۆھبەتنى سىن ئۈستىدە كۆرسىتىش';
 
   @override
-  String get watchPartyChatOverlaySubtitle =>
-      'يېڭى ئۇچۇرلار بىر نەچچە سېكۇنت كۆرۈنىدۇ';
+  String get watchPartyChatOverlaySubtitle => 'يېڭى ئۇچۇرلار بىر نەچچە سېكۇنت كۆرۈنىدۇ';
 
   @override
   String get watchPartyAlerts => 'بىللە كۆرۈش ئەسكەرتىشلىرى';
 
   @override
-  String get watchPartyAlertsSubtitle =>
-      'بۇ مۇلازىمېتىردا بىرەرسى بىللە كۆرۈشنى باشلىغاندا خەۋەر قىلىش';
+  String get watchPartyAlertsSubtitle => 'بۇ مۇلازىمېتىردا بىرەرسى بىللە كۆرۈشنى باشلىغاندا خەۋەر قىلىش';
 
   @override
   String get watchPartyJoinWithCode => 'كود بىلەن قوشۇلۇش';
@@ -14512,16 +13608,13 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get watchPartyRoomsHint =>
-      'قاتنىشىش ئۈچۈن مەزمۇننى كۆرۈش ھوقۇقىڭىز بولۇشى كېرەك. ئەڭ ئاخىرقى كىشى چىققاندا ئۆي تاقىلىدۇ.';
+  String get watchPartyRoomsHint => 'قاتنىشىش ئۈچۈن مەزمۇننى كۆرۈش ھوقۇقىڭىز بولۇشى كېرەك. ئەڭ ئاخىرقى كىشى چىققاندا ئۆي تاقىلىدۇ.';
 
   @override
-  String get watchPartyRoomsEmpty =>
-      'سىز كۆرەلەيدىغان بىللە كۆرۈش ئۆيلىرى بۇ يەردە كۆرۈنىدۇ. بىرەرسىدىن كود ئالدىڭىزمۇ؟ «كود بىلەن قوشۇلۇش»نى تاللاڭ.';
+  String get watchPartyRoomsEmpty => 'سىز كۆرەلەيدىغان بىللە كۆرۈش ئۆيلىرى بۇ يەردە كۆرۈنىدۇ. بىرەرسىدىن كود ئالدىڭىزمۇ؟ «كود بىلەن قوشۇلۇش»نى تاللاڭ.';
 
   @override
-  String get watchPartyPasteHint =>
-      'بۇ يەرگە تەكلىپ ئۇلانمىسىنى چاپلىسىڭىزمۇ بولىدۇ. تېلېفوندا بۇ ئۇلانما BooPlayer نى بىۋاسىتە بىللە كۆرۈش ئۆيىدە ئاچىدۇ.';
+  String get watchPartyPasteHint => 'بۇ يەرگە تەكلىپ ئۇلانمىسىنى چاپلىسىڭىزمۇ بولىدۇ. تېلېفوندا بۇ ئۇلانما BooPlayer نى بىۋاسىتە بىللە كۆرۈش ئۆيىدە ئاچىدۇ.';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -14546,19 +13639,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get watchPartyVotingNow => 'نېمە كۆرۈشنى ئاۋازغا قويۇۋاتىدۇ';
 
   @override
-  String get watchPartyNeedsMoonbase =>
-      'كۆرۈش يىغىلىشلىرى ئۈچۈن بۇ مۇلازىمېتىردا Moonbase كېرەك';
+  String get watchPartyNeedsMoonbase => 'كۆرۈش يىغىلىشلىرى ئۈچۈن بۇ مۇلازىمېتىردا Moonbase كېرەك';
 
   @override
-  String get watchPartyNeedsMoonbaseHint =>
-      'مۇلازىمېتىر باشقۇرغۇچىدىن Moonbase قىستۇرمىسىنى ئورنىتىشنى سوراڭ. Jellyfin دا SyncPlay ئۇنىڭسىزمۇ ئىشلەيدۇ.';
+  String get watchPartyNeedsMoonbaseHint => 'مۇلازىمېتىر باشقۇرغۇچىدىن Moonbase قىستۇرمىسىنى ئورنىتىشنى سوراڭ. Jellyfin دا SyncPlay ئۇنىڭسىزمۇ ئىشلەيدۇ.';
 
   @override
   String get watchPartyWrongPin => 'بۇ PIN توغرا ئەمەس. قايتا سىناڭ.';
 
   @override
-  String get watchPartyTooManyTries =>
-      'ئۇرۇنۇش قېتىم سانى بەك كۆپ. بىر مىنۇت ساقلاڭ.';
+  String get watchPartyTooManyTries => 'ئۇرۇنۇش قېتىم سانى بەك كۆپ. بىر مىنۇت ساقلاڭ.';
 
   @override
   String get watchPartyFull => 'بۇ ئورتاق كۆرۈش ئۆيى تولۇپ كەتتى.';
@@ -14567,8 +13657,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get watchPartyNoSuchCode => 'بۇ كودلۇق ئۆي يوق.';
 
   @override
-  String get watchPartyNoAccess =>
-      'ئۇلار كۆرۈۋاتقان مەزمۇننى كۆرۈش ھوقۇقىڭىز يوق.';
+  String get watchPartyNoAccess => 'ئۇلار كۆرۈۋاتقان مەزمۇننى كۆرۈش ھوقۇقىڭىز يوق.';
 
   @override
   String get watchPartyRemoved => 'ساھىبخان سىزنى ئورتاق كۆرۈشتىن چىقىرىۋەتتى.';
@@ -14577,19 +13666,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get watchPartyYours => 'كۆرۈش يىغىلىشىڭىز';
 
   @override
-  String get watchPartyInviteHint =>
-      'خالىغان پاراڭغا چاپلاڭ. ئۇ بۇ مۇلازىمېتىردا «BooPlayer دا ئېچىش» كۇنۇپكىسى بار بەتنى ئاچىدۇ.';
+  String get watchPartyInviteHint => 'خالىغان پاراڭغا چاپلاڭ. ئۇ بۇ مۇلازىمېتىردا «BooPlayer دا ئېچىش» كۇنۇپكىسى بار بەتنى ئاچىدۇ.';
 
   @override
   String get watchPartySendInvite => 'تەكلىپ ئەۋەتىش';
 
   @override
-  String get watchPartyScanInvite =>
-      'تەكلىپ ئۇلانمىسىنى ئېلىش ئۈچۈن تېلېفونىڭىز بىلەن سىكانىرلاڭ، ئاندىن شۇ يەردىن ئەۋەتىڭ. ياكى بولمىسا كودنىلا ھەمبەھىرلەڭ.';
+  String get watchPartyScanInvite => 'تەكلىپ ئۇلانمىسىنى ئېلىش ئۈچۈن تېلېفونىڭىز بىلەن سىكانىرلاڭ، ئاندىن شۇ يەردىن ئەۋەتىڭ. ياكى بولمىسا كودنىلا ھەمبەھىرلەڭ.';
 
   @override
-  String get watchPartyStartsTogether =>
-      'قويۇش ھەممەيلەننىڭ قويغۇچىنى ئەڭ كۆپ دېگەندە 10 سېكۇنت ساقلايدۇ، ئاندىن 3، 2، 1 دەپ تەتۈر سانايدۇ.';
+  String get watchPartyStartsTogether => 'قويۇش ھەممەيلەننىڭ قويغۇچىنى ئەڭ كۆپ دېگەندە 10 سېكۇنت ساقلايدۇ، ئاندىن 3، 2، 1 دەپ تەتۈر سانايدۇ.';
 
   @override
   String get watchPartyStatusInSync => 'ماسقەدەم';
@@ -14675,20 +13761,16 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get watchPartyToastEveryoneControls =>
-      'ئەمدى ھەممەيلەن قويۇشنى كونترول قىلالايدۇ';
+  String get watchPartyToastEveryoneControls => 'ئەمدى ھەممەيلەن قويۇشنى كونترول قىلالايدۇ';
 
   @override
-  String get watchPartyToastHostControls =>
-      'ھازىر قويۇشنى پەقەت ساھىبخانلا كونترول قىلىدۇ';
+  String get watchPartyToastHostControls => 'ھازىر قويۇشنى پەقەت ساھىبخانلا كونترول قىلىدۇ';
 
   @override
-  String get watchPartyOnlyHostControls =>
-      'قويۇشنى پەقەت ساھىبخانلا كونترول قىلالايدۇ.';
+  String get watchPartyOnlyHostControls => 'قويۇشنى پەقەت ساھىبخانلا كونترول قىلالايدۇ.';
 
   @override
-  String get watchPartyToastReconnecting =>
-      'بىللە كۆرۈش ئۆيىگە قايتا ئۇلىنىۋاتىدۇ...';
+  String get watchPartyToastReconnecting => 'بىللە كۆرۈش ئۆيىگە قايتا ئۇلىنىۋاتىدۇ...';
 
   @override
   String get watchPartyToastReconnected => 'يىغىلىشقا قايتىپ كەلدىڭىز';
@@ -14747,12 +13829,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get watchPartyMakeHost => 'ساھىبخان قىلىش';
 
   @override
-  String get watchPartyEveryoneControls =>
-      'ھەممەيلەن قويۇشنى كونترول قىلالايدۇ';
+  String get watchPartyEveryoneControls => 'ھەممەيلەن قويۇشنى كونترول قىلالايدۇ';
 
   @override
-  String get watchPartyEveryoneControlsHint =>
-      'ھەممەيلەن قويالايدۇ، ۋاقىتلىق توختىتالايدۇ ۋە ئاتلىيالايدۇ';
+  String get watchPartyEveryoneControlsHint => 'ھەممەيلەن قويالايدۇ، ۋاقىتلىق توختىتالايدۇ ۋە ئاتلىيالايدۇ';
 
   @override
   String get watchPartyRoomPin => 'ئۆي PIN كودى';
@@ -14788,8 +13868,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get watchPartyFirstOnHome =>
-      'ئۇ باش بەتتىكى بىرلىكتە كۆرۈش قۇرىنىڭ ئەڭ ئالدىدا تۇرىدۇ';
+  String get watchPartyFirstOnHome => 'ئۇ باش بەتتىكى بىرلىكتە كۆرۈش قۇرىنىڭ ئەڭ ئالدىدا تۇرىدۇ';
 
   @override
   String watchPartyAddServerQuestion(String address) {
@@ -14806,8 +13885,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get achievementBadges => 'ئۇتۇق بەلگىلىرى';
 
   @override
-  String get achievementBadgesSubtitle =>
-      'كۆرگەنلىرىڭىزدىن ئېرىشكەن بەلگە، دەرىجە ۋە ۋەزىپىلەر';
+  String get achievementBadgesSubtitle => 'كۆرگەنلىرىڭىزدىن ئېرىشكەن بەلگە، دەرىجە ۋە ۋەزىپىلەر';
 
   @override
   String get achievementsBadges => 'بەلگىلەر';
@@ -14821,8 +13899,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get achievementsUnlockToasts => 'بەلگە ئېچىلىش ئۇقتۇرۇشلىرى';
 
   @override
-  String get achievementsUnlockToastsSubtitle =>
-      'بەلگىگە ئېرىشكەندە ئۇقتۇرۇش كۆرسىتىش';
+  String get achievementsUnlockToastsSubtitle => 'بەلگىگە ئېرىشكەندە ئۇقتۇرۇش كۆرسىتىش';
 
   @override
   String get achievementsUnlockedNotification => 'مۇۋەپپەقىيەت ئېچىلدى';
@@ -14855,8 +13932,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get achievementsLeaderboard => 'ئالدىنقىلار تىزىملىكى';
 
   @override
-  String get achievementsLeaderboardSubtitle =>
-      'بۇ مۇلازىمېتىردىكى باشقا ئىشلەتكۈچىلەر بىلەن بولغان سېلىشتۇرمىڭىز';
+  String get achievementsLeaderboardSubtitle => 'بۇ مۇلازىمېتىردىكى باشقا ئىشلەتكۈچىلەر بىلەن بولغان سېلىشتۇرمىڭىز';
 
   @override
   String get achievementsRecap => 'خۇلاسە';
@@ -14944,30 +14020,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get achievementsRerollOffer => 'بۇ گۇرۇپپىنى باشقىسىغا ئالماشتۇرۇش';
 
   @override
-  String get achievementsRerollSpentDaily =>
-      'بۈگۈن ئىشلىتىلدى، يېرىم كېچىدە (UTC) يېڭىلىنىدۇ';
+  String get achievementsRerollSpentDaily => 'بۈگۈن ئىشلىتىلدى، يېرىم كېچىدە (UTC) يېڭىلىنىدۇ';
 
   @override
-  String get achievementsRerollSpentWeekly =>
-      'بۇ ھەپتە ئىشلىتىلدى، دۈشەنبە (UTC) يېڭىلىنىدۇ';
+  String get achievementsRerollSpentWeekly => 'بۇ ھەپتە ئىشلىتىلدى، دۈشەنبە (UTC) يېڭىلىنىدۇ';
 
   @override
   String get achievementsRerollConfirm => 'بۇ ۋەزىپىلەرنى قايتا تارتامسىز؟';
 
   @override
-  String get achievementsRerollConfirmBody =>
-      'كۈندە بىر قېتىم، ھەپتىدە بىر قېتىم قايتا ئالماشتۇرۇش پۇرسىتىڭىز بار؛ بۇ ھەرىكەت شۇ پۇرسەتنى ئىشلىتىدۇ.';
+  String get achievementsRerollConfirmBody => 'كۈندە بىر قېتىم، ھەپتىدە بىر قېتىم قايتا ئالماشتۇرۇش پۇرسىتىڭىز بار؛ بۇ ھەرىكەت شۇ پۇرسەتنى ئىشلىتىدۇ.';
 
   @override
-  String get achievementsRerollFailed =>
-      'بۇ ۋەزىپىلەرنى ئالماشتۇرغىلى بولمىدى.';
+  String get achievementsRerollFailed => 'بۇ ۋەزىپىلەرنى ئالماشتۇرغىلى بولمىدى.';
 
   @override
   String get achievementsSuggested => 'كۆرۈشكە تەۋسىيە قىلىنغان مەزمۇنلار';
 
   @override
-  String get achievementsNoSuggestions =>
-      'بۇ بەلگە ئۈچۈن تەۋسىيە قىلىدىغان مەزمۇن يوق.';
+  String get achievementsNoSuggestions => 'بۇ بەلگە ئۈچۈن تەۋسىيە قىلىدىغان مەزمۇن يوق.';
 
   @override
   String get achievementsProgressLabel => 'ئىلگىرىلەش';
@@ -14976,15 +14047,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get achievementsLoadout => 'جابدۇقلار';
 
   @override
-  String get achievementsLoadoutSubtitle =>
-      'خەجلەيدىغان نومۇر ۋە سىزدىكى كۈچەيتكۈچلەر';
+  String get achievementsLoadoutSubtitle => 'خەجلەيدىغان نومۇر ۋە سىزدىكى كۈچەيتكۈچلەر';
 
   @override
   String get achievementsAppearance => 'كۆرۈنۈش';
 
   @override
-  String get achievementsAppearanceSubtitle =>
-      'پروفىلىڭىزدىكى باش سۈرەت ۋە ئۇنۋان';
+  String get achievementsAppearanceSubtitle => 'پروفىلىڭىزدىكى باش سۈرەت ۋە ئۇنۋان';
 
   @override
   String get achievementsAvatars => 'ئاۋاتارلار';
@@ -15004,12 +14073,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get achievementsAppearanceEmpty =>
-      'بۇ مۇلازىمېتىردا ئىشلىتىشكە بولىدىغان باش سۈرەت ياكى ئۇنۋان يوق.';
+  String get achievementsAppearanceEmpty => 'بۇ مۇلازىمېتىردا ئىشلىتىشكە بولىدىغان باش سۈرەت ياكى ئۇنۋان يوق.';
 
   @override
-  String get achievementsAppearanceFailed =>
-      'پروفىل كۆرۈنۈشىنى ئۆزگەرتىشكە بولمىدى.';
+  String get achievementsAppearanceFailed => 'پروفىل كۆرۈنۈشىنى ئۆزگەرتىشكە بولمىدى.';
 
   @override
   String get achievementsPowerUps => 'كۈچەيتكۈچلەر';
@@ -15018,8 +14085,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get achievementsStats => 'ستاتىستىكا';
 
   @override
-  String get achievementsStatsSubtitle =>
-      'رېكورتلىرىڭىز ۋە مۇلازىمېتىرنىڭ ئەھۋالى';
+  String get achievementsStatsSubtitle => 'رېكورتلىرىڭىز ۋە مۇلازىمېتىرنىڭ ئەھۋالى';
 
   @override
   String get achievementsStatsWatched => 'كۆرۈلگەن';
@@ -15118,8 +14184,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get achievementsActivity => 'پائالىيەت';
 
   @override
-  String get achievementsActivitySubtitle =>
-      'مۇلازىمېتىردا يېقىندا ئېچىلغانلار';
+  String get achievementsActivitySubtitle => 'مۇلازىمېتىردا يېقىندا ئېچىلغانلار';
 
   @override
   String achievementsActivityUnlocked(String user, String badge) {
@@ -15130,8 +14195,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get achievementsShop => 'دۇكان';
 
   @override
-  String get achievementsShopSubtitle =>
-      'نومۇر بىلەن تېخىمۇ كۆپ كۈچەيتكۈچ سېتىۋېلىش';
+  String get achievementsShopSubtitle => 'نومۇر بىلەن تېخىمۇ كۆپ كۈچەيتكۈچ سېتىۋېلىش';
 
   @override
   String achievementsShopPack(String name, int count) {
@@ -15145,8 +14209,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get achievementsBuyConfirm => 'بۇنى سېتىۋالامسىز؟';
 
   @override
-  String get achievementsBuyConfirmBody =>
-      'بۇ بىۋاسىتە نومۇر بانكىڭىزدىن تۇتۇلىدۇ.';
+  String get achievementsBuyConfirmBody => 'بۇ بىۋاسىتە نومۇر بانكىڭىزدىن تۇتۇلىدۇ.';
 
   @override
   String get achievementsBuyFailed => 'ئۇنى سېتىۋېلىشقا بولمىدى.';
@@ -15158,22 +14221,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get achievementsBoost => 'XP كۈچەيتكۈچ';
 
   @override
-  String get achievementsBoostBody =>
-      'بىر سائەت داۋامىدا نومۇرنى ئىككى ھەسسە قىلىدۇ. قايتا ئىشلەتسىڭىز بىر سائەتلىك ۋاقىت قايتىدىن باشلىنىدۇ.';
+  String get achievementsBoostBody => 'بىر سائەت داۋامىدا نومۇرنى ئىككى ھەسسە قىلىدۇ. قايتا ئىشلەتسىڭىز بىر سائەتلىك ۋاقىت قايتىدىن باشلىنىدۇ.';
 
   @override
   String get achievementsDoubleCredit => 'قوش نومۇر';
 
   @override
-  String get achievementsDoubleCreditBody =>
-      'كېيىنكى تاماملىغان مەزمۇنىڭىز بەلگىلەرگە ئىككى ھەسسە ھېسابلىنىدۇ.';
+  String get achievementsDoubleCreditBody => 'كېيىنكى تاماملىغان مەزمۇنىڭىز بەلگىلەرگە ئىككى ھەسسە ھېسابلىنىدۇ.';
 
   @override
   String get achievementsStreakFreeze => 'ئۇدا كۈن توڭلىتىش';
 
   @override
-  String get achievementsStreakFreezeBody =>
-      'ئۆتكۈزۈپ قويغان بىر كۈننى تولۇقلايدۇ. پەقەت بىر دانىلا زاپاس ساقلىغىلى بولىدۇ.';
+  String get achievementsStreakFreezeBody => 'ئۆتكۈزۈپ قويغان بىر كۈننى تولۇقلايدۇ. پەقەت بىر دانىلا زاپاس ساقلىغىلى بولىدۇ.';
 
   @override
   String achievementsPowerUpHeld(int count) {
@@ -15231,22 +14291,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get achievementsTopActors => 'ئەڭ كۆپ كۆرۈلگەن ئارتىسلار';
 
   @override
-  String get achievementsLoadFailed =>
-      'مۇۋەپپەقىيەتلىرىڭىزنى يۈكلىگىلى بولمىدى.';
+  String get achievementsLoadFailed => 'مۇۋەپپەقىيەتلىرىڭىزنى يۈكلىگىلى بولمىدى.';
 
   @override
   String get friends => 'دوستلار';
 
   @override
-  String get friendsSubtitle =>
-      'توردىكىلەرنى كۆرۈش ۋە بۇ مۇلازىمېتىردىكى كىشىلەر بىلەن پاراڭلىشىش';
+  String get friendsSubtitle => 'توردىكىلەرنى كۆرۈش ۋە بۇ مۇلازىمېتىردىكى كىشىلەر بىلەن پاراڭلىشىش';
 
   @override
   String get friendsShowButton => 'دوستلار كۇنۇپكىسىنى كۆرسىتىش';
 
   @override
-  String get friendsShowButtonSubtitle =>
-      'Achievement Badges قىستۇرمىسىدىكى دوستلار ۋە سۆھبەت';
+  String get friendsShowButtonSubtitle => 'Achievement Badges قىستۇرمىسىدىكى دوستلار ۋە سۆھبەت';
 
   @override
   String get friendsMessages => 'ئۇچۇرلار';
@@ -15297,8 +14354,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get friendsOffline => 'تور سىرتىدا';
 
   @override
-  String get friendsNone =>
-      'تېخى دوست يوق. بۇ يەردە كۆرۈش ئۈچۈن، بۇ مۇلازىمېتىردىكى كىشىلەرنى قوشۇڭ.';
+  String get friendsNone => 'تېخى دوست يوق. بۇ يەردە كۆرۈش ئۈچۈن، بۇ مۇلازىمېتىردىكى كىشىلەرنى قوشۇڭ.';
 
   @override
   String friendsWatching(String title) {
@@ -15316,12 +14372,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get friendsLoadFailed =>
-      'بۇنى يۈكلىگىلى بولمىدى. ئۇلىنىشىڭىزنى تەكشۈرۈپ قايتا سىناڭ.';
+  String get friendsLoadFailed => 'بۇنى يۈكلىگىلى بولمىدى. ئۇلىنىشىڭىزنى تەكشۈرۈپ قايتا سىناڭ.';
 
   @override
-  String get friendsActionFailed =>
-      'مەشغۇلات ئەمەلگە ئاشمىدى. بىرئازدىن كېيىن قايتا سىناڭ.';
+  String get friendsActionFailed => 'مەشغۇلات ئەمەلگە ئاشمىدى. بىرئازدىن كېيىن قايتا سىناڭ.';
 
   @override
   String get friendsIncoming => 'سىزنى كۈتۈۋاتقانلار';
@@ -15409,36 +14463,31 @@ class AppLocalizationsUg extends AppLocalizations {
   String get friendsAppearOffline => 'تورسىز كۆرۈنۈش';
 
   @override
-  String get friendsAppearOfflineSubtitle =>
-      'دوستلىرىڭىز سىزنى ھەمىشە توردا يوق دەپ كۆرىدۇ';
+  String get friendsAppearOfflineSubtitle => 'دوستلىرىڭىز سىزنى ھەمىشە توردا يوق دەپ كۆرىدۇ';
 
   @override
   String get friendsHideNowPlaying => 'كۆرۈۋاتقىنىمنى يوشۇرۇش';
 
   @override
-  String get friendsHideNowPlayingSubtitle =>
-      'دوستلىرىڭىز سىزنى يەنىلا توردا كۆرىدۇ، ئەمما نېمە قويۇلۇۋاتقانلىقىنى كۆرمەيدۇ';
+  String get friendsHideNowPlayingSubtitle => 'دوستلىرىڭىز سىزنى يەنىلا توردا كۆرىدۇ، ئەمما نېمە قويۇلۇۋاتقانلىقىنى كۆرمەيدۇ';
 
   @override
   String get friendsHideLastWatched => 'ئەڭ ئاخىرقى كۆرگىنىمنى يوشۇرۇش';
 
   @override
-  String get friendsHideLastWatchedSubtitle =>
-      'توردا يوق ۋاقتىڭىزدا دوستلىرىڭىز ئەڭ ئاخىرى نېمە كۆرگەنلىكىڭىزنى كۆرمەيدۇ';
+  String get friendsHideLastWatchedSubtitle => 'توردا يوق ۋاقتىڭىزدا دوستلىرىڭىز ئەڭ ئاخىرى نېمە كۆرگەنلىكىڭىزنى كۆرمەيدۇ';
 
   @override
   String get friendsMessageNotifications => 'ئۇچۇر ئۇقتۇرۇشلىرى';
 
   @override
-  String get friendsMessageNotificationsSubtitle =>
-      'دوستىڭىز سىزگە ئۇچۇر ئەۋەتكەندە بەننەر كۆرسىتىش';
+  String get friendsMessageNotificationsSubtitle => 'دوستىڭىز سىزگە ئۇچۇر ئەۋەتكەندە بەننەر كۆرسىتىش';
 
   @override
   String get friendsMuteDuringPlayback => 'قويۇش جەريانىدا ئۈنسىز قىلىش';
 
   @override
-  String get friendsMuteDuringPlaybackSubtitle =>
-      'سىن قويۇلۇۋاتقاندا ياكى ئويۇن ئويناۋاتقاندا ئۇچۇر بەننەرلىرى كۆرۈنمەيدۇ';
+  String get friendsMuteDuringPlaybackSubtitle => 'سىن قويۇلۇۋاتقاندا ياكى ئويۇن ئويناۋاتقاندا ئۇچۇر بەننەرلىرى كۆرۈنمەيدۇ';
 
   @override
   String get friendsSaveFailed => 'تەڭشەكلىرىڭىزنى ساقلىغىلى بولمىدى.';
@@ -15453,8 +14502,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get chatNewGroup => 'يېڭى گۇرۇپپا';
 
   @override
-  String get chatNewGroupSubtitle =>
-      'بىر نەچچە دوست بىلەن بىرلا ۋاقىتتا سۆھبەتلىشىش';
+  String get chatNewGroupSubtitle => 'بىر نەچچە دوست بىلەن بىرلا ۋاقىتتا سۆھبەتلىشىش';
 
   @override
   String get chatNone => 'تېخى ئۇچۇر يوق.';
@@ -15510,8 +14558,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get chatClear => 'سۆھبەتنى تازىلاش';
 
   @override
-  String get chatClearBody =>
-      'بۇ سۆھبەتتىكى بارلىق ئۇچۇرلارنى ھەممەيلەن ئۈچۈن ئۆچۈرەمسىز؟';
+  String get chatClearBody => 'بۇ سۆھبەتتىكى بارلىق ئۇچۇرلارنى ھەممەيلەن ئۈچۈن ئۆچۈرەمسىز؟';
 
   @override
   String get chatGroupInfo => 'گۇرۇپپا ئۇچۇرى';
@@ -15555,8 +14602,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get chatLeave => 'گۇرۇپپىدىن ئايرىلىش';
 
   @override
-  String get chatLeaveBody =>
-      'بۇ گۇرۇپپىدىن چىقىپ كېتەمسىز؟ قايتا قوشۇلۇش ئۈچۈن بىرسى سىزنى يەنە قوشۇشى كېرەك.';
+  String get chatLeaveBody => 'بۇ گۇرۇپپىدىن چىقىپ كېتەمسىز؟ قايتا قوشۇلۇش ئۈچۈن بىرسى سىزنى يەنە قوشۇشى كېرەك.';
 
   @override
   String get chatCreate => 'گۇرۇپپا قۇرۇش';
@@ -15573,20 +14619,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get chatImageTooLarge => 'بۇ سۈرەت 8 MB دىن چوڭ.';
 
   @override
-  String get chatImageUnsupported =>
-      'پەقەت PNG، JPEG، GIF ۋە WebP سۈرەتلىرىنىلا ئەۋەتكىلى بولىدۇ.';
+  String get chatImageUnsupported => 'پەقەت PNG، JPEG، GIF ۋە WebP سۈرەتلىرىنىلا ئەۋەتكىلى بولىدۇ.';
 
   @override
-  String get embeddedBrowserNotAvailable =>
-      'بۇ سۇپىدا قىستۇرما تور كۆرگۈچ يوق.';
+  String get embeddedBrowserNotAvailable => 'بۇ سۇپىدا قىستۇرما تور كۆرگۈچ يوق.';
 
   @override
-  String get adminRestartServerConfirmation =>
-      'مۇلازىمېتىرنى راستىنلا قايتا قوزغىتامسىز؟';
+  String get adminRestartServerConfirmation => 'مۇلازىمېتىرنى راستىنلا قايتا قوزغىتامسىز؟';
 
   @override
-  String get adminShutdownServerConfirmation =>
-      'مۇلازىمېتىرنى راستىنلا تاقامسىز؟ ئۇنى قولدا قايتا قوزغىتىشىڭىز كېرەك بولىدۇ.';
+  String get adminShutdownServerConfirmation => 'مۇلازىمېتىرنى راستىنلا تاقامسىز؟ ئۇنى قولدا قايتا قوزغىتىشىڭىز كېرەك بولىدۇ.';
 
   @override
   String get internal => 'ئىچكى';
@@ -15607,8 +14649,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminNoDevicesFound => 'ئۈسكۈنە تېپىلمىدى';
 
   @override
-  String get adminNoDevicesMatchCurrentFilters =>
-      'نۆۋەتتىكى سۈزگۈچلەرگە ماس ئۈسكۈنە يوق';
+  String get adminNoDevicesMatchCurrentFilters => 'نۆۋەتتىكى سۈزگۈچلەرگە ماس ئۈسكۈنە يوق';
 
   @override
   String get remoteAccess => 'يىراقتىن زىيارەت';
@@ -15617,12 +14658,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get localOnly => 'پەقەت يەرلىك';
 
   @override
-  String get adminMediaAnalyticsLoadFailed =>
-      'مېدىيا ئىستاتىستىكىسىنى يۈكلەش مەغلۇپ بولدى';
+  String get adminMediaAnalyticsLoadFailed => 'مېدىيا ئىستاتىستىكىسىنى يۈكلەش مەغلۇپ بولدى';
 
   @override
-  String get analyticsCombinedAcrossLibraries =>
-      'بارلىق مېدىيا ئامبارلىرىنىڭ بىرلەشتۈرۈلگەن ئىستاتىستىكىسى.';
+  String get analyticsCombinedAcrossLibraries => 'بارلىق مېدىيا ئامبارلىرىنىڭ بىرلەشتۈرۈلگەن ئىستاتىستىكىسى.';
 
   @override
   String get analyticsTopArtists => 'ئالدىنقى سەنئەتكارلار';
@@ -15645,8 +14684,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get analyticsNoIndexedMediaTotals =>
-      'بۇ تاللاش ئۈچۈن ئىندېكسلانغان مېدىيا ئومۇمىي سانلىرى تېخى يوق.';
+  String get analyticsNoIndexedMediaTotals => 'بۇ تاللاش ئۈچۈن ئىندېكسلانغان مېدىيا ئومۇمىي سانلىرى تېخى يوق.';
 
   @override
   String get analyticsLibraryDetails => 'ئامبار تەپسىلاتلىرى';
@@ -15696,8 +14734,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get adminServerPathWeb => 'Web';
 
   @override
-  String get adminNoServerPathsReturned =>
-      'بۇ مۇلازىمېتىر ھېچقانداق يول قايتۇرمىدى.';
+  String get adminNoServerPathsReturned => 'بۇ مۇلازىمېتىر ھېچقانداق يول قايتۇرمىدى.';
 
   @override
   String adminPercentUsed(int percent) {
@@ -15757,8 +14794,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get noReadableBookEndpointAvailable =>
-      'ئوقۇغىلى بولىدىغان كىتاب ئېغىزى يوق';
+  String get noReadableBookEndpointAvailable => 'ئوقۇغىلى بولىدىغان كىتاب ئېغىزى يوق';
 
   @override
   String unsupportedComicArchiveFormat(String extension) {
@@ -15766,27 +14802,22 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get cbrExtractionPluginUnavailable =>
-      'بۇ سۇپىدا CBR ئاجرىتىش قىستۇرمىسى يوق.';
+  String get cbrExtractionPluginUnavailable => 'بۇ سۇپىدا CBR ئاجرىتىش قىستۇرمىسى يوق.';
 
   @override
-  String get failedToExtractCbrArchive =>
-      '.cbr ئارخىپىنى ئاجرىتىش مەغلۇپ بولدى.';
+  String get failedToExtractCbrArchive => '.cbr ئارخىپىنى ئاجرىتىش مەغلۇپ بولدى.';
 
   @override
-  String get cb7ExtractionUnavailable =>
-      'بۇ سۇپىدا CB7 ئاجرىتىش ئىقتىدارى يوق.';
+  String get cb7ExtractionUnavailable => 'بۇ سۇپىدا CB7 ئاجرىتىش ئىقتىدارى يوق.';
 
   @override
-  String get cb7ExtractionPluginUnavailable =>
-      'بۇ سۇپىدا CB7 ئاجرىتىش قىستۇرمىسى يوق.';
+  String get cb7ExtractionPluginUnavailable => 'بۇ سۇپىدا CB7 ئاجرىتىش قىستۇرمىسى يوق.';
 
   @override
   String get autoHdrSwitching => 'ئاپتوماتىك HDR ئالماشتۇرۇش';
 
   @override
-  String get autoHdrSwitchingDescription =>
-      'HDR سىن قويۇلغاندا HDR نى ئۆزلۈكىدىن قوزغىتىپ، چېكىنگەندە ئېكران ھالىتىنى ئەسلىگە قايتۇرىدۇ.';
+  String get autoHdrSwitchingDescription => 'HDR سىن قويۇلغاندا HDR نى ئۆزلۈكىدىن قوزغىتىپ، چېكىنگەندە ئېكران ھالىتىنى ئەسلىگە قايتۇرىدۇ.';
 
   @override
   String get whenFullscreen => 'پۈتۈن ئېكران بولغاندا';
@@ -15801,8 +14832,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get clearAllArtworkButton => 'بارلىق بېزەك رەسىملىرى تازىلانسۇنمۇ؟';
 
   @override
-  String get clearAllArtworkWarning =>
-      'بارلىق چۈشۈرۈلگەن بېزەك رەسىملىرىنى راستىنلا تازىلامسىز؟';
+  String get clearAllArtworkWarning => 'بارلىق چۈشۈرۈلگەن بېزەك رەسىملىرىنى راستىنلا تازىلامسىز؟';
 
   @override
   String get confirmClear => 'تازىلاشنى جەزملەش';
@@ -15819,8 +14849,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get resolutionLabel => 'ئېنىقلىق: ';
 
   @override
-  String get onlyShowInterfaceLanguage =>
-      'پەقەت كۆرۈنمە يۈز تىلىدىكى بېزەك رەسىملىرىنىلا كۆرسىتىش';
+  String get onlyShowInterfaceLanguage => 'پەقەت كۆرۈنمە يۈز تىلىدىكى بېزەك رەسىملىرىنىلا كۆرسىتىش';
 
   @override
   String get confirmClearAll => 'ھەممىنى تازىلاشنى جەزملەش';
@@ -16080,8 +15109,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get audiobookDelete => 'ئۆچۈرۈش';
 
   @override
-  String get subtitlePreferencesDescription =>
-      'ئېكران خېتى ھالەتلىرى، سۈكۈتتىكى تىللار، كۆرۈنۈش ۋە سىزىش تاللانمىلىرىنى ئۆزگەرتىڭ.';
+  String get subtitlePreferencesDescription => 'ئېكران خېتى ھالەتلىرى، سۈكۈتتىكى تىللار، كۆرۈنۈش ۋە سىزىش تاللانمىلىرىنى ئۆزگەرتىڭ.';
 
   @override
   String get subtitleRendering => 'ئېكران خېتى سىزىلىشى';
@@ -16102,30 +15130,24 @@ class AppLocalizationsUg extends AppLocalizations {
   String get groupMultipleRoles => 'كۆپ روللارنى گۇرۇپپىلاش';
 
   @override
-  String get libraryWriteAccessWarningTitle =>
-      'ئامبارغا يېزىش ھوقۇقى ئاگاھلاندۇرۇشى';
+  String get libraryWriteAccessWarningTitle => 'ئامبارغا يېزىش ھوقۇقى ئاگاھلاندۇرۇشى';
 
   @override
   String get libraryWriteAccessHowToFix => 'ھەل قىلىش ئۇسۇلى:';
 
   @override
-  String get libraryWriteAccessFixSteps =>
-      '1. مۇلازىمېتىردىكى مېدىيا ئامبار قىسقۇچلىرىڭىز ئۈچۈن Jellyfin مۇلازىمەت ئىشلەتكۈچىسىگە (مەسىلەن jellyfin ياكى Docker PUID/PGID) يېزىش ھوقۇقى بېرىڭ.\n\n2. ياكى Jellyfin باشقۇرۇش تاختىسى -> ئامبارلار غا بېرىپ، بۇ ئامبارنى تەھرىرلەپ، بېزەك رەسىملىرىنى Jellyfin نىڭ ئىچكى ساندانىدا ساقلاش ئۈچۈن «بېزەك رەسىملىرىنى مېدىيا قىسقۇچلىرىغا ساقلاش» نى تاقاڭ.';
+  String get libraryWriteAccessFixSteps => '1. مۇلازىمېتىردىكى مېدىيا ئامبار قىسقۇچلىرىڭىز ئۈچۈن Jellyfin مۇلازىمەت ئىشلەتكۈچىسىگە (مەسىلەن jellyfin ياكى Docker PUID/PGID) يېزىش ھوقۇقى بېرىڭ.\n\n2. ياكى Jellyfin باشقۇرۇش تاختىسى -> ئامبارلار غا بېرىپ، بۇ ئامبارنى تەھرىرلەپ، بېزەك رەسىملىرىنى Jellyfin نىڭ ئىچكى ساندانىدا ساقلاش ئۈچۈن «بېزەك رەسىملىرىنى مېدىيا قىسقۇچلىرىغا ساقلاش» نى تاقاڭ.';
 
   @override
   String get dismiss => 'يېپىش';
 
   @override
-  String libraryWriteAccessProactiveBody(
-    String libraryName,
-    String failedPath,
-  ) {
+  String libraryWriteAccessProactiveBody(String libraryName, String failedPath) {
     return '«$libraryName» ئامبىرىڭىز بېزەك رەسىملىرىنى بىۋاسىتە مېدىيا قىسقۇچلىرىغا ساقلايدىغان قىلىپ سەپلەنگەن («بېزەك رەسىملىرىنى مېدىيا قىسقۇچلىرىغا ساقلاش» قوزغىتىلغان). ئەمما Jellyfin يېزىش ھوقۇقىنى سىناپ كۆردى ۋە بۇ مۇندەرىجىگە ھۆججەت يازالمايدۇ:\n\n$failedPath';
   }
 
   @override
-  String get libraryWriteAccessReactiveBody =>
-      'Jellyfin بېزەك رەسىمىنى يېڭىلىيالمىغاندەك قىلىدۇ. ئامبىرىڭىز بېزەك رەسىملىرىنى بىۋاسىتە مېدىيا قىسقۇچلىرىغا ساقلايدىغان قىلىپ سەپلەنگەن («بېزەك رەسىملىرىنى مېدىيا قىسقۇچلىرىغا ساقلاش» قوزغىتىلغان). بۇ خاتالىق ئادەتتە Jellyfin مۇلازىمېتىر جەريانىنىڭ مېدىيا مۇندەرىجىلىرىڭىزگە ھۆججەت يېزىش ھوقۇقى بولمىغاندا كۆرۈلىدۇ.';
+  String get libraryWriteAccessReactiveBody => 'Jellyfin بېزەك رەسىمىنى يېڭىلىيالمىغاندەك قىلىدۇ. ئامبىرىڭىز بېزەك رەسىملىرىنى بىۋاسىتە مېدىيا قىسقۇچلىرىغا ساقلايدىغان قىلىپ سەپلەنگەن («بېزەك رەسىملىرىنى مېدىيا قىسقۇچلىرىغا ساقلاش» قوزغىتىلغان). بۇ خاتالىق ئادەتتە Jellyfin مۇلازىمېتىر جەريانىنىڭ مېدىيا مۇندەرىجىلىرىڭىزگە ھۆججەت يېزىش ھوقۇقى بولمىغاندا كۆرۈلىدۇ.';
 
   @override
   String get replay => 'قايتا قويۇش';
@@ -16154,8 +15176,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get checkingDirectPlay =>
-      'بىۋاسىتە قويۇش ئىقتىدارى تەكشۈرۈلۈۋاتىدۇ...';
+  String get checkingDirectPlay => 'بىۋاسىتە قويۇش ئىقتىدارى تەكشۈرۈلۈۋاتىدۇ...';
 
   @override
   String get directPlayCapabilityLabel => 'بىۋاسىتە قويۇش ئىقتىدارى: ';
@@ -16164,8 +15185,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get forced => 'مەجبۇرىي';
 
   @override
-  String get transcodeContainerNotSupported =>
-      'قاچا فورماتىنى قويغۇچ قوللىمايدۇ.';
+  String get transcodeContainerNotSupported => 'قاچا فورماتىنى قويغۇچ قوللىمايدۇ.';
 
   @override
   String get transcodeVideoCodecNotSupported => 'سىن كودېكىنى قوللىمايدۇ.';
@@ -16174,8 +15194,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get transcodeAudioCodecNotSupported => 'ئاۋاز كودېكىنى قوللىمايدۇ.';
 
   @override
-  String get transcodeSubtitleCodecNotSupported =>
-      'ئېكران خېتى فورماتىنى قوللىمايدۇ (كۆيدۈرۈش كېرەك).';
+  String get transcodeSubtitleCodecNotSupported => 'ئېكران خېتى فورماتىنى قوللىمايدۇ (كۆيدۈرۈش كېرەك).';
 
   @override
   String get transcodeAudioProfileNotSupported => 'ئاۋاز پروفىلىنى قوللىمايدۇ.';
@@ -16187,32 +15206,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get transcodeVideoLevelNotSupported => 'سىن دەرىجىسىنى قوللىمايدۇ.';
 
   @override
-  String get transcodeVideoResolutionNotSupported =>
-      'بۇ ئۈسكۈنە سىن ئېنىقلىقىنى قوللىمايدۇ.';
+  String get transcodeVideoResolutionNotSupported => 'بۇ ئۈسكۈنە سىن ئېنىقلىقىنى قوللىمايدۇ.';
 
   @override
-  String get transcodeVideoBitDepthNotSupported =>
-      'سىن بىت چوڭقۇرلۇقىنى قوللىمايدۇ.';
+  String get transcodeVideoBitDepthNotSupported => 'سىن بىت چوڭقۇرلۇقىنى قوللىمايدۇ.';
 
   @override
-  String get transcodeVideoFramerateNotSupported =>
-      'سىن كادر تېزلىكىنى قوللىمايدۇ.';
+  String get transcodeVideoFramerateNotSupported => 'سىن كادر تېزلىكىنى قوللىمايدۇ.';
 
   @override
-  String get transcodeContainerBitrateExceedsLimit =>
-      'ھۆججەت بىت نىسبىتى قويغۇچنىڭ ئېقىم چېكىدىن ئېشىپ كەتتى.';
+  String get transcodeContainerBitrateExceedsLimit => 'ھۆججەت بىت نىسبىتى قويغۇچنىڭ ئېقىم چېكىدىن ئېشىپ كەتتى.';
 
   @override
-  String get transcodeVideoBitrateExceedsLimit =>
-      'سىن بىت نىسبىتى ئېقىم چېكىدىن ئېشىپ كەتتى.';
+  String get transcodeVideoBitrateExceedsLimit => 'سىن بىت نىسبىتى ئېقىم چېكىدىن ئېشىپ كەتتى.';
 
   @override
-  String get transcodeAudioBitrateExceedsLimit =>
-      'ئاۋاز بىت نىسبىتى ئېقىم چېكىدىن ئېشىپ كەتتى.';
+  String get transcodeAudioBitrateExceedsLimit => 'ئاۋاز بىت نىسبىتى ئېقىم چېكىدىن ئېشىپ كەتتى.';
 
   @override
-  String get transcodeAudioChannelsNotSupported =>
-      'ئاۋاز قاناللىرىنىڭ سانىنى قوللىمايدۇ.';
+  String get transcodeAudioChannelsNotSupported => 'ئاۋاز قاناللىرىنىڭ سانىنى قوللىمايدۇ.';
 
   @override
   String transcodeAudioCodecWithCodec(String codec) {
@@ -16230,24 +15242,19 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get transcodeAudioChannelsHint =>
-      'كۆرسەتمە: ئاۋاز تەڭشەكلىرىدىن «ئەڭ كۆپ ئاۋاز قانىلى» ياكى كۆپ قاناللىق تۆۋەنلىتىپ ئارىلاشتۇرۇشنى تەڭشەڭ.';
+  String get transcodeAudioChannelsHint => 'كۆرسەتمە: ئاۋاز تەڭشەكلىرىدىن «ئەڭ كۆپ ئاۋاز قانىلى» ياكى كۆپ قاناللىق تۆۋەنلىتىپ ئارىلاشتۇرۇشنى تەڭشەڭ.';
 
   @override
-  String get transcodeSubtitleBurnInAssDisabled =>
-      'بىۋاسىتە قويۇش تاقالغانلىقى ئۈچۈن، ASS/SSA ئاستى خەتلىرى كود ئايلاندۇرۇشنى تەلەپ قىلىدۇ.';
+  String get transcodeSubtitleBurnInAssDisabled => 'بىۋاسىتە قويۇش تاقالغانلىقى ئۈچۈن، ASS/SSA ئاستى خەتلىرى كود ئايلاندۇرۇشنى تەلەپ قىلىدۇ.';
 
   @override
-  String get transcodeSubtitleBurnInAssHint =>
-      'كۆرسەتمە: كود ئايلاندۇرماي بىۋاسىتە قويۇش ئۈچۈن، قويۇش تەڭشەكلىرىدىن «ASS/SSA بىۋاسىتە قويۇش»نى قوزغىتىڭ.';
+  String get transcodeSubtitleBurnInAssHint => 'كۆرسەتمە: كود ئايلاندۇرماي بىۋاسىتە قويۇش ئۈچۈن، قويۇش تەڭشەكلىرىدىن «ASS/SSA بىۋاسىتە قويۇش»نى قوزغىتىڭ.';
 
   @override
-  String get transcodeSubtitleBurnInPgsDisabled =>
-      'بىۋاسىتە قويۇش تاقالغانلىقى ئۈچۈن، PGS ئاستى خەتلىرى كود ئايلاندۇرۇشنى تەلەپ قىلىدۇ.';
+  String get transcodeSubtitleBurnInPgsDisabled => 'بىۋاسىتە قويۇش تاقالغانلىقى ئۈچۈن، PGS ئاستى خەتلىرى كود ئايلاندۇرۇشنى تەلەپ قىلىدۇ.';
 
   @override
-  String get transcodeSubtitleBurnInPgsHint =>
-      'كۆرسەتمە: كود ئايلاندۇرماي بىۋاسىتە قويۇش ئۈچۈن، قويۇش تەڭشەكلىرىدىن «PGS بىۋاسىتە قويۇش»نى قوزغىتىڭ.';
+  String get transcodeSubtitleBurnInPgsHint => 'كۆرسەتمە: كود ئايلاندۇرماي بىۋاسىتە قويۇش ئۈچۈن، قويۇش تەڭشەكلىرىدىن «PGS بىۋاسىتە قويۇش»نى قوزغىتىڭ.';
 
   @override
   String transcodeSubtitleNotSupportedWithCodec(String codec) {
@@ -16255,84 +15262,62 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String transcodeBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return 'ھۆججەت بىت سۈرئىتى ($fileBitrate) تەڭشەلگەن ئېقىم چېكىدىن ($maxBitrate) ئېشىپ كەتتى.';
   }
 
   @override
-  String transcodeServerBitrateExceededWithValues(
-    String fileBitrate,
-    String maxBitrate,
-  ) {
+  String transcodeServerBitrateExceededWithValues(String fileBitrate, String maxBitrate) {
     return 'ھۆججەتنىڭ بىت سۈرئىتى ($fileBitrate) مۇلازىمېتىردا بەلگىلەنگەن ئېقىم چەكلىمىسىدىن ($maxBitrate) ئېشىپ كەتكەن.';
   }
 
   @override
-  String get transcodeBitrateHint =>
-      'كۆرسەتمە: بىۋاسىتە ئېقىمغا رۇخسەت قىلىش ئۈچۈن، قويۇش تەڭشەكلىرىدىن «ئەڭ يۇقىرى ئېقىم بىت سۈرئىتى»نى ئاشۇرۇڭ.';
+  String get transcodeBitrateHint => 'كۆرسەتمە: بىۋاسىتە ئېقىمغا رۇخسەت قىلىش ئۈچۈن، قويۇش تەڭشەكلىرىدىن «ئەڭ يۇقىرى ئېقىم بىت سۈرئىتى»نى ئاشۇرۇڭ.';
 
   @override
-  String get transcodeResolutionHint =>
-      'كۆرسەتمە: بىۋاسىتە ئېقىمغا رۇخسەت قىلىش ئۈچۈن، قويۇش تەڭشەكلىرىدىن «ئەڭ يۇقىرى ئېنىقلىق»نى ئاشۇرۇڭ.';
+  String get transcodeResolutionHint => 'كۆرسەتمە: بىۋاسىتە ئېقىمغا رۇخسەت قىلىش ئۈچۈن، قويۇش تەڭشەكلىرىدىن «ئەڭ يۇقىرى ئېنىقلىق»نى ئاشۇرۇڭ.';
 
   @override
-  String get transcodeVideoRangeNotSupported =>
-      'بۇ ئېكران سىننىڭ دىنامىك دائىرىسىنى (مەسىلەن: Dolby Vision / HDR) قوللىمايدۇ.';
+  String get transcodeVideoRangeNotSupported => 'بۇ ئېكران سىننىڭ دىنامىك دائىرىسىنى (مەسىلەن: Dolby Vision / HDR) قوللىمايدۇ.';
 
   @override
-  String get transcodeDolbyVisionProfile7ElDisabled =>
-      'Dolby Vision Profile 7 كۈچەيتىش قاتلىمىنى بىۋاسىتە قويۇش ئېتىك.';
+  String get transcodeDolbyVisionProfile7ElDisabled => 'Dolby Vision Profile 7 كۈچەيتىش قاتلىمىنى بىۋاسىتە قويۇش ئېتىك.';
 
   @override
-  String get transcodeDolbyVisionProfile7ElHint =>
-      'كۆرسەتمە: ئېكرانىڭىز قوللىسا، قويۇش تەڭشەكلىرىدىن «Dolby Vision Profile 7 بىۋاسىتە قويۇش»نى قوزغىتىڭ.';
+  String get transcodeDolbyVisionProfile7ElHint => 'كۆرسەتمە: ئېكرانىڭىز قوللىسا، قويۇش تەڭشەكلىرىدىن «Dolby Vision Profile 7 بىۋاسىتە قويۇش»نى قوزغىتىڭ.';
 
   @override
-  String get transcodeDolbyVisionFallbackPreferenceTranscode =>
-      'ئىشلەتكۈچى تەڭشەكلىرىگە ئاساسەن، Dolby Vision زاپاس ھالىتى ئۈچۈن كود ئايلاندۇرۇش ئالدىن تاللانغان.';
+  String get transcodeDolbyVisionFallbackPreferenceTranscode => 'ئىشلەتكۈچى تەڭشەكلىرىگە ئاساسەن، Dolby Vision زاپاس ھالىتى ئۈچۈن كود ئايلاندۇرۇش ئالدىن تاللانغان.';
 
   @override
-  String get transcodeDolbyVisionFallbackHint =>
-      'كۆرسەتمە: كود ئايلاندۇرۇشتىن ساقلىنىش ئۈچۈن، قويۇش تەڭشەكلىرىدىن «Dolby Vision زاپاس ھالىتى»نى «HDR10 قىلىپ قويۇش»قا تەڭشەڭ.';
+  String get transcodeDolbyVisionFallbackHint => 'كۆرسەتمە: كود ئايلاندۇرۇشتىن ساقلىنىش ئۈچۈن، قويۇش تەڭشەكلىرىدىن «Dolby Vision زاپاس ھالىتى»نى «HDR10 قىلىپ قويۇش»قا تەڭشەڭ.';
 
   @override
-  String get transcodeDisplayReportsNoHdr =>
-      'ئۇلانغان ئېكران HDR ياكى Dolby Vision نى قوللايدىغانلىقىنى بىلدۈرمىدى.';
+  String get transcodeDisplayReportsNoHdr => 'ئۇلانغان ئېكران HDR ياكى Dolby Vision نى قوللايدىغانلىقىنى بىلدۈرمىدى.';
 
   @override
-  String get transcodeDisplayLacksHdr10ForFallback =>
-      'ئۇلانغان ئېكراندا Dolby Vision زاپاس ھالىتى ئۈچۈن زۆرۈر بولغان HDR10 قوللىشى يوق.';
+  String get transcodeDisplayLacksHdr10ForFallback => 'ئۇلانغان ئېكراندا Dolby Vision زاپاس ھالىتى ئۈچۈن زۆرۈر بولغان HDR10 قوللىشى يوق.';
 
   @override
-  String get transcodeAudioSampleRateNotSupported =>
-      'ئاۋاز ئەۋرىشكە چاستوتىسىنى قوللىمايدۇ.';
+  String get transcodeAudioSampleRateNotSupported => 'ئاۋاز ئەۋرىشكە چاستوتىسىنى قوللىمايدۇ.';
 
   @override
-  String get transcodeAudioBitDepthNotSupported =>
-      'ئاۋاز بىت چوڭقۇرلۇقىنى قوللىمايدۇ.';
+  String get transcodeAudioBitDepthNotSupported => 'ئاۋاز بىت چوڭقۇرلۇقىنى قوللىمايدۇ.';
 
   @override
-  String get transcodeRefFramesNotSupported =>
-      'سىننىڭ پايدىلىنىش كادىرلىرى قويغۇچنىڭ چەكلىمىسىدىن ئېشىپ كەتتى.';
+  String get transcodeRefFramesNotSupported => 'سىننىڭ پايدىلىنىش كادىرلىرى قويغۇچنىڭ چەكلىمىسىدىن ئېشىپ كەتتى.';
 
   @override
-  String get transcodeAnamorphicVideoNotSupported =>
-      'ئانامورفىك سىننى قوللىمايدۇ.';
+  String get transcodeAnamorphicVideoNotSupported => 'ئانامورفىك سىننى قوللىمايدۇ.';
 
   @override
-  String get transcodeInterlacedVideoNotSupported =>
-      'قۇر ئاتلىما سىننى قوللىمايدۇ.';
+  String get transcodeInterlacedVideoNotSupported => 'قۇر ئاتلىما سىننى قوللىمايدۇ.';
 
   @override
-  String get transcodeSecondaryAudioNotSupported =>
-      'ئىككىنچى ئاۋاز ئېقىمى ئۈچۈن كود ئايلاندۇرۇش زۆرۈر.';
+  String get transcodeSecondaryAudioNotSupported => 'ئىككىنچى ئاۋاز ئېقىمى ئۈچۈن كود ئايلاندۇرۇش زۆرۈر.';
 
   @override
-  String get transcodeDirectPlayError =>
-      'بۇ مېدىيا فورماتىدا بىۋاسىتە قويۇش قوللانمايدۇ.';
+  String get transcodeDirectPlayError => 'بۇ مېدىيا فورماتىدا بىۋاسىتە قويۇش قوللانمايدۇ.';
 
   @override
   String get sortServerOrder => 'مۇلازىمېتىر تەرتىپى';
@@ -16388,8 +15373,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get impellerRendering => 'سىزىش ماتورى (Impeller)';
 
   @override
-  String get impellerRenderingSubtitle =>
-      'Impeller بولسا Flutter نىڭ زامانىۋى GPU سىزغۇچى بولۇپ، ھەرىكەتلەرنى تېخىمۇ سىلىق قىلىپ توختاپ قېلىشنى ئازايتىدۇ. بەزى TV قۇتىلىرى ۋە كونا GPU لاردا خاتالىق ياكى قارا سىن پەيدا قىلىشى مۇمكىن؛ شۇنداق ئەھۋال كۆرۈلسە ئۇنى تاقاق قىلىڭ. ئاپتوماتىك ئۈسكۈنىڭىزگە ئەڭ ماس سۈكۈتتىكىنى تاللايدۇ. قوللىنىش ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.';
+  String get impellerRenderingSubtitle => 'Impeller بولسا Flutter نىڭ زامانىۋى GPU سىزغۇچى بولۇپ، ھەرىكەتلەرنى تېخىمۇ سىلىق قىلىپ توختاپ قېلىشنى ئازايتىدۇ. بەزى TV قۇتىلىرى ۋە كونا GPU لاردا خاتالىق ياكى قارا سىن پەيدا قىلىشى مۇمكىن؛ شۇنداق ئەھۋال كۆرۈلسە ئۇنى تاقاق قىلىڭ. ئاپتوماتىك ئۈسكۈنىڭىزگە ئەڭ ماس سۈكۈتتىكىنى تاللايدۇ. قوللىنىش ئۈچۈن BooPlayer نى قايتا قوزغىتىڭ.';
 
   @override
   String get impellerAuto => 'ئاپتوماتىك';
@@ -16404,8 +15388,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get impellerRestartTitle => 'قايتا قوزغىتىش كېرەك';
 
   @override
-  String get impellerRestartMessage =>
-      'سىزىش ماتورىنى ئۆزگەرتىش ئۈچۈن BooPlayer قايتا قوزغىتىلىشى كېرەك. ئەپنى ھازىر تاقاپ، ئاندىن قايتا ئېچىڭ.';
+  String get impellerRestartMessage => 'سىزىش ماتورىنى ئۆزگەرتىش ئۈچۈن BooPlayer قايتا قوزغىتىلىشى كېرەك. ئەپنى ھازىر تاقاپ، ئاندىن قايتا ئېچىڭ.';
 
   @override
   String get impellerCloseNow => 'ئەپنى ھازىر تاقاش';
@@ -16446,15 +15429,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get imdbMostPopularMovies => 'IMDb ئەڭ ئالقىشلانغان كىنولار';
 
   @override
-  String get imdbMostPopularTvShows =>
-      'IMDb ئەڭ ئالقىشلانغان تېلېۋىزىيە تىياتىرلىرى';
+  String get imdbMostPopularTvShows => 'IMDb ئەڭ ئالقىشلانغان تېلېۋىزىيە تىياتىرلىرى';
 
   @override
   String get imdbLowestRatedMovies => 'IMDb ئەڭ تۆۋەن باھالانغان كىنولار';
 
   @override
-  String get imdbTopEnglishMovies =>
-      'IMDb ئەڭ يۇقىرى باھالانغان ئىنگلىزچە كىنولار';
+  String get imdbTopEnglishMovies => 'IMDb ئەڭ يۇقىرى باھالانغان ئىنگلىزچە كىنولار';
 
   @override
   String get addToWatchlist => 'كۆرۈش تىزىملىكىگە قوشۇش';
@@ -16538,8 +15519,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get playbackTimeDisplay => 'ئىلگىرىلەش بالدىقى ۋاقتى';
 
   @override
-  String get settingsPlaybackTimeDisplayDescription =>
-      'قويۇش ئىلگىرىلەش بالدىقى ئەتراپىدا قايسى ۋاقىت بەلگىلىرىنىڭ كۆرۈنىدىغانلىقىنى تاللاڭ.';
+  String get settingsPlaybackTimeDisplayDescription => 'قويۇش ئىلگىرىلەش بالدىقى ئەتراپىدا قايسى ۋاقىت بەلگىلىرىنىڭ كۆرۈنىدىغانلىقىنى تاللاڭ.';
 
   @override
   String get playbackTimeTotal => 'ئومۇمىي ۋاقىت';
@@ -16560,8 +15540,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get playbackTimeMusicSection => 'مۇزىكا قويغۇچ';
 
   @override
-  String get playbackTimeSlotDescription =>
-      'بۇ يەردە نېمە كۆرسىتىلىدىغانلىقىنى تاللاڭ، ياكى يوشۇرۇڭ.';
+  String get playbackTimeSlotDescription => 'بۇ يەردە نېمە كۆرسىتىلىدىغانلىقىنى تاللاڭ، ياكى يوشۇرۇڭ.';
 
   @override
   String get playbackTimeAboveBarLeft => 'بالداق ئۈستى، سول';
@@ -16582,8 +15561,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get playbackTimeBelowBarRight => 'بالداق ئاستى، ئوڭ';
 
   @override
-  String get settingsMusicPlaybackTimeDescription =>
-      'مۇزىكا ئىلگىرىلەش بالدىقىنىڭ ئوڭ تەرىپىدە نېمە كۆرسىتىلىدىغانلىقىنى تاللاڭ.';
+  String get settingsMusicPlaybackTimeDescription => 'مۇزىكا ئىلگىرىلەش بالدىقىنىڭ ئوڭ تەرىپىدە نېمە كۆرسىتىلىدىغانلىقىنى تاللاڭ.';
 
   @override
   String get groupByTitle => 'گۇرۇپپىلاش ئۇسۇلى';
@@ -16764,8 +15742,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get subtitleHdrSeparate => 'ئايرىم HDR ئۇسلۇبى';
 
   @override
-  String get subtitleHdrSeparateSubtitle =>
-      'HDR دا ئاق رەڭ SDR دىكىگە قارىغاندا كۆپ يورۇق بولىدۇ، شۇڭا بۇ يەردە سۇسراق ئۇسلۇب تاللىسىڭىز كۆزنى چاقمايدۇ';
+  String get subtitleHdrSeparateSubtitle => 'HDR دا ئاق رەڭ SDR دىكىگە قارىغاندا كۆپ يورۇق بولىدۇ، شۇڭا بۇ يەردە سۇسراق ئۇسلۇب تاللىسىڭىز كۆزنى چاقمايدۇ';
 
   @override
   String get subtitleBold => 'توم خەت';
@@ -16777,8 +15754,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get subtitleFont => 'خەت نۇسخىسى';
 
   @override
-  String get subtitleFontDescription =>
-      'خەت نۇسخىلىرى تۇنجى قېتىم تاللانغاندا Google Fonts دىن چۈشۈرۈلىدۇ';
+  String get subtitleFontDescription => 'خەت نۇسخىلىرى تۇنجى قېتىم تاللانغاندا Google Fonts دىن چۈشۈرۈلىدۇ';
 
   @override
   String subtitleFontDownloadFailed(String font) {
@@ -16801,109 +15777,91 @@ class AppLocalizationsUg extends AppLocalizations {
   String get scrollSensitivity => 'سىيرىش سېزگۈرلۈكى';
 
   @override
-  String get scrollSensitivitySubtitle =>
-      'چاشقىنەك چاقىنى بىر قەدەم دومىلاتقاندا سىيرىلىدىغان ئارىلىق';
+  String get scrollSensitivitySubtitle => 'چاشقىنەك چاقىنى بىر قەدەم دومىلاتقاندا سىيرىلىدىغان ئارىلىق';
 
   @override
-  String get mediaDetailsAndSpoilers =>
-      'مېدىيا تەپسىلاتلىرى ۋە ۋەقەلىك ئاشكارىلاش';
+  String get mediaDetailsAndSpoilers => 'مېدىيا تەپسىلاتلىرى ۋە ۋەقەلىك ئاشكارىلاش';
 
   @override
-  String get openTrailersExternally =>
-      'تەشۋىقات فىلىملىرىنى سىرتقى ئەپتە ئېچىش';
+  String get openTrailersExternally => 'تەشۋىقات فىلىملىرىنى سىرتقى ئەپتە ئېچىش';
 
   @override
-  String get openTrailersExternallySubtitle =>
-      'تەشۋىقات فىلىملىرى ئىچكى قويغۇچ ئورنىغا YouTube ئەپى ياكى توركۆرگۈدە ئېچىلىدۇ';
+  String get openTrailersExternallySubtitle => 'تەشۋىقات فىلىملىرى ئىچكى قويغۇچ ئورنىغا YouTube ئەپى ياكى توركۆرگۈدە ئېچىلىدۇ';
 
   @override
   String get hideDetailsMediaDescription => 'مېدىيا چۈشەندۈرۈشىنى يوشۇرۇش';
 
   @override
-  String get hideDetailsMediaDescriptionSubtitle =>
-      'كىنو ياكى قىسىمنىڭ چۈشەندۈرۈش تېكىستىنى يوشۇرۇش.';
+  String get hideDetailsMediaDescriptionSubtitle => 'كىنو ياكى قىسىمنىڭ چۈشەندۈرۈش تېكىستىنى يوشۇرۇش.';
 
   @override
-  String get toggleMediaDescriptionVisibility =>
-      'مېدىيا چۈشەندۈرۈشىنى كۆرسىتىش/يوشۇرۇش';
+  String get toggleMediaDescriptionVisibility => 'مېدىيا چۈشەندۈرۈشىنى كۆرسىتىش/يوشۇرۇش';
 
   @override
-  String get toggleMediaDescriptionVisibilityDescription =>
-      'ھەرخىل تەپسىلات بەتلىرىدىن مېدىيا چۈشەندۈرۈشلىرىنى يوشۇرىدۇ.';
+  String get toggleMediaDescriptionVisibilityDescription => 'ھەرخىل تەپسىلات بەتلىرىدىن مېدىيا چۈشەندۈرۈشلىرىنى يوشۇرىدۇ.';
 
   @override
-  String get mediaDescriptionVisibilityTitle =>
-      'مېدىيا چۈشەندۈرۈشىنىڭ كۆرۈنۈشى';
+  String get mediaDescriptionVisibilityTitle => 'مېدىيا چۈشەندۈرۈشىنىڭ كۆرۈنۈشى';
 
   @override
   String get hideMediaDescriptionMovie => 'كىنو بەتلىرى';
 
   @override
-  String get hideMediaDescriptionMovieSubtitle =>
-      'كىنو تەپسىلات بەتلىرىدىكى چۈشەندۈرۈشلەرنى يوشۇرۇش';
+  String get hideMediaDescriptionMovieSubtitle => 'كىنو تەپسىلات بەتلىرىدىكى چۈشەندۈرۈشلەرنى يوشۇرۇش';
 
   @override
   String get hideMediaDescriptionShow => 'يۈرۈشلۈك بەتلىرى';
 
   @override
-  String get hideMediaDescriptionShowSubtitle =>
-      'يۈرۈشلۈك تەپسىلات بەتلىرىدىكى چۈشەندۈرۈشلەرنى يوشۇرۇش';
+  String get hideMediaDescriptionShowSubtitle => 'يۈرۈشلۈك تەپسىلات بەتلىرىدىكى چۈشەندۈرۈشلەرنى يوشۇرۇش';
 
   @override
   String get hideMediaDescriptionSeason => 'پەسىل بەتلىرى';
 
   @override
-  String get hideMediaDescriptionSeasonSubtitle =>
-      'پەسىل تەپسىلات بەتلىرىدىكى چۈشەندۈرۈشلەرنى يوشۇرۇش';
+  String get hideMediaDescriptionSeasonSubtitle => 'پەسىل تەپسىلات بەتلىرىدىكى چۈشەندۈرۈشلەرنى يوشۇرۇش';
 
   @override
   String get hideMediaDescriptionEpisode => 'قىسىم بەتلىرى';
 
   @override
-  String get hideMediaDescriptionEpisodeSubtitle =>
-      'قىسىم تەپسىلات بەتلىرى، پەسىل قىسىم تىزىملىكلىرى ۋە قويغۇچ تارتمىسىدىكى چۈشەندۈرۈشلەرنى يوشۇرۇش';
+  String get hideMediaDescriptionEpisodeSubtitle => 'قىسىم تەپسىلات بەتلىرى، پەسىل قىسىم تىزىملىكلىرى ۋە قويغۇچ تارتمىسىدىكى چۈشەندۈرۈشلەرنى يوشۇرۇش';
 
   @override
   String get hideMediaDescriptionBoxSet => 'توپلام بەتلىرى';
 
   @override
-  String get hideMediaDescriptionBoxSetSubtitle =>
-      'توپلام ۋە يىغما توپلام بەتلىرىدىكى چۈشەندۈرۈشلەرنى يوشۇرۇش';
+  String get hideMediaDescriptionBoxSetSubtitle => 'توپلام ۋە يىغما توپلام بەتلىرىدىكى چۈشەندۈرۈشلەرنى يوشۇرۇش';
 
   @override
   String get detailUseSeriesThumbnails => 'يۈرۈشلۈك كىچىك سۈرەتلىرىنى ئىشلىتىش';
 
   @override
-  String get detailUseSeriesThumbnailsSubtitle =>
-      'كلاسسىك تەپسىلاتلار بېتىدىكى بارلىق كىچىك سۈرەتلەرنى يۈرۈشلۈكنىڭ كىچىك سۈرىتىگە ئالماشتۇرۇش';
+  String get detailUseSeriesThumbnailsSubtitle => 'كلاسسىك تەپسىلاتلار بېتىدىكى بارلىق كىچىك سۈرەتلەرنى يۈرۈشلۈكنىڭ كىچىك سۈرىتىگە ئالماشتۇرۇش';
 
   @override
   String get minimalistEpisodeDetails => 'ئىخچام قىسىم تەپسىلاتلىرى';
 
   @override
-  String get minimalistEpisodeDetailsSubtitle =>
-      'ئىخچام ئۇسلۇبىدىكى قىسىم كارتىلىرىدا ھەربىر قىسىمنىڭ چۈشەندۈرۈشى، ئۇزۇنلۇقى ۋە كۆرۈش ئىلگىرىلىشىنى كۆرسىتىدۇ.';
+  String get minimalistEpisodeDetailsSubtitle => 'ئىخچام ئۇسلۇبىدىكى قىسىم كارتىلىرىدا ھەربىر قىسىمنىڭ چۈشەندۈرۈشى، ئۇزۇنلۇقى ۋە كۆرۈش ئىلگىرىلىشىنى كۆرسىتىدۇ.';
 
   @override
   String get hideHomeMediaDescription => 'مېدىيا چۈشەندۈرۈشىنى يوشۇرۇش';
 
   @override
-  String get hideHomeMediaDescriptionSubtitle =>
-      'كىنو ياكى قىسىمنىڭ چۈشەندۈرۈش تېكىستىنى يوشۇرۇش.';
+  String get hideHomeMediaDescriptionSubtitle => 'كىنو ياكى قىسىمنىڭ چۈشەندۈرۈش تېكىستىنى يوشۇرۇش.';
 
   @override
   String get hideHomeWatchProgress => 'كۆرۈش جەريانىنى يوشۇرۇش';
 
   @override
-  String get hideHomeWatchProgressSubtitle =>
-      'كۆرۈشنى باشلىغان پوستېرلاردىكى جەريان بالدىقىنى يوشۇرۇش.';
+  String get hideHomeWatchProgressSubtitle => 'كۆرۈشنى باشلىغان پوستېرلاردىكى جەريان بالدىقىنى يوشۇرۇش.';
 
   @override
   String get hideHomeUnwatchedCount => 'كۆرۈلمىگەن قىسىم سانىنى يوشۇرۇش';
 
   @override
-  String get hideHomeUnwatchedCountSubtitle =>
-      'قانچە كۆرۈلمىگەن قىسىم بارلىقىنى كۆرسىتىدىغان بەلگىنى يوشۇرۇش.';
+  String get hideHomeUnwatchedCountSubtitle => 'قانچە كۆرۈلمىگەن قىسىم بارلىقىنى كۆرسىتىدىغان بەلگىنى يوشۇرۇش.';
 
   @override
   String get continueWatchingAndNextUpHeader => 'داۋاملىق كۆرۈش ۋە كېيىنكىسى';
@@ -16915,19 +15873,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get setupNavbarQuestion => 'يولباشلاش بالدىقى قەيەردە تۇرسۇن؟';
 
   @override
-  String get setupMediaBarQuestion =>
-      'باش بېتىڭىزنىڭ ئۈستى قىسمى قانداق كۆرۈنۈشى كېرەك؟';
+  String get setupMediaBarQuestion => 'باش بېتىڭىزنىڭ ئۈستى قىسمى قانداق كۆرۈنۈشى كېرەك؟';
 
   @override
   String get setupHomeRowsQuestion => 'قاتارلىرىڭىز قانداق كۆرۈنۈشى كېرەك؟';
 
   @override
-  String get setupDetailQuestion =>
-      'كىنو ياكى يۈرۈشلۈكنى ئاچقاندا قانداق كۆرۈنۈشى كېرەك؟';
+  String get setupDetailQuestion => 'كىنو ياكى يۈرۈشلۈكنى ئاچقاندا قانداق كۆرۈنۈشى كېرەك؟';
 
   @override
-  String get setupTourQuestion =>
-      'ھەممىسى تەييار. يەنە نېمىلەر بارلىقىنى كۆرۈڭ.';
+  String get setupTourQuestion => 'ھەممىسى تەييار. يەنە نېمىلەر بارلىقىنى كۆرۈڭ.';
 
   @override
   String get setupPlaybackLanguages => 'قويۇش تىللىرى';
@@ -16942,78 +15897,67 @@ class AppLocalizationsUg extends AppLocalizations {
   String get setupStyleModern => 'زامانىۋى';
 
   @override
-  String get setupRowsClassicHint =>
-      'ئىخچام. ئېكراندا بىرلا ۋاقىتتا تېخىمۇ كۆپ قۇر كۆرۈنىدۇ.';
+  String get setupRowsClassicHint => 'ئىخچام. ئېكراندا بىرلا ۋاقىتتا تېخىمۇ كۆپ قۇر كۆرۈنىدۇ.';
 
   @override
   String get setupRowsModernHint => 'ئاستىدا ماۋزۇسى بار چوڭراق كارتىلار.';
 
   @override
-  String get setupRowsCarouselHint =>
-      'ئاستىدا چوڭ تەپسىلاتلار تاختىسى بار پوستېرلار.';
+  String get setupRowsCarouselHint => 'ئاستىدا چوڭ تەپسىلاتلار تاختىسى بار پوستېرلار.';
 
   @override
   String get setupDetailClassicHint => 'ھەممىسى مەركەزدە بىر قاتار تىزىلغان.';
 
   @override
-  String get setupDetailModernHint =>
-      'كىنوچە ئۇسلۇبتا، ئارتىسلار ۋە قوشۇمچە مەزمۇنلار بەتكۈچلىرى بار.';
+  String get setupDetailModernHint => 'كىنوچە ئۇسلۇبتا، ئارتىسلار ۋە قوشۇمچە مەزمۇنلار بەتكۈچلىرى بار.';
 
   @override
   String get setupStyleSpotlight => 'فوكۇس';
 
   @override
-  String get setupDetailSpotlightHint =>
-      'باش سۈرەت ئاساس قىلىنىدۇ، ئارتىسلار ۋە قوشۇمچە مەزمۇنلار قاڭقىما كارتا شەكلىدە كۆرسىتىلىدۇ.';
+  String get setupDetailSpotlightHint => 'باش سۈرەت ئاساس قىلىنىدۇ، ئارتىسلار ۋە قوشۇمچە مەزمۇنلار قاڭقىما كارتا شەكلىدە كۆرسىتىلىدۇ.';
 
   @override
   String get setupStyleNouveau => 'Nouveau';
 
   @override
-  String get setupDetailNouveauHint =>
-      'تولۇق ئېكران، بەتكۈچلەرنىڭ ئورنىغا بۆلەكلەر ئۈستى-ئۈستىگە تىزىلىدۇ.';
+  String get setupDetailNouveauHint => 'تولۇق ئېكران، بەتكۈچلەرنىڭ ئورنىغا بۆلەكلەر ئۈستى-ئۈستىگە تىزىلىدۇ.';
 
   @override
   String get setupStyleMinimalist => 'ئىخچام';
 
   @override
-  String get setupDetailMinimalistHint =>
-      'سۈرەت، بىرلا قويۇش كۇنۇپكىسى ۋە قىسىملار.';
+  String get setupDetailMinimalistHint => 'سۈرەت، بىرلا قويۇش كۇنۇپكىسى ۋە قىسىملار.';
 
   @override
   String get setupStyleStage => 'سەھنە';
 
   @override
-  String get setupDetailStageHint =>
-      'پوستېر ئالدىدا، ئاستىدا قويۇش كۇنۇپكىسى، يېنىدا تەپسىلاتلار كۆرۈنىدۇ.';
+  String get setupDetailStageHint => 'پوستېر ئالدىدا، ئاستىدا قويۇش كۇنۇپكىسى، يېنىدا تەپسىلاتلار كۆرۈنىدۇ.';
 
   @override
   String get setupStylePremiere => 'تۇنجى قويۇلۇش';
 
   @override
-  String get setupDetailPremiereHint =>
-      'ئىسمى پۈتۈن ئېكرانلىق ئارقا كۆرۈنۈشنىڭ ئوتتۇرىسىدا، قالغان ھەممىسى تۆۋەندە كۆرۈنىدۇ.';
+  String get setupDetailPremiereHint => 'ئىسمى پۈتۈن ئېكرانلىق ئارقا كۆرۈنۈشنىڭ ئوتتۇرىسىدا، قالغان ھەممىسى تۆۋەندە كۆرۈنىدۇ.';
 
   @override
   String get setupStyleQuickLook => 'تېز كۆرۈش';
 
   @override
-  String get setupDetailQuickLookHint =>
-      'ھازىرقى ئېكران ئۈستىدە ئېچىلىدىغان تارتىلما كۆزنەك بولۇپ، قويۇش كۇنۇپكىسى ۋە ئاساسىي ئۇچۇرلارنى كۆرسىتىدۇ؛ تولۇق بېتىنى بىرلا بېسىپ ئاچالايسىز.';
+  String get setupDetailQuickLookHint => 'ھازىرقى ئېكران ئۈستىدە ئېچىلىدىغان تارتىلما كۆزنەك بولۇپ، قويۇش كۇنۇپكىسى ۋە ئاساسىي ئۇچۇرلارنى كۆرسىتىدۇ؛ تولۇق بېتىنى بىرلا بېسىپ ئاچالايسىز.';
 
   @override
   String get setupStyleFrost => 'قىرو';
 
   @override
-  String get setupDetailFrostHint =>
-      'ئىسمى تۇتۇقلاشتۇرۇلغان رەسىمى ئۈستىدىكى ئەينەك كۆزنەكتە، بەتكۈچلەر كۇنۇپكىلارنىڭ ئاستىدا كۆرۈنىدۇ.';
+  String get setupDetailFrostHint => 'ئىسمى تۇتۇقلاشتۇرۇلغان رەسىمى ئۈستىدىكى ئەينەك كۆزنەكتە، بەتكۈچلەر كۇنۇپكىلارنىڭ ئاستىدا كۆرۈنىدۇ.';
 
   @override
   String get setupStyleMarquee => 'كىنو تاختىسى';
 
   @override
-  String get setupDetailMarqueeHint =>
-      'ماۋزۇ ئۈستىدە چىراغلىق بەتكۈچلەر، قويۇش ئۈچۈن بېلەت كۇنۇپكىسى ۋە بەتنىڭ ھەر بىر قىسمى ئايرىم بەتكۈچتە.';
+  String get setupDetailMarqueeHint => 'ماۋزۇ ئۈستىدە چىراغلىق بەتكۈچلەر، قويۇش ئۈچۈن بېلەت كۇنۇپكىسى ۋە بەتنىڭ ھەر بىر قىسمى ئايرىم بەتكۈچتە.';
 
   @override
   String get marqueeNowShowing => 'ھازىر قويۇلۇۋاتىدۇ';
@@ -17123,30 +16067,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get setupNavbarStyleQuestion => 'ئاستى بالداق قانداق كۆرۈنسۇن؟';
 
   @override
-  String get setupTopNavbarStyleQuestion =>
-      'ئۈستى بالداق قانداق كۆرۈنۈشى كېرەك؟';
+  String get setupTopNavbarStyleQuestion => 'ئۈستى بالداق قانداق كۆرۈنۈشى كېرەك؟';
 
   @override
   String get setupSidebarStyleQuestion => 'يان بالداق قانداق كۆرۈنۈشى كېرەك؟';
 
   @override
-  String get setupNavbarStyleDockHint =>
-      'ھەر بىر بەتكۈچنىڭ ئاستىدا نامى بار لەيلىمە كاپسۇل.';
+  String get setupNavbarStyleDockHint => 'ھەر بىر بەتكۈچنىڭ ئاستىدا نامى بار لەيلىمە كاپسۇل.';
 
   @override
-  String get setupNavbarStyleSplitHint =>
-      'ئىزدەشنىڭ ئۆز كۇنۇپكىسى بولىدۇ، سىيرىغاندا بالداق كىچىكلەيدۇ.';
+  String get setupNavbarStyleSplitHint => 'ئىزدەشنىڭ ئۆز كۇنۇپكىسى بولىدۇ، سىيرىغاندا بالداق كىچىكلەيدۇ.';
 
   @override
-  String get setupNavbarStyleStripHint =>
-      'ئاستىنقى گىرۋەك بويىچە سوزۇلغان تولۇق كەڭلىكتىكى بالداق.';
+  String get setupNavbarStyleStripHint => 'ئاستىنقى گىرۋەك بويىچە سوزۇلغان تولۇق كەڭلىكتىكى بالداق.';
 
   @override
   String get setupPickALook => 'كۆرۈنۈش تاللاڭ';
 
   @override
-  String get setupTourMoreHeader =>
-      'تەڭشەكلەردە تېخىمۇ كۆپ ئىقتىدارلار كۈتۈۋاتىدۇ';
+  String get setupTourMoreHeader => 'تەڭشەكلەردە تېخىمۇ كۆپ ئىقتىدارلار كۈتۈۋاتىدۇ';
 
   @override
   String get setupTourBulletRequests => 'Seerr تەلەپلىرى';
@@ -17172,57 +16111,46 @@ class AppLocalizationsUg extends AppLocalizations {
   String get setupMoonbaseTitle => 'مۇلازىمېتىرىڭىزغا Moonbase نى قوشۇش';
 
   @override
-  String get setupMoonbaseHint =>
-      'BooPlayer نىڭ تېخىمۇ كۆپ ئىقتىدارلىرىنى ئاچىدىغان ھەقسىز مۇلازىمېتىر قىستۇرمىسى';
+  String get setupMoonbaseHint => 'BooPlayer نىڭ تېخىمۇ كۆپ ئىقتىدارلىرىنى ئاچىدىغان ھەقسىز مۇلازىمېتىر قىستۇرمىسى';
 
   @override
-  String get setupMoonbaseIntro =>
-      'Moonbase ھەقسىز بولۇپ، مۇلازىمېتىرىڭىزدا ئىشلەيدۇ. ئۇنىڭ بىلەن BooPlayer تۆۋەندىكى ئىقتىدارلارغا ئېرىشىدۇ:';
+  String get setupMoonbaseIntro => 'Moonbase ھەقسىز بولۇپ، مۇلازىمېتىرىڭىزدا ئىشلەيدۇ. ئۇنىڭ بىلەن BooPlayer تۆۋەندىكى ئىقتىدارلارغا ئېرىشىدۇ:';
 
   @override
-  String get setupMoonbaseAskAdmin =>
-      'ئۇنى پەقەت مۇلازىمېتىر باشقۇرغۇچىسىلا قاچىلىيالايدۇ. ئۇلارغا بۇ ئۇلانمىنى ئەۋەتىڭ.';
+  String get setupMoonbaseAskAdmin => 'ئۇنى پەقەت مۇلازىمېتىر باشقۇرغۇچىسىلا قاچىلىيالايدۇ. ئۇلارغا بۇ ئۇلانمىنى ئەۋەتىڭ.';
 
   @override
-  String get setupMoonbaseManualSteps =>
-      'مۇلازىمېتىرىڭىزغا قاچىلاش ئۈچۈن بىرقانچە قەدەم كېتىدۇ. بارلىق قەدەملەر مۇشۇ ئۇلانمىدا.';
+  String get setupMoonbaseManualSteps => 'مۇلازىمېتىرىڭىزغا قاچىلاش ئۈچۈن بىرقانچە قەدەم كېتىدۇ. بارلىق قەدەملەر مۇشۇ ئۇلانمىدا.';
 
   @override
   String get setupMoonbaseInstalling => 'Moonbase قاچىلىنىۋاتىدۇ...';
 
   @override
-  String get setupMoonbaseInstalled =>
-      'Moonbase قاچىلاندى. ئۇ مۇلازىمېتىر قايتا قوزغالغاندا ئىشقا كىرىشىدۇ، بۇ ھازىر قويۇلۇۋاتقان ھەرقانداق مەزمۇننى توختىتىدۇ.';
+  String get setupMoonbaseInstalled => 'Moonbase قاچىلاندى. ئۇ مۇلازىمېتىر قايتا قوزغالغاندا ئىشقا كىرىشىدۇ، بۇ ھازىر قويۇلۇۋاتقان ھەرقانداق مەزمۇننى توختىتىدۇ.';
 
   @override
-  String get setupMoonbaseRestarting =>
-      'مۇلازىمېتىر قايتا قوزغىلىۋاتىدۇ. قايتا ئېچىلغاندا Moonbase قوزغىلىدۇ.';
+  String get setupMoonbaseRestarting => 'مۇلازىمېتىر قايتا قوزغىلىۋاتىدۇ. قايتا ئېچىلغاندا Moonbase قوزغىلىدۇ.';
 
   @override
-  String get moonbaseFeatureSync =>
-      'تەڭشەكلەر ئۈسكۈنىلىرىڭىز ئارا ماسقەدەملىنىدۇ';
+  String get moonbaseFeatureSync => 'تەڭشەكلەر ئۈسكۈنىلىرىڭىز ئارا ماسقەدەملىنىدۇ';
 
   @override
   String get moonbaseFeatureRatings => 'قوشۇمچە باھالار ۋە TMDB ئوبزورلىرى';
 
   @override
-  String get moonbaseFeatureRows =>
-      'ياقتۇرغان تىزىملىكلىرىڭىزدىن قۇرۇلغان خاس قۇرلار';
+  String get moonbaseFeatureRows => 'ياقتۇرغان تىزىملىكلىرىڭىزدىن قۇرۇلغان خاس قۇرلار';
 
   @override
-  String get moonbaseFeatureGames =>
-      'ساقلانمىلىرى ماسقەدەملەنگەن رېترو ئويۇنلار';
+  String get moonbaseFeatureGames => 'ساقلانمىلىرى ماسقەدەملەنگەن رېترو ئويۇنلار';
 
   @override
   String get moonbaseFeatureCalendar => 'يېقىندا چىقىدىغان مەزمۇنلار كالېندارى';
 
   @override
-  String get moonbaseFeatureCollections =>
-      'ھەر بىر توپلام ئۈچۈن ئۆزىڭىزنىڭ تەرتىپى';
+  String get moonbaseFeatureCollections => 'ھەر بىر توپلام ئۈچۈن ئۆزىڭىزنىڭ تەرتىپى';
 
   @override
-  String get moonbaseFeatureMessages =>
-      'مۇلازىمېتىر باشقۇرغۇچىڭىزدىن كەلگەن ئۇچۇرلار';
+  String get moonbaseFeatureMessages => 'مۇلازىمېتىر باشقۇرغۇچىڭىزدىن كەلگەن ئۇچۇرلار';
 
   @override
   String setupMoonbaseInstallFailed(String error) {
@@ -17230,8 +16158,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get setupTvHint =>
-      'ئۈستى-ئاستى: ئالدىن كۆرۈش · OK: تاللاش · ئىككى قېتىم قايتىش: ئاتلاش';
+  String get setupTvHint => 'ئۈستى-ئاستى: ئالدىن كۆرۈش · OK: تاللاش · ئىككى قېتىم قايتىش: ئاتلاش';
 
   @override
   String get setupNavbarTopHint => 'بەتكۈچلەر ئېكراننىڭ ئۈستىدە جايلىشىدۇ.';
@@ -17240,36 +16167,28 @@ class AppLocalizationsUg extends AppLocalizations {
   String get setupNavbarLeftHint => 'سول تەرەپتىكى ئىنچىكە سىنبەلگە بالدىقى.';
 
   @override
-  String get setupNavbarBottomHint =>
-      'ئاستىنقى گىرۋەكتىكى بەتكۈچلەر، باش بارمىقىڭىزغا قولاي جايدا.';
+  String get setupNavbarBottomHint => 'ئاستىنقى گىرۋەكتىكى بەتكۈچلەر، باش بارمىقىڭىزغا قولاي جايدا.';
 
   @override
-  String get setupMediaBarMoonfinHint =>
-      'ماۋزۇ، تەپسىلاتلار ۋە قىسقىچە تونۇشتۇرۇش ئۈستىگە قويۇلغان چوڭ سۈرەت.';
+  String get setupMediaBarMoonfinHint => 'ماۋزۇ، تەپسىلاتلار ۋە قىسقىچە تونۇشتۇرۇش ئۈستىگە قويۇلغان چوڭ سۈرەت.';
 
   @override
-  String get setupMediaBarMakdHint =>
-      'چوڭ ماۋزۇ لوگوسى ئاساس قىلىنغان چوڭ سۈرەت.';
+  String get setupMediaBarMakdHint => 'چوڭ ماۋزۇ لوگوسى ئاساس قىلىنغان چوڭ سۈرەت.';
 
   @override
-  String get setupMediaBarBookshelfHint =>
-      'ئەسەرلەر كىتاب قىرىدەك تىزىلىپ، تاللانغىنى ئالدىغا قارىتىپ كۆرسىتىلىدۇ.';
+  String get setupMediaBarBookshelfHint => 'ئەسەرلەر كىتاب قىرىدەك تىزىلىپ، تاللانغىنى ئالدىغا قارىتىپ كۆرسىتىلىدۇ.';
 
   @override
-  String get setupMediaBarGalleryHint =>
-      'تاللانغان ئەسەر كېڭەيتىلىپ، كېيىنكى بىر قانچىسى يېنىدا تىزىلىپ كۆرۈنىدۇ.';
+  String get setupMediaBarGalleryHint => 'تاللانغان ئەسەر كېڭەيتىلىپ، كېيىنكى بىر قانچىسى يېنىدا تىزىلىپ كۆرۈنىدۇ.';
 
   @override
-  String get setupMediaBarBannerHint =>
-      'قۇرلىرىڭىز ئۈستىدىكى قىسقىراق بەننەر بولۇپ، ئېكرانغا تېخىمۇ كۆپ قۇر سىغىدۇ.';
+  String get setupMediaBarBannerHint => 'قۇرلىرىڭىز ئۈستىدىكى قىسقىراق بەننەر بولۇپ، ئېكرانغا تېخىمۇ كۆپ قۇر سىغىدۇ.';
 
   @override
-  String get setupMediaBarAyaHint =>
-      'رامكىلىق تاختىدا سۈرەت ئاساسىي ئورۇندا، دەل ئاستىدا قۇرلىرىڭىز كۆرۈنىدۇ.';
+  String get setupMediaBarAyaHint => 'رامكىلىق تاختىدا سۈرەت ئاساسىي ئورۇندا، دەل ئاستىدا قۇرلىرىڭىز كۆرۈنىدۇ.';
 
   @override
-  String get setupMediaBarOffHint =>
-      'تەۋسىيە رايونى يوق. باش بەت بىۋاسىتە قۇرلىرىڭىزدىن ئېچىلىدۇ.';
+  String get setupMediaBarOffHint => 'تەۋسىيە رايونى يوق. باش بەت بىۋاسىتە قۇرلىرىڭىزدىن ئېچىلىدۇ.';
 
   @override
   String get runSetupAgain => 'تەڭشەشنى قايتا باشلاش';
@@ -17287,22 +16206,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get serverMessagesShowButton => 'ئۇچۇرلار كۇنۇپكىسىنى كۆرسىتىش';
 
   @override
-  String get serverMessagesShowButtonSubtitle =>
-      'مۇلازىمېتىر باشقۇرغۇچىڭىز ئەۋەتكەن ئۇچۇرلار ئۈچۈن تىزىملىككە كۇنۇپكا قوشىدۇ';
+  String get serverMessagesShowButtonSubtitle => 'مۇلازىمېتىر باشقۇرغۇچىڭىز ئەۋەتكەن ئۇچۇرلار ئۈچۈن تىزىملىككە كۇنۇپكا قوشىدۇ';
 
   @override
   String get showBookDiscoverTab => 'كىتاب كۈتۈپخانىسىدا بايقاشنى كۆرسىتىش';
 
   @override
-  String get showBookDiscoverTabDescription =>
-      'كىتاب ۋە ئاۋازلىق كىتاب كۈتۈپخانىلىرىڭىزدا Open Library ۋە LibriVox تىكى ئەسەرلەرنى كۆرۈش';
+  String get showBookDiscoverTabDescription => 'كىتاب ۋە ئاۋازلىق كىتاب كۈتۈپخانىلىرىڭىزدا Open Library ۋە LibriVox تىكى ئەسەرلەرنى كۆرۈش';
 
   @override
   String get bookFoldersAsSeries => 'كىتاب قىسقۇچلىرىنى يۈرۈشلۈك دەپ قاراش';
 
   @override
-  String get bookFoldersAsSeriesDescription =>
-      'ھەر بىر كىتابنىڭ مېتا سانلىق مەلۇماتىغا تايانماي، كىتاب بار قىسقۇچلارنى يۈرۈشلۈك دەپ قاراش';
+  String get bookFoldersAsSeriesDescription => 'ھەر بىر كىتابنىڭ مېتا سانلىق مەلۇماتىغا تايانماي، كىتاب بار قىسقۇچلارنى يۈرۈشلۈك دەپ قاراش';
 
   @override
   String get autoDownloadNewEpisodes => 'يېڭى قىسىملارنى ئاپتوماتىك چۈشۈرۈش';
@@ -17315,8 +16231,7 @@ class AppLocalizationsUg extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          'يېڭى قىسىملارنى چۈشۈرىدۇ، بىر ۋاقىتتا ئەڭ كۆپ بولغاندا كۆرۈلمىگەن $count قىسىم ساقلايدۇ',
+      other: 'يېڭى قىسىملارنى چۈشۈرىدۇ، بىر ۋاقىتتا ئەڭ كۆپ بولغاندا كۆرۈلمىگەن $count قىسىم ساقلايدۇ',
       one: 'يېڭى قىسىملارنى چۈشۈرىدۇ، بىر ۋاقىتتا ئەڭ كۆپ بولغاندا كۆرۈلمىگەن 1 قىسىم ساقلايدۇ',
       zero: 'ھەر بىر يېڭى قىسىمنى چۈشۈرىدۇ',
     );
@@ -17329,16 +16244,13 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadTranscodedForegroundNote =>
-      'كود ئايلاندۇرۇلغان سۈپەتلەر پەقەت BooPlayer ئوچۇق ۋاقىتتىلا چۈشۈرۈلىدۇ. ئەسلى سۈپەت ئارقا سۇپىدىمۇ چۈشۈرۈلىدۇ.';
+  String get autoDownloadTranscodedForegroundNote => 'كود ئايلاندۇرۇلغان سۈپەتلەر پەقەت BooPlayer ئوچۇق ۋاقىتتىلا چۈشۈرۈلىدۇ. ئەسلى سۈپەت ئارقا سۇپىدىمۇ چۈشۈرۈلىدۇ.';
 
   @override
-  String get autoDownloadTranscodedRunningNote =>
-      'كود ئايلاندۇرۇلغان چۈشۈرۈشلەر ئۈزۈلۈپ قالسا داۋاملاشماي باشتىن قايتا باشلىنىدۇ. ئەسلى سۈپەتنى داۋاملاشتۇرغىلى بولىدۇ.';
+  String get autoDownloadTranscodedRunningNote => 'كود ئايلاندۇرۇلغان چۈشۈرۈشلەر ئۈزۈلۈپ قالسا داۋاملاشماي باشتىن قايتا باشلىنىدۇ. ئەسلى سۈپەتنى داۋاملاشتۇرغىلى بولىدۇ.';
 
   @override
-  String get autoDownloadForegroundOnly =>
-      'پەقەت BooPlayer ئوچۇق ۋاقىتتىلا چۈشۈرۈلىدۇ';
+  String get autoDownloadForegroundOnly => 'پەقەت BooPlayer ئوچۇق ۋاقىتتىلا چۈشۈرۈلىدۇ';
 
   @override
   String get autoDownloadQualityTitle => 'ئاپتوماتىك چۈشۈرۈش سۈپىتى';
@@ -17360,8 +16272,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get smartDownloadsEnable => 'كېيىنكى قىسىملارنى چۈشۈرۈش';
 
   @override
-  String get smartDownloadsEnableDescription =>
-      'خالىغان ئۈسكۈنىدە بىر قىسىمنى كۆرۈپ بولغىنىڭىزدا، BooPlayer كېيىنكى قىسىملارنى چۈشۈرىدۇ. ئۇ چۈشۈرگەن قىسىملار كۆرۈلگەندىن كېيىن ئۆچۈرۈلىدۇ.';
+  String get smartDownloadsEnableDescription => 'خالىغان ئۈسكۈنىدە بىر قىسىمنى كۆرۈپ بولغىنىڭىزدا، BooPlayer كېيىنكى قىسىملارنى چۈشۈرىدۇ. ئۇ چۈشۈرگەن قىسىملار كۆرۈلگەندىن كېيىن ئۆچۈرۈلىدۇ.';
 
   @override
   String get smartDownloadsKeepReady => 'چۈشۈرۈپ ساقلىنىدىغان قىسىم سانى';
@@ -17378,8 +16289,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get smartDownloadsKeepReadyLowered =>
-      'ئاللىقاچان چۈشۈرۈلگەن قىسىملار ئۈسكۈنىڭىزدە قالىدۇ. يېڭى سان كېيىنكى چۈشۈرۈشلەرگە قوللىنىلىدۇ.';
+  String get smartDownloadsKeepReadyLowered => 'ئاللىقاچان چۈشۈرۈلگەن قىسىملار ئۈسكۈنىڭىزدە قالىدۇ. يېڭى سان كېيىنكى چۈشۈرۈشلەرگە قوللىنىلىدۇ.';
 
   @override
   String get autoDownloadSection => 'ئاپتوماتىك چۈشۈرۈشلەر';
@@ -17388,8 +16298,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get autoDownloadEnable => 'ئاپتوماتىك چۈشۈرۈشنى قوزغىتىش';
 
   @override
-  String get autoDownloadEnableSubtitle =>
-      'ئەگەشكەن يۈرۈشلۈكلىرىڭىزنىڭ يېڭى قىسىملىرىنى چۈشۈرىدۇ. مەۋجۇت قىسىملارنى يەنىلا قولدا چۈشۈرگىلى بولىدۇ.';
+  String get autoDownloadEnableSubtitle => 'ئەگەشكەن يۈرۈشلۈكلىرىڭىزنىڭ يېڭى قىسىملىرىنى چۈشۈرىدۇ. مەۋجۇت قىسىملارنى يەنىلا قولدا چۈشۈرگىلى بولىدۇ.';
 
   @override
   String get autoDownloadKeepUnwatched => 'كۆرۈلمىگەن قىسىملارنى ساقلاش';
@@ -17401,15 +16310,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get autoDownloadDelete => 'چۈشۈرۈلگەن قىسىملارنى ئۆچۈرۈش';
 
   @override
-  String get autoDownloadDeleteFollowedSubtitle =>
-      'ئەگەشكەن يۈرۈشلۈكلىرىڭىز ئۈچۈن چۈشۈرۈلگەن قىسىملارنى كۆرگەندىن كېيىن قاچان ئۆچۈرۈش';
+  String get autoDownloadDeleteFollowedSubtitle => 'ئەگەشكەن يۈرۈشلۈكلىرىڭىز ئۈچۈن چۈشۈرۈلگەن قىسىملارنى كۆرگەندىن كېيىن قاچان ئۆچۈرۈش';
 
   @override
   String get removeWatchedDownloads => 'كۆرۈلگەن چۈشۈرۈشلەرنى ئۆچۈرۈش';
 
   @override
-  String get removeWatchedDownloadsSubtitle =>
-      'ئۆزىڭىز چۈشۈرگەن قىسىم ۋە كىنولارنى قاچان ئۆچۈرۈش. پەقەت بۇ تەڭشەكنى قوزغاتقاندىن كېيىن كۆرگەنلىرىڭىزلا ئۆچۈرۈلىدۇ';
+  String get removeWatchedDownloadsSubtitle => 'ئۆزىڭىز چۈشۈرگەن قىسىم ۋە كىنولارنى قاچان ئۆچۈرۈش. پەقەت بۇ تەڭشەكنى قوزغاتقاندىن كېيىن كۆرگەنلىرىڭىزلا ئۆچۈرۈلىدۇ';
 
   @override
   String get removeWatchedAsk => 'مەندىن سوراش';
@@ -17429,8 +16336,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get keepDownloaded => 'چۈشۈرۈلگەن ھالەتتە ساقلاش';
 
   @override
-  String get keepDownloadedSubtitle =>
-      'كۆرۈپ بولغاندىن كېيىن ئاپتوماتىك ئۆچۈرمەسلىك';
+  String get keepDownloadedSubtitle => 'كۆرۈپ بولغاندىن كېيىن ئاپتوماتىك ئۆچۈرمەسلىك';
 
   @override
   String get autoDownloadDeleteNever => 'ھەرگىز بولمايدۇ';
@@ -17448,16 +16354,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get autoDownloadBackgroundRefresh => 'ئارقا سۇپىدا تەكشۈرۈش';
 
   @override
-  String get autoDownloadBackgroundRefreshSubtitle =>
-      'BooPlayer يېپىق ۋاقىتتا سىستېمىنىڭ يېڭى قىسىملارنى قەرەللىك تەكشۈرۈشىگە يول قويۇش';
+  String get autoDownloadBackgroundRefreshSubtitle => 'BooPlayer يېپىق ۋاقىتتا سىستېمىنىڭ يېڭى قىسىملارنى قەرەللىك تەكشۈرۈشىگە يول قويۇش';
 
   @override
-  String get autoDownloadBackgroundRefreshDenied =>
-      'BooPlayer ئۈچۈن ئارقا سۇپىدا ئەپ يېڭىلاش ئېتىلگەن. ئۇنى iOS تەڭشەكلىرىدىن قوزغىتىڭ.';
+  String get autoDownloadBackgroundRefreshDenied => 'BooPlayer ئۈچۈن ئارقا سۇپىدا ئەپ يېڭىلاش ئېتىلگەن. ئۇنى iOS تەڭشەكلىرىدىن قوزغىتىڭ.';
 
   @override
-  String get autoDownloadBackgroundRestrictedAndroid =>
-      'Android تەڭشەكلىرىدە BooPlayer نىڭ ئارقا سۇپىدا ئىشلىتىلىشى چەكلەنگەن.';
+  String get autoDownloadBackgroundRestrictedAndroid => 'Android تەڭشەكلىرىدە BooPlayer نىڭ ئارقا سۇپىدا ئىشلىتىلىشى چەكلەنگەن.';
 
   @override
   String get autoDownloadCheckNow => 'ھازىر تەكشۈرۈش';
@@ -17489,8 +16392,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get autoDownloadFollowedSeries => 'ئەگەشكەن يۈرۈشلۈكلەر';
 
   @override
-  String get autoDownloadNoSubscriptions =>
-      'بىر يۈرۈشلۈكنى ئېچىپ، چۈشۈرۈش تىزىملىكىدىن \"يېڭى قىسىملارنى ئاپتوماتىك چۈشۈرۈش\" نى تاللاڭ';
+  String get autoDownloadNoSubscriptions => 'بىر يۈرۈشلۈكنى ئېچىپ، چۈشۈرۈش تىزىملىكىدىن \"يېڭى قىسىملارنى ئاپتوماتىك چۈشۈرۈش\" نى تاللاڭ';
 
   @override
   String get autoDownloadRemove => 'ئەگىشىشنى توختىتىش';
@@ -17515,11 +16417,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String downloadNotificationTransfer(
-    String name,
-    String progress,
-    String timeRemaining,
-  ) {
+  String downloadNotificationTransfer(String name, String progress, String timeRemaining) {
     return '$name — $progress · $timeRemaining';
   }
 
@@ -17581,8 +16479,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get serverMessagesNotificationReceived => 'ئۇچۇر تاپشۇرۇۋېلىندى';
 
   @override
-  String get downloadStorageLimitReached =>
-      'ساقلاش چەكلىمىسىگە يەتتى. بوشلۇق بىكارلاڭ ياكى چەكلىمىنى چوڭايتىڭ.';
+  String get downloadStorageLimitReached => 'ساقلاش چەكلىمىسىگە يەتتى. بوشلۇق بىكارلاڭ ياكى چەكلىمىنى چوڭايتىڭ.';
 
   @override
   String downloadNotEnoughStorage(String needed, String free) {
@@ -17590,8 +16487,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get autoDownloadStorageFullTitle =>
-      'يېڭى قىسىملار ئۈچۈن ساقلاش بوشلۇقى يېتەرلىك ئەمەس';
+  String get autoDownloadStorageFullTitle => 'يېڭى قىسىملار ئۈچۈن ساقلاش بوشلۇقى يېتەرلىك ئەمەس';
 
   @override
   String autoDownloadStorageFullBody(int count, String name, String size) {
@@ -17608,22 +16504,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get pageTransitions => 'بەت ئالمىشىش';
 
   @override
-  String get pageTransitionsSubtitle =>
-      'بەتلەر ئارا ئالماشقاندا سۇسلىشىش ۋاقتىنى تەڭشەيدۇ';
+  String get pageTransitionsSubtitle => 'بەتلەر ئارا ئالماشقاندا سۇسلىشىش ۋاقتىنى تەڭشەيدۇ';
 
   @override
   String get navigationSpeed => 'يۆتكىلىش سۈرئىتى';
 
   @override
-  String get navigationSpeedSubtitle =>
-      'فوكۇس بەلگىسىنىڭ تۈرلەر ۋە قۇرلار ئارىسىدا يۆتكىلىش تېزلىكىنى تەڭشەيدۇ';
+  String get navigationSpeedSubtitle => 'فوكۇس بەلگىسىنىڭ تۈرلەر ۋە قۇرلار ئارىسىدا يۆتكىلىش تېزلىكىنى تەڭشەيدۇ';
 
   @override
   String get modernCardsTransitionSpeed => 'زامانىۋى كارتا ئۆتۈش سۈرئىتى';
 
   @override
-  String get modernCardsTransitionSpeedSubtitle =>
-      'تاللانغان زامانىۋى كارتىلار كېڭەيگەندىكى ئانىماتسىيە سۈرئىتىنى تەڭشەيدۇ';
+  String get modernCardsTransitionSpeedSubtitle => 'تاللانغان زامانىۋى كارتىلار كېڭەيگەندىكى ئانىماتسىيە سۈرئىتىنى تەڭشەيدۇ';
 
   @override
   String get animationSpeedExtraSlow => 'ئىنتايىن ئاستا';
@@ -17656,8 +16549,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siriRemoteSwipeSensitivity => 'سېزىمچان تاختا سىيرىش سېزگۈرلۈكى';
 
   @override
-  String get siriRemoteSwipeSensitivityDescription =>
-      'Siri Remote سېزىمچان تاختىسىنى بىر قېتىم سىيرىغاندا فوكۇس يۆتكىلىدىغان ئارىلىق';
+  String get siriRemoteSwipeSensitivityDescription => 'Siri Remote سېزىمچان تاختىسىنى بىر قېتىم سىيرىغاندا فوكۇس يۆتكىلىدىغان ئارىلىق';
 
   @override
   String get appleTvHomeScreen => 'Apple TV باش ئېكرانى';
@@ -17666,8 +16558,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get topShelf => 'Top Shelf';
 
   @override
-  String get topShelfDescription =>
-      'BooPlayer سىنبەلگىسى تاللانغاندا Apple TV باش ئېكرانىدا ئۇنىڭ ئۈستىدە كۆرسىتىلىدىغان مەزمۇن. بۇ تەڭشەك مۇشۇ ئۈسكۈنىدە ساقلىنىدۇ.';
+  String get topShelfDescription => 'BooPlayer سىنبەلگىسى تاللانغاندا Apple TV باش ئېكرانىدا ئۇنىڭ ئۈستىدە كۆرسىتىلىدىغان مەزمۇن. بۇ تەڭشەك مۇشۇ ئۈسكۈنىدە ساقلىنىدۇ.';
 
   @override
   String get topShelfLatestMedia => 'ئەڭ يېڭى مېدىيا';
@@ -17676,12 +16567,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get topShelfAppBanner => 'BooPlayer بەننەرى';
 
   @override
-  String get keepVideoClearOfDynamicIsland =>
-      'سىننى Dynamic Island نىڭ سىرتىدا كۆرسىتىش';
+  String get keepVideoClearOfDynamicIsland => 'سىننى Dynamic Island نىڭ سىرتىدا كۆرسىتىش';
 
   @override
-  String get keepVideoClearOfDynamicIslandDescription =>
-      'توغرا يۆنىلىشتە كامېرا رامكىسى ئېكراننىڭ بىر گىرۋىكىنى يېپىپ قويىدۇ. بۇ تەڭشەك سۈرەتنى ئۇنىڭدىن يىراق تۇتىدۇ، بۇ پەقەت شۇ يەرگىچە يېتىدىغان كەڭ سىنلارغىلا تەسىر كۆرسىتىدۇ.';
+  String get keepVideoClearOfDynamicIslandDescription => 'توغرا يۆنىلىشتە كامېرا رامكىسى ئېكراننىڭ بىر گىرۋىكىنى يېپىپ قويىدۇ. بۇ تەڭشەك سۈرەتنى ئۇنىڭدىن يىراق تۇتىدۇ، بۇ پەقەت شۇ يەرگىچە يېتىدىغان كەڭ سىنلارغىلا تەسىر كۆرسىتىدۇ.';
 
   @override
   String get bottomNavbarStyle => 'ئاستى بالداق ئۇسلۇبى';
@@ -17699,8 +16588,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get bottomNavbarTabs => 'ئاستى بالداق بەتكۈچلىرى';
 
   @override
-  String get bottomNavbarTabsDescription =>
-      'باش بەت بىلەن سىز بەتكۈچى ئارىسىغا ئەڭ كۆپ بولغاندا 3 بەتكۈچ قادىيالايسىز. قالغانلىرىنىڭ ھەممىسى ئاستى بالداق مەركىزىدە.';
+  String get bottomNavbarTabsDescription => 'باش بەت بىلەن سىز بەتكۈچى ئارىسىغا ئەڭ كۆپ بولغاندا 3 بەتكۈچ قادىيالايسىز. قالغانلىرىنىڭ ھەممىسى ئاستى بالداق مەركىزىدە.';
 
   @override
   String get bottomNavbarTabsAutomatic => 'ئاپتوماتىك';
@@ -17715,19 +16603,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get bottomNavbarTabsReset => 'ئاپتوماتىك ھالەتكە قايتۇرۇش';
 
   @override
-  String get bottomNavbarTabsLimit =>
-      'ئەڭ كۆپ بولغاندا 3 بەتكۈچ قادىيالايسىز. باشقىسىنى قاداش ئۈچۈن بىرىنى چىقىرىۋېتىڭ.';
+  String get bottomNavbarTabsLimit => 'ئەڭ كۆپ بولغاندا 3 بەتكۈچ قادىيالايسىز. باشقىسىنى قاداش ئۈچۈن بىرىنى چىقىرىۋېتىڭ.';
 
   @override
   String get bottomNavbarTabTurnedOff => 'كۇنۇپكىلار بۆلىكىدە ئېتىلگەن';
 
   @override
-  String get bottomNavbarSplitSearchNote =>
-      'ئايرىلغان ئۇسلۇبتا، ئىزدەشنىڭ ھەمىشە ئۆز كۇنۇپكىسى بولىدۇ.';
+  String get bottomNavbarSplitSearchNote => 'ئايرىلغان ئۇسلۇبتا، ئىزدەشنىڭ ھەمىشە ئۆز كۇنۇپكىسى بولىدۇ.';
 
   @override
-  String get bottomNavbarButtonsNote =>
-      'بۇلار ئاستى بالداق مەركىزىدە نېمىلەرنىڭ كۆرسىتىلىدىغانلىقىنى ۋە ئاستى بالداققا قايسى بەتكۈچلەرنى قادىيالايدىغانلىقىڭىزنى بەلگىلەيدۇ. بالداقتا بار بولغان بەتكۈچلەر بۇ يەردە كۆرسىتىلمەيدۇ.';
+  String get bottomNavbarButtonsNote => 'بۇلار ئاستى بالداق مەركىزىدە نېمىلەرنىڭ كۆرسىتىلىدىغانلىقىنى ۋە ئاستى بالداققا قايسى بەتكۈچلەرنى قادىيالايدىغانلىقىڭىزنى بەلگىلەيدۇ. بالداقتا بار بولغان بەتكۈچلەر بۇ يەردە كۆرسىتىلمەيدۇ.';
 
   @override
   String get navYou => 'سىز';
@@ -17736,8 +16621,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get cinemaSkipPrerolls => 'Cinema Mode ئاتلاش كۇنۇپكىسى';
 
   @override
-  String get cinemaSkipPrerollsDescription =>
-      'كىنوخانا ھالىتىدىكى تەشۋىقات فىلىملىرى، ئېلانلار ۋە باشقا ئالدىن قويۇلىدىغان كۆرۈنۈشلەر جەريانىدا «ئاتلاش» كۇنۇپكىسىنى كۆرسىتىش.';
+  String get cinemaSkipPrerollsDescription => 'كىنوخانا ھالىتىدىكى تەشۋىقات فىلىملىرى، ئېلانلار ۋە باشقا ئالدىن قويۇلىدىغان كۆرۈنۈشلەر جەريانىدا «ئاتلاش» كۇنۇپكىسىنى كۆرسىتىش.';
 
   @override
   String get detailsPage => 'تەپسىلاتلار بېتى';
@@ -17752,8 +16636,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsSync => 'تەڭشەك ماسقەدەملەش';
 
   @override
-  String get settingsSyncSubtitle =>
-      'Moonbase قىستۇرمىسىنى ماسقەدەملەش ۋە خاسلاشتۇرۇش پروفىللىرى';
+  String get settingsSyncSubtitle => 'Moonbase قىستۇرمىسىنى ماسقەدەملەش ۋە خاسلاشتۇرۇش پروفىللىرى';
 
   @override
   String get navigationBar => 'يول باشلاش بالدىقى';
@@ -17765,12 +16648,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get arrangeRows => 'قۇرلارنى ئورۇنلاشتۇرۇش';
 
   @override
-  String get arrangeRowsSubtitle =>
-      'قۇرلارنى ئېچىپ-ئېتىش ۋە سول، ئوڭ كۇنۇپكىلار بىلەن يۆتكەش';
+  String get arrangeRowsSubtitle => 'قۇرلارنى ئېچىپ-ئېتىش ۋە سول، ئوڭ كۇنۇپكىلار بىلەن يۆتكەش';
 
   @override
-  String get homeRowsSubtitle =>
-      'قۇرلارنى ئېچىش ياكى ئېتىش ۋە تەرتىپىنى ئۆزگەرتىش';
+  String get homeRowsSubtitle => 'قۇرلارنى ئېچىش ياكى ئېتىش ۋە تەرتىپىنى ئۆزگەرتىش';
 
   @override
   String get rowOptions => 'قۇر تاللانمىلىرى';
@@ -17788,8 +16669,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get qualityAndDecoding => 'سۈپەت ۋە كود يېشىش';
 
   @override
-  String get qualityAndDecodingSubtitle =>
-      'بىت سۈرئىتى، ئېنىقلىق، كود يېشىش، HDR ۋە Dolby Vision';
+  String get qualityAndDecodingSubtitle => 'بىت سۈرئىتى، ئېنىقلىق، كود يېشىش، HDR ۋە Dolby Vision';
 
   @override
   String get skippingAndAutoplay => 'ئاتلاش ۋە ئاپتوماتىك قويۇش';
@@ -17798,54 +16678,43 @@ class AppLocalizationsUg extends AppLocalizations {
   String get advancedPlayback => 'ئىلغار قويۇش';
 
   @override
-  String get advancedPlaybackSubtitle =>
-      'قويغۇچقا يۆنەلتىش، سىرتقى قويغۇچلار ۋە mpv';
+  String get advancedPlaybackSubtitle => 'قويغۇچقا يۆنەلتىش، سىرتقى قويغۇچلار ۋە mpv';
 
   @override
   String get advancedPlaybackOpenInExternalPlayer => 'سىرتقى قويغۇچتا ئېچىش';
 
   @override
-  String get advancedPlaybackTranscodeHigh =>
-      'كود ئايلاندۇرۇلغان ئېقىم: يۇقىرى سۈپەت (1080p)';
+  String get advancedPlaybackTranscodeHigh => 'كود ئايلاندۇرۇلغان ئېقىم: يۇقىرى سۈپەت (1080p)';
 
   @override
-  String get advancedPlaybackTranscodeMedium =>
-      'كود ئايلاندۇرۇلغان ئېقىم: ئوتتۇراھال سۈپەت (720p)';
+  String get advancedPlaybackTranscodeMedium => 'كود ئايلاندۇرۇلغان ئېقىم: ئوتتۇراھال سۈپەت (720p)';
 
   @override
-  String get advancedPlaybackTranscodeLow =>
-      'كود ئايلاندۇرۇلغان ئېقىم: تۆۋەن سۈپەت (480p)';
+  String get advancedPlaybackTranscodeLow => 'كود ئايلاندۇرۇلغان ئېقىم: تۆۋەن سۈپەت (480p)';
 
   @override
-  String get settingsAccountSubtitle =>
-      'كىرىش، PIN كودى، بالىلار ھالىتى، ئاتا-ئانىلار نازارىتى ۋە تەڭشەكلەرنى ماسقەدەملەش';
+  String get settingsAccountSubtitle => 'كىرىش، PIN كودى، بالىلار ھالىتى، ئاتا-ئانىلار نازارىتى ۋە تەڭشەكلەرنى ماسقەدەملەش';
 
   @override
   String get settingsGeneralSubtitle => 'تىل، سائەت، كىرگۈزۈش ۋە ئىقتىدار';
 
   @override
-  String get settingsAppearanceSubtitle =>
-      'يول باشلاش، باش بەت، كۈتۈپخانىلار، تەپسىلات بېتى ۋە تېمىلار';
+  String get settingsAppearanceSubtitle => 'يول باشلاش، باش بەت، كۈتۈپخانىلار، تەپسىلات بېتى ۋە تېمىلار';
 
   @override
-  String get settingsHomeScreenSubtitle =>
-      'قۇرلار، مېدىيا بالدىقى، كۆرۈنۈش ۋە سىرتقى مەنبەلەر';
+  String get settingsHomeScreenSubtitle => 'قۇرلار، مېدىيا بالدىقى، كۆرۈنۈش ۋە سىرتقى مەنبەلەر';
 
   @override
-  String get settingsLibrariesEntrySubtitle =>
-      'كۈتۈپخانا كۆرسىتىلىشى، تەرتىپى ۋە كۈتۈپخانا بەتلىرى';
+  String get settingsLibrariesEntrySubtitle => 'كۈتۈپخانا كۆرسىتىلىشى، تەرتىپى ۋە كۈتۈپخانا بەتلىرى';
 
   @override
-  String get settingsDetailsPageSubtitle =>
-      'جايلاشتۇرۇش، كۇنۇپكىلار، بۆلەكلەر، باھالار ۋە تېما مۇزىكىسى';
+  String get settingsDetailsPageSubtitle => 'جايلاشتۇرۇش، كۇنۇپكىلار، بۆلەكلەر، باھالار ۋە تېما مۇزىكىسى';
 
   @override
-  String get settingsPlaybackSubtitle =>
-      'قويغۇچ، سۈپەت، ئاۋاز، ئاستى خەت، ئاتلاش ۋە بىرلىكتە كۆرۈش';
+  String get settingsPlaybackSubtitle => 'قويغۇچ، سۈپەت، ئاۋاز، ئاستى خەت، ئاتلاش ۋە بىرلىكتە كۆرۈش';
 
   @override
-  String get settingsStorageSubtitle =>
-      'چۈشۈرۈشلەر، ساقلاش ئورنى ۋە رەسىم كەشى';
+  String get settingsStorageSubtitle => 'چۈشۈرۈشلەر، ساقلاش ئورنى ۋە رەسىم كەشى';
 
   @override
   String get settingsServicesSubtitle => 'Seerr ۋە مۇۋەپپەقىيەت بەلگىلىرى';
@@ -17896,15 +16765,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get settingsAudioOutputSection => 'ئاۋاز چىقىرىش';
 
   @override
-  String get settingsPassthroughSettingsSection =>
-      'بىۋاسىتە ئۆتكۈزۈش تەڭشەكلىرى';
+  String get settingsPassthroughSettingsSection => 'بىۋاسىتە ئۆتكۈزۈش تەڭشەكلىرى';
 
   @override
   String get settingsSeerrHomePageRowsSection => 'Seerr باش بەت قۇرلىرى';
 
   @override
-  String get settingsSavedCustomHomeRowsSection =>
-      'ساقلانغان ئىختىيارى باش بەت قۇرلىرى';
+  String get settingsSavedCustomHomeRowsSection => 'ساقلانغان ئىختىيارى باش بەت قۇرلىرى';
 
   @override
   String get settingsRewatchSection => 'قايتا كۆرۈش';
@@ -17913,15 +16780,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get favoritesSwitchViewSection => 'كۆرۈنۈشنى ئالماشتۇرۇش';
 
   @override
-  String get playerSettingsSubtitle =>
-      'كونتروللار، ئالغا-كەينىگە سۈرۈش، قويغۇچ كۇنۇپكىلىرى ۋە تېز سۈرۈپ كۆرۈش';
+  String get playerSettingsSubtitle => 'كونتروللار، ئالغا-كەينىگە سۈرۈش، قويغۇچ كۇنۇپكىلىرى ۋە تېز سۈرۈپ كۆرۈش';
 
   @override
   String get siloPasswordChangeTitle => 'يېڭى پارول بېكىتىڭ';
 
   @override
-  String get siloPasswordChangeMessage =>
-      'بۇ ھېساباتنىڭ ۋاقىتلىق پارولى بار. كىرىشنى تاماملاش ئۈچۈن يېڭى پارول بېكىتىڭ.';
+  String get siloPasswordChangeMessage => 'بۇ ھېساباتنىڭ ۋاقىتلىق پارولى بار. كىرىشنى تاماملاش ئۈچۈن يېڭى پارول بېكىتىڭ.';
 
   @override
   String get siloPasswordChangeNew => 'يېڭى پارول';
@@ -17950,20 +16815,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloPasswordChangeMismatch => 'پاروللار ماس كەلمىدى';
 
   @override
-  String get siloPasswordChangeSameAsTemporary =>
-      'ۋاقىتلىق پارولدىن پەرقلىق پارول تاللاڭ';
+  String get siloPasswordChangeSameAsTemporary => 'ۋاقىتلىق پارولدىن پەرقلىق پارول تاللاڭ';
 
   @override
-  String get siloPasswordChangeFailed =>
-      'پارولنى ئۆزگەرتكىلى بولمىدى. قايتا سىناڭ.';
+  String get siloPasswordChangeFailed => 'پارولنى ئۆزگەرتكىلى بولمىدى. قايتا سىناڭ.';
 
   @override
-  String get siloPasswordChangeUnavailable =>
-      'بۇ ھېساباتنىڭ ۋاقىتلىق پارولى بار، بۇ مۇلازىمېتىر ئۇنى بۇ يەردە ئۆزگەرتىشكە يول قويمايدۇ. ئۇنى Silo نىڭ تور ئەپىدە ئۆزگەرتىپ، قايتا كىرىڭ.';
+  String get siloPasswordChangeUnavailable => 'بۇ ھېساباتنىڭ ۋاقىتلىق پارولى بار، بۇ مۇلازىمېتىر ئۇنى بۇ يەردە ئۆزگەرتىشكە يول قويمايدۇ. ئۇنى Silo نىڭ تور ئەپىدە ئۆزگەرتىپ، قايتا كىرىڭ.';
 
   @override
-  String get siloPasswordChangedSignInAgain =>
-      'پارولىڭىز ئۆزگەرتىلدى. يېڭى پارول بىلەن كىرىڭ.';
+  String get siloPasswordChangedSignInAgain => 'پارولىڭىز ئۆزگەرتىلدى. يېڭى پارول بىلەن كىرىڭ.';
 
   @override
   String get siloServerRowSubtitle => 'مۇلازىمېتىرىڭىزدىن';
@@ -17998,8 +16859,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get playlistNoMatchingTracks =>
-      'ئاكتىپ سۈزگۈچلەرگە ماس كېلىدىغان يول يوق';
+  String get playlistNoMatchingTracks => 'ئاكتىپ سۈزگۈچلەرگە ماس كېلىدىغان يول يوق';
 
   @override
   String get librarySortPlaylistOrder => 'قويۇش تىزىملىكى تەرتىپى';
@@ -18056,8 +16916,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get shuffleBackdrops => 'ئارقا كۆرۈنۈشلەرنى ئارىلاشتۇرۇش';
 
   @override
-  String get shuffleBackdropsDescription =>
-      'ئارقا كۆرۈنۈشلەرنى مۇلازىمېتىر تەرتىپى ياكى ئارىلاش تەرتىپتە كۆرسىتىش';
+  String get shuffleBackdropsDescription => 'ئارقا كۆرۈنۈشلەرنى مۇلازىمېتىر تەرتىپى ياكى ئارىلاش تەرتىپتە كۆرسىتىش';
 
   @override
   String get backdropDuration => 'ئارقا كۆرۈنۈش داۋاملىشىش ۋاقتى';
@@ -18084,8 +16943,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get playbackInfoWhy => 'سەۋەبى';
 
   @override
-  String get playbackInfoServerCompatibilityCheck =>
-      'مۇلازىمېتىر ماسلىشىش تەكشۈرۈشى';
+  String get playbackInfoServerCompatibilityCheck => 'مۇلازىمېتىر ماسلىشىش تەكشۈرۈشى';
 
   @override
   String get playbackInfoBitrateUnavailable => 'بىت سۈرئىتى مەۋجۇت ئەمەس';
@@ -18136,25 +16994,18 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String playbackInfoResolutionConverted(
-    String name,
-    String size,
-    String source,
-  ) {
+  String playbackInfoResolutionConverted(String name, String size, String source) {
     return '$name ($size، $source دىن ئۆزگەرتىلگەن)';
   }
 
   @override
-  String get playbackInfoNoteDirectPlay =>
-      'ئەسلى ھۆججەت ئۆزگەرتىلمەي قويۇلۇۋاتىدۇ.';
+  String get playbackInfoNoteDirectPlay => 'ئەسلى ھۆججەت ئۆزگەرتىلمەي قويۇلۇۋاتىدۇ.';
 
   @override
-  String get playbackInfoNoteDirectStream =>
-      'مۇلازىمېتىر ھۆججەتنى ئايلاندۇرمايلا قايتا بوغچىلاۋاتىدۇ.';
+  String get playbackInfoNoteDirectStream => 'مۇلازىمېتىر ھۆججەتنى ئايلاندۇرمايلا قايتا بوغچىلاۋاتىدۇ.';
 
   @override
-  String get playbackInfoNoteLiveRelay =>
-      'مۇلازىمېتىر قانالنى ئۆزگەرتمەستىن يەتكۈزۈۋاتىدۇ.';
+  String get playbackInfoNoteLiveRelay => 'مۇلازىمېتىر قانالنى ئۆزگەرتمەستىن يەتكۈزۈۋاتىدۇ.';
 
   @override
   String playbackInfoFrameRateFrom(String rate, String source) {
@@ -18210,50 +17061,40 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoNoteTranscodeVideo =>
-      'بۇ ئۈسكۈنىدە قويۇش ئۈچۈن مۇلازىمېتىر سىننى ئايلاندۇرۇۋاتىدۇ.';
+  String get playbackInfoNoteTranscodeVideo => 'بۇ ئۈسكۈنىدە قويۇش ئۈچۈن مۇلازىمېتىر سىننى ئايلاندۇرۇۋاتىدۇ.';
 
   @override
-  String get playbackInfoNoteTranscodeAudio =>
-      'بۇ ئۈسكۈنىدە قويۇش ئۈچۈن مۇلازىمېتىر ئاۋازنى ئايلاندۇرۇۋاتىدۇ.';
+  String get playbackInfoNoteTranscodeAudio => 'بۇ ئۈسكۈنىدە قويۇش ئۈچۈن مۇلازىمېتىر ئاۋازنى ئايلاندۇرۇۋاتىدۇ.';
 
   @override
-  String get playbackInfoNoteTranscodeBoth =>
-      'بۇ ئۈسكۈنىدە قويۇش ئۈچۈن مۇلازىمېتىر سىن ۋە ئاۋازنى ئايلاندۇرۇۋاتىدۇ.';
+  String get playbackInfoNoteTranscodeBoth => 'بۇ ئۈسكۈنىدە قويۇش ئۈچۈن مۇلازىمېتىر سىن ۋە ئاۋازنى ئايلاندۇرۇۋاتىدۇ.';
 
   @override
-  String get playbackInfoNoteTranscodeUnknown =>
-      'بۇ ئۈسكۈنىدە قويۇش ئۈچۈن مۇلازىمېتىر بۇ ھۆججەتنى ئايلاندۇرۇۋاتىدۇ.';
+  String get playbackInfoNoteTranscodeUnknown => 'بۇ ئۈسكۈنىدە قويۇش ئۈچۈن مۇلازىمېتىر بۇ ھۆججەتنى ئايلاندۇرۇۋاتىدۇ.';
 
   @override
-  String get playbackInfoNoteTranscodeVideoBitrate =>
-      'مۇلازىمېتىر ئېقىم چەكلىمىسىدىن ئېشىپ كەتمەسلىك ئۈچۈن سىننى ئايلاندۇرۇۋاتىدۇ.';
+  String get playbackInfoNoteTranscodeVideoBitrate => 'مۇلازىمېتىر ئېقىم چەكلىمىسىدىن ئېشىپ كەتمەسلىك ئۈچۈن سىننى ئايلاندۇرۇۋاتىدۇ.';
 
   @override
-  String get playbackInfoNoteTranscodeAudioBitrate =>
-      'مۇلازىمېتىر ئېقىم چەكلىمىسىدىن ئېشىپ كەتمەسلىك ئۈچۈن ئاۋازنى ئايلاندۇرۇۋاتىدۇ.';
+  String get playbackInfoNoteTranscodeAudioBitrate => 'مۇلازىمېتىر ئېقىم چەكلىمىسىدىن ئېشىپ كەتمەسلىك ئۈچۈن ئاۋازنى ئايلاندۇرۇۋاتىدۇ.';
 
   @override
-  String get playbackInfoNoteTranscodeBothBitrate =>
-      'مۇلازىمېتىر ئېقىم چەكلىمىسىدىن ئېشىپ كەتمەسلىك ئۈچۈن سىن ۋە ئاۋازنى ئايلاندۇرۇۋاتىدۇ.';
+  String get playbackInfoNoteTranscodeBothBitrate => 'مۇلازىمېتىر ئېقىم چەكلىمىسىدىن ئېشىپ كەتمەسلىك ئۈچۈن سىن ۋە ئاۋازنى ئايلاندۇرۇۋاتىدۇ.';
 
   @override
-  String get playbackInfoNoteTranscodeUnknownBitrate =>
-      'مۇلازىمېتىر ئېقىم چەكلىمىسىدىن ئېشىپ كەتمەسلىك ئۈچۈن بۇ ھۆججەتنى ئايلاندۇرۇۋاتىدۇ.';
+  String get playbackInfoNoteTranscodeUnknownBitrate => 'مۇلازىمېتىر ئېقىم چەكلىمىسىدىن ئېشىپ كەتمەسلىك ئۈچۈن بۇ ھۆججەتنى ئايلاندۇرۇۋاتىدۇ.';
 
   @override
   String get playbackInfoNoteOffline => 'چۈشۈرۈلگەن نۇسخا قويۇلۇۋاتىدۇ.';
 
   @override
-  String get playbackInfoWhyForced =>
-      'تەڭشەكلەردە كود ئايلاندۇرۇش مەجبۇرىي قىلىنغان';
+  String get playbackInfoWhyForced => 'تەڭشەكلەردە كود ئايلاندۇرۇش مەجبۇرىي قىلىنغان';
 
   @override
   String get playbackInfoWhyBitrate => 'بىت سۈرئىتى ئېقىم چەكلىمىسىدىن يۇقىرى';
 
   @override
-  String get playbackInfoWhyContainer =>
-      'بۇ ئۈسكۈنە بۇ ھۆججەت تىپىنى قويالمايدۇ';
+  String get playbackInfoWhyContainer => 'بۇ ئۈسكۈنە بۇ ھۆججەت تىپىنى قويالمايدۇ';
 
   @override
   String get playbackInfoWhyVideo => 'بۇ ئۈسكۈنە بۇ سىن فورماتىنى قويالمايدۇ';
@@ -18316,12 +17157,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get playbackInfoWhyInterlaced =>
-      'بۇ ئۈسكۈنە گىرەلەشمە سىننى قويالمايدۇ';
+  String get playbackInfoWhyInterlaced => 'بۇ ئۈسكۈنە گىرەلەشمە سىننى قويالمايدۇ';
 
   @override
-  String get playbackInfoWhyAnamorphic =>
-      'بۇ ئۈسكۈنە ئانامورفىك سىننى قويالمايدۇ';
+  String get playbackInfoWhyAnamorphic => 'بۇ ئۈسكۈنە ئانامورفىك سىننى قويالمايدۇ';
 
   @override
   String playbackInfoWhyHdrName(String range) {
@@ -18357,8 +17196,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get playbackInfoWhyAudioExternal => 'ئاۋاز يولى ئايرىم ھۆججەتتە';
 
   @override
-  String get playbackInfoWhySecondaryAudio =>
-      'بۇ ئۈسكۈنە پەقەت تۇنجى ئاۋاز يولىنىلا قويالايدۇ';
+  String get playbackInfoWhySecondaryAudio => 'بۇ ئۈسكۈنە پەقەت تۇنجى ئاۋاز يولىنىلا قويالايدۇ';
 
   @override
   String playbackInfoWhySubtitleFormat(String format) {
@@ -18384,8 +17222,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get playerTransportPosition => 'قويۇش كۇنۇپكىلىرى';
 
   @override
-  String get playerTransportPositionDescription =>
-      'قويۇش، ئاتلاش ۋە ئالدى-كەينىگە سۈرۈش كۇنۇپكىلىرىنى سىننىڭ ئوتتۇرىسىدا ياكى ئاستى بالداقتا كۆرسىتىش';
+  String get playerTransportPositionDescription => 'قويۇش، ئاتلاش ۋە ئالدى-كەينىگە سۈرۈش كۇنۇپكىلىرىنى سىننىڭ ئوتتۇرىسىدا ياكى ئاستى بالداقتا كۆرسىتىش';
 
   @override
   String get playerTransportOnScreen => 'ئېكراندا';
@@ -18433,20 +17270,17 @@ class AppLocalizationsUg extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       minutes,
       locale: localeName,
-      other:
-          'بۇ پروگرامما $minutes مىنۇت بۇرۇن باشلانغان، شۇڭا خاتىرىلەشتە باش قىسمى چۈشۈپ قالىدۇ.',
+      other: 'بۇ پروگرامما $minutes مىنۇت بۇرۇن باشلانغان، شۇڭا خاتىرىلەشتە باش قىسمى چۈشۈپ قالىدۇ.',
       one: 'بۇ پروگرامما 1 مىنۇت بۇرۇن باشلانغان، شۇڭا خاتىرىلەشتە باش قىسمى چۈشۈپ قالىدۇ.',
     );
     return '$_temp0';
   }
 
   @override
-  String get recordPromptAlsoRecordLater =>
-      'تولۇق خاتىرىلەش ئۈچۈن كېيىنكى قويۇلۇشنىمۇ خاتىرىلەمسىز؟';
+  String get recordPromptAlsoRecordLater => 'تولۇق خاتىرىلەش ئۈچۈن كېيىنكى قويۇلۇشنىمۇ خاتىرىلەمسىز؟';
 
   @override
-  String get recordPromptSearchLater =>
-      'تولۇق خاتىرىلەش ئۈچۈن، كەلگۈسىدىكى كۆرسىتىلىش تېپىلغان ھامان ئۇمۇ ئاپتوماتىك خاتىرىلەنسۇنمۇ؟';
+  String get recordPromptSearchLater => 'تولۇق خاتىرىلەش ئۈچۈن، كەلگۈسىدىكى كۆرسىتىلىش تېپىلغان ھامان ئۇمۇ ئاپتوماتىك خاتىرىلەنسۇنمۇ؟';
 
   @override
   String get recordPromptNow => 'ھازىر';
@@ -18466,12 +17300,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get recordPromptUncertainMatch =>
-      'پەقەت نامى ۋە چۈشەندۈرۈشى بويىچىلا ماسلاشتۇرۇلدى. ئوخشاش پروگرامما ئىكەنلىكىنى تەكشۈرۈڭ.';
+  String get recordPromptUncertainMatch => 'پەقەت نامى ۋە چۈشەندۈرۈشى بويىچىلا ماسلاشتۇرۇلدى. ئوخشاش پروگرامما ئىكەنلىكىنى تەكشۈرۈڭ.';
 
   @override
-  String get recordPromptDescriptionsDiffer =>
-      'چۈشەندۈرۈشلەر ئوخشىمايدۇ، شۇڭا بۇ باشقا بىر پروگرامما بولۇشى مۇمكىن.';
+  String get recordPromptDescriptionsDiffer => 'چۈشەندۈرۈشلەر ئوخشىمايدۇ، شۇڭا بۇ باشقا بىر پروگرامما بولۇشى مۇمكىن.';
 
   @override
   String recordPromptSameEpisode(int season, int episode) {
@@ -18479,8 +17311,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get recordPromptAlreadyScheduled =>
-      'خاتىرىلەشكە ئاللىقاچان بەلگىلەنگەن';
+  String get recordPromptAlreadyScheduled => 'خاتىرىلەشكە ئاللىقاچان بەلگىلەنگەن';
 
   @override
   String get recordPromptTomorrow => 'ئەتە';
@@ -18508,16 +17339,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get laterShowingOnlyRequested => 'كېيىنكى قويۇلۇشى خاتىرىلىنىدۇ.';
 
   @override
-  String get unableToRequestLaterShowingOnly =>
-      'كېلەركى قويۇلۇشنى تەلەپ قىلغىلى بولمىدى، شۇڭا ھېچنېمە خاتىرىلەنمەيدۇ.';
+  String get unableToRequestLaterShowingOnly => 'كېلەركى قويۇلۇشنى تەلەپ قىلغىلى بولمىدى، شۇڭا ھېچنېمە خاتىرىلەنمەيدۇ.';
 
   @override
-  String get laterShowingRequested =>
-      'خاتىرىلەش باشلاندى. كېيىنكى تارقىتىلىشمۇ خاتىرىلىنىدۇ.';
+  String get laterShowingRequested => 'خاتىرىلەش باشلاندى. كېيىنكى تارقىتىلىشمۇ خاتىرىلىنىدۇ.';
 
   @override
-  String get unableToRequestLaterShowing =>
-      'خاتىرىلەش باشلاندى، ئەمما كېيىنكى تارقىتىلىشنى تەلەپ قىلغىلى بولمىدى.';
+  String get unableToRequestLaterShowing => 'خاتىرىلەش باشلاندى، ئەمما كېيىنكى تارقىتىلىشنى تەلەپ قىلغىلى بولمىدى.';
 
   @override
   String get siloCodeSignIn => 'كود بىلەن كىرىش';
@@ -18528,12 +17356,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get siloCodeSignInInstructionNoLink =>
-      'ھېساباتىڭىزغا كىرگەن بىر ئۈسكۈنىدە Silo دا بۇ كودنى كىرگۈزۈڭ:';
+  String get siloCodeSignInInstructionNoLink => 'ھېساباتىڭىزغا كىرگەن بىر ئۈسكۈنىدە Silo دا بۇ كودنى كىرگۈزۈڭ:';
 
   @override
-  String get siloCodeSignInOpened =>
-      'كود تېپىلدى. باشقا ئۈسكۈنىڭىزدە كىرىشنى تەستىقلاڭ.';
+  String get siloCodeSignInOpened => 'كود تېپىلدى. باشقا ئۈسكۈنىڭىزدە كىرىشنى تەستىقلاڭ.';
 
   @override
   String get siloCodeSignInDenied => 'بۇ كىرىش تەلىپى رەت قىلىندى.';
@@ -18545,8 +17371,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloCodeSignInOff => 'بۇ مۇلازىمېتىردا كود بىلەن كىرىش تاقالغان.';
 
   @override
-  String get siloCodeSignInPasswordChangeRequired =>
-      'بۇ ھېساباتنىڭ ۋاقىتلىق پارولى بار. ئۇنى ئالماشتۇرۇش ئۈچۈن بىر قېتىم پارول بىلەن كىرىڭ.';
+  String get siloCodeSignInPasswordChangeRequired => 'بۇ ھېساباتنىڭ ۋاقىتلىق پارولى بار. ئۇنى ئالماشتۇرۇش ئۈچۈن بىر قېتىم پارول بىلەن كىرىڭ.';
 
   @override
   String get siloApproveSignIn => 'كىرىشنى تەستىقلاش';
@@ -18561,8 +17386,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloApproveSignInDone => 'تەستىقلاندى. باشقا ئۈسكۈنە كىرىۋاتىدۇ.';
 
   @override
-  String get siloApproveSignInNoRequest =>
-      'بۇ كود بىلەن ساقلىنىۋاتقان كىرىش تەلىپى يوق. كودنى تەكشۈرۈڭ ياكى باشقا ئۈسكۈنىدە يېڭى كود ئېلىڭ.';
+  String get siloApproveSignInNoRequest => 'بۇ كود بىلەن ساقلىنىۋاتقان كىرىش تەلىپى يوق. كودنى تەكشۈرۈڭ ياكى باشقا ئۈسكۈنىدە يېڭى كود ئېلىڭ.';
 
   @override
   String get siloNativeOfferTitle => 'Silo غا بىۋاسىتە ئۇلامسىز؟';
@@ -18579,16 +17403,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloNativeOfferKeep => 'Jellyfin نى ساقلاش';
 
   @override
-  String get siloAppUpdateRequired =>
-      'بۇ Silo مۇلازىمېتىرى Moonfin نىڭ يېڭىراق نەشرىنى تەلەپ قىلىدۇ. ئىشلىتىش ئۈچۈن Moonfin نى يېڭىلاڭ.';
+  String get siloAppUpdateRequired => 'بۇ Silo مۇلازىمېتىرى Moonfin نىڭ يېڭىراق نەشرىنى تەلەپ قىلىدۇ. ئىشلىتىش ئۈچۈن Moonfin نى يېڭىلاڭ.';
 
   @override
-  String get siloServerUpdateRequired =>
-      'بۇ Silo مۇلازىمېتىرى Moonfin نىڭ بۇ نەشرى ئۈچۈن بەك كونا. ئىشلىتىش ئۈچۈن Silo نى يېڭىلاڭ.';
+  String get siloServerUpdateRequired => 'بۇ Silo مۇلازىمېتىرى Moonfin نىڭ بۇ نەشرى ئۈچۈن بەك كونا. ئىشلىتىش ئۈچۈن Silo نى يېڭىلاڭ.';
 
   @override
-  String get siloTooManyAttempts =>
-      'ئۇرۇنۇش قېتىم سانى بەك كۆپ. كېيىنرەك قايتا سىناڭ.';
+  String get siloTooManyAttempts => 'ئۇرۇنۇش قېتىم سانى بەك كۆپ. كېيىنرەك قايتا سىناڭ.';
 
   @override
   String siloTooManyAttemptsWait(String wait) {
@@ -18596,8 +17417,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get siloServerBusy =>
-      'مۇلازىمېتىر ئالدىراش ياكى تېخى قوزغىلىۋاتىدۇ. كېيىنرەك قايتا سىناڭ.';
+  String get siloServerBusy => 'مۇلازىمېتىر ئالدىراش ياكى تېخى قوزغىلىۋاتىدۇ. كېيىنرەك قايتا سىناڭ.';
 
   @override
   String siloServerBusyWait(String wait) {
@@ -18627,20 +17447,16 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get siloPlaybackUnavailable =>
-      'بۇ Silo مۇلازىمېتىرىدا قويۇشنى ئىشلەتكىلى بولمايدۇ.';
+  String get siloPlaybackUnavailable => 'بۇ Silo مۇلازىمېتىرىدا قويۇشنى ئىشلەتكىلى بولمايدۇ.';
 
   @override
-  String get siloPlaybackUpdateRequired =>
-      'بۇ Silo مۇلازىمېتىرىدا قويۇش ئۈچۈن Moonfin نىڭ يېڭىراق نەشرى كېرەك.';
+  String get siloPlaybackUpdateRequired => 'بۇ Silo مۇلازىمېتىرىدا قويۇش ئۈچۈن Moonfin نىڭ يېڭىراق نەشرى كېرەك.';
 
   @override
-  String get siloPlaybackEndedOnServer =>
-      'قويۇش Silo مۇلازىمېتىرى تەرىپىدىن توختىتىلدى.';
+  String get siloPlaybackEndedOnServer => 'قويۇش Silo مۇلازىمېتىرى تەرىپىدىن توختىتىلدى.';
 
   @override
-  String get siloPlaybackStoppedOnServer =>
-      'قويۇش Silo مۇلازىمېتىرىدا توختىتىلدى.';
+  String get siloPlaybackStoppedOnServer => 'قويۇش Silo مۇلازىمېتىرىدا توختىتىلدى.';
 
   @override
   String siloPinTitle(String name) {
@@ -18660,8 +17476,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloPinWrong => 'بۇ PIN توغرا ئەمەس.';
 
   @override
-  String get siloPinLocked =>
-      'PIN بەك كۆپ قېتىم خاتا كىرگۈزۈلدى. كېيىنرەك قايتا سىناڭ.';
+  String get siloPinLocked => 'PIN بەك كۆپ قېتىم خاتا كىرگۈزۈلدى. كېيىنرەك قايتا سىناڭ.';
 
   @override
   String siloPinLockedWait(String wait) {
@@ -18694,15 +17509,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get rommAccount => 'RomM ھېساباتى';
 
   @override
-  String get rommAccountIntro =>
-      'ئۆزىڭىزنىڭ RomM كۈتۈپخانىسىدىن ئويۇن ئويناش ۋە ساقلىمىلىرىڭىزنى RomM دا ساقلاش ئۈچۈن RomM ھېساباتىڭىزنى باغلاڭ.';
+  String get rommAccountIntro => 'ئۆزىڭىزنىڭ RomM كۈتۈپخانىسىدىن ئويۇن ئويناش ۋە ساقلىمىلىرىڭىزنى RomM دا ساقلاش ئۈچۈن RomM ھېساباتىڭىزنى باغلاڭ.';
 
   @override
   String get rommLinkAccount => 'RomM ھېساباتىنى باغلاش';
 
   @override
-  String get rommLinkInstructions =>
-      'ھېساباتىڭىزنى باغلاش ئۈچۈن RomM غا كىرىپ، بۇ كودنى كىرگۈزۈڭ.';
+  String get rommLinkInstructions => 'ھېساباتىڭىزنى باغلاش ئۈچۈن RomM غا كىرىپ، بۇ كودنى كىرگۈزۈڭ.';
 
   @override
   String rommLinkScanOrVisit(String url) {
@@ -18713,8 +17526,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get rommOpen => 'RomM نى ئېچىش';
 
   @override
-  String get rommWaitingForApproval =>
-      'RomM دا كودنى تەستىقلىشىڭىزنى كۈتۈۋاتىدۇ...';
+  String get rommWaitingForApproval => 'RomM دا كودنى تەستىقلىشىڭىزنى كۈتۈۋاتىدۇ...';
 
   @override
   String rommLinkedAs(String username) {
@@ -18725,22 +17537,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get rommLinked => 'RomM ھېساباتىڭىز باغلاندى.';
 
   @override
-  String get rommUnlinkNote =>
-      'باغلىنىشنى ئۈزسىڭىز، BooPlayer سىزنىڭ RomM ئاچقۇچىڭىزنى ئىشلىتىشنى توختىتىدۇ. ئاچقۇچنى RomM دىكى API توكېنلىرىڭىزدىن ئۆچۈرمىگۈچە، ئۇ RomM دا ساقلىنىپ قالىدۇ.';
+  String get rommUnlinkNote => 'باغلىنىشنى ئۈزسىڭىز، BooPlayer سىزنىڭ RomM ئاچقۇچىڭىزنى ئىشلىتىشنى توختىتىدۇ. ئاچقۇچنى RomM دىكى API توكېنلىرىڭىزدىن ئۆچۈرمىگۈچە، ئۇ RomM دا ساقلىنىپ قالىدۇ.';
 
   @override
   String get rommUnlink => 'ئۇلىنىشنى ئۈزۈش';
 
   @override
-  String get rommLinkExpired =>
-      'كود تەستىقلىنىشتىن بۇرۇن ۋاقتى توشتى. يېڭى كود ئېلىش ئۈچۈن قايتا باغلاڭ.';
+  String get rommLinkExpired => 'كود تەستىقلىنىشتىن بۇرۇن ۋاقتى توشتى. يېڭى كود ئېلىش ئۈچۈن قايتا باغلاڭ.';
 
   @override
   String get rommLinkDenied => 'RomM دا باغلاش تەلىپى رەت قىلىندى.';
 
   @override
-  String get rommUnreachable =>
-      'BooPlayer ھازىر RomM غا ئۇلىنالمىدى. سەل تۇرۇپ قايتا سىناڭ.';
+  String get rommUnreachable => 'BooPlayer ھازىر RomM غا ئۇلىنالمىدى. سەل تۇرۇپ قايتا سىناڭ.';
 
   @override
   String get rommNotAvailable => 'بۇ مۇلازىمېتىردا RomM كۈتۈپخانىسى يوق.';
@@ -18769,12 +17578,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get readOnTmdb => 'TMDB دا ئوقۇش';
 
   @override
-  String get embyOnlyAddServerSubtitle =>
-      'With your Emby Connect account, or by address';
+  String get embyOnlyAddServerSubtitle => 'With your Emby Connect account, or by address';
 
   @override
-  String get embyOnlyAddressChoice =>
-      'An Emby server on your network or online';
+  String get embyOnlyAddressChoice => 'An Emby server on your network or online';
 
   @override
   String get embyOnlyDetectNote => 'Works with Emby servers.';
@@ -18785,28 +17592,22 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get addServerButtonSubtitle =>
-      'ئادرېس، Plex ياكى Emby Connect ھېساباتى ئارقىلىق';
+  String get addServerButtonSubtitle => 'ئادرېس، Plex ياكى Emby Connect ھېساباتى ئارقىلىق';
 
   @override
-  String get addServerChooseHow =>
-      'قانداق ئۇلىنىشنى خالايدىغانلىقىڭىزنى تاللاڭ.';
+  String get addServerChooseHow => 'قانداق ئۇلىنىشنى خالايدىغانلىقىڭىزنى تاللاڭ.';
 
   @override
-  String get addServerAddressChoice =>
-      'يەرلىك تورىڭىزدىكى ياكى توردىكى Jellyfin، Emby ياكى Silo';
+  String get addServerAddressChoice => 'يەرلىك تورىڭىزدىكى ياكى توردىكى Jellyfin، Emby ياكى Silo';
 
   @override
-  String get addServerPlexChoice =>
-      'مۇلازىمېتىرلىرىنى تېپىش ئۈچۈن Plex ھېساباتىڭىزنى ئىشلىتىڭ';
+  String get addServerPlexChoice => 'مۇلازىمېتىرلىرىنى تېپىش ئۈچۈن Plex ھېساباتىڭىزنى ئىشلىتىڭ';
 
   @override
-  String get addServerAddressHelp =>
-      'پورتىنى قوشقان ھالدا، تور كۆرگۈچتە ئاچىدىغان ئوخشاش ئادرېس.';
+  String get addServerAddressHelp => 'پورتىنى قوشقان ھالدا، تور كۆرگۈچتە ئاچىدىغان ئوخشاش ئادرېس.';
 
   @override
-  String get addServerDetectNote =>
-      'Jellyfin، Emby ۋە Silo بىلەن ئىشلەيدۇ. Plex ئادرېسى كىرگۈزۈلسە Plex كىرىش ئېكرانى ئېچىلىدۇ.';
+  String get addServerDetectNote => 'Jellyfin، Emby ۋە Silo بىلەن ئىشلەيدۇ. Plex ئادرېسى كىرگۈزۈلسە Plex كىرىش ئېكرانى ئېچىلىدۇ.';
 
   @override
   String addServerChecking(String address) {
@@ -18814,15 +17615,13 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get addServerUnreachableDetail =>
-      'ئادرېس، پورت ۋە مۇلازىمېتىرنىڭ ئىشلەۋاتقانلىقىنى تەكشۈرۈڭ.';
+  String get addServerUnreachableDetail => 'ئادرېس، پورت ۋە مۇلازىمېتىرنىڭ ئىشلەۋاتقانلىقىنى تەكشۈرۈڭ.';
 
   @override
   String get addServerFound => 'مۇلازىمېتىر تېپىلدى';
 
   @override
-  String get addServerFoundNote =>
-      'كىمنىڭ كىرىدىغانلىقىنى تاللاش ئۈچۈن داۋاملاشتۇرۇڭ.';
+  String get addServerFoundNote => 'كىمنىڭ كىرىدىغانلىقىنى تاللاش ئۈچۈن داۋاملاشتۇرۇڭ.';
 
   @override
   String get addServerUseDifferentAddress => 'باشقا ئادرېس ئىشلىتىش';
@@ -18920,8 +17719,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get musicMixRediscover => 'قايتا بايقاش';
 
   @override
-  String get musicMixRediscoverSubtitle =>
-      'يېقىندىن بۇيان قويمىغان ياقتۇرغانلىرىڭىز';
+  String get musicMixRediscoverSubtitle => 'يېقىندىن بۇيان قويمىغان ياقتۇرغانلىرىڭىز';
 
   @override
   String get musicSortMostAlbums => 'ئالبومى ئەڭ كۆپ';
@@ -18973,8 +17771,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get bookReaderControlsAutoHide => 'كونتروللار ئاپتوماتىك يوشۇرۇنىدۇ';
 
   @override
-  String get bookReaderControlsStayVisible =>
-      'كونتروللار داۋاملىق كۆرۈنۈپ تۇرىدۇ';
+  String get bookReaderControlsStayVisible => 'كونتروللار داۋاملىق كۆرۈنۈپ تۇرىدۇ';
 
   @override
   String get settingsLivePreview => 'بىۋاسىتە ئالدىن كۆرۈنۈش';
@@ -18999,34 +17796,22 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewAudioRowsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return 'باش بەتتە ئالبوملار، سەنئەتكارلار ياكى ئاۋاز قويۇش تىزىملىكلىرىنى كۆرۈش ئۈچۈن، ئالدى بىلەن $setting نى قوزغىتىڭ. ئاندىن «قۇرلار» غا بېرىپ، $disabled ئاستىدىكى $group نى ئېچىڭ ۋە بىرەرسىنى قوزغىتىڭ.';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRows(
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRows(String group, String disabled) {
     return 'توپلاملار قۇرى ئۆچۈرۈلگەن. كۆرسىتىش ئۈچۈن «قۇرلار»غا بېرىپ، $disabled ئاستىدىكى $group نى ئېچىڭ ۋە ياندۇرۇڭ.';
   }
 
   @override
-  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(
-    String setting,
-    String group,
-    String disabled,
-  ) {
+  String settingsPreviewCollectionsOffInHomeRowsSwitchOff(String setting, String group, String disabled) {
     return 'باش بەتتە توپلاملار قۇرىنى كۆرۈش ئۈچۈن، ئاۋۋال $setting نى ياندۇرۇڭ. ئاندىن «قۇرلار»غا بېرىپ، $disabled ئاستىدىكى $group نى ئېچىپ، ئۇنى ياندۇرۇڭ.';
   }
 
   @override
-  String get settingsPreviewRowsOffInKidsMode =>
-      'بالىلار ھالىتى بۇ قۇرلارنى باش بەتتىن يوشۇرىدۇ، شۇڭا بۇ تەڭشەكلەر ئۇنى ئۆزگەرتمەيدۇ.';
+  String get settingsPreviewRowsOffInKidsMode => 'بالىلار ھالىتى بۇ قۇرلارنى باش بەتتىن يوشۇرىدۇ، شۇڭا بۇ تەڭشەكلەر ئۇنى ئۆزگەرتمەيدۇ.';
 
   @override
   String settingsPreviewNeedsRowInRows(String disabled) {
@@ -19039,24 +17824,19 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get settingsPreviewKeptOffByKidsMode =>
-      'بالىلار ھالىتى بۇنى باش بەتتىن يوشۇرىدۇ';
+  String get settingsPreviewKeptOffByKidsMode => 'بالىلار ھالىتى بۇنى باش بەتتىن يوشۇرىدۇ';
 
   @override
-  String get settingsPreviewAudioRowsEmpty =>
-      'كۆرسىتىدىغان مۇزىكا يوق، شۇڭا باش بەت بۇ قۇرلارنى كۆرسەتمەيدۇ.';
+  String get settingsPreviewAudioRowsEmpty => 'كۆرسىتىدىغان مۇزىكا يوق، شۇڭا باش بەت بۇ قۇرلارنى كۆرسەتمەيدۇ.';
 
   @override
-  String get settingsPreviewRowsEmpty =>
-      'بۇ قۇرلاردا كۆرسىتىدىغان نەرسە يوق، شۇڭا باش بەتتە كۆرسىتىلمەيدۇ.';
+  String get settingsPreviewRowsEmpty => 'بۇ قۇرلاردا كۆرسىتىدىغان نەرسە يوق، شۇڭا باش بەتتە كۆرسىتىلمەيدۇ.';
 
   @override
-  String get settingsPreviewCollectionsEmpty =>
-      'كۆرسىتىدىغان توپلام يوق، شۇڭا باش بەت بۇ قۇرنى كۆرسەتمەيدۇ.';
+  String get settingsPreviewCollectionsEmpty => 'كۆرسىتىدىغان توپلام يوق، شۇڭا باش بەت بۇ قۇرنى كۆرسەتمەيدۇ.';
 
   @override
-  String get settingsPreviewShowEpisodesNote =>
-      'بۇ پەقەت «قۇرلار»دىن قوشۇلغان يەككە توپلام قۇرلىرىنىلا ئۆزگەرتىدۇ. توپلاملار قۇرى ئەسلىدىكىدەك كۆرۈنىدۇ.';
+  String get settingsPreviewShowEpisodesNote => 'بۇ پەقەت «قۇرلار»دىن قوشۇلغان يەككە توپلام قۇرلىرىنىلا ئۆزگەرتىدۇ. توپلاملار قۇرى ئەسلىدىكىدەك كۆرۈنىدۇ.';
 
   @override
   String get settingsPreviewSaved => 'ساقلاندى';
@@ -19076,8 +17856,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get showCalendarButton => 'كالېندار كۇنۇپكىسىنى كۆرسىتىش';
 
   @override
-  String get showCalendarButtonSubtitle =>
-      'يول باشلاش بالدىقىدا يېقىندا چىقىدىغان قىسىم ۋە كىنولارنىڭ كالېندارىنى كۆرسىتىش';
+  String get showCalendarButtonSubtitle => 'يول باشلاش بالدىقىدا يېقىندا چىقىدىغان قىسىم ۋە كىنولارنىڭ كالېندارىنى كۆرسىتىش';
 
   @override
   String get calendarFullCalendar => 'تولۇق كالېندار';
@@ -19142,8 +17921,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get calendarBadgeSeasonFinale => 'ئاخىرقى قىسىم';
 
   @override
-  String get calendarBadgeMidseasonFinale =>
-      'پەسىل ئوتتۇرىسىدىكى ئاخىرقى قىسىم';
+  String get calendarBadgeMidseasonFinale => 'پەسىل ئوتتۇرىسىدىكى ئاخىرقى قىسىم';
 
   @override
   String get calendarBadgeSeriesFinale => 'يۈرۈشلۈكنىڭ ئاخىرقى قىسمى';
@@ -19161,23 +17939,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get calendarMovieDetails => 'كىنو تەپسىلاتلىرى';
 
   @override
-  String get calendarProblemAdminsOnly =>
-      'بۇ مۇلازىمېتىردا كالېندار پەقەت باشقۇرغۇچىلارغىلا ئېچىۋېتىلگەن.';
+  String get calendarProblemAdminsOnly => 'بۇ مۇلازىمېتىردا كالېندار پەقەت باشقۇرغۇچىلارغىلا ئېچىۋېتىلگەن.';
 
   @override
-  String get calendarProblemNeedsSeerr =>
-      'كالېندار يۈكلىنىشى ئۈچۈن باشقۇرغۇچى ئالدى بىلەن BooPlayer دا Seerr غا كىرىشى كېرەك.';
+  String get calendarProblemNeedsSeerr => 'كالېندار يۈكلىنىشى ئۈچۈن باشقۇرغۇچى ئالدى بىلەن BooPlayer دا Seerr غا كىرىشى كېرەك.';
 
   @override
-  String get calendarProblemNotConfigured =>
-      'تېخى Sonarr ياكى Radarr مۇلازىمېتىرى ئۇلانمىغان.';
+  String get calendarProblemNotConfigured => 'تېخى Sonarr ياكى Radarr مۇلازىمېتىرى ئۇلانمىغان.';
 
   @override
   String get calendarProblemFailed => 'كالېندارنى يۈكلىگىلى بولمىدى.';
 
   @override
-  String get calendarSettingsSubtitle =>
-      'كالېندارنىڭ ئۇسلۇبى، سۈزگۈچلىرى ۋە مەشغۇلاتلىرى';
+  String get calendarSettingsSubtitle => 'كالېندارنىڭ ئۇسلۇبى، سۈزگۈچلىرى ۋە مەشغۇلاتلىرى';
 
   @override
   String get calendarSettingsView => 'كۆرۈش';
@@ -19186,8 +17960,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get calendarSettingsStyle => 'كالېندار ئۇسلۇبى';
 
   @override
-  String get calendarSettingsStyleDescription =>
-      'كالېندار كۇنۇپكىسىنىڭ نېمىنى ئاچىدىغانلىقى. ھەر ئىككىسىدە تولۇق ئاينى بىر كۇنۇپكا بىلەنلا ئاچقىلى بولىدۇ.';
+  String get calendarSettingsStyleDescription => 'كالېندار كۇنۇپكىسىنىڭ نېمىنى ئاچىدىغانلىقى. ھەر ئىككىسىدە تولۇق ئاينى بىر كۇنۇپكا بىلەنلا ئاچقىلى بولىدۇ.';
 
   @override
   String get calendarSettingsStyleAgenda => 'كۈن تەرتىپى';
@@ -19205,8 +17978,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get calendarSettingsScope => 'كۆرسىتىش';
 
   @override
-  String get calendarSettingsScopeDescription =>
-      '«مېنىڭ يۈرۈشلۈكلىرىم» سىز ياقتۇرغان ياكى كۆرۈشنى باشلىغان يۈرۈشلۈكلەرنىلا قالدۇرىدۇ';
+  String get calendarSettingsScopeDescription => '«مېنىڭ يۈرۈشلۈكلىرىم» سىز ياقتۇرغان ياكى كۆرۈشنى باشلىغان يۈرۈشلۈكلەرنىلا قالدۇرىدۇ';
 
   @override
   String get calendarSettingsScopeEverything => 'ھەممىسى';
@@ -19218,30 +17990,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get calendarSettingsUnmonitored => 'كۆزىتىلمىگەنلەرنىمۇ قوشۇش';
 
   @override
-  String get calendarSettingsUnmonitoredSubtitle =>
-      'Sonarr ۋە Radarr چۈشۈرۈشكە تەڭشىمىگەن قىسىم ۋە كىنولارنىمۇ تىزىملىكتە كۆرسىتىش';
+  String get calendarSettingsUnmonitoredSubtitle => 'Sonarr ۋە Radarr چۈشۈرۈشكە تەڭشىمىگەن قىسىم ۋە كىنولارنىمۇ تىزىملىكتە كۆرسىتىش';
 
   @override
   String get calendarSettingsSpecials => 'ئالاھىدە';
 
   @override
-  String get calendarSettingsSpecialsSubtitle =>
-      '0-پەسىل قىسىملىرى، مەسىلەن قوشۇمچە ماتېرىياللار ۋە بايراملىق ئالاھىدە قىسىملار';
+  String get calendarSettingsSpecialsSubtitle => '0-پەسىل قىسىملىرى، مەسىلەن قوشۇمچە ماتېرىياللار ۋە بايراملىق ئالاھىدە قىسىملار';
 
   @override
-  String get calendarSettingsBadges =>
-      'تۇنجى قويۇلۇش ۋە ئاخىرقى قىسىم بەلگىلىرى';
+  String get calendarSettingsBadges => 'تۇنجى قويۇلۇش ۋە ئاخىرقى قىسىم بەلگىلىرى';
 
   @override
-  String get calendarSettingsBadgesSubtitle =>
-      'تۇنجى قويۇلۇش، ئاخىرقى قىسىم ۋە يېڭى پەسىللەرنى بەلگىلەش';
+  String get calendarSettingsBadgesSubtitle => 'تۇنجى قويۇلۇش، ئاخىرقى قىسىم ۋە يېڭى پەسىللەرنى بەلگىلەش';
 
   @override
   String get calendarSettingsColorBy => 'رەڭ ئاساسى';
 
   @override
-  String get calendarSettingsColorByDescription =>
-      'تۈر قىسىم بىلەن كىنونى پەرقلەندۈرىدۇ. ھالەت كۈتۈپخانىڭىزدىكى، پات ئارىدا چىقىدىغان ياكى كەم بولغانلىرىنى كۆرسىتىدۇ.';
+  String get calendarSettingsColorByDescription => 'تۈر قىسىم بىلەن كىنونى پەرقلەندۈرىدۇ. ھالەت كۈتۈپخانىڭىزدىكى، پات ئارىدا چىقىدىغان ياكى كەم بولغانلىرىنى كۆرسىتىدۇ.';
 
   @override
   String get calendarSettingsColorByType => 'تىپ';
@@ -19250,15 +18017,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get calendarSettingsImageType => 'كارتا رەسىمى';
 
   @override
-  String get calendarSettingsImageTypeDescription =>
-      'تەتۈر ساناق قۇرلىرىدىكى رەسىم';
+  String get calendarSettingsImageTypeDescription => 'تەتۈر ساناق قۇرلىرىدىكى رەسىم';
 
   @override
   String get calendarSettingsSpoilerSafe => 'ۋەقەلىكنى يوشۇرۇش';
 
   @override
-  String get calendarSettingsSpoilerSafeSubtitle =>
-      'كۆرۈپ يېتىشەلمىگەن يۈرۈشلۈكلەرنىڭ قىسىم نامى ۋە سۈرەتلىرىنى يوشۇرۇش';
+  String get calendarSettingsSpoilerSafeSubtitle => 'كۆرۈپ يېتىشەلمىگەن يۈرۈشلۈكلەرنىڭ قىسىم نامى ۋە سۈرەتلىرىنى يوشۇرۇش';
 
   @override
   String get calendarSettingsActions => 'ھەرىكەتلەر';
@@ -19267,8 +18032,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get calendarSettingsSelectAction => 'تۈرنى تاللاش';
 
   @override
-  String get calendarSettingsSelectActionDescription =>
-      'كۈتۈپخانىڭىزدا بار مەزمۇنغا OK باسقاندا ياكى چەككەندە قىلىنىدىغان ھەرىكەت';
+  String get calendarSettingsSelectActionDescription => 'كۈتۈپخانىڭىزدا بار مەزمۇنغا OK باسقاندا ياكى چەككەندە قىلىنىدىغان ھەرىكەت';
 
   @override
   String get calendarSettingsSelectDetails => 'تەپسىلاتلارنى ئېچىش';
@@ -19280,29 +18044,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get calendarSettingsRequestButton => 'تەلەپ قىلىش كۇنۇپكىسى';
 
   @override
-  String get calendarSettingsRequestButtonSubtitle =>
-      'كەم كىنو ۋە پەسىللەردە Seerr تەلەپ كۇنۇپكىسىنى كۆرسىتىش';
+  String get calendarSettingsRequestButtonSubtitle => 'كەم كىنو ۋە پەسىللەردە Seerr تەلەپ كۇنۇپكىسىنى كۆرسىتىش';
 
   @override
   String get calendarSettingsReminders => 'ئەسكەرتىشلەر';
 
   @override
-  String get calendarSettingsRemindersSubtitle =>
-      'بىرەر ئەسەر كۈتۈپخانىڭىزغا قوشۇلغاندا ئۇقتۇرۇش ئەۋەتىدىغان «ماڭا ئەسكەرتىڭ» كۇنۇپكىسىنى كۆرسىتىش';
+  String get calendarSettingsRemindersSubtitle => 'بىرەر ئەسەر كۈتۈپخانىڭىزغا قوشۇلغاندا ئۇقتۇرۇش ئەۋەتىدىغان «ماڭا ئەسكەرتىڭ» كۇنۇپكىسىنى كۆرسىتىش';
 
   @override
   String get calendarRowSeeAll => '«ھەممىسىنى كۆرۈش» كارتىسى';
 
   @override
-  String get calendarRowSeeAllSubtitle =>
-      'يېقىندا چىقىدىغان قۇرلارنىڭ ئاخىرىغا كالېندارنى ئاچىدىغان كارتا قوشۇش';
+  String get calendarRowSeeAllSubtitle => 'يېقىندا چىقىدىغان قۇرلارنىڭ ئاخىرىغا كالېندارنى ئاچىدىغان كارتا قوشۇش';
 
   @override
   String get showNextAirDate => 'ئاخىرىدا كېيىنكى تارقىتىلىش كۈنى';
 
   @override
-  String get showNextAirDateSubtitle =>
-      'كېيىنكى قىسىم كۈتۈپخانىڭىزدا تېخى بولمىسا، قىسىم ئاخىرىدىكى كارتىدا ئۇنىڭ قاچان قويۇلىدىغانلىقى كۆرسىتىلىدۇ';
+  String get showNextAirDateSubtitle => 'كېيىنكى قىسىم كۈتۈپخانىڭىزدا تېخى بولمىسا، قىسىم ئاخىرىدىكى كارتىدا ئۇنىڭ قاچان قويۇلىدىغانلىقى كۆرسىتىلىدۇ';
 
   @override
   String get afterHoursTitle => 'After Hours';
@@ -19388,20 +18148,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursBufferRun => 'بۇفېر يۈگۈرۈشى';
 
   @override
-  String get afterHoursBufferRunGenre =>
-      'تارتىش كۈچى ئالمىشىدىغان چەكسىز يۈگۈرۈش ئويۇنى';
+  String get afterHoursBufferRunGenre => 'تارتىش كۈچى ئالمىشىدىغان چەكسىز يۈگۈرۈش ئويۇنى';
 
   @override
-  String get afterHoursBufferRunPitch =>
-      'يۈكلەش ئېكرانىدىكى يۈگۈرگۈچى ئاخىرى ماڭىدىغان يەر تاپتى. قوش سەكرىسىڭىز، تارتىش كۈچى ئۇنى تورۇسقا ئۆرۈپ قويىدۇ.';
+  String get afterHoursBufferRunPitch => 'يۈكلەش ئېكرانىدىكى يۈگۈرگۈچى ئاخىرى ماڭىدىغان يەر تاپتى. قوش سەكرىسىڭىز، تارتىش كۈچى ئۇنى تورۇسقا ئۆرۈپ قويىدۇ.';
 
   @override
-  String get afterHoursBufferRunRemote =>
-      'OK سەكرەيدۇ، ھاۋادا قايتا باسسا ئۆرۈلىدۇ. تۆۋەن سىيرىلىدۇ. تورۇستا ئۈستى-تۆۋەن ئالمىشىدۇ.';
+  String get afterHoursBufferRunRemote => 'OK سەكرەيدۇ، ھاۋادا قايتا باسسا ئۆرۈلىدۇ. تۆۋەن سىيرىلىدۇ. تورۇستا ئۈستى-تۆۋەن ئالمىشىدۇ.';
 
   @override
-  String get afterHoursBufferRunTouch =>
-      'چېكىپ سەكرەڭ، ھاۋادا يەنە چېكىپ ئۆرۈلۈڭ. يۈگۈرۈۋاتقان تەرەپكە سىيرىپ تېيىلىڭ.';
+  String get afterHoursBufferRunTouch => 'چېكىپ سەكرەڭ، ھاۋادا يەنە چېكىپ ئۆرۈلۈڭ. يۈگۈرۈۋاتقان تەرەپكە سىيرىپ تېيىلىڭ.';
 
   @override
   String get afterHoursFastForward => 'تېز ئىلگىرىلەش';
@@ -19410,16 +18166,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursFastForwardGenre => 'ئۈچ يوللۇق يۈگۈرۈش ئويۇنى';
 
   @override
-  String get afterHoursFastForwardPitch =>
-      'كىنوخانا زالىدىكى ئۈچ يولدا تېز يۈگۈرۈش. پەس توساقلاردىن ئاتلاڭ، پوپكورن ھارۋىلىرىنىڭ ھېچكىمگە يول بەرمەيدىغانلىقىنى ئۇنتۇماڭ.';
+  String get afterHoursFastForwardPitch => 'كىنوخانا زالىدىكى ئۈچ يولدا تېز يۈگۈرۈش. پەس توساقلاردىن ئاتلاڭ، پوپكورن ھارۋىلىرىنىڭ ھېچكىمگە يول بەرمەيدىغانلىقىنى ئۇنتۇماڭ.';
 
   @override
-  String get afterHoursFastForwardRemote =>
-      'يۇقىرى-تۆۋەن بىلەن يول ئالماشتۇرۇڭ. OK بىلەن سەكرەڭ.';
+  String get afterHoursFastForwardRemote => 'يۇقىرى-تۆۋەن بىلەن يول ئالماشتۇرۇڭ. OK بىلەن سەكرەڭ.';
 
   @override
-  String get afterHoursFastForwardTouch =>
-      'يول ئالماشتۇرۇش ئۈچۈن ئۈستىگە ياكى ئاستىغا سىيرىڭ. چېكىپ سەكرەڭ.';
+  String get afterHoursFastForwardTouch => 'يول ئالماشتۇرۇش ئۈچۈن ئۈستىگە ياكى ئاستىغا سىيرىڭ. چېكىپ سەكرەڭ.';
 
   @override
   String get afterHoursCableCrawl => 'كابېل ئۆمىلەش';
@@ -19428,12 +18181,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursCableCrawlGenre => 'كاتەكچىدە ئۆمىلەش ئويۇنى';
 
   @override
-  String get afterHoursCableCrawlPitch =>
-      'HDMI كابېلىنى تېلېۋىزور ئىشكاپىنىڭ كەينىدە باشقۇرۇپ سىگنالغا ئۇلاڭ. ھەر بىر سىگنال بالدىقى ئۇنى تېخىمۇ ئۇزۇن قىلىدۇ.';
+  String get afterHoursCableCrawlPitch => 'HDMI كابېلىنى تېلېۋىزور ئىشكاپىنىڭ كەينىدە باشقۇرۇپ سىگنالغا ئۇلاڭ. ھەر بىر سىگنال بالدىقى ئۇنى تېخىمۇ ئۇزۇن قىلىدۇ.';
 
   @override
-  String get afterHoursCableCrawlRemote =>
-      'يۆنىلىش كۇنۇپكىلىرى بىلەن بۇراڭ. كابېل توختىمايدۇ.';
+  String get afterHoursCableCrawlRemote => 'يۆنىلىش كۇنۇپكىلىرى بىلەن بۇراڭ. كابېل توختىمايدۇ.';
 
   @override
   String get afterHoursCableCrawlTouch => 'بۇرۇلۇش ئۈچۈن سىيرىڭ.';
@@ -19445,8 +18196,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursCaseStackGenre => 'بىر كۇنۇپكىلىق تىزىش ئويۇنى';
 
   @override
-  String get afterHoursCaseStackPitch =>
-      'ئۆز كۈتۈپخانىڭىزدىكى ئەسەرلەرنىڭ Blu-ray قاپلىرىدىن تەكچە بويى مۇنار قۇرۇڭ. چەتتىن چىقىپ قالغان قىسمى قىرقىلىپ كېتىدۇ، شۇڭا دەل ئۈستىگە چۈشۈرۈڭ.';
+  String get afterHoursCaseStackPitch => 'ئۆز كۈتۈپخانىڭىزدىكى ئەسەرلەرنىڭ Blu-ray قاپلىرىدىن تەكچە بويى مۇنار قۇرۇڭ. چەتتىن چىقىپ قالغان قىسمى قىرقىلىپ كېتىدۇ، شۇڭا دەل ئۈستىگە چۈشۈرۈڭ.';
 
   @override
   String get afterHoursCaseStackRemote => 'OK قاپنى تاشلايدۇ.';
@@ -19461,12 +18211,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursPixelPurgeGenre => 'تاختايچىلىق پارچىلاش ئويۇنى';
 
   @override
-  String get afterHoursPixelPurgePitch =>
-      'ناچار كودلاش سەۋەبىدىن سۈرەت كاتەكچە بۇرمىلىنىشلارغا تولۇپ كەتتى، ئۇلار ھەر سېكۇنتتا ئازراق پەسكە سىلجىيدۇ. قويۇش كۇنۇپكىسىنى سۈرۈش بالدىقىدا قاڭقىتىپ، ئۇلار يېتىپ كېلىشتىن بۇرۇن تازىلاڭ.';
+  String get afterHoursPixelPurgePitch => 'ناچار كودلاش سەۋەبىدىن سۈرەت كاتەكچە بۇرمىلىنىشلارغا تولۇپ كەتتى، ئۇلار ھەر سېكۇنتتا ئازراق پەسكە سىلجىيدۇ. قويۇش كۇنۇپكىسىنى سۈرۈش بالدىقىدا قاڭقىتىپ، ئۇلار يېتىپ كېلىشتىن بۇرۇن تازىلاڭ.';
 
   @override
-  String get afterHoursPixelPurgeRemote =>
-      'سول ۋە ئوڭ بىلەن سۈرۈش بالدىقىنى سىيرىڭ. توپ ئۆزى ئېتىلىدۇ.';
+  String get afterHoursPixelPurgeRemote => 'سول ۋە ئوڭ بىلەن سۈرۈش بالدىقىنى سىيرىڭ. توپ ئۆزى ئېتىلىدۇ.';
 
   @override
   String get afterHoursPixelPurgeTouch => 'سۈرۈش بالدىقىنى سۆرەپ سىيرىڭ.';
@@ -19499,36 +18247,31 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursCastLagBat => 'كېچىكىش شەپەرىڭى';
 
   @override
-  String get afterHoursCastLagBatLine =>
-      'باش ئېگىزلىكىدە ئۇچۇپ كېلىدۇ. ئاستىدىن تېيىلىپ ئۆتۈڭ.';
+  String get afterHoursCastLagBatLine => 'باش ئېگىزلىكىدە ئۇچۇپ كېلىدۇ. ئاستىدىن تېيىلىپ ئۆتۈڭ.';
 
   @override
   String get afterHoursCastGremlin => 'شاۋقۇن جىن';
 
   @override
-  String get afterHoursCastGremlinLine =>
-      'يەر ياكى تورۇستىن سەكرەپ كېلىدۇ. ئۈستىدىن سەكرەپ ئۆتۈڭ.';
+  String get afterHoursCastGremlinLine => 'يەر ياكى تورۇستىن سەكرەپ كېلىدۇ. ئۈستىدىن سەكرەپ ئۆتۈڭ.';
 
   @override
   String get afterHoursCastCable => 'كابېل ئورامى';
 
   @override
-  String get afterHoursCastCableLine =>
-      'يەر ياكى تورۇستا پەس تۇرىدۇ. ئۈستىدىن سەكرەپ ئۆتۈڭ.';
+  String get afterHoursCastCableLine => 'يەر ياكى تورۇستا پەس تۇرىدۇ. ئۈستىدىن سەكرەپ ئۆتۈڭ.';
 
   @override
   String get afterHoursCastBanner => 'بۇفېرلاش بەننىرى';
 
   @override
-  String get afterHoursCastBannerLine =>
-      'بەلگە ئاستىدىن سىيرىلىڭ. تۈۋرۈكى ئۇ تەرەپتە تام بولىدۇ.';
+  String get afterHoursCastBannerLine => 'بەلگە ئاستىدىن سىيرىلىڭ. تۈۋرۈكى ئۇ تەرەپتە تام بولىدۇ.';
 
   @override
   String get afterHoursCastSkipIntro => 'باشلىنىشنى ئاتلاش';
 
   @override
-  String get afterHoursCastSkipIntroLine =>
-      'ھەممىنى سوقۇپ ئۆتىدىغان 3 سېكۇنتلۇق ئېتىلىش.';
+  String get afterHoursCastSkipIntroLine => 'ھەممىنى سوقۇپ ئۆتىدىغان 3 سېكۇنتلۇق ئېتىلىش.';
 
   @override
   String get afterHoursCastPopcorn => 'پوپكورن';
@@ -19537,29 +18280,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursCastRollingReel => 'بوشىغان غالتەك';
 
   @override
-  String get afterHoursCastRollingReelLine =>
-      'يولىڭىزدا سىزدىن تېز دومىلايدۇ. سەكرەپ ئۆتۈڭ.';
+  String get afterHoursCastRollingReelLine => 'يولىڭىزدا سىزدىن تېز دومىلايدۇ. سەكرەپ ئۆتۈڭ.';
 
   @override
   String get afterHoursCastUsher => 'زال خىزمەتچىسى';
 
   @override
-  String get afterHoursCastUsherLine =>
-      'ئالدىڭىزغا كېلىپ يولىنى بىر قېتىم ئۆزگەرتىدۇ.';
+  String get afterHoursCastUsherLine => 'ئالدىڭىزغا كېلىپ يولىنى بىر قېتىم ئۆزگەرتىدۇ.';
 
   @override
   String get afterHoursCastVelvetRope => 'مەخمەل ئارقان';
 
   @override
-  String get afterHoursCastVelvetRopeLine =>
-      'پەس. سەكرەپ ئۆتۈڭ ياكى يول ئۆزگەرتىڭ.';
+  String get afterHoursCastVelvetRopeLine => 'پەس. سەكرەپ ئۆتۈڭ ياكى يول ئۆزگەرتىڭ.';
 
   @override
   String get afterHoursCastPopcornCart => 'پوپكورن ھارۋىسى';
 
   @override
-  String get afterHoursCastPopcornCartLine =>
-      'سەكرىگىلى بەك ئېگىز. يول ئۆزگەرتىڭ.';
+  String get afterHoursCastPopcornCartLine => 'سەكرىگىلى بەك ئېگىز. يول ئۆزگەرتىڭ.';
 
   @override
   String get afterHoursCastFrontRowPass => 'ئالدى رەت بېلىتى';
@@ -19568,8 +18307,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursCastMagnet => 'ماگنىت';
 
   @override
-  String get afterHoursCastMagnetLine =>
-      '8 سېكۇنت بارلىق يولدىكى بېلەتلەرنى تارتىدۇ.';
+  String get afterHoursCastMagnetLine => '8 سېكۇنت بارلىق يولدىكى بېلەتلەرنى تارتىدۇ.';
 
   @override
   String get afterHoursCastTicket => 'بېلەت';
@@ -19590,8 +18328,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursCastStatic => 'مۇقىم';
 
   @override
-  String get afterHoursCastStaticLine =>
-      'ئۆلۈك كاتەك. ھەر 3 سىگنالدا بىرى چىقىدۇ.';
+  String get afterHoursCastStaticLine => 'ئۆلۈك كاتەك. ھەر 3 سىگنالدا بىرى چىقىدۇ.';
 
   @override
   String get afterHoursCastBrick => 'توك قۇتىسى';
@@ -19603,15 +18340,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursCastGhost => 'ئارۋاھ';
 
   @override
-  String get afterHoursCastGhostLine =>
-      '5 سېكۇنت گىرۋەكتىن باشقا ھەممىدىن ئۆتىدۇ.';
+  String get afterHoursCastGhostLine => '5 سېكۇنت گىرۋەكتىن باشقا ھەممىدىن ئۆتىدۇ.';
 
   @override
   String get afterHoursCastSnip => 'كېسىش';
 
   @override
-  String get afterHoursCastSnipLine =>
-      'سىمنى يېرىمدىن كېسىپ، قوشۇمچە نومۇر بېرىدۇ.';
+  String get afterHoursCastSnipLine => 'سىمنى يېرىمدىن كېسىپ، قوشۇمچە نومۇر بېرىدۇ.';
 
   @override
   String get afterHoursCastSignal => 'سىگنال';
@@ -19623,15 +18358,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursCastShelfCat => 'تەكچە مۈشۈكى';
 
   @override
-  String get afterHoursCastShelfCatLine =>
-      'قاپنى كەلگەندە ئۇرۇپ، تېخىمۇ تېز سىيرىتىدۇ.';
+  String get afterHoursCastShelfCatLine => 'قاپنى كەلگەندە ئۇرۇپ، تېخىمۇ تېز سىيرىتىدۇ.';
 
   @override
   String get afterHoursCastBluCase => 'Blu-ray قېپى';
 
   @override
-  String get afterHoursCastBluCaseLine =>
-      'كۈتۈپخانىڭىزدىكى بىر ئەسەر. چىقىپ قالغان قىسمى كېسىلىدۇ.';
+  String get afterHoursCastBluCaseLine => 'كۈتۈپخانىڭىزدىكى بىر ئەسەر. چىقىپ قالغان قىسمى كېسىلىدۇ.';
 
   @override
   String get afterHoursCastSteelbook => 'پولاد قاپ';
@@ -19643,22 +18376,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursCastPerfect => 'مۇكەممەل تاشلاش';
 
   @override
-  String get afterHoursCastPerfectLine =>
-      'دەل ئۈستىگە چۈشسە، دۆۋە سەل كېڭىيىدۇ.';
+  String get afterHoursCastPerfectLine => 'دەل ئۈستىگە چۈشسە، دۆۋە سەل كېڭىيىدۇ.';
 
   @override
   String get afterHoursCastBoxSet => 'قۇتىلىق توپلام';
 
   @override
-  String get afterHoursCastBoxSetLine =>
-      'ئۇدا 3 مۇكەممەل تاشلىسىڭىز كۆپ كېڭىيىدۇ.';
+  String get afterHoursCastBoxSetLine => 'ئۇدا 3 مۇكەممەل تاشلىسىڭىز كۆپ كېڭىيىدۇ.';
 
   @override
   String get afterHoursCastDeadPixel => 'ئۆلۈك پىكسېل';
 
   @override
-  String get afterHoursCastDeadPixelLine =>
-      'تازىلانغان بۆلەكتىن چۈشىدۇ. تۇتسىڭىز بالداق كىچىكلەيدۇ.';
+  String get afterHoursCastDeadPixelLine => 'تازىلانغان بۆلەكتىن چۈشىدۇ. تۇتسىڭىز بالداق كىچىكلەيدۇ.';
 
   @override
   String get afterHoursCastMacroblock => 'ماكرو بۆلەك';
@@ -19670,34 +18400,28 @@ class AppLocalizationsUg extends AppLocalizations {
   String get afterHoursCastKeyframe => 'ئاچقۇچلۇق كادىر';
 
   @override
-  String get afterHoursCastKeyframeLine =>
-      '3 زەربىدە بۇزۇلۇپ، كۈچەيتكۈچ چۈشۈرىدۇ.';
+  String get afterHoursCastKeyframeLine => '3 زەربىدە بۇزۇلۇپ، كۈچەيتكۈچ چۈشۈرىدۇ.';
 
   @override
-  String get afterHoursCastHdrLine =>
-      'ۋاقىت بالدىقى 8 سېكۇنت 2 ھەسسە كېڭىيىدۇ.';
+  String get afterHoursCastHdrLine => 'ۋاقىت بالدىقى 8 سېكۇنت 2 ھەسسە كېڭىيىدۇ.';
 
   @override
   String get afterHoursCastBufferNet => 'بۇففېر';
 
   @override
-  String get afterHoursCastBufferNetLine =>
-      'ۋاقىت بالدىقى ئاستىدىكى بىر خاتالىقنى توسىدىغان تور.';
+  String get afterHoursCastBufferNetLine => 'ۋاقىت بالدىقى ئاستىدىكى بىر خاتالىقنى توسىدىغان تور.';
 
   @override
-  String get afterHoursBufferRunCardTouch =>
-      'چېكىپ سەكرەڭ، ھاۋادا يەنە چېكىپ ئۆرۈلۈڭ. ئۆز تەرىپىڭىزگە سىيرىپ تېيىلىڭ.';
+  String get afterHoursBufferRunCardTouch => 'چېكىپ سەكرەڭ، ھاۋادا يەنە چېكىپ ئۆرۈلۈڭ. ئۆز تەرىپىڭىزگە سىيرىپ تېيىلىڭ.';
 
   @override
-  String get afterHoursPixelPurgeCardRemote =>
-      'سول ۋە ئوڭ ۋاقىت بالدىقىنى سۈرىدۇ.';
+  String get afterHoursPixelPurgeCardRemote => 'سول ۋە ئوڭ ۋاقىت بالدىقىنى سۈرىدۇ.';
 
   @override
   String get remoteMediaNotificationTitle => 'يىراقتىن قويۇش ئۇقتۇرۇشى';
 
   @override
-  String get remoteMediaNotificationSubtitle =>
-      'باشقا ئۈسكۈنىدە كۆرۈۋاتقاندا سىستېما مېدىيا كونتروللىرىنى كۆرسىتىش';
+  String get remoteMediaNotificationSubtitle => 'باشقا ئۈسكۈنىدە كۆرۈۋاتقاندا سىستېما مېدىيا كونتروللىرىنى كۆرسىتىش';
 
   @override
   String get remoteActivityWatching => 'BooPlayer دا كۆرۈلمەكتە';
@@ -19709,8 +18433,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get clickpadSeeking => 'چېكىش تاختىسىدا سۈرۈشكە يول قويۇش';
 
   @override
-  String get clickpadSeekingDescription =>
-      'سول، ئوڭ ۋە سېزىمچان تاختا سىيرىشلىرىنىڭ قاچان سۈرەلەيدىغانلىقىنى بەلگىلەيدۇ. بولمىسا تۇنجىسى كونتروللارنى چىقىرىدۇ.';
+  String get clickpadSeekingDescription => 'سول، ئوڭ ۋە سېزىمچان تاختا سىيرىشلىرىنىڭ قاچان سۈرەلەيدىغانلىقىنى بەلگىلەيدۇ. بولمىسا تۇنجىسى كونتروللارنى چىقىرىدۇ.';
 
   @override
   String get clickpadSeekingControlsVisible => 'كونتروللار كۆرۈنۈپ تۇرغاندا';
@@ -19734,12 +18457,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get topNavbarStyleClassicHint => 'ئۆلچەملىك بالداق';
 
   @override
-  String get topNavbarStyleTablineHint =>
-      'تەگلىكسىز، ئاستى سىزىلغان تېكىست بەتكۈچلەر';
+  String get topNavbarStyleTablineHint => 'تەگلىكسىز، ئاستى سىزىلغان تېكىست بەتكۈچلەر';
 
   @override
-  String get topNavbarStyleAtlasHint =>
-      'بەتكۈچلەر تېزلەتمە ۋە سۈرەتلىك تاختا ئاچىدۇ';
+  String get topNavbarStyleAtlasHint => 'بەتكۈچلەر تېزلەتمە ۋە سۈرەتلىك تاختا ئاچىدۇ';
 
   @override
   String get sidebarStyle => 'يان بالداق ئۇسلۇبى';
@@ -19776,8 +18497,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get navOpenMenu => 'تىزىملىكنى ئېچىش';
 
   @override
-  String get navReelSwipeHint =>
-      'ئايلاندۇرۇش ئۈچۈن سىيرىڭ، ئۆتۈش ئۈچۈن ئوتتۇرىسىنى چېكىڭ';
+  String get navReelSwipeHint => 'ئايلاندۇرۇش ئۈچۈن سىيرىڭ، ئۆتۈش ئۈچۈن ئوتتۇرىسىنى چېكىڭ';
 
   @override
   String siloSectionBecauseYouEnjoy(String genres) {
@@ -19799,8 +18519,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloSectionHiddenGems => 'يوشۇرۇن گۆھەرلەر';
 
   @override
-  String get siloSectionHighlyRatedInLibrary =>
-      'كۈتۈپخانىڭىزدىكى يۇقىرى باھالىقلار';
+  String get siloSectionHighlyRatedInLibrary => 'كۈتۈپخانىڭىزدىكى يۇقىرى باھالىقلار';
 
   @override
   String get siloSectionNextInYourSeries => 'يۈرۈشلۈكلىرىڭىزدىكى كېيىنكىسى';
@@ -19812,19 +18531,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloSectionPopularOnServer => 'بۇ مۇلازىمېتىردا ئالقىشلانغانلار';
 
   @override
-  String get siloSectionProfilesLikeYouEnjoyed =>
-      'سىزگە ئوخشاش پروفىللار ياقتۇرغانلار';
+  String get siloSectionProfilesLikeYouEnjoyed => 'سىزگە ئوخشاش پروفىللار ياقتۇرغانلار';
 
   @override
   String get siloSectionRandomPicks => 'تاسادىپىي تاللانمىلار';
 
   @override
-  String get siloSectionRecentlyAddedAudiobooks =>
-      'يېقىندا قوشۇلغان ئاۋازلىق كىتابلار';
+  String get siloSectionRecentlyAddedAudiobooks => 'يېقىندا قوشۇلغان ئاۋازلىق كىتابلار';
 
   @override
-  String get siloSectionRecentlyAddedEbooks =>
-      'يېقىندا قوشۇلغان ئېلېكترونلۇق كىتابلار';
+  String get siloSectionRecentlyAddedEbooks => 'يېقىندا قوشۇلغان ئېلېكترونلۇق كىتابلار';
 
   @override
   String siloSectionRecentlyAddedIn(String library) {
@@ -19841,12 +18557,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloSectionRecentlyAddedTv => 'يېقىندا قوشۇلغان يۈرۈشلۈكلەر';
 
   @override
-  String get siloSectionRecentlyReleasedAudiobooks =>
-      'يېقىندا چىققان ئاۋازلىق كىتابلار';
+  String get siloSectionRecentlyReleasedAudiobooks => 'يېقىندا چىققان ئاۋازلىق كىتابلار';
 
   @override
-  String get siloSectionRecentlyReleasedEbooks =>
-      'يېقىندا چىققان ئېلېكترونلۇق كىتابلار';
+  String get siloSectionRecentlyReleasedEbooks => 'يېقىندا چىققان ئېلېكترونلۇق كىتابلار';
 
   @override
   String siloSectionRecentlyReleasedEpisodesIn(String library) {
@@ -19880,19 +18594,16 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloSectionSeasonalChristmasFamily => 'ئائىلىۋى روژدېستۋو';
 
   @override
-  String get siloSectionSeasonalChristmasFavorites =>
-      'ياقتۇرۇلغان روژدېستۋو ئەسەرلىرى';
+  String get siloSectionSeasonalChristmasFavorites => 'ياقتۇرۇلغان روژدېستۋو ئەسەرلىرى';
 
   @override
   String get siloSectionSeasonalChristmasHallmark => 'Hallmark روژدېستۋوسى';
 
   @override
-  String get siloSectionSeasonalChristmasRomcoms =>
-      'روژدېستۋو رومانتىك كومېدىيەلىرى';
+  String get siloSectionSeasonalChristmasRomcoms => 'روژدېستۋو رومانتىك كومېدىيەلىرى';
 
   @override
-  String get siloSectionSeasonalFamilyMovieNightFavorites =>
-      'پۈتۈن ئائىلە ياقتۇرىدىغانلار';
+  String get siloSectionSeasonalFamilyMovieNightFavorites => 'پۈتۈن ئائىلە ياقتۇرىدىغانلار';
 
   @override
   String get siloSectionSeasonalFamilyMovieNight => 'ئائىلە كىنو كېچىسى';
@@ -19907,8 +18618,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloSectionSeasonalHalloweenFavorites => 'ھاللوۋىن ياقتۇرغانلىرى';
 
   @override
-  String get siloSectionSeasonalHalloweenHorror =>
-      'ھاللوۋىن قورقۇنچلۇق فىلىملىرى';
+  String get siloSectionSeasonalHalloweenHorror => 'ھاللوۋىن قورقۇنچلۇق فىلىملىرى';
 
   @override
   String get siloSectionSeasonalHalloweenTv => 'ھاللوۋىن يۈرۈشلۈكلىرى';
@@ -19917,16 +18627,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloSectionSeasonalNewYearFavorites => 'يېڭى يىل كىنولىرى';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningCartoons =>
-      'شەنبە ئەتىگەنلىك كارتونلار';
+  String get siloSectionSeasonalSaturdayMorningCartoons => 'شەنبە ئەتىگەنلىك كارتونلار';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningModern =>
-      'شەنبە ئەتىگەنلىك ياقتۇرۇلغانلار';
+  String get siloSectionSeasonalSaturdayMorningModern => 'شەنبە ئەتىگەنلىك ياقتۇرۇلغانلار';
 
   @override
-  String get siloSectionSeasonalSaturdayMorningNineties =>
-      '90-يىللار شەنبە سەھەرلىرى';
+  String get siloSectionSeasonalSaturdayMorningNineties => '90-يىللار شەنبە سەھەرلىرى';
 
   @override
   String get siloSectionSeasonalStPatricksIrishFilm => 'ئىرلاندىيە كىنولىرى';
@@ -19944,26 +18651,22 @@ class AppLocalizationsUg extends AppLocalizations {
   String get siloSectionSeasonalSummerNostalgia => 'يازلىق ئەسلىمىلەر';
 
   @override
-  String get siloSectionSeasonalThanksgivingFavorites =>
-      'شۈكۈر ئېيتىش بايرىمى كىنولىرى';
+  String get siloSectionSeasonalThanksgivingFavorites => 'شۈكۈر ئېيتىش بايرىمى كىنولىرى';
 
   @override
   String get siloSectionSeasonalThanksgivingFeelGood => 'كۆڭۈللۈك ياقتۇرغانلار';
 
   @override
-  String get siloSectionSeasonalValentinesFavorites =>
-      'ئاشىقلار بايرىمىدىكى ياقتۇرغانلار';
+  String get siloSectionSeasonalValentinesFavorites => 'ئاشىقلار بايرىمىدىكى ياقتۇرغانلار';
 
   @override
-  String get siloSectionSeasonalValentinesLoveStories =>
-      'كلاسسىك مۇھەببەت ھېكايىلىرى';
+  String get siloSectionSeasonalValentinesLoveStories => 'كلاسسىك مۇھەببەت ھېكايىلىرى';
 
   @override
   String get siloSectionSeasonalValentinesRomanticDramas => 'رومانتىك درامىلار';
 
   @override
-  String get siloSectionSeasonalValentinesRomcoms =>
-      'ئاشىقلار بايرىمىلىق رومانتىك كومېدىيىلەر';
+  String get siloSectionSeasonalValentinesRomcoms => 'ئاشىقلار بايرىمىلىق رومانتىك كومېدىيىلەر';
 
   @override
   String get siloSectionSeasonalPicks => 'پەسىللىك تاللانمىلار';
@@ -20069,10 +18772,8 @@ class AppLocalizationsUg extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          'باشقا $count ئىشلەتكۈچىدىمۇ بۇ «خاتىرىلىرىم»دە بار. بىكار قىلسىڭىز، ھەممەيلەن ئۈچۈن توختايدۇ.',
-      one:
-          'باشقا $count ئىشلەتكۈچىدىمۇ بۇ «خاتىرىلىرىم»دە بار. بىكار قىلسىڭىز، ھەممەيلەن ئۈچۈن توختايدۇ.',
+      other: 'باشقا $count ئىشلەتكۈچىدىمۇ بۇ «خاتىرىلىرىم»دە بار. بىكار قىلسىڭىز، ھەممەيلەن ئۈچۈن توختايدۇ.',
+      one: 'باشقا $count ئىشلەتكۈچىدىمۇ بۇ «خاتىرىلىرىم»دە بار. بىكار قىلسىڭىز، ھەممەيلەن ئۈچۈن توختايدۇ.',
     );
     return '$_temp0';
   }
@@ -20092,10 +18793,8 @@ class AppLocalizationsUg extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          'باشقا $count ئىشلەتكۈچىدىمۇ بۇ «خاتىرىلىرىم»دە بار. ئۆچۈرسىڭىز، ھەممەيلەن ئۈچۈن ئۆچۈرۈلىدۇ.',
-      one:
-          'باشقا $count ئىشلەتكۈچىدىمۇ بۇ «خاتىرىلىرىم»دە بار. ئۆچۈرسىڭىز، ھەممەيلەن ئۈچۈن ئۆچۈرۈلىدۇ.',
+      other: 'باشقا $count ئىشلەتكۈچىدىمۇ بۇ «خاتىرىلىرىم»دە بار. ئۆچۈرسىڭىز، ھەممەيلەن ئۈچۈن ئۆچۈرۈلىدۇ.',
+      one: 'باشقا $count ئىشلەتكۈچىدىمۇ بۇ «خاتىرىلىرىم»دە بار. ئۆچۈرسىڭىز، ھەممەيلەن ئۈچۈن ئۆچۈرۈلىدۇ.',
     );
     return '$_temp0';
   }
@@ -20110,8 +18809,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get sharedDeleteForEveryone => 'ھەممەيلەن ئۈچۈن ئۆچۈرۈش';
 
   @override
-  String get sharedSeriesChange =>
-      'باشقا ئىشلەتكۈچىلەرمۇ بۇ يۈرۈشلۈكنى خاتىرىلەيدۇ. ئۆزگىرىشلەر ھەممەيلەنگە قوللىنىلىدۇ.';
+  String get sharedSeriesChange => 'باشقا ئىشلەتكۈچىلەرمۇ بۇ يۈرۈشلۈكنى خاتىرىلەيدۇ. ئۆزگىرىشلەر ھەممەيلەنگە قوللىنىلىدۇ.';
 
   @override
   String get sharedKeepAsIs => 'ئەينەن ساقلاش';
@@ -20123,12 +18821,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get showOriginalTitle => 'ئەسلى نامىنى كۆرسىتىش';
 
   @override
-  String get showOriginalTitleDetailsDescription =>
-      'يەرلىكلەشتۈرۈلگەن نامىدىن پەرقلىق بولغاندا، تەپسىلات بەتلىرىدە ئەسلى نامىنى كۆرسىتىدۇ';
+  String get showOriginalTitleDetailsDescription => 'يەرلىكلەشتۈرۈلگەن نامىدىن پەرقلىق بولغاندا، تەپسىلات بەتلىرىدە ئەسلى نامىنى كۆرسىتىدۇ';
 
   @override
-  String get showOriginalTitleLibraryDescription =>
-      'يەرلىكلەشتۈرۈلگەن نامىدىن پەرقلىق بولغاندا، كۈتۈپخانا مەزمۇنلىرىدا ئەسلى نامىنى كۆرسىتىدۇ';
+  String get showOriginalTitleLibraryDescription => 'يەرلىكلەشتۈرۈلگەن نامىدىن پەرقلىق بولغاندا، كۈتۈپخانا مەزمۇنلىرىدا ئەسلى نامىنى كۆرسىتىدۇ';
 
   @override
   String get originalTitleModeOff => 'تاقاق';
@@ -20281,8 +18977,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get shufflePickTypeTitle => 'كىنومۇ ياكى يۈرۈشلۈكمۇ؟';
 
   @override
-  String get shufflePickTypeSub =>
-      'بىرىنى تاللاڭ، ياكى ئىككىلىسى بولسىمۇ بولىدۇ.';
+  String get shufflePickTypeSub => 'بىرىنى تاللاڭ، ياكى ئىككىلىسى بولسىمۇ بولىدۇ.';
 
   @override
   String get shufflePickMovie => 'كىنو';
@@ -20301,8 +18996,7 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String shufflePickMovieCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20316,8 +19010,7 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String shufflePickShowCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20331,8 +19024,7 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String shufflePickTitleCount(int count) {
-    final intl.NumberFormat countNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20348,16 +19040,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get shufflePickLibraryTitle => 'قايسى كۈتۈپخانا؟';
 
   @override
-  String get shufflePickLibrarySubMovies =>
-      'پەقەت كىنو بار كۈتۈپخانىلارلا تىزىلدى.';
+  String get shufflePickLibrarySubMovies => 'پەقەت كىنو بار كۈتۈپخانىلارلا تىزىلدى.';
 
   @override
-  String get shufflePickLibrarySubShows =>
-      'پەقەت يۈرۈشلۈك بار كۈتۈپخانىلارلا تىزىلدى.';
+  String get shufflePickLibrarySubShows => 'پەقەت يۈرۈشلۈك بار كۈتۈپخانىلارلا تىزىلدى.';
 
   @override
-  String get shufflePickLibrarySubBoth =>
-      'پەقەت كىنو ياكى يۈرۈشلۈك بار كۈتۈپخانىلارلا تىزىلدى.';
+  String get shufflePickLibrarySubBoth => 'پەقەت كىنو ياكى يۈرۈشلۈك بار كۈتۈپخانىلارلا تىزىلدى.';
 
   @override
   String get shufflePickAllLibraries => 'بارلىق كۈتۈپخانىلار';
@@ -20375,8 +19064,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get shufflePickTimeTitle => 'قانچىلىك ۋاقتىڭىز بار؟';
 
   @override
-  String get shufflePickTimeSub =>
-      'پەقەت ۋاقتىڭىزغا ماس كېلىدىغان كىنولارنىلا تاللايمىز.';
+  String get shufflePickTimeSub => 'پەقەت ۋاقتىڭىزغا ماس كېلىدىغان كىنولارنىلا تاللايمىز.';
 
   @override
   String get shufflePickTimeShort => '90 مىنۇتتىن قىسقا';
@@ -20406,8 +19094,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get shufflePickSeenTitle => 'بۇرۇن كۆرۈپ باققانمۇ؟';
 
   @override
-  String get shufflePickSeenSub =>
-      'يېڭىلىرىنى تاللاڭ ياكى كونا ياقتۇرغانلىرىڭىزغا قايتىڭ.';
+  String get shufflePickSeenSub => 'يېڭىلىرىنى تاللاڭ ياكى كونا ياقتۇرغانلىرىڭىزغا قايتىڭ.';
 
   @override
   String get shufflePickSomethingNew => 'يېڭى مەزمۇن';
@@ -20428,8 +19115,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get shufflePickProgressTitle => 'يېڭى نەرسىمۇ ياكى داۋاملىق كۆرۈشمۇ؟';
 
   @override
-  String get shufflePickProgressSub =>
-      'يېڭى يۈرۈشلۈك باشلاڭ ياكى كۆرۈۋاتقىنىڭىزنى داۋاملاشتۇرۇڭ.';
+  String get shufflePickProgressSub => 'يېڭى يۈرۈشلۈك باشلاڭ ياكى كۆرۈۋاتقىنىڭىزنى داۋاملاشتۇرۇڭ.';
 
   @override
   String get shufflePickStartNew => 'يېڭىسىنى باشلاش';
@@ -20460,10 +19146,8 @@ class AppLocalizationsUg extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other:
-          'ھەممە جاۋابقا ماس كېلىدىغان ئەسەر تېپىلمىدى، شۇڭا بۇ تاللاشتا $answers جاۋابلىرىڭىز نەزەردىن ساقىت قىلىندى.',
-      one:
-          'ھەممە جاۋابقا ماس كېلىدىغان ئەسەر تېپىلمىدى، شۇڭا بۇ تاللاشتا $answers جاۋابىڭىز نەزەردىن ساقىت قىلىندى.',
+      other: 'ھەممە جاۋابقا ماس كېلىدىغان ئەسەر تېپىلمىدى، شۇڭا بۇ تاللاشتا $answers جاۋابلىرىڭىز نەزەردىن ساقىت قىلىندى.',
+      one: 'ھەممە جاۋابقا ماس كېلىدىغان ئەسەر تېپىلمىدى، شۇڭا بۇ تاللاشتا $answers جاۋابىڭىز نەزەردىن ساقىت قىلىندى.',
     );
     return '$_temp0';
   }
@@ -20502,8 +19186,7 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String shufflePickCount(int current, int total) {
-    final intl.NumberFormat totalNumberFormat =
-        intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20540,8 +19223,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get subtitleSyncOriginalTiming => 'ئەسلى ۋاقىت';
 
   @override
-  String get subtitleSyncHint =>
-      'مۇلازىمېتىر ئاۋازنى تىڭشاپ، ئاستى خەتنى شۇنىڭغا ماسلاشتۇرىدۇ. ئۇزۇن سىنلاردا بۇ بىر نەچچە مىنۇت ۋاقىت ئېلىشى مۇمكىن.';
+  String get subtitleSyncHint => 'مۇلازىمېتىر ئاۋازنى تىڭشاپ، ئاستى خەتنى شۇنىڭغا ماسلاشتۇرىدۇ. ئۇزۇن سىنلاردا بۇ بىر نەچچە مىنۇت ۋاقىت ئېلىشى مۇمكىن.';
 
   @override
   String get subtitleSyncQueued => 'مۇلازىمېتىرنى ساقلاۋاتىدۇ';
@@ -20553,24 +19235,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get subtitleSyncMatching => 'ئاستى خەتنى ماسلاشتۇرۇۋاتىدۇ';
 
   @override
-  String get subtitleSyncAlreadySynced =>
-      'ئاستى خەت ئاۋاز بىلەن ئەسلىدىنلا ماسلاشقان.';
+  String get subtitleSyncAlreadySynced => 'ئاستى خەت ئاۋاز بىلەن ئەسلىدىنلا ماسلاشقان.';
 
   @override
-  String get subtitleSyncNoMatch =>
-      'بۇ ئاستى خەت ئاۋاز بىلەن ماسلاشمىدى. ئۇ بەلكىم باشقا نەشرى ئۈچۈن بولۇشى مۇمكىن.';
+  String get subtitleSyncNoMatch => 'بۇ ئاستى خەت ئاۋاز بىلەن ماسلاشمىدى. ئۇ بەلكىم باشقا نەشرى ئۈچۈن بولۇشى مۇمكىن.';
 
   @override
-  String get subtitleSyncNoAudio =>
-      'مۇلازىمېتىر بۇ سىننىڭ ئاۋازىنى ئوقۇيالمايدۇ.';
+  String get subtitleSyncNoAudio => 'مۇلازىمېتىر بۇ سىننىڭ ئاۋازىنى ئوقۇيالمايدۇ.';
 
   @override
-  String get subtitleSyncUnavailable =>
-      'مۇلازىمېتىر ھازىر ئاستى خەتنى ماسقەدەملىيەلمەيدۇ. كېيىنرەك قايتا سىناڭ.';
+  String get subtitleSyncUnavailable => 'مۇلازىمېتىر ھازىر ئاستى خەتنى ماسقەدەملىيەلمەيدۇ. كېيىنرەك قايتا سىناڭ.';
 
   @override
-  String get subtitleSyncChanged =>
-      'ماسقەدەملەش جەريانىدا ئاستى خەت ئۆزگىرىپ كەتتى. قايتا سىناڭ.';
+  String get subtitleSyncChanged => 'ماسقەدەملەش جەريانىدا ئاستى خەت ئۆزگىرىپ كەتتى. قايتا سىناڭ.';
 
   @override
   String get subtitleSyncFailed => 'ئاستى خەتنى ماسقەدەملىگىلى بولمىدى.';
@@ -20579,12 +19256,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get subtitleSyncResetDone => 'ۋاقىت ئەسلىگە قايتۇرۇلدى.';
 
   @override
-  String get subtitleSyncError =>
-      'مۇلازىمېتىرنىڭ ئاستى خەت ماسقەدەملەش مۇلازىمىتىگە ئۇلانغىلى بولمىدى.';
+  String get subtitleSyncError => 'مۇلازىمېتىرنىڭ ئاستى خەت ماسقەدەملەش مۇلازىمىتىگە ئۇلانغىلى بولمىدى.';
 
   @override
-  String get subtitleSyncForbidden =>
-      'بۇ ھېسابات ئاستى خەتنى ماسقەدەملىيەلمەيدۇ.';
+  String get subtitleSyncForbidden => 'بۇ ھېسابات ئاستى خەتنى ماسقەدەملىيەلمەيدۇ.';
 
   @override
   String subtitleSyncSynced(String offset) {
@@ -20592,8 +19267,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get subtitleSyncStillRunning =>
-      'مۇلازىمېتىر تېخىچە ماسقەدەملەۋاتىدۇ. يېڭى ۋاقىت ئاستى خەت كېيىنكى قېتىم يۈكلەنگەندە كۆرۈنىدۇ.';
+  String get subtitleSyncStillRunning => 'مۇلازىمېتىر تېخىچە ماسقەدەملەۋاتىدۇ. يېڭى ۋاقىت ئاستى خەت كېيىنكى قېتىم يۈكلەنگەندە كۆرۈنىدۇ.';
 
   @override
   String get favoriteMoviesRow => 'ياقتۇرغان كىنولار';
@@ -20632,8 +19306,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get tmdbListsSubtitle => 'TMDB تىزىملىك قۇرلىرىنى تەرتىپلەڭ.';
 
   @override
-  String get tmdbListsNeedsKey =>
-      'بۇ ئىقتىدارنى ئىشلىتىش ئۈچۈن Moonbase تەڭشەكلىرىدە TMDB API ئاچقۇچىنى سەپلەش كېرەك.';
+  String get tmdbListsNeedsKey => 'بۇ ئىقتىدارنى ئىشلىتىش ئۈچۈن Moonbase تەڭشەكلىرىدە TMDB API ئاچقۇچىنى سەپلەش كېرەك.';
 
   @override
   String get seerrRowsTitle => 'Seerr قۇرلىرى';
@@ -20645,29 +19318,25 @@ class AppLocalizationsUg extends AppLocalizations {
   String get customRowsTitle => 'خاس قۇرلار';
 
   @override
-  String get customRowsSubtitle =>
-      'ئىلغار: ھەر خىل مەنبەلەردىن خاسلاشتۇرۇلغان باش بەت قۇرلىرىنى سەپلەڭ.';
+  String get customRowsSubtitle => 'ئىلغار: ھەر خىل مەنبەلەردىن خاسلاشتۇرۇلغان باش بەت قۇرلىرىنى سەپلەڭ.';
 
   @override
   String get mediaTypeBadgesTitle => 'مېدىيا تۈرى بەلگىلىرى';
 
   @override
-  String get mediaTypeBadgesSubtitle =>
-      'سىرتقى باش بەت قۇرىدىكى كارتىلاردا كىنو / يۈرۈشلۈك بەلگىلىرىنى كۆرسىتىدۇ';
+  String get mediaTypeBadgesSubtitle => 'سىرتقى باش بەت قۇرىدىكى كارتىلاردا كىنو / يۈرۈشلۈك بەلگىلىرىنى كۆرسىتىدۇ';
 
   @override
   String get refreshCustomRowsTitle => 'خاس قۇرلارنى يېڭىلاش';
 
   @override
-  String get refreshCustomRowsSubtitle =>
-      'خاس قۇر كەشلىرىنى مەجبۇرىي ھالدا تولۇق يېڭىلاڭ.';
+  String get refreshCustomRowsSubtitle => 'خاس قۇر كەشلىرىنى مەجبۇرىي ھالدا تولۇق يېڭىلاڭ.';
 
   @override
   String get refreshCustomRowsProgressTitle => 'خاس قۇرلار يېڭىلىنىۋاتىدۇ';
 
   @override
-  String get refreshCustomRowsProgressBody =>
-      'خاس قۇرلىرىڭىز قايتا يۈكلىنىپ، كەشلىرى يېڭىلىنىۋاتىدۇ...';
+  String get refreshCustomRowsProgressBody => 'خاس قۇرلىرىڭىز قايتا يۈكلىنىپ، كەشلىرى يېڭىلىنىۋاتىدۇ...';
 
   @override
   String get refreshCustomRowsDone => 'خاس قۇرلىرىڭىز يېڭىلاندى.';
@@ -20684,12 +19353,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get displayRewatchRow => 'قايتا كۆرۈش قۇرىنى كۆرسىتىش';
 
   @override
-  String get displayRewatchRowSubtitle =>
-      'باش بەت بۆلەكلىرىدە قايتا كۆرۈش قۇرىنى كۆرسىتىدۇ.';
+  String get displayRewatchRowSubtitle => 'باش بەت بۆلەكلىرىدە قايتا كۆرۈش قۇرىنى كۆرسىتىدۇ.';
 
   @override
-  String get rewatchSortDescription =>
-      'تاماملانغان تۈرلەرنى تەرتىپلەش ئۇسۇلىنى تاللاش';
+  String get rewatchSortDescription => 'تاماملانغان تۈرلەرنى تەرتىپلەش ئۇسۇلىنى تاللاش';
 
   @override
   String get rewatchSortRecentlyWatched => 'يېقىندا كۆرۈلگەن';
@@ -20701,22 +19368,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get rewatchIncludeMovies => 'كىنولارنى ئۆز ئىچىگە ئېلىش';
 
   @override
-  String get rewatchIncludeMoviesSubtitle =>
-      'قايتا كۆرۈش قۇرىدا كۆرۈلگەن كىنولارنى كۆرسىتىش';
+  String get rewatchIncludeMoviesSubtitle => 'قايتا كۆرۈش قۇرىدا كۆرۈلگەن كىنولارنى كۆرسىتىش';
 
   @override
   String get rewatchIncludeShows => 'يۈرۈشلۈكلەرنى ئۆز ئىچىگە ئېلىش';
 
   @override
-  String get rewatchIncludeShowsSubtitle =>
-      'قايتا كۆرۈش قۇرىدا كۆرۈلگەن يۈرۈشلۈكلەرنى كۆرسىتىش';
+  String get rewatchIncludeShowsSubtitle => 'قايتا كۆرۈش قۇرىدا كۆرۈلگەن يۈرۈشلۈكلەرنى كۆرسىتىش';
 
   @override
   String get rewatchIncludeCollections => 'توپلاملارنى ئۆز ئىچىگە ئېلىش';
 
   @override
-  String get rewatchIncludeCollectionsSubtitle =>
-      'قايتا كۆرۈش قۇرىدا كۆرۈلگەن توپلاملارنى كۆرسىتىش';
+  String get rewatchIncludeCollectionsSubtitle => 'قايتا كۆرۈش قۇرىدا كۆرۈلگەن توپلاملارنى كۆرسىتىش';
 
   @override
   String get homeRowKindCollections => 'توپلاملار قۇرى';
@@ -20736,22 +19400,19 @@ class AppLocalizationsUg extends AppLocalizations {
   String get homeRowKindAudio => 'ئاۋاز قۇرى';
 
   @override
-  String get stillWatchingPromptDescription =>
-      'ئۇدا X قىسىم كۆرگەندىن كېيىن، داۋاملىق كۆرۈشنى ئەسكەرتىدۇ.';
+  String get stillWatchingPromptDescription => 'ئۇدا X قىسىم كۆرگەندىن كېيىن، داۋاملىق كۆرۈشنى ئەسكەرتىدۇ.';
 
   @override
   String get audioRedetectTitle => 'قايتا بايقاپ، تەۋسىيەنى قوللىنىش';
 
   @override
-  String get audioRedetectSubtitle =>
-      'ئاۋاز بايقاشنى قايتا ئىجرا قىلىپ، تەڭشەكلەرنى تەۋسىيە قىلىنغان ھالىتىگە قايتۇرۇڭ.';
+  String get audioRedetectSubtitle => 'ئاۋاز بايقاشنى قايتا ئىجرا قىلىپ، تەڭشەكلەرنى تەۋسىيە قىلىنغان ھالىتىگە قايتۇرۇڭ.';
 
   @override
   String get detailScreenStyleAmber => 'Amber';
 
   @override
-  String get setupDetailAmberHint =>
-      'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
+  String get setupDetailAmberHint => 'The poster fills the top and melts into its own colors, with Play and glass buttons under it';
 
   @override
   String get themeAmber => 'Amber';
@@ -20795,8 +19456,7 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get exploreSearchEverything =>
-      'Search everything, with people and episodes';
+  String get exploreSearchEverything => 'Search everything, with people and episodes';
 
   @override
   String get playerCaptionSleep => 'Sleep';
@@ -20842,12 +19502,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get playerTroubleGeneric => 'The player couldn\'t open this file.';
 
   @override
-  String get playerTroubleNothingCame =>
-      'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
+  String get playerTroubleNothingCame => 'Nothing arrived from the server in time. It may be busy, or the connection is slow.';
 
   @override
-  String get playerTroubleServerRefused =>
-      'The server wouldn\'t send this file.';
+  String get playerTroubleServerRefused => 'The server wouldn\'t send this file.';
 
   @override
   String playerTroubleLower(String rate) {
@@ -20908,8 +19566,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get artworkForEveryone => 'Use for everyone';
 
   @override
-  String get artworkForEveryoneNote =>
-      'This replaces the picture on the server for everyone who uses it.';
+  String get artworkForEveryoneNote => 'This replaces the picture on the server for everyone who uses it.';
 
   @override
   String get artworkShared => 'The picture is on the server now';
@@ -21009,8 +19666,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get calendarCaughtUp => 'You haven\'t missed a thing';
 
   @override
-  String get calendarFollowNothing =>
-      'Shows you watch or add to your list turn up here with the dates of their next episodes';
+  String get calendarFollowNothing => 'Shows you watch or add to your list turn up here with the dates of their next episodes';
 
   @override
   String get calendarFindShow => 'Find a title';
@@ -21105,8 +19761,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get arabicTitles => 'Arabic titles, posters and logos';
 
   @override
-  String get arabicTitlesNote =>
-      'Shows the Arabic ones a movie or show has. Library names stay as they are.';
+  String get arabicTitlesNote => 'Shows the Arabic ones a movie or show has. Library names stay as they are.';
 
   @override
   String get orbitTitle => 'Orbit';
@@ -21169,8 +19824,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get showDownloadProgress => 'Show download progress';
 
   @override
-  String get showDownloadProgressSubtitle =>
-      'A small pill above the tabs while something downloads';
+  String get showDownloadProgressSubtitle => 'A small pill above the tabs while something downloads';
 
   @override
   String get hideDownloadProgress => 'Hide until the next download';
@@ -21185,15 +19839,13 @@ class AppLocalizationsUg extends AppLocalizations {
   String get downloadKeepOpenTitle => 'Download in progress';
 
   @override
-  String get downloadKeepOpenBody =>
-      'Stay in the app for a faster download. Closing it stops the download.';
+  String get downloadKeepOpenBody => 'Stay in the app for a faster download. Closing it stops the download.';
 
   @override
   String get downloadStoppedTitle => 'Download stopped';
 
   @override
-  String get downloadStoppedBody =>
-      'The download stopped because the app was closed';
+  String get downloadStoppedBody => 'The download stopped because the app was closed';
 
   @override
   String get waitGamesPlay => 'Play while it downloads';
@@ -21249,12 +19901,10 @@ class AppLocalizationsUg extends AppLocalizations {
   String get searchRecent => 'Recent searches';
 
   @override
-  String get artworkNoSources =>
-      'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
+  String get artworkNoSources => 'The server has no picture sources for this library. Turn them on in Emby, in the library\'s settings, under Image fetchers.';
 
   @override
-  String get artworkNoOthers =>
-      'The sources have no other pictures for this title';
+  String get artworkNoOthers => 'The sources have no other pictures for this title';
 
   @override
   String get viewerNameTitle => 'What should we call you?';
@@ -21365,8 +20015,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get arabicArtCheck => 'Check Arabic posters';
 
   @override
-  String get arabicArtCheckNote =>
-      'Asks your server about a few titles and shows what it answered.';
+  String get arabicArtCheckNote => 'Asks your server about a few titles and shows what it answered.';
 
   @override
   String get arabicArtCheckStart => 'Start';
@@ -21386,12 +20035,10 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get arabicArtCheckContents =>
-      'The copied result has the names of the titles below. It has no server address and no account name.';
+  String get arabicArtCheckContents => 'The copied result has the names of the titles below. It has no server address and no account name.';
 
   @override
-  String get arabicArtCheckOff =>
-      'Arabic titles and posters are turned off in Appearance.';
+  String get arabicArtCheckOff => 'Arabic titles and posters are turned off in Appearance.';
 
   @override
   String arabicArtCheckWorking(int count, int total) {
@@ -21399,20 +20046,16 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get arabicArtCheckBlocked =>
-      'Your server has Arabic posters, but this device couldn\'t load the picture. The network may be blocking its source.';
+  String get arabicArtCheckBlocked => 'Your server has Arabic posters, but this device couldn\'t load the picture. The network may be blocking its source.';
 
   @override
-  String get arabicArtCheckNone =>
-      'The picture sources answered, but had no Arabic poster for these titles.';
+  String get arabicArtCheckNone => 'The picture sources answered, but had no Arabic poster for these titles.';
 
   @override
-  String get arabicArtCheckNoPictures =>
-      'Your server found no pictures at all. It may not be able to reach its picture sources, or they\'re turned off for the library.';
+  String get arabicArtCheckNoPictures => 'Your server found no pictures at all. It may not be able to reach its picture sources, or they\'re turned off for the library.';
 
   @override
-  String get arabicArtCheckRefused =>
-      'Your server doesn\'t let this account look for pictures.';
+  String get arabicArtCheckRefused => 'Your server doesn\'t let this account look for pictures.';
 
   @override
   String get arabicArtCheckUnreachable => 'Your server didn\'t answer.';
@@ -21432,6 +20075,5 @@ class AppLocalizationsUg extends AppLocalizations {
   String get playerLoweredTitle => 'Quality lowered for this screen';
 
   @override
-  String get playbackVideoRefused =>
-      'This device can\'t play this video\'s format, and the server couldn\'t prepare a version that suits it.';
+  String get playbackVideoRefused => 'This device can\'t play this video\'s format, and the server couldn\'t prepare a version that suits it.';
 }

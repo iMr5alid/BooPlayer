@@ -270,9 +270,7 @@ class _AmberOsdBarState extends State<AmberOsdBar> {
     // More takes a place of its own, so one button too many isn't worth it.
     final split = entries.length > AmberOsdBar.leading + 1;
     final more = split && _more;
-    final shown = split
-        ? entries.take(AmberOsdBar.leading).toList()
-        : entries;
+    final shown = split ? entries.take(AmberOsdBar.leading).toList() : entries;
 
     return LayoutBuilder(
       builder: (context, constraints) {
@@ -326,11 +324,7 @@ class _AmberOsdBarState extends State<AmberOsdBar> {
             : Column(
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  widget.title,
-                  const SizedBox(height: 14),
-                  capsule,
-                ],
+                children: [widget.title, const SizedBox(height: 14), capsule],
               );
         return AnimatedSize(
           duration: const Duration(milliseconds: 240),
@@ -445,9 +439,10 @@ class AmberOsdTitle extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
-    final detail = [?episode, ?episodeName]
-        .where((part) => part.isNotEmpty)
-        .join('  ·  ');
+    final detail = [
+      ?episode,
+      ?episodeName,
+    ].where((part) => part.isNotEmpty).join('  ·  ');
     final shade = [
       Shadow(blurRadius: 6, color: AppColors.black.withValues(alpha: 0.7)),
     ];
@@ -460,11 +455,12 @@ class AmberOsdTitle extends StatelessWidget {
               title,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
-              style: text.titleLarge?.copyWith(
-                color: AppColors.white,
-                fontWeight: FontWeight.w700,
-                shadows: shade,
-              ),
+              style: (amberTv ? text.headlineMedium : text.titleLarge)
+                  ?.copyWith(
+                    color: AppColors.white,
+                    fontWeight: FontWeight.w700,
+                    shadows: shade,
+                  ),
             ),
         if (detail.isNotEmpty) ...[
           const SizedBox(height: 4),
@@ -475,7 +471,7 @@ class AmberOsdTitle extends StatelessWidget {
             textAlign: TextAlign.left,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
-            style: text.bodyMedium?.copyWith(
+            style: (amberTv ? text.titleMedium : text.bodyMedium)?.copyWith(
               color: AppColors.white.withValues(alpha: 0.72),
               shadows: shade,
             ),
@@ -487,10 +483,8 @@ class AmberOsdTitle extends StatelessWidget {
 }
 
 /// The seek bar as a plain thick line. The thumb only shows under a finger.
-SliderThemeData amberSeekBarTheme(SliderThemeData base) => base.copyWith(
-  trackHeight: 6,
-  thumbShape: const _QuietThumb(),
-);
+SliderThemeData amberSeekBarTheme(SliderThemeData base) =>
+    base.copyWith(trackHeight: 6, thumbShape: const _QuietThumb());
 
 class _QuietThumb extends RoundSliderThumbShape {
   const _QuietThumb() : super(enabledThumbRadius: 7);

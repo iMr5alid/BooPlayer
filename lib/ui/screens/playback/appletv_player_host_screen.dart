@@ -55,6 +55,7 @@ import '../../widgets/nav_styles/nav_art.dart';
 import '../../widgets/playback/native_player_picture.dart';
 import '../../widgets/playback/next_up_overlay.dart';
 import '../../widgets/playback/player_loading_overlay.dart';
+import '../../widgets/playback/stream_badge.dart';
 import '../../widgets/playback/track_picker.dart';
 import '../../widgets/remote_play_to_session_dialog.dart';
 import '../../widgets/video_mini_player.dart';
@@ -608,6 +609,28 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
     } catch (_) {
       return null;
     }
+  }
+
+  /// What the picture and the sound are and how they play, for the corner of
+  /// the television's player.
+  Map<String, dynamic>? _streamBadge(PlaybackManager manager) {
+    if (!PlatformDetection.isAppleTV ||
+        !AppScope.current.ownInterface ||
+        _isCinemaPreroll) {
+      return null;
+    }
+    final l10n = AppLocalizations.of(context);
+    final info = StreamBadgeInfo.fromSections(
+      _streamInfoSections(manager),
+      l10n,
+    );
+    if (info == null) return null;
+    return {
+      'marks': info.marks,
+      'word': info.word(l10n),
+      'converted': info.converted,
+      'why': info.why.join(' · '),
+    };
   }
 
   List<Map<String, dynamic>> _streamInfoSections(PlaybackManager manager) {
@@ -1463,6 +1486,7 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
       playbackStats: {
         'serverBitrate': ?manager.currentResolution?.servedBitrate,
       },
+      streamBadge: _streamBadge(manager),
       shortcuts: nativePlayerShortcuts(AppLocalizations.of(context)),
       orientationLocked: PlatformDetection.isIOS ? _orientationLocked : null,
       splitAtFold: DeviceHinge.status.value == HingeStatus.partiallyOpen,

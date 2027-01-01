@@ -76,6 +76,54 @@ class HdrStreamCapability {
         !PlatformDetection.supportsDoViProfile5;
   }
 
+  /// How the screen has to be for [stream], or null when the server's fields
+  /// leave that open. Asking a screen for the wrong mode costs a second change,
+  /// so this answers only where it is sure: `format` is `sdr`, `hdr10`, `hlg`
+  /// or `dolbyVision`, the last with its profile and base layer.
+  static Map<String, Object>? expectedPicture(Map<String, dynamic> stream) {
+    if (!isVideoStream(stream) || stream['IsInterlaced'] == true) return null;
+    final rate = stream['RealFrameRate'] ?? stream['AverageFrameRate'];
+    if (rate is! num || !rate.isFinite || rate <= 0) return null;
+    final frameRate = rate.toDouble();
+
+    if (isDolbyVisionVideoStream(stream)) {
+      // A Dolby Vision AV1 film may be shown by its base layer alone.
+      if (stream['Codec']?.toString().toLowerCase() == 'av1') return null;
+      final (profile, compatibility) = _dolbyVisionLayout(stream);
+      if (profile == null) return null;
+      return {
+        'format': 'dolbyVision',
+        'frameRate': frameRate,
+        'dvProfile': profile,
+        if (compatibility != null) 'dvCompatibility': compatibility,
+      };
+    }
+
+    final format = switch (_videoRangeTypeToken(stream)) {
+      'SDR' => 'sdr',
+      'HDR10' || 'HDR10PLUS' => 'hdr10',
+      'HLG' || 'HYPERLOGGAMMA' => 'hlg',
+      _ => null,
+    };
+    return format == null ? null : {'format': format, 'frameRate': frameRate};
+  }
+
+  /// The Dolby Vision profile and base layer compatibility of [stream]: from
+  /// the numbers where the server gives them, else from Emby's sub type, whose
+  /// two digits are exactly those.
+  static (int?, int?) _dolbyVisionLayout(Map<String, dynamic> stream) {
+    final profile = stream['DvProfile'];
+    if (profile is int) {
+      final compatibility = stream['DvBlSignalCompatibilityId'];
+      if (compatibility is int) return (profile, compatibility);
+      return profile == 5 || profile == 7 ? (profile, null) : (null, null);
+    }
+    final digits = RegExp(r'^DOVIPROFILE(\d)(\d)$')
+        .firstMatch(_extendedVideoSubTypeToken(stream));
+    if (digits == null) return (null, null);
+    return (int.parse(digits[1]!), int.parse(digits[2]!));
+  }
+
   static DolbyVisionRequiredProfile? requiredDolbyVisionProfile(
     Map<String, dynamic> stream,
   ) {

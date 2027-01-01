@@ -387,7 +387,7 @@
 			mainGroup = 33CC10E42044A3C60003C045;
 			packageReferences = (
 				781AD8BC2B33823900A9FFBB /* XCLocalSwiftPackageReference "FlutterGeneratedPluginSwiftPackage" */,
-				6A68EA299899E01512917019 /* XCRemoteSwiftPackageReference "AetherEngine" */,
+				6A68EA299899E01512917019 /* XCLocalSwiftPackageReference "../packages/AetherEngine" */,
 				755057A94BFFB3D132856F38 /* XCRemoteSwiftPackageReference "libass-build" */,
 			);
 			productRefGroup = 33CC10EE2044A3C60003C045 /* Products */;
@@ -929,6 +929,10 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
+		6A68EA299899E01512917019 /* XCLocalSwiftPackageReference "../packages/AetherEngine" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../packages/AetherEngine;
+		};
 		781AD8BC2B33823900A9FFBB /* XCLocalSwiftPackageReference "FlutterGeneratedPluginSwiftPackage" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage;
@@ -936,14 +940,6 @@
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		6A68EA299899E01512917019 /* XCRemoteSwiftPackageReference "AetherEngine" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/RadicalMuffinMan/AetherEngine";
-			requirement = {
-				kind = revision;
-				revision = 59b77d1dc5d307fb3cb6a03cb0f6c182a1b773db;
-			};
-		};
 		755057A94BFFB3D132856F38 /* XCRemoteSwiftPackageReference "libass-build" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/mpvkit/libass-build";
@@ -962,7 +958,7 @@
 		};
 		6D721BEED7BBECEDC71E22BC /* AetherEngine */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 6A68EA299899E01512917019 /* XCRemoteSwiftPackageReference "AetherEngine" */;
+			package = 6A68EA299899E01512917019 /* XCLocalSwiftPackageReference "../packages/AetherEngine" */;
 			productName = AetherEngine;
 		};
 		78A3181F2AECB46A00862997 /* FlutterGeneratedPluginSwiftPackage */ = {

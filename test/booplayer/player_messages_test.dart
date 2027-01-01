@@ -135,6 +135,28 @@ void main() {
     expect(opened, 1);
   });
 
+  testWidgets('on a television the badge is larger and out of reach', (
+    tester,
+  ) async {
+    const info = StreamBadgeInfo(
+      method: StreamPlayMethod.directPlay,
+      marks: ['4K', 'DV', 'ATMOS'],
+    );
+    await pump(
+      tester,
+      const Center(child: StreamBadge(info: info, onTap: null, scale: 1.5)),
+    );
+    expect(tester.widget<Text>(find.text('ATMOS')).style?.fontSize, 16.5);
+    expect(
+      find.descendant(
+        of: find.byType(StreamBadge),
+        matching: find.byType(Focus),
+      ),
+      findsNothing,
+      reason: 'a remote has to pass it by',
+    );
+  });
+
   testWidgets('the offer names both rates and does what it says', (
     tester,
   ) async {

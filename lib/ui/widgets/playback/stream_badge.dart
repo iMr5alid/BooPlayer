@@ -20,6 +20,16 @@ class StreamBadgeInfo {
   /// as short as they go, like `4K`, `DV` and `ATMOS`.
   final List<String> marks;
 
+  /// Whether the server converts the picture or the sound.
+  bool get converted => method == StreamPlayMethod.transcode;
+
+  /// The way it plays, in words.
+  String word(AppLocalizations l10n) => switch (method) {
+    StreamPlayMethod.directPlay => l10n.directPlay,
+    StreamPlayMethod.directStream => l10n.directStream,
+    StreamPlayMethod.transcode => l10n.transcoding,
+  };
+
   const StreamBadgeInfo({
     required this.method,
     this.facts = const [],
@@ -78,9 +88,10 @@ class StreamBadgeInfo {
         ),
       ],
       why: [
-        ...?row(l10n.playback, l10n.playbackInfoWhy)
-            ?.split('\n')
-            .where((line) => line.trim().isNotEmpty),
+        ...?row(
+          l10n.playback,
+          l10n.playbackInfoWhy,
+        )?.split('\n').where((line) => line.trim().isNotEmpty),
       ],
     );
   }
@@ -106,9 +117,20 @@ class StreamBadgeInfo {
 /// doesn't. A tap opens the whole story.
 class StreamBadge extends StatelessWidget {
   final StreamBadgeInfo info;
-  final VoidCallback onTap;
 
-  const StreamBadge({super.key, required this.info, required this.onTap});
+  /// Null on a television, where the badge is only there to be read and a
+  /// remote passes it by.
+  final VoidCallback? onTap;
+
+  /// How much larger than on a phone it's drawn.
+  final double scale;
+
+  const StreamBadge({
+    super.key,
+    required this.info,
+    required this.onTap,
+    this.scale = 1,
+  });
 
   /// Direct play is good news, so it isn't the accent, which marks choices.
   static const direct = Color(0xFF7FD6A4);
@@ -118,74 +140,74 @@ class StreamBadge extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
-    final transcode = info.method == StreamPlayMethod.transcode;
+    final transcode = info.converted;
     final color = transcode ? converted : direct;
-    final word = switch (info.method) {
-      StreamPlayMethod.directPlay => l10n.directPlay,
-      StreamPlayMethod.directStream => l10n.directStream,
-      StreamPlayMethod.transcode => l10n.transcoding,
-    };
+    final word = info.word(l10n);
     final shade = [
       Shadow(blurRadius: 5, color: AppColors.black.withValues(alpha: 0.8)),
     ];
+    TextStyle? sized(TextStyle? style) =>
+        style?.copyWith(fontSize: (style.fontSize ?? 12) * scale);
+    final marks = Padding(
+      padding: const EdgeInsets.symmetric(vertical: 8),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Wrap(
+            spacing: 6 * scale,
+            runSpacing: 5,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              for (final mark in info.marks) _Mark(mark, scale),
+              Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Icon(
+                    transcode ? Icons.sync_rounded : Icons.bolt_rounded,
+                    size: 16 * scale,
+                    color: color,
+                    shadows: shade,
+                  ),
+                  const SizedBox(width: 2),
+                  Text(
+                    word,
+                    maxLines: 1,
+                    style: sized(text.labelMedium)?.copyWith(
+                      color: color,
+                      fontWeight: FontWeight.w600,
+                      height: 1.35,
+                      shadows: shade,
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
+          if (info.why.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(top: 4),
+              child: BidiText(
+                info.why.join(' · '),
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: sized(text.labelSmall)?.copyWith(
+                  color: AppColors.white.withValues(alpha: 0.78),
+                  height: 1.35,
+                  shadows: shade,
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+    if (onTap == null) return marks;
     return Semantics(
       button: true,
       child: InkWell(
         onTap: onTap,
         borderRadius: BorderRadius.circular(8),
-        child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: 8),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Wrap(
-                spacing: 6,
-                runSpacing: 5,
-                crossAxisAlignment: WrapCrossAlignment.center,
-                children: [
-                  for (final mark in info.marks) _Mark(mark),
-                  Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Icon(
-                        transcode ? Icons.sync_rounded : Icons.bolt_rounded,
-                        size: 16,
-                        color: color,
-                        shadows: shade,
-                      ),
-                      const SizedBox(width: 2),
-                      Text(
-                        word,
-                        maxLines: 1,
-                        style: text.labelMedium?.copyWith(
-                          color: color,
-                          fontWeight: FontWeight.w600,
-                          height: 1.35,
-                          shadows: shade,
-                        ),
-                      ),
-                    ],
-                  ),
-                ],
-              ),
-              if (info.why.isNotEmpty)
-                Padding(
-                  padding: const EdgeInsets.only(top: 4),
-                  child: BidiText(
-                    info.why.join(' · '),
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
-                    style: text.labelSmall?.copyWith(
-                      color: AppColors.white.withValues(alpha: 0.78),
-                      height: 1.35,
-                      shadows: shade,
-                    ),
-                  ),
-                ),
-            ],
-          ),
-        ),
+        child: marks,
       ),
     );
   }
@@ -193,8 +215,9 @@ class StreamBadge extends StatelessWidget {
 
 class _Mark extends StatelessWidget {
   final String word;
+  final double scale;
 
-  const _Mark(this.word);
+  const _Mark(this.word, this.scale);
 
   @override
   Widget build(BuildContext context) {
@@ -205,14 +228,17 @@ class _Mark extends StatelessWidget {
         border: Border.all(color: color.withValues(alpha: 0.55), width: 1.3),
       ),
       child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1.5),
+        padding: EdgeInsets.symmetric(
+          horizontal: 6 * scale,
+          vertical: 1.5 * scale,
+        ),
         child: Text(
           word,
           textDirection: TextDirection.ltr,
           textScaler: TextScaler.noScaling,
           style: TextStyle(
             color: color,
-            fontSize: 11,
+            fontSize: 11 * scale,
             height: 1.25,
             fontWeight: FontWeight.w700,
             letterSpacing: 0.8,

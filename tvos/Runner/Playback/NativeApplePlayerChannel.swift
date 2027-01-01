@@ -170,6 +170,8 @@ final class NativeApplePlayerChannel: NSObject, FlutterStreamHandler {
             setEngineLogForwarding((args["enabled"] as? Bool) == true)
         case "setAllowUntrustedTls":
             EngineTLS.serverTrustEvaluator = EngineTrustPolicy.evaluator(from: args)
+        case "prepareDisplay":
+            AetherPlayerWrapper.prepareDisplay(args)
         case "setClientCertificates":
             ClientIdentityStore.setClientCertificates(
                 (args["certificates"] as? [[String: Any]]) ?? [])
@@ -235,7 +237,11 @@ final class NativeApplePlayerChannel: NSObject, FlutterStreamHandler {
         case "pause":
             player?.pause()
         case "stop":
-            player?.stop()
+            if let player {
+                player.stop()
+            } else {
+                AetherPlayerWrapper.abandonPreparedDisplay()
+            }
         case "seek":
             // Through the player screen when it is up, so a seek the app sends
             // (a remote skip, a segment skip) drops any scrub in progress.

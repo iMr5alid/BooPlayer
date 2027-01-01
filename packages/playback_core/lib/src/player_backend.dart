@@ -76,6 +76,15 @@ abstract interface class SubtitleLoadingBackend {
   Stream<bool> get subtitleLoadingStream;
 }
 
+/// A backend whose screen changes its mode for a film, which takes seconds. It
+/// can start on that while the server is still being asked for the stream.
+/// Backends opt in by implementing this interface.
+abstract interface class DisplayPreparingBackend {
+  /// Gets the screen ready for the picture [videoStream] describes, in the
+  /// server's own field names.
+  Future<void> prepareDisplay(Map<String, dynamic> videoStream);
+}
+
 /// Reports which secondary subtitle controls a backend supports.
 abstract interface class SecondarySubtitleBackend {
   bool get supportsSecondarySubtitleDelay;

@@ -439,7 +439,7 @@
 			mainGroup = 97C146E51CF9000F007C117D;
 			packageReferences = (
 				781AD8BC2B33823900A9FFBB /* XCLocalSwiftPackageReference "FlutterGeneratedPluginSwiftPackage" */,
-				C40E203472430991A26271B6 /* XCRemoteSwiftPackageReference "AetherEngine" */,
+				C40E203472430991A26271B6 /* XCLocalSwiftPackageReference "../packages/AetherEngine" */,
 				22DAAC07A8F69B757A1232D1 /* XCRemoteSwiftPackageReference "libass-build" */,
 			);
 			productRefGroup = 97C146EF1CF9000F007C117D /* Products */;
@@ -1088,6 +1088,10 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
+		C40E203472430991A26271B6 /* XCLocalSwiftPackageReference "../packages/AetherEngine" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../packages/AetherEngine;
+		};
 		781AD8BC2B33823900A9FFBB /* XCLocalSwiftPackageReference "FlutterGeneratedPluginSwiftPackage" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage;
@@ -1103,14 +1107,6 @@
 				version = 0.17.5;
 			};
 		};
-		C40E203472430991A26271B6 /* XCRemoteSwiftPackageReference "AetherEngine" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/RadicalMuffinMan/AetherEngine";
-			requirement = {
-				kind = revision;
-				revision = 59b77d1dc5d307fb3cb6a03cb0f6c182a1b773db;
-			};
-		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -1120,7 +1116,7 @@
 		};
 		8786E16205A7BE349F454609 /* AetherEngine */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C40E203472430991A26271B6 /* XCRemoteSwiftPackageReference "AetherEngine" */;
+			package = C40E203472430991A26271B6 /* XCLocalSwiftPackageReference "../packages/AetherEngine" */;
 			productName = AetherEngine;
 		};
 		8920867759092118BF35ED4B /* libass */ = {

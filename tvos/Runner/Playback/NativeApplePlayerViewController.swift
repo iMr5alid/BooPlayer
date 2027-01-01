@@ -331,6 +331,9 @@ final class NativeApplePlayerViewController: UIViewController {
     private let statsStack = UIStackView()
 
     private let pauseOverlay = PauseScrimView()
+    /// What plays and how. It stands in the top left corner while the controls
+    /// are up and for as long as the film is paused.
+    private let streamBadge = StreamBadgeView()
     private let pauseHeaderLabel = UILabel()
     private let pauseTitleLabel = UILabel()
     private let pauseTextLabel = UILabel()
@@ -1120,6 +1123,14 @@ final class NativeApplePlayerViewController: UIViewController {
             pauseTextLabel.leadingAnchor.constraint(equalTo: pauseHeaderLabel.leadingAnchor),
             pauseTextLabel.widthAnchor.constraint(equalTo: pauseHeaderLabel.widthAnchor),
         ])
+
+        streamBadge.alpha = 0
+        view.insertSubview(streamBadge, aboveSubview: osdScrim)
+        NSLayoutConstraint.activate([
+            streamBadge.leftAnchor.constraint(equalTo: view.leftAnchor, constant: Self.margin),
+            streamBadge.topAnchor.constraint(equalTo: view.topAnchor, constant: 64),
+            streamBadge.widthAnchor.constraint(lessThanOrEqualToConstant: 1200),
+        ])
     }
 
     /// Sizes the paused description to this screen the way the settings preview
@@ -1442,6 +1453,7 @@ final class NativeApplePlayerViewController: UIViewController {
         trickplay.apply(args["trickplay"])
         updateTrickplay()
         parsePauseMeta(args["pauseMeta"])
+        streamBadge.apply(args["streamBadge"])
         parseLive(args)
         if !isLive, let zoom = (args["zoomMode"] as? String).flatMap(ZoomMode.init(wire:)),
             zoom != appliedZoom
@@ -2872,6 +2884,7 @@ final class NativeApplePlayerViewController: UIViewController {
         #endif
         osdScrim.alpha = shown && ready ? 1 : 0
         osdContainer.alpha = ready ? alpha : 0
+        streamBadge.alpha = shown ? alpha : (wantsPauseOverlay ? 1 : 0)
         layoutSkipButton(osdShown: shown)
         view.layoutIfNeeded()
     }
@@ -3474,16 +3487,27 @@ final class NativeApplePlayerViewController: UIViewController {
         host.removeFromParent()
     }
 
+    /// Paused with something to say about the film. It waits for the controls
+    /// to leave the screen.
+    private var wantsPauseOverlay: Bool {
+        !cinemaSkipActive && isPaused() && pauseOverview != nil
+    }
+
     private func updatePauseOverlay() {
-        let shouldShow =
-            !cinemaSkipActive && isPaused() && pauseOverview != nil && !isOsdOnScreen
+        let shouldShow = wantsPauseOverlay && !isOsdOnScreen
         let visible = pauseOverlay.alpha > 0.5
         if shouldShow && !visible, let overview = pauseOverview {
             pauseTitleLabel.text = hasLogo ? headerPrimary : (headerPrimary.isEmpty ? headerSecondary : headerPrimary)
             setPauseText(overview)
-            UIView.animate(withDuration: 0.25) { self.pauseOverlay.alpha = 1 }
+            UIView.animate(withDuration: 0.25) {
+                self.pauseOverlay.alpha = 1
+                self.streamBadge.alpha = 1
+            }
         } else if !shouldShow && visible {
-            UIView.animate(withDuration: 0.2) { self.pauseOverlay.alpha = 0 }
+            UIView.animate(withDuration: 0.2) {
+                self.pauseOverlay.alpha = 0
+                if !self.osdShown { self.streamBadge.alpha = 0 }
+            }
         }
     }
 
@@ -4774,6 +4798,96 @@ final class PaddedLabel: UILabel {
         return CGSize(
             width: size.width + insets.left + insets.right,
             height: size.height + insets.top + insets.bottom)
+    }
+}
+
+/// The marks of the Flutter StreamBadge: what the picture and the sound are,
+/// then whether the file plays as it is, with the reason under them when it
+/// doesn't.
+private final class StreamBadgeView: UIStackView {
+    private static let direct = UIColor(red: 0x7F / 255, green: 0xD6 / 255, blue: 0xA4 / 255, alpha: 1)
+    private static let converted = UIColor(red: 0xF0 / 255, green: 0xB4 / 255, blue: 0x5E / 255, alpha: 1)
+
+    private let row = UIStackView()
+    private let whyLabel = UILabel()
+    private var shown: NSDictionary?
+
+    init() {
+        super.init(frame: .zero)
+        translatesAutoresizingMaskIntoConstraints = false
+        isUserInteractionEnabled = false
+        isHidden = true
+        // The marks run left to right in every language, like the times do.
+        semanticContentAttribute = .forceLeftToRight
+        axis = .vertical
+        alignment = .leading
+        spacing = 8
+        row.semanticContentAttribute = .forceLeftToRight
+        row.axis = .horizontal
+        row.alignment = .center
+        row.spacing = 12
+        addArrangedSubview(row)
+        whyLabel.font = .systemFont(ofSize: 24, weight: .medium)
+        whyLabel.textColor = UIColor(white: 1, alpha: 0.78)
+        whyLabel.numberOfLines = 2
+        addArrangedSubview(whyLabel)
+        layer.shadowColor = UIColor.black.cgColor
+        layer.shadowOpacity = 0.8
+        layer.shadowRadius = 5
+        layer.shadowOffset = .zero
+    }
+
+    required init(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
+
+    func apply(_ raw: Any?) {
+        guard let args = raw as? [String: Any], let word = args["word"] as? String else {
+            shown = nil
+            isHidden = true
+            return
+        }
+        // Every push carries it, and it rarely changes.
+        guard shown != args as NSDictionary else { return }
+        shown = args as NSDictionary
+        isHidden = false
+
+        row.arrangedSubviews.forEach { $0.removeFromSuperview() }
+        let ink = UIColor(white: 1, alpha: 0.82)
+        for mark in (args["marks"] as? [String]) ?? [] {
+            let label = PaddedLabel()
+            label.insets = UIEdgeInsets(top: 3, left: 12, bottom: 3, right: 12)
+            label.attributedText = NSAttributedString(
+                string: mark,
+                attributes: [
+                    .font: UIFont.systemFont(ofSize: 24, weight: .bold),
+                    .foregroundColor: ink,
+                    .kern: 1.4,
+                ])
+            label.layer.cornerRadius = 8
+            label.layer.borderWidth = 2
+            label.layer.borderColor = ink.withAlphaComponent(0.45).cgColor
+            row.addArrangedSubview(label)
+        }
+
+        let isConverted = (args["converted"] as? Bool) ?? false
+        let color = isConverted ? Self.converted : Self.direct
+        let icon = UIImageView(
+            image: UIImage(
+                systemName: isConverted ? "arrow.triangle.2.circlepath" : "bolt.fill",
+                withConfiguration: UIImage.SymbolConfiguration(pointSize: 24, weight: .semibold)))
+        icon.tintColor = color
+        let wordLabel = UILabel()
+        wordLabel.text = word
+        wordLabel.font = .systemFont(ofSize: 27, weight: .semibold)
+        wordLabel.textColor = color
+        let way = UIStackView(arrangedSubviews: [icon, wordLabel])
+        way.semanticContentAttribute = .forceLeftToRight
+        way.alignment = .center
+        way.spacing = 6
+        row.addArrangedSubview(way)
+
+        let why = (args["why"] as? String) ?? ""
+        whyLabel.text = why
+        whyLabel.isHidden = why.isEmpty
     }
 }
 

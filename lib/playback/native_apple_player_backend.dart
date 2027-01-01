@@ -20,6 +20,7 @@ import 'apple_secondary_subtitle_controls.dart';
 import 'device_profile_builder.dart';
 import 'dolby_vision_av1.dart';
 import 'engine_trust.dart';
+import 'hdr_stream_capability.dart';
 import 'known_defects.dart';
 import 'letterbox_croppers.dart';
 import 'lossless_audio_bridge.dart';
@@ -29,7 +30,10 @@ import 'subtitle_fonts.dart';
 
 class NativeApplePlayerBackend
     with SubtitleDelayState, AppleSecondarySubtitleControls
-    implements PlayerBackend, SecondarySubtitleBackend {
+    implements
+        PlayerBackend,
+        SecondarySubtitleBackend,
+        DisplayPreparingBackend {
   NativeApplePlayerBackend(this._prefs) {
     _eventSub = _events.receiveBroadcastStream().listen(
       _handleEvent,
@@ -133,6 +137,7 @@ class NativeApplePlayerBackend
   Future<void> _ensurePlayerPresented({bool audioOnly = false}) async {
     if (_disposed || _playerPresented) return;
     _playerPresented = true;
+    _displayPrepared = false;
     _audioOnly = audioOnly;
     awaitingPicture.value = !audioOnly;
     // An audio delay only lasts for one player screen.
@@ -141,7 +146,15 @@ class NativeApplePlayerBackend
   }
 
   Future<void> _dismissPlayer() async {
-    if (!_playerPresented) return;
+    if (!_playerPresented) {
+      // Closed before the film came: the television goes back on its own only
+      // when a player leaves, and there was none.
+      if (_displayPrepared) {
+        _displayPrepared = false;
+        await _invoke<void>('stop');
+      }
+      return;
+    }
     _playerPresented = false;
     await _invoke<void>('dismiss');
   }
@@ -518,6 +531,19 @@ class NativeApplePlayerBackend
     });
   }
 
+  bool _displayPrepared = false;
+
+  /// A television takes up to three seconds to change into HDR or Dolby Vision,
+  /// so that starts while the server is still being asked for the stream.
+  @override
+  Future<void> prepareDisplay(Map<String, dynamic> videoStream) async {
+    if (!PlatformDetection.isAppleTV) return;
+    final picture = HdrStreamCapability.expectedPicture(videoStream);
+    if (picture == null || _disposed) return;
+    _displayPrepared = !_playerPresented;
+    await _invoke<void>('prepareDisplay', picture);
+  }
+
   @override
   Future<void> resume() async {
     // Beside the Flutter player this backend only plays while its own player
@@ -756,6 +782,9 @@ class NativeApplePlayerBackend
     double controlsDimming = 0,
     // Left out where the live playback stats aren't offered.
     Map<String, dynamic>? playbackStats,
+    // What plays and how, for the top left corner. Left out where the player
+    // has no such corner.
+    Map<String, dynamic>? streamBadge,
     List<Map<String, dynamic>> shortcuts = const [],
   }) async {
     await _invoke<void>('setUiMetadata', {
@@ -806,6 +835,7 @@ class NativeApplePlayerBackend
       'canMinimize': canMinimize,
       'controlsDimming': controlsDimming,
       'playbackStats': ?playbackStats,
+      'streamBadge': ?streamBadge,
       'shortcuts': shortcuts,
       'hideDelayMs': _prefs.resolveControlsHideDelay().inMilliseconds,
       'zoomMode': _prefs.get(UserPreferences.playerZoomMode).name,
