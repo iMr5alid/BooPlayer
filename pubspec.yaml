@@ -324,6 +324,7 @@ flutter:
     # Cartoon avatars, from Adventurer by Lisa Wischofsky (CC BY 4.0, license
     # beside them).
     - assets/avatars/
+    - assets/awards/
     - assets/fonts/
     # A font that only goes into builds. See the README beside it.
     - assets/brand_fonts/
@@ -363,6 +364,12 @@ flutter:
           weight: 600
         - asset: assets/fonts/IBMPlexSansArabic-Bold.ttf
           weight: 700
+    # Only its figures, for a title's place in a list (OFL, see the license
+    # beside it).
+    - family: OutfitNumbers
+      fonts:
+        - asset: assets/fonts/Outfit-Numbers.ttf
+          weight: 800
     - family: NeonPulseDisplay
       fonts:
         - asset: assets/fonts/Orbitron-Regular.ttf

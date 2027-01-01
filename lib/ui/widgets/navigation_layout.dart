@@ -338,8 +338,13 @@ class _NavigationLayoutState extends State<NavigationLayout>
   /// Left from the first thing on a page goes to the icon column. Most pages
   /// don't know it's there, and the key would otherwise find nothing.
   KeyEventResult _onTvKey(FocusNode _, KeyEvent event) {
+    // The menu is at the side the page reads from.
+    final rtl = amberTv && Directionality.of(context) == TextDirection.rtl;
     if (event is KeyUpEvent ||
-        event.logicalKey != LogicalKeyboardKey.arrowLeft ||
+        event.logicalKey !=
+            (rtl
+                ? LogicalKeyboardKey.arrowRight
+                : LogicalKeyboardKey.arrowLeft) ||
         !widget.showNavigationChrome) {
       return KeyEventResult.ignored;
     }
@@ -350,7 +355,9 @@ class _NavigationLayoutState extends State<NavigationLayout>
         from.context?.findAncestorWidgetOfExactType<EditableText>() != null) {
       return KeyEventResult.ignored;
     }
-    final found = from.focusInDirection(TraversalDirection.left);
+    final found = from.focusInDirection(
+      rtl ? TraversalDirection.right : TraversalDirection.left,
+    );
     final to = from.enclosingScope?.focusedChild;
     final onPage =
         found && to != null && to.ancestors.contains(_contentFocusNode);
@@ -551,6 +558,9 @@ class _NavigationLayoutState extends State<NavigationLayout>
 
   Widget _buildSidebar() {
     final content = _content;
+    // Ours is at the side the page reads from.
+    final onRight =
+        amberTv && Directionality.of(context) == TextDirection.rtl;
 
     final sidebar = ListenableBuilder(
       listenable: NavigationLayout.trailerChromeListenable,
@@ -590,7 +600,8 @@ class _NavigationLayoutState extends State<NavigationLayout>
                 Positioned.fill(child: content),
                 Positioned(
                   top: 0,
-                  left: 0,
+                  left: onRight ? null : 0,
+                  right: onRight ? 0 : null,
                   bottom: 0,
                   child: sidebar,
                 ),

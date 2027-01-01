@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'arabic_art.dart';
+import 'tmdb.dart';
 
 /// Whether films and shows go by their Arabic names or their own.
 ///
@@ -13,8 +14,9 @@ import 'arabic_art.dart';
 /// With the switch on, a title that isn't in Arabic there is shown by its
 /// Arabic name, and with it off one that was filed in Arabic gets its own name
 /// back. The missing names come from Wikidata, by the title's IMDb id and in
-/// batches, and are kept on this device. Nothing is changed on the server, and
-/// libraries, episodes and people keep the names they have.
+/// batches, and are kept on this device. Where the build has a key for TMDB its
+/// Arabic names come first, and episodes get theirs as well. Nothing is changed
+/// on the server, and libraries keep the names they have.
 class WorkTitles extends ChangeNotifier {
   WorkTitles._();
 
@@ -54,7 +56,10 @@ class WorkTitles extends ChangeNotifier {
 
   /// Reads shows by their ids from the server they're on. An episode carries
   /// its show's name and id and nothing to look the name up by.
-  Future<List<Map<String, dynamic>>> Function(String serverId, List<String> ids)?
+  Future<List<Map<String, dynamic>>> Function(
+    String serverId,
+    List<String> ids,
+  )?
   readShows;
 
   bool _wanted = false;
@@ -114,13 +119,20 @@ class WorkTitles extends ChangeNotifier {
   String? nameOf(Map<String, dynamic> raw, [String serverId = '']) {
     if (!active) return null;
     final type = raw['Type'];
+    if (type == 'Episode') return _episodeName(raw, serverId);
     if (type != 'Movie' && type != 'Series') return null;
-    if (_wanted) ArabicArt.instance.saw('${raw['Id']}', serverId);
+    final key = _wanted ? Tmdb.keyOf(raw) : null;
+    if (_wanted) ArabicArt.instance.saw('${raw['Id']}', serverId, key);
     final name = raw['Name'];
     if (name is! String || name.isEmpty) return null;
     if (type == 'Series') {
       final id = raw['Id'];
       if (id != null && raw['ProviderIds'] is Map) _shows['$id'] ??= raw;
+    }
+    if (key != null && _isOff(name)) {
+      final told = Tmdb.instance.titleOf(key, 'ar');
+      if (told != null && told.name.isNotEmpty) return told.name;
+      if (Tmdb.instance.isComing(key, 'ar')) return null;
     }
     final original = raw['OriginalTitle'];
     final ids = raw['ProviderIds'];
@@ -138,15 +150,55 @@ class WorkTitles extends ChangeNotifier {
     final name = raw['SeriesName'];
     final id = raw['SeriesId'];
     if (name is! String || id == null) return null;
-    if (_wanted) ArabicArt.instance.saw('$id', serverId);
-    if (!_isOff(name)) return null;
+    final off = _isOff(name);
+    if (_wanted) {
+      // What its pictures are looked up by is on the show itself.
+      final show = off || Tmdb.instance.ready ? showOf(raw, serverId) : null;
+      if (show != null || !Tmdb.instance.ready) {
+        ArabicArt.instance.saw(
+          '$id',
+          serverId,
+          show == null ? null : Tmdb.keyOf(show),
+        );
+      }
+    }
+    if (!off) return null;
+    final show = showOf(raw, serverId);
+    return show == null ? null : nameOf(show, serverId);
+  }
+
+  /// The show of [raw], an episode or a season, as its server has it. Null for
+  /// one that has to be read first, which is on its way then.
+  Map<String, dynamic>? showOf(Map<String, dynamic> raw, String serverId) {
+    final id = raw['SeriesId'];
+    if (!active || id == null) return null;
     final show = _shows['$id'];
-    if (show != null) return nameOf(show);
-    if (serverId.isNotEmpty && _askedShows.add('$id')) {
+    if (show == null && serverId.isNotEmpty && _askedShows.add('$id')) {
       _wantedShows.add((serverId, '$id'));
       _askSoon();
     }
-    return null;
+    return show;
+  }
+
+  /// What to call someone of the cast of [raw] in place of [name], or null to
+  /// leave it.
+  String? personIn(Map<String, dynamic> raw, String serverId, String name) {
+    if (!_wanted || !Tmdb.instance.ready || !_isOff(name)) return null;
+    final title = switch (raw['Type']) {
+      'Movie' || 'Series' => raw,
+      _ => showOf(raw, serverId),
+    };
+    return title == null ? null : Tmdb.instance.personIn(title, name);
+  }
+
+  String? _episodeName(Map<String, dynamic> raw, String serverId) {
+    final name = raw['Name'];
+    if (!_wanted || !Tmdb.instance.ready) return null;
+    if (name is! String || !_isOff(name)) return null;
+    final show = showOf(raw, serverId);
+    if (show == null) return null;
+    final told = Tmdb.instance.episodeOf(raw, show, 'ar')?.name ?? '';
+    return told.isEmpty ? null : told;
   }
 
   /// Whether [name] is in the other language than the one wanted.

@@ -6,6 +6,7 @@ import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi, PictureChoice;
 
 import '../../../booplayer/artwork_choices.dart';
+import '../../../booplayer/boo_icons.dart';
 import '../../../data/models/aggregated_item.dart';
 import '../../../data/utils/quality_marks.dart';
 import '../../../l10n/app_localizations.dart';
@@ -16,7 +17,9 @@ import '../focus/context_menu_sheet.dart';
 import '../logo_view.dart';
 import '../merged_copy_picker.dart';
 import '../offline_aware_image.dart';
+import 'amber_about.dart';
 import 'amber_quality.dart';
+import 'amber_surface.dart';
 
 /// What was picked for [item], or for its show when it's an episode.
 String? _picked(AggregatedItem item, String kind, int width) {
@@ -178,31 +181,133 @@ class AmberPicture extends StatelessWidget {
 class AmberCardFocus extends InheritedWidget {
   final bool lit;
 
-  const AmberCardFocus({super.key, required this.lit, required super.child});
+  /// Whether the card stands open, which shows where the remote is without a
+  /// ring around it.
+  final bool open;
+
+  const AmberCardFocus({
+    super.key,
+    required this.lit,
+    this.open = false,
+    required super.child,
+  });
 
   static bool? of(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<AmberCardFocus>()?.lit;
 
+  static bool isOpen(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<AmberCardFocus>()?.open ??
+      false;
+
   @override
-  bool updateShouldNotify(AmberCardFocus oldWidget) => lit != oldWidget.lit;
+  bool updateShouldNotify(AmberCardFocus oldWidget) =>
+      lit != oldWidget.lit || open != oldWidget.open;
 }
 
-/// Leaves room for the ring of a card that grows under a remote.
-Widget _captionGap(BuildContext context) => SizedBox(
-  height: AmberCardFocus.of(context) == null ? 7 : amberTvCaptionGap,
-);
+/// Tells the cards under it that they change size with the row they're in.
+/// What's on their pictures is laid out once, for a card [width] wide, and
+/// goes along with the picture from there.
+class AmberCardSizes extends InheritedWidget {
+  final double width;
+
+  /// How many times that wide they get.
+  final double most;
+
+  const AmberCardSizes({
+    super.key,
+    required this.width,
+    required this.most,
+    required super.child,
+  });
+
+  static AmberCardSizes? of(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<AmberCardSizes>();
+
+  @override
+  bool updateShouldNotify(AmberCardSizes oldWidget) =>
+      width != oldWidget.width || most != oldWidget.most;
+}
+
+/// Says that the cards under it are the large ones, whose words are larger.
+class AmberLargeWords extends InheritedWidget {
+  final bool large;
+
+  const AmberLargeWords({super.key, required this.large, required super.child});
+
+  /// How much larger they are.
+  static const double by = 1.2;
+
+  static double of(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<AmberLargeWords>()?.large ??
+          false
+      ? by
+      : 1;
+
+  @override
+  bool updateShouldNotify(AmberLargeWords oldWidget) =>
+      large != oldWidget.large;
+}
 
 const double amberTvCaptionGap = 15;
 
-Color _nameColor(BuildContext context) => AmberCardFocus.of(context) ?? false
-    ? AppColorScheme.accent
-    : AppColorScheme.onBackground;
+/// The two lines under a card's picture.
+class _Caption extends StatelessWidget {
+  final String title;
+  final String facts;
+
+  /// Drawn in the place of [facts].
+  final Widget? below;
+
+  const _Caption({required this.title, required this.facts, this.below});
+
+  @override
+  Widget build(BuildContext context) {
+    final text = Theme.of(context).textTheme;
+    final on = AppColorScheme.onBackground;
+    final lit = AmberCardFocus.of(context);
+    final by = AmberLargeWords.of(context);
+    TextStyle? sized(TextStyle? style) => by == 1
+        ? style
+        : style?.copyWith(fontSize: (style.fontSize ?? 14) * by);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        // Leaves room for the ring of a card that grows under a remote.
+        SizedBox(height: lit == null ? 7 : amberTvCaptionGap),
+        BidiText(
+          title,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: sized(text.bodyMedium)?.copyWith(
+            color: lit ?? false ? AppColorScheme.accent : on,
+            fontWeight: FontWeight.w600,
+            height: 1.3,
+          ),
+        ),
+        if (below case final below?)
+          Padding(padding: const EdgeInsets.only(top: 3), child: below)
+        else if (facts.isNotEmpty)
+          BidiText(
+            facts,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: sized(text.bodySmall)?.copyWith(
+              color: on.withValues(alpha: 0.55),
+              height: 1.3,
+            ),
+          ),
+      ],
+    );
+  }
+}
 
 /// The picture every card is made of, with a hairline edge and the ink of a
 /// press over it. Under a remote it grows a little inside a gold ring.
-class _AmberCardArt extends StatefulWidget {
+class _AmberCardArt extends StatelessWidget {
   final String? imageUrl;
   final String title;
+  final BorderRadius? radius;
   final double aspectRatio;
   final double sourceAspectRatio;
   final List<Widget> overlays;
@@ -224,14 +329,89 @@ class _AmberCardArt extends StatefulWidget {
     required this.onTap,
     required this.onLongPress,
     this.finish,
+    this.radius,
     this.overlays = const [],
   });
 
   @override
-  State<_AmberCardArt> createState() => _AmberCardArtState();
+  Widget build(BuildContext context) {
+    final on = AppColorScheme.onBackground;
+    final url = imageUrl;
+    final tint = _tint(tintFor ?? title);
+    // The name stands in for art that's missing or didn't load.
+    final placeholder = ColoredBox(
+      color: tint,
+      child: Center(
+        child: Padding(
+          padding: const EdgeInsets.all(10),
+          child: BidiText(
+            title,
+            textAlign: TextAlign.center,
+            maxLines: 3,
+            overflow: TextOverflow.ellipsis,
+            style: Theme.of(context).textTheme.bodySmall?.copyWith(
+              color: on.withValues(alpha: 0.7),
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+        ),
+      ),
+    );
+    return AmberCardShell(
+      aspectRatio: aspectRatio,
+      radius: radius,
+      onTap: onTap,
+      onLongPress: onLongPress,
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          (finish ?? (picture) => picture)(
+            url == null
+                ? placeholder
+                : OfflineAwareImage(
+                    imageUrl: url,
+                    fit: BoxFit.cover,
+                    sourceAspectRatio: sourceAspectRatio,
+                    placeholder: (_, _) => ColoredBox(color: tint),
+                    errorWidget: (_, _, _) => placeholder,
+                  ),
+          ),
+          ...overlays,
+        ],
+      ),
+    );
+  }
 }
 
-class _AmberCardArtState extends State<_AmberCardArt> {
+/// What any card can be pressed in: its corners, a hairline edge, the ink of a
+/// press, and the gold ring of a remote.
+class AmberCardShell extends StatefulWidget {
+  final double aspectRatio;
+
+  /// Its corners. The ones every card has, without any.
+  final BorderRadius? radius;
+
+  /// Said of it, when what's on it doesn't say enough.
+  final String? label;
+  final VoidCallback? onTap;
+  final VoidCallback? onLongPress;
+  final Widget child;
+
+  const AmberCardShell({
+    super.key,
+    required this.aspectRatio,
+    this.radius,
+    this.label,
+    required this.onTap,
+    this.onLongPress,
+    required this.child,
+  });
+
+  @override
+  State<AmberCardShell> createState() => _AmberCardShellState();
+}
+
+class _AmberCardShellState extends State<AmberCardShell> {
   /// Focus of its own, on a page where every card takes it by itself.
   bool _focused = false;
 
@@ -241,10 +421,17 @@ class _AmberCardArtState extends State<_AmberCardArt> {
 
   @override
   Widget build(BuildContext context) {
-    final lit = AmberCardFocus.of(context) ?? _focused;
-    final radius = ThemeRegistry.active.borders.cardRadius;
-    return AnimatedScale(
-      scale: lit ? 1.05 : 1,
+    final open = AmberCardFocus.isOpen(context);
+    final lit = (AmberCardFocus.of(context) ?? _focused) && !open;
+    final sizes = AmberCardSizes.of(context);
+    final radius = widget.radius ?? ThemeRegistry.active.borders.cardRadius;
+    final card = AnimatedScale(
+      // One that is large already needs less of it.
+      scale: !lit
+          ? 1
+          : sizes != null && sizes.most > 1
+          ? 1.03
+          : 1.05,
       duration: const Duration(milliseconds: 160),
       curve: Curves.easeOut,
       child: Stack(
@@ -273,69 +460,66 @@ class _AmberCardArtState extends State<_AmberCardArt> {
         ],
       ),
     );
+    return widget.label == null
+        ? card
+        : Semantics(
+            button: true,
+            label: widget.label,
+            excludeSemantics: true,
+            onTap: widget.onTap,
+            child: card,
+          );
   }
 
-  Widget _picture(BuildContext context, BorderRadius radius) {
-    final on = AppColorScheme.onBackground;
-    final url = widget.imageUrl;
-    final tint = _tint(widget.tintFor ?? widget.title);
-    // The name stands in for art that's missing or didn't load.
-    final placeholder = ColoredBox(
-      color: tint,
-      child: Center(
-        child: Padding(
-          padding: const EdgeInsets.all(10),
-          child: BidiText(
-            widget.title,
-            textAlign: TextAlign.center,
-            maxLines: 3,
-            overflow: TextOverflow.ellipsis,
-            style: Theme.of(context).textTheme.bodySmall?.copyWith(
-              color: on.withValues(alpha: 0.7),
-              fontWeight: FontWeight.w600,
-            ),
+  /// Laid out once for a card that changes size, and its pictures made sharp
+  /// enough for the largest it gets.
+  Widget _content(BuildContext context) {
+    final sizes = AmberCardSizes.of(context);
+    if (sizes == null || sizes.most <= 1) return widget.child;
+    final media = MediaQuery.of(context);
+    return FittedBox(
+      fit: BoxFit.fill,
+      child: SizedBox(
+        width: sizes.width,
+        height: sizes.width / widget.aspectRatio,
+        child: MediaQuery(
+          data: media.copyWith(
+            devicePixelRatio: media.devicePixelRatio * sizes.most,
           ),
-        ),
-      ),
-    );
-    return AspectRatio(
-      aspectRatio: widget.aspectRatio,
-      child: ClipRRect(
-        borderRadius: radius,
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            (widget.finish ?? (picture) => picture)(
-              url == null
-                  ? placeholder
-                  : OfflineAwareImage(
-                      imageUrl: url,
-                      fit: BoxFit.cover,
-                      sourceAspectRatio: widget.sourceAspectRatio,
-                      placeholder: (_, _) => ColoredBox(color: tint),
-                      errorWidget: (_, _, _) => placeholder,
-                    ),
-            ),
-            ...widget.overlays,
-            DecoratedBox(
-              decoration: BoxDecoration(
-                borderRadius: radius,
-                border: Border.all(color: on.withValues(alpha: 0.12)),
-              ),
-            ),
-            Material(
-              type: MaterialType.transparency,
-              child: InkWell(
-                onTap: widget.onTap,
-                onLongPress: widget.onLongPress,
-                onFocusChange: (focused) => setState(() => _focused = focused),
-              ),
-            ),
-          ],
+          child: widget.child,
         ),
       ),
     );
   }
+
+  Widget _picture(BuildContext context, BorderRadius radius) => AspectRatio(
+    aspectRatio: widget.aspectRatio,
+    child: ClipRRect(
+      borderRadius: radius,
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          _content(context),
+          DecoratedBox(
+            decoration: BoxDecoration(
+              borderRadius: radius,
+              border: Border.all(
+                color: AppColorScheme.onBackground.withValues(alpha: 0.12),
+              ),
+            ),
+          ),
+          Material(
+            type: MaterialType.transparency,
+            child: InkWell(
+              onTap: widget.onTap,
+              onLongPress: widget.onLongPress,
+              onFocusChange: (focused) => setState(() => _focused = focused),
+            ),
+          ),
+        ],
+      ),
+    ),
+  );
 }
 
 /// A quiet color of a title's own, to hold its place until its picture is in.
@@ -476,6 +660,9 @@ class AmberPosterCard extends StatelessWidget {
 
   /// The line under the name. The genre and the year, without one.
   final String? note;
+
+  /// Drawn in the place of that line.
+  final Widget? below;
   final VoidCallback? onChanged;
 
   /// Told as the title's page is opened.
@@ -488,6 +675,7 @@ class AmberPosterCard extends StatelessWidget {
     this.square = false,
     this.rank,
     this.note,
+    this.below,
     this.onChanged,
     this.onOpened,
   });
@@ -504,7 +692,6 @@ class AmberPosterCard extends StatelessWidget {
   Widget _card(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
-    final on = AppColorScheme.onBackground;
     final progress = amberProgress(item);
     final watched = progress == null && watchStateOf(item).isFullyWatched;
     final left = item.runtime == null || item.playbackPosition == null
@@ -534,7 +721,7 @@ class AmberPosterCard extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         _AmberCardArt(
-          imageUrl: amberPosterUrl(item, imageApi),
+          imageUrl: amberPosterUrl(item, imageApi, width: amberTv ? 500 : 400),
           title: title,
           aspectRatio: square ? 1 : 2 / 3,
           sourceAspectRatio: square ? 1 : 2 / 3,
@@ -587,28 +774,124 @@ class AmberPosterCard extends StatelessWidget {
               ),
           ],
         ),
-        _captionGap(context),
-        BidiText(
-          title,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-          style: text.bodyMedium?.copyWith(
-            color: _nameColor(context),
-            fontWeight: FontWeight.w600,
-            height: 1.3,
+        _Caption(title: title, facts: facts, below: below),
+      ],
+    );
+  }
+}
+
+/// What a title's place in a list is written in.
+const amberNumberFont = 'OutfitNumbers';
+
+/// A poster with its place in the list standing beside it, as tall as it is
+/// and a little behind it.
+class AmberNumbered extends StatelessWidget {
+  final int rank;
+  final Widget child;
+
+  const AmberNumbered({super.key, required this.rank, required this.child});
+
+  /// How wide it all is beside a poster [poster] wide, which is more for two
+  /// digits.
+  static double widthOf(int rank, double poster) =>
+      poster * (1 + roomOf(rank));
+
+  /// The room the number takes, in posters.
+  static double roomOf(int rank) => rank > 9 ? 1.28 : 0.64;
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, constraints) {
+      final poster = constraints.maxWidth / (1 + roomOf(rank));
+      return Stack(
+        children: [
+          PositionedDirectional(
+            start: 0,
+            top: poster * 0.195,
+            width: poster * roomOf(rank) + 5,
+            height: poster * 1.305,
+            child: _AmberNumber(rank: rank),
           ),
-        ),
-        if (facts.isNotEmpty)
-          BidiText(
-            facts,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: text.bodySmall?.copyWith(
-              color: on.withValues(alpha: 0.55),
-              height: 1.3,
+          PositionedDirectional(
+            top: 0,
+            bottom: 0,
+            end: 0,
+            width: poster,
+            child: child,
+          ),
+        ],
+      );
+    },
+  );
+}
+
+/// The number itself, drawn once and sized with the room it's given.
+class _AmberNumber extends StatelessWidget {
+  final int rank;
+
+  const _AmberNumber({required this.rank});
+
+  static const double _poster = 120;
+  static const double _size = _poster * 1.5;
+
+  @override
+  Widget build(BuildContext context) {
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    return ExcludeSemantics(
+      child: FittedBox(
+        alignment: rtl ? Alignment.topRight : Alignment.topLeft,
+        fit: BoxFit.fitHeight,
+        child: SizedBox(
+          width: _poster * AmberNumbered.roomOf(rank) + 5,
+          height: _poster * 1.305,
+          child: ShaderMask(
+            blendMode: BlendMode.srcIn,
+            shaderCallback: (_) => const LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [
+                Color(0x00E0B25C),
+                Color(0xE6F3D595),
+                Color(0xE6D9A648),
+                Color(0xE67A541D),
+              ],
+              stops: [0, 0.16, 0.52, 0.86],
+            ).createShader(const Rect.fromLTWH(0, 0, _poster * 2, _size)),
+            // Goes a little behind the poster, whichever side that's on.
+            child: OverflowBox(
+              alignment: rtl ? Alignment.topRight : Alignment.topLeft,
+              maxWidth: double.infinity,
+              maxHeight: double.infinity,
+              child: Container(
+                constraints: BoxConstraints(
+                  minWidth: _poster * AmberNumbered.roomOf(rank) + 5,
+                ),
+                padding: const EdgeInsets.only(right: _size * 0.06),
+                child: Align(
+                  alignment: rtl ? Alignment.centerLeft : Alignment.centerRight,
+                  widthFactor: 1,
+                  heightFactor: 1,
+                  child: Text(
+                    '$rank',
+                    textDirection: TextDirection.ltr,
+                    textScaler: TextScaler.noScaling,
+                    softWrap: false,
+                    style: const TextStyle(
+                      fontFamily: amberNumberFont,
+                      fontSize: _size,
+                      height: 1,
+                      leadingDistribution: TextLeadingDistribution.even,
+                      fontWeight: FontWeight.w800,
+                      letterSpacing: _size * -0.045,
+                      color: AppColors.white,
+                    ),
+                  ),
+                ),
+              ),
             ),
           ),
-      ],
+        ),
+      ),
     );
   }
 }
@@ -638,10 +921,11 @@ class _RankOnCard extends StatelessWidget {
         child: Text(
           '$rank',
           textScaler: TextScaler.noScaling,
-          style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-            color: AppColors.white,
+          style: const TextStyle(
+            fontFamily: amberNumberFont,
+            color: Color(0xFFF0CD86),
             fontSize: 28,
-            height: 1.2,
+            height: 1.25,
             fontWeight: FontWeight.w800,
           ),
         ),
@@ -701,8 +985,6 @@ class AmberResumeCard extends StatelessWidget {
 
   Widget _card(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final text = Theme.of(context).textTheme;
-    final on = AppColorScheme.onBackground;
     final episode = item.type == 'Episode';
     final title = episode ? item.seriesName ?? item.name : item.name;
     final progress = amberProgress(item);
@@ -763,27 +1045,7 @@ class AmberResumeCard extends StatelessWidget {
               ),
           ],
         ),
-        _captionGap(context),
-        BidiText(
-          title,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-          style: text.bodyMedium?.copyWith(
-            color: on,
-            fontWeight: FontWeight.w600,
-            height: 1.3,
-          ),
-        ),
-        if (facts.isNotEmpty)
-          BidiText(
-            facts,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: text.bodySmall?.copyWith(
-              color: on.withValues(alpha: 0.55),
-              height: 1.3,
-            ),
-          ),
+        _Caption(title: title, facts: facts),
       ],
     );
   }
@@ -908,12 +1170,18 @@ class AmberWideCard extends StatelessWidget {
   /// The line under the name. What the title is, without one.
   final String? note;
 
+  /// For one that takes most of the page's width.
+  final bool big;
+
   const AmberWideCard({
     super.key,
     required this.item,
     required this.imageApi,
     this.note,
+    this.big = false,
   });
+
+  static const bigRadius = BorderRadius.all(Radius.circular(20));
 
   static const double captionHeight = 46;
 
@@ -925,9 +1193,11 @@ class AmberWideCard extends StatelessWidget {
 
   Widget _card(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final text = Theme.of(context).textTheme;
-    final on = AppColorScheme.onBackground;
-    final backdrop = amberBackdropUrl(item, imageApi);
+    final backdrop = amberBackdropUrl(
+      item,
+      imageApi,
+      width: big ? 1280 : 800,
+    );
     final logo = backdrop == null ? null : amberLogoUrl(item, imageApi);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -938,43 +1208,33 @@ class AmberWideCard extends StatelessWidget {
           title: item.name,
           aspectRatio: 16 / 9,
           sourceAspectRatio: 16 / 9,
+          radius: big ? bigRadius : null,
           onTap: () => openAmberItem(context, item),
           onLongPress: () => unawaited(showContextMenu(context, item)),
           overlays: [
             if (logo != null) ...[
               const _FootShade(alpha: 0.7),
               PositionedDirectional(
-                start: 14,
-                bottom: 12,
-                child: LogoView(imageUrl: logo, maxWidth: 130, maxHeight: 48),
+                start: big ? 20 : 14,
+                bottom: big ? 18 : 12,
+                child: LogoView(
+                  imageUrl: logo,
+                  maxWidth: big ? 198 : 130,
+                  maxHeight: big ? 76 : 48,
+                ),
               ),
             ],
           ],
         ),
-        _captionGap(context),
-        BidiText(
-          item.name,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-          style: text.bodyMedium?.copyWith(
-            color: _nameColor(context),
-            fontWeight: FontWeight.w600,
-            height: 1.3,
-          ),
-        ),
-        Text(
-          note ??
+        _Caption(
+          title: item.name,
+          facts:
+              note ??
               [
                 item.type == 'Series' ? l10n.homeKindSeries : l10n.movie,
                 if (item.productionYear != null) '${item.productionYear}',
                 ...item.genres.take(1),
               ].join(' · '),
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-          style: text.bodySmall?.copyWith(
-            color: on.withValues(alpha: 0.55),
-            height: 1.3,
-          ),
         ),
       ],
     );
@@ -1061,4 +1321,253 @@ class AmberTileCard extends StatelessWidget {
       ),
     );
   }
+}
+
+/// One title to read about: its picture large, and on it what it's called, how
+/// it's rated and what it's about.
+class AmberLeadCard extends StatelessWidget {
+  final AggregatedItem item;
+  final ImageApi imageApi;
+  final double aspectRatio;
+
+  const AmberLeadCard({
+    super.key,
+    required this.item,
+    required this.imageApi,
+    this.aspectRatio = 16 / 9,
+  });
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: ArtworkChoices.instance,
+    builder: (context, _) => _card(context),
+  );
+
+  Widget _card(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final text = Theme.of(context).textTheme;
+    final logo = amberLogoUrl(item, imageApi);
+    final facts = [
+      item.type == 'Series' ? l10n.homeKindSeries : l10n.movie,
+      if (item.productionYear != null) '${item.productionYear}',
+    ].join(' · ');
+    final soft = text.bodySmall?.copyWith(
+      color: AppColors.white.withValues(alpha: 0.86),
+      height: 1.4,
+    );
+    return _AmberCardArt(
+      imageUrl:
+          amberBackdropUrl(item, imageApi, width: 1280) ??
+          amberPosterUrl(item, imageApi, width: 800),
+      title: '',
+      tintFor: item.name,
+      aspectRatio: aspectRatio,
+      sourceAspectRatio: 16 / 9,
+      radius: AmberWideCard.bigRadius,
+      onTap: () => openAmberItem(context, item),
+      onLongPress: () => unawaited(showContextMenu(context, item)),
+      overlays: [
+        DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.bottomCenter,
+              end: Alignment.topCenter,
+              colors: [
+                AppColors.black.withValues(alpha: 0.9),
+                AppColors.black.withValues(alpha: 0),
+              ],
+              stops: const [0, 0.88],
+            ),
+          ),
+        ),
+        PositionedDirectional(
+          start: 18,
+          end: 18,
+          bottom: 15,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              if (logo != null)
+                LogoView(imageUrl: logo, maxWidth: 190, maxHeight: 68)
+              else
+                BidiText(
+                  item.name,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: text.headlineSmall?.copyWith(
+                    color: AppColors.white,
+                    fontWeight: FontWeight.w700,
+                    height: 1.3,
+                  ),
+                ),
+              const SizedBox(height: 7),
+              Row(
+                spacing: 10,
+                children: [
+                  if (item.communityRating case final rating?)
+                    AmberRating(rating: rating),
+                  Flexible(
+                    child: Text(
+                      facts,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: soft,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 4),
+              AmberAbout(
+                item: item,
+                maxLines: 2,
+                style: soft?.copyWith(height: 1.5),
+              ),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// How viewers rate a title, beside a gold star.
+class AmberRating extends StatelessWidget {
+  final double rating;
+
+  const AmberRating({super.key, required this.rating});
+
+  @override
+  Widget build(BuildContext context) => Row(
+    mainAxisSize: MainAxisSize.min,
+    spacing: 4,
+    children: [
+      BooIcon(BooIcons.star, size: 13, color: AppColorScheme.accent),
+      Text(
+        rating.toStringAsFixed(1),
+        style: Theme.of(context).textTheme.bodySmall?.copyWith(
+          color: AppColors.white,
+          fontWeight: FontWeight.w600,
+        ),
+      ),
+    ],
+  );
+}
+
+/// A small wide picture with the title's logo or name on it and nothing under
+/// it.
+class AmberSmallCard extends StatelessWidget {
+  final AggregatedItem item;
+  final ImageApi imageApi;
+
+  const AmberSmallCard({super.key, required this.item, required this.imageApi});
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: ArtworkChoices.instance,
+    builder: (context, _) => _card(context),
+  );
+
+  Widget _card(BuildContext context) {
+    final backdrop = amberBackdropUrl(item, imageApi);
+    final logo = backdrop == null ? null : amberLogoUrl(item, imageApi);
+    return _AmberCardArt(
+      imageUrl: backdrop ?? amberPosterUrl(item, imageApi, width: 800),
+      title: '',
+      tintFor: item.name,
+      aspectRatio: 16 / 9,
+      sourceAspectRatio: 16 / 9,
+      onTap: () => openAmberItem(context, item),
+      onLongPress: () => unawaited(showContextMenu(context, item)),
+      overlays: [
+        const _FootShade(alpha: 0.75),
+        PositionedDirectional(
+          start: 11,
+          end: 11,
+          bottom: 9,
+          child: logo != null
+              ? Align(
+                  alignment: AlignmentDirectional.bottomStart,
+                  child: LogoView(imageUrl: logo, maxWidth: 100, maxHeight: 36),
+                )
+              : BidiText(
+                  item.name,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                    color: AppColors.white,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+        ),
+      ],
+    );
+  }
+}
+
+/// A genre's titles over two rows: one to read about, and four small ones
+/// beside it, or under it where there's no room for that.
+class AmberGenreBlock extends StatelessWidget {
+  final List<AggregatedItem> items;
+  final ImageApi imageApi;
+
+  /// Whether the large one is at the far side.
+  final bool turned;
+  final double gap;
+
+  const AmberGenreBlock({
+    super.key,
+    required this.items,
+    required this.imageApi,
+    this.turned = false,
+    this.gap = 12,
+  });
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, constraints) {
+      final beside = constraints.maxWidth >= 640;
+      Widget small(int index) => Expanded(
+        child: AmberSmallCard(
+          key: ValueKey(items[index].id),
+          item: items[index],
+          imageApi: imageApi,
+        ),
+      );
+      final lead = AmberLeadCard(
+        key: ValueKey(items.first.id),
+        item: items.first,
+        imageApi: imageApi,
+        aspectRatio: beside ? 16 / 9 : 3 / 2,
+      );
+      final four = Column(
+        mainAxisSize: MainAxisSize.min,
+        spacing: gap,
+        children: [
+          Row(spacing: gap, children: [small(1), small(2)]),
+          Row(spacing: gap, children: [small(3), small(4)]),
+        ],
+      );
+      if (!beside) {
+        return Column(
+          mainAxisSize: MainAxisSize.min,
+          spacing: gap,
+          children: [lead, four],
+        );
+      }
+      // Two small ones and the room between them are as tall as the large one
+      // when it's this wide.
+      final width = constraints.maxWidth;
+      final large = (width - gap) / 2 + gap * 7 / 18;
+      final sides = [
+        SizedBox(width: large, child: lead),
+        SizedBox(width: width - gap - large, child: four),
+      ];
+      return Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        spacing: gap,
+        children: turned ? sides.reversed.toList() : sides,
+      );
+    },
+  );
 }

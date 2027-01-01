@@ -22,9 +22,9 @@ import '../../../preference/user_preferences.dart';
 import '../../../util/focus/dpad_keys.dart';
 import '../../../util/focus/key_event_utils.dart';
 import '../../../util/game_library.dart';
-import '../../../util/media_source_summary.dart';
 import '../../../util/tv_ui_scale.dart';
 import '../../util/home_row_title_localizer.dart';
+import '../../widgets/amber/amber_about.dart';
 import '../../widgets/amber/amber_cards.dart';
 import '../../widgets/amber/amber_marks.dart';
 import '../../widgets/amber/amber_quality.dart';
@@ -36,8 +36,6 @@ import '../../widgets/focus/context_menu_sheet.dart';
 import '../../widgets/logo_view.dart';
 import '../../widgets/navigation_layout.dart';
 import '../../widgets/offline_aware_image.dart';
-import '../detail/item_detail_screen.dart'
-    show resolutionFromStreams, selectedMediaSourceForItem;
 import '../home/home_row_source.dart';
 import '../home/home_screen.dart';
 import 'amber_home.dart';
@@ -196,6 +194,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
           ? unawaited(playOnDetails(context, item as AggregatedItem))
           : _openItem(item),
       onHold: (item) => _hold(item, resume: true),
+      most: TvRow.wideGrows,
       card: (_, item, _) => AmberTvResumeCard(
         item: item as AggregatedItem,
         imageApi: _apiOf(item),
@@ -209,7 +208,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
     required List<AggregatedItem> items,
     VoidCallback? onAll,
     ValueChanged<int>? onReached,
-    bool ranked = false,
+    bool numbered = false,
     bool square = false,
   }) => TvRow.posters(
     context,
@@ -220,7 +219,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
     onAll: onAll,
     onReached: onReached,
     onChanged: () => unawaited(widget.source.refresh()),
-    ranked: ranked,
+    numbered: numbered,
     square: square,
   );
 
@@ -264,6 +263,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
       cardWidth: TvRow.wideWidth,
       cardHeight: height,
       artHeight: height,
+      most: TvRow.tileGrows,
       entries: row.items,
       onOpen: (item) {
         final library = item as AggregatedItem;
@@ -322,6 +322,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
         cardWidth: wide,
         cardHeight: wide * 9 / 16,
         artHeight: wide * 9 / 16,
+        most: TvRow.tileGrows,
         entries: shelf.tiles,
         art: (tile) => switch ((tile as HomeTile).face) {
           final face? => amberBackdropUrl(face, api),
@@ -363,7 +364,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
         title: title,
         items: shelf.items,
         onAll: all,
-        ranked: true,
+        numbered: true,
       );
     }
     return TvRow(
@@ -375,6 +376,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
       cardWidth: wide,
       cardHeight: wide * 9 / 16 + TvRow.captionOf(context),
       artHeight: wide * 9 / 16,
+      most: TvRow.wideGrows,
       entries: shelf.items,
       onAll: all,
       art: _artOf,
@@ -472,23 +474,27 @@ class _HeroWaiting extends StatelessWidget {
   const _HeroWaiting({required this.focusNode, required this.onDown});
 
   @override
-  Widget build(BuildContext context) => Focus(
-    focusNode: focusNode,
-    onKeyEvent: dpadKeyHandler(
-      onDown: onDown,
-      onLeft: NavigationLayout.focusNavbar,
-      onUp: () {},
-    ),
-    child: Stack(
-      children: [
-        Positioned(
-          top: tvPx(50),
-          right: tvSide,
-          child: AppBrand(height: tvPx(58)),
-        ),
-      ],
-    ),
-  );
+  Widget build(BuildContext context) {
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    return Focus(
+      focusNode: focusNode,
+      onKeyEvent: dpadKeyHandler(
+        onDown: onDown,
+        onLeft: rtl ? null : NavigationLayout.focusNavbar,
+        onRight: rtl ? NavigationLayout.focusNavbar : null,
+        onUp: () {},
+      ),
+      child: Stack(
+        children: [
+          PositionedDirectional(
+            top: tvPx(50),
+            end: tvSide,
+            child: AppBrand(height: tvPx(58)),
+          ),
+        ],
+      ),
+    );
+  }
 }
 
 /// The picture behind the title at the top, sharp on the side away from the
@@ -557,6 +563,8 @@ class _HeroArt extends StatelessWidget {
           DecoratedBox(
             decoration: BoxDecoration(
               gradient: LinearGradient(
+                begin: AlignmentDirectional.centerStart,
+                end: AlignmentDirectional.centerEnd,
                 colors: [
                   base.withValues(alpha: 0.6),
                   base.withValues(alpha: 0),
@@ -573,7 +581,7 @@ class _HeroArt extends StatelessWidget {
 
 /// The words and the buttons of the titles at the top of Home. It keeps the
 /// remote itself: left and right go along the buttons, and on past them to
-/// the menu on one side and the next title on the other.
+/// the menu at the side the page reads from and the next title at the other.
 class _TvHero extends StatefulWidget {
   final List<AggregatedItem> items;
   final ValueNotifier<int> shown;
@@ -654,26 +662,10 @@ class _TvHeroState extends State<_TvHero> {
       final raw = await GetIt.instance<MediaServerClient>().itemsApi.getItem(
         item.id,
       );
-      final full = AggregatedItem(
-        id: item.id,
-        serverId: item.serverId,
-        rawData: raw,
+      final marks = amberQualityOfItem(
+        AggregatedItem(id: item.id, serverId: item.serverId, rawData: raw),
       );
-      final source = selectedMediaSourceForItem(full, null);
-      if (source == null || !mounted) return;
-      final streams = mediaSourceStreams(source);
-      final audio = streams.where((s) => s['Type'] == 'Audio');
-      setState(
-        () => _quality[item.id] = amberQualityOf(
-          resolution: resolutionFromStreams(streams),
-          video: streams.where((s) => s['Type'] == 'Video').firstOrNull,
-          audio:
-              audio
-                  .where((s) => s['Index'] == source['DefaultAudioStreamIndex'])
-                  .firstOrNull ??
-              audio.firstOrNull,
-        ),
-      );
+      if (mounted) setState(() => _quality[item.id] = marks);
     } catch (error) {
       debugPrint('[Home] The quality of a title did not load: $error');
     }
@@ -708,7 +700,7 @@ class _TvHeroState extends State<_TvHero> {
     if (to >= 0 && to < _buttons) {
       setState(() => _button = to);
       _wait();
-    } else if (key.isLeftKey) {
+    } else if (to < 0) {
       NavigationLayout.focusNavbar();
     } else if (event is KeyDownEvent) {
       _next();
@@ -726,9 +718,9 @@ class _TvHeroState extends State<_TvHero> {
       onKeyEvent: _onKey,
       child: Stack(
         children: [
-          Positioned(
+          PositionedDirectional(
             top: tvPx(50),
-            right: tvSide,
+            end: tvSide,
             child: AppBrand(height: tvPx(58)),
           ),
           Positioned.fill(
@@ -855,7 +847,6 @@ class _TvHeroState extends State<_TvHero> {
     ].join(' · ');
     final marks = _quality[item.id] ?? const [];
     final rating = item.communityRating;
-    final overview = item.overview?.trim() ?? '';
     return Column(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -925,14 +916,13 @@ class _TvHeroState extends State<_TvHero> {
             ],
           ),
         ],
-        if (overview.isNotEmpty) ...[
+        if (AmberAbout.has(item)) ...[
           SizedBox(height: tvPx(18)),
           ConstrainedBox(
             constraints: BoxConstraints(maxWidth: tvPx(780)),
-            child: BidiText(
-              overview,
+            child: AmberAbout(
+              item: item,
               maxLines: 2,
-              overflow: TextOverflow.ellipsis,
               style: text.bodyLarge?.copyWith(
                 color: on.withValues(alpha: 0.85),
                 height: 1.55,

@@ -2,18 +2,50 @@ import 'dart:math' as math;
 
 import 'package:server_core/server_core.dart';
 
+import '../../booplayer/award_winners.dart';
 import '../../booplayer/trending_titles.dart';
 import '../models/aggregated_item.dart';
 import '../utils/blocked_ratings.dart';
+import '../utils/quality_marks.dart';
 import 'user_data_sync.dart';
+
+/// Winners, in order, and what each of them won, by its id.
+class AwardedTitles {
+  final List<AggregatedItem> items;
+  final Map<String, List<Award>> won;
+
+  const AwardedTitles(this.items, this.won);
+
+  List<Award> awardsOf(AggregatedItem item) => won[item.id] ?? const [];
+}
+
+/// A title with the people in it, and how good its file is.
+class WholeTitle {
+  final AggregatedItem item;
+  final List<String> marks;
+
+  const WholeTitle(this.item, this.marks);
+
+  /// The first few who act in it, by the names they go by in the app.
+  List<String> cast(int most) => [
+    for (final person in item.people)
+      if (person['Type'] == 'Actor' && '${person['Name'] ?? ''}'.isNotEmpty)
+        item.personName('${person['Name']}'),
+  ].take(most).toList();
+}
 
 /// The questions Home and Explore ask one server about its films and shows.
 class AmberCatalog {
-  AmberCatalog(this._client, {TrendingTitles? trending})
-    : _trending = trending ?? TrendingTitles();
+  AmberCatalog(
+    this._client, {
+    TrendingTitles? trending,
+    AwardWinners? winners,
+  }) : _trending = trending ?? TrendingTitles(),
+       _winners = winners ?? AwardWinners();
 
   final MediaServerClient _client;
   final TrendingTitles _trending;
+  final AwardWinners _winners;
 
   static const titles = ['Movie', 'Series'];
 
@@ -52,6 +84,46 @@ class AmberCatalog {
       enableTotalRecordCount: false,
     ),
   );
+
+  final Map<String, Future<WholeTitle>> _whole = {};
+
+  /// All there is to say about [item]. A show goes by the file of its first
+  /// episode.
+  Future<WholeTitle> whole(AggregatedItem item) =>
+      _whole[item.id] ??= _askWhole(item).onError<Object>((error, stack) {
+        _whole.remove(item.id);
+        Error.throwWithStackTrace(error, stack);
+      });
+
+  Future<WholeTitle> _askWhole(AggregatedItem item) async {
+    final show = item.type == 'Series';
+    final (raw, episodes) = await (
+      _client.itemsApi.getItem(item.id),
+      show
+          ? _client.itemsApi
+                .getItems(
+                  parentId: item.id,
+                  includeItemTypes: const ['Episode'],
+                  recursive: true,
+                  fields: 'MediaSources,MediaStreams',
+                  limit: 1,
+                  enableTotalRecordCount: false,
+                )
+                .then(parse)
+                .onError((_, _) => const [])
+          : Future.value(const <AggregatedItem>[]),
+    ).wait;
+    final whole = AggregatedItem(
+      id: item.id,
+      serverId: item.serverId,
+      rawData: raw,
+    );
+    final file = show ? episodes.firstOrNull : whole;
+    return WholeTitle(
+      whole,
+      file == null ? const [] : amberQualityOfItem(file),
+    );
+  }
 
   /// Every film and episode that was watched, the last one first.
   Future<List<AggregatedItem>> watched({int most = 10000}) async {
@@ -202,6 +274,42 @@ class AmberCatalog {
     return found;
   }
 
+  /// The films or the shows of [numbers] this server has, by the numbers TMDB
+  /// gives them.
+  Future<List<AggregatedItem>> byTmdb(String type, List<String> numbers) async {
+    if (numbers.isEmpty) return const [];
+    final response = await _client.itemsApi.getItems(
+      recursive: true,
+      includeItemTypes: [type],
+      collapseBoxSetItems: false,
+      anyProviderIdEquals: [for (final id in numbers) 'tmdb.$id'].join(','),
+      limit: numbers.length * 2,
+      fields: fields,
+      enableTotalRecordCount: false,
+    );
+    final wanted = numbers.toSet();
+    return [
+      // A server that ignores the filter would answer with anything.
+      for (final item in parse(response))
+        if (wanted.contains(item.tmdbId)) item,
+    ];
+  }
+
+  /// The newest winners of the big awards this server has, and what each of
+  /// them won, by its id.
+  Future<AwardedTitles> awarded({required bool movies, int most = 50}) async {
+    final list = await _winners.of(movies: movies);
+    final byId = {for (final winner in list) winner.id: winner.awards};
+    final items = (await _here(
+      movies ? TrendingList.movies : TrendingList.series,
+      [for (final winner in list) winner.id],
+      most,
+    )).take(most).toList();
+    return AwardedTitles(items, {
+      for (final item in items) item.id: byId[item.imdbId!.toLowerCase()]!,
+    });
+  }
+
   static const _page = 60;
 
   /// Reads every film and show of a [genre] or of [studios], a page at a time:
@@ -257,6 +365,16 @@ class AmberCatalog {
         ]).toList(),
       );
 }
+
+/// Counts the days on the viewer's own clock.
+int dayOf(DateTime now) =>
+    DateTime.utc(now.year, now.month, now.day).millisecondsSinceEpoch ~/
+    Duration.millisecondsPerDay;
+
+/// [list] in the same order all of [day], and in another one the next. Lists
+/// of one page go by a [salt] of their own.
+List<T> shuffledOn<T>(int day, List<T> list, int salt) =>
+    [...list]..shuffle(math.Random(day * 31 + salt));
 
 /// Takes from each list in turn, so none of them fills a row alone.
 List<T> takingTurns<T>(List<List<T>> lists) {

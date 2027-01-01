@@ -20,10 +20,12 @@ import 'app.dart';
 import 'booplayer/arabic_art.dart';
 import 'booplayer/artwork_choices.dart';
 import 'booplayer/home_layout.dart';
+import 'booplayer/tmdb.dart';
 import 'booplayer/trial.dart';
 import 'booplayer/work_titles.dart';
 import 'booplayer/brand_font.dart';
 import 'data/models/aggregated_item.dart';
+import 'l10n/current_app_localizations.dart';
 import 'background/watch_next_background.dart' as watch_next_bg;
 import 'data/services/carplay_service.dart';
 import 'data/services/cast/airplay_command_bridge.dart';
@@ -1051,6 +1053,10 @@ void main() async {
   if (AppScope.current.ownInterface) {
     AmberNotice.navigator = appRouter.routerDelegate.navigatorKey;
     await WorkTitles.instance.load();
+    Tmdb.instance
+      ..languageOf = (() => currentAppLocale().languageCode)
+      ..active = true;
+    await Tmdb.instance.load();
     await (ViewerProfiles.instance..active = true).load();
     await ArabicArt.instance.load();
     ArabicArt.instance

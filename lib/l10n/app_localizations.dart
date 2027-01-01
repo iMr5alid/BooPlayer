@@ -36496,6 +36496,96 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Thank you for trying the app.'**
   String get trialEndedText;
+
+  /// In the settings, as TMDB asks for
+  ///
+  /// In en, this message translates to:
+  /// **'This product uses the TMDB API but is not endorsed or certified by TMDB.'**
+  String get titleSource;
+
+  /// Numbered row on the Explore screen
+  ///
+  /// In en, this message translates to:
+  /// **'Top 10 movies this week'**
+  String get exploreTopMovies;
+
+  /// Numbered row on the Explore screen
+  ///
+  /// In en, this message translates to:
+  /// **'Top 10 shows this week'**
+  String get exploreTopSeries;
+
+  /// Row on the Explore screen
+  ///
+  /// In en, this message translates to:
+  /// **'Highest rated movies'**
+  String get exploreBestMovies;
+
+  /// Row on the Explore screen
+  ///
+  /// In en, this message translates to:
+  /// **'Highest rated shows'**
+  String get exploreBestSeries;
+
+  /// Card on the Explore screen, in two lines
+  ///
+  /// In en, this message translates to:
+  /// **'Award-winning\nmovies'**
+  String get awardMovies;
+
+  /// Card on the Explore screen, in two lines
+  ///
+  /// In en, this message translates to:
+  /// **'Award-winning\nshows'**
+  String get awardSeries;
+
+  /// An award a movie won
+  ///
+  /// In en, this message translates to:
+  /// **'Oscar'**
+  String get awardOscar;
+
+  /// An award a movie won
+  ///
+  /// In en, this message translates to:
+  /// **'BAFTA'**
+  String get awardBafta;
+
+  /// An award a movie or a show won
+  ///
+  /// In en, this message translates to:
+  /// **'Golden Globe'**
+  String get awardGlobe;
+
+  /// An award a movie won
+  ///
+  /// In en, this message translates to:
+  /// **'Critics\' Choice'**
+  String get awardCritics;
+
+  /// An award a movie won
+  ///
+  /// In en, this message translates to:
+  /// **'Palme d\'Or'**
+  String get awardPalm;
+
+  /// An award a show won
+  ///
+  /// In en, this message translates to:
+  /// **'Emmy'**
+  String get awardEmmy;
+
+  /// On a card that opened on a TV. The next press opens the title's page
+  ///
+  /// In en, this message translates to:
+  /// **'Press again for its page'**
+  String get cardPressAgain;
+
+  /// On a card that opened on a TV
+  ///
+  /// In en, this message translates to:
+  /// **'No description yet.'**
+  String get cardNoAbout;
 }
 
 class _AppLocalizationsDelegate

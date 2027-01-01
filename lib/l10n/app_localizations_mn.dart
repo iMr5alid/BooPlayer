@@ -21429,4 +21429,50 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get trialEndedText => 'Thank you for trying the app.';
+
+  @override
+  String get titleSource =>
+      'This product uses the TMDB API but is not endorsed or certified by TMDB.';
+
+  @override
+  String get exploreTopMovies => 'Top 10 movies this week';
+
+  @override
+  String get exploreTopSeries => 'Top 10 shows this week';
+
+  @override
+  String get exploreBestMovies => 'Highest rated movies';
+
+  @override
+  String get exploreBestSeries => 'Highest rated shows';
+
+  @override
+  String get awardMovies => 'Award-winning\nmovies';
+
+  @override
+  String get awardSeries => 'Award-winning\nshows';
+
+  @override
+  String get awardOscar => 'Oscar';
+
+  @override
+  String get awardBafta => 'BAFTA';
+
+  @override
+  String get awardGlobe => 'Golden Globe';
+
+  @override
+  String get awardCritics => 'Critics\' Choice';
+
+  @override
+  String get awardPalm => 'Palme d\'Or';
+
+  @override
+  String get awardEmmy => 'Emmy';
+
+  @override
+  String get cardPressAgain => 'Press again for its page';
+
+  @override
+  String get cardNoAbout => 'No description yet.';
 }

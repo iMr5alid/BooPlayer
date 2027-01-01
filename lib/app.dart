@@ -16,6 +16,7 @@ import 'package:go_router/go_router.dart';
 import 'package:playback_core/playback_core.dart';
 import 'package:window_manager/window_manager.dart';
 
+import 'booplayer/tmdb.dart';
 import 'booplayer/work_titles.dart';
 import 'auth/repositories/session_repository.dart';
 import 'data/models/achievement_models.dart';
@@ -113,6 +114,7 @@ class _MoonfinAppState extends State<MoonfinApp> {
     AppUiIdiomResolver.setOverride(_interfaceStyle);
     GlassCapability.apply(_prefs.get(UserPreferences.glassQuality));
     WorkTitles.instance.addListener(_redrawEverything);
+    Tmdb.instance.addListener(_redrawEverything);
     _prefs.addListener(_syncThemeFromPrefs);
     ThemeRegistry.changes.addListener(_syncThemeFromPrefs);
     _prefs.addListener(_syncLocaleFromPrefs);
@@ -296,6 +298,7 @@ class _MoonfinAppState extends State<MoonfinApp> {
   @override
   void dispose() {
     WorkTitles.instance.removeListener(_redrawEverything);
+    Tmdb.instance.removeListener(_redrawEverything);
     _prefs.removeListener(_syncThemeFromPrefs);
     ThemeRegistry.changes.removeListener(_syncThemeFromPrefs);
     _prefs.removeListener(_syncLocaleFromPrefs);

@@ -21593,4 +21593,50 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get trialEndedText => 'شكرًا لأنك جرّبت التطبيق.';
+
+  @override
+  String get titleSource =>
+      'معلومات الأعمال وصورها من TMDB. التطبيق غير معتمد من TMDB ولا تابع له.';
+
+  @override
+  String get exploreTopMovies => 'أفضل 10 أفلام هذا الأسبوع';
+
+  @override
+  String get exploreTopSeries => 'أفضل 10 مسلسلات هذا الأسبوع';
+
+  @override
+  String get exploreBestMovies => 'أعلى الأفلام تقييمًا';
+
+  @override
+  String get exploreBestSeries => 'أعلى المسلسلات تقييمًا';
+
+  @override
+  String get awardMovies => 'أفلام حائزة\nعلى جوائز';
+
+  @override
+  String get awardSeries => 'مسلسلات حائزة\nعلى جوائز';
+
+  @override
+  String get awardOscar => 'أوسكار';
+
+  @override
+  String get awardBafta => 'بافتا';
+
+  @override
+  String get awardGlobe => 'غولدن غلوب';
+
+  @override
+  String get awardCritics => 'اختيار النقاد';
+
+  @override
+  String get awardPalm => 'السعفة الذهبية';
+
+  @override
+  String get awardEmmy => 'إيمي';
+
+  @override
+  String get cardPressAgain => 'اضغط مرة ثانية لصفحة العمل';
+
+  @override
+  String get cardNoAbout => 'ما له وصف بعد.';
 }

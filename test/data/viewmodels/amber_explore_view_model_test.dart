@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:moonfin/booplayer/award_winners.dart';
 import 'package:moonfin/booplayer/trending_titles.dart';
 import 'package:moonfin/data/viewmodels/amber_explore_view_model.dart';
 import 'package:server_core/server_core.dart';
@@ -31,6 +32,8 @@ class _Items extends Fake implements ItemsApi {
   bool fails = false;
   String? watched;
   Completer<void>? hold;
+  List<String> genres = const [];
+  int wholes = 0;
 
   @override
   dynamic noSuchMethod(Invocation invocation) {
@@ -41,6 +44,32 @@ class _Items extends Fake implements ItemsApi {
           _title(watched!),
           _title('m30', played: true),
           for (var i = 31; i < 36; i++) _title('m$i'),
+        ],
+      });
+    }
+    if (invocation.memberName == #getGenres) {
+      return fails
+          ? Future<Map<String, dynamic>>.error(Exception('offline'))
+          : Future.value(<String, dynamic>{
+              'Items': [
+                for (final name in genres) {'Name': name},
+              ],
+            });
+    }
+    if (invocation.memberName == #getItem) {
+      wholes++;
+      return Future.value(<String, dynamic>{
+        ..._title('m1'),
+        'People': [
+          {'Name': 'Director', 'Type': 'Director'},
+          for (var i = 0; i < 6; i++) {'Name': 'Actor $i', 'Type': 'Actor'},
+        ],
+        'MediaSources': [
+          {
+            'MediaStreams': [
+              {'Type': 'Video', 'Width': 3840, 'Height': 2160},
+            ],
+          },
         ],
       });
     }
@@ -95,14 +124,40 @@ class _Client extends Fake implements MediaServerClient {
   final ItemsApi itemsApi;
 }
 
+class _Winners extends Fake implements AwardWinners {
+  List<AwardWinner> list = [
+    for (var i = 1; i <= 4; i++)
+      AwardWinner('tt${1000 + i}', 2030 - i, 1, [
+        if (i == 1) Award.oscar,
+        Award.bafta,
+      ]),
+    const AwardWinner('tt2001', 2029, 1, [Award.emmy]),
+  ];
+  Completer<void>? hold;
+
+  @override
+  Future<List<AwardWinner>> of({required bool movies}) async {
+    await hold?.future;
+    return [
+      for (final one in list)
+        if (one.isMovie == movies) one,
+    ];
+  }
+}
+
 class _Trending extends Fake implements TrendingTitles {
   Map<TrendingList, List<String>> lists = {
     TrendingList.movies: [for (var i = 1; i <= 30; i++) 'tt${1000 + i}'],
     TrendingList.series: [for (var i = 1; i <= 30; i++) 'tt${2000 + i}'],
-    TrendingList.bestMovies: ['tt1009', 'tt9999', 'tt1007'],
+    TrendingList.bestMovies: ['tt1009', 'tt9999', 'tt1007', 'tt1011'],
     TrendingList.bestSeries: ['tt2008'],
   };
-  Map<String, double> ratings = {'tt1007': 9.1, 'tt2008': 8.5, 'tt1009': 7.2};
+  Map<String, double> ratings = {
+    'tt1007': 9.1,
+    'tt2008': 8.5,
+    'tt1009': 8.2,
+    'tt1011': 8.1,
+  };
   final refreshed = <TrendingList>[];
 
   @override
@@ -119,14 +174,20 @@ class _Trending extends Fake implements TrendingTitles {
 void main() {
   late _Items api;
   late _Trending trending;
+  late _Winners winners;
   late AmberExploreViewModel vm;
+  var today = DateTime(2030, 3, 1, 12);
 
   setUp(() {
     api = _Items();
     trending = _Trending();
+    winners = _Winners();
+    today = DateTime(2030, 3, 1, 12);
     vm = AmberExploreViewModel(
       _Client(api),
       trending: trending,
+      winners: winners,
+      clock: () => today,
       searchDelay: Duration.zero,
     );
   });
@@ -139,41 +200,110 @@ void main() {
       .map((item) => item.id)
       .toList();
 
-  test('opens on ready rows in the order of the outside list', () async {
+  ExploreShelf? shelf(ExploreShelfKind kind) =>
+      vm.shelves.where((shelf) => shelf.kind == kind).firstOrNull;
+
+  test('the top ten are in the order of the outside list', () async {
     await vm.load();
-    expect(ids(ExploreShelfKind.trending), [
-      'm1', 's1', 'm2', 's2', 'm3', 's3', 'm4', 's4', 'm5', 's5', //
+    expect(ids(ExploreShelfKind.topMovies), [
+      for (var i = 1; i <= 10; i++) 'm$i',
     ]);
-    expect(ids(ExploreShelfKind.movies)!.first, 'm6');
-    expect(ids(ExploreShelfKind.series)!.first, 's6');
-    expect(vm.lead!.id, 'm1');
+    expect(ids(ExploreShelfKind.topSeries), [
+      for (var i = 1; i <= 10; i++) 's$i',
+    ]);
     expect(vm.isLoading, isFalse);
+  });
+
+  test('the large cards change with the day, not with every visit', () async {
+    await vm.load();
+    final first = ids(ExploreShelfKind.popular)!;
+    expect(first, hasLength(8));
+    // Films and shows both.
+    expect(first.where((id) => id.startsWith('s')), hasLength(4));
+    await vm.refresh();
+    expect(ids(ExploreShelfKind.popular), first);
+    today = DateTime(2030, 3, 2, 1);
+    await vm.load();
+    expect(ids(ExploreShelfKind.popular), isNot(first));
   });
 
   test('a title the server does not have is left out', () async {
     api.library = 2;
     await vm.load();
-    expect(ids(ExploreShelfKind.trending), ['m1', 's1', 'm2', 's2']);
-    // Nothing left past the numbered row.
-    expect(ids(ExploreShelfKind.movies), isNull);
-    // One match out of four isn't a row.
-    expect(ids(ExploreShelfKind.best), isNull);
+    // Two aren't a row.
+    expect(ids(ExploreShelfKind.topMovies), isNull);
+    expect(ids(ExploreShelfKind.popular), hasLength(4));
+    expect(ids(ExploreShelfKind.bestMovies), isNull);
   });
 
-  test('the best row goes by the outside rating, whatever the server says', () async {
+  test('a best row goes by the outside rating, whatever the server says', () async {
     api.ratings = {'m9': 9.9, 'm7': 1};
     await vm.load();
-    expect(ids(ExploreShelfKind.best), ['m7', 's8', 'm9']);
+    expect(ids(ExploreShelfKind.bestMovies), ['m7', 'm9', 'm11']);
+    expect(ids(ExploreShelfKind.bestSeries), isNull);
   });
 
-  test('the best row leaves out what is unrated or not that good', () async {
+  test('a best row leaves out what is unrated or not that good', () async {
     // The source lists both, so its own order can't be trusted.
     trending.lists[TrendingList.bestMovies] = [
       for (var i = 1; i <= 30; i++) 'tt${1000 + i}',
     ];
-    trending.ratings = {...trending.ratings, 'tt1001': 5.8, 'tt1030': 9.4};
+    trending.ratings = {...trending.ratings, 'tt1001': 7.9, 'tt1030': 9.4};
     await vm.load();
-    expect(ids(ExploreShelfKind.best), ['m30', 'm7', 's8', 'm9']);
+    expect(ids(ExploreShelfKind.bestMovies), ['m30', 'm7', 'm9', 'm11']);
+  });
+
+  test('two genres of the day, with no title in both', () async {
+    api.genres = ['Action', 'Drama', 'Comedy'];
+    await vm.load();
+    final first = shelf(ExploreShelfKind.firstGenre)!;
+    final second = shelf(ExploreShelfKind.secondGenre)!;
+    expect(first.genre!.name, isNot(second.genre!.name));
+    expect(first.items, hasLength(AmberExploreViewModel.genreSize));
+    expect(second.items, hasLength(AmberExploreViewModel.genreSize));
+    expect(
+      {for (final item in first.items) item.id}.intersection({
+        for (final item in second.items) item.id,
+      }),
+      isEmpty,
+    );
+    expect(shelf(ExploreShelfKind.genres)!.tiles, hasLength(3));
+  });
+
+  test('the winners this server has, with what each of them won', () async {
+    await vm.load();
+    final awards = shelf(ExploreShelfKind.awards)!;
+    expect(awards.movies!.items.map((item) => item.id), [
+      'm1', 'm2', 'm3', 'm4', //
+    ]);
+    expect(awards.movies!.awardsOf(awards.movies!.items.first), [
+      Award.oscar,
+      Award.bafta,
+    ]);
+    // One show is no list.
+    expect(awards.series, isNull);
+  });
+
+  test('nothing comes in over what is already there', () async {
+    winners.hold = Completer();
+    final loading = vm.load();
+    await pumpEventQueue();
+    expect(shelf(ExploreShelfKind.topSeries), isNotNull);
+    expect(vm.shelves.last.kind, ExploreShelfKind.topSeries);
+    winners.hold!.complete();
+    await loading;
+    expect(shelf(ExploreShelfKind.awards), isNotNull);
+    expect(vm.shelves.last.kind, ExploreShelfKind.newHere);
+  });
+
+  test('all there is about a title is asked for once', () async {
+    await vm.load();
+    final item = shelf(ExploreShelfKind.topMovies)!.items.first;
+    final whole = await vm.whole(item);
+    await vm.whole(item);
+    expect(whole.cast(4), ['Actor 0', 'Actor 1', 'Actor 2', 'Actor 3']);
+    expect(whole.marks, ['4K']);
+    expect(api.wholes, 1);
   });
 
   test('a row grows around the last title watched, without seen ones', () async {
@@ -188,6 +318,7 @@ void main() {
 
   test('without the outside lists the server still fills the page', () async {
     trending.lists = {};
+    winners.list = [];
     await vm.load();
     expect(vm.shelves.map((shelf) => shelf.kind), [ExploreShelfKind.newHere]);
     expect(vm.failed, isFalse);
@@ -210,7 +341,7 @@ void main() {
     api.fails = true;
     await vm.refresh();
     expect(vm.failed, isFalse);
-    expect(ids(ExploreShelfKind.trending), hasLength(10));
+    expect(ids(ExploreShelfKind.topMovies), hasLength(10));
   });
 
   test('search pages on from where the last one stopped, then stops', () async {

@@ -25,12 +25,16 @@ class DetailCastRow extends StatelessWidget {
   final List<Map<String, dynamic>> people;
   final ImageApi imageApi;
   final String? serverId;
+
+  /// What to call someone, when that isn't the name the server has.
+  final String Function(String name)? nameOf;
   final ScrollController? scrollController;
   final FocusNode? firstItemFocusNode;
   final KeyEventResult Function(int index, KeyEvent event)? onItemKeyEvent;
   final VoidCallback? onNavigateUp;
 
   const DetailCastRow({
+    this.nameOf,
     required this.people,
     required this.imageApi,
     this.serverId,
@@ -65,7 +69,8 @@ class DetailCastRow extends StatelessWidget {
             SizedBox(width: isMobile ? 12 : 16 * desktopScale),
         itemBuilder: (context, index) {
           final person = people[index];
-          final name = person['Name'] as String? ?? '';
+          final own = person['Name'] as String? ?? '';
+          final name = nameOf?.call(own) ?? own;
           final role = person['Role'] as String?;
           final personId = person['Id']?.toString();
           final tag = person['PrimaryImageTag'] as String?;

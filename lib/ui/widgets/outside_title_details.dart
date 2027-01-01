@@ -25,7 +25,7 @@ AggregatedItem withOutsideDetails(
         'Genres': genres,
       if (item.runTimeTicks == null && ticks != null && ticks > 0)
         'RunTimeTicks': ticks,
-      if ((item.overview ?? '').isEmpty && (overview ?? '').isNotEmpty)
+      if ((item.serverOverview ?? '').isEmpty && (overview ?? '').isNotEmpty)
         'Overview': overview,
     },
   );

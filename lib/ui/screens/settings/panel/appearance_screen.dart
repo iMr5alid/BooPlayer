@@ -177,14 +177,28 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                 adaptiveListSection(
                   children: [
                     const _ArabicTitlesTile(),
-                    _TvSettingsListTile(
-                      leading: const Icon(Icons.image_search_rounded),
-                      title: Text(l10n.arabicArtCheck),
-                      subtitle: Text(l10n.arabicArtCheckNote),
-                      onTap: () => context.pushSettingsScreen(
-                        const ArabicArtCheckScreen(),
+                    if (Tmdb.instance.ready)
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
+                        child: Text(
+                          l10n.titleSource,
+                          style: Theme.of(context).textTheme.bodySmall
+                              ?.copyWith(
+                                color: AppColorScheme.onSurface.withValues(
+                                  alpha: 0.55,
+                                ),
+                              ),
+                        ),
+                      )
+                    else
+                      _TvSettingsListTile(
+                        leading: const Icon(Icons.image_search_rounded),
+                        title: Text(l10n.arabicArtCheck),
+                        subtitle: Text(l10n.arabicArtCheckNote),
+                        onTap: () => context.pushSettingsScreen(
+                          const ArabicArtCheckScreen(),
+                        ),
                       ),
-                    ),
                   ],
                 ),
               if (!PlatformDetection.useMobileUi)

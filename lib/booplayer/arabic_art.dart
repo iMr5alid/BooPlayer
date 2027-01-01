@@ -6,13 +6,15 @@ import 'package:server_core/server_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'artwork_choices.dart';
+import 'tmdb.dart';
 
 /// Arabic posters and logos for films and shows, for as long as their names
 /// are shown in Arabic.
 ///
-/// The server already knows every picture its sources have for a title, so it's
-/// asked for the ones on the screen, a few at a time, and the first Arabic one
-/// stands in for the server's own. What it answered is kept on this device, a
+/// TMDB is asked for them where the build has a key for it. Otherwise, and for
+/// a logo it doesn't have, the server is: it already knows every
+/// picture its sources have for a title, so it's asked for the ones on the
+/// screen, a few at a time, and the first Arabic one stands in for its own. What it answered is kept on this device, a
 /// title without one included, so each is asked about once. Nothing is changed
 /// on the server, and a title without an Arabic picture keeps the one it has.
 class ArabicArt {
@@ -75,6 +77,9 @@ class ArabicArt {
   /// its id alone, which says nothing about what it's the picture of.
   final Map<String, String> _servers = {};
 
+  /// What TMDB knows it by.
+  final Map<String, String> _titles = {};
+
   /// Drawn before it was known to be a film or a show.
   final Map<String, Set<ImageType>> _drawn = {};
   final List<(String, String, ImageType)> _waiting = [];
@@ -110,11 +115,20 @@ class ArabicArt {
     }
   }
 
-  /// Says that [itemId] is a film or a show on [serverId].
-  void saw(String itemId, String serverId) {
+  /// Says that [itemId] is a film or a show on [serverId], which [title] names
+  /// for TMDB.
+  void saw(String itemId, String serverId, [String? title]) {
     if (!_on || itemId.isEmpty || serverId.isEmpty) return;
-    if (_servers[itemId] == serverId) return;
+    if (_servers[itemId] == serverId &&
+        (title == null || _titles[itemId] == title)) {
+      return;
+    }
     _servers[itemId] = serverId;
+    if (title != null) _titles[itemId] = title;
+    if (title != null && Tmdb.instance.ready) {
+      if (_drawn.remove(itemId) != null) _tell();
+      return;
+    }
     for (final type in _drawn.remove(itemId) ?? const <ImageType>{}) {
       if (_found[_key(serverId, itemId, type)]?.url != null) {
         _tell();
@@ -133,6 +147,16 @@ class ArabicArt {
     if (server == null) {
       if (_drawn.length < 1000) (_drawn[itemId] ??= {}).add(type);
       return null;
+    }
+    final title = _titles[itemId];
+    if (title != null && Tmdb.instance.ready) {
+      final told = Tmdb.instance.titleOf(title, 'ar');
+      if (told == null && Tmdb.instance.isComing(title, 'ar')) return null;
+      final logo = type == ImageType.logo;
+      final path = (logo ? told?.logo : told?.poster) ?? '';
+      if (path.isNotEmpty) return Tmdb.picture(path);
+      // Other sources have logos it doesn't. Posters they hardly do.
+      if (told != null && !logo) return null;
     }
     final known = _found[_key(server, itemId, type)];
     if (known?.url case final url?) return url;
@@ -279,6 +303,7 @@ class ArabicArt {
     _found = {};
     _nothing.clear();
     _servers.clear();
+    _titles.clear();
     _drawn.clear();
     _waiting.clear();
     _asking.clear();

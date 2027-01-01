@@ -13,6 +13,7 @@ import '../../../util/focus/scroll_utils.dart';
 import '../staggered_build.dart';
 import 'context_action.dart';
 import 'hub_focus_memory.dart';
+import 'lifted_list.dart';
 import 'row_glide.dart';
 
 const _kSelectLongPressDuration = Duration(milliseconds: 500);
@@ -75,6 +76,13 @@ class LockedFocusRow<T> extends StatefulWidget {
   /// to each card, and the caller sizes its cards from it.
   final RowGlide? glide;
 
+  /// Ticks while the answers of [itemExtentOf] and [heightOf] move. The cards
+  /// are laid out again each time, and not built again.
+  final Listenable? extents;
+
+  /// The height of the row while [extents] moves it, in place of [height].
+  final double Function()? heightOf;
+
   const LockedFocusRow({
     super.key,
     required this.items,
@@ -100,15 +108,17 @@ class LockedFocusRow<T> extends StatefulWidget {
     this.itemKey,
     this.glide,
     this.itemExtentOf,
+    this.extents,
+    this.heightOf,
     this.playItemOf,
-  });
+  }) : assert(extents == null || itemExtentOf != null);
 
   @override
   State<LockedFocusRow<T>> createState() => LockedFocusRowState<T>();
 }
 
 class LockedFocusRowState<T> extends State<LockedFocusRow<T>>
-    with SingleTickerProviderStateMixin {
+    with TickerProviderStateMixin {
   late FocusNode _focusNode;
   bool _ownsFocusNode = false;
   late ScrollController _scrollController;
@@ -148,7 +158,11 @@ class LockedFocusRowState<T> extends State<LockedFocusRow<T>>
     widget.glide?.reset(_focusedIndex);
     _syncItemKeys();
     _focusNode.addListener(_onRowFocusChange);
-    WidgetsBinding.instance.addPostFrameCallback((_) => _arriving = false);
+    widget.extents?.addListener(_keep);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _arriving = false;
+      _built.clear();
+    });
   }
 
   @override
@@ -182,6 +196,11 @@ class LockedFocusRowState<T> extends State<LockedFocusRow<T>>
         widget.itemKey != oldWidget.itemKey) {
       _syncItemKeys();
     }
+    _built.clear();
+    if (widget.extents != oldWidget.extents) {
+      oldWidget.extents?.removeListener(_keep);
+      widget.extents?.addListener(_keep);
+    }
     if (_hasRowFocus && widget.items.isNotEmpty && _focusedIndex < widget.items.length) {
       final oldItem = (oldWidget.items.length > _focusedIndex)
           ? oldWidget.items[_focusedIndex]
@@ -197,6 +216,8 @@ class LockedFocusRowState<T> extends State<LockedFocusRow<T>>
   void dispose() {
     _selectHoldTimer?.cancel();
     _glideTicker?.dispose();
+    widget.extents?.removeListener(_keep);
+    _going?.dispose();
     _focusNode.removeListener(_onRowFocusChange);
     if (_ownsFocusNode) _focusNode.dispose();
     if (_ownsScrollController) _scrollController.dispose();
@@ -234,6 +255,9 @@ class LockedFocusRowState<T> extends State<LockedFocusRow<T>>
     _indexByKey = indexByKey;
   }
 
+  /// The cards as they were built, for a row whose cards only change size.
+  final Map<int, Widget> _built = {};
+
   /// Lets the list find a moved child by key instead of rebuilding it, which
   /// is what makes a prepend as cheap as an append.
   int? _itemIndexForKey(Key key) => _indexByKey[key];
@@ -246,6 +270,48 @@ class LockedFocusRowState<T> extends State<LockedFocusRow<T>>
     _setFocusedIndex(clamped);
     _focusNode.requestFocus();
     _scrollToIndex(clamped);
+  }
+
+  /// Where the row scrolls to for the card the remote is on or was last on.
+  /// Its length is the one [LockedFocusRow.itemExtentOf] gives now, which the
+  /// list knows only once it's laid out.
+  double _restingOffset() {
+    final padding = widget.padding.resolve(Directionality.of(context));
+    final length =
+        _offsetOf(widget.items.length) -
+        widget.itemSpacing +
+        padding.horizontal;
+    final room = length - _scrollController.position.viewportDimension;
+    return (_offsetOf(_focusedIndex) + widget.leadingPadding).clamp(
+      0.0,
+      room < 0 ? 0.0 : room,
+    );
+  }
+
+  /// Brings the card the remote went to where the row rests on it.
+  AnimationController? _going;
+  double _goingFrom = 0;
+  bool _keepsOnce = false;
+
+  /// Keeps to the card the remote is on while the cards change size around it.
+  void _keep() {
+    if (!mounted || !_scrollController.hasClients || widget.items.isEmpty) {
+      return;
+    }
+    final position = _scrollController.position;
+    if (!position.hasContentDimensions) return;
+    final wanted =
+        _restingOffset() +
+        _goingFrom * (1 - Curves.easeOutCubic.transform(_going?.value ?? 1));
+    final to = wanted.clamp(position.minScrollExtent, position.maxScrollExtent);
+    if (to != position.pixels) position.jumpTo(to);
+    // The list isn't as long yet as it's about to be.
+    if (wanted - to < 0.5 || _keepsOnce) return;
+    _keepsOnce = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _keepsOnce = false;
+      _keep();
+    });
   }
 
   /// Takes up and shows the card the row's memory holds without taking focus,
@@ -309,6 +375,17 @@ class LockedFocusRowState<T> extends State<LockedFocusRow<T>>
       return;
     }
     if (!_scrollController.hasClients) return;
+    if (widget.extents != null) {
+      _goingFrom = _scrollController.offset - _restingOffset();
+      if (_goingFrom.abs() >= 1) {
+        final going = _going ??= AnimationController(
+          vsync: this,
+          duration: const Duration(milliseconds: 260),
+        )..addListener(_keep);
+        unawaited(going.forward(from: 0));
+      }
+      return;
+    }
     final drift = _layoutDrift();
     scrollListToOffset(
       _scrollController,
@@ -509,14 +586,63 @@ class LockedFocusRowState<T> extends State<LockedFocusRow<T>>
     return KeyEventResult.ignored;
   }
 
+  /// The list for cards that change size under the remote.
+  Widget _movingList() {
+    final direction = Directionality.of(context);
+    Widget card(int index) => _built[index] ??= Padding(
+      key: _itemKeys[index],
+      padding: EdgeInsetsDirectional.only(
+        end: index == widget.items.length - 1 ? 0 : widget.itemSpacing,
+      ),
+      child: _RowItem<T>(
+        index: index,
+        item: widget.items[index],
+        focusedIndex: _focusedIndexNotifier,
+        rowHasFocus: _hasRowFocusNotifier,
+        stagger: _arriving,
+        width: widget.itemExtentOf!(index),
+        builder: widget.itemBuilder,
+      ),
+    );
+    return ListenableBuilder(
+      listenable: widget.extents!,
+      builder: (context, _) => SizedBox(
+        height: widget.heightOf?.call() ?? widget.height,
+        child: CustomScrollView(
+          controller: _scrollController,
+          scrollDirection: Axis.horizontal,
+          clipBehavior: widget.clipBehavior,
+          slivers: [
+            SliverPadding(
+              padding: widget.padding.resolve(direction),
+              sliver: SliverLiftedList(
+                lifted: _focusedIndexNotifier,
+                itemExtentBuilder: (index, _) => index >= widget.items.length
+                    ? null
+                    : widget.itemExtentOf!(index) +
+                          (index == widget.items.length - 1
+                              ? 0
+                              : widget.itemSpacing),
+                delegate: SliverChildBuilderDelegate(
+                  (context, index) => card(index),
+                  childCount: widget.items.length,
+                  findChildIndexCallback: _itemIndexForKey,
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Focus(
       focusNode: _focusNode,
       autofocus: widget.autofocus,
       onKeyEvent: _onKeyEvent,
-      child: SizedBox(
-        height: widget.height,
+      child: widget.extents != null ? _movingList() : SizedBox(        height: widget.height,
         child: ListView.separated(
           controller: _scrollController,
           scrollDirection: Axis.horizontal,

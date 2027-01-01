@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
-export '../../../data/utils/quality_marks.dart' show amberQualityOf;
+export '../../../data/utils/quality_marks.dart' show amberQualityOf, amberQualityOfItem;
 
 /// The marks of `amberQualityOf` drawn the way a player's box or a TV shows
 /// them, to be read at a glance. There is nothing to press.

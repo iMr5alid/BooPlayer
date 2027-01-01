@@ -29,6 +29,9 @@ class AmberListScreen<T> extends StatefulWidget {
   /// What a card needs under its picture, before the text is scaled.
   final double caption;
 
+  /// What stands between the title and the grid.
+  final WidgetBuilder? head;
+
   const AmberListScreen({
     super.key,
     required this.title,
@@ -36,6 +39,7 @@ class AmberListScreen<T> extends StatefulWidget {
     required this.card,
     required this.wide,
     required this.caption,
+    this.head,
   });
 
   /// Titles as posters.
@@ -183,6 +187,8 @@ class _AmberListScreenState<T> extends State<AmberListScreen<T>> {
               ),
             ),
           ),
+          if (widget.head != null && _entries.isNotEmpty)
+            SliverToBoxAdapter(child: Builder(builder: widget.head!)),
           SliverPadding(
             padding: const EdgeInsets.symmetric(horizontal: 20),
             sliver: SliverGrid.builder(

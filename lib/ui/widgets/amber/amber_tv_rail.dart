@@ -58,8 +58,8 @@ enum TvRailTab {
   };
 }
 
-/// The TV's menu: bare icons down the left of the screen under the viewer's
-/// picture. With the remote on it, it widens and says their names.
+/// The TV's menu: bare icons down the side the page reads from, under the
+/// viewer's picture. With the remote on it, it widens and says their names.
 ///
 /// One node holds the remote for the whole column, so a page moving the focus
 /// around never ends up in it by accident.
@@ -100,6 +100,9 @@ class _AmberTvRailState extends State<AmberTvRail> with RouteAware {
   int _library = 0;
 
   bool get _open => _node.hasFocus;
+
+  /// Whether it's on the right, with the page to the left of it.
+  bool get _rtl => Directionality.of(context) == TextDirection.rtl;
 
   int get _activeTab {
     final route = widget.activeRoute ?? '';
@@ -191,10 +194,10 @@ class _AmberTvRailState extends State<AmberTvRail> with RouteAware {
     final key = event.logicalKey;
     if (key.isUpKey || key.isDownKey) {
       _step(key.isUpKey ? -1 : 1);
-    } else if (key.isRightKey) {
-      _leave();
-    } else if (!key.isLeftKey) {
+    } else if (!key.isLeftKey && !key.isRightKey) {
       return KeyEventResult.ignored;
+    } else if (key.isLeftKey == _rtl) {
+      _leave();
     }
     return KeyEventResult.handled;
   }
@@ -304,6 +307,8 @@ class _AmberTvRailState extends State<AmberTvRail> with RouteAware {
       width: _open ? _wide : tvRailWidth,
       decoration: BoxDecoration(
         gradient: LinearGradient(
+          begin: AlignmentDirectional.centerStart,
+          end: AlignmentDirectional.centerEnd,
           colors: [
             base.withValues(alpha: _open ? 0.96 : 0),
             base.withValues(alpha: _open ? 0.9 : 0),
@@ -312,70 +317,65 @@ class _AmberTvRailState extends State<AmberTvRail> with RouteAware {
           stops: const [0, 0.62, 1],
         ),
       ),
-      // The icons stay on the left and the names run to the right of them,
-      // whichever way the page reads.
-      child: Directionality(
-        textDirection: TextDirection.ltr,
-        child: Stack(
-          children: [
-            Positioned(
-              left: 0,
-              right: 0,
-              top: tvPx(40),
-              child: _entry(
-                lit: _open && !_inLibraries && _at < 0,
-                label: _nav.userName,
-                onTap: () {
-                  _enter(-1);
-                  _press();
-                },
-                icon: BottomNavAvatar(
-                  imageUrl: _nav.userImageUrl,
-                  name: _nav.userName,
-                  avatar: _nav.avatar,
-                  size: tvPx(66),
-                  ring: _open && !_inLibraries && _at < 0
-                      ? AppColorScheme.accent
-                      : on.withValues(alpha: 0.18),
-                  fallbackColor: on,
-                ),
+      child: Stack(
+        children: [
+          Positioned(
+            left: 0,
+            right: 0,
+            top: tvPx(40),
+            child: _entry(
+              lit: _open && !_inLibraries && _at < 0,
+              label: _nav.userName,
+              onTap: () {
+                _enter(-1);
+                _press();
+              },
+              icon: BottomNavAvatar(
+                imageUrl: _nav.userImageUrl,
+                name: _nav.userName,
+                avatar: _nav.avatar,
+                size: tvPx(66),
+                ring: _open && !_inLibraries && _at < 0
+                    ? AppColorScheme.accent
+                    : on.withValues(alpha: 0.18),
+                fallbackColor: on,
               ),
             ),
-            Positioned.fill(
-              top: tvPx(140),
-              bottom: tvPx(40),
-              child: Center(
-                child: _inLibraries
-                    ? ListView.builder(
-                        controller: _libraryScroll,
-                        shrinkWrap: true,
-                        padding: EdgeInsets.zero,
-                        itemExtent: _slot,
-                        itemCount: libraries.length,
-                        itemBuilder: (context, index) => _entry(
-                          lit: _open && index == _library,
-                          label: libraries[index].name,
-                          onTap: () => _openLibrary(index),
-                          icon: Icon(
-                            amberLibraryIcon(libraries[index].collectionType),
-                            size: 21,
-                            color: _open && index == _library
-                                ? AppColorScheme.accent
-                                : on,
-                          ),
+          ),
+          Positioned.fill(
+            top: tvPx(140),
+            bottom: tvPx(40),
+            child: Center(
+              child: _inLibraries
+                  ? ListView.builder(
+                      controller: _libraryScroll,
+                      shrinkWrap: true,
+                      padding: EdgeInsets.zero,
+                      itemExtent: _slot,
+                      itemCount: libraries.length,
+                      itemBuilder: (context, index) => _entry(
+                        lit: _open && index == _library,
+                        label: libraries[index].name,
+                        onTap: () => _openLibrary(index),
+                        icon: Icon(
+                          amberLibraryIcon(libraries[index].collectionType),
+                          size: 21,
+                          color: _open && index == _library
+                              ? AppColorScheme.accent
+                              : on,
                         ),
-                      )
-                    : Column(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          for (final tab in TvRailTab.values)
-                            _tab(tab, l10n, active: tab.isAt(route)),
-                        ],
                       ),
-              ),
+                    )
+                  : Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        for (final tab in TvRailTab.values)
+                          _tab(tab, l10n, active: tab.isAt(route)),
+                      ],
+                    ),
             ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }
@@ -432,12 +432,12 @@ class _AmberTvRailState extends State<AmberTvRail> with RouteAware {
           width: double.infinity,
           height: _slot,
           child: Stack(
-            alignment: Alignment.centerLeft,
+            alignment: AlignmentDirectional.centerStart,
             children: [
               // A soft bar under the one the remote is on.
-              Positioned(
-                left: tvPx(22),
-                right: tvPx(60),
+              PositionedDirectional(
+                start: tvPx(22),
+                end: tvPx(60),
                 top: tvPx(4),
                 bottom: tvPx(4),
                 child: AnimatedOpacity(
@@ -456,13 +456,13 @@ class _AmberTvRailState extends State<AmberTvRail> with RouteAware {
                 child: Center(child: icon),
               ),
               if (_open)
-                Positioned(
-                  left: tvRailWidth,
-                  right: tvPx(80),
+                PositionedDirectional(
+                  start: tvRailWidth,
+                  end: tvPx(80),
                   child: BidiText(
                     label,
                     maxLines: 1,
-                    textAlign: TextAlign.left,
+                    textAlign: TextAlign.start,
                     overflow: TextOverflow.ellipsis,
                     style: Theme.of(context).textTheme.titleMedium?.copyWith(
                       color: on.withValues(alpha: lit ? 1 : 0.72),

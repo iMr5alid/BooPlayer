@@ -105,6 +105,28 @@ class HomeShelf {
   );
 }
 
+/// A tile for each of [genres], with another face on it every [day].
+Future<List<HomeTile>> genreTilesOf(
+  AmberCatalog catalog,
+  List<String> genres,
+  int day,
+) async {
+  final tiles = <HomeTile>[];
+  for (var start = 0; start < genres.length && start < 24; start += 6) {
+    final batch = genres.skip(start).take(6).toList();
+    final glances = await Future.wait([
+      for (final genre in batch)
+        catalog.glance(genres: [genre], start: day % 3),
+    ]);
+    for (final (index, glance) in glances.indexed) {
+      final face = glance.face;
+      if (face == null) continue;
+      tiles.add(HomeTile(name: batch[index], face: face, isGenre: true));
+    }
+  }
+  return tiles;
+}
+
 /// Fills Home's own rows. What changes every day changes at midnight and
 /// stays put until the next one, however often Home is opened.
 class AmberHomeViewModel extends ChangeNotifier {
@@ -165,15 +187,10 @@ class AmberHomeViewModel extends ChangeNotifier {
     HomeSection.genres,
   };
 
-  int get _day {
-    final now = _clock();
-    return DateTime.utc(now.year, now.month, now.day).millisecondsSinceEpoch ~/
-        Duration.millisecondsPerDay;
-  }
+  int get _day => dayOf(_clock());
 
-  /// The same order all day, and another one tomorrow.
   List<T> _shuffledToday<T>(List<T> list, int salt) =>
-      [...list]..shuffle(math.Random(_day * 31 + salt));
+      shuffledOn(_day, list, salt);
 
   /// Fills every row again. What's on the screen stays until its new row is
   /// in.
@@ -485,20 +502,7 @@ class AmberHomeViewModel extends ChangeNotifier {
   }
 
   Future<HomeShelf?> _genreTiles() async {
-    final genres = await _genresHere();
-    final tiles = <HomeTile>[];
-    for (var start = 0; start < genres.length && start < 24; start += 6) {
-      final batch = genres.skip(start).take(6).toList();
-      final glances = await Future.wait([
-        for (final genre in batch)
-          catalog.glance(genres: [genre], start: _day % 3),
-      ]);
-      for (final (index, glance) in glances.indexed) {
-        final face = glance.face;
-        if (face == null) continue;
-        tiles.add(HomeTile(name: batch[index], face: face, isGenre: true));
-      }
-    }
+    final tiles = await genreTilesOf(catalog, await _genresHere(), _day);
     return tiles.isEmpty ? null : HomeShelf(HomeSection.genres, tiles: tiles);
   }
 

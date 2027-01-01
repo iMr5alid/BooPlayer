@@ -309,6 +309,7 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
           ? _Shelf.widestWidth
           : _Shelf.wideWidth,
       height: ranked ? _Shelf.posterHeight : _Shelf.wideHeight,
+      numbered: ranked,
       count: shelf.items.length,
       onSeeAll: today != null
           ? () => _openTile(context, today)
@@ -327,7 +328,6 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
             key: ValueKey(item.id),
             item: item,
             imageApi: api,
-            rank: index + 1,
           );
         }
         final because = shelf.because[item.id];
@@ -985,6 +985,9 @@ class _Shelf extends StatelessWidget {
   final double Function(BuildContext) width;
   final double Function(BuildContext, double width) height;
   final int count;
+
+  /// Whether each card has its place standing beside it.
+  final bool numbered;
   final VoidCallback onSeeAll;
   final Widget Function(BuildContext context, int index) card;
 
@@ -995,6 +998,7 @@ class _Shelf extends StatelessWidget {
     required this.width,
     required this.height,
     required this.count,
+    this.numbered = false,
     required this.onSeeAll,
     required this.card,
   });
@@ -1084,8 +1088,15 @@ class _Shelf extends StatelessWidget {
               padding: const EdgeInsets.symmetric(horizontal: _Row._side),
               itemCount: count,
               separatorBuilder: (_, _) => const SizedBox(width: _Row._gap),
-              itemBuilder: (context, index) =>
-                  SizedBox(width: width, child: card(context, index)),
+              itemBuilder: (context, index) => numbered
+                  ? SizedBox(
+                      width: AmberNumbered.widthOf(index + 1, width),
+                      child: AmberNumbered(
+                        rank: index + 1,
+                        child: card(context, index),
+                      ),
+                    )
+                  : SizedBox(width: width, child: card(context, index)),
             ),
           ),
         ],

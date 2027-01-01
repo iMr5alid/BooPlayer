@@ -70,16 +70,16 @@ class _AmberTvPageState extends State<AmberTvPage> {
   Widget build(BuildContext context) {
     if (!amberTv) return widget.child;
     final media = MediaQuery.of(context);
-    final left = math.max(0.0, tvRailWidth - widget.sides + tvPx(16));
-    final right = math.max(0.0, tvSide - widget.sides);
+    final menu = math.max(0.0, tvRailWidth - widget.sides + tvPx(16));
+    final side = math.max(0.0, tvSide - widget.sides);
     return Focus(
       focusNode: _page,
       child: Padding(
-        padding: EdgeInsets.only(left: left, right: right),
+        padding: EdgeInsetsDirectional.only(start: menu, end: side),
         // The pages measure their cards by the screen.
         child: MediaQuery(
           data: media.copyWith(
-            size: Size(media.size.width - left - right, media.size.height),
+            size: Size(media.size.width - menu - side, media.size.height),
           ),
           child: widget.child,
         ),

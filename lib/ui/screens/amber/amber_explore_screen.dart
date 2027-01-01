@@ -5,22 +5,22 @@ import 'package:flutter/material.dart';
 import 'package:get_it/get_it.dart';
 import 'package:go_router/go_router.dart';
 import 'package:moonfin_design/moonfin_design.dart';
-import 'package:server_core/server_core.dart' show ImageApi, MediaServerClient;
+import 'package:server_core/server_core.dart' show MediaServerClient;
 
-import '../../../booplayer/artwork_choices.dart';
-import '../../../data/models/aggregated_item.dart';
 import '../../../data/services/recent_searches_store.dart';
 import '../../../data/viewmodels/amber_explore_view_model.dart';
+import '../../../data/viewmodels/amber_home_view_model.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../navigation/destinations.dart';
+import '../../widgets/amber/amber_awards.dart';
 import '../../widgets/amber/amber_cards.dart';
 import '../../widgets/amber/amber_marks.dart';
 import '../../widgets/bidi_text.dart';
 import '../../widgets/bottom_nav/bottom_navbar.dart';
-import '../../widgets/logo_view.dart';
 import '../../widgets/navigation_layout.dart';
-import '../../widgets/offline_aware_image.dart';
 import '../../widgets/skeleton/skeleton_shimmer.dart';
+import 'amber_awards_screen.dart';
+import 'amber_list_screen.dart';
 import 'amber_orbit.dart';
 
 /// This app's own page for finding something to watch: what people are
@@ -297,16 +297,14 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
           SliverToBoxAdapter(child: _SkeletonShelf(width: _posterWidth)),
       ];
     }
-    final lead = _vm.lead;
     return [
-      if (lead != null)
-        SliverToBoxAdapter(
-          child: _Lead(item: lead, imageApi: _vm.imageApi),
-        ),
       for (final shelf in shelves)
         SliverToBoxAdapter(
           key: ValueKey(shelf.kind),
-          child: _shelf(context, shelf),
+          child: Padding(
+            padding: const EdgeInsets.only(bottom: 26),
+            child: _shelf(context, shelf),
+          ),
         ),
     ];
   }
@@ -317,33 +315,140 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
     return width >= 600 ? 150.0 : (width - _side - _gap * 2) / 3.2;
   }
 
+  /// One large card with the next one showing beside it.
+  double get _bigWidth =>
+      math.min(MediaQuery.sizeOf(context).width * 0.84, 460);
+
   Widget _shelf(BuildContext context, ExploreShelf shelf) {
     final l10n = AppLocalizations.of(context);
+    final items = shelf.items;
+    double caption(double height) =>
+        MediaQuery.textScalerOf(context).scale(height) + 4;
+    final title = switch (shelf.kind) {
+      ExploreShelfKind.popular => l10n.exploreTrending,
+      ExploreShelfKind.topMovies => l10n.exploreTopMovies,
+      ExploreShelfKind.genres => l10n.genres,
+      ExploreShelfKind.topSeries => l10n.exploreTopSeries,
+      ExploreShelfKind.awards => null,
+      ExploreShelfKind.bestMovies => l10n.exploreBestMovies,
+      ExploreShelfKind.bestSeries => l10n.exploreBestSeries,
+      ExploreShelfKind.becauseYouWatched => l10n.exploreBecause(
+        shelf.subject?.name ?? '',
+      ),
+      ExploreShelfKind.newHere => l10n.exploreNewHere,
+      ExploreShelfKind.firstGenre ||
+      ExploreShelfKind.secondGenre => shelf.genre?.name,
+    };
+    final poster = _posterWidth;
+    final wide = poster * 1.75;
+    final Widget body;
+    if (shelf.kind == ExploreShelfKind.awards) {
+      body = _awards(shelf);
+    } else if (shelf.isGenre) {
+      body = Padding(
+        padding: const EdgeInsets.symmetric(horizontal: _side),
+        child: AmberGenreBlock(
+          items: items,
+          imageApi: _vm.imageApi,
+          turned: shelf.kind == ExploreShelfKind.secondGenre,
+          gap: _gap,
+        ),
+      );
+    } else if (shelf.kind == ExploreShelfKind.genres) {
+      body = _row(
+        height: wide * 9 / 16,
+        count: shelf.tiles.length,
+        card: (index) {
+          final tile = shelf.tiles[index];
+          return SizedBox(
+            key: ValueKey(tile.name),
+            width: wide,
+            child: AmberTileCard(
+              name: tile.name,
+              note: null,
+              face: tile.face,
+              imageApi: _vm.imageApi,
+              onTap: () => _openGenre(tile),
+            ),
+          );
+        },
+      );
+    } else if (shelf.kind == ExploreShelfKind.popular) {
+      body = _row(
+        height: _bigWidth * 9 / 16 + caption(AmberWideCard.captionHeight),
+        count: items.length,
+        card: (index) => SizedBox(
+          key: ValueKey(items[index].id),
+          width: _bigWidth,
+          child: AmberWideCard(
+            big: true,
+            item: items[index],
+            imageApi: _vm.imageApi,
+          ),
+        ),
+      );
+    } else {
+      final numbered = shelf.isNumbered;
+      final width = poster * (numbered ? 1.12 : 1);
+      final best =
+          shelf.kind == ExploreShelfKind.bestMovies ||
+          shelf.kind == ExploreShelfKind.bestSeries;
+      body = _row(
+        height: width * 1.5 + caption(AmberPosterCard.captionHeight),
+        count: items.length,
+        card: (index) {
+          final card = SizedBox(
+            key: ValueKey(items[index].id),
+            width: width,
+            child: AmberPosterCard(
+              item: items[index],
+              imageApi: _vm.imageApi,
+              rank: best ? index + 1 : null,
+            ),
+          );
+          return numbered
+              ? SizedBox(
+                  key: ValueKey(items[index].id),
+                  width: AmberNumbered.widthOf(index + 1, width),
+                  child: AmberNumbered(rank: index + 1, child: card),
+                )
+              : card;
+        },
+      );
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        if (title != null)
+          _heading(
+            context,
+            title,
+            note: shelf.kind == ExploreShelfKind.popular
+                ? l10n.homeEveryDay
+                : null,
+            onTap: shelf.genre == null ? null : () => _openGenre(shelf.genre!),
+          ),
+        body,
+      ],
+    );
+  }
+
+  Widget _heading(
+    BuildContext context,
+    String title, {
+    String? note,
+    VoidCallback? onTap,
+  }) {
     final text = Theme.of(context).textTheme;
     final on = AppColorScheme.onBackground;
-    final numbered = shelf.kind == ExploreShelfKind.trending;
-    final poster = _posterWidth * (numbered ? 1.15 : 1);
-    final caption =
-        MediaQuery.textScalerOf(context).scale(AmberPosterCard.captionHeight) +
-        4;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 26),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+    final row = Padding(
+      padding: const EdgeInsets.fromLTRB(_side, 0, _side, 12),
+      child: Row(
+        spacing: 9,
         children: [
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: _side),
+          Flexible(
             child: BidiText(
-              switch (shelf.kind) {
-                ExploreShelfKind.trending => l10n.exploreTrending,
-                ExploreShelfKind.movies => l10n.exploreMovies,
-                ExploreShelfKind.series => l10n.exploreSeries,
-                ExploreShelfKind.becauseYouWatched => l10n.exploreBecause(
-                  shelf.subject?.name ?? '',
-                ),
-                ExploreShelfKind.best => l10n.exploreBest,
-                ExploreShelfKind.newHere => l10n.exploreNewHere,
-              },
+              title,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: text.titleLarge?.copyWith(
@@ -353,39 +458,89 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
               ),
             ),
           ),
-          if (numbered)
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: _side),
-              child: Text(
-                l10n.exploreTrendingNote,
-                style: text.bodySmall?.copyWith(
-                  color: on.withValues(alpha: 0.55),
-                ),
-              ),
+          if (note != null)
+            Text(
+              note,
+              style: text.bodySmall?.copyWith(color: on.withValues(alpha: 0.5)),
             ),
-          const SizedBox(height: 12),
-          SizedBox(
-            height: poster * 1.5 + caption,
-            child: ListView.separated(
-              scrollDirection: Axis.horizontal,
-              padding: const EdgeInsets.symmetric(horizontal: _side),
-              itemCount: shelf.items.length,
-              separatorBuilder: (_, _) => const SizedBox(width: _gap),
-              itemBuilder: (_, index) {
-                final item = shelf.items[index];
-                final card = SizedBox(
-                  key: ValueKey(item.id),
-                  width: poster,
-                  child: AmberPosterCard(item: item, imageApi: _vm.imageApi),
-                );
-                return numbered
-                    ? _Ranked(rank: index + 1, poster: poster, child: card)
-                    : card;
-              },
+          if (onTap != null)
+            // Turns with the reading direction by itself.
+            Icon(
+              Icons.chevron_right_rounded,
+              size: 22,
+              color: on.withValues(alpha: 0.6),
             ),
-          ),
         ],
       ),
+    );
+    return onTap == null
+        ? row
+        : GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTap: onTap,
+            child: row,
+          );
+  }
+
+  Widget _row({
+    required double height,
+    required int count,
+    required Widget Function(int index) card,
+  }) => SizedBox(
+    height: height,
+    child: ListView.separated(
+      scrollDirection: Axis.horizontal,
+      padding: const EdgeInsets.symmetric(horizontal: _side),
+      itemCount: count,
+      separatorBuilder: (_, _) => const SizedBox(width: _gap),
+      itemBuilder: (_, index) => card(index),
+    ),
+  );
+
+  void _openGenre(HomeTile genre) => unawaited(
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => AmberListScreen.posters(
+          title: genre.name,
+          imageApi: _vm.imageApi,
+          load: _vm.readerOf(genre),
+        ),
+      ),
+    ),
+  );
+
+  /// The films that won and the shows, one over the other on a phone.
+  Widget _awards(ExploreShelf shelf) {
+    final cards = [
+      for (final (movies, titles) in [
+        (true, shelf.movies),
+        (false, shelf.series),
+      ])
+        if (titles != null)
+          AmberAwardsCard(
+            movies: movies,
+            titles: titles,
+            imageApi: _vm.imageApi,
+            onTap: () => AmberAwardsScreen.open(
+              context,
+              movies: movies,
+              titles: titles,
+              imageApi: _vm.imageApi,
+            ),
+          ),
+    ];
+    final beside = MediaQuery.sizeOf(context).width >= 680;
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: _side),
+      child: beside
+          ? Row(
+              spacing: _gap,
+              children: [
+                for (final card in cards) Expanded(child: card),
+                if (cards.length == 1) const Spacer(),
+              ],
+            )
+          : Column(spacing: _gap, children: cards),
     );
   }
 
@@ -443,161 +598,6 @@ class _AmberExploreScreenState extends State<AmberExploreScreen> {
           ),
         ),
     ];
-  }
-}
-
-/// The most watched title, wide across the page and fading into it.
-class _Lead extends StatelessWidget {
-  final AggregatedItem item;
-  final ImageApi imageApi;
-
-  const _Lead({required this.item, required this.imageApi});
-
-  @override
-  Widget build(BuildContext context) => ListenableBuilder(
-    listenable: ArtworkChoices.instance,
-    builder: (context, _) => _page(context),
-  );
-
-  Widget _page(BuildContext context) {
-    final text = Theme.of(context).textTheme;
-    final on = AppColorScheme.onBackground;
-    final width = MediaQuery.sizeOf(context).width;
-    final backdrop = amberBackdropUrl(item, imageApi, width: 1280);
-    final logo = amberLogoUrl(item, imageApi);
-    final facts = [
-      ...item.genres.take(2),
-      if (item.productionYear != null) '${item.productionYear}',
-    ].join(' · ');
-    final name = BidiText(
-      item.name,
-      maxLines: 2,
-      overflow: TextOverflow.ellipsis,
-      style: text.headlineSmall?.copyWith(
-        color: on,
-        fontWeight: FontWeight.w700,
-      ),
-    );
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 22),
-      child: SizedBox(
-        height: math.min(width * 0.62, 380),
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            if (backdrop != null)
-              ShaderMask(
-                blendMode: BlendMode.dstIn,
-                shaderCallback: (bounds) => const LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                  colors: [
-                    Color(0x00FFFFFF),
-                    Color(0xE6FFFFFF),
-                    Color(0xE6FFFFFF),
-                    Color(0x00FFFFFF),
-                  ],
-                  stops: [0, 0.16, 0.5, 1],
-                ).createShader(bounds),
-                child: OfflineAwareImage(
-                  imageUrl: backdrop,
-                  fit: BoxFit.cover,
-                  sourceAspectRatio: 16 / 9,
-                  errorWidget: (_, _, _) => const SizedBox.shrink(),
-                ),
-              ),
-            PositionedDirectional(
-              start: 20,
-              end: 20,
-              bottom: 6,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  if (logo != null)
-                    LogoView(imageUrl: logo, maxWidth: 210, maxHeight: 78)
-                  else
-                    name,
-                  if (facts.isNotEmpty) ...[
-                    const SizedBox(height: 6),
-                    Text(
-                      facts,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: text.bodyMedium?.copyWith(
-                        color: on.withValues(alpha: 0.75),
-                      ),
-                    ),
-                  ],
-                ],
-              ),
-            ),
-            Material(
-              type: MaterialType.transparency,
-              child: InkWell(onTap: () => openAmberItem(context, item)),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// A poster standing in front of its place in the list.
-class _Ranked extends StatelessWidget {
-  final int rank;
-  final double poster;
-  final Widget child;
-
-  const _Ranked({
-    required this.rank,
-    required this.poster,
-    required this.child,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final size = poster * 1.02;
-    // Two digits need more of the number out in the open.
-    final room = poster * (rank > 9 ? 0.72 : 0.4);
-    TextStyle style({Color? color, Paint? paint}) => TextStyle(
-      fontFamily: Theme.of(context).textTheme.titleLarge?.fontFamily,
-      fontSize: size,
-      height: 1,
-      fontWeight: FontWeight.w700,
-      letterSpacing: rank > 9 ? -size * 0.08 : 0,
-      color: color,
-      foreground: paint,
-    );
-    Text number(TextStyle style) =>
-        Text('$rank', textScaler: TextScaler.noScaling, style: style);
-    return SizedBox(
-      width: room + poster,
-      child: Stack(
-        children: [
-          PositionedDirectional(
-            start: 0,
-            top: poster * 1.5 - size * 1.02,
-            child: ExcludeSemantics(
-              child: Stack(
-                children: [
-                  number(
-                    style(
-                      paint: Paint()
-                        ..style = PaintingStyle.stroke
-                        ..strokeWidth = 3
-                        ..color = AppColorScheme.accent.withValues(alpha: 0.75),
-                    ),
-                  ),
-                  number(style(color: AppColorScheme.background)),
-                ],
-              ),
-            ),
-          ),
-          PositionedDirectional(top: 0, bottom: 0, end: 0, child: child),
-        ],
-      ),
-    );
   }
 }
 

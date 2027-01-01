@@ -29,9 +29,14 @@ class BidiText extends StatelessWidget {
   final int? maxLines;
   final TextOverflow? overflow;
 
+  /// Whether it starts at the side its own language does instead. Lines of a
+  /// paragraph look ragged at the side they start from otherwise.
+  final bool paragraph;
+
   const BidiText(
     String this.data, {
     super.key,
+    this.paragraph = false,
     this.style,
     this.textAlign,
     this.maxLines,
@@ -45,11 +50,26 @@ class BidiText extends StatelessWidget {
     this.textAlign,
     this.maxLines,
     this.overflow,
-  }) : data = null;
+  }) : data = null,
+       paragraph = false;
 
   @override
   Widget build(BuildContext context) {
     final span = this.span ?? TextSpan(text: data);
+    if (paragraph) {
+      // As wide as it may be, or a short one would hang at the page's side.
+      return SizedBox(
+        width: double.infinity,
+        child: Text.rich(
+          span,
+          style: style,
+          textDirection: textDirectionOf(span.toPlainText()),
+          textAlign: TextAlign.start,
+          maxLines: maxLines,
+          overflow: overflow,
+        ),
+      );
+    }
     return Text.rich(
       span,
       style: style,

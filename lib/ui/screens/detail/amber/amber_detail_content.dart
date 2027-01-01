@@ -18,6 +18,7 @@ import '../../../../util/item_watch_state.dart';
 import '../../../../util/media_source_summary.dart';
 import '../../../../util/original_title.dart';
 import '../../../../util/overview_text.dart';
+import '../../../widgets/amber/amber_about.dart';
 import '../../../../util/platform_detection.dart';
 import '../../../../util/playback_time_label.dart';
 import '../../../widgets/amber/amber_cards.dart' show amberLogoUrl;
@@ -439,7 +440,8 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     );
     final facts = _factsLine(item, l10n);
     final tagline = detailTagline(item, sections);
-    final overview = overviewText(item);
+    final waiting = AmberAbout.isWaiting(item);
+    final overview = waiting ? item.serverOverview!.trim() : overviewText(item);
     final muted = AppColorScheme.onBackground.withValues(alpha: 0.72);
     final text = Theme.of(context).textTheme;
 
@@ -482,10 +484,9 @@ class _AmberDetailContentState extends State<AmberDetailContent>
         ],
         if (landscape && overview != null) ...[
           const SizedBox(height: 14),
-          BidiText(
-            overview,
+          AmberAbout(
+            item: item,
             maxLines: 3,
-            overflow: TextOverflow.ellipsis,
             style: text.bodyMedium?.copyWith(color: muted, height: 1.55),
           ),
         ],
@@ -505,9 +506,16 @@ class _AmberDetailContentState extends State<AmberDetailContent>
         ],
         if (!landscape && overview != null) ...[
           SizedBox(height: tagline == null ? 22 : 10),
-          SizedBox(
-            width: double.infinity,
-            child: AmberOverview(text: overview),
+          // Its room is kept until it's in the language of the app.
+          Visibility(
+            visible: !waiting,
+            maintainSize: true,
+            maintainAnimation: true,
+            maintainState: true,
+            child: SizedBox(
+              width: double.infinity,
+              child: AmberOverview(text: overview),
+            ),
           ),
         ],
       ],

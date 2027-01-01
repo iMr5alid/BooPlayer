@@ -22175,5 +22175,65 @@
     "trialWrongCode": "That code is wrong or has expired. Check it and try again.",
     "trialNoAnswer": "The library isn't answering. Try again in a little while.",
     "trialEndedTitle": "The trial is over",
-    "trialEndedText": "Thank you for trying the app."
+    "trialEndedText": "Thank you for trying the app.",
+    "titleSource": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
+    "@titleSource": {
+        "description": "In the settings, as TMDB asks for"
+    },
+    "exploreTopMovies": "Top 10 movies this week",
+    "@exploreTopMovies": {
+        "description": "Numbered row on the Explore screen"
+    },
+    "exploreTopSeries": "Top 10 shows this week",
+    "@exploreTopSeries": {
+        "description": "Numbered row on the Explore screen"
+    },
+    "exploreBestMovies": "Highest rated movies",
+    "@exploreBestMovies": {
+        "description": "Row on the Explore screen"
+    },
+    "exploreBestSeries": "Highest rated shows",
+    "@exploreBestSeries": {
+        "description": "Row on the Explore screen"
+    },
+    "awardMovies": "Award-winning\nmovies",
+    "@awardMovies": {
+        "description": "Card on the Explore screen, in two lines"
+    },
+    "awardSeries": "Award-winning\nshows",
+    "@awardSeries": {
+        "description": "Card on the Explore screen, in two lines"
+    },
+    "awardOscar": "Oscar",
+    "@awardOscar": {
+        "description": "An award a movie won"
+    },
+    "awardBafta": "BAFTA",
+    "@awardBafta": {
+        "description": "An award a movie won"
+    },
+    "awardGlobe": "Golden Globe",
+    "@awardGlobe": {
+        "description": "An award a movie or a show won"
+    },
+    "awardCritics": "Critics' Choice",
+    "@awardCritics": {
+        "description": "An award a movie won"
+    },
+    "awardPalm": "Palme d'Or",
+    "@awardPalm": {
+        "description": "An award a movie won"
+    },
+    "awardEmmy": "Emmy",
+    "@awardEmmy": {
+        "description": "An award a show won"
+    },
+    "cardPressAgain": "Press again for its page",
+    "@cardPressAgain": {
+        "description": "On a card that opened on a TV. The next press opens the title's page"
+    },
+    "cardNoAbout": "No description yet.",
+    "@cardNoAbout": {
+        "description": "On a card that opened on a TV"
+    }
 }

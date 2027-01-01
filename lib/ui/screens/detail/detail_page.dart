@@ -683,6 +683,7 @@ mixin DetailPage<T extends StatefulWidget> on State<T> {
         contentSpacing: detailRowHeadingGap,
         builder: (context, controller) => DetailCastRow(
           people: people,
+          nameOf: item.personName,
           imageApi: pageViewModel.imageApi,
           serverId: item.serverId,
           scrollController: controller,

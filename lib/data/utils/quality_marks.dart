@@ -1,3 +1,5 @@
+import '../../util/media_source_summary.dart';
+import '../models/aggregated_item.dart';
 import 'video_range_label.dart';
 
 /// The size of a file's picture by the name it goes by, or null when the
@@ -39,6 +41,23 @@ List<String> amberQualityOf({
     _ => resolution,
   };
   return [?size, if (range != 'SDR') range, ?_soundOf(audio)];
+}
+
+/// The marks of the first file of [item], or none when the server didn't say.
+List<String> amberQualityOfItem(AggregatedItem item) {
+  final source = item.mediaSources.firstOrNull;
+  if (source == null) return const [];
+  final streams = mediaSourceStreams(source);
+  final audio = streams.where((s) => s['Type'] == 'Audio');
+  return amberQualityOf(
+    resolution: resolutionFromStreams(streams),
+    video: streams.where((s) => s['Type'] == 'Video').firstOrNull,
+    audio:
+        audio
+            .where((s) => s['Index'] == source['DefaultAudioStreamIndex'])
+            .firstOrNull ??
+        audio.firstOrNull,
+  );
 }
 
 String? _soundOf(Map<String, dynamic>? stream) {

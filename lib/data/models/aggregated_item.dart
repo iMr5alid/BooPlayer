@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:server_core/server_core.dart';
 
+import '../../booplayer/tmdb.dart';
 import '../../booplayer/work_titles.dart';
 import '../../l10n/app_localizations.dart';
 import '../../l10n/current_app_localizations.dart';
@@ -59,7 +60,21 @@ class AggregatedItem {
   int? get productionYear => _toInt(rawData['ProductionYear']);
   double? get communityRating =>
       (rawData['CommunityRating'] as num?)?.toDouble();
-  String? get overview => rawData['Overview'] as String?;
+
+  /// What it's about, in the language of the app where that's to be had.
+  /// Empty for the moment it takes to find out.
+  String? get overview => type == 'Episode'
+      ? Tmdb.instance.episodeAbout(
+          rawData,
+          () => WorkTitles.instance.showOf(rawData, serverId),
+          serverOverview,
+        )
+      : Tmdb.instance.aboutOf(rawData, serverOverview);
+  String? get serverOverview => rawData['Overview'] as String?;
+
+  /// The name of someone who's in it, in Arabic for who asked for that.
+  String personName(String name) =>
+      WorkTitles.instance.personIn(rawData, serverId, name) ?? name;
   String? get officialRating => rawData['OfficialRating'] as String?;
   int? get indexNumber => _toInt(rawData['IndexNumber']);
   int? get parentIndexNumber => _toInt(rawData['ParentIndexNumber']);
