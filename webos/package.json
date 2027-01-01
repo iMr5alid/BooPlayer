@@ -1,0 +1,30 @@
+{
+  "name": "booplayer-webos",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "test": "vitest run",
+    "package": "bash scripts/package.sh"
+  },
+  "dependencies": {
+    "hls.js": "^1.7.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.3",
+    "@types/react-dom": "^19.0.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@webos-tools/cli": "^3.2.0",
+    "jsdom": "^26.1.0",
+    "postcss": "^8.5.26",
+    "systemjs": "^6.15.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11",
+    "vitest": "^3.2.4"
+  }
+}

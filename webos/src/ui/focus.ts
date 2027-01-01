@@ -1,0 +1,281 @@
+/**
+ * Moves the remote's focus. A page is a stack of rows, `data-row`, and a row is
+ * a line of things marked `data-f`. Up and down go to the row over or under,
+ * left and right along the row, and past its left end to the menu.
+ *
+ * `data-row="near"` takes the thing closest to where the remote came from, for
+ * grids. Any other row takes the one it was last on.
+ */
+import { useEffect, useRef, type RefObject } from "react";
+
+export const KEY = { left: 37, up: 38, right: 39, down: 40, ok: 13, back: 461, play: 415, pause: 19, playPause: 10252, stop: 413, rewind: 412, forward: 417, red: 403, green: 404, yellow: 405, blue: 406, info: 457 } as const;
+
+const HOLD_MS = 550;
+const MOVE_MS = 260;
+const last = new WeakMap<Element, HTMLElement>();
+let scopes: HTMLElement[] = [];
+
+const scope = (): HTMLElement | undefined => {
+  scopes = scopes.filter(one => one.isConnected);
+  return scopes[scopes.length - 1];
+};
+
+const canTake = (node: HTMLElement) => !node.hasAttribute("disabled") && node.offsetParent !== null;
+const inRow = (row: Element) => Array.from(row.querySelectorAll<HTMLElement>("[data-f]")).filter(canTake);
+const rowsOf = (root: Element) => Array.from(root.querySelectorAll<HTMLElement>("[data-row]")).filter(row => row.offsetParent !== null && inRow(row).length > 0);
+
+export const focused = () => document.activeElement instanceof HTMLElement && document.activeElement.hasAttribute("data-f") ? document.activeElement : null;
+
+export function focusOn(node: HTMLElement | null | undefined, quick = false) {
+  if (!node) return;
+  const row = node.closest("[data-row]");
+  if (row) last.set(row, node);
+  for (const around of [node.closest("[data-scope]"), node.closest("[data-body]")]) if (around) last.set(around, node);
+  node.focus({ preventScroll: true });
+  reveal(node, quick);
+}
+
+function takeRow(row: HTMLElement, from?: HTMLElement) {
+  const all = inRow(row);
+  const before = last.get(row);
+  if (row.dataset.row === "near" && from) {
+    const was = from.getBoundingClientRect(), middle = was.left + was.width / 2;
+    const away = (node: HTMLElement) => { const box = node.getBoundingClientRect(); return Math.abs(box.left + box.width / 2 - middle); };
+    return focusOn(all.reduce((best, node) => away(node) < away(best) ? node : best));
+  }
+  focusOn(before && all.includes(before) ? before : all.find(node => node.dataset.f === "first") ?? all[0]);
+}
+
+/** Puts the remote where it was in `root`, or on what asks for it first. */
+export function focusIn(root: HTMLElement | null | undefined, quick = true): boolean {
+  if (!root) return false;
+  const before = last.get(root);
+  if (before && before.isConnected && root.contains(before) && canTake(before) && before.closest("[data-rail]") == null) { focusOn(before, quick); return true; }
+  // The menu beside a page is only gone to, never started on.
+  const starts = (node: HTMLElement) => canTake(node) && node.closest("[data-rail]") == null;
+  const first = Array.from(root.querySelectorAll<HTMLElement>('[data-f="first"]')).find(starts) ?? Array.from(root.querySelectorAll<HTMLElement>("[data-row] [data-f]")).find(starts);
+  if (!first) return false;
+  focusOn(first, quick);
+  return true;
+}
+
+// --- Keeping what the remote is on in sight ---------------------------------
+
+const places = new WeakMap<HTMLElement, number>();
+function slide(node: HTMLElement, axis: "X" | "Y", to: number, quick: boolean) {
+  const at = Math.round(to);
+  if (places.get(node) === at) return;
+  places.set(node, at);
+  node.style.transition = quick ? "none" : `transform ${MOVE_MS}ms cubic-bezier(.2,.7,.2,1)`;
+  node.style.transform = `translate${axis}(${at}px)`;
+}
+
+function offsetIn(node: HTMLElement, root: HTMLElement) {
+  let x = 0, y = 0;
+  for (let at: HTMLElement | null = node; at && at !== root; at = at.offsetParent as HTMLElement | null) { x += at.offsetLeft; y += at.offsetTop; }
+  return { x, y };
+}
+
+/** Moves the row (`data-track`) and the page (`data-page`) the thing is in. */
+export function reveal(node: HTMLElement, quick = false) {
+  const track = node.closest<HTMLElement>("[data-track]");
+  const frame = track?.parentElement;
+  if (track && frame) {
+    // The row reads from the right, so its first card stands at the right edge.
+    const edge = Number(track.dataset.track) || 0;
+    const { x } = offsetIn(node, track);
+    const fromRight = track.offsetWidth - x - node.offsetWidth;
+    const room = Math.max(0, track.scrollWidth + edge - frame.clientWidth);
+    slide(track, "X", Math.min(Math.max(0, fromRight - edge), room), quick);
+  }
+  const page = node.closest<HTMLElement>("[data-page]");
+  const view = page?.parentElement;
+  if (page && view) {
+    const stop = node.closest<HTMLElement>("[data-stop]") ?? node;
+    const { y } = offsetIn(stop, page);
+    const room = Math.max(0, page.scrollHeight - view.clientHeight);
+    const at = -(places.get(page) ?? 0);
+    const over = Number(stop.dataset.stop ?? 120);
+    let to = y - over;
+    if (!node.closest("[data-stop]")) {
+      // Something without a row of its own only has to be in sight.
+      to = y < at + 120 ? y - 120 : y + stop.offsetHeight > at + view.clientHeight - 120 ? y + stop.offsetHeight - view.clientHeight + 120 : at;
+    }
+    slide(page, "Y", -Math.min(Math.max(0, to), room), quick);
+    page.dispatchEvent(new CustomEvent("moved", { detail: Math.min(Math.max(0, to), room) }));
+  }
+}
+
+// --- The remote --------------------------------------------------------------
+
+type Handler = (key: number, event: KeyboardEvent) => boolean | void;
+const handlers: { current: Handler }[] = [];
+
+/** Sees every key before focus moves, the latest first. Returning true keeps it. */
+export function useKeys(handler: Handler, on = true) {
+  const latest = useRef(handler);
+  latest.current = handler;
+  useEffect(() => {
+    if (!on) return;
+    handlers.push(latest);
+    return () => { handlers.splice(handlers.indexOf(latest), 1); };
+  }, [on]);
+}
+
+/** Takes the remote for as long as it's there, and gives it back to where it was. */
+export function useScope(ref: RefObject<HTMLElement | null>, on = true) {
+  useEffect(() => {
+    const root = ref.current;
+    if (!root || !on) return;
+    const before = focused();
+    scopes.push(root);
+    if (!root.contains(document.activeElement)) focusIn(root);
+    return () => {
+      scopes = scopes.filter(one => one !== root);
+      window.setTimeout(() => {
+        const now = scope();
+        if (!now || now.contains(document.activeElement)) return;
+        if (before && before.isConnected && now.contains(before) && canTake(before)) focusOn(before, true);
+        else focusIn(now);
+      });
+    };
+  }, [ref, on]);
+}
+
+export function move(key: number): boolean {
+  const root = scope();
+  if (!root) return false;
+  const at = focused();
+  if (!at || !root.contains(at)) return focusIn(root);
+  const row = at.closest<HTMLElement>("[data-row]");
+  const rail = root.querySelector<HTMLElement>("[data-rail]");
+  const inRail = rail?.contains(at) ?? false;
+  if (key === KEY.up || key === KEY.down) {
+    const rows = rowsOf(inRail ? rail! : root).filter(one => inRail || !rail?.contains(one));
+    const next = rows[rows.indexOf(row!) + (key === KEY.up ? -1 : 1)];
+    if (next) takeRow(next, at);
+    return true;
+  }
+  if (inRail) {
+    if (key === KEY.right) {
+      const page = root.querySelector<HTMLElement>("[data-body]");
+      const before = page && last.get(page);
+      if (before && before.isConnected && canTake(before)) focusOn(before, true);
+      else if (page) { const rows = rowsOf(page); if (rows[0]) takeRow(rows[0]); }
+    }
+    return true;
+  }
+  if (!row) return true;
+  const all = inRow(row), flip = getComputedStyle(row).direction === "rtl" ? -1 : 1;
+  const next = all[all.indexOf(at) + (key === KEY.right ? flip : -flip)];
+  if (next) { focusOn(next); return true; }
+  if (key === KEY.left && rail && row.dataset.edge !== "stay") {
+    const body = at.closest("[data-body]");
+    if (body) last.set(body, at);
+    focusOn(rail.querySelector<HTMLElement>('[data-f="first"]') ?? rail.querySelector<HTMLElement>("[data-f]"));
+  }
+  return true;
+}
+
+let lastPress = 0;
+/** Puts the remote on a page's first thing once it's there, unless the viewer went somewhere already. */
+export function useStart(ref: RefObject<HTMLElement | null>, ready: boolean) {
+  const since = useRef(performance.now());
+  useEffect(() => {
+    const first = ready && lastPress < since.current ? ref.current?.querySelector<HTMLElement>('[data-f="first"]') : null;
+    if (first && canTake(first)) focusOn(first, true);
+  }, [ready, ref]);
+}
+
+let pressed: { node: HTMLElement; timer: number; held: boolean } | null = null;
+let pointer = false;
+
+const typing = () => document.activeElement instanceof HTMLInputElement;
+
+function onKeyDown(event: KeyboardEvent) {
+  const key = event.keyCode === 27 || (event.keyCode === 8 && !typing()) ? KEY.back : event.keyCode;
+  document.documentElement.classList.remove("pointer");
+  pointer = false;
+  if (!event.repeat) lastPress = performance.now();
+  for (let i = handlers.length - 1; i >= 0; i--) {
+    if (handlers[i].current(key, event)) { event.preventDefault(); return; }
+  }
+  if (key === KEY.ok) {
+    const node = focused();
+    if (!node || typing()) return;
+    event.preventDefault();
+    if (event.repeat || pressed) return;
+    const press = { node, held: false, timer: 0 };
+    press.timer = window.setTimeout(() => {
+      press.held = true;
+      if (node.dataset.hold != null) node.dispatchEvent(new CustomEvent("hold", { bubbles: false }));
+    }, HOLD_MS);
+    pressed = press;
+    return;
+  }
+  if (key === KEY.left || key === KEY.right || key === KEY.up || key === KEY.down) {
+    if (typing() && (key === KEY.left || key === KEY.right)) return;
+    event.preventDefault();
+    move(key);
+  }
+}
+
+function onKeyUp(event: KeyboardEvent) {
+  if (event.keyCode !== KEY.ok || !pressed) return;
+  const press = pressed;
+  pressed = null;
+  window.clearTimeout(press.timer);
+  if (press.held && press.node.dataset.hold != null) return;
+  if (press.node.isConnected) press.node.click();
+}
+
+/** The pointer of the Magic Remote lights what it's over. */
+function onPointer(event: MouseEvent) {
+  if (!pointer && Math.abs(event.movementX) + Math.abs(event.movementY) < 2) return;
+  pointer = true;
+  document.documentElement.classList.add("pointer");
+  const node = (event.target as Element | null)?.closest?.<HTMLElement>("[data-f]");
+  if (!node || node === document.activeElement || !scope()?.contains(node) || !canTake(node)) return;
+  for (const around of [node.closest("[data-row]"), node.closest("[data-scope]"), node.closest("[data-body]")]) if (around) last.set(around, node);
+  node.focus({ preventScroll: true });
+}
+
+function onWheel(event: WheelEvent) {
+  if (Math.abs(event.deltaY) < 4) return;
+  move(event.deltaY > 0 ? KEY.down : KEY.up);
+}
+
+export function installRemote(): () => void {
+  let wheel = 0;
+  const turned = (event: WheelEvent) => {
+    if (event.timeStamp - wheel < 220) return;
+    wheel = event.timeStamp;
+    onWheel(event);
+  };
+  document.addEventListener("keydown", onKeyDown);
+  document.addEventListener("keyup", onKeyUp);
+  document.addEventListener("mousemove", onPointer);
+  document.addEventListener("wheel", turned, { passive: true });
+  return () => {
+    document.removeEventListener("keydown", onKeyDown);
+    document.removeEventListener("keyup", onKeyUp);
+    document.removeEventListener("mousemove", onPointer);
+    document.removeEventListener("wheel", turned);
+  };
+}
+
+/** What a button or a card needs: a press, and a longer one where there is something for it. */
+export function useHold(ref: RefObject<HTMLElement | null>, onHold?: () => void) {
+  const latest = useRef(onHold);
+  latest.current = onHold;
+  const has = onHold != null;
+  useEffect(() => {
+    const node = ref.current;
+    if (!node || !has) return;
+    const held = () => latest.current?.();
+    const menu = (event: Event) => { event.preventDefault(); held(); };
+    node.addEventListener("hold", held);
+    node.addEventListener("contextmenu", menu);
+    return () => { node.removeEventListener("hold", held); node.removeEventListener("contextmenu", menu); };
+  }, [ref, has]);
+}
