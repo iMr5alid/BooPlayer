@@ -144,41 +144,79 @@ void main() {
       expect(tester.widget<InkWell>(day).focusNode?.hasFocus, isTrue);
     });
 
-    testWidgets('puts episodes under their day', (tester) async {
+    /// The day [number], with everything drawn on it.
+    Finder day(int number) =>
+        find.ancestor(of: find.text('$number'), matching: find.byType(InkWell));
+
+    testWidgets('opens what comes out on a day that is tapped', (tester) async {
       calendar
         ..followed = 2
         ..dates = [
           _date('Patience', 3, 1, DateTime(2027, 1, 1)),
-          _date('Patience', 3, 2, DateTime(2027, 1, 7, 20, 45)),
+          _date('Dragons', 2, 4, DateTime(2027, 1, 1, 20, 45)),
         ]
-        ..comingSeasons = [(show: _show('Dragons'), season: 4)];
+        ..comingSeasons = [(show: _show('Foxes'), season: 4)];
       final l10n = await pump(tester, AmberCalendarView(calendar: calendar));
 
       expect(calendar.loads, 1);
+      expect(find.text(l10n.calendarComingSeasons), findsOneWidget);
+      expect(
+        day(30),
+        findsNothing,
+        reason: 'a day with nothing on it has nothing to press',
+      );
+      await tester.tap(day(1).last);
+      await tester.pumpAndSettle();
       expect(find.textContaining(l10n.calendarTomorrow), findsOneWidget);
       expect(find.text(l10n.calendarNewSeason), findsOneWidget);
+      expect(
+        find.textContaining(l10n.seasonEpisodeLabel(2, 4)),
+        findsOneWidget,
+      );
       expect(find.textContaining('8:45'), findsOneWidget);
       expect(
         find.textContaining('00:00'),
         findsNothing,
         reason: 'an hour nobody gave is not shown',
       );
-      expect(find.text(l10n.calendarComingSeasons), findsOneWidget);
     });
 
-    testWidgets('a tapped day shows only itself, and lets go again', (
-      tester,
-    ) async {
+    testWidgets('turns its months, as far as there are dates', (tester) async {
       calendar
         ..followed = 1
         ..dates = [_date('Patience', 3, 2, DateTime(2027, 1, 7, 20, 45))];
-      final l10n = await pump(tester, AmberCalendarView(calendar: calendar));
-      await tester.tap(find.text('1'));
+      await pump(tester, AmberCalendarView(calendar: calendar));
+      expect(find.text('ديسمبر 2026'), findsOneWidget);
+
+      // The next month comes in from the left where reading goes that way.
+      await tester.fling(find.text('15'), const Offset(200, 0), 900);
       await tester.pumpAndSettle();
-      expect(find.text(l10n.calendarNothingThatDay), findsOneWidget);
-      await tester.tap(find.text(l10n.calendarAllDays));
+      expect(find.text('يناير 2027'), findsOneWidget);
+      expect(day(7), findsOneWidget);
+
+      await tester.fling(find.text('15'), const Offset(-200, 0), 900);
       await tester.pumpAndSettle();
-      expect(find.text('Patience'), findsOneWidget);
+      await tester.tap(find.byIcon(Icons.chevron_left_rounded));
+      await tester.pumpAndSettle();
+      expect(find.text('نوفمبر 2026'), findsOneWidget);
+      await tester.tap(find.byIcon(Icons.chevron_left_rounded));
+      await tester.pumpAndSettle();
+      expect(find.text('نوفمبر 2026'), findsOneWidget);
+
+      await tester.tap(find.text('نوفمبر 2026'));
+      await tester.pumpAndSettle();
+      expect(find.text('ديسمبر 2026'), findsOneWidget);
+    });
+
+    testWidgets('starts its weeks on Sunday, on the right in Arabic', (
+      tester,
+    ) async {
+      await pump(tester, AmberCalendarView(calendar: calendar));
+      // December 6th, 2026 is a Sunday.
+      final sunday = tester.getCenter(find.text('6'));
+      expect(sunday.dx, greaterThan(tester.getCenter(find.text('7')).dx));
+      expect(sunday.dx, moreOrLessEquals(tester.getCenter(find.text('ح')).dx));
+      expect(sunday.dy, moreOrLessEquals(tester.getCenter(find.text('12')).dy));
     });
 
     testWidgets('tells following nothing from having missed nothing', (

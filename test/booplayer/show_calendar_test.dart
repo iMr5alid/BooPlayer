@@ -20,9 +20,10 @@ class _Catalog implements HttpClientAdapter {
     Future<void>? cancelFuture,
   ) async {
     asked.add(options.uri);
-    expect(options.headers.keys.map((key) => key.toLowerCase()), isNot(
-      anyElement(contains('emby')),
-    ));
+    expect(
+      options.headers.keys.map((key) => key.toLowerCase()),
+      isNot(anyElement(contains('emby'))),
+    );
     final id = options.uri.pathSegments.last.split('.').first;
     if (down || !videos.containsKey(id)) {
       return ResponseBody.fromString('no', 503);
@@ -245,5 +246,26 @@ void main() {
     expect(page.dates.first.day, DateTime(2027, 1, 7));
     expect(page.dates.first.hasHour, isFalse);
     expect(page.dates.last.hasHour, isTrue);
+  });
+
+  test("a month's weeks are whole ones, from Sunday to Saturday", () {
+    for (var month = 1; month <= 12; month++) {
+      final weeks = CalendarDays.weeksOf(DateTime(2027, month));
+      final days = [for (final week in weeks) ...week];
+      expect(weeks.every((week) => week.length == 7), isTrue);
+      expect(
+        weeks.every((week) => week.first.weekday == DateTime.sunday),
+        isTrue,
+      );
+      expect(
+        days.where((day) => day.month == month).length,
+        DateTime(2027, month + 1, 0).day,
+      );
+      expect(weeks.first.any((day) => day.month == month), isTrue);
+      expect(weeks.last.any((day) => day.month == month), isTrue);
+      expect(days.toSet().length, days.length);
+    }
+    // February 2026 starts on a Sunday and ends on a Saturday.
+    expect(CalendarDays.weeksOf(DateTime(2026, 2)).length, 4);
   });
 }

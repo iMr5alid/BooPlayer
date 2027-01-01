@@ -84,12 +84,14 @@ class ShowCalendar extends ChangeNotifier {
   final Dio _dio;
   final DateTime Function() _clock;
 
-  static const daysBack = 14;
-  static const daysAhead = 120;
+  /// As far back as the first week of last month's page can start.
+  static const daysBack = 70;
+  static const daysAhead = 130;
 
   /// How long a show's dates are kept before they're read again.
   static const maxAge = Duration(hours: 12);
-  static const _keyPrefix = 'boo_dates_v1_';
+  static const _keyPrefix = 'boo_dates_v2_';
+  static const _oldPrefix = 'boo_dates_v1_';
   static const _mostShows = 60;
 
   bool _disposed = false;
@@ -166,6 +168,9 @@ class ShowCalendar extends ChangeNotifier {
       final shows = await _shows();
       _followed = shows.length;
       final prefs = await SharedPreferences.getInstance();
+      for (final key in prefs.getKeys().toList()) {
+        if (key.startsWith(_oldPrefix)) await prefs.remove(key);
+      }
       var reached = shows.isEmpty;
       final dates = <EpisodeDate>[];
       final coming = <ComingSeason>[];
@@ -249,7 +254,8 @@ class ShowCalendar extends ChangeNotifier {
     final now = _clock();
     Map<String, dynamic>? kept;
     try {
-      kept = jsonDecode(prefs.getString(key) ?? 'null') as Map<String, dynamic>?;
+      kept =
+          jsonDecode(prefs.getString(key) ?? 'null') as Map<String, dynamic>?;
     } catch (_) {
       // Read again below.
     }
@@ -289,7 +295,10 @@ class ShowCalendar extends ChangeNotifier {
   }
 
   /// Keeps only the days around now out of a show's whole history.
-  static Map<String, dynamic> _digest(Response<dynamic> response, DateTime now) {
+  static Map<String, dynamic> _digest(
+    Response<dynamic> response,
+    DateTime now,
+  ) {
     final data = response.data is String
         ? jsonDecode(response.data as String)
         : response.data;
@@ -357,8 +366,10 @@ class ShowCalendar extends ChangeNotifier {
         for (final episode in _catalog.parse(
           await _client.itemsApi.getEpisodes(show.id, fields: 'UserData'),
         ))
-          if ((episode.parentIndexNumber, episode.indexNumber)
-              case (final season?, final number?))
+          if ((episode.parentIndexNumber, episode.indexNumber) case (
+            final season?,
+            final number?,
+          ))
             (season, number): episode,
       };
       return [
@@ -389,4 +400,20 @@ abstract final class CalendarDays {
 
   static DateTime addDays(DateTime day, int days) =>
       DateTime(day.year, day.month, day.day + days);
+
+  /// The weeks a month's page shows, Sunday to Saturday, with the days of its
+  /// neighbors that fill the first and the last.
+  static List<List<DateTime>> weeksOf(DateTime month) {
+    final first = DateTime(month.year, month.month);
+    final start = addDays(first, -(first.weekday % 7));
+    final last = DateTime(month.year, month.month + 1, 0);
+    return [
+      for (
+        var sunday = start;
+        !sunday.isAfter(last);
+        sunday = addDays(sunday, 7)
+      )
+        [for (var n = 0; n < 7; n++) addDays(sunday, n)],
+    ];
+  }
 }
