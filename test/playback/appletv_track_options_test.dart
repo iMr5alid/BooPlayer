@@ -1,4 +1,6 @@
+import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_test/flutter_test.dart';
+import 'package:moonfin/l10n/app_localizations.dart';
 import 'package:moonfin/playback/appletv_track_options.dart';
 
 void main() {
@@ -52,6 +54,20 @@ void main() {
           'hearingImpaired': true,
         },
       ]);
+    });
+
+    test('where a subtitle comes from is said in the language', () async {
+      final ar = await AppLocalizations.delegate.load(const Locale('ar'));
+      final options = appleTvTrackOptions(
+        subtitles,
+        null,
+        audio: false,
+        l10n: ar,
+      );
+      expect(
+        [for (final option in options) option['subtitle']],
+        ['SUBRIP · خارجي', 'PGSSUB · داخلي', 'غير معروف · داخلي'],
+      );
     });
 
     test('audio entries keep their existing shape', () {

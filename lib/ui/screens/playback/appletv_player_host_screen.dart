@@ -1508,6 +1508,7 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
         subtitleStreams,
         manager.subtitleStreamIndex,
         audio: false,
+        l10n: AppLocalizations.of(context),
       ),
       subtitleControls: appleTvSubtitleMetadata(
         manager: manager,
@@ -1517,6 +1518,7 @@ class _AppleTvPlayerHostScreenState extends State<AppleTvPlayerHostScreen>
           subtitleStreams,
           manager.secondarySubtitleStreamIndex,
           audio: false,
+          l10n: AppLocalizations.of(context),
         ),
         sourceStreams: subtitleStreams,
       ),

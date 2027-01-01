@@ -102,14 +102,16 @@ class TrackChoices {
               ].join(' · ')
             : (() {
                 final subtitleType =
-                    ((codec == null || codec.isEmpty) ? 'Unknown' : codec)
+                    ((codec == null || codec.isEmpty) ? l10n.unknown : codec)
                         .toUpperCase();
                 final deliveryMethod = (s['DeliveryMethod'] as String?)
                     ?.trim()
                     .toLowerCase();
                 final location = s['IsExternal'] == true
-                    ? 'External'
-                    : (deliveryMethod == 'embed' ? 'Embedded' : 'Internal');
+                    ? l10n.external
+                    : (deliveryMethod == 'embed'
+                          ? l10n.embedded
+                          : l10n.internal);
                 return '$subtitleType · $location';
               })();
         return TrackOption(
