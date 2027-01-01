@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
 import '../theme/app_theme_controller.dart';
-import 'amber/amber_surface.dart' show amberTouch;
+import 'amber/amber_surface.dart' show amberLook;
 
 /// Common drop shadow applied to card-corner badges to guarantee contrast
 /// separation across arbitrary light, dark, or saturated poster artwork.
@@ -67,7 +67,7 @@ class MediaWatchedBadge extends StatelessWidget {
     final fg = iconColor ?? AppColorScheme.onBadge;
     final iconSize = (size * 0.62).clamp(12.0, 24.0);
 
-    if (amberTouch) {
+    if (amberLook) {
       return _BareMark(Icons.check_rounded, size: size, color: color);
     }
 
@@ -77,18 +77,11 @@ class MediaWatchedBadge extends StatelessWidget {
       decoration: BoxDecoration(
         color: bg,
         shape: BoxShape.circle,
-        border: Border.all(
-          color: fg,
-          width: 1.5,
-        ),
+        border: Border.all(color: fg, width: 1.5),
         boxShadow: kMediaBadgeShadow,
       ),
       alignment: Alignment.center,
-      child: Icon(
-        Icons.check_rounded,
-        color: fg,
-        size: iconSize,
-      ),
+      child: Icon(Icons.check_rounded, color: fg, size: iconSize),
     );
   }
 }
@@ -114,7 +107,7 @@ class MediaUnplayedBadge extends StatelessWidget {
     final bg = color ?? AppColorScheme.badgeUnplayed;
     final fg = textColor ?? AppColorScheme.onBadge;
     final text = count > 99 ? '99+' : '$count';
-    final bare = amberTouch;
+    final bare = amberLook;
 
     return Container(
       constraints: BoxConstraints(minWidth: height, minHeight: height),
@@ -161,7 +154,7 @@ class MediaFavoriteBadge extends StatelessWidget {
     final fg = heartColor ?? Colors.white;
     final iconSize = (size * 0.58).clamp(12.0, 22.0);
 
-    if (amberTouch) {
+    if (amberLook) {
       return _BareMark(Icons.favorite_rounded, size: size, color: color);
     }
 
@@ -171,18 +164,11 @@ class MediaFavoriteBadge extends StatelessWidget {
       decoration: BoxDecoration(
         color: bg,
         shape: BoxShape.circle,
-        border: Border.all(
-          color: fg,
-          width: 1.5,
-        ),
+        border: Border.all(color: fg, width: 1.5),
         boxShadow: kMediaBadgeShadow,
       ),
       alignment: Alignment.center,
-      child: Icon(
-        Icons.favorite_rounded,
-        color: fg,
-        size: iconSize,
-      ),
+      child: Icon(Icons.favorite_rounded, color: fg, size: iconSize),
     );
   }
 }

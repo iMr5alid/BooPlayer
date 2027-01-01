@@ -12,6 +12,7 @@ import '../../../util/tv_ui_scale.dart';
 import '../bidi_text.dart';
 import '../logo_view.dart';
 import '../offline_aware_image.dart';
+import 'amber_logo.dart';
 import 'amber_about.dart';
 import 'amber_cards.dart';
 import 'amber_quality.dart';
@@ -262,14 +263,16 @@ class TvBanner extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        if (logo == null)
-          name
-        else
-          LogoView(
+        AmberLogoOr(
+          logo: logo,
+          mark: (logo, failed) => LogoView(
             imageUrl: logo,
             maxWidth: tvPx(380),
             maxHeight: tvPx(low ? 72 : 92),
+            onError: failed,
           ),
+          name: name,
+        ),
         SizedBox(height: tvPx(14)),
         Row(
           spacing: tvPx(18),

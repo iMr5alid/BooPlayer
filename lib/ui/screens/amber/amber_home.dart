@@ -24,6 +24,7 @@ import '../../../util/game_library.dart';
 import '../../util/home_row_title_localizer.dart';
 import '../../navigation/destinations.dart';
 import '../../widgets/amber/amber_cards.dart';
+import '../../widgets/amber/amber_logo.dart';
 import '../../widgets/amber/amber_marks.dart';
 import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/amber/ghost_launch.dart';
@@ -63,12 +64,9 @@ bool homeRowIsResume(HomeRow row) =>
 List<AggregatedItem> amberAddedItems(List<HomeRow> latest, {int limit = 20}) {
   final seen = <String>{};
   return takingTurns([
-        for (final row in latest)
-          if (!row.isAudio) row.items,
-      ])
-      .where((item) => seen.add(item.seriesId ?? item.id))
-      .take(limit)
-      .toList();
+    for (final row in latest)
+      if (!row.isAudio) row.items,
+  ]).where((item) => seen.add(item.seriesId ?? item.id)).take(limit).toList();
 }
 
 /// This app's own Home for phones and tablets: a few new titles to turn
@@ -177,7 +175,9 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
         case HomeSection.libraryRows:
           parts.addAll(
             rows
-                .where((row) => !homeRowIsResume(row) && !homeRowIsLibraries(row))
+                .where(
+                  (row) => !homeRowIsResume(row) && !homeRowIsLibraries(row),
+                )
                 .map(serverRow),
           );
         case HomeSection.added:
@@ -235,9 +235,7 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
   }
 
   void _open(Widget screen) => unawaited(
-    Navigator.of(
-      context,
-    ).push(MaterialPageRoute<void>(builder: (_) => screen)),
+    Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => screen)),
   );
 
   void _openTile(BuildContext context, HomeTile tile) {
@@ -410,7 +408,8 @@ class AmberHomeState extends State<AmberHome> with WidgetsBindingObserver {
                     child: Padding(
                       padding: const EdgeInsets.only(top: 30),
                       child: TextButton.icon(
-                        onPressed: () => unawaited(showHomeLayoutSheet(context)),
+                        onPressed: () =>
+                            unawaited(showHomeLayoutSheet(context)),
                         style: TextButton.styleFrom(
                           foregroundColor: AppColorScheme.onBackground,
                           padding: const EdgeInsets.symmetric(
@@ -493,11 +492,7 @@ class _HeroState extends State<_Hero> {
             onPageChanged: (page) => setState(() => _page = page),
             itemBuilder: (context, index) {
               final item = widget.items[index];
-              return _HeroPage(
-                item: item,
-                wide: wide,
-                source: widget.source,
-              );
+              return _HeroPage(item: item, wide: wide, source: widget.source);
             },
           ),
           if (widget.items.length > 1)
@@ -560,9 +555,7 @@ class _HeroPage extends StatelessWidget {
     // A poster has the name printed on it, which a logo over it would repeat,
     // so the plain backdrop goes under one.
     final poster = amberPosterUrl(item, api, width: 1080);
-    final art = wide || logo != null
-        ? backdrop ?? poster
-        : poster ?? backdrop;
+    final art = wide || logo != null ? backdrop ?? poster : poster ?? backdrop;
     final facts = [
       if (episode) ?item.seasonEpisodeLabel(l10n),
       ...item.genres.take(2),
@@ -617,15 +610,21 @@ class _HeroPage extends StatelessWidget {
                 ? AlignmentDirectional.bottomStart
                 : Alignment.bottomCenter,
             child: Padding(
-              padding: EdgeInsets.fromLTRB(wide ? 32 : 24, 0, wide ? 32 : 24, 26),
+              padding: EdgeInsets.fromLTRB(
+                wide ? 32 : 24,
+                0,
+                wide ? 32 : 24,
+                26,
+              ),
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 460),
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   crossAxisAlignment: cross,
                   children: [
-                    if (logo != null)
-                      SizedBox(
+                    AmberLogoOr(
+                      logo: logo,
+                      mark: (logo, failed) => SizedBox(
                         height: 84,
                         child: Align(
                           alignment: wide
@@ -635,11 +634,11 @@ class _HeroPage extends StatelessWidget {
                             imageUrl: logo,
                             maxWidth: 280,
                             maxHeight: 84,
+                            onError: failed,
                           ),
                         ),
-                      )
-                    else
-                      BidiText(
+                      ),
+                      name: BidiText(
                         title,
                         textAlign: wide ? TextAlign.start : TextAlign.center,
                         maxLines: 2,
@@ -650,6 +649,7 @@ class _HeroPage extends StatelessWidget {
                           height: 1.3,
                         ),
                       ),
+                    ),
                     if (facts.isNotEmpty) ...[
                       const SizedBox(height: 10),
                       Text(
@@ -676,7 +676,8 @@ class _HeroPage extends StatelessWidget {
                                 : l10n.continueWatchingAction,
                             icon: Icons.play_arrow_rounded,
                             filled: true,
-                            onTap: () => unawaited(playOnDetails(context, item)),
+                            onTap: () =>
+                                unawaited(playOnDetails(context, item)),
                           ),
                           _HeroPill(
                             label: l10n.details,
@@ -737,10 +738,8 @@ class _HeroPill extends StatelessWidget {
                   Icon(icon, color: ink, size: filled ? 26 : 22),
                   Text(
                     label,
-                    style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                      color: ink,
-                      fontWeight: FontWeight.w700,
-                    ),
+                    style: Theme.of(context).textTheme.titleMedium
+                        ?.copyWith(color: ink, fontWeight: FontWeight.w700),
                   ),
                 ],
               ),
@@ -772,9 +771,8 @@ class _ListButton extends StatelessWidget {
             shape: const CircleBorder(),
             clipBehavior: Clip.antiAlias,
             child: InkWell(
-              onTap: () => unawaited(
-                toggleFavorite(context, userDataSync.apply(item)),
-              ),
+              onTap: () =>
+                  unawaited(toggleFavorite(context, userDataSync.apply(item))),
               child: SizedBox.square(
                 dimension: 48,
                 child: Center(
@@ -828,26 +826,24 @@ class _HomeHeaderState extends State<_HomeHeader> {
     );
     final l10n = AppLocalizations.of(context);
     final on = AppColorScheme.onBackground;
-    final style = Theme.of(
-      context,
-    ).textTheme.bodyLarge?.copyWith(color: on, fontWeight: FontWeight.w600);
-    PopupMenuItem<int> entry(int value, IconData icon, String name) =>
-        PopupMenuItem(
-          value: value,
-          child: Row(
-            spacing: 14,
-            children: [
-              Icon(
-                icon,
-                size: 22,
-                color: value < 0 ? AppColorScheme.accent : on,
-              ),
-              Flexible(
-                child: Text(name, overflow: TextOverflow.ellipsis, style: style),
-              ),
-            ],
+    final style = Theme.of(context).textTheme.bodyLarge
+        ?.copyWith(color: on, fontWeight: FontWeight.w600);
+    PopupMenuItem<int> entry(
+      int value,
+      IconData icon,
+      String name,
+    ) => PopupMenuItem(
+      value: value,
+      child: Row(
+        spacing: 14,
+        children: [
+          Icon(icon, size: 22, color: value < 0 ? AppColorScheme.accent : on),
+          Flexible(
+            child: Text(name, overflow: TextOverflow.ellipsis, style: style),
           ),
-        );
+        ],
+      ),
+    );
     final libraries = _nav.navLibraries;
     final picked = await showMenu<int>(
       context: context,

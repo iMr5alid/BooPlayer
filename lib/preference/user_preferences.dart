@@ -2145,7 +2145,9 @@ class UserPreferences extends ChangeNotifier {
 
   static final focusColor = EnumPreference(
     key: 'focus_color',
-    defaultValue: AppTheme.white,
+    defaultValue: AppScope.current.ownInterface
+        ? AppTheme.themeDefault
+        : AppTheme.white,
     values: AppTheme.values,
   );
 

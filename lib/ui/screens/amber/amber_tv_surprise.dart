@@ -493,6 +493,8 @@ class _AmberTvSurpriseState extends State<AmberTvSurprise> {
       child: Focus(
         focusNode: _node,
         autofocus: true,
+        // The cards come and go, and the remote with them if one had it.
+        descendantsAreFocusable: false,
         onKeyEvent: _onKey,
         child: AnimatedSwitcher(
           duration: const Duration(milliseconds: 380),

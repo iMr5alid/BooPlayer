@@ -17,6 +17,7 @@ import '../focus/context_menu_sheet.dart';
 import '../logo_view.dart';
 import '../merged_copy_picker.dart';
 import '../offline_aware_image.dart';
+import 'amber_logo.dart';
 import 'amber_about.dart';
 import 'amber_quality.dart';
 import 'amber_surface.dart';
@@ -512,6 +513,9 @@ class _AmberCardShellState extends State<AmberCardShell> {
               onTap: widget.onTap,
               onLongPress: widget.onLongPress,
               onFocusChange: (focused) => setState(() => _focused = focused),
+              // The ring says where the remote is, and a veil over the picture
+              // would only dull it.
+              focusColor: Colors.transparent,
             ),
           ),
         ],
@@ -880,7 +884,8 @@ class _AmberNumber extends StatelessWidget {
                       leadingDistribution: TextLeadingDistribution.even,
                       fontWeight: FontWeight.w800,
                       letterSpacing: _size * -0.045,
-                      color: AppColors.white,
+                      // What round digits reach past the gradient's edge.
+                      color: Color(0xE67A541D),
                     ),
                   ),
                 ),
@@ -1395,10 +1400,15 @@ class AmberLeadCard extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             mainAxisSize: MainAxisSize.min,
             children: [
-              if (logo != null)
-                LogoView(imageUrl: logo, maxWidth: 190, maxHeight: 68)
-              else
-                BidiText(
+              AmberLogoOr(
+                logo: logo,
+                mark: (logo, failed) => LogoView(
+                  imageUrl: logo,
+                  maxWidth: 190,
+                  maxHeight: 68,
+                  onError: failed,
+                ),
+                name: BidiText(
                   item.name,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -1408,6 +1418,7 @@ class AmberLeadCard extends StatelessWidget {
                     height: 1.3,
                   ),
                 ),
+              ),
               const SizedBox(height: 7),
               Row(
                 spacing: 10,
@@ -1490,20 +1501,27 @@ class AmberSmallCard extends StatelessWidget {
           start: 11,
           end: 11,
           bottom: 9,
-          child: logo != null
-              ? Align(
-                  alignment: AlignmentDirectional.bottomStart,
-                  child: LogoView(imageUrl: logo, maxWidth: 100, maxHeight: 36),
-                )
-              : BidiText(
-                  item.name,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: AppColors.white,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
+          child: AmberLogoOr(
+            logo: logo,
+            mark: (logo, failed) => Align(
+              alignment: AlignmentDirectional.bottomStart,
+              child: LogoView(
+                imageUrl: logo,
+                maxWidth: 100,
+                maxHeight: 36,
+                onError: failed,
+              ),
+            ),
+            name: BidiText(
+              item.name,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                color: AppColors.white,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ),
         ),
       ],
     );

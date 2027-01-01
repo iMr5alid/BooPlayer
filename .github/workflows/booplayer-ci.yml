@@ -154,6 +154,8 @@ jobs:
           flutter build ipa --release --no-codesign --dart-define=TMDB_KEY="$TMDB_KEY"
           APP=$(find build/ios/archive -type d -path '*/Products/Applications/*.app' | head -1)
           [ -n "$APP" ] || { echo "::error::no app in the archive"; exit 1; }
+          LC_ALL=C grep -qaF "$TMDB_KEY" "$APP/Frameworks/App.framework/App" \
+            || { echo "::error::the app would go out without the TMDB key"; exit 1; }
           mkdir -p "$RUNNER_TEMP/ipa/Payload"
           cp -R "$APP" "$RUNNER_TEMP/ipa/Payload/"
           (cd "$RUNNER_TEMP/ipa" && zip -qry "$GITHUB_WORKSPACE/BooPlayer_iOS_unsigned.ipa" Payload)
@@ -226,8 +228,10 @@ jobs:
           flutter-tvos build tvos --release --no-tree-shake-icons --dart-define=MOONFIN_TVOS=true \
             --dart-define=TMDB_KEY="$TMDB_KEY" || true
           test -f tvos/Flutter/Generated.xcconfig
-          grep -q "$(printf 'TMDB_KEY=%s' "$TMDB_KEY" | base64 | tr -d '\n')" \
-            tvos/Flutter/Generated.xcconfig \
+          # The app's Dart part is compiled here, and Xcode only copies it.
+          test -f tvos/Flutter/App.framework/App \
+            || { echo "::error::the app's Dart part wasn't built"; exit 1; }
+          LC_ALL=C grep -qaF "$TMDB_KEY" tvos/Flutter/App.framework/App \
             || { echo "::error::the app would go out without the TMDB key"; exit 1; }
           grep -q '^FLUTTER_ROOT=' tvos/Flutter/Generated.xcconfig \
             || echo "FLUTTER_ROOT=$HOME/flutter-tvos" >> tvos/Flutter/Generated.xcconfig

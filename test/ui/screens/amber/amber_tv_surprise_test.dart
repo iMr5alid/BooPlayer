@@ -119,6 +119,21 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('the remote stays with the page when a card asks for it', (
+    tester,
+  ) async {
+    await open(tester);
+    FocusManager.instance.primaryFocus!.nextFocus();
+    await tester.pumpAndSettle();
+    await press(tester, enter);
+    expect(find.text('كم عندك وقت؟'), findsOneWidget);
+    // The first press after the cards changed counts too.
+    await press(tester, left);
+    await press(tester, enter);
+    await press(tester, enter);
+    expect(asked.single.$1[ShuffleStep.time], 'normal');
+  });
+
   testWidgets('a show is asked about otherwise, and any feeling will do', (
     tester,
   ) async {

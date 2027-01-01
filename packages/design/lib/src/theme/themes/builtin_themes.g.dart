@@ -594,7 +594,7 @@ const Map<String, String> builtInThemeJson = {
       "width": 1.0
     },
     "focusBorder": {
-      "color": "#FFFFFFFF",
+      "color": "#FFE0B25C",
       "width": 2.0
     },
     "cardRadius": 10.0,

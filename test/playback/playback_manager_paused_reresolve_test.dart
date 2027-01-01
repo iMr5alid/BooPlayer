@@ -272,7 +272,7 @@ void main() {
       asked = [];
       resolver.method = StreamPlayMethod.transcode;
       manager.setConversionReviewer((item, resolution, _) async {
-        asked.add(resolution.mediaSourceId!);
+        asked.add(resolution.mediaSourceId);
         // The file it's asked about hasn't been opened.
         expect(backend.playedUrls, hasLength(asked.length - 1));
         return verdict;

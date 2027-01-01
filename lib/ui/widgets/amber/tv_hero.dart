@@ -9,6 +9,7 @@ import '../../../l10n/app_localizations.dart';
 import '../../../util/tv_ui_scale.dart';
 import '../bidi_text.dart';
 import '../logo_view.dart';
+import 'amber_logo.dart';
 import '../offline_aware_image.dart';
 import 'amber_about.dart';
 import 'amber_cards.dart';
@@ -133,20 +134,19 @@ class TvHeroWords extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        if (logo != null)
-          Flexible(
-            child: ConstrainedBox(
+        Flexible(
+          child: AmberLogoOr(
+            logo: logo,
+            mark: (logo, failed) => ConstrainedBox(
               constraints: BoxConstraints(maxHeight: tvPx(190)),
               child: LogoView(
                 imageUrl: logo,
                 maxWidth: tvPx(640),
                 maxHeight: tvPx(190),
+                onError: failed,
               ),
             ),
-          )
-        else
-          Flexible(
-            child: BidiText(
+            name: BidiText(
               item.name,
               maxLines: 2,
               overflow: TextOverflow.ellipsis,
@@ -158,6 +158,7 @@ class TvHeroWords extends StatelessWidget {
               ),
             ),
           ),
+        ),
         SizedBox(height: tvPx(18)),
         if (facts.isNotEmpty)
           Text(

@@ -23,9 +23,11 @@ import '../../../../util/platform_detection.dart';
 import '../../../../util/playback_time_label.dart';
 import '../../../widgets/amber/amber_cards.dart' show amberLogoUrl;
 import '../../../widgets/amber/amber_cards.dart' show amberRuntime;
+import '../../../widgets/amber/amber_logo.dart';
 import '../../../widgets/amber/amber_marks.dart';
 import '../../../widgets/amber/amber_quality.dart';
 import '../../../widgets/amber/amber_surface.dart';
+import '../../../widgets/amber/tv_rows.dart' show tvRailWidth, tvSide;
 import '../../../widgets/bidi_text.dart';
 import '../../../widgets/bottom_nav/bottom_navbar.dart';
 import '../../../widgets/logo_view.dart';
@@ -187,13 +189,24 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     final side = landscape
         ? (size.width * 0.05).clamp(28.0, 90.0)
         : (size.width >= 600 ? 32.0 : 20.0);
+    // Clear of the menu, and in line with the rows it was opened from.
+    final start = amberTv ? tvRailWidth + tvSide : side;
 
     // Built before the buttons, so Down from them knows where to land.
     final parts = _sections(item, sections, l10n, landscape, size);
     _stops = [for (final s in parts) ?s.node];
 
     final artHeight = amberArtHeight(context, landscape: landscape);
-    final hero = _hero(item, sections, l10n, landscape, size, artHeight, side);
+    final hero = _hero(
+      item,
+      sections,
+      l10n,
+      landscape,
+      size,
+      artHeight,
+      start,
+      side,
+    );
 
     final body = Stack(
       fit: StackFit.expand,
@@ -217,7 +230,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
               hero,
               for (final part in parts)
                 Padding(
-                  padding: EdgeInsets.fromLTRB(side, 28, side, 0),
+                  padding: EdgeInsetsDirectional.fromSTEB(start, 28, side, 0),
                   child: amberTv ? _followed(part.child) : part.child,
                 ),
             ],
@@ -265,6 +278,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     bool landscape,
     Size size,
     double artHeight,
+    double start,
     double side,
   ) {
     final info = _heroInfo(item, sections, l10n, landscape, size);
@@ -274,7 +288,7 @@ class _AmberDetailContentState extends State<AmberDetailContent>
             child: Align(
               alignment: AlignmentDirectional.bottomStart,
               child: Padding(
-                padding: EdgeInsets.fromLTRB(side, 0, side, 20),
+                padding: EdgeInsetsDirectional.fromSTEB(start, 0, side, 20),
                 child: ConstrainedBox(
                   constraints: BoxConstraints(
                     maxWidth: math.max(size.width * 0.46, 420),
@@ -294,7 +308,12 @@ class _AmberDetailContentState extends State<AmberDetailContent>
           )
         : Padding(
             // The logo starts over the foot of the art, where it has faded.
-            padding: EdgeInsets.fromLTRB(side, artHeight - 118, side, 0),
+            padding: EdgeInsetsDirectional.fromSTEB(
+              start,
+              artHeight - 118,
+              side,
+              0,
+            ),
             child: Center(
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 560),
@@ -596,43 +615,46 @@ class _AmberDetailContentState extends State<AmberDetailContent>
       Shadow(color: AppColors.black.withValues(alpha: 0.5), blurRadius: 18),
     ];
 
-    final Widget mark = logo != null
-        ? SizedBox(
-            // Sized ahead of the logo, so nothing under it moves when it loads.
-            height: landscape ? 120 : 92,
-            child: Align(
-              alignment: landscape
-                  ? AlignmentDirectional.bottomStart
-                  : Alignment.bottomCenter,
-              child: LogoView(
-                imageUrl: logo,
-                maxWidth: landscape ? 420 : 300,
-                maxHeight: landscape ? 120 : 92,
-              ),
+    final Widget mark = AmberLogoOr(
+      logo: logo,
+      mark: (logo, failed) => SizedBox(
+        // Sized ahead of the logo, so nothing under it moves when it loads.
+        height: landscape ? 120 : 92,
+        child: Align(
+          alignment: landscape
+              ? AlignmentDirectional.bottomStart
+              : Alignment.bottomCenter,
+          child: LogoView(
+            imageUrl: logo,
+            maxWidth: landscape ? 420 : 300,
+            maxHeight: landscape ? 120 : 92,
+            onError: failed,
+          ),
+        ),
+      ),
+      name: ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 92),
+        child: Align(
+          heightFactor: 1,
+          alignment: landscape
+              ? AlignmentDirectional.bottomStart
+              : Alignment.bottomCenter,
+          child: BidiText(
+            detailHeading(widget.prefs, item, title: showName),
+            textAlign: textAlign,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: Theme.of(context).textTheme.displaySmall?.copyWith(
+              color: AppColorScheme.onBackground,
+              fontSize: landscape ? 46 : 34,
+              fontWeight: FontWeight.w700,
+              height: 1.25,
+              shadows: shadows,
             ),
-          )
-        : ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 92),
-            child: Align(
-              heightFactor: 1,
-              alignment: landscape
-                  ? AlignmentDirectional.bottomStart
-                  : Alignment.bottomCenter,
-              child: BidiText(
-                detailHeading(widget.prefs, item, title: showName),
-                textAlign: textAlign,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                style: Theme.of(context).textTheme.displaySmall?.copyWith(
-                  color: AppColorScheme.onBackground,
-                  fontSize: landscape ? 46 : 34,
-                  fontWeight: FontWeight.w700,
-                  height: 1.25,
-                  shadows: shadows,
-                ),
-              ),
-            ),
-          );
+          ),
+        ),
+      ),
+    );
 
     final number = item.type == 'Episode' ? episodeNumber(item) : null;
     return Column(

@@ -216,6 +216,8 @@ class _AmberTvOtherCopyState extends State<AmberTvOtherCopy>
       child: Focus(
         focusNode: _node,
         autofocus: true,
+        // The buttons change, and the remote with them if one had it.
+        descendantsAreFocusable: false,
         onKeyEvent: _onKey,
         child: Stack(
           fit: StackFit.expand,

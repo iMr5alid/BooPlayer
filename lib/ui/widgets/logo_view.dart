@@ -1,6 +1,7 @@
 import 'dart:ui' as ui;
 
 import 'offline_aware_image.dart';
+
 import 'package:flutter/material.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 
@@ -13,12 +14,16 @@ class LogoView extends StatelessWidget {
   final double maxHeight;
   final double maxWidth;
 
+  /// Called when the picture can't be had.
+  final VoidCallback? onError;
+
   const LogoView({
     super.key,
     this.imageUrl,
     this.imageProvider,
     this.maxHeight = 80,
     this.maxWidth = 200,
+    this.onError,
   });
 
   ImageProvider? get _effectiveProvider {
@@ -42,14 +47,14 @@ class LogoView extends StatelessWidget {
     final image = Image(
       image: provider,
       fit: BoxFit.contain,
-      errorBuilder: (_, _, _) => const SizedBox.shrink(),
+      errorBuilder: (_, _, _) {
+        onError?.call();
+        return const SizedBox.shrink();
+      },
     );
 
     return ConstrainedBox(
-      constraints: BoxConstraints(
-        maxHeight: maxHeight,
-        maxWidth: maxWidth,
-      ),
+      constraints: BoxConstraints(maxHeight: maxHeight, maxWidth: maxWidth),
       child: Stack(
         alignment: Alignment.center,
         children: [

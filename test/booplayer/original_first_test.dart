@@ -160,6 +160,32 @@ void main() {
       );
     });
 
+    test('what it lacks is named, for the page on a TV', () {
+      List<String>? names(StreamResolutionResult film, {String? client}) =>
+          unsupportedFeatures(l10n, resolution: film, clientReason: client)
+              ?.names;
+      StreamResolutionResult converted(List<String> reasons, [String sub = '']) =>
+          film(sub, method: StreamPlayMethod.transcode, reasons: reasons);
+
+      expect(
+        names(
+          converted(const [], 'DoviProfile50'),
+          client: 'displayLacksDolbyVision',
+        ),
+        [contains('Dolby Vision')],
+      );
+      expect(
+        names(
+          converted(['VideoCodecNotSupported', 'VideoResolutionNotSupported']),
+        ),
+        ['HEVC', '4K'],
+      );
+      // The picture comes as it is, so there's nothing to stop for.
+      expect(names(converted(['AudioCodecNotSupported'])), isNull);
+      expect(names(converted(['ContainerBitrateExceedsLimit'])), isNull);
+      expect(names(film('')), isNull);
+    });
+
     test('nothing about a limit they set themselves', () {
       expect(
         told(
