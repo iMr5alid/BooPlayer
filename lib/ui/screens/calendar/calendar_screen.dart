@@ -56,7 +56,8 @@ class _CalendarScreenState extends State<CalendarScreen> {
         backgroundColor: AppColorScheme.background,
         body: const NavigationLayout(
           activeRoute: Destinations.calendar,
-          child: AmberTvPage(child: AmberCalendarView()),
+          // The calendar puts the remote on today by itself.
+          child: AmberTvPage(ready: false, child: AmberCalendarView()),
         ),
       );
     }

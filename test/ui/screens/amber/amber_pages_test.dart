@@ -10,6 +10,7 @@ import 'package:moonfin/l10n/app_localizations.dart';
 import 'package:moonfin/preference/user_preferences.dart';
 import 'package:moonfin/ui/screens/amber/amber_year_story.dart';
 import 'package:moonfin/ui/screens/calendar/amber_calendar_view.dart';
+import 'package:moonfin/util/platform_detection.dart';
 import 'package:server_core/server_core.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -100,9 +101,8 @@ void main() {
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         builder: (context, child) => MediaQuery(
-          data: MediaQuery.of(
-            context,
-          ).copyWith(textScaler: TextScaler.linear(textScale)),
+          data: MediaQuery.of(context)
+              .copyWith(textScaler: TextScaler.linear(textScale)),
           child: child!,
         ),
         home: Scaffold(body: page),
@@ -127,6 +127,22 @@ void main() {
   group('the calendar', () {
     late _Calendar calendar;
     setUp(() => calendar = _Calendar());
+
+    testWidgets('puts a television\'s remote on today', (tester) async {
+      AppScope.current = const AppScope.embyPlayer();
+      PlatformDetection.setInterfaceLayout(InterfaceLayout.tv);
+      addTearDown(() {
+        AppScope.current = const AppScope.everything();
+        PlatformDetection.setInterfaceLayout(InterfaceLayout.automatic);
+      });
+      await pump(tester, AmberCalendarView(calendar: calendar));
+      await tester.pump(const Duration(milliseconds: 300));
+      final day = find.ancestor(
+        of: find.text('${calendar.today.day}').first,
+        matching: find.byType(InkWell),
+      );
+      expect(tester.widget<InkWell>(day).focusNode?.hasFocus, isTrue);
+    });
 
     testWidgets('puts episodes under their day', (tester) async {
       calendar
@@ -186,8 +202,17 @@ void main() {
       testWidgets('fits large text in $language', (tester) async {
         calendar
           ..followed = 1
-          ..waiting = [_date('A name that goes on and on', 1, 1, DateTime(2026, 12, 30))]
-          ..dates = [_date('A name that goes on and on', 1, 12, DateTime(2027, 1, 7, 20))]
+          ..waiting = [
+            _date('A name that goes on and on', 1, 1, DateTime(2026, 12, 30)),
+          ]
+          ..dates = [
+            _date(
+              'A name that goes on and on',
+              1,
+              12,
+              DateTime(2027, 1, 7, 20),
+            ),
+          ]
           ..comingSeasons = [(show: _show('Dragons'), season: 4)];
         await pump(
           tester,

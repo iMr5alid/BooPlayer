@@ -18,6 +18,7 @@ import '../../widgets/amber/amber_cards.dart';
 import '../../widgets/amber/amber_surface.dart';
 import '../../widgets/bidi_text.dart';
 import '../../widgets/bottom_nav/bottom_navbar.dart';
+import '../../widgets/focus/request_initial_focus.dart';
 import '../../widgets/offline_aware_image.dart';
 
 /// This app's own calendar: when the next episodes of the shows a viewer
@@ -44,6 +45,9 @@ class _AmberCalendarViewState extends State<AmberCalendarView> {
     initialScrollOffset: _dayWidth * (ShowCalendar.daysBack - 2),
   );
 
+  /// Where a television's remote starts.
+  final _today = FocusNode(debugLabel: 'CalendarToday');
+
   @override
   void initState() {
     super.initState();
@@ -65,6 +69,7 @@ class _AmberCalendarViewState extends State<AmberCalendarView> {
   void dispose() {
     if (widget.calendar == null) _calendar.dispose();
     _days.dispose();
+    _today.dispose();
     super.dispose();
   }
 
@@ -74,7 +79,11 @@ class _AmberCalendarViewState extends State<AmberCalendarView> {
   }
 
   @override
-  Widget build(BuildContext context) => ListenableBuilder(
+  Widget build(BuildContext context) => amberTv
+      ? RequestInitialFocus(targetNode: _today, child: _page(context))
+      : _page(context);
+
+  Widget _page(BuildContext context) => ListenableBuilder(
     listenable: _calendar,
     builder: (context, _) {
       final l10n = AppLocalizations.of(context);
@@ -167,6 +176,7 @@ class _AmberCalendarViewState extends State<AmberCalendarView> {
             excludeSemantics: true,
             onTap: () => _pick(day),
             child: InkWell(
+              focusNode: isToday ? _today : null,
               borderRadius: BorderRadius.circular(16),
               onTap: () => _pick(day),
               child: Column(

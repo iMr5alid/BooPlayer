@@ -848,6 +848,7 @@ class _GenreLine extends StatelessWidget {
     final on = AppColorScheme.onBackground;
     return InkWell(
       onTap: onTap,
+      borderRadius: BorderRadius.circular(14),
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 11),
         child: Row(
