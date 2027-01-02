@@ -58,7 +58,7 @@ import '../../../util/pin_code_util.dart';
 import '../../../util/personal_rating_intervals.dart';
 import '../../../util/signed_in_server_features.dart';
 import '../../widgets/amber/amber_surface.dart';
-import '../../widgets/amber/tv_growth.dart';
+import '../../widgets/amber/tv_slow.dart';
 import '../../widgets/amber/update_offer.dart';
 import '../../widgets/app_brand.dart';
 import '../../widgets/pin_entry_dialog.dart';
@@ -315,6 +315,10 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
   final _searchController = TextEditingController();
   final _searchFieldFocus = FocusNode(debugLabel: 'SettingsSearchField');
   final _searchTvFieldKey = GlobalKey<CustomTVTextFieldState>();
+
+  /// The line for who finds the app slow, between the search and the
+  /// categories on a TV.
+  final _slowFocus = FocusNode(debugLabel: 'SettingsSlow');
   final _scenesFocus = FocusNode(debugLabel: 'SettingsPreviewScenes');
   final _hideFocus = FocusNode(debugLabel: 'SettingsHideButton');
 
@@ -478,6 +482,7 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
     _preview.dispose();
     _listScope.dispose();
     _categoryFocus.dispose();
+    _slowFocus.dispose();
     _scenesFocus.dispose();
     _hideFocus.dispose();
     _sheetHeight.dispose();
@@ -572,10 +577,23 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
     });
   }
 
-  /// Down leaves the field for what was found, or the categories under it
-  /// while there's nothing to find.
-  void _leaveSearch() =>
-      _query.isEmpty ? _categoryFocus.requestFocus() : _enterList();
+  /// Down leaves the field for what was found, or what's under it while there's
+  /// nothing to find.
+  void _leaveSearch() => _query.isNotEmpty
+      ? _enterList()
+      : (amberTv ? _slowFocus : _categoryFocus).requestFocus();
+
+  KeyEventResult _onSlowKey(FocusNode node, KeyEvent event) {
+    final key = event.logicalKey;
+    if (!key.isUpKey && !key.isDownKey && !key.isLeftKey && !key.isRightKey) {
+      return KeyEventResult.ignored;
+    }
+    if (event is KeyDownEvent && (key.isUpKey || key.isDownKey)) {
+      (key.isUpKey ? _searchFieldFocus : _categoryFocus).requestFocus();
+    }
+    // Nothing is beside it.
+    return KeyEventResult.handled;
+  }
 
   KeyEventResult _onDesktopSearchKey(FocusNode node, KeyEvent event) {
     if (event is! KeyDownEvent && event is! KeyRepeatEvent) {
@@ -1086,6 +1104,13 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
               ],
             ),
           ),
+          if (amberTv)
+            Focus(
+              canRequestFocus: false,
+              skipTraversal: true,
+              onKeyEvent: _onSlowKey,
+              child: TvSlowTile(focusNode: _slowFocus),
+            ),
           Padding(
             padding: const EdgeInsets.fromLTRB(9, 0, 9, 8),
             child: MediaQuery.withClampedTextScaling(
@@ -1097,7 +1122,9 @@ class _SettingsSidePanelState extends ConsumerState<SettingsSidePanel>
                 focusNode: _categoryFocus,
                 onExitEnd: () => _enterScenes(_categoryFocus),
                 onVerticalNavigation: (isUp) =>
-                    isUp ? _searchFieldFocus.requestFocus() : _enterList(),
+                    !isUp
+                    ? _enterList()
+                    : (amberTv ? _slowFocus : _searchFieldFocus).requestFocus(),
               ),
             ),
           ),

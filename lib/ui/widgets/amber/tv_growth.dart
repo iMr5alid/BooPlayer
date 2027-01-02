@@ -7,13 +7,14 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../../preference/preference_constants.dart';
 
-/// Which rows get larger under the remote.
+/// Which rows get larger under the remote. Anything short of all of them is the
+/// performance mode.
 enum TvGrowing { all, numbered, none }
 
 /// How much this TV can draw without falling behind. Its frames are watched
 /// over the first moves. One that can't keep up is drawn with less by itself,
 /// where nobody sees the difference, and if that isn't enough the viewer is
-/// asked once whether rows should still get larger.
+/// offered the performance mode, once. It's in the settings too.
 class TvGrowth extends ChangeNotifier {
   TvGrowth._();
 
@@ -52,7 +53,8 @@ class TvGrowth extends ChangeNotifier {
   int _late = 0;
 
   /// Which rows get larger: what the viewer chose, or else every row, and the
-  /// numbered ones alone where the device is known to be a weak one.
+  /// numbered ones alone where the device is known to be a weak one or is asked
+  /// to hold back.
   TvGrowing get growing =>
       _chosen ??
       (_weak || modeOf() == DevicePerformanceMode.reduced
@@ -60,11 +62,13 @@ class TvGrowth extends ChangeNotifier {
           : TvGrowing.all);
 
   /// Whether pages are drawn with less.
-  bool get light => switch (modeOf()) {
-    DevicePerformanceMode.reduced => true,
-    DevicePerformanceMode.standard => false,
-    DevicePerformanceMode.auto => _weak || _behind,
-  };
+  bool get light =>
+      growing != TvGrowing.all ||
+      switch (modeOf()) {
+        DevicePerformanceMode.reduced => true,
+        DevicePerformanceMode.standard => false,
+        DevicePerformanceMode.auto => _weak || _behind,
+      };
 
   /// Whether it's still slow with less to draw, and the viewer hasn't been
   /// asked about it yet.
@@ -87,16 +91,19 @@ class TvGrowth extends ChangeNotifier {
     }
   }
 
-  /// What the viewer wants, from the settings or as the answer.
-  Future<void> choose(TvGrowing growing) async {
+  /// What the viewer wants, from the settings or as the answer. All of it back
+  /// [afresh] is without what was found out before.
+  Future<void> choose(TvGrowing growing, {bool afresh = false}) async {
     _chosen = growing;
+    final clears = afresh && growing == TvGrowing.all;
+    if (clears) _behind = false;
     _settle();
     notifyListeners();
-    await _save((saved) => saved.setString(_growingKey, growing.name));
+    await _save((saved) async {
+      await saved.setString(_growingKey, growing.name);
+      if (clears) await saved.setBool(_lightKey, false);
+    });
   }
-
-  /// The viewer has changed what's asked of this device.
-  void reconsider() => notifyListeners();
 
   /// The page sets off.
   void begin() {

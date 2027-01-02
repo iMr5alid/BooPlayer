@@ -167,23 +167,21 @@ class _GeneralScreenState extends State<_GeneralScreen> {
               _SectionHeader(l10n.performanceMode),
               adaptiveListSection(
                 children: [
-                  EnumPreferenceTile<DevicePerformanceMode>(
-                    preference: UserPreferences.performanceMode,
-                    title: l10n.performanceMode,
-                    description:
-                        PlatformDetection.isTV && AppScope.current.ownInterface
-                        ? l10n.tvPerformanceNote
-                        : l10n.performanceModeSubtitle,
-                    icon: Icons.speed_outlined,
-                    onChanged: TvGrowth.instance.reconsider,
-                    labelOf: (v) => switch (v) {
-                      DevicePerformanceMode.auto => l10n.performanceModeAuto,
-                      DevicePerformanceMode.standard =>
-                        l10n.performanceModeStandard,
-                      DevicePerformanceMode.reduced =>
-                        l10n.performanceModeReduced,
-                    },
-                  ),
+                  // On a TV it stands over every page of the settings.
+                  if (!amberTv)
+                    EnumPreferenceTile<DevicePerformanceMode>(
+                      preference: UserPreferences.performanceMode,
+                      title: l10n.performanceMode,
+                      description: l10n.performanceModeSubtitle,
+                      icon: Icons.speed_outlined,
+                      labelOf: (v) => switch (v) {
+                        DevicePerformanceMode.auto => l10n.performanceModeAuto,
+                        DevicePerformanceMode.standard =>
+                          l10n.performanceModeStandard,
+                        DevicePerformanceMode.reduced =>
+                          l10n.performanceModeReduced,
+                      },
+                    ),
                   if (PlatformDetection.isTV)
                     EnumPreferenceTile<RendererMode>(
                       preference: UserPreferences.rendererMode,

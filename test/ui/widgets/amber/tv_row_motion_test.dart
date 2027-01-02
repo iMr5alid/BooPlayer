@@ -87,38 +87,47 @@ void main() {
       expect(growth.asks, isFalse);
     });
 
-    test('that falls behind is drawn with less, and asks when it still does', () async {
-      final growth = await watched(late: 90);
-      expect(growth.light, isTrue);
-      expect(growth.growing, TvGrowing.all);
-      expect(growth.asks, isFalse);
-      more(growth, late: 90);
-      expect(growth.asks, isTrue);
-      await growth.choose(TvGrowing.numbered);
-      expect(growth.asks, isFalse);
+    test(
+      'that falls behind is drawn with less, and asks when it still does',
+      () async {
+        final growth = await watched(late: 90);
+        expect(growth.light, isTrue);
+        expect(growth.growing, TvGrowing.all);
+        expect(growth.asks, isFalse);
+        more(growth, late: 90);
+        expect(growth.asks, isTrue);
+        await growth.choose(TvGrowing.numbered);
+        expect(growth.asks, isFalse);
 
-      final next = TvGrowth.fresh();
-      await next.load();
-      expect(next.growing, TvGrowing.numbered);
-      expect(next.light, isTrue);
-    });
+        final next = TvGrowth.fresh();
+        await next.load();
+        expect(next.growing, TvGrowing.numbered);
+        expect(next.light, isTrue);
+      },
+    );
 
-    test('that keeps up once there is less to draw is never asked about', () async {
-      final growth = await watched(late: 90);
-      more(growth, late: 10);
-      expect(growth.light, isTrue);
-      expect(growth.growing, TvGrowing.all);
-      expect(growth.asks, isFalse);
-    });
+    test(
+      'that keeps up once there is less to draw is never asked about',
+      () async {
+        final growth = await watched(late: 90);
+        more(growth, late: 10);
+        expect(growth.light, isTrue);
+        expect(growth.growing, TvGrowing.all);
+        expect(growth.asks, isFalse);
+      },
+    );
 
-    test('short on memory starts light, with the numbered rows alone', () async {
-      final growth = TvGrowth.fresh();
-      await growth.load(weak: true);
-      expect(growth.light, isTrue);
-      expect(growth.growing, TvGrowing.numbered);
-      await growth.choose(TvGrowing.all);
-      expect(growth.growing, TvGrowing.all);
-    });
+    test(
+      'short on memory starts light, with the numbered rows alone',
+      () async {
+        final growth = TvGrowth.fresh();
+        await growth.load(weak: true);
+        expect(growth.light, isTrue);
+        expect(growth.growing, TvGrowing.numbered);
+        await growth.choose(TvGrowing.all);
+        expect(growth.growing, TvGrowing.all);
+      },
+    );
 
     test('does as the settings say, whatever was measured', () async {
       final growth = TvGrowth.fresh()
@@ -130,6 +139,24 @@ void main() {
       expect(growth.light, isTrue);
       expect(growth.growing, TvGrowing.numbered);
     });
+
+    test(
+      'in the performance mode is drawn with less, until all is back',
+      () async {
+        final growth = await watched(late: 90);
+        await growth.choose(TvGrowing.none, afresh: true);
+        expect(growth.light, isTrue);
+        await growth.choose(TvGrowing.numbered, afresh: true);
+        expect(growth.light, isTrue);
+        await growth.choose(TvGrowing.all, afresh: true);
+        expect(growth.light, isFalse);
+
+        final next = TvGrowth.fresh();
+        await next.load();
+        expect(next.growing, TvGrowing.all);
+        expect(next.light, isFalse);
+      },
+    );
 
     test('that an older version found slow stays as it was', () async {
       SharedPreferences.setMockInitialValues({'boo_tv_rows_grow_v1': false});

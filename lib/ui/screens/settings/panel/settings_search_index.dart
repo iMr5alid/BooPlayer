@@ -623,7 +623,7 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
         subtitle: l10n.remoteMediaNotificationSubtitle,
         keywords: ['remote', 'notification', 'cast', 'media', 'controls'],
       ),
-    if (PlatformDetection.isAndroid)
+    if (PlatformDetection.isAndroid && !amberTv)
       general.leaf('pref_performance_mode', l10n.performanceMode, keywords: [
         'memory',
         'low ram',

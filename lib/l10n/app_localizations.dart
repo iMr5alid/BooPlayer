@@ -36875,36 +36875,6 @@ abstract class AppLocalizations {
   /// **'If your device asks, allow BooPlayer to install apps, then press Update again.'**
   String get updateOfferAllow;
 
-  /// Setting: which rows get larger under the remote
-  ///
-  /// In en, this message translates to:
-  /// **'Enlarge posters while moving'**
-  String get tvGrowing;
-
-  /// Under the setting tvGrowing
-  ///
-  /// In en, this message translates to:
-  /// **'If moving around feels slow on your TV, keep this to the top lists or turn it off.'**
-  String get tvGrowingNote;
-
-  /// A choice of tvGrowing
-  ///
-  /// In en, this message translates to:
-  /// **'Every row'**
-  String get tvGrowAll;
-
-  /// A choice of tvGrowing: only the numbered top lists
-  ///
-  /// In en, this message translates to:
-  /// **'Top lists only'**
-  String get tvGrowTop;
-
-  /// A choice of tvGrowing
-  ///
-  /// In en, this message translates to:
-  /// **'Off'**
-  String get tvGrowNone;
-
   /// Asked once when the TV falls behind
   ///
   /// In en, this message translates to:
@@ -36914,32 +36884,74 @@ abstract class AppLocalizations {
   /// Under tvSlowTitle
   ///
   /// In en, this message translates to:
-  /// **'Your TV falls behind while posters get larger. Less of it makes moving around faster, and you can bring it back in Settings at any time.'**
+  /// **'Your TV falls behind while posters get larger. Try the performance mode, and change it in Settings at any time. The quality of films and shows stays the same.'**
   String get tvSlowBody;
 
-  /// An answer to tvSlowTitle
+  /// Title over the choices of the performance mode
   ///
   /// In en, this message translates to:
-  /// **'Only in the top lists'**
-  String get tvGrowOnlyTop;
+  /// **'Is moving around slow?'**
+  String get tvSlow;
 
-  /// An answer to tvSlowTitle
+  /// The line in the settings that opens those choices. Only about moving around, not about playback
   ///
   /// In en, this message translates to:
-  /// **'Turn it off'**
-  String get tvGrowStop;
+  /// **'Is moving around the app slow? Press here'**
+  String get tvSlowSetting;
+
+  /// Why it may be slow, over the choices
+  ///
+  /// In en, this message translates to:
+  /// **'Posters get larger as you move between them, which can be too much for some TVs. If moving around is fast here, leave this alone.\n\nIt\'s only about moving around: it doesn\'t change the quality of films and shows, nor help a video that stops to load.'**
+  String get tvSlowNote;
+
+  /// The state of tvSlowSetting when either performance mode is on
+  ///
+  /// In en, this message translates to:
+  /// **'Performance mode'**
+  String get tvPerformanceOn;
+
+  /// A choice of tvSlow
+  ///
+  /// In en, this message translates to:
+  /// **'Full performance mode'**
+  String get tvPerformanceFull;
+
+  /// Under tvPerformanceFull
+  ///
+  /// In en, this message translates to:
+  /// **'Posters stay the same size, and pages are lighter. The fastest.'**
+  String get tvPerformanceFullNote;
+
+  /// A choice of tvSlow: only the numbered top lists still get larger
+  ///
+  /// In en, this message translates to:
+  /// **'Performance mode, but top lists still grow'**
+  String get tvPerformanceTop;
+
+  /// Under tvPerformanceTop
+  ///
+  /// In en, this message translates to:
+  /// **'Posters get larger in the top lists only, and pages are lighter.'**
+  String get tvPerformanceTopNote;
+
+  /// A choice of tvSlow, and the state of tvSlowSetting
+  ///
+  /// In en, this message translates to:
+  /// **'Normal'**
+  String get tvPerformanceOff;
+
+  /// Under tvPerformanceOff
+  ///
+  /// In en, this message translates to:
+  /// **'Every poster gets larger as you move.'**
+  String get tvPerformanceOffNote;
 
   /// An answer to tvSlowTitle
   ///
   /// In en, this message translates to:
   /// **'Keep it as it is'**
   String get tvGrowKeep;
-
-  /// Under the performance setting on a TV
-  ///
-  /// In en, this message translates to:
-  /// **'Auto notices when this TV can\'t keep up, and draws less on every page by itself. Reduced always does, and keeps fewer pictures in memory. Takes full effect the next time the app opens.'**
-  String get tvPerformanceNote;
 
   /// Before the buttons for the qualities a title comes in, such as 4K and FHD
   ///

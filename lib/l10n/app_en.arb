@@ -22437,49 +22437,57 @@
     "@updateOfferBody": {"description": "Under the title: updating changes nothing for the viewer"},
     "updateOfferAllow": "If your device asks, allow BooPlayer to install apps, then press Update again.",
     "@updateOfferAllow": {"description": "After the download, when Android's installer was opened"},
-    "tvGrowing": "Enlarge posters while moving",
-    "@tvGrowing": {
-        "description": "Setting: which rows get larger under the remote"
-    },
-    "tvGrowingNote": "If moving around feels slow on your TV, keep this to the top lists or turn it off.",
-    "@tvGrowingNote": {
-        "description": "Under the setting tvGrowing"
-    },
-    "tvGrowAll": "Every row",
-    "@tvGrowAll": {
-        "description": "A choice of tvGrowing"
-    },
-    "tvGrowTop": "Top lists only",
-    "@tvGrowTop": {
-        "description": "A choice of tvGrowing: only the numbered top lists"
-    },
-    "tvGrowNone": "Off",
-    "@tvGrowNone": {
-        "description": "A choice of tvGrowing"
-    },
     "tvSlowTitle": "Is moving around slow?",
     "@tvSlowTitle": {
         "description": "Asked once when the TV falls behind"
     },
-    "tvSlowBody": "Your TV falls behind while posters get larger. Less of it makes moving around faster, and you can bring it back in Settings at any time.",
+    "tvSlowBody": "Your TV falls behind while posters get larger. Try the performance mode, and change it in Settings at any time. The quality of films and shows stays the same.",
     "@tvSlowBody": {
         "description": "Under tvSlowTitle"
     },
-    "tvGrowOnlyTop": "Only in the top lists",
-    "@tvGrowOnlyTop": {
-        "description": "An answer to tvSlowTitle"
+    "tvSlow": "Is moving around slow?",
+    "@tvSlow": {
+        "description": "Title over the choices of the performance mode"
     },
-    "tvGrowStop": "Turn it off",
-    "@tvGrowStop": {
-        "description": "An answer to tvSlowTitle"
+    "tvSlowSetting": "Is moving around the app slow? Press here",
+    "@tvSlowSetting": {
+        "description": "The line in the settings that opens those choices. Only about moving around, not about playback"
+    },
+    "tvSlowNote": "Posters get larger as you move between them, which can be too much for some TVs. If moving around is fast here, leave this alone.\n\nIt's only about moving around: it doesn't change the quality of films and shows, nor help a video that stops to load.",
+    "@tvSlowNote": {
+        "description": "Why it may be slow, over the choices"
+    },
+    "tvPerformanceOn": "Performance mode",
+    "@tvPerformanceOn": {
+        "description": "The state of tvSlowSetting when either performance mode is on"
+    },
+    "tvPerformanceFull": "Full performance mode",
+    "@tvPerformanceFull": {
+        "description": "A choice of tvSlow"
+    },
+    "tvPerformanceFullNote": "Posters stay the same size, and pages are lighter. The fastest.",
+    "@tvPerformanceFullNote": {
+        "description": "Under tvPerformanceFull"
+    },
+    "tvPerformanceTop": "Performance mode, but top lists still grow",
+    "@tvPerformanceTop": {
+        "description": "A choice of tvSlow: only the numbered top lists still get larger"
+    },
+    "tvPerformanceTopNote": "Posters get larger in the top lists only, and pages are lighter.",
+    "@tvPerformanceTopNote": {
+        "description": "Under tvPerformanceTop"
+    },
+    "tvPerformanceOff": "Normal",
+    "@tvPerformanceOff": {
+        "description": "A choice of tvSlow, and the state of tvSlowSetting"
+    },
+    "tvPerformanceOffNote": "Every poster gets larger as you move.",
+    "@tvPerformanceOffNote": {
+        "description": "Under tvPerformanceOff"
     },
     "tvGrowKeep": "Keep it as it is",
     "@tvGrowKeep": {
         "description": "An answer to tvSlowTitle"
-    },
-    "tvPerformanceNote": "Auto notices when this TV can't keep up, and draws less on every page by itself. Reduced always does, and keeps fewer pictures in memory. Takes full effect the next time the app opens.",
-    "@tvPerformanceNote": {
-        "description": "Under the performance setting on a TV"
     },
     "versionsHere": "Available in",
     "@versionsHere": {

@@ -21796,40 +21796,47 @@ class AppLocalizationsAr extends AppLocalizations {
       'إذا طلب منك الجهاز، اسمح لـ BooPlayer بتثبيت التطبيقات، ثم اضغط «تحديث» مرة ثانية.';
 
   @override
-  String get tvGrowing => 'تكبير البوسترات عند التنقل';
-
-  @override
-  String get tvGrowingNote =>
-      'إذا حسّيت التنقل ثقيل على شاشتك، خله للتوب فقط أو أوقفه.';
-
-  @override
-  String get tvGrowAll => 'كل الصفوف';
-
-  @override
-  String get tvGrowTop => 'قوائم التوب فقط';
-
-  @override
-  String get tvGrowNone => 'بدون تكبير';
-
-  @override
   String get tvSlowTitle => 'التنقل ثقيل على شاشتك؟';
 
   @override
   String get tvSlowBody =>
-      'لاحظنا إن الشاشة تتأخر وقت تكبير البوسترات. تقدر تخفف التكبير ويصير التنقل أسرع، وترجّعه متى ما تبي من الإعدادات.';
+      'لاحظنا إن شاشتك تتأخر وقت تكبير البوسترات. جرّب وضع الأداء، وتقدر تغيّره متى ما تبي من الإعدادات. جودة الأفلام والمسلسلات ما تتأثر.';
 
   @override
-  String get tvGrowOnlyTop => 'خله لقوائم التوب فقط';
+  String get tvSlow => 'واجهت ثقل بالتنقل داخل التطبيق؟';
 
   @override
-  String get tvGrowStop => 'أوقف التكبير';
+  String get tvSlowSetting => 'واجهت ثقل بالتنقل داخل التطبيق؟ اضغط هنا';
+
+  @override
+  String get tvSlowNote =>
+      'البوسترات تكبر وأنت تتنقل بينها، وهذا ممكن يثقل على بعض الشاشات. إذا التنقل سريع عندك، لا تغيّر شي.\n\nهذا للتنقل فقط: ما يغيّر جودة الأفلام والمسلسلات، ولا يحل تعليق الفيديو.';
+
+  @override
+  String get tvPerformanceOn => 'وضع الأداء';
+
+  @override
+  String get tvPerformanceFull => 'تفعيل وضع الأداء بالكامل';
+
+  @override
+  String get tvPerformanceFullNote =>
+      'بدون تكبير للبوسترات، والصفحات أخف. هذا الأسرع.';
+
+  @override
+  String get tvPerformanceTop => 'تفعيل وضع الأداء مع تكبير قوائم التوب';
+
+  @override
+  String get tvPerformanceTopNote =>
+      'البوسترات تكبر في قوائم التوب فقط، والصفحات أخف.';
+
+  @override
+  String get tvPerformanceOff => 'الوضع العادي';
+
+  @override
+  String get tvPerformanceOffNote => 'كل البوسترات تكبر وأنت تتنقل.';
 
   @override
   String get tvGrowKeep => 'خله مثل ما هو';
-
-  @override
-  String get tvPerformanceNote =>
-      'التلقائي ينتبه إذا شاشتك ما تلحق على التطبيق، ويخفف الرسم في كل الصفحات بنفسه. «مخفّض» يخففه دايم ويحفظ صور أقل بالذاكرة. يكتمل مفعوله مع الفتحة الجاية للتطبيق.';
 
   @override
   String get versionsHere => 'متوفر بـ';

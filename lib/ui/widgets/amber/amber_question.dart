@@ -70,15 +70,23 @@ class AmberQuestion extends StatelessWidget {
 class AmberAnswer extends StatefulWidget {
   final String label;
 
+  /// What picking it does, in smaller words under the label.
+  final String? note;
+
   /// The one that's best for most, where a remote starts.
   final bool advised;
+
+  /// What it's set to now, which gets a tick.
+  final bool chosen;
   final VoidCallback onPressed;
 
   const AmberAnswer({
     super.key,
     required this.label,
     required this.onPressed,
+    this.note,
     this.advised = false,
+    this.chosen = false,
   });
 
   @override
@@ -92,9 +100,34 @@ class _AmberAnswerState extends State<AmberAnswer> {
   Widget build(BuildContext context) {
     // A remote lights the one it's on, and a finger sees the one advised.
     final lit = amberTv ? _focused : widget.advised;
+    final ink = lit ? AppColorScheme.onAccent : AppColorScheme.onSurface;
+    final text = Theme.of(context).textTheme;
+    final note = widget.note;
+    final words = Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: note == null
+          ? CrossAxisAlignment.center
+          : CrossAxisAlignment.start,
+      children: [
+        Text(
+          widget.label,
+          textAlign: note == null ? TextAlign.center : TextAlign.start,
+          style: text.titleSmall?.copyWith(
+            color: ink,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+        if (note != null)
+          Text(
+            note,
+            style: text.bodySmall?.copyWith(color: ink.withValues(alpha: 0.75)),
+          ),
+      ],
+    );
     return Semantics(
       button: true,
-      label: widget.label,
+      selected: widget.chosen ? true : null,
+      label: [widget.label, ?note].join('. '),
       excludeSemantics: true,
       onTap: widget.onPressed,
       child: Focus(
@@ -107,7 +140,9 @@ class _AmberAnswerState extends State<AmberAnswer> {
           child: AnimatedContainer(
             duration: const Duration(milliseconds: 160),
             constraints: const BoxConstraints(minHeight: 48),
-            alignment: Alignment.center,
+            alignment: note == null
+                ? Alignment.center
+                : AlignmentDirectional.centerStart,
             padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
             decoration: BoxDecoration(
               color: lit
@@ -115,14 +150,15 @@ class _AmberAnswerState extends State<AmberAnswer> {
                   : AppColorScheme.onSurface.withValues(alpha: 0.08),
               borderRadius: BorderRadius.circular(24),
             ),
-            child: Text(
-              widget.label,
-              textAlign: TextAlign.center,
-              style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                color: lit ? AppColorScheme.onAccent : AppColorScheme.onSurface,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
+            child: widget.chosen
+                ? Row(
+                    spacing: 12,
+                    children: [
+                      Expanded(child: words),
+                      Icon(Icons.check_rounded, size: 22, color: ink),
+                    ],
+                  )
+                : words,
           ),
         ),
       ),

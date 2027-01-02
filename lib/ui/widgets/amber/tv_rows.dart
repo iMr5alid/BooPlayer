@@ -24,7 +24,7 @@ import '../overlay_sheet.dart';
 import 'amber_cards.dart';
 import 'amber_surface.dart';
 import 'tv_banner.dart';
-import 'tv_growing_question.dart';
+import 'tv_slow.dart';
 import 'tv_growth.dart';
 import 'tv_row_motion.dart';
 import 'tv_soft_edge.dart';
@@ -457,7 +457,9 @@ class TvRowsPageState extends State<TvRowsPage>
     if (!TvGrowth.instance.asks) return;
     _askTimer = Timer(const Duration(milliseconds: 900), () {
       if (!mounted || !_page.hasFocus || !_isCurrent || !_isStill) return;
-      if (_open == null) unawaited(askAboutGrowing(context));
+      if (_open == null) {
+        unawaited(askAboutSlowness(context, noticed: true));
+      }
     });
   }
 
@@ -759,14 +761,10 @@ class TvRowsPageState extends State<TvRowsPage>
     for (final row in widget.rows) {
       // While it grows a row is as large as it has been or is going to be.
       final foot =
-          top +
-          math.max(_extentOf(row), _extentAt(row, _motionOf(row).willBe));
+          top + math.max(_extentOf(row), _extentAt(row, _motionOf(row).willBe));
       if (foot >= from && top <= to) found = _made.add(row.id) || found;
       if (top > to) break;
-      top += math.min(
-        _extentOf(row),
-        _extentAt(row, _motionOf(row).willBe),
-      );
+      top += math.min(_extentOf(row), _extentAt(row, _motionOf(row).willBe));
     }
     return found;
   }
@@ -798,9 +796,7 @@ class TvRowsPageState extends State<TvRowsPage>
       _heights.value++;
       return _makeSoon();
     }
-    final kept = {
-      for (final index in near) widget.rows[index].id,
-    };
+    final kept = {for (final index in near) widget.rows[index].id};
     final before = _made.length;
     _made.removeWhere((id) => !kept.contains(id) && !_isSeen(id));
     if (_made.length != before) _heights.value++;

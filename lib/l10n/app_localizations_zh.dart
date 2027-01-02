@@ -20586,40 +20586,47 @@ class AppLocalizationsZh extends AppLocalizations {
       'If your device asks, allow BooPlayer to install apps, then press Update again.';
 
   @override
-  String get tvGrowing => 'Enlarge posters while moving';
-
-  @override
-  String get tvGrowingNote =>
-      'If moving around feels slow on your TV, keep this to the top lists or turn it off.';
-
-  @override
-  String get tvGrowAll => 'Every row';
-
-  @override
-  String get tvGrowTop => 'Top lists only';
-
-  @override
-  String get tvGrowNone => 'Off';
-
-  @override
   String get tvSlowTitle => 'Is moving around slow?';
 
   @override
   String get tvSlowBody =>
-      'Your TV falls behind while posters get larger. Less of it makes moving around faster, and you can bring it back in Settings at any time.';
+      'Your TV falls behind while posters get larger. Try the performance mode, and change it in Settings at any time. The quality of films and shows stays the same.';
 
   @override
-  String get tvGrowOnlyTop => 'Only in the top lists';
+  String get tvSlow => 'Is moving around slow?';
 
   @override
-  String get tvGrowStop => 'Turn it off';
+  String get tvSlowSetting => 'Is moving around the app slow? Press here';
+
+  @override
+  String get tvSlowNote =>
+      'Posters get larger as you move between them, which can be too much for some TVs. If moving around is fast here, leave this alone.\n\nIt\'s only about moving around: it doesn\'t change the quality of films and shows, nor help a video that stops to load.';
+
+  @override
+  String get tvPerformanceOn => 'Performance mode';
+
+  @override
+  String get tvPerformanceFull => 'Full performance mode';
+
+  @override
+  String get tvPerformanceFullNote =>
+      'Posters stay the same size, and pages are lighter. The fastest.';
+
+  @override
+  String get tvPerformanceTop => 'Performance mode, but top lists still grow';
+
+  @override
+  String get tvPerformanceTopNote =>
+      'Posters get larger in the top lists only, and pages are lighter.';
+
+  @override
+  String get tvPerformanceOff => 'Normal';
+
+  @override
+  String get tvPerformanceOffNote => 'Every poster gets larger as you move.';
 
   @override
   String get tvGrowKeep => 'Keep it as it is';
-
-  @override
-  String get tvPerformanceNote =>
-      'Auto notices when this TV can\'t keep up, and draws less on every page by itself. Reduced always does, and keeps fewer pictures in memory. Takes full effect the next time the app opens.';
 
   @override
   String get versionsHere => 'Available in';
