@@ -88,67 +88,71 @@ class _ExitConfirmationContentState extends State<_ExitConfirmationContent> {
   @override
   Widget build(BuildContext context) {
     final glass = AppColorScheme.isGlass;
-    return ConstrainedBox(
-      constraints: const BoxConstraints(maxWidth: 500),
-      child: Container(
-        padding: const EdgeInsets.all(32),
-        decoration: BoxDecoration(
-          color: glass ? const Color(0xD90E1117) : AppColorScheme.surface,
-          borderRadius: AppRadius.circular(glass ? 20 : 16),
-          border: glass
-              ? const Border.fromBorderSide(
-                  BorderSide(color: Color(0x33FFFFFF), width: 1),
-                )
-              : null,
-        ),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Icon(
-              Icons.exit_to_app_rounded,
-              size: 40,
-              color: AppColorScheme.accent,
-            ),
-            const SizedBox(height: 24),
-            Text(
-              widget.title,
-              style: TextStyle(
-                fontSize: 28,
-                fontWeight: FontWeight.w600,
-                color: AppColorScheme.onSurface,
-                decoration: TextDecoration.none,
+    // Nothing around a sheet says what the app's words are written in.
+    return DefaultTextStyle.merge(
+      style: Theme.of(context).textTheme.bodyMedium,
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: 500),
+        child: Container(
+          padding: const EdgeInsets.all(32),
+          decoration: BoxDecoration(
+            color: glass ? const Color(0xD90E1117) : AppColorScheme.surface,
+            borderRadius: AppRadius.circular(glass ? 20 : 16),
+            border: glass
+                ? const Border.fromBorderSide(
+                    BorderSide(color: Color(0x33FFFFFF), width: 1),
+                  )
+                : null,
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Icon(
+                Icons.exit_to_app_rounded,
+                size: 40,
+                color: AppColorScheme.accent,
               ),
-            ),
-            const SizedBox(height: 12),
-            Text(
-              widget.message,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.w400,
-                color: AppColorScheme.onSurface.withValues(alpha: 0.7),
-                decoration: TextDecoration.none,
+              const SizedBox(height: 24),
+              Text(
+                widget.title,
+                style: TextStyle(
+                  fontSize: 28,
+                  fontWeight: FontWeight.w600,
+                  color: AppColorScheme.onSurface,
+                  decoration: TextDecoration.none,
+                ),
               ),
-            ),
-            const SizedBox(height: 24),
-            Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                _ExitDialogButton(
-                  label: widget.cancelLabel,
-                  focusNode: widget.cancelFocus,
-                  autofocus: true,
-                  onPressed: widget.onCancel,
+              const SizedBox(height: 12),
+              Text(
+                widget.message,
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.w400,
+                  color: AppColorScheme.onSurface.withValues(alpha: 0.7),
+                  decoration: TextDecoration.none,
                 ),
-                const SizedBox(width: 16),
-                _ExitDialogButton(
-                  label: widget.exitLabel,
-                  focusNode: _exitFocus,
-                  onPressed: widget.onExit,
-                ),
-              ],
-            ),
-          ],
+              ),
+              const SizedBox(height: 24),
+              Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  _ExitDialogButton(
+                    label: widget.cancelLabel,
+                    focusNode: widget.cancelFocus,
+                    autofocus: true,
+                    onPressed: widget.onCancel,
+                  ),
+                  const SizedBox(width: 16),
+                  _ExitDialogButton(
+                    label: widget.exitLabel,
+                    focusNode: _exitFocus,
+                    onPressed: widget.onExit,
+                  ),
+                ],
+              ),
+            ],
+          ),
         ),
       ),
     );

@@ -177,15 +177,33 @@ class _AmberTvRailState extends State<AmberTvRail> with RouteAware {
     return node.canRequestFocus && context != null && context.mounted;
   }
 
-  /// Gives the remote back to the page, to the place it left.
-  void _leave() {
-    if (NavigationLayout.focusDetailsPlayButton()) return;
+  /// Gives the remote back to the page, to the place it left. False when
+  /// nothing there can take it.
+  bool _leave() {
+    if (NavigationLayout.focusDetailsPlayButton()) return true;
     final before = _pageFocus;
-    if (before != null && _canTake(before)) return before.requestFocus();
+    if (before != null && _canTake(before)) {
+      before.requestFocus();
+      return true;
+    }
     for (final node in widget.contentFocusNode.traversalDescendants) {
       if (node is FocusScopeNode || !_canTake(node)) continue;
-      return node.requestFocus();
+      node.requestFocus();
+      return true;
     }
+    return false;
+  }
+
+  /// Whether Back is the menu's. Home opens the menu with Back, so there the
+  /// next one leaves the app: going back to the page would never end.
+  bool get _takesBack =>
+      _open && (_inLibraries || !TvRailTab.home.isAt(widget.activeRoute ?? ''));
+
+  /// Back closes the libraries first, and then the menu, and leaves the page
+  /// beside it open.
+  void _back() {
+    if (_inLibraries) return setState(() => _inLibraries = false);
+    if (!_leave()) unawaited(Navigator.of(context).maybePop());
   }
 
   // --- Keys ---------------------------------------------------------------
@@ -243,7 +261,10 @@ class _AmberTvRailState extends State<AmberTvRail> with RouteAware {
         if (already) _leave();
       case TvRailTab.search:
       case TvRailTab.explore:
-        if (tab.isAt(route)) return _leave();
+        if (tab.isAt(route)) {
+          _leave();
+          return;
+        }
         context.navigateTopLevel(
           tab == TvRailTab.search ? Destinations.find : Destinations.search,
         );
@@ -291,8 +312,8 @@ class _AmberTvRailState extends State<AmberTvRail> with RouteAware {
   Widget build(BuildContext context) => RouteListener(
     listener: this,
     child: NavBackGuard(
-      open: _open && _inLibraries,
-      onClose: () => setState(() => _inLibraries = false),
+      open: _takesBack,
+      onClose: _back,
       child: Focus(
         focusNode: _node,
         onKeyEvent: _onKey,
