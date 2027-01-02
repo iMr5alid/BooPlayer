@@ -17,7 +17,7 @@ import { MePage, SettingsPage } from "./screens/Settings";
 import { Surprise } from "./screens/Surprise";
 import { TitlePage } from "./screens/Title";
 import { forgetViewer, patched, setSaved, setWatched, useSettings } from "./store";
-import { focusIn, focused, focusOn, KEY, useKeys, useScope } from "./ui/focus";
+import { focusIn, focused, focusOn, KEY, leaveMenu, useKeys, useScope } from "./ui/focus";
 import { Avatar, share, Toast } from "./ui/parts";
 import { Icon, type IconName } from "./ui/Icon";
 import { choose, SheetHost, sheetOpen, type Option } from "./ui/Sheet";
@@ -120,6 +120,8 @@ function Signed({ session, say, onSignOut }: { session: Session; say: (words: st
     if (playing || sheetOpen.current) return;
     if (key !== KEY.back) return;
     if (virtualKeyboardVisible()) { (document.activeElement as HTMLElement | null)?.blur(); focusIn(root.current?.querySelector<HTMLElement>(`[data-key="${top.key}"]`)); return true; }
+    // Out of the menu first, to the page it was opened from.
+    if (leaveMenu()) return true;
     if (under) { back(); return true; }
     // On Home: to its top first, and then out.
     const page = root.current?.querySelector<HTMLElement>(`[data-key="${top.key}"]`);

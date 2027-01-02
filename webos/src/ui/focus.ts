@@ -293,6 +293,13 @@ function beside(all: HTMLElement[], at: HTMLElement, key: number): HTMLElement |
   return best;
 }
 
+/** From the menu back to where the remote was on the page beside it. The pages under that one are still there, unseen. */
+export function leaveMenu(): boolean {
+  const root = scope();
+  if (!root || !focused()?.closest("[data-rail]")) return false;
+  return focusIn(Array.from(root.querySelectorAll<HTMLElement>("[data-body]")).find(page => page.offsetParent !== null));
+}
+
 /** [held] is for a key that's kept down, which stops at a row's end rather than going on to the menu. */
 export function move(key: number, held = false): boolean {
   const root = scope();
@@ -313,12 +320,7 @@ export function move(key: number, held = false): boolean {
     return true;
   }
   if (inRail) {
-    if (key === TO_PAGE) {
-      const page = root.querySelector<HTMLElement>("[data-body]");
-      const before = page && last.get(page);
-      if (before && before.isConnected && canTake(before)) focusOn(before, true);
-      else if (page) { const rows = rowsOf(page); if (rows[0]) takeRow(rows[0]); }
-    }
+    if (key === TO_PAGE) leaveMenu();
     return true;
   }
   if (!row) return true;
@@ -348,6 +350,13 @@ let pointer = false;
 
 const typing = () => document.activeElement instanceof HTMLInputElement;
 
+/** Whether what's typed has no more letters on the menu's side, so that key can go to the menu. */
+function typedUp(): boolean {
+  const input = document.activeElement as HTMLInputElement, { selectionStart: from, selectionEnd: to, value } = input;
+  const edge = (getComputedStyle(input).direction === "rtl") === rtl ? 0 : value.length;
+  return !value || from === edge && to === edge;
+}
+
 function onKeyDown(event: KeyboardEvent) {
   const key = event.keyCode === 27 || (event.keyCode === 8 && !typing()) ? KEY.back : event.keyCode;
   document.documentElement.classList.remove("pointer");
@@ -371,7 +380,7 @@ function onKeyDown(event: KeyboardEvent) {
     return;
   }
   if (key === KEY.left || key === KEY.right || key === KEY.up || key === KEY.down) {
-    if (typing() && (key === KEY.left || key === KEY.right)) return;
+    if (typing() && (key === KEY.left || key === KEY.right) && !(key === TO_MENU && typedUp())) return;
     event.preventDefault();
     move(key, event.repeat);
   }
