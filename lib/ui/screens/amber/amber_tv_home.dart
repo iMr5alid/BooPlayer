@@ -63,6 +63,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
   final _page = GlobalKey<TvRowsPageState>();
   final _heroFocus = FocusNode(debugLabel: 'AmberTvHero');
   final _shown = ValueNotifier(0);
+  Timer? _ready;
   late final AmberHomeViewModel _own;
   late final Listenable _changes = Listenable.merge([
     widget.source,
@@ -92,6 +93,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
 
   @override
   void dispose() {
+    _ready?.cancel();
     WidgetsBinding.instance.removeObserver(this);
     if (widget.viewModel == null) _own.dispose();
     _heroFocus.dispose();
@@ -105,6 +107,20 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
   }
 
   void returnToTop() => _page.currentState?.returnToTop();
+
+  /// Lets the opening go once the first pictures are in, so the page comes out
+  /// whole and the remote isn't moving while they're still being decoded. It
+  /// doesn't wait long for a slow server.
+  void _tellReady() {
+    if (_ready != null || GhostLaunch.over.value) return;
+    var left = 20;
+    _ready = Timer.periodic(const Duration(milliseconds: 125), (timer) {
+      final loading = PaintingBinding.instance.imageCache.pendingImageCount;
+      if (loading > 0 && --left > 0) return;
+      timer.cancel();
+      GhostLaunch.homeIsReady();
+    });
+  }
 
   // --- The rows ----------------------------------------------------------
 
@@ -407,9 +423,7 @@ class AmberTvHomeState extends State<AmberTvHome> with WidgetsBindingObserver {
       final hero = _own.hero ?? const <AggregatedItem>[];
       final l10n = AppLocalizations.of(context);
       if (!waiting && (rows.isNotEmpty || !source.isLoading)) {
-        WidgetsBinding.instance.addPostFrameCallback(
-          (_) => GhostLaunch.homeIsReady(),
-        );
+        WidgetsBinding.instance.addPostFrameCallback((_) => _tellReady());
       }
       return TvRowsPage(
         key: _page,

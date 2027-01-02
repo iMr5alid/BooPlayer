@@ -1,7 +1,7 @@
 name: moonfin
 description: "Moonfin - Jellyfin & Emby media client for mobile, tablet, and desktop"
 publish_to: 'none'
-version: 3.3.0+30000172
+version: 3.4.0+30000173
 
 moonfin:
   beta: false
@@ -76,6 +76,9 @@ dependencies:
   # client of its own. Keep in step with what flutter_cache_manager resolves.
   http: ^1.6.0
   flutter_svg: ^2.2.1
+  # Direct for the way a TV draws its icons, which flutter_svg takes but
+  # doesn't hand on. Keep in step with what flutter_svg resolves.
+  vector_graphics: ^1.1.19
   # Parses the seasonal effects' artwork into paths for the sprite atlas.
   path_parsing: ^1.1.0
 

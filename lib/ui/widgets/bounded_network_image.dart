@@ -53,6 +53,9 @@ class BoundedNetworkImage extends StatelessWidget {
   /// [fadeInDuration] and [onLoadFinished].
   final double blurSigma;
 
+  /// Colors baked in with the blur.
+  final BakedColors? blurColors;
+
   const BoundedNetworkImage({
     super.key,
     required this.imageUrl,
@@ -69,6 +72,7 @@ class BoundedNetworkImage extends StatelessWidget {
     this.memCacheWidth,
     this.priority = ImageFetchPriority.normal,
     this.blurSigma = 0,
+    this.blurColors,
   });
 
   /// The decoded pixel width upstream uses for every bounded image: the painted
@@ -146,6 +150,7 @@ class BoundedNetworkImage extends StatelessWidget {
         sigma: blurSigma,
         fit: fit,
         alignment: alignment,
+        over: blurColors,
       );
     }
     if (local) {

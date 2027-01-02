@@ -139,9 +139,10 @@ DevicePerformanceTier _resolvedTier() => resolveDevicePerformanceTierFor(
 void _configureImageCache() {
   final imageCache = PaintingBinding.instance.imageCache;
   final tier = _resolvedTier();
+  final roomy = !deviceMemoryLooksLow(PlatformDetection.deviceMemory);
   void apply(int entries, int bytes) {
     imageCache.maximumSize = entries;
-    imageCache.maximumSizeBytes = imageCacheBytesFor(tier, bytes);
+    imageCache.maximumSizeBytes = imageCacheBytesFor(tier, bytes, roomy: roomy);
   }
 
   if (PlatformDetection.isWeb) {
@@ -1051,7 +1052,12 @@ void main() async {
   Trial.current.addListener(() => appRouter.go(Destinations.trial));
   await ArtworkChoices.instance.load();
   await HomeLayout.instance.load();
-  if (PlatformDetection.isTV) await TvGrowth.instance.load();
+  if (PlatformDetection.isTV) {
+    TvGrowth.instance.modeOf = () => prefs.get(UserPreferences.performanceMode);
+    await TvGrowth.instance.load(
+      weak: deviceMemoryLooksLow(PlatformDetection.deviceMemory),
+    );
+  }
   if (AppScope.current.ownInterface) {
     AmberNotice.navigator = appRouter.routerDelegate.navigatorKey;
     await WorkTitles.instance.load();

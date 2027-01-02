@@ -120,11 +120,28 @@ void main() {
 
     test('reduced lowers it and never raises it', () {
       for (final bytes in [96 << 20, 120 << 20, 256 << 20]) {
-        expect(
-          imageCacheBytesFor(DevicePerformanceTier.reduced, bytes),
-          lessThan(bytes),
-        );
+        for (final roomy in [true, false]) {
+          expect(
+            imageCacheBytesFor(
+              DevicePerformanceTier.reduced,
+              bytes,
+              roomy: roomy,
+            ),
+            lessThan(bytes),
+          );
+        }
       }
+    });
+
+    test('a device with the memory keeps more of it on reduced', () {
+      expect(
+        imageCacheBytesFor(
+          DevicePerformanceTier.reduced,
+          96 << 20,
+          roomy: true,
+        ),
+        greaterThan(imageCacheBytesFor(DevicePerformanceTier.reduced, 96 << 20)),
+      );
     });
 
     test('reduced still leaves room for more than a screenful', () {

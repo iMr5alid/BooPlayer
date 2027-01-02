@@ -61,9 +61,21 @@ class _Items extends Fake implements ItemsApi {
     final named = call.namedArguments;
     if (call.memberName == #getItems) {
       final ids = named[#anyProviderIdEquals] as String?;
+      final types = named[#includeItemTypes] as List<String>;
+      if (named[#searchTerm] case final String words) {
+        asked.add(words);
+        return Future<Map<String, dynamic>>.value({
+          'Items': [
+            for (final item in all.values)
+              if (types.contains(item['Type']) &&
+                  '${item['Name']}'.startsWith(words) &&
+                  (named[#years] as List<int>).contains(item['ProductionYear']))
+                item,
+          ],
+        });
+      }
       asked.add('$ids');
       final wanted = ids!.split(',').toSet();
-      final types = named[#includeItemTypes] as List<String>;
       return Future<Map<String, dynamic>>.value({
         'Items': [
           for (final item in all.values)
@@ -279,6 +291,40 @@ void main() {
         ], current: 'b'),
         [('there', '4k', '4K'), ('it', 'b', 'FHD')],
       );
+    });
+
+    test('are known by name and year where the numbers do not help', () async {
+      Map<String, dynamic> named(
+        String id,
+        String name,
+        Map<String, dynamic> file, {
+        Map<String, String> ids = const {},
+        int year = 2019,
+      }) => {
+        'Id': id,
+        'Type': 'Movie',
+        'Name': name,
+        'ProductionYear': year,
+        'ProviderIds': ids,
+        'MediaSources': [file],
+      };
+      final it = named('it', 'The Film', _fullHd('fhd'), ids: {'Imdb': 'tt1'});
+      const both = [('there', '4k', '4K'), ('it', 'fhd', 'FHD')];
+      expect(await versions([it, named('there', 'The Film', fourK)]), both);
+      expect(
+        await versions([
+          it,
+          named('there', 'The Film (4K)', fourK, ids: {'Tmdb': '5'}),
+        ]),
+        both,
+      );
+      for (final another in [
+        named('there', 'The Film', fourK, ids: {'Imdb': 'tt2'}),
+        named('there', 'The Film', fourK, year: 1981),
+        named('there', 'The Film Returns', fourK),
+      ]) {
+        expect(await versions([it, another]), isEmpty);
+      }
     });
 
     test('say how two in 4K differ', () async {

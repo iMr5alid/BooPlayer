@@ -88,40 +88,66 @@ class _Copies {
     rawData: await client.itemsApi.getItem(id),
   );
 
-  Future<List<AggregatedItem>> by(String ids, String type) async => read(
-    await client.itemsApi.getItems(
-      recursive: true,
-      includeItemTypes: [type],
-      collapseBoxSetItems: false,
-      anyProviderIdEquals: ids,
-      limit: 12,
-      fields: 'ProviderIds,MediaSources,MediaStreams',
-      enableTotalRecordCount: false,
-    ),
-  );
+  /// Everything else the server has that's the same title as [one]. Libraries
+  /// often fill in different numbers for it, or none, and then it's known by
+  /// its name and year.
+  Future<List<AggregatedItem>> others(AggregatedItem one, String type) async {
+    const fields = 'ProviderIds,OriginalTitle,MediaSources,MediaStreams';
+    List<AggregatedItem> same(
+      Map<String, dynamic> response,
+      bool Function(AggregatedItem one, AggregatedItem other) isSame,
+    ) => [
+      for (final other in read(response))
+        if (other.id != one.id && isSame(one, other)) other,
+    ];
+    if (_idsOf(one) case final ids?) {
+      final found = same(
+        await client.itemsApi.getItems(
+          recursive: true,
+          includeItemTypes: [type],
+          collapseBoxSetItems: false,
+          anyProviderIdEquals: ids,
+          limit: 12,
+          fields: fields,
+          enableTotalRecordCount: false,
+        ),
+        _isSame,
+      );
+      if (found.isNotEmpty) return found;
+    }
+    // By the name it has there, and not the one it's shown under here.
+    final name = '${one.rawData['Name'] ?? ''}'.trim();
+    final year = one.productionYear;
+    // An episode's name says little by itself.
+    if (type == 'Episode' || name.isEmpty || year == null) return const [];
+    return same(
+      await client.itemsApi.getItems(
+        recursive: true,
+        includeItemTypes: [type],
+        collapseBoxSetItems: false,
+        searchTerm: name,
+        years: [year],
+        limit: 12,
+        fields: fields,
+        enableTotalRecordCount: false,
+      ),
+      _isNamedSame,
+    );
+  }
 
   /// [item] as the server has it, and then what other libraries have of it.
   Stream<AggregatedItem> of(AggregatedItem item) async* {
     final self = await whole(item.id);
     yield self;
     final type = item.type!;
-    var more = false;
-    if (_idsOf(self) case final ids?) {
-      for (final other in await by(ids, type)) {
-        if (other.id == item.id || !_isSame(self, other)) continue;
-        more = true;
-        yield other;
-      }
-    }
+    final found = await others(self, type);
+    yield* Stream.fromIterable(found);
     // Episodes often have no numbers of their own, but their shows do.
     final show = self.seriesId;
-    if (more || type != 'Episode' || show == null) return;
-    final series = await whole(show);
+    if (found.isNotEmpty || type != 'Episode' || show == null) return;
     final at = self.indexNumber, season = self.parentIndexNumber;
-    final ids = _idsOf(series);
-    if (ids == null || at == null || season == null) return;
-    for (final other in await by(ids, 'Series')) {
-      if (other.id == show || !_isSame(series, other)) continue;
+    if (at == null || season == null) return;
+    for (final other in await others(await whole(show), 'Series')) {
       final found = read(await client.itemsApi.getSeasons(other.id))
           .where((one) => one.indexNumber == season)
           .firstOrNull;
@@ -180,13 +206,7 @@ Future<List<TitleVersion>> findVersions(
       }
     case 'Series':
       final shows = [await copies.whole(item.id)];
-      if (_idsOf(shows.first) case final ids?) {
-        for (final other in await copies.by(ids, 'Series')) {
-          if (other.id != item.id && _isSame(shows.first, other)) {
-            shows.add(other);
-          }
-        }
-      }
+      shows.addAll(await copies.others(shows.first, 'Series'));
       if (shows.length < 2) return const [];
       // A show is in what its first episode is in.
       final firsts = await Future.wait([
@@ -323,3 +343,24 @@ bool _isSame(AggregatedItem one, AggregatedItem other) {
   final numbers = _numbersOf(other);
   return _numbersOf(one).entries.any((id) => numbers[id.key] == id.value);
 }
+
+/// Goes by what a title is called when the libraries don't number it alike.
+/// Two that are numbered by the same place as different titles are different.
+bool _isNamedSame(AggregatedItem one, AggregatedItem other) {
+  final numbers = _numbersOf(other);
+  if (_numbersOf(one).keys.any(numbers.containsKey)) return false;
+  Set<String> namesOf(AggregatedItem item) => {
+    for (final name in [item.rawData['Name'], item.rawData['OriginalTitle']])
+      if (name is String)
+        if (_plain(name) case final plain when plain.isNotEmpty) plain,
+  };
+  return one.productionYear == other.productionYear &&
+      namesOf(one).intersection(namesOf(other)).isNotEmpty;
+}
+
+/// A name without what one library writes and another leaves out.
+String _plain(String name) => name
+    .toLowerCase()
+    .replaceAll(RegExp(r'[\(\[](4k|uhd|hdr|1080p|2160p|\d{4})[\)\]]'), '')
+    .replaceAll(RegExp(r'\b(4k|uhd|1080p|2160p)\b'), '')
+    .replaceAll(RegExp(r'[^\p{L}\p{N}]+', unicode: true), '');

@@ -1,4 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:moonfin/preference/preference_constants.dart'
+    show DevicePerformanceMode;
 import 'package:moonfin/ui/widgets/amber/tv_growth.dart';
 import 'package:moonfin/ui/widgets/amber/tv_row_motion.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -65,25 +67,76 @@ void main() {
     const fast = Duration(milliseconds: 6);
     const slow = Duration(milliseconds: 30);
 
-    Future<TvGrowth> watched({required int late}) async {
-      final growth = TvGrowth.fresh();
+    void more(TvGrowth growth, {required int late}) {
       for (var i = 0; i < 240; i++) {
         growth.count(build: fast, raster: i < late ? slow : fast);
       }
+    }
+
+    Future<TvGrowth> watched({required int late}) async {
+      final growth = TvGrowth.fresh();
+      more(growth, late: late);
       await pumpEventQueue();
       return growth;
     }
 
-    test('that keeps up grows every row', () async {
-      expect((await watched(late: 30)).everyRow, isTrue);
+    test('that keeps up is left as it is', () async {
+      final growth = await watched(late: 30);
+      expect(growth.growing, TvGrowing.all);
+      expect(growth.light, isFalse);
+      expect(growth.asks, isFalse);
     });
 
-    test('that falls behind grows the numbered rows alone, for good', () async {
-      expect((await watched(late: 90)).everyRow, isFalse);
+    test('that falls behind is drawn with less, and asks when it still does', () async {
+      final growth = await watched(late: 90);
+      expect(growth.light, isTrue);
+      expect(growth.growing, TvGrowing.all);
+      expect(growth.asks, isFalse);
+      more(growth, late: 90);
+      expect(growth.asks, isTrue);
+      await growth.choose(TvGrowing.numbered);
+      expect(growth.asks, isFalse);
+
       final next = TvGrowth.fresh();
-      expect(next.everyRow, isTrue);
       await next.load();
-      expect(next.everyRow, isFalse);
+      expect(next.growing, TvGrowing.numbered);
+      expect(next.light, isTrue);
+    });
+
+    test('that keeps up once there is less to draw is never asked about', () async {
+      final growth = await watched(late: 90);
+      more(growth, late: 10);
+      expect(growth.light, isTrue);
+      expect(growth.growing, TvGrowing.all);
+      expect(growth.asks, isFalse);
+    });
+
+    test('short on memory starts light, with the numbered rows alone', () async {
+      final growth = TvGrowth.fresh();
+      await growth.load(weak: true);
+      expect(growth.light, isTrue);
+      expect(growth.growing, TvGrowing.numbered);
+      await growth.choose(TvGrowing.all);
+      expect(growth.growing, TvGrowing.all);
+    });
+
+    test('does as the settings say, whatever was measured', () async {
+      final growth = TvGrowth.fresh()
+        ..modeOf = (() => DevicePerformanceMode.standard);
+      more(growth, late: 90);
+      expect(growth.light, isFalse);
+      expect(growth.asks, isTrue);
+      growth.modeOf = () => DevicePerformanceMode.reduced;
+      expect(growth.light, isTrue);
+      expect(growth.growing, TvGrowing.numbered);
+    });
+
+    test('that an older version found slow stays as it was', () async {
+      SharedPreferences.setMockInitialValues({'boo_tv_rows_grow_v1': false});
+      final growth = TvGrowth.fresh();
+      await growth.load();
+      expect(growth.growing, TvGrowing.numbered);
+      expect(growth.light, isTrue);
     });
   });
 }

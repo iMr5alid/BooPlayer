@@ -19830,11 +19830,6 @@ class AppLocalizationsYue extends AppLocalizations {
   String get homeEveryDay => 'Changes every day';
 
   @override
-  String otherVersion(String quality) {
-    return 'Also in $quality';
-  }
-
-  @override
   String get tvSupports => 'What this TV supports';
 
   @override
@@ -20603,6 +20598,45 @@ class AppLocalizationsYue extends AppLocalizations {
   @override
   String get updateOfferAllow =>
       'If your device asks, allow BooPlayer to install apps, then press Update again.';
+
+  @override
+  String get tvGrowing => 'Enlarge posters while moving';
+
+  @override
+  String get tvGrowingNote =>
+      'If moving around feels slow on your TV, keep this to the top lists or turn it off.';
+
+  @override
+  String get tvGrowAll => 'Every row';
+
+  @override
+  String get tvGrowTop => 'Top lists only';
+
+  @override
+  String get tvGrowNone => 'Off';
+
+  @override
+  String get tvSlowTitle => 'Is moving around slow?';
+
+  @override
+  String get tvSlowBody =>
+      'Your TV falls behind while posters get larger. Less of it makes moving around faster, and you can bring it back in Settings at any time.';
+
+  @override
+  String get tvGrowOnlyTop => 'Only in the top lists';
+
+  @override
+  String get tvGrowStop => 'Turn it off';
+
+  @override
+  String get tvGrowKeep => 'Keep it as it is';
+
+  @override
+  String get tvPerformanceNote =>
+      'Auto notices when this TV can\'t keep up, and draws less on every page by itself. Reduced always does, and keeps fewer pictures in memory. Takes full effect the next time the app opens.';
+
+  @override
+  String get versionsHere => 'Available in';
 }
 
 /// The translations for Yue Chinese Cantonese, as used in China (`yue_CN`).

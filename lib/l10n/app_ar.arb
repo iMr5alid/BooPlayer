@@ -21995,15 +21995,6 @@
     "@homeEveryDay": {
         "description": "Small note beside the title of a row"
     },
-    "otherVersion": "متوفر أيضًا بـ {quality}",
-    "@otherVersion": {
-        "description": "Goes to the same title in another quality, such as 4K",
-        "placeholders": {
-            "quality": {
-                "type": "String"
-            }
-        }
-    },
     "tvSupports": "ما تدعمه هذه الشاشة",
     "@tvSupports": {
         "description": "Settings page that lists what the television plays as it is"
@@ -22980,5 +22971,53 @@
     },
     "updateOfferTitle": "نسخة جديدة {version}",
     "updateOfferBody": "تبقى داخل بحسابك، وإعداداتك ما تتغيّر.",
-    "updateOfferAllow": "إذا طلب منك الجهاز، اسمح لـ BooPlayer بتثبيت التطبيقات، ثم اضغط «تحديث» مرة ثانية."
+    "updateOfferAllow": "إذا طلب منك الجهاز، اسمح لـ BooPlayer بتثبيت التطبيقات، ثم اضغط «تحديث» مرة ثانية.",
+    "tvGrowing": "تكبير البوسترات عند التنقل",
+    "@tvGrowing": {
+        "description": "Setting: which rows get larger under the remote"
+    },
+    "tvGrowingNote": "إذا حسّيت التنقل ثقيل على شاشتك، خله للتوب فقط أو أوقفه.",
+    "@tvGrowingNote": {
+        "description": "Under the setting tvGrowing"
+    },
+    "tvGrowAll": "كل الصفوف",
+    "@tvGrowAll": {
+        "description": "A choice of tvGrowing"
+    },
+    "tvGrowTop": "قوائم التوب فقط",
+    "@tvGrowTop": {
+        "description": "A choice of tvGrowing: only the numbered top lists"
+    },
+    "tvGrowNone": "بدون تكبير",
+    "@tvGrowNone": {
+        "description": "A choice of tvGrowing"
+    },
+    "tvSlowTitle": "التنقل ثقيل على شاشتك؟",
+    "@tvSlowTitle": {
+        "description": "Asked once when the TV falls behind"
+    },
+    "tvSlowBody": "لاحظنا إن الشاشة تتأخر وقت تكبير البوسترات. تقدر تخفف التكبير ويصير التنقل أسرع، وترجّعه متى ما تبي من الإعدادات.",
+    "@tvSlowBody": {
+        "description": "Under tvSlowTitle"
+    },
+    "tvGrowOnlyTop": "خله لقوائم التوب فقط",
+    "@tvGrowOnlyTop": {
+        "description": "An answer to tvSlowTitle"
+    },
+    "tvGrowStop": "أوقف التكبير",
+    "@tvGrowStop": {
+        "description": "An answer to tvSlowTitle"
+    },
+    "tvGrowKeep": "خله مثل ما هو",
+    "@tvGrowKeep": {
+        "description": "An answer to tvSlowTitle"
+    },
+    "tvPerformanceNote": "التلقائي ينتبه إذا شاشتك ما تلحق على التطبيق، ويخفف الرسم في كل الصفحات بنفسه. «مخفّض» يخففه دايم ويحفظ صور أقل بالذاكرة. يكتمل مفعوله مع الفتحة الجاية للتطبيق.",
+    "@tvPerformanceNote": {
+        "description": "Under the performance setting on a TV"
+    },
+    "versionsHere": "متوفر بـ",
+    "@versionsHere": {
+        "description": "Before the buttons for the qualities a title comes in, such as 4K and FHD"
+    }
 }

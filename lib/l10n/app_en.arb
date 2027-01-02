@@ -21457,15 +21457,6 @@
     "@homeEveryDay": {
         "description": "Small note beside the title of a row"
     },
-    "otherVersion": "Also in {quality}",
-    "@otherVersion": {
-        "description": "Goes to the same title in another quality, such as 4K",
-        "placeholders": {
-            "quality": {
-                "type": "String"
-            }
-        }
-    },
     "tvSupports": "What this TV supports",
     "@tvSupports": {
         "description": "Settings page that lists what the television plays as it is"
@@ -22445,5 +22436,53 @@
     "updateOfferBody": "You stay signed in, and your settings stay as they are.",
     "@updateOfferBody": {"description": "Under the title: updating changes nothing for the viewer"},
     "updateOfferAllow": "If your device asks, allow BooPlayer to install apps, then press Update again.",
-    "@updateOfferAllow": {"description": "After the download, when Android's installer was opened"}
+    "@updateOfferAllow": {"description": "After the download, when Android's installer was opened"},
+    "tvGrowing": "Enlarge posters while moving",
+    "@tvGrowing": {
+        "description": "Setting: which rows get larger under the remote"
+    },
+    "tvGrowingNote": "If moving around feels slow on your TV, keep this to the top lists or turn it off.",
+    "@tvGrowingNote": {
+        "description": "Under the setting tvGrowing"
+    },
+    "tvGrowAll": "Every row",
+    "@tvGrowAll": {
+        "description": "A choice of tvGrowing"
+    },
+    "tvGrowTop": "Top lists only",
+    "@tvGrowTop": {
+        "description": "A choice of tvGrowing: only the numbered top lists"
+    },
+    "tvGrowNone": "Off",
+    "@tvGrowNone": {
+        "description": "A choice of tvGrowing"
+    },
+    "tvSlowTitle": "Is moving around slow?",
+    "@tvSlowTitle": {
+        "description": "Asked once when the TV falls behind"
+    },
+    "tvSlowBody": "Your TV falls behind while posters get larger. Less of it makes moving around faster, and you can bring it back in Settings at any time.",
+    "@tvSlowBody": {
+        "description": "Under tvSlowTitle"
+    },
+    "tvGrowOnlyTop": "Only in the top lists",
+    "@tvGrowOnlyTop": {
+        "description": "An answer to tvSlowTitle"
+    },
+    "tvGrowStop": "Turn it off",
+    "@tvGrowStop": {
+        "description": "An answer to tvSlowTitle"
+    },
+    "tvGrowKeep": "Keep it as it is",
+    "@tvGrowKeep": {
+        "description": "An answer to tvSlowTitle"
+    },
+    "tvPerformanceNote": "Auto notices when this TV can't keep up, and draws less on every page by itself. Reduced always does, and keeps fewer pictures in memory. Takes full effect the next time the app opens.",
+    "@tvPerformanceNote": {
+        "description": "Under the performance setting on a TV"
+    },
+    "versionsHere": "Available in",
+    "@versionsHere": {
+        "description": "Before the buttons for the qualities a title comes in, such as 4K and FHD"
+    }
 }

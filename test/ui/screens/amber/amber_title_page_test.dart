@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:moonfin/data/models/aggregated_item.dart';
+import 'package:moonfin/data/services/other_copy.dart';
 import 'package:moonfin/l10n/app_localizations.dart';
 import 'package:moonfin/ui/screens/detail/amber/amber_subtitle_line.dart';
+import 'package:moonfin/ui/screens/detail/amber/amber_version.dart';
 import 'package:moonfin/ui/widgets/amber/amber_quality.dart';
 
 Map<String, dynamic> _video({String? range, String? extended}) => {
@@ -124,6 +128,63 @@ void main() {
       expect(find.text(l10n.subtitleNone), findsOneWidget);
       await tester.tap(find.byType(AmberSubtitleLine), warnIfMissed: false);
       expect(opened, 0);
+    });
+  });
+
+  group('The qualities a title is there in', () {
+    final picked = <String>[];
+    final left = <String>[];
+    late FocusNode way;
+    setUp(() {
+      picked.clear();
+      left.clear();
+      way = FocusNode();
+    });
+    tearDown(() => way.dispose());
+
+    Widget line({int? current = 1}) => AmberVersions(
+      versions: [
+        for (final name in ['4K', 'FHD'])
+          TitleVersion(
+            item: AggregatedItem(id: name, serverId: 's', rawData: const {}),
+            sourceId: name,
+            name: name,
+          ),
+      ],
+      current: current,
+      centered: true,
+      onPicked: (version) => picked.add(version.name),
+      node: way,
+      onUp: () => left.add('up'),
+      onDown: () => left.add('down'),
+    );
+
+    testWidgets('mark the open one, which goes nowhere', (tester) async {
+      final l10n = await pump(tester, line());
+      expect(find.text(l10n.versionsHere), findsOneWidget);
+      expect(find.byIcon(Icons.check_rounded), findsOneWidget);
+      await tester.tap(find.text('FHD'));
+      expect(picked, isEmpty);
+      await tester.tap(find.text('4K'));
+      expect(picked, ['4K']);
+      await tester.pumpAndSettle();
+    });
+
+    testWidgets('are gone through with a remote', (tester) async {
+      await pump(tester, line(current: 0));
+      way.requestFocus();
+      await tester.pump();
+      // It comes in on the one that isn't open.
+      await tester.sendKeyEvent(LogicalKeyboardKey.select);
+      expect(picked, ['FHD']);
+      // The open one is to the right of it in Arabic.
+      await tester.sendKeyEvent(LogicalKeyboardKey.arrowRight);
+      await tester.pump();
+      await tester.sendKeyEvent(LogicalKeyboardKey.select);
+      expect(picked, ['FHD']);
+      await tester.sendKeyEvent(LogicalKeyboardKey.arrowUp);
+      await tester.sendKeyEvent(LogicalKeyboardKey.arrowDown);
+      expect(left, ['up', 'down']);
     });
   });
 }

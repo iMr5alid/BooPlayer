@@ -5,7 +5,7 @@ import 'package:moonfin_design/moonfin_design.dart';
 
 import '../../../data/services/emby_connect_service.dart';
 import '../../../l10n/app_localizations.dart';
-import '../../widgets/amber/amber_cards.dart' show amberNumberFont;
+import '../../widgets/amber/amber_number.dart' show amberNumberFont;
 import '../../widgets/amber/gold_button.dart';
 import '../../widgets/app_brand.dart';
 import '../../widgets/login_scaffold.dart';

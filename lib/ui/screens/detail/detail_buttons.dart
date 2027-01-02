@@ -27,8 +27,6 @@ enum DetailButton {
   // already arranged this row.
   seerrRequest('seerrRequest'),
   seerrRequest4k('seerrRequest4k'),
-  // Goes to the other quality the title is there in, on this app's own page.
-  otherVersion('otherVersion', canHide: false),
   shuffle('shuffle'),
   restart('restart', canHide: false),
   audio('audio'),
@@ -108,7 +106,6 @@ enum DetailButton {
       // Not when no signed-in server has playlists (all Silo, say).
       DetailButton.playlist => playlistsOnAnySignedInServer(),
       DetailButton.like || DetailButton.artwork => amberTouch,
-      DetailButton.otherVersion => amberLook,
       _ => true,
     };
   }
@@ -117,7 +114,6 @@ enum DetailButton {
   /// first, and the rest behind More.
   static List<DetailButton> get ownOrder {
     const first = [
-      DetailButton.otherVersion,
       DetailButton.watched,
       DetailButton.like,
       DetailButton.favorite,
@@ -209,7 +205,6 @@ enum DetailButton {
     DetailButton.audio => Icons.audiotrack,
     DetailButton.subtitles => Icons.subtitles,
     DetailButton.version => Icons.video_file,
-    DetailButton.otherVersion => Icons.swap_horiz_rounded,
     DetailButton.server => Icons.dns_rounded,
     DetailButton.cast => Icons.cast,
     DetailButton.trailer => Icons.movie_outlined,
@@ -238,7 +233,6 @@ enum DetailButton {
     DetailButton.audio => l10n.audio,
     DetailButton.subtitles => l10n.subtitles,
     DetailButton.version => l10n.version,
-    DetailButton.otherVersion => l10n.version,
     DetailButton.server => l10n.server,
     DetailButton.cast => l10n.cast,
     DetailButton.trailer => l10n.trailer,

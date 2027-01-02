@@ -17,6 +17,7 @@ class BakedBlurImage extends StatefulWidget {
     required this.sigma,
     this.fit = BoxFit.cover,
     this.alignment = Alignment.center,
+    this.over,
   });
 
   final ImageProvider image;
@@ -28,8 +29,29 @@ class BakedBlurImage extends StatefulWidget {
   final BoxFit fit;
   final Alignment alignment;
 
+  /// Colors to lay over and under the picture once it's blurred, and bake with
+  /// it, so that a page doesn't paint the whole screen once for each of them.
+  final BakedColors? over;
+
   @override
   State<BakedBlurImage> createState() => _BakedBlurImageState();
+}
+
+/// What goes into a [BakedBlurImage] with its picture: [under] behind it, which
+/// makes it solid, and [over] on top from the head to the foot.
+@immutable
+class BakedColors {
+  final Color under;
+  final Gradient over;
+
+  const BakedColors({required this.under, required this.over});
+
+  @override
+  bool operator ==(Object other) =>
+      other is BakedColors && other.under == under && other.over == over;
+
+  @override
+  int get hashCode => Object.hash(under, over);
 }
 
 class _BakedBlurImageState extends State<BakedBlurImage> {
@@ -56,7 +78,9 @@ class _BakedBlurImageState extends State<BakedBlurImage> {
   void didUpdateWidget(BakedBlurImage oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (widget.image != oldWidget.image) _resolve();
-    if (widget.sigma != oldWidget.sigma || widget.fit != oldWidget.fit) {
+    if (widget.sigma != oldWidget.sigma ||
+        widget.fit != oldWidget.fit ||
+        widget.over != oldWidget.over) {
       _bakedSize = null;
     }
   }
@@ -122,10 +146,14 @@ class _BakedBlurImageState extends State<BakedBlurImage> {
     final width = math.max(1, (source.width * shrink).round());
     final height = math.max(1, (source.height * shrink).round());
     final recorder = ui.PictureRecorder();
-    Canvas(recorder).drawImageRect(
+    final canvas = Canvas(recorder);
+    final whole = Rect.fromLTWH(0, 0, width.toDouble(), height.toDouble());
+    final colors = widget.over;
+    if (colors != null) canvas.drawRect(whole, Paint()..color = colors.under);
+    canvas.drawImageRect(
       source,
       Rect.fromLTWH(0, 0, source.width.toDouble(), source.height.toDouble()),
-      Rect.fromLTWH(0, 0, width.toDouble(), height.toDouble()),
+      whole,
       Paint()
         // Averages the pixels it shrinks away instead of skipping them.
         ..filterQuality = FilterQuality.medium
@@ -135,6 +163,17 @@ class _BakedBlurImageState extends State<BakedBlurImage> {
           tileMode: TileMode.decal,
         ),
     );
+    if (colors != null) {
+      // Over the part of the picture that is seen, where the rest is cut off.
+      final seen = widget.alignment.inscribe(
+        Size(
+          fitted.source.width * width / source.width,
+          fitted.source.height * height / source.height,
+        ),
+        whole,
+      );
+      canvas.drawRect(whole, Paint()..shader = colors.over.createShader(seen));
+    }
     final picture = recorder.endRecording();
     final baked = picture.toImageSync(width, height);
     picture.dispose();

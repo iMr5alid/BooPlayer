@@ -21,6 +21,7 @@ import '../merged_copy_picker.dart';
 import '../offline_aware_image.dart';
 import 'amber_logo.dart';
 import 'amber_about.dart';
+import 'amber_number.dart';
 import 'amber_quality.dart';
 import 'amber_surface.dart';
 
@@ -341,8 +342,8 @@ class _AmberCardArt extends StatelessWidget {
   final VoidCallback? onTap;
   final VoidCallback? onLongPress;
 
-  /// Recolors the picture, and nothing written on it.
-  final Widget Function(Widget picture)? finish;
+  /// Prints the picture in gold, and nothing written on it.
+  final bool gold;
 
   /// What its waiting color is made from, when that isn't [title].
   final String? tintFor;
@@ -355,7 +356,7 @@ class _AmberCardArt extends StatelessWidget {
     required this.sourceAspectRatio,
     required this.onTap,
     required this.onLongPress,
-    this.finish,
+    this.gold = false,
     this.radius,
     this.overlays = const [],
   });
@@ -364,7 +365,7 @@ class _AmberCardArt extends StatelessWidget {
   Widget build(BuildContext context) {
     final on = AppColorScheme.onBackground;
     final url = imageUrl;
-    final tint = _tint(tintFor ?? title);
+    final tint = gold ? _goldTint : _tint(tintFor ?? title);
     // The name stands in for art that's missing or didn't load.
     final placeholder = ColoredBox(
       color: tint,
@@ -392,17 +393,17 @@ class _AmberCardArt extends StatelessWidget {
       child: Stack(
         fit: StackFit.expand,
         children: [
-          (finish ?? (picture) => picture)(
-            url == null
-                ? placeholder
-                : OfflineAwareImage(
-                    imageUrl: url,
-                    fit: BoxFit.cover,
-                    sourceAspectRatio: sourceAspectRatio,
-                    placeholder: (_, _) => ColoredBox(color: tint),
-                    errorWidget: (_, _, _) => placeholder,
-                  ),
-          ),
+          if (url == null)
+            placeholder
+          else
+            OfflineAwareImage(
+              imageUrl: url,
+              fit: BoxFit.cover,
+              sourceAspectRatio: sourceAspectRatio,
+              imageBuilder: gold ? (_, picture) => _GoldPrint(picture) : null,
+              placeholder: (_, _) => ColoredBox(color: tint),
+              errorWidget: (_, _, _) => placeholder,
+            ),
           ...overlays,
         ],
       ),
@@ -552,6 +553,9 @@ class _AmberCardShellState extends State<AmberCardShell> {
   );
 }
 
+/// What a gold picture is waited for in.
+const _goldTint = Color(0xFF2B2011);
+
 /// A quiet color of a title's own, to hold its place until its picture is in.
 Color _tint(String title) {
   final sum = title.runes.fold(7, (sum, rune) => (sum * 31 + rune) & 0xFFFFFF);
@@ -617,11 +621,12 @@ class _CardQuality extends StatelessWidget {
 }
 
 /// Prints a picture in one gold, so the categories stand as one set whatever
-/// film is on them.
+/// film is on them. It's all done as the picture is drawn: a layer for each of
+/// them is more than a weak TV has time for.
 class _GoldPrint extends StatelessWidget {
-  final Widget child;
+  final ImageProvider picture;
 
-  const _GoldPrint({required this.child});
+  const _GoldPrint(this.picture);
 
   // Grey by how bright each color looks, with a little more contrast.
   static const _grey = ColorFilter.matrix(<double>[
@@ -632,14 +637,36 @@ class _GoldPrint extends StatelessWidget {
   ]);
 
   @override
-  Widget build(BuildContext context) => ShaderMask(
-    blendMode: BlendMode.multiply,
-    shaderCallback: (bounds) => const LinearGradient(
-      begin: Alignment.topCenter,
-      end: Alignment.bottomCenter,
-      colors: [Color(0xFFE0B25C), Color(0xFF78521C)],
-    ).createShader(bounds),
-    child: ColorFiltered(colorFilter: _grey, child: child),
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: BoxDecoration(
+      image: DecorationImage(
+        image: picture,
+        fit: BoxFit.cover,
+        colorFilter: _grey,
+        filterQuality: FilterQuality.low,
+      ),
+    ),
+    child: const _GoldOver(),
+  );
+}
+
+/// The gold over what a [_GoldPrint] has made grey, or over its waiting color.
+class _GoldOver extends StatelessWidget {
+  const _GoldOver();
+
+  @override
+  Widget build(BuildContext context) => const DecoratedBox(
+    decoration: BoxDecoration(
+      gradient: LinearGradient(
+        begin: Alignment.topCenter,
+        end: Alignment.bottomCenter,
+        colors: [Color(0xFFE0B25C), Color(0xFF78521C)],
+      ),
+      // Over a picture that hides what's under it, the same as multiply, and
+      // one of the few every graphics chip does by itself.
+      backgroundBlendMode: BlendMode.modulate,
+    ),
+    child: SizedBox.expand(),
   );
 }
 
@@ -810,9 +837,6 @@ class AmberPosterCard extends StatelessWidget {
   }
 }
 
-/// What a title's place in a list is written in.
-const amberNumberFont = 'OutfitNumbers';
-
 /// A poster with its place in the list standing beside it, as tall as it is
 /// and a little behind it.
 class AmberNumbered extends StatelessWidget {
@@ -835,7 +859,7 @@ class AmberNumbered extends StatelessWidget {
       rtl: Directionality.of(context) == TextDirection.rtl,
     ),
     children: [
-      LayoutId(id: _NumberedPart.number, child: _AmberNumber(rank: rank)),
+      LayoutId(id: _NumberedPart.number, child: AmberNumber(rank: rank)),
       LayoutId(id: _NumberedPart.poster, child: child),
     ],
   );
@@ -874,77 +898,6 @@ class _NumberedLayout extends MultiChildLayoutDelegate {
   @override
   bool shouldRelayout(_NumberedLayout old) =>
       room != old.room || rtl != old.rtl;
-}
-
-class _AmberNumber extends StatelessWidget {
-  final int rank;
-
-  const _AmberNumber({required this.rank});
-
-  static const double _poster = 120;
-  static const double _size = _poster * 1.5;
-
-  @override
-  Widget build(BuildContext context) {
-    final rtl = Directionality.of(context) == TextDirection.rtl;
-    return ExcludeSemantics(
-      child: FittedBox(
-        alignment: rtl ? Alignment.topRight : Alignment.topLeft,
-        fit: BoxFit.fitHeight,
-        child: SizedBox(
-          width: _poster * AmberNumbered.roomOf(rank) + 5,
-          height: _poster * 1.305,
-          child: ShaderMask(
-            blendMode: BlendMode.srcIn,
-            shaderCallback: (_) => const LinearGradient(
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-              colors: [
-                Color(0x00E0B25C),
-                Color(0xE6F3D595),
-                Color(0xE6D9A648),
-                Color(0xE67A541D),
-              ],
-              stops: [0, 0.16, 0.52, 0.86],
-            ).createShader(const Rect.fromLTWH(0, 0, _poster * 2, _size)),
-            // Goes a little behind the poster, whichever side that's on.
-            child: OverflowBox(
-              alignment: rtl ? Alignment.topRight : Alignment.topLeft,
-              maxWidth: double.infinity,
-              maxHeight: double.infinity,
-              child: Container(
-                constraints: BoxConstraints(
-                  minWidth: _poster * AmberNumbered.roomOf(rank) + 5,
-                ),
-                padding: const EdgeInsets.only(right: _size * 0.06),
-                child: Align(
-                  alignment: rtl ? Alignment.centerLeft : Alignment.centerRight,
-                  widthFactor: 1,
-                  heightFactor: 1,
-                  child: Text(
-                    '$rank',
-                    textDirection: TextDirection.ltr,
-                    textScaler: TextScaler.noScaling,
-                    softWrap: false,
-                    style: const TextStyle(
-                      fontFamily: amberNumberFont,
-                      fontSize: _size,
-                      height: 1,
-                      leadingDistribution: TextLeadingDistribution.even,
-                      fontWeight: FontWeight.w800,
-                      letterSpacing: _size * -0.045,
-                      // What round digits reach past the gradient's edge.
-                      color: Color(0xE67A541D),
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
 }
 
 /// A title's place, large on the top corner of its poster.
@@ -1314,8 +1267,11 @@ class AmberTileCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
     final face = this.face;
+    // The foot of the picture is dark already. A TV that blurs every word
+    // again on each frame falls behind for what can't be seen from a sofa.
     final shadow = [
-      Shadow(color: AppColors.black.withValues(alpha: 0.6), blurRadius: 10),
+      if (!amberTv)
+        Shadow(color: AppColors.black.withValues(alpha: 0.6), blurRadius: 10),
     ];
     return Semantics(
       button: true,
@@ -1329,12 +1285,11 @@ class AmberTileCard extends StatelessWidget {
                   amberPosterUrl(face, imageApi, width: 800),
         // The name is written on it either way.
         title: '',
-        tintFor: name,
         aspectRatio: 16 / 9,
         sourceAspectRatio: 16 / 9,
         onTap: onTap,
         onLongPress: null,
-        finish: (picture) => _GoldPrint(child: picture),
+        gold: true,
         overlays: [
           const _GoldShade(),
           PositionedDirectional(

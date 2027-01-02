@@ -532,8 +532,8 @@ class _AmberTvSurpriseState extends State<AmberTvSurprise> {
       children: [
         AmberAmbient(
           imageUrl: at?.face == null ? null : amberBackdropUrl(at!.face!, api),
+          veil: 0.5,
         ),
-        ColoredBox(color: AppColorScheme.background.withValues(alpha: 0.5)),
         Padding(
           padding: EdgeInsets.fromLTRB(tvSide, tvPx(70), tvSide, tvPx(50)),
           child: Column(

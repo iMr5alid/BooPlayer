@@ -4,7 +4,6 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
-import 'package:get_it/get_it.dart';
 import 'package:moonfin_design/moonfin_design.dart';
 import 'package:server_core/server_core.dart' show ImageApi;
 
@@ -12,8 +11,6 @@ import '../../../data/models/aggregated_item.dart';
 import '../../../data/services/amber_catalog.dart';
 import '../../../data/viewmodels/amber_home_view_model.dart';
 import '../../../l10n/app_localizations.dart';
-import '../../../preference/user_preferences.dart';
-import '../../../util/device_performance.dart';
 import '../../../util/focus/dpad_keys.dart';
 import '../../../util/tv_ui_scale.dart';
 import '../../navigation/route_lifecycle_observer.dart';
@@ -27,6 +24,7 @@ import '../overlay_sheet.dart';
 import 'amber_cards.dart';
 import 'amber_surface.dart';
 import 'tv_banner.dart';
+import 'tv_growing_question.dart';
 import 'tv_growth.dart';
 import 'tv_row_motion.dart';
 import 'tv_soft_edge.dart';
@@ -322,8 +320,10 @@ class TvRowsPageState extends State<TvRowsPage>
   final _place = TvGlide();
   bool _stepsOnce = false;
 
-  /// Whether every row gets large under the remote, or the numbered ones alone.
-  bool _everyRowGrows = TvGrowth.instance.everyRow;
+  /// Which rows get large under the remote, and whether the page is drawn with
+  /// less.
+  TvGrowing _growingRows = TvGrowth.instance.growing;
+  bool _light = TvGrowth.instance.light;
 
   /// Whether a row has gone on under the icons.
   final _underIcons = ValueNotifier(false);
@@ -333,6 +333,17 @@ class TvRowsPageState extends State<TvRowsPage>
   int? _open;
   bool _rushing = false;
   Timer? _restTimer;
+  Timer? _askTimer;
+
+  /// The rows that are built. The ones that can be seen are at once, and the
+  /// next ones over and under them one at a time while the remote rests, so
+  /// that none has to be built while the page moves.
+  final Set<Object> _made = {};
+  Timer? _makeTimer;
+  int _waited = 0;
+
+  /// How many rows are kept built on either side of the remote.
+  int get _around => _light ? 2 : 3;
 
   bool get _hasHead => widget.head != null;
   int get _first => _hasHead ? -1 : 0;
@@ -344,6 +355,7 @@ class TvRowsPageState extends State<TvRowsPage>
     _onHead.value = _hasHead;
     widget.headFocus?.addListener(_onHeadFocus);
     HardwareKeyboard.instance.addHandler(_noteUse);
+    TvGrowth.instance.addListener(_onGrowth);
     InlineBackInterceptor.push(_onBack, wouldHandle: _wouldTakeBack);
     _settleLater();
   }
@@ -379,6 +391,7 @@ class TvRowsPageState extends State<TvRowsPage>
       WidgetsBinding.instance.addPostFrameCallback((_) => node.dispose());
       return true;
     });
+    _made.retainAll(ids);
     _motions.removeWhere((id, motion) {
       if (ids.contains(id)) return false;
       if (_large == id) _large = _open = null;
@@ -395,7 +408,11 @@ class TvRowsPageState extends State<TvRowsPage>
     widget.headFocus?.removeListener(_onHeadFocus);
     _artTimer?.cancel();
     _restTimer?.cancel();
-    TvGrowth.instance.end();
+    _askTimer?.cancel();
+    _makeTimer?.cancel();
+    TvGrowth.instance
+      ..removeListener(_onGrowth)
+      ..end();
     _run.dispose();
     for (final motion in _motions.values) {
       motion.dispose();
@@ -416,6 +433,33 @@ class TvRowsPageState extends State<TvRowsPage>
     row.id,
     () => FocusNode(debugLabel: 'TvRow ${row.title}'),
   );
+
+  /// What this TV can do has come out, or the viewer has chosen.
+  void _onGrowth() {
+    if (!mounted) return;
+    final growing = TvGrowth.instance.growing;
+    final light = TvGrowth.instance.light;
+    if (TvGrowth.instance.asks && _isStill) _askSoon();
+    if (growing == _growingRows && light == _light) return;
+    final sized = growing != _growingRows;
+    setState(() {
+      _growingRows = growing;
+      _light = light;
+    });
+    if (!sized) return;
+    _heights.value++;
+    WidgetsBinding.instance.addPostFrameCallback((_) => _show(_at));
+  }
+
+  /// Asks once the remote has come to rest on a page of rows, and nowhere else.
+  void _askSoon() {
+    _askTimer?.cancel();
+    if (!TvGrowth.instance.asks) return;
+    _askTimer = Timer(const Duration(milliseconds: 900), () {
+      if (!mounted || !_page.hasFocus || !_isCurrent || !_isStill) return;
+      if (_open == null) unawaited(askAboutGrowing(context));
+    });
+  }
 
   bool get _isCurrent => RouteListener.routeOf(context)?.isCurrent ?? true;
 
@@ -469,8 +513,13 @@ class TvRowsPageState extends State<TvRowsPage>
       _show(to);
       return true;
     }
-    // Too far up to be built. Get there first.
-    if (_scroll.hasClients) _scroll.jumpTo(_offsetOf(to));
+    // It isn't built yet, or it's so far off that the page goes there first.
+    if (to >= 0 && _made.add(widget.rows[to].id)) _heights.value++;
+    if (_scroll.hasClients) {
+      final there = _offsetOf(to);
+      final far = MediaQuery.sizeOf(context).height * 2;
+      if ((there - _scroll.offset).abs() > far) _scroll.jumpTo(there);
+    }
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted && _at == to && node.context != null) node.requestFocus();
     });
@@ -524,7 +573,11 @@ class TvRowsPageState extends State<TvRowsPage>
   double _titleRoom(TvRow row) => row.title == null ? 0 : _titleHeight(context);
 
   /// How many times as large [row] gets.
-  double _mostOf(TvRow row) => _everyRowGrows || row.numbered ? row.most : 1;
+  double _mostOf(TvRow row) => switch (_growingRows) {
+    TvGrowing.all => row.most,
+    TvGrowing.numbered => row.numbered ? row.most : 1,
+    TvGrowing.none => 1,
+  };
 
   /// How many times as large [row] is now.
   double _scaleOf(TvRow row) => _scaleAt(row, _motionOf(row).grown);
@@ -593,12 +646,8 @@ class TvRowsPageState extends State<TvRowsPage>
   /// the card at [open] of it open.
   void _moveTo({required Object? large, int? open}) {
     if (!mounted || !_scroll.hasClients) return;
-    if (large != _large) {
-      if (_everyRowGrows != TvGrowth.instance.everyRow) {
-        setState(() => _everyRowGrows = TvGrowth.instance.everyRow);
-      }
-      if (_everyRowGrows) TvGrowth.instance.begin();
-    }
+    _askTimer?.cancel();
+    if (large != _large) TvGrowth.instance.begin();
     _large = large;
     _open = open;
     for (final row in widget.rows) {
@@ -608,6 +657,8 @@ class TvRowsPageState extends State<TvRowsPage>
     // Under a finger or a jump it isn't where it was left.
     if (!_run.isActive) _place.at = _scroll.offset;
     _place.to = _restingOffset();
+    _makeTimer?.cancel();
+    if (_makeSeen(_scroll.offset, _place.to)) _heights.value++;
     if (MediaQuery.disableAnimationsOf(context)) return _advance(10);
     if (_run.isActive || _isStill) return;
     _ranTo = Duration.zero;
@@ -621,9 +672,12 @@ class TvRowsPageState extends State<TvRowsPage>
     final seconds = (now - _ranTo).inMicroseconds / 1e6;
     _ranTo = now;
     if (seconds > 0) _advance(math.min(seconds, _longestStep));
+    TvGrowth.instance.frame();
     if (!_isStill) return;
     _run.stop();
     TvGrowth.instance.end();
+    _askSoon();
+    _makeSoon();
     _underIcons.value = _rowKeys.values.any(
       (key) => key.currentState?.hasScrolled ?? false,
     );
@@ -680,7 +734,7 @@ class TvRowsPageState extends State<TvRowsPage>
     if (index > 0) _underIcons.value = true;
     if (index < row.entries.length) {
       row.onReached?.call(index);
-      final art = row.art?.call(row.entries[index]);
+      final art = _light ? null : row.art?.call(row.entries[index]);
       if (art != null) {
         // Only where the remote rests, not every card on the way there.
         _artTimer?.cancel();
@@ -690,6 +744,74 @@ class TvRowsPageState extends State<TvRowsPage>
         );
       }
     }
+  }
+
+  // --- What is built -----------------------------------------------------
+
+  /// Builds the rows that are on the screen with the page anywhere from [one]
+  /// to [other]. Says whether there are any it hadn't.
+  bool _makeSeen(double one, double other) {
+    final size = MediaQuery.sizeOf(context).height;
+    final from = math.min(one, other);
+    final to = math.max(one, other) + size;
+    var top = _topRoom;
+    var found = false;
+    for (final row in widget.rows) {
+      // While it grows a row is as large as it has been or is going to be.
+      final foot =
+          top +
+          math.max(_extentOf(row), _extentAt(row, _motionOf(row).willBe));
+      if (foot >= from && top <= to) found = _made.add(row.id) || found;
+      if (top > to) break;
+      top += math.min(
+        _extentOf(row),
+        _extentAt(row, _motionOf(row).willBe),
+      );
+    }
+    return found;
+  }
+
+  void _makeSoon() {
+    _makeTimer?.cancel();
+    _makeTimer = Timer(const Duration(milliseconds: 90), _makeNext);
+  }
+
+  /// Builds the nearest row that isn't yet, and lets go of those far away.
+  void _makeNext() {
+    if (!mounted || _rushing || !_isStill || !_isCurrent) return;
+    // The pictures on the screen come first.
+    if (PaintingBinding.instance.imageCache.pendingImageCount > 3 &&
+        ++_waited < 8) {
+      return _makeSoon();
+    }
+    _waited = 0;
+    final at = math.max(0, _at);
+    final near = [
+      for (var i = 0; i <= _around; i++) ...[at + i, at - i],
+    ].where((index) => index >= 0 && index < widget.rows.length);
+    final next = near
+        .map((index) => widget.rows[index].id)
+        .where((id) => !_made.contains(id))
+        .firstOrNull;
+    if (next != null) {
+      _made.add(next);
+      _heights.value++;
+      return _makeSoon();
+    }
+    final kept = {
+      for (final index in near) widget.rows[index].id,
+    };
+    final before = _made.length;
+    _made.removeWhere((id) => !kept.contains(id) && !_isSeen(id));
+    if (_made.length != before) _heights.value++;
+  }
+
+  bool _isSeen(Object id) {
+    final box = (_rowKeys[id] ?? _spotKeys[id])?.currentContext
+        ?.findRenderObject();
+    if (box is! RenderBox || !box.attached) return false;
+    final top = box.localToGlobal(Offset.zero).dy;
+    return top < MediaQuery.sizeOf(context).height && top + box.size.height > 0;
   }
 
   // --- Drawing -----------------------------------------------------------
@@ -702,11 +824,16 @@ class TvRowsPageState extends State<TvRowsPage>
       child: Stack(
         fit: StackFit.expand,
         children: [
-          ValueListenableBuilder(
-            valueListenable: _art,
-            builder: (context, art, _) => AmberAmbient(imageUrl: art),
-          ),
-          ColoredBox(color: AppColorScheme.background.withValues(alpha: 0.42)),
+          // The page's color is the one thing on it that fills the screen, and
+          // a TV that falls behind gains the most without it.
+          if (_light)
+            ColoredBox(color: AppColorScheme.background)
+          else
+            ValueListenableBuilder(
+              valueListenable: _art,
+              builder: (context, art, _) =>
+                  AmberAmbient(imageUrl: art, veil: 0.42),
+            ),
           if (widget.headArt case final art?)
             ValueListenableBuilder(
               valueListenable: _onHead,
@@ -745,35 +872,42 @@ class TvRowsPageState extends State<TvRowsPage>
     final built = <int, Widget>{};
     Widget build(BuildContext context, int index) => index == 0
         ? widget.head ?? _title(context)
-        : index > widget.rows.length
-        ? const SizedBox()
         : _row(context, widget.rows[index - 1], index - 1);
+    Widget at(BuildContext context, int index) {
+      if (index > widget.rows.length) return const SizedBox();
+      if (index > 0 && !_made.contains(widget.rows[index - 1].id)) {
+        built.remove(index);
+        return const SizedBox();
+      }
+      return built[index] ??= build(context, index);
+    }
+
+    _makeSeen(
+      _scroll.hasClients ? _scroll.offset : 0,
+      _scroll.hasClients ? _place.to : 0,
+    );
+    _makeSoon();
     return ValueListenableBuilder(
       valueListenable: _heights,
       builder: (context, _, _) => ListView.builder(
         controller: _scroll,
         physics: const ClampingScrollPhysics(),
-        // The row over and under the remote is always there to take it.
-        scrollCacheExtent: ScrollCacheExtent.pixels(size.height * 0.8),
+        // Room for the rows that are built ahead. The others are empty.
+        scrollCacheExtent: ScrollCacheExtent.pixels(size.height * 2.4),
         itemCount: widget.rows.length + 2,
         itemExtentBuilder: (index, _) => index == 0
             ? _topRoom
             : index > widget.rows.length
             ? _bottomRoom
             : _extentOf(widget.rows[index - 1]),
-        itemBuilder: (context, index) => built[index] ??= build(context, index),
+        itemBuilder: at,
       ),
     );
   }
 
-  late final bool _soft =
-      !GetIt.instance.isRegistered<UserPreferences>() ||
-      GetIt.instance<UserPreferences>().resolveDevicePerformanceTier() !=
-          DevicePerformanceTier.reduced;
-
   /// The rows go out under the icons rather than being cut off beside them. A
   /// weak device gets the plain edge.
-  Widget _softEdge(Widget rows) => !_soft
+  Widget _softEdge(Widget rows) => _light
       ? rows
       : ValueListenableBuilder(
           valueListenable: _underIcons,

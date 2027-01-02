@@ -4,6 +4,7 @@ import 'package:server_core/server_core.dart' show AppScope;
 
 import '../../../booplayer/boo_icons.dart';
 import '../../../util/platform_detection.dart';
+import '../baked_blur_image.dart' show BakedColors;
 import '../bounded_network_image.dart';
 
 /// The pieces this app's own screens are built from: words and icons that
@@ -298,52 +299,60 @@ class AmberUnderline extends StatelessWidget {
 }
 
 /// A page's background: its own art blurred until only the colors are left,
-/// darker toward the foot so text always reads on it.
+/// darker toward the foot so text always reads on it. It's one picture, colors
+/// and all, as every full screen a TV paints over another costs it frames.
 class AmberAmbient extends StatelessWidget {
   final String? imageUrl;
 
-  const AmberAmbient({super.key, required this.imageUrl});
+  /// How much darker still it is, for a page of pictures.
+  final double veil;
+
+  const AmberAmbient({
+    super.key,
+    required this.imageUrl,
+    this.veil = 0,
+  });
 
   @override
   Widget build(BuildContext context) {
     final url = imageUrl;
     final base = AppColorScheme.background;
+    // One film over another lets through what each of them does.
+    double dark(double alpha) => 1 - (1 - alpha) * (1 - veil);
     return RepaintBoundary(
-      child: Stack(
-        fit: StackFit.expand,
-        children: [
-          ColoredBox(color: base),
-          if (url != null && url.isNotEmpty)
-            AnimatedSwitcher(
-              duration: const Duration(milliseconds: 350),
-              child: SizedBox.expand(
-                key: ValueKey(url),
-                child: BoundedNetworkImage(
-                  imageUrl: url,
-                  // Only the colors are left of it, so a small decode will do.
-                  scale: 0.25,
-                  minWidth: 64,
-                  maxWidth: 240,
-                  blurSigma: 60,
-                  errorBuilder: (_, _, _) => const SizedBox.shrink(),
+      child: ColoredBox(
+        color: base,
+        child: url == null || url.isEmpty
+            ? null
+            : AnimatedSwitcher(
+                duration: const Duration(milliseconds: 350),
+                child: SizedBox.expand(
+                  key: ValueKey(url),
+                  child: BoundedNetworkImage(
+                    imageUrl: url,
+                    // Only the colors are left of it, so a small decode will
+                    // do.
+                    scale: 0.25,
+                    minWidth: 64,
+                    maxWidth: 240,
+                    blurSigma: 60,
+                    blurColors: BakedColors(
+                      under: base,
+                      over: LinearGradient(
+                        begin: Alignment.topCenter,
+                        end: Alignment.bottomCenter,
+                        colors: [
+                          base.withValues(alpha: dark(0.35)),
+                          base.withValues(alpha: dark(0.55)),
+                          base.withValues(alpha: dark(0.82)),
+                        ],
+                        stops: const [0, 0.55, 1],
+                      ),
+                    ),
+                    errorBuilder: (_, _, _) => const SizedBox.shrink(),
+                  ),
                 ),
               ),
-            ),
-          DecoratedBox(
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.topCenter,
-                end: Alignment.bottomCenter,
-                colors: [
-                  base.withValues(alpha: 0.35),
-                  base.withValues(alpha: 0.55),
-                  base.withValues(alpha: 0.82),
-                ],
-                stops: const [0, 0.55, 1],
-              ),
-            ),
-          ),
-        ],
       ),
     );
   }

@@ -40,12 +40,17 @@ DevicePerformanceTier resolveDevicePerformanceTierFor(
 };
 
 /// How many decoded images to hold, in bytes. Only the byte ceiling moves,
-/// since that is what actually bounds the memory.
-int imageCacheBytesFor(DevicePerformanceTier tier, int standardBytes) =>
-    switch (tier) {
-      DevicePerformanceTier.standard => standardBytes,
-      DevicePerformanceTier.reduced => 32 << 20,
-    };
+/// since that is what actually bounds the memory. One that was set to reduced
+/// by hand and has the memory keeps more, or its posters would be decoded again
+/// on every way back.
+int imageCacheBytesFor(
+  DevicePerformanceTier tier,
+  int standardBytes, {
+  bool roomy = false,
+}) => switch (tier) {
+  DevicePerformanceTier.standard => standardBytes,
+  DevicePerformanceTier.reduced => roomy ? 64 << 20 : 32 << 20,
+};
 
 const _pixelsAt1080p = 1920 * 1080;
 

@@ -35567,12 +35567,6 @@ abstract class AppLocalizations {
   /// **'Changes every day'**
   String get homeEveryDay;
 
-  /// Goes to the same title in another quality, such as 4K
-  ///
-  /// In en, this message translates to:
-  /// **'Also in {quality}'**
-  String otherVersion(String quality);
-
   /// Settings page that lists what the television plays as it is
   ///
   /// In en, this message translates to:
@@ -36880,6 +36874,78 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'If your device asks, allow BooPlayer to install apps, then press Update again.'**
   String get updateOfferAllow;
+
+  /// Setting: which rows get larger under the remote
+  ///
+  /// In en, this message translates to:
+  /// **'Enlarge posters while moving'**
+  String get tvGrowing;
+
+  /// Under the setting tvGrowing
+  ///
+  /// In en, this message translates to:
+  /// **'If moving around feels slow on your TV, keep this to the top lists or turn it off.'**
+  String get tvGrowingNote;
+
+  /// A choice of tvGrowing
+  ///
+  /// In en, this message translates to:
+  /// **'Every row'**
+  String get tvGrowAll;
+
+  /// A choice of tvGrowing: only the numbered top lists
+  ///
+  /// In en, this message translates to:
+  /// **'Top lists only'**
+  String get tvGrowTop;
+
+  /// A choice of tvGrowing
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get tvGrowNone;
+
+  /// Asked once when the TV falls behind
+  ///
+  /// In en, this message translates to:
+  /// **'Is moving around slow?'**
+  String get tvSlowTitle;
+
+  /// Under tvSlowTitle
+  ///
+  /// In en, this message translates to:
+  /// **'Your TV falls behind while posters get larger. Less of it makes moving around faster, and you can bring it back in Settings at any time.'**
+  String get tvSlowBody;
+
+  /// An answer to tvSlowTitle
+  ///
+  /// In en, this message translates to:
+  /// **'Only in the top lists'**
+  String get tvGrowOnlyTop;
+
+  /// An answer to tvSlowTitle
+  ///
+  /// In en, this message translates to:
+  /// **'Turn it off'**
+  String get tvGrowStop;
+
+  /// An answer to tvSlowTitle
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it as it is'**
+  String get tvGrowKeep;
+
+  /// Under the performance setting on a TV
+  ///
+  /// In en, this message translates to:
+  /// **'Auto notices when this TV can\'t keep up, and draws less on every page by itself. Reduced always does, and keeps fewer pictures in memory. Takes full effect the next time the app opens.'**
+  String get tvPerformanceNote;
+
+  /// Before the buttons for the qualities a title comes in, such as 4K and FHD
+  ///
+  /// In en, this message translates to:
+  /// **'Available in'**
+  String get versionsHere;
 }
 
 class _AppLocalizationsDelegate

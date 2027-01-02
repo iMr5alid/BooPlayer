@@ -177,6 +177,7 @@ class _AppearanceScreenState extends State<_AppearanceScreen> {
                 adaptiveListSection(
                   children: [
                     const _ArabicTitlesTile(),
+                    if (amberTv) const _TvGrowingTile(),
                     if (Tmdb.instance.ready)
                       Padding(
                         padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
@@ -404,6 +405,58 @@ class _ArabicTitlesTile extends StatelessWidget {
           ),
           value: WorkTitles.instance.arabic,
           onChanged: (on) => unawaited(WorkTitles.instance.setArabic(on)),
+        ),
+      ),
+    );
+  }
+}
+
+/// Which rows get larger under the remote.
+class _TvGrowingTile extends StatelessWidget {
+  const _TvGrowingTile();
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    String label(TvGrowing growing) => switch (growing) {
+      TvGrowing.all => l10n.tvGrowAll,
+      TvGrowing.numbered => l10n.tvGrowTop,
+      TvGrowing.none => l10n.tvGrowNone,
+    };
+    return ListenableBuilder(
+      listenable: TvGrowth.instance,
+      builder: (context, _) => TvFocusHighlight(
+        builder: (context, focused) => ListTile(
+          leading: buildSettingsLeadingIconShell(
+            context,
+            icon: const Icon(Icons.zoom_out_map_rounded),
+            focused: focused,
+            iconColor:
+                Theme.of(context).iconTheme.color ?? AppColorScheme.onSurface,
+          ),
+          title: Text(l10n.tvGrowing),
+          subtitle: Text(l10n.tvGrowingNote),
+          isThreeLine: true,
+          titleAlignment: ListTileTitleAlignment.center,
+          contentPadding: const EdgeInsets.symmetric(
+            horizontal: 16,
+            vertical: 4,
+          ),
+          trailing: buildSettingsSelectionBubble(
+            context,
+            label(TvGrowth.instance.growing),
+            focused,
+          ),
+          onTap: () async {
+            final picked = await showSettingsPicker<TvGrowing>(
+              context,
+              title: l10n.tvGrowing,
+              values: TvGrowing.values,
+              current: TvGrowth.instance.growing,
+              labelOf: label,
+            );
+            if (picked != null) await TvGrowth.instance.choose(picked);
+          },
         ),
       ),
     );

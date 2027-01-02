@@ -114,6 +114,16 @@ class _AmberDetailContentState extends State<AmberDetailContent>
   /// Every quality the title is there in, and the title that goes for.
   List<TitleVersion> _versions = const [];
   String? _versionsOf;
+  final _versionsNode = FocusNode(debugLabel: 'detail-versions');
+
+  bool _hasVersions(AggregatedItem item) =>
+      _versionsOf == item.id && _versions.length > 1;
+
+  @override
+  void dispose() {
+    _versionsNode.dispose();
+    super.dispose();
+  }
 
   /// Looked up once the page is in, which it doesn't wait for.
   void _findVersions(AggregatedItem item) {
@@ -140,24 +150,20 @@ class _AmberDetailContentState extends State<AmberDetailContent>
     );
   }
 
-  /// The qualities Play doesn't open now.
-  List<TitleVersion> _otherVersions(AggregatedItem item) {
-    if (_versionsOf != item.id) return const [];
+  /// The one of [_versions] that Play opens now. One that's as good as another
+  /// was left out, and is known by what it's in.
+  int? _openVersion(AggregatedItem item) {
     final playing =
         selectedMediaSourceForItem(item, widget.selectedMediaSourceId)?['Id'];
-    final others = [
-      for (final version in _versions)
-        if (version.item.id != item.id ||
-            (version.sourceId != null && version.sourceId != '$playing'))
-          version,
-    ];
-    // One that's as good as another was left out, and may be the one playing.
-    return others.length == _versions.length && others.length > 1
-        ? [
-            for (final version in others)
-              if (version.name != _quality(item).firstOrNull) version,
-          ]
-        : others;
+    final own = _versions.indexWhere(
+      (version) =>
+          version.item.id == item.id &&
+          (version.sourceId == null || version.sourceId == '$playing'),
+    );
+    if (own >= 0) return own;
+    final name = _quality(item).firstOrNull;
+    final like = _versions.indexWhere((version) => version.name == name);
+    return like < 0 ? null : like;
   }
 
   void _goTo(TitleVersion version) {
@@ -197,8 +203,9 @@ class _AmberDetailContentState extends State<AmberDetailContent>
   @override
   void moveUp(FocusNode node) {
     final i = _stops.indexOf(node);
-    if (i > 0) return _enter(_stops[i - 1]);
-    _toActions();
+    if (i <= 0) return _toActions();
+    _enter(_stops[i - 1]);
+    if (_stops[i - 1] == _versionsNode) _toTop();
   }
 
   @override
@@ -216,6 +223,10 @@ class _AmberDetailContentState extends State<AmberDetailContent>
   void _toActions() {
     final last = lastActionFocus;
     _enter(last?.context?.mounted == true ? last : widget.initialFocusNode);
+    _toTop();
+  }
+
+  void _toTop() {
     if (!pageScroll.hasClients) return;
     unawaited(
       pageScroll.animateTo(
@@ -262,7 +273,10 @@ class _AmberDetailContentState extends State<AmberDetailContent>
 
     // Built before the buttons, so Down from them knows where to land.
     final parts = _sections(item, sections, l10n, landscape, size);
-    _stops = [for (final s in parts) ?s.node];
+    _stops = [
+      if (_hasVersions(item)) _versionsNode,
+      for (final s in parts) ?s.node,
+    ];
 
     final artHeight = amberArtHeight(context, landscape: landscape);
     final hero = _hero(
@@ -551,27 +565,8 @@ class _AmberDetailContentState extends State<AmberDetailContent>
           ),
         if (_quality(item) case final marks when marks.isNotEmpty) ...[
           const SizedBox(height: 12),
-          Wrap(
-            spacing: 18,
-            runSpacing: 8,
-            crossAxisAlignment: WrapCrossAlignment.center,
-            alignment: landscape ? WrapAlignment.start : WrapAlignment.center,
-            children: [
-              AmberQuality(marks: marks, centered: !landscape),
-              // What the button beside Play that goes to it is for.
-              if (!amberTouch)
-                if (_otherVersions(item) case final versions
-                    when versions.isNotEmpty)
-                  AmberVersionNote(versions: versions),
-            ],
-          ),
+          AmberQuality(marks: marks, centered: !landscape),
         ],
-        if (amberTouch)
-          if (_otherVersions(item) case final versions
-              when versions.isNotEmpty) ...[
-            const SizedBox(height: 6),
-            AmberVersionChip(versions: versions, onPicked: _goTo),
-          ],
         if (ratings != null) ...[const SizedBox(height: 12), ratings],
         if (_rated.contains(item.type)) ...[
           const SizedBox(height: 10),
@@ -598,6 +593,10 @@ class _AmberDetailContentState extends State<AmberDetailContent>
         ],
         const SizedBox(height: 20),
         _actions(item, l10n, landscape),
+        if (!amberTouch && _hasVersions(item)) ...[
+          const SizedBox(height: 16),
+          _versionsLine(item, landscape),
+        ],
         if (!landscape && tagline != null) ...[
           const SizedBox(height: 22),
           BidiText(
@@ -627,6 +626,16 @@ class _AmberDetailContentState extends State<AmberDetailContent>
       ],
     );
   }
+
+  Widget _versionsLine(AggregatedItem item, bool landscape) => AmberVersions(
+    versions: _versions,
+    current: _openVersion(item),
+    centered: !landscape,
+    onPicked: _goTo,
+    node: _versionsNode,
+    onUp: () => moveUp(_versionsNode),
+    onDown: () => moveDown(_versionsNode),
+  );
 
   /// What the file Play opens is made of. Nothing for a title without one.
   List<String> _quality(AggregatedItem item) {
@@ -815,8 +824,9 @@ class _AmberDetailContentState extends State<AmberDetailContent>
             actionsExpanded: widget.actionsExpanded,
             onActionsExpandedChanged: widget.onActionsExpandedChanged,
             omitTrackButtons: true,
-            otherVersions: amberTouch ? const [] : _otherVersions(item),
-            onVersion: _goTo,
+            versions: amberTouch && _hasVersions(item)
+                ? _versionsLine(item, landscape)
+                : null,
           ),
         ],
       ),

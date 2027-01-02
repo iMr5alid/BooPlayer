@@ -80,10 +80,9 @@ class DetailActionButtons extends StatefulWidget {
   /// [DetailActionButtonsState.trackChoices].
   final bool omitTrackButtons;
 
-  /// The other qualities the title is there in, and where one of them is gone
-  /// to. This app's own page finds them.
-  final List<TitleVersion> otherVersions;
-  final ValueChanged<TitleVersion>? onVersion;
+  /// The qualities the title is there in, for a phone to have right under Play
+  /// beside the subtitles.
+  final Widget? versions;
 
   /// Leaves out the download status when the page shows its own.
   final bool omitDownloads;
@@ -139,8 +138,7 @@ class DetailActionButtons extends StatefulWidget {
     this.onCollectionsPressed,
     this.collectionsLabel,
     this.omitTrackButtons = false,
-    this.otherVersions = const [],
-    this.onVersion,
+    this.versions,
     this.omitDownloads = false,
     this.labelsUnderCircles = false,
     this.centerRow = false,
@@ -2054,19 +2052,6 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
     final copies = openedCopiesOf(item.serverId, item.id);
 
     final byButton = <DetailButton, Widget>{
-      if (widget.otherVersions case [final first, ...final rest]
-          when shows(DetailButton.otherVersion))
-        DetailButton.otherVersion: _DetailActionButton(
-          label: l10n.otherVersion(first.name),
-          iconBuilder: (size, color) => AmberVersionMark(
-            name: rest.isEmpty ? first.name : null,
-            size: size,
-            color: color,
-          ),
-          onPressed: () => unawaited(
-            pickVersion(context, widget.otherVersions, widget.onVersion!),
-          ),
-        ),
       if (_supportsShuffle(item) && shows(DetailButton.shuffle))
         DetailButton.shuffle: _DetailActionButton(
           label: (item.type == 'MusicArtist' || item.type == 'AlbumArtist')
@@ -2833,9 +2818,18 @@ class DetailActionButtonsState extends State<DetailActionButtons> {
     final isRtl = Directionality.of(context) == TextDirection.rtl;
 
     final amberPhone = widget.amberStyle && compact;
-    final subtitleLine = widget.amberStyle && amberTouch
-        ? _subtitleLine()
-        : null;
+    final underPlay = widget.amberStyle && amberTouch
+        ? [?widget.versions, ?_subtitleLine()]
+        : const <Widget>[];
+    final subtitleLine = underPlay.length < 2
+        ? underPlay.firstOrNull
+        : Wrap(
+            alignment: widget.centerRow
+                ? WrapAlignment.center
+                : WrapAlignment.start,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: underPlay,
+          );
     Widget amberRow(List<Widget> buttons) => AmberActionRow(
       primary: primaryAction == null ? null : buttons.firstOrNull,
       tiles: buttons.skip(primaryAction == null ? 0 : 1).toList(),

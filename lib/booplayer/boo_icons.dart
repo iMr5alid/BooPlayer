@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:vector_graphics/vector_graphics_compat.dart'
+    show RenderingStrategy;
+
+import '../util/platform_detection.dart';
 
 /// BooPlayer icon set: Phosphor Icons (MIT, see
 /// assets/icons/phosphor/PHOSPHOR-LICENSE.txt).
@@ -49,6 +53,11 @@ class BooIcon extends StatelessWidget {
       width: size,
       height: size,
       colorFilter: ColorFilter.mode(c, BlendMode.srcIn),
+      // A TV draws it once and keeps the picture, where the lines of each icon
+      // would be worked out again in a layer of their own on every frame.
+      renderingStrategy: PlatformDetection.isTV
+          ? RenderingStrategy.raster
+          : RenderingStrategy.picture,
     );
   }
 }

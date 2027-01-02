@@ -170,8 +170,12 @@ class _GeneralScreenState extends State<_GeneralScreen> {
                   EnumPreferenceTile<DevicePerformanceMode>(
                     preference: UserPreferences.performanceMode,
                     title: l10n.performanceMode,
-                    description: l10n.performanceModeSubtitle,
+                    description:
+                        PlatformDetection.isTV && AppScope.current.ownInterface
+                        ? l10n.tvPerformanceNote
+                        : l10n.performanceModeSubtitle,
                     icon: Icons.speed_outlined,
+                    onChanged: TvGrowth.instance.reconsider,
                     labelOf: (v) => switch (v) {
                       DevicePerformanceMode.auto => l10n.performanceModeAuto,
                       DevicePerformanceMode.standard =>

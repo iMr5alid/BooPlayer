@@ -21019,11 +21019,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get homeEveryDay => 'يتغيّر كل يوم';
 
   @override
-  String otherVersion(String quality) {
-    return 'متوفر أيضًا بـ $quality';
-  }
-
-  @override
   String get tvSupports => 'ما تدعمه هذه الشاشة';
 
   @override
@@ -21799,4 +21794,43 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get updateOfferAllow =>
       'إذا طلب منك الجهاز، اسمح لـ BooPlayer بتثبيت التطبيقات، ثم اضغط «تحديث» مرة ثانية.';
+
+  @override
+  String get tvGrowing => 'تكبير البوسترات عند التنقل';
+
+  @override
+  String get tvGrowingNote =>
+      'إذا حسّيت التنقل ثقيل على شاشتك، خله للتوب فقط أو أوقفه.';
+
+  @override
+  String get tvGrowAll => 'كل الصفوف';
+
+  @override
+  String get tvGrowTop => 'قوائم التوب فقط';
+
+  @override
+  String get tvGrowNone => 'بدون تكبير';
+
+  @override
+  String get tvSlowTitle => 'التنقل ثقيل على شاشتك؟';
+
+  @override
+  String get tvSlowBody =>
+      'لاحظنا إن الشاشة تتأخر وقت تكبير البوسترات. تقدر تخفف التكبير ويصير التنقل أسرع، وترجّعه متى ما تبي من الإعدادات.';
+
+  @override
+  String get tvGrowOnlyTop => 'خله لقوائم التوب فقط';
+
+  @override
+  String get tvGrowStop => 'أوقف التكبير';
+
+  @override
+  String get tvGrowKeep => 'خله مثل ما هو';
+
+  @override
+  String get tvPerformanceNote =>
+      'التلقائي ينتبه إذا شاشتك ما تلحق على التطبيق، ويخفف الرسم في كل الصفحات بنفسه. «مخفّض» يخففه دايم ويحفظ صور أقل بالذاكرة. يكتمل مفعوله مع الفتحة الجاية للتطبيق.';
+
+  @override
+  String get versionsHere => 'متوفر بـ';
 }
