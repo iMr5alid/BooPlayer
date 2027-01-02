@@ -20,6 +20,7 @@ import 'package:window_manager/window_manager.dart';
 import '../../../booplayer/stall_offer.dart';
 import '../../../data/utils/chapter_markers.dart';
 import '../../../data/utils/episode_cast_utils.dart';
+import '../../../data/utils/quality_marks.dart';
 import '../../../data/utils/server_trickplay.dart';
 import '../../../data/utils/trickplay_headers.dart';
 import '../../../playback/now_playing_artwork.dart';
@@ -69,6 +70,7 @@ import '../../../data/services/cast/native_dlna_channel.dart';
 import '../../../data/services/cast/playback_selection.dart';
 import '../../../data/services/media_segment_service.dart';
 import '../../../data/services/media_server_client_factory.dart';
+import '../../../data/services/other_copy.dart';
 import '../../../data/services/theme_music_service.dart';
 import '../../../platform/pip_service.dart';
 import '../../widgets/video_mini_player.dart';
@@ -125,6 +127,7 @@ import 'episode_browser.dart';
 import 'episode_browser_panel.dart';
 import 'kids_player_controls.dart';
 import 'amber_osd.dart';
+import 'player_quality.dart';
 import 'osd_buttons.dart';
 import 'playback_ended_by_server.dart';
 import 'trickplay_housing_inset.dart';
@@ -523,6 +526,8 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
   List<Map<String, dynamic>> _castPeople = const [];
   EpisodeBrowserController? _episodeBrowser;
   ModalRoute<dynamic>? _episodeBrowserRoute;
+  Future<List<TitleVersion>>? _versions;
+  String? _versionsOf;
   ModalRoute<dynamic>? _queuePanelRoute;
   bool _queuePanelOpen = false;
   int _queuePanelGeneration = 0;
@@ -998,6 +1003,7 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
       if (state.phase == PlaybackBringupPhase.ready) {
         _applySubtitleStyle(force: true);
         _tellIfLowered();
+        _findVersions();
       }
       _syncCinemaSkip();
     });
@@ -7040,7 +7046,9 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
             OsdButton.quality: _buildBitrateButton(
               extent: secondaryExtent,
               iconSize: secondaryIconSize,
-              tooltip: l10n.playerTooltipPlaybackQuality,
+              tooltip: amberOsd || amberTv
+                  ? l10n.quality
+                  : l10n.playerTooltipPlaybackQuality,
             ),
           if (shows(OsdButton.zoom))
             OsdButton.zoom: _buildZoomButton(
@@ -8790,24 +8798,94 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
     _showControls();
   }
 
-  void _showBitrateSelector() {
-    final l10n = AppLocalizations.of(context);
-    final options = <int?>[
-      null,
-      if (amberOsd)
-        for (final mbps in qualityLadderMbps)
-          if (mbps * 1000000 < (_fileRateBps ?? 100000000)) mbps,
-      if (!amberOsd) ...const [40, 20, 12, 8, 4, 2],
-    ];
-    final current = _manager.maxBitrateOverrideMbps;
+  /// Looks for the other files of what's playing, once per item and ahead of
+  /// being asked, so the list opens with them in it. A television has them on
+  /// the title's page.
+  void _findVersions() {
+    final item = _queue.currentItem;
+    if (!amberOsd ||
+        item is! AggregatedItem ||
+        _manager.isOfflinePlayback ||
+        _versionsOf == item.id) {
+      return;
+    }
+    _versionsOf = item.id;
+    _versions =
+        findVersions(
+          _clientForItem(item),
+          item,
+          current: _manager.currentResolution?.mediaSourceId,
+        ).timeout(const Duration(seconds: 12)).catchError((Object error) {
+          debugPrint('[Quality] The other versions did not load: $error');
+          if (_versionsOf == item.id) _versionsOf = null;
+          return const <TitleVersion>[];
+        });
+  }
 
-    // With no limit here or in Settings the file itself plays, so say that.
+  Future<void> _showQuality() async {
+    final item = _queue.currentItem;
+    _findVersions();
+    final versions = await (_versions ?? Future.value(const <TitleVersion>[]))
+        .timeout(const Duration(seconds: 3), onTimeout: () => const []);
+    if (!mounted || !identical(item, _queue.currentItem)) return;
+    final l10n = AppLocalizations.of(context);
+    final resolution = _manager.currentResolution;
+    final streams = resolution?.mediaStreams ?? const [];
+    final choices = playerQualities(
+      playing: qualitySizeOf(streams),
+      itemId: item is AggregatedItem ? item.id : '',
+      sourceId: resolution?.mediaSourceId,
+      rateBps: _fileRateBps,
+      limitMbps: _manager.maxBitrateOverrideMbps,
+      versions: versions,
+    );
+    // With a limit in Settings the file may not play as it is.
     final unlimited =
         userQualityLimitMbps(null, _prefs.get(UserPreferences.maxBitrate)) ==
         null;
-    String label(int? mbps) => mbps == null
-        ? (amberOsd && unlimited ? l10n.original : l10n.auto)
-        : l10n.bitrateValueMbps(mbps);
+    final usual = unlimited ? l10n.original : l10n.auto;
+    final at = choices.indexWhere((one) => one.current);
+    final result = await TrackSelectorDialog.show(
+      context,
+      title: l10n.quality,
+      options: [
+        for (final one in choices)
+          TrackOption(
+            label: one.name.isEmpty ? usual : one.name,
+            subtitle: one.isOriginal && one.name.isNotEmpty ? usual : null,
+          ),
+      ],
+      selectedIndex: at >= 0 ? at : null,
+    );
+    if (result == null || !mounted) return;
+    final picked = choices[result];
+    if (picked.version case final version? when item is AggregatedItem) {
+      if (_queue.currentItem != item) return;
+      _dropScrubSession(resume: false);
+      _noteViewerActivity();
+      await playVersion(
+        _manager,
+        _clientForItem(item),
+        version,
+        playing: item,
+        position: _state.position,
+      );
+    } else {
+      await _changeBitrate(picked.limitMbps);
+    }
+  }
+
+  void _showBitrateSelector() {
+    if (amberOsd || amberTv) {
+      unawaited(_showQuality());
+      _showControls();
+      return;
+    }
+    final l10n = AppLocalizations.of(context);
+    const options = <int?>[null, 40, 20, 12, 8, 4, 2];
+    final current = _manager.maxBitrateOverrideMbps;
+    String label(int? mbps) =>
+        mbps == null ? l10n.auto : l10n.bitrateValueMbps(mbps);
 
     final trackOptions = options
         .map((mbps) => TrackOption(label: label(mbps)))

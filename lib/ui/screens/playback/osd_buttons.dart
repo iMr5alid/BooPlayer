@@ -101,7 +101,8 @@ enum OsdButton {
     OsdButton.cast => l10n.cast,
     OsdButton.castControls => l10n.playerTooltipCastControls,
     OsdButton.volume => l10n.playerTooltipVolume,
-    OsdButton.quality => l10n.playerTooltipPlaybackQuality,
+    OsdButton.quality =>
+      amberLook ? l10n.quality : l10n.playerTooltipPlaybackQuality,
     OsdButton.zoom => l10n.playerZoomMode,
     OsdButton.orientation => l10n.orientationLock,
     OsdButton.info => l10n.playbackInformation,

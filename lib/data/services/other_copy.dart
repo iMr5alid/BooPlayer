@@ -152,15 +152,9 @@ class _Copies {
           .where((one) => one.indexNumber == season)
           .firstOrNull;
       if (found == null) continue;
-      final episode =
-          read(
-                await client.itemsApi.getEpisodes(
-                  other.id,
-                  seasonId: found.id,
-                ),
-              )
-              .where((one) => one.indexNumber == at)
-              .firstOrNull;
+      final episode = read(
+        await client.itemsApi.getEpisodes(other.id, seasonId: found.id),
+      ).where((one) => one.indexNumber == at).firstOrNull;
       if (episode != null) yield await whole(episode.id);
     }
   }
@@ -246,11 +240,7 @@ Future<List<TitleVersion>> findVersions(
   final byLook = <String, (AggregatedItem, String?, Map<String, dynamic>)>{};
   final sizes = <String, int>{};
   String sizeOf(Map<String, dynamic> source) =>
-      switch (resolutionFromStreams(mediaSourceStreams(source))) {
-        '1080p' => 'FHD',
-        '720p' => 'HD',
-        final other => other ?? '',
-      };
+      qualitySizeOf(mediaSourceStreams(source)) ?? '';
   for (final one in found) {
     final size = sizeOf(one.$3);
     final range = videoRangeLabel(_videoOf(one.$3)!);

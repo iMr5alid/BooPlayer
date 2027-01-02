@@ -27,6 +27,16 @@ String? resolutionFromStreams(List<Map<String, dynamic>> streams) {
   return 'SD';
 }
 
+/// The size of a file's picture by the short name the app gives it.
+String? qualitySizeOf(List<Map<String, dynamic>> streams) =>
+    _shortSize(resolutionFromStreams(streams));
+
+String? _shortSize(String? resolution) => switch (resolution) {
+  '1080p' => 'FHD',
+  '720p' => 'HD',
+  _ => resolution,
+};
+
 /// How good a file is, as the marks it's known by: the size of the picture,
 /// its range and its sound. Plain stereo and a plain range go unsaid.
 List<String> amberQualityOf({
@@ -35,11 +45,7 @@ List<String> amberQualityOf({
   Map<String, dynamic>? audio,
 }) {
   final range = video == null ? 'SDR' : videoRangeLabel(video);
-  final size = switch (resolution) {
-    '1080p' => 'FHD',
-    '720p' => 'HD',
-    _ => resolution,
-  };
+  final size = _shortSize(resolution);
   return [?size, if (range != 'SDR') range, ?_soundOf(audio)];
 }
 
