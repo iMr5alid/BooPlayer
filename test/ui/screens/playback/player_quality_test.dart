@@ -86,4 +86,42 @@ void main() {
   test('a file that says nothing of its size can still be made smaller', () {
     expect(_read(of(null)), ['[]', 'HD 4', 'SD 2']);
   });
+
+  group('an episode in another quality', () {
+    AggregatedItem episode(
+      String id,
+      String series, {
+      String type = 'Episode',
+    }) => AggregatedItem(
+      id: id,
+      serverId: 's',
+      rawData: {
+        'Id': id,
+        'Type': type,
+        'SeriesId': series,
+        'SeasonId': '$series-1',
+      },
+    );
+
+    test('keeps to the show it was opened from', () {
+      final shown = standIn(episode('fhd', 'small'), episode('4k', 'big'));
+      expect(shown.id, 'fhd');
+      expect(shown.seriesId, 'big');
+      expect(shown.seasonId, 'big-1');
+      expect(asListed(shown).id, '4k');
+    });
+
+    test('is the listed one again after going back', () {
+      final first = episode('4k', 'big');
+      final back = standIn(first, standIn(episode('fhd', 'small'), first));
+      expect(back.id, '4k');
+      expect(asListed(back).id, '4k');
+    });
+
+    test('a film is only itself', () {
+      final film = episode('fhd', 'x', type: 'Movie');
+      expect(standIn(film, episode('4k', 'x', type: 'Movie')), same(film));
+      expect(asListed(film), same(film));
+    });
+  });
 }

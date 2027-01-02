@@ -289,6 +289,11 @@ class PlaybackManager implements AudioOwnable {
   Duration _itemKnownDuration = Duration.zero;
   int? _maxBitrateOverrideMbps;
 
+  /// The item [_maxBitrateOverrideMbps] was set for, or null while it waits for
+  /// one to start. It's an exception for that one: what comes after it plays
+  /// as it is again.
+  String? _limitedItemId;
+
   /// Host supplied measurement of the link to the active server, in bits per
   /// second. Consulted when nothing else caps the stream, so Auto means a
   /// measured ceiling rather than no ceiling. It can run a speed test, so a
@@ -1049,8 +1054,28 @@ class PlaybackManager implements AudioOwnable {
 
   bool get streamsFromServer => _streamFromServerForQueue;
 
+  /// Limits what starts next, and nothing after it.
   void setBitrateOverride(int? mbps) {
     _maxBitrateOverrideMbps = mbps;
+    _limitedItemId = null;
+  }
+
+  void _limitCurrentItem(int? mbps) {
+    _maxBitrateOverrideMbps = mbps;
+    _limitedItemId = mbps == null ? null : _traceItemId(queueService.currentItem);
+  }
+
+  /// A limit was for the item it was set on. Prerolls come before theirs.
+  void _dropLimitOfAnotherItem() {
+    final item = queueService.currentItem;
+    if (_maxBitrateOverrideMbps == null || item == null || _isPreroll(item)) {
+      return;
+    }
+    final itemId = _traceItemId(item);
+    if ((_limitedItemId ??= itemId) == itemId) return;
+    setBitrateOverride(null);
+    // A conversion asked for along with the limit goes with it.
+    _forceTranscodeForQueue = false;
   }
 
   int? get maxBitrateOverrideMbps => _maxBitrateOverrideMbps;
@@ -3447,6 +3472,7 @@ class PlaybackManager implements AudioOwnable {
       if (!_endingByServer) _endedByServerItem = null;
     }
 
+    _dropLimitOfAnotherItem();
     if (_forceTranscodeForQueue) {
       enableDirectPlay = false;
       enableDirectStream = false;
@@ -4856,6 +4882,8 @@ class PlaybackManager implements AudioOwnable {
 
   Future<void> stop({bool userInitiated = true}) async {
     if (userInitiated && await _maybeIntercept(TransportAction.stop)) return;
+    // Not one that waits for what starts next.
+    if (_limitedItemId != null) setBitrateOverride(null);
     _abandonLiveRecovery('the viewer stopped playback');
     _viewerPaused = false;
     await _stopAndReportCurrent();
@@ -5775,7 +5803,7 @@ class PlaybackManager implements AudioOwnable {
   /// [dropLimit] takes the one there is off, otherwise it stays as it was.
   Future<void> reopenCurrent({int? limitMbps, bool dropLimit = false}) {
     final changed = dropLimit || limitMbps != null;
-    if (changed) _maxBitrateOverrideMbps = limitMbps;
+    if (changed) _limitCurrentItem(limitMbps);
     // A stream that never opened reports no position of its own.
     final reached = [
       _mediaPosition(_backend?.position ?? Duration.zero),
@@ -5794,7 +5822,7 @@ class PlaybackManager implements AudioOwnable {
   }
 
   Future<void> changeBitrate(int? mbps) async {
-    _maxBitrateOverrideMbps = mbps;
+    _limitCurrentItem(mbps);
     await _reResolveAtCurrentPosition(
       forceTranscode: mbps != null,
       replanReason: ReplanReason.qualityChange,

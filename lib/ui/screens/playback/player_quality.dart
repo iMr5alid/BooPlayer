@@ -1,11 +1,8 @@
 import 'package:flutter/foundation.dart';
 import 'package:playback_core/playback_core.dart';
-import 'package:server_core/server_core.dart';
 
 import '../../../data/models/aggregated_item.dart';
 import '../../../data/services/other_copy.dart';
-import '../../../util/episode_playability.dart';
-import '../../../util/season_queue_context.dart';
 
 /// One line of the quality list in the player.
 @immutable
@@ -84,36 +81,53 @@ List<PlayerQuality> playerQualities({
   ];
 }
 
-/// Goes on with [version] from where [playing] has got to. An episode brings
-/// the rest of its season along, so the next one is in the same quality.
+/// Marks a file that stands in for an episode in the queue, with the id of the
+/// one it took the place of.
+const _listedAs = '__booListedAs';
+
+/// [item] the way its season lists it, for one that [playVersion] changed.
+AggregatedItem asListed(AggregatedItem item) =>
+    switch (item.rawData[_listedAs]) {
+      final String id => AggregatedItem(
+        id: id,
+        serverId: item.serverId,
+        rawData: item.rawData,
+      ),
+      _ => item,
+    };
+
+/// [to] in the place of [playing]. An episode keeps to the show it was opened
+/// from, so the next ones come from there.
+@visibleForTesting
+AggregatedItem standIn(AggregatedItem to, AggregatedItem playing) {
+  final listed = asListed(playing).id;
+  if (to.type != 'Episode' || to.id == listed) return to;
+  return AggregatedItem(
+    id: to.id,
+    serverId: to.serverId,
+    rawData: {
+      ...to.rawData,
+      for (final key in const ['SeriesId', 'SeasonId', 'ParentId'])
+        key: ?playing.rawData[key],
+      _listedAs: listed,
+    },
+  );
+}
+
+/// Goes on with [version] from where [playing] has got to. Only what's on
+/// changes: the rest of the queue plays as it would have.
 Future<void> playVersion(
   PlaybackManager manager,
-  MediaServerClient client,
   TitleVersion version, {
   required AggregatedItem playing,
   required Duration position,
-}) async {
-  final to = version.item;
+}) {
   final queue = manager.queueService;
-  var items = [...queue.items];
-  var at = queue.currentIndex;
-  if (to.id != playing.id) {
-    final season = await _seasonOf(client, to);
-    final inSeason = season.indexWhere((one) => one.id == to.id);
-    // Something else may have come on in the meantime.
-    final now = queue.currentItem;
-    if (now is! AggregatedItem || now.id != playing.id) return;
-    items = [...queue.items];
-    at = queue.currentIndex;
-    if (inSeason >= 0) {
-      items = season;
-      at = inSeason;
-    } else {
-      items[at] = to;
-    }
-  }
+  final at = queue.currentIndex;
+  final items = [...queue.items];
+  if (version.item.id != playing.id) items[at] = standIn(version.item, playing);
   manager.setBitrateOverride(null);
-  await manager.playItems(
+  return manager.playItems(
     items,
     startIndex: at,
     startPosition: position,
@@ -121,37 +135,4 @@ Future<void> playVersion(
     pinMediaSource: true,
     carryTrackSelections: true,
   );
-}
-
-Future<List<AggregatedItem>> _seasonOf(
-  MediaServerClient client,
-  AggregatedItem episode,
-) async {
-  final show = episode.seriesId, season = episode.seasonId;
-  if (episode.type != 'Episode' || show == null || season == null) {
-    return const [];
-  }
-  try {
-    final found = await client.itemsApi
-        .getEpisodes(
-          show,
-          seasonId: season,
-          fields: '$kSeasonQueueEpisodeFields,Overview,People',
-        )
-        .timeout(const Duration(seconds: 6));
-    return orderSeasonEpisodes(
-      [
-        for (final raw in found['Items'] as List? ?? const [])
-          if (raw is Map && raw['Id'] != null)
-            AggregatedItem(
-              id: '${raw['Id']}',
-              serverId: episode.serverId,
-              rawData: raw.cast<String, dynamic>(),
-            ),
-      ].where(isEligibleNextEpisodeCandidate).toList(),
-    );
-  } catch (error) {
-    debugPrint('[Quality] The rest of the season did not load: $error');
-    return const [];
-  }
 }

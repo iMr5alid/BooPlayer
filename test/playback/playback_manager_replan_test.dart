@@ -629,6 +629,68 @@ void main() {
       expect(service.stops, ['https://example.test/session-1/plan-1']);
     },
   );
+
+  group('a lowered quality', () {
+    final season = <dynamic>[
+      for (final id in const ['one', 'two', 'three'])
+        <String, dynamic>{'Id': id, 'Type': 'Episode'},
+    ];
+    int? limit() => resolver.resolveProfiles.last?['MaxStreamingBitrate'];
+
+    test('is for the episode it was picked on, and not the next', () async {
+      await manager.playItems(season);
+      await manager.changeBitrate(4);
+      expect(manager.maxBitrateOverrideMbps, 4);
+
+      await manager.nextInQueue();
+      expect(manager.maxBitrateOverrideMbps, isNull);
+      expect(limit(), isNull);
+
+      // Nor does it wait for the viewer to come back to that one.
+      await manager.playFromQueue(0);
+      expect(manager.maxBitrateOverrideMbps, isNull);
+      expect(limit(), isNull);
+    });
+
+    test('goes with the one a slow connection was offered', () async {
+      await manager.playItems(season);
+      await manager.reopenCurrent(limitMbps: 40);
+      expect(manager.maxBitrateOverrideMbps, 40);
+
+      await manager.nextInQueue();
+      expect(manager.maxBitrateOverrideMbps, isNull);
+      expect(limit(), isNull);
+    });
+
+    test('picked before playing lasts as long, and its conversion too',
+        () async {
+      manager.setBitrateOverride(4);
+      await manager.playItems(
+        season,
+        enableDirectPlay: false,
+        enableDirectStream: false,
+      );
+      expect(limit(), 4000000);
+      expect(manager.isTranscodeForced, isTrue);
+
+      await manager.nextInQueue();
+      expect(limit(), isNull);
+      expect(manager.isTranscodeForced, isFalse);
+    });
+
+    test('ends when playback does, unless it is for what comes next',
+        () async {
+      await manager.playItems(season);
+      await manager.changeBitrate(4);
+      await manager.stop();
+      expect(manager.maxBitrateOverrideMbps, isNull);
+
+      manager.setBitrateOverride(8);
+      await manager.stop();
+      await manager.playItems(season);
+      expect(limit(), 8000000);
+    });
+  });
 }
 
 /// The first direct play entry's video codecs in [profile].

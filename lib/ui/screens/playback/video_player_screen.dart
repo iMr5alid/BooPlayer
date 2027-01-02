@@ -8865,7 +8865,6 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
       _noteViewerActivity();
       await playVersion(
         _manager,
-        _clientForItem(item),
         version,
         playing: item,
         position: _state.position,
@@ -9307,8 +9306,9 @@ class _VideoPlayerScreenState extends State<VideoPlayerScreen>
   );
 
   void _showEpisodes() {
-    final item = _queue.currentItem;
-    if (item is! AggregatedItem || !_canBrowseEpisodes(item)) return;
+    final current = _queue.currentItem;
+    if (current is! AggregatedItem || !_canBrowseEpisodes(current)) return;
+    final item = asListed(current);
     final client = _clientForItem(item);
     final existing = _episodeBrowser;
     final browser = existing != null && existing.isFor(item)
