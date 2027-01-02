@@ -216,10 +216,17 @@ function Screen({ app, request, onDone, onClose, onNext }: {
   // --- Choices ---
   const pickSubtitle = async () => {
     const value = await choose(t.subtitles, [
+      // What can be done with the ones that are on stands before the list, which can be long.
+      ...(subtitle ? [
+        { value: TIMING, label: t.timing, note: offset ? signed(offset) : undefined, icon: "timer-duotone" as const },
+        { value: LOOK, label: t.look, icon: "sliders-horizontal-duotone" as const }
+      ] : []),
       { value: -1, label: t.off }, ...(plan?.subtitles ?? []).map(one => ({ value: one.Index, label: streamName(one), note: one.IsExternal ? t.outsideFile : undefined })),
       { value: FIND, label: t.findSubtitle, icon: "magnifying-glass-duotone" as const }
     ], subtitle?.Index ?? -1);
-    if (value === FIND && plan) {
+    if (value === TIMING) setTiming(true);
+    else if (value === LOOK) await pickLook();
+    else if (value === FIND && plan) {
       const got = await searchSubtitles(app, plan.item.Id, plan.source.Id, () => engine.current === now);
       if (got) now?.addSubtitle(got.source, got.stream.Index);
     } else if (value != null) now?.setSubtitle(value);
@@ -286,8 +293,6 @@ function Screen({ app, request, onDone, onClose, onNext }: {
             <Key icon="monitor-duotone" label={t.quality} onPress={change(pickQuality)} />
             {more && <>
               {(plan?.sounds.length ?? 0) > 1 && <Key icon="speaker-high-duotone" label={t.audio} onPress={change(pickSound)} />}
-              {subtitle && <Key icon="timer-duotone" label={t.timing} onPress={() => { setTiming(true); }} />}
-              {subtitle && <Key icon="sliders-horizontal-duotone" label={t.look} onPress={change(pickLook)} />}
               <Key icon="play-circle-duotone" label={t.speed} onPress={change(pickSpeed)} />
               {scenes.length > 1 && <Key icon="list-duotone" label={t.chapters} onPress={change(pickScene)} />}
             </>}
@@ -375,6 +380,12 @@ function NextCard({ item, art, counts, onPlay, onClose, bare }: { item: Item; ar
   );
 }
 
+/** In the list of subtitles, beside FIND. */
+const TIMING = -3, LOOK = -4;
+
+/** How far the subtitles are moved, as +0.5s. */
+const signed = (by: number) => `\u200E${by > 0 ? "+" : by < 0 ? "−" : ""}${(Math.abs(by) / 1000).toFixed(1)}s`;
+
 /** Moves the subtitles in time: half a second to the sides, a tenth up and down. */
 function Timing({ value, onChange, onClose }: { value: number; onChange: (value: number) => void; onClose: () => void }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -388,7 +399,7 @@ function Timing({ value, onChange, onClose }: { value: number; onChange: (value:
   return (
     <div className="timing" ref={ref} data-scope="" role="dialog" aria-label={t.timing}>
       <small>{t.timing}</small>
-      <b dir="ltr">{value > 0 ? "+" : value < 0 ? "−" : ""}{seconds}s</b>
+      <b dir="ltr">{signed(value)}</b>
       <p>{shifted(value, seconds)}</p>
       <div className="cross" dir="ltr">
         <span className="u">+100</span><span className="l">−500</span>
