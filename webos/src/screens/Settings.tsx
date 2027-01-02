@@ -5,12 +5,13 @@ import { tvNotes } from "../hopper/core/playbackSummary";
 import { pickLook, qualities, Words } from "../player/Player";
 import { thisTv, type Tv } from "../player/profile";
 import { language, locale, rtl, setLanguage } from "../language";
-import { setSettings, type Growing, type Language, useSettings } from "../store";
+import { setSettings, type Language, useSettings } from "../store";
 import { hasTmdb } from "../tmdb";
 import { focusIn, KEY, useKeys } from "../ui/focus";
 import { Avatar, Button, PosterCard, Row, WatchingCard } from "../ui/parts";
 import { choose, chooseQuality } from "../ui/Sheet";
 import { Icon, type IconName } from "../ui/Icon";
+import { askAboutSlowness } from "../ui/smooth";
 import { languageName, t } from "../words";
 import { ViewerForm } from "./Login";
 import { Page } from "./Page";
@@ -26,7 +27,6 @@ function Line({ icon, label, value, onPress, first }: { icon: IconName; label: s
 }
 
 const OWN: { value: Language; label: string }[] = [{ value: "ar", label: "العربية" }, { value: "en", label: "English" }];
-const growing: { value: Growing; label: string }[] = [{ value: "all", label: t.growAll }, { value: "top", label: t.growTop }, { value: "none", label: t.growNone }];
 const LANGUAGES = ["ara", "eng", "tur", "kor", "jpn", "fre", "spa", "hin"];
 const languages = (none: string) => [{ value: "", label: none }, ...LANGUAGES.map(value => ({ value, label: languageName(value)! }))];
 
@@ -46,10 +46,10 @@ export function SettingsPage() {
   };
   return (
     <Page title={t.settings} className="settings">
+      <Line first icon="gauge-duotone" label={t.slowSetting} value={now.growing === "all" ? t.performanceOff : t.performanceOn} onPress={() => void askAboutSlowness()} />
       <h3>{t.show}</h3>
-      <Line first icon="translate-duotone" label={t.appLanguage} value={OWN.find(one => one.value === language)?.label} onPress={() => void choose(t.appLanguage, OWN, language).then(value => { if (value) setLanguage(value); })} />
+      <Line icon="translate-duotone" label={t.appLanguage} value={OWN.find(one => one.value === language)?.label} onPress={() => void choose(t.appLanguage, OWN, language).then(value => { if (value) setLanguage(value); })} />
       {hasTmdb && <Line icon="film-slate-duotone" label={t.arabicTitles} value={now.arabicTitles ? t.on : t.off} onPress={() => setSettings({ arabicTitles: !now.arabicTitles })} />}
-      <Line icon="squares-four-duotone" label={t.growing} value={growing.find(one => one.value === now.growing)?.label} onPress={() => void choose(t.growing, growing, now.growing, t.growingNote).then(value => { if (value) setSettings({ growing: value, growingKnown: true }); })} />
       <h3>{t.play_}</h3>
       <Line icon="monitor-duotone" label={t.maxQuality} value={quality} onPress={() => void chooseQuality(t.maxQuality, qualities(undefined, undefined).map(one => one.value ? one : { ...one, note: t.maxQualityNote }), now.maxBitrate).then(value => { if (value != null) setSettings({ maxBitrate: value }); })} />
       <Line icon="television-duotone" label={t.autoNext} value={now.autoNext ? t.on : t.off} onPress={() => setSettings({ autoNext: !now.autoNext })} />

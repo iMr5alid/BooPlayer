@@ -5,7 +5,7 @@ import type { Item } from "./emby/types";
 
 export type Language = "ar" | "en";
 
-/** Which rows get large under the remote: every one, the numbered ones, or none. */
+/** Which rows get large under the remote: every one, the numbered ones, or none. The last two are the performance mode. */
 export type Growing = "all" | "top" | "none";
 
 export type Settings = {
@@ -14,9 +14,9 @@ export type Settings = {
   /** Whether films and shows go by their Arabic names, posters and logos. What they're about always follows `language`. */
   arabicTitles: boolean;
   growing: Growing;
-  /** Whether the viewer chose that, or was asked about it. */
+  /** Whether the viewer chose that, was asked about it, or has a TV that keeps up. */
   growingKnown: boolean;
-  /** Whether pages are drawn with less, as this TV fell behind. Found out, never asked. */
+  /** Whether this TV fell behind, so that its pages are drawn with less. Found out, never asked. */
   light: boolean;
   autoNext: boolean;
   autoSkip: boolean;
@@ -57,6 +57,8 @@ export function setSettings(change: Partial<Settings>) {
   localStorage.setItem(KEY, JSON.stringify(settings));
   tell();
 }
+/** Whether pages are drawn with less: in the performance mode, or on a TV that fell behind. */
+export const isLight = (of: Settings) => of.light || of.growing !== "all";
 /** Who sits before the TV goes with the sign-in. How they like their subtitles stays. */
 export const forgetViewer = () => setSettings({ name: "", avatar: "", greeted: false });
 

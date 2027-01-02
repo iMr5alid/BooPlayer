@@ -335,14 +335,18 @@ html[dir="ltr"] .entry .box, html[dir="ltr"] .entry .label { margin-right: 0; ma
 html[dir="ltr"] .sheet { left: auto; right: 0; animation-name: slide-ltr; }
 @keyframes slide-ltr { from { transform: translateX(120px); opacity: 0; } }
 .sheet h2 { padding: 0 54px 26px; font-size: 34px; }
-.sheet p { padding: 0 54px 26px; font-size: 25px; line-height: 1.55; opacity: .75; }
+.sheet p { padding: 0 54px 26px; font-size: 25px; line-height: 1.55; opacity: .75; white-space: pre-line; }
 .sheet .view, html[dir="ltr"] .sheet .view { position: relative; left: 0; right: 0; flex: 1; }
 .options { position: absolute; left: 0; right: 0; padding: 6px 34px 60px; }
 .option { width: 100%; min-height: 78px; padding: 12px 22px; border-radius: 22px; display: flex; align-items: center; gap: 18px; text-align: right; font-weight: 500; }
 .option span { flex: 1; }
 .option small { color: var(--soft); font-size: 21px; max-width: 300px; }
-.option.tall { display: block; padding: 16px 22px 18px; }
-.option.tall span { display: block; font-size: 24px; line-height: 1.4; word-break: break-word; }
+.option.tall { position: relative; display: block; padding: 16px 22px 18px; }
+.option.tall .tick { position: absolute; top: 50%; left: 22px; margin-top: -14px; }
+html[dir="ltr"] .option.tall .tick { left: auto; right: 22px; }
+.option.tall.on { padding-left: 64px; }
+html[dir="ltr"] .option.tall.on { padding-left: 22px; padding-right: 64px; }
+.option.tall span { display: block; font-size: 26px; line-height: 1.4; word-break: break-word; }
 .option.tall small { display: block; max-width: none; margin-top: 4px; }
 .option.on { color: var(--gold); }
 .option:focus { background: var(--gold); color: var(--ink); font-weight: 600; }

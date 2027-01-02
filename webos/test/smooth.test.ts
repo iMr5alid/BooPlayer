@@ -1,6 +1,10 @@
-import { beforeEach, describe, expect, it } from "vitest";
-import { getSettings, setSettings } from "../src/store";
-import { Meter, startOver, watchGrowth } from "../src/ui/smooth";
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { createElement } from "react";
+import { createRoot, type Root } from "react-dom/client";
+import { act } from "react";
+import { getSettings, isLight, setSettings } from "../src/store";
+import { SheetHost } from "../src/ui/Sheet";
+import { askAboutSlowness, Meter, startOver, watchGrowth } from "../src/ui/smooth";
 
 const shown = (every: number[], times: number) => { const meter = new Meter(); for (let at = 0; at < times; at++) for (const ms of every) meter.add(ms); return meter; };
 
@@ -59,5 +63,40 @@ describe("who chose how rows grow", () => {
     window.requestAnimationFrame = before;
     expect(asked).toBe(0);
     expect(getSettings().growing).toBe("none");
+  });
+});
+
+describe("who says the app is slow", () => {
+  let root: Root, room: HTMLElement;
+  beforeEach(async () => {
+    (globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
+    setSettings({ growing: "all", growingKnown: false, light: true });
+    room = document.body.appendChild(document.createElement("div"));
+    await act(async () => { root = createRoot(room); root.render(createElement(SheetHost)); });
+  });
+  afterEach(async () => { await act(async () => root.unmount()); room.remove(); });
+
+  const pick = async (at: number) => {
+    await act(async () => { void askAboutSlowness(); });
+    expect(room.querySelector(".sheet p")?.textContent).toBeTruthy();
+    await act(async () => { room.querySelectorAll<HTMLElement>(".option")[at]!.click(); });
+    return getSettings();
+  };
+
+  it("gets the whole performance mode, or keeps the top lists growing", async () => {
+    expect(await pick(0)).toMatchObject({ growing: "none", growingKnown: true });
+    expect(isLight(getSettings())).toBe(true);
+    expect(await pick(1)).toMatchObject({ growing: "top", growingKnown: true });
+    expect(isLight(getSettings())).toBe(true);
+  });
+
+  it("gets everything back with the normal one", async () => {
+    await pick(0);
+    expect(await pick(2)).toMatchObject({ growing: "all", growingKnown: true });
+    expect(isLight(getSettings())).toBe(false);
+  });
+
+  it("changes nothing by leaving it as it was", async () => {
+    expect(await pick(2)).toMatchObject({ growing: "all", growingKnown: false, light: true });
   });
 });

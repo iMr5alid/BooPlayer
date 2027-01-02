@@ -1,12 +1,12 @@
 import { useEffect, useRef, type ReactNode } from "react";
-import { useSettings } from "../store";
+import { isLight, useSettings } from "../store";
 import { Ambient } from "../ui/parts";
 
 /** A page that moves under the remote, over the blurred picture of what it's on. */
 export function Page({ children, art = null, behind, onMoved, title, className }: {
   children: ReactNode; art?: string | null; behind?: ReactNode; onMoved?: (to: number) => void; title?: string; className?: string;
 }) {
-  const ref = useRef<HTMLDivElement>(null), latest = useRef(onMoved), { light } = useSettings();
+  const ref = useRef<HTMLDivElement>(null), latest = useRef(onMoved), light = isLight(useSettings());
   latest.current = onMoved;
   useEffect(() => {
     const node = ref.current;

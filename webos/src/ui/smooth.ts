@@ -1,11 +1,11 @@
 /**
  * Notices a TV that can't keep up while rows grow. It's watched over the first few seconds of
  * that. One that falls behind is drawn with less by itself, where nobody sees the difference, and
- * if that isn't enough the viewer is asked once whether rows should still grow.
+ * if that isn't enough the viewer is offered the performance mode, once. It's in the settings too.
  */
 import { getSettings, setSettings, type Growing } from "../store";
 import { t } from "../words";
-import { choose, sheetOpen } from "./Sheet";
+import { choose, sheetOpen, type Option } from "./Sheet";
 
 /** What a TV shows a frame for. */
 const FRAME = 1000 / 60;
@@ -73,7 +73,21 @@ async function ask() {
   const at = document.activeElement;
   // Only while a page of rows is what's in front. The next row that grows asks again.
   if (sheetOpen.current || getSettings().growingKnown || !(at instanceof HTMLElement) || at.offsetParent === null || !at.closest("[data-grow]")) return;
-  const growing = await choose<Growing>(t.heavyTitle, [{ value: "top", label: t.growOnlyTop }, { value: "none", label: t.growStop }, { value: "all", label: t.growKeep }], undefined, t.heavyNote);
+  const growing = await choose<Growing>(t.heavyTitle, [...performance, { value: "all", label: t.growKeep }], undefined, t.heavyNote);
   heavy = false;
   setSettings({ growing: growing ?? "all", growingKnown: true });
+}
+
+const performance: Option<Growing>[] = [
+  { value: "none", label: t.performanceFull, note: t.performanceFullNote, tall: true },
+  { value: "top", label: t.performanceTop, note: t.performanceTopNote, tall: true }
+];
+
+/** For someone who finds the app slow: why that may be, and what can be done about it. */
+export async function askAboutSlowness() {
+  const { growing } = getSettings();
+  const picked = await choose<Growing>(t.slowTitle, [...performance, { value: "all", label: t.performanceOff, note: t.performanceOffNote, tall: true }], growing, t.slowNote);
+  if (!picked || picked === growing) return;
+  // Back to normal is back to all of it, whatever was found out.
+  setSettings({ growing: picked, growingKnown: true, light: false });
 }
