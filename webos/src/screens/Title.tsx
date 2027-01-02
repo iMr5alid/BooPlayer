@@ -10,7 +10,7 @@ import { useStart } from "../ui/focus";
 import { Button, Empty, EpisodeCard, Img, Marks, PersonCard, PosterCard, Rating, Row, share, Spinner, Words } from "../ui/parts";
 import { choose } from "../ui/Sheet";
 import { inLine } from "../language";
-import { alsoIn, episodeLabel, genreName, length, seasonName, seasonsIn, shortEpisode, t } from "../words";
+import { episodeLabel, genreName, length, seasonName, seasonsIn, shortEpisode, t } from "../words";
 import { FIND, searchSubtitles } from "../player/search";
 import { preferredAudio, preferredSubtitle, streamName, subtitleStreams } from "../player/tracks";
 import { Page } from "./Page";
@@ -66,7 +66,9 @@ export function TitlePage({ id, known }: { id: string; known?: Item }) {
   const sound = sounds.find(one => one.Index === audio) ?? preferredAudio(sounds, source?.DefaultAudioStreamIndex, settings);
   // The other qualities it's there in, in this library or another one.
   const versions = useLoaded(async () => full ? { id: full.Id, all: await app.library.versions(full, full.MediaSources?.[0]?.Id) } : null, [full?.Id], full && `versions.${full.Id}`, HOUR).value;
-  const others = versions?.id === id ? versions.all.filter(one => one.item.Id !== id || (one.sourceId != null && one.sourceId !== source?.Id)) : [];
+  const qualities = versions?.id === id && versions.all.length > 1 ? versions.all : [];
+  // One that's as good as another was left out, and is known by what it's in.
+  const openOne = qualities.find(one => one.item.Id === id && (one.sourceId == null || one.sourceId === source?.Id)) ?? qualities.find(one => one.name === marksOf(source)[0]);
   const goTo = (one: Version) => {
     if (one.item.Id !== id) return app.open({ name: "title", id: one.item.Id, item: one.item }, true);
     setSource(one.sourceId); setAudio(undefined); setSubtitle(undefined);
@@ -113,15 +115,17 @@ export function TitlePage({ id, known }: { id: string; known?: Item }) {
               {part != null ? t.resume : t.play}{item.Type === "Series" && playable?.IndexNumber != null ? ` · ${shortEpisode(playable)}` : ""}
             </Button>
             {part != null && <Button icon="arrow-counter-clockwise" label={t.fromStart} onPress={() => play(true)} />}
-            {others.length > 0 && <Button icon="arrows-left-right-duotone" onPress={() => {
-              if (others.length === 1) return goTo(others[0]);
-              void choose(t.version, others.map((one, at) => ({ value: at, label: one.name }))).then(at => { if (at != null) goTo(others[at]); });
-            }}>{alsoIn(others.map(one => one.name).join(" · "))}</Button>}
             <SaveButton item={item} /><WatchedButton item={item} />
           </div>
+          {qualities.length > 0 && (
+            <div className="buttons versions" data-row="">
+              <span>{t.versionsHere}</span>
+              {qualities.map(one => <Button key={one.name} on={one === openOne} icon={one === openOne ? "check" : undefined} onPress={() => { if (one !== openOne) goTo(one); }}><bdi dir="ltr">{one.name}</bdi></Button>)}
+            </div>
+          )}
           {playable && (
             <div className="buttons picks" data-row="">
-              {sources.length > 1 && <Button icon="monitor-duotone" onPress={() => void choose(t.version, sources.map(one => ({ value: one.Id, label: versionName(one) })), source?.Id).then(value => { if (value) { setSource(value); setAudio(undefined); setSubtitle(undefined); } })}>{versionName(source!)}</Button>}
+              {sources.length > Math.max(1, qualities.filter(one => one.item.Id === id).length) && <Button icon="monitor-duotone" onPress={() => void choose(t.version, sources.map(one => ({ value: one.Id, label: versionName(one) })), source?.Id).then(value => { if (value) { setSource(value); setAudio(undefined); setSubtitle(undefined); } })}>{versionName(source!)}</Button>}
               {sounds.length > 0 && <Button icon="speaker-high-duotone" onPress={() => void choose(t.audio, sounds.map(one => ({ value: one.Index, label: streamName(one) })), sound?.Index).then(value => { if (value != null) setAudio(value); })}>{sound ? streamName(sound) : t.audio}</Button>}
               <Button icon="subtitles-duotone" onPress={() => void pickSubtitle()}>{word ? streamName(word) : words.length ? t.off : t.noSubtitles}</Button>
             </div>

@@ -16,6 +16,38 @@ describe("a TV", () => {
   it("isn't judged by a few of them", () => expect(shown([50], 20).done).toBe(false));
 });
 
+describe("a TV that falls behind", () => {
+  /** Rows grow [times], with a frame every [ms]. */
+  const grow = (times: number, ms: number) => {
+    const before = window.requestAnimationFrame;
+    let now = 1000, steps: FrameRequestCallback[] = [];
+    window.requestAnimationFrame = step => steps.push(step);
+    for (let at = 0; at < times; at++) {
+      watchGrowth(340);
+      for (let step = steps.shift(); step; step = steps.shift()) { now += ms; step(now); }
+    }
+    window.requestAnimationFrame = before;
+  };
+  beforeEach(() => { startOver(); setSettings({ growing: "all", growingKnown: false, light: false }); });
+
+  it("is drawn with less, and then left alone if that was enough", () => {
+    grow(16, 50);
+    expect(getSettings()).toMatchObject({ light: true, growingKnown: false, growing: "all" });
+    grow(30, 16.7);
+    expect(getSettings()).toMatchObject({ light: true, growingKnown: true, growing: "all" });
+  });
+
+  it("is asked about only once that wasn't enough", () => {
+    grow(60, 50);
+    expect(getSettings()).toMatchObject({ light: true, growingKnown: false });
+  });
+
+  it("isn't one that keeps up", () => {
+    grow(30, 16.7);
+    expect(getSettings()).toMatchObject({ light: false, growingKnown: true });
+  });
+});
+
 describe("who chose how rows grow", () => {
   beforeEach(() => { startOver(); setSettings({ growing: "all", growingKnown: false }); });
   it("isn't asked about it, nor measured", () => {

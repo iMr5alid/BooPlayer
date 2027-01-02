@@ -13,6 +13,7 @@ function server(all: Held[], deaf = false) {
     const numbers = ask.AnyProviderIdEquals && !deaf ? String(ask.AnyProviderIdEquals).split(",") : null;
     const found = all.filter(one => types.includes(one.Type) && (!ids || ids.includes(one.Id)) && (!ask.ParentId || one.SeriesId === ask.ParentId)
       && (!ask.MinPremiereDate || (one.PremiereDate ?? "") > String(ask.MinPremiereDate))
+      && (!ask.SearchTerm || one.Name.startsWith(String(ask.SearchTerm)) && one.ProductionYear === ask.Years)
       && (!numbers || Object.entries(one.ProviderIds ?? {}).some(([name, id]) => numbers.includes(`${name}.${id}`.toLowerCase()))))
       .sort((a, b) => (b.DateCreated ?? "").localeCompare(a.DateCreated ?? ""));
     const start = Number(ask.StartIndex ?? 0);
@@ -72,6 +73,17 @@ describe("the versions of a title", () => {
 
   it("keep the file that's open over one as good", async () => {
     expect(await versions([held("it", [file("a", 1080), file("b", 1080)]), held("there", [file("4k", 2160)])], "b")).toEqual([["there", "4k", "4K"], ["it", "b", "FHD"]]);
+  });
+
+  it("are known by name and year where the numbers don't help", async () => {
+    const it_ = { ...held("it", [file("fhd", 1080)]), Name: "The Film", ProductionYear: 2019, ProviderIds: { Imdb: "tt0000001" } };
+    const there = (Name: string, ProviderIds: Record<string, string> = {}, ProductionYear = 2019): Held => ({ ...held("there", [file("4k", 2160)]), Name, ProviderIds, ProductionYear });
+    const both = [["there", "4k", "4K"], ["it", "fhd", "FHD"]];
+    expect(await versions([it_, there("The Film")])).toEqual(both);
+    expect(await versions([it_, there("The Film (4K)", { Tmdb: "5" })])).toEqual(both);
+    expect(await versions([it_, there("The Film", { Imdb: "tt0000002" })])).toEqual([]);
+    expect(await versions([it_, there("The Film", {}, 1981)])).toEqual([]);
+    expect(await versions([it_, there("The Film Returns")])).toEqual([]);
   });
 
   it("say how two in 4K differ", async () => {

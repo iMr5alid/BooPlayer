@@ -69,6 +69,16 @@ export const numbersOf = (item: Item): string[] => Object.entries(item.ProviderI
   return /^(tmdb|tvdb)$/.test(source) && /^0*[1-9]\d*$/.test(id) || source === "imdb" && /^tt0*[1-9]\d*$/.test(id) ? [`${source}.${id}`] : [];
 });
 
+/** A name without what one library writes and another leaves out. */
+const plain = (name: string) => name.toLowerCase().replace(/[([](4k|uhd|hdr|1080p|2160p|\d{4})[)\]]/g, "").replace(/\b(4k|uhd|1080p|2160p)\b/g, "").replace(/[\s!-/:-@[-`{-~\u2010-\u2027\u00b7\u060c\u061b\u061f]+/g, "");
+/** Goes by what a title is called. Two that are numbered by the same place as different titles are different. */
+export function isNamedSame(one: Item, other: Item): boolean {
+  const places = (item: Item) => numbersOf(item).map(number => number.split(".")[0]);
+  if (places(one).some(place => places(other).includes(place)) || one.ProductionYear !== other.ProductionYear) return false;
+  const names = (item: Item) => [item.Name, item.OriginalTitle].flatMap(name => name && plain(name) || []);
+  return names(one).some(name => names(other).includes(name));
+}
+
 /** A file, and the title it's of. A show has none of its own, so no `sourceId`. */
 export type Copy = { item: Item; source: MediaSource; sourceId?: string };
 /** One of the files a title can be watched in. A show has no one file. */
@@ -178,10 +188,16 @@ export class Library {
     const fields = "ProviderIds,MediaSources";
     const same = async (of: Item, type: string) => {
       const numbers = numbersOf(of);
-      if (!numbers.length) return [];
-      const found = await this.ask({ IncludeItemTypes: type, AnyProviderIdEquals: numbers.join(","), Fields: fields, Limit: 12 });
-      // A server that doesn't know the question answers with anything.
-      return found.filter(one => one.Id !== of.Id && numbersOf(one).some(number => numbers.includes(number)));
+      if (numbers.length) {
+        const found = await this.ask({ IncludeItemTypes: type, AnyProviderIdEquals: numbers.join(","), Fields: fields, Limit: 12 });
+        // A server that doesn't know the question answers with anything.
+        const shared = found.filter(one => one.Id !== of.Id && numbersOf(one).some(number => numbers.includes(number)));
+        if (shared.length) return shared;
+      }
+      // Libraries often fill in different numbers for a title, or none. An episode's name says little by itself.
+      if (type === "Episode" || !of.Name || !of.ProductionYear) return [];
+      const named = await this.ask({ IncludeItemTypes: type, SearchTerm: of.Name, Years: of.ProductionYear, Fields: `${fields},OriginalTitle,ProductionYear`, Limit: 12 });
+      return named.filter(one => one.Id !== of.Id && isNamedSame(of, one));
     };
     const files: Copy[] = [];
     const take = (one: Item) => { for (const source of one.MediaSources ?? []) if (videoOf(source.MediaStreams)) files.push({ item: one, source, sourceId: source.Id }); };

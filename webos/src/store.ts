@@ -16,6 +16,8 @@ export type Settings = {
   growing: Growing;
   /** Whether the viewer chose that, or was asked about it. */
   growingKnown: boolean;
+  /** Whether pages are drawn with less, as this TV fell behind. Found out, never asked. */
+  light: boolean;
   autoNext: boolean;
   autoSkip: boolean;
   /** Bits a second, or 0 for the file as it is. */
@@ -34,7 +36,7 @@ export type Settings = {
 };
 
 const DEFAULTS: Settings = {
-  language: "ar", arabicTitles: false, growing: "all", growingKnown: false,
+  language: "ar", arabicTitles: false, growing: "all", growingKnown: false, light: false,
   autoNext: true, autoSkip: false, maxBitrate: 0, audioLanguage: "", subtitleLanguage: "ara", subtitlesOff: false,
   subtitleSize: 54, subtitleColor: "#FFFFFF", subtitleBack: 0, subtitlePlace: 72, subtitleBold: false,
   name: "", avatar: "", greeted: false

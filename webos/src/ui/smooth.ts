@@ -1,6 +1,7 @@
 /**
  * Notices a TV that can't keep up while rows grow. It's watched over the first few seconds of
- * that, and the viewer is asked once whether to do with less of it. Nothing changes by itself.
+ * that. One that falls behind is drawn with less by itself, where nobody sees the difference, and
+ * if that isn't enough the viewer is asked once whether rows should still grow.
  */
 import { getSettings, setSettings, type Growing } from "../store";
 import { t } from "../words";
@@ -49,9 +50,18 @@ export function watchGrowth(ms: number) {
     before = now;
     if (now < until && !meter.done) { run = window.requestAnimationFrame(step); return; }
     if (!meter.done) return;
-    if (meter.heavy) { heavy = true; askSoon(0); } else setSettings({ growingKnown: true });
+    judge();
   };
   run = window.requestAnimationFrame(step);
+}
+
+/** What was measured is enough to go by. */
+function judge() {
+  if (!meter.heavy) return setSettings({ growingKnown: true });
+  if (getSettings().light) { heavy = true; return askSoon(0); }
+  // That may be all it takes. It's watched once more to see.
+  meter = new Meter(); moves = 0;
+  setSettings({ light: true });
 }
 
 function askSoon(ms: number) {

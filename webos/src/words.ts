@@ -47,7 +47,7 @@ const ar = {
   awardMovies: "أفلام حائزة/على جوائز", awardSeries: "مسلسلات حائزة/على جوائز",
   pressAgain: "اضغط مرة ثانية لصفحة العمل", noAbout: "ما له وصف بعد.",
   popularNow: "الرائج الآن", show: "العرض", appLanguage: "لغة التطبيق", arabicTitles: "عناوين وبوسترات وشعارات عربية",
-  growing: "تكبير البوسترات عند التنقل", growAll: "كل الصفوف", growTop: "قوائم التوب فقط", growNone: "بدون تكبير", growingNote: "إذا حسّيت التنقل ثقيل على شاشتك، خله للتوب فقط أو أوقفه.",
+  growing: "تكبير البوسترات عند التنقل", growAll: "كل الصفوف", growTop: "قوائم التوب فقط", growNone: "بدون تكبير", growingNote: "إذا حسّيت التنقل ثقيل على شاشتك، خله للتوب فقط أو أوقفه.", versionsHere: "متوفر بـ",
   heavyTitle: "التنقل ثقيل على شاشتك؟", heavyNote: "لاحظنا إن الشاشة تتأخر وقت تكبير البوسترات. تقدر تخفف التكبير ويصير التنقل أسرع، وترجّعه متى ما تبي من الإعدادات.",
   growOnlyTop: "خله لقوائم التوب فقط", growStop: "أوقف التكبير", growKeep: "خله مثل ما هو",
   titleSource: "معلومات الأعمال وصورها من TMDB. التطبيق غير معتمد من TMDB ولا تابع له.",
@@ -99,7 +99,7 @@ const en: Record<keyof typeof ar, string> = {
   awardMovies: "Award-winning/movies", awardSeries: "Award-winning/shows",
   pressAgain: "Press again for its page", noAbout: "No description yet.",
   popularNow: "Trending now", show: "Display", appLanguage: "App language", arabicTitles: "Arabic titles, posters and logos",
-  growing: "Enlarge posters while moving", growAll: "Every row", growTop: "Top lists only", growNone: "Off", growingNote: "If moving around feels slow on your TV, keep this to the top lists or turn it off.",
+  growing: "Enlarge posters while moving", growAll: "Every row", growTop: "Top lists only", growNone: "Off", growingNote: "If moving around feels slow on your TV, keep this to the top lists or turn it off.", versionsHere: "Available in",
   heavyTitle: "Is moving around slow?", heavyNote: "Your TV falls behind while posters get larger. Less of it makes moving around faster, and you can bring it back in Settings at any time.",
   growOnlyTop: "Only in the top lists", growStop: "Turn it off", growKeep: "Keep it as it is",
   titleSource: "This product uses the TMDB API but is not endorsed or certified by TMDB.",
@@ -119,7 +119,6 @@ export const becauseOf = (name: string) => rtl ? `لأنك شاهدت ${name}` :
 export const otherMoving = (quality: string) => rtl ? `سيتم نقلك لنسخة ${quality} من العمل` : `Taking you to the ${quality} version`;
 export const otherThere = (quality: string) => rtl ? `للعمل نسخة أخرى ${quality} بإمكانك المشاهدة من خلالها` : `There is a ${quality} version you can watch`;
 export const otherGo = (quality: string) => rtl ? `شاهد نسخة ${quality}` : `Watch the ${quality} version`;
-export const alsoIn = (quality: string) => rtl ? `متوفر أيضًا بـ ${quality}` : `Also in ${quality}`;
 export const noneFoundIn = (language: string) => rtl ? `ما لقينا ترجمة · ${language}` : `No subtitles found · ${language}`;
 const AWARD_NAMES: Record<string, [ar: string, en: string]> = {
   oscar: ["أوسكار", "Oscar"], bafta: ["بافتا", "BAFTA"], globe: ["غولدن غلوب", "Golden Globe"], globeTv: ["غولدن غلوب", "Golden Globe"],
